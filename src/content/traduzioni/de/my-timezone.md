@@ -1,7 +1,7 @@
 ---
 title: "/my timezone"
 description: "Deine Zeitzone, einmal gewählt — TTM schlägt sie dir bei jeder Datumswahl vor, auf jedem Server, im Kanal und in der Activity."
-fonte: 95eefd9352af
+fonte: 8d55c466992e
 ---
 
 Jedes Mal, wenn du ein Datum für eine Erinnerung wählst, schlägt TTM eine Zeitzone vor. Mit `/my timezone` wählst du **deine** einmal, und TTM schlägt sie dir auf jedem Server vor, im Kanal und in der Activity.
@@ -30,7 +30,9 @@ Ab dann schlägt TTM dir deine Zone bei jeder Datumswahl vor. Eine andere Zone b
 
 TTM ändert deine Zone nicht von selbst: Eine andere Zone bei einer Erinnerung gilt nur für dieses Datum.
 
-Der Kanal schlägt die Zone deiner Discord-Sprache vor und die Activity die Zone deines Geräts. Eine Sprache, die in mehreren Zonen gesprochen wird, bekommt die Zone des Servers: siehe [Zeitzone](/docs/configuration/#time-zone) in `/config app`. Die Zeile unter dem Feld sagt dir, woher die Zone kommt und wie du deine festlegst.
+In den Datumsfeldern schlägt der Kanal die Zone deiner Discord-Sprache vor und die Activity die Zone deines Geräts. Eine Sprache, die in mehreren Zonen gesprochen wird, bekommt die Zone des Servers: siehe [Zeitzone](/docs/configuration/#time-zone) in `/config app`. Die Zeile unter dem Feld sagt dir, woher die Zone kommt und wie du deine festlegst.
+
+Im Text einer Liste wird ein Datum ohne Zone in der Zone deiner Discord-Sprache gelesen, oder in der des Servers, im Kanal wie in der Activity: Die Zone deines Geräts zählt nicht. Siehe [Erinnerungen im Text](/docs/writing-a-list/#reminders-in-the-text).
 
 ## In der Activity
 

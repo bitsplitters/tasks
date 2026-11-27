@@ -1,7 +1,7 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: 59a51484e014
+fonte: 1ceb36195dbd
 ---
 
 Cette page est pour quand tu préfères modifier toi-même le texte d'une liste, dans **Mise à jour groupée** dans le salon ou dans **Modifier la liste** dans l'Activity.
@@ -176,7 +176,7 @@ Le bouton **Rappel** définit un rappel pour toi, et le vérifie au fur et à me
 - [] 2026-12-08 18:00 [2d3h,1h,3] @Ava: Publier les notes de version
 ```
 
-**La date** s'écrit `YYYY-MM-DD HH:mm`, pareil dans toutes les langues, dans ton fuseau horaire : voir [/my timezone](/docs/my-timezone/). Change la date et enregistre : le rappel se déplace. Seule la date juste avant un triplet est un rappel : une date n'importe où ailleurs reste comme tu l'as écrite.
+**La date** s'écrit `YYYY-MM-DD HH:mm`, pareil dans toutes les langues, dans ton fuseau horaire : celui que tu as choisi avec [/my timezone](/docs/my-timezone/). Tant que tu n'en choisis pas, TTM prend le fuseau de ta langue Discord, ou celui du serveur si ta langue se parle dans plusieurs fuseaux. Le fuseau de ton appareil ne compte pas ici, même dans l'Activity. Change la date et enregistre : le rappel se déplace. Seule la date juste avant un triplet est un rappel : une date n'importe où ailleurs reste comme tu l'as écrite.
 
 - **Une date dans un autre fuseau** porte le fuseau après l'heure : `2026-12-08 18:00 America/New_York`. Elle ne compte que pour cette date, et l'emporte sur tous les autres fuseaux : pratique pour garder une heure qu'on t'a donnée dans le sien.
 - **Le fuseau** s'écrit par son nom, comme `Europe/Rome`, en majuscules ou en minuscules, ou en UTC ou GMT avec un décalage, comme `GMT-5:30`.

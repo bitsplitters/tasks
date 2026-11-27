@@ -31,7 +31,9 @@ From then on TTM proposes your zone whenever you pick a date. A different zone i
 
 TTM doesn't change your zone by itself: a different zone in a reminder applies to that date only.
 
-The channel proposes the zone of your Discord language, and the Activity the zone of your device. A language spoken across several zones gets the server's zone: see [Time zone](/docs/configuration/#time-zone) in `/config app`. The line under the field tells you where the zone comes from, and how to set yours.
+In the date fields, the channel proposes the zone of your Discord language, and the Activity the zone of your device. A language spoken across several zones gets the server's zone: see [Time zone](/docs/configuration/#time-zone) in `/config app`. The line under the field tells you where the zone comes from, and how to set yours.
+
+In the text of a list, a date without a zone is read in the zone of your Discord language, or in the server's, in the channel and in the Activity alike: your device's zone doesn't count. See [Reminders in the text](/docs/writing-a-list/#reminders-in-the-text).
 
 ## In the Activity
 

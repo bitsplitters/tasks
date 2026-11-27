@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: 59a51484e014
+fonte: 1ceb36195dbd
 ---
 
 Diese Seite ist für den Fall, dass du den Text einer Liste lieber selbst änderst, in **Sammelbearbeitung** im Kanal oder in **Liste bearbeiten** in der Activity.
@@ -176,7 +176,7 @@ Der Button **Erinnerung** legt eine Erinnerung für dich fest und prüft sie unt
 - [] 2026-12-08 18:00 [2d3h,1h,3] @Ava: Die Versionshinweise veröffentlichen
 ```
 
-**Das Datum** wird `YYYY-MM-DD HH:mm` geschrieben, in jeder Sprache gleich, in deiner Zeitzone: Siehe [/my timezone](/docs/my-timezone/). Ändere das Datum und speichere, dann wandert die Erinnerung. Nur das Datum direkt vor einem Triplet ist eine Erinnerung: Ein Datum an anderer Stelle bleibt, wie du es geschrieben hast.
+**Das Datum** wird `YYYY-MM-DD HH:mm` geschrieben, in jeder Sprache gleich, in deiner Zeitzone: der, die du mit [/my timezone](/docs/my-timezone/) gewählt hast. Solange du keine wählst, nimmt TTM die Zone deiner Discord-Sprache, oder die des Servers, wenn deine Sprache in mehreren Zonen gesprochen wird. Die Zone deines Geräts zählt hier nicht, auch nicht in der Activity. Ändere das Datum und speichere, dann wandert die Erinnerung. Nur das Datum direkt vor einem Triplet ist eine Erinnerung: Ein Datum an anderer Stelle bleibt, wie du es geschrieben hast.
 
 - **Ein Datum in einer anderen Zone** trägt die Zone hinter der Uhrzeit: `2026-12-08 18:00 America/New_York`. Sie zählt nur für dieses Datum und hat Vorrang vor jeder anderen Zone: praktisch, um eine Uhrzeit zu behalten, die dir jemand in seiner Zone genannt hat.
 - **Die Zone** wird mit ihrem Namen angegeben, etwa `Europe/Rome`, in Groß- oder Kleinschreibung, oder als UTC oder GMT mit einem Offset, etwa `GMT-5:30`.

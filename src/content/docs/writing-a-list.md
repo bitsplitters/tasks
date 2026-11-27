@@ -177,7 +177,7 @@ The **Reminder** button sets a reminder for you, and checks it as you go: see [R
 - [] 2026-12-08 18:00 [2d3h,1h,3] @Ava: Ship the release notes
 ```
 
-**The date** is written `YYYY-MM-DD HH:mm`, the same in every language, in your time zone: see [/my timezone](/docs/my-timezone/). Change the date and save, and the reminder moves. Only the date right before a triplet is a reminder: a date anywhere else stays as you wrote it.
+**The date** is written `YYYY-MM-DD HH:mm`, the same in every language, in your time zone: the one you chose with [/my timezone](/docs/my-timezone/). Until you choose one, TTM uses the zone of your Discord language, or the server's when your language is spoken across several zones. Your device's zone doesn't count here, not even in the Activity. Change the date and save, and the reminder moves. Only the date right before a triplet is a reminder: a date anywhere else stays as you wrote it.
 
 - **A date in another zone** carries the zone after the time: `2026-12-08 18:00 America/New_York`. It counts for that date only, and wins over every other zone: handy to keep a time someone gave you in theirs.
 - **The zone** goes by its name, such as `Europe/Rome`, in upper or lower case, or as UTC or GMT with an offset, such as `GMT-5:30`.

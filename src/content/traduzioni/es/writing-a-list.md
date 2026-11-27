@@ -1,7 +1,7 @@
 ---
 title: "Editar una lista a mano"
 description: "Edita una lista escribiendo su texto, para cambiar muchas cosas a la vez o pegar una lista de otro sitio. Para todo lo demás usa los botones, que son más sencillos y evitan errores."
-fonte: 59a51484e014
+fonte: 1ceb36195dbd
 ---
 
 Esta página es para cuando prefieres cambiar tú el texto de una lista, en **Actualización en bloque** en el canal o en **Editar la lista** en la Activity.
@@ -176,7 +176,7 @@ El botón **Recordatorio** fija un recordatorio por ti y lo comprueba sobre la m
 - [] 2026-12-08 18:00 [2d3h,1h,3] @Ava: Publicar las notas de la versión
 ```
 
-**La fecha** se escribe `AAAA-MM-DD HH:mm`, igual en todos los idiomas, en tu zona horaria: consulta [/my timezone](/docs/my-timezone/). Cambia la fecha y guarda, y el recordatorio se mueve. Solo la fecha justo antes de un triplete es un recordatorio: una fecha en cualquier otro sitio se queda como la escribiste.
+**La fecha** se escribe `AAAA-MM-DD HH:mm`, igual en todos los idiomas, en tu zona horaria: la que elegiste con [/my timezone](/docs/my-timezone/). Mientras no elijas una, TTM usa la zona del idioma de tu Discord, o la del servidor si tu idioma se habla en varias zonas. La zona de tu dispositivo aquí no cuenta, ni siquiera en la Activity. Cambia la fecha y guarda, y el recordatorio se mueve. Solo la fecha justo antes de un triplete es un recordatorio: una fecha en cualquier otro sitio se queda como la escribiste.
 
 - **Una fecha en otra zona** lleva la zona después de la hora: `2026-12-08 18:00 America/New_York`. Cuenta solo para esa fecha, y gana a cualquier otra zona: útil para conservar una hora que alguien te dio en la suya.
 - **La zona** se indica por su nombre, como `Europe/Rome`, en mayúsculas o minúsculas, o como UTC o GMT con un desfase, como `GMT-5:30`.

@@ -1,7 +1,7 @@
 ---
 title: "/my timezone"
 description: "Tu zona horaria, elegida una sola vez: TTM te la propone cada vez que eliges una fecha, en cada servidor, en el canal y en la Activity."
-fonte: 95eefd9352af
+fonte: 8d55c466992e
 ---
 
 Cada vez que eliges una fecha para un recordatorio, TTM te propone una zona horaria. Con `/my timezone` eliges **la tuya** una sola vez, y TTM te la propone en todos los servidores, en el canal y en la Activity.
@@ -30,7 +30,9 @@ A partir de ese momento TTM te propone tu zona cada vez que eliges una fecha. Un
 
 TTM no cambia tu zona por sí solo: una zona distinta en un recordatorio vale solo para esa fecha.
 
-El canal propone la zona del idioma de tu Discord, y la Activity la zona de tu dispositivo. Un idioma que se habla en varias zonas toma la zona del servidor: consulta [Zona horaria](/docs/configuration/#time-zone) en `/config app`. La línea bajo el campo te dice de dónde viene la zona y cómo fijar la tuya.
+En los campos de fecha, el canal propone la zona del idioma de tu Discord, y la Activity la zona de tu dispositivo. Un idioma que se habla en varias zonas toma la zona del servidor: consulta [Zona horaria](/docs/configuration/#time-zone) en `/config app`. La línea bajo el campo te dice de dónde viene la zona y cómo fijar la tuya.
+
+En el texto de una lista, una fecha sin zona se lee en la zona del idioma de tu Discord, o en la del servidor, tanto en el canal como en la Activity: la zona de tu dispositivo no cuenta. Consulta [Recordatorios en el texto](/docs/writing-a-list/#reminders-in-the-text).
 
 ## En la Activity
 

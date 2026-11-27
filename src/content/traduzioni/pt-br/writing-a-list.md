@@ -1,7 +1,7 @@
 ---
 title: "Editando uma lista à mão"
 description: "Edite uma lista escrevendo o texto dela, para mudar muitas coisas de uma vez ou colar uma lista de outro lugar. Para todo o resto, use os botões, que são mais simples e evitam erros."
-fonte: 59a51484e014
+fonte: 1ceb36195dbd
 ---
 
 Esta página é para quando você prefere mudar o texto de uma lista por conta própria, em **Atualização em bloco** no canal ou em **Editar a lista** na Activity.
@@ -176,7 +176,7 @@ O botão **Lembrete** define um lembrete para você e o confere enquanto você a
 - [] 2026-12-08 18:00 [2d3h,1h,3] @Ava: Publicar as notas de versão
 ```
 
-**A data** se escreve `YYYY-MM-DD HH:mm`, igual em todos os idiomas, no seu fuso horário: veja [/my timezone](/docs/my-timezone/). Mude a data e salve, e o lembrete se move. Só a data logo antes de um trio é um lembrete: uma data em qualquer outro lugar fica como você escreveu.
+**A data** se escreve `YYYY-MM-DD HH:mm`, igual em todos os idiomas, no seu fuso horário: o que você escolheu com [/my timezone](/docs/my-timezone/). Enquanto você não escolhe um, o TTM usa o fuso do idioma do seu Discord, ou o do servidor se o seu idioma é falado em vários fusos. O fuso do seu dispositivo não conta aqui, nem na Activity. Mude a data e salve, e o lembrete se move. Só a data logo antes de um trio é um lembrete: uma data em qualquer outro lugar fica como você escreveu.
 
 - **Uma data em outro fuso** leva o fuso depois da hora: `2026-12-08 18:00 America/New_York`. Ela vale só para essa data e vence qualquer outro fuso: útil para manter um horário que alguém te deu no fuso dele.
 - **O fuso** vai pelo nome, como `Europe/Rome`, em maiúsculas ou minúsculas, ou como UTC ou GMT com um deslocamento, como `GMT-5:30`.

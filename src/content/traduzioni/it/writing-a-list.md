@@ -1,7 +1,7 @@
 ---
 title: Modificare una lista a mano
 description: Modifica una lista scrivendo il suo testo, per cambiare molte cose insieme o incollare una lista da un'altra parte. Per tutto il resto usa i pulsanti, che sono più semplici e non fanno sbagliare.
-fonte: 59a51484e014
+fonte: 1ceb36195dbd
 ---
 
 Questa pagina è per quando preferisci cambiare tu il testo di una lista, in **Aggiornamento in blocco** nel canale o in **Modifica la lista** nell'Activity.
@@ -176,7 +176,7 @@ Il pulsante **Promemoria** imposta un promemoria per te e lo controlla mentre pr
 - [] 2026-12-08 18:00 [2d3h,1h,3] @Ava: Pubblicare le note di rilascio
 ```
 
-**La data** si scrive `YYYY-MM-DD HH:mm`, uguale in ogni lingua, nel tuo fuso orario: vedi [/my timezone](/docs/my-timezone/). Cambia la data e salva: il promemoria si sposta. Solo la data subito prima di una tripletta è un promemoria: una data in qualsiasi altro punto resta come l'hai scritta.
+**La data** si scrive `YYYY-MM-DD HH:mm`, uguale in ogni lingua, nel tuo fuso orario: quello che hai scelto con [/my timezone](/docs/my-timezone/). Finché non lo scegli, TTM usa il fuso della lingua del tuo Discord, o quello del server se la tua lingua si parla in più fusi. Il fuso del dispositivo qui non conta, nemmeno nell'Activity. Cambia la data e salva: il promemoria si sposta. Solo la data subito prima di una tripletta è un promemoria: una data in qualsiasi altro punto resta come l'hai scritta.
 
 - **Una data in un altro fuso** porta il fuso dopo l'ora: `2026-12-08 18:00 America/New_York`. Vale solo per quella data e prevale su ogni altro fuso: comodo per conservare un orario che qualcuno ti ha dato nel suo.
 - **Il fuso** si scrive con il suo nome, come `Europe/Rome`, in maiuscolo o minuscolo, oppure come UTC o GMT con lo scarto, come `GMT-5:30`.
