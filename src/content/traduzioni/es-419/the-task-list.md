@@ -1,7 +1,7 @@
 ---
 title: "La lista en el canal"
 description: "El mensaje de la lista en un canal de Discord: el selector de marcado, la primera fila de botones, Más y qué pasa mientras alguien la edita."
-fonte: e4d196dfb02e
+fonte: 1b255946511b
 ---
 
 Cuando una lista existe, TTM muestra un **selector de marcado** y **dos filas de botones** debajo. Casi nada aquí necesita un comando: basta con hacer clic. La primera fila actúa sobre toda la lista y se explica aquí. La segunda actúa sobre una sola tarea: consulta [Editar una tarea en el canal](/docs/channel-tasks/).
@@ -37,7 +37,7 @@ Estos botones nunca tocan una sola tarea: actúan sobre **toda la lista**. Qué 
 | **Actualización en bloque** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Edita el título y toda la lista como texto, en un único formulario. Para el propietario, las etiquetas, el recordatorio o el webhook de una sola tarea, usa la [segunda fila](#row-2--acts-on-a-single-task). Consulta [Actualización en bloque](#bulk-update). |
 | **Limpiar lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Quita todas las tareas completadas, tras una confirmación. |
 | **Reabrir todo** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Devuelve a pendientes todas las tareas completadas. También puedes mover sus recordatorios a una nueva fecha. |
-| **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> | Abre un panel con las acciones que necesitas menos a menudo: la guía dentro de Discord y clonar, descargar, sellar o eliminar la lista. Cuando la lista está bloqueada, se desbloquea desde aquí. |
+| **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> | Abre un panel con las acciones que necesitas menos a menudo, en dos secciones: **Acciones** (clonar, descargar, sellar o eliminar la lista) e **Info** (la guía dentro de Discord y la última novedad). Cuando la lista está bloqueada, se desbloquea desde aquí. |
 
 ### Actualización en bloque
 
@@ -61,18 +61,24 @@ Si alguien bloquea o sella la lista antes de que confirmes, no cambia nada: cons
 
 ### Qué hay dentro de Más
 
-Discord permite cinco botones por fila, así que las acciones que necesitas menos a menudo están en un panel que solo tú puedes ver:
+Discord permite cinco botones por fila, así que las acciones que necesitas menos a menudo están en un panel que solo tú puedes ver. Tiene dos secciones, **Acciones** e **Info**, y solo muestra las entradas que puedes usar:
+
+**Acciones**
 
 - **Desbloquear lista** <img class="inline-ic" src="/icons/unlock.png" alt="" />: solo mientras la lista está bloqueada. Muestra quién la está editando y vuelve a encender los botones de la lista para todos. Consulta [Cuando la lista está bloqueada](#when-the-list-is-locked).
-- **Guía** <img class="inline-ic" src="/icons/doc.png" alt="" />: la guía rápida dentro de Discord, con un enlace de vuelta a esta documentación.
 - **Clonar lista** <img class="inline-ic" src="/icons/clone.png" alt="" />: clona la lista en otro canal, incluso mientras la lista está bloqueada. Consulta [Opciones de clonación](#clone-options).
 - **Descargar** <img class="inline-ic" src="/icons/download.png" alt="" />: un archivo `.txt` de la lista, enviado **solo a ti**. Consulta [Descargar](/docs/list-actions/#download).
 - **Sellar lista** <img class="inline-ic" src="/icons/seal.png" alt="" />: conserva en el canal una lista terminada como registro, sin botones ni menús. Consulta [Sellar](/docs/list-actions/#seal).
 - **Eliminar lista** <img class="inline-ic" src="/icons/delete.png" alt="" />: elimina la lista **de forma permanente**. Consulta [Eliminar](/docs/list-actions/#delete).
 
+**Info**
+
+- **Guía** <img class="inline-ic" src="/icons/doc.png" alt="" />: la guía rápida dentro de Discord, con un enlace de vuelta a esta documentación.
+- **News**: la última novedad sobre TTM, con el título en negrita y la primera frase del texto, seguida de «…». Si no hay novedades, la entrada no aparece. Presiónala para leerla en un mensaje que solo ves tú, como con [`/news`](/docs/commands/#news): la línea al pie de los paneles del bot desaparece para todo el servidor.
+
 Sellar y eliminar no se pueden deshacer, y el bot te pide confirmación antes. Las dos necesitan *Gestionar mensajes* en el canal: el mismo permiso que te permite eliminar a mano el mensaje de la lista.
 
-Sin él, esas dos entradas no aparecen. Guía, Clonar lista y Descargar están para todos, y también Desbloquear lista cuando la lista está bloqueada.
+Sin él, esas dos entradas no aparecen. Guía, Clonar lista y Descargar están para todos, y también Desbloquear lista cuando la lista está bloqueada. News también está para todos, mientras haya una novedad.
 
 Mientras la lista está bloqueada, Sellar lista y Eliminar lista no aparecen. Quien la está editando guardaría sobre una lista que ya no existe.
 

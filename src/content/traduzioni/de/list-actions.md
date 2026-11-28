@@ -1,7 +1,7 @@
 ---
 title: "Listenaktionen"
 description: "Bereinigen, Alle wieder öffnen, Klonen, Herunterladen, Versiegeln und Löschen — was jede Aktion mit der ganzen Liste macht und wo du sie findest."
-fonte: d65f7aaf1e14
+fonte: de0e1b484452
 ---
 
 Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zwei gibt es an beiden Orten, die anderen nur im Kanal.
@@ -15,7 +15,7 @@ Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zw
 | [Versiegeln](#seal) | ja, und in `/config lists` | nur über `/config lists` |
 | [Löschen](#delete) | ja, und in `/config lists` | nur über `/config lists` |
 
-<div class="howto" id="how-to-do-it"><div class="howto-t">So geht's</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Im Kanal</span><span class="howto-d">Die erste Reihe unter der Liste, und Mehr für Klonen, Herunterladen, Versiegeln und Löschen.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In der Activity</span><span class="howto-d">Liste bereinigen und Alle wieder öffnen, oben in der Liste.</span></a></div></div>
+<div class="howto" id="how-to-do-it"><div class="howto-t">So geht's</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Im Kanal</span><span class="howto-d">Die erste Reihe unter der Liste, und Mehr für Aktionen (Entsperren, Klonen, Herunterladen, Versiegeln, Löschen) und Infos (Anleitung, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In der Activity</span><span class="howto-d">Liste bereinigen und Alle wieder öffnen, oben in der Liste.</span></a></div></div>
 
 ## Bereinigen
 

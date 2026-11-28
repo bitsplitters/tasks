@@ -1,7 +1,7 @@
 ---
 title: Riferimento dei comandi
 description: Tutti gli slash command in un posto solo, con la pagina che li spiega. Gran parte di TTM vive nei pulsanti, non nei comandi.
-fonte: 103a298bf4e4
+fonte: 73df893e5f23
 ---
 
 TTM tiene i comandi al minimo: una volta creata una lista, fai tutto con pulsanti e menu. Per eseguire un comando, scrivi `/` nella casella dei messaggi e sceglilo. Puoi anche aprire l'**Avvio app** nella barra dei messaggi e scegliere **Team Tasks Manager** sotto *App su questo server*.
@@ -52,6 +52,8 @@ Questo comando è il tuo punto di partenza dentro Discord. Apre un pannello con 
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> — come sarà il piano a pagamento quando la beta finirà, compresi i limiti del piano Free.
 - **Chi siamo** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> — chi costruisce TTM.
 
+Nella Home, in fondo, la voce **News** mostra l'ultima novità, con il titolo e la prima frase, quando ce n'è una. Premila per aprirla come con [`/news`](#news).
+
 ## `/invite`
 
 Mostra una scheda per aggiungere Team Tasks Manager a un altro server: la stessa presentazione della sua pagina nella App Directory (che cosa fa, come iniziare), il pulsante **Aggiungi a Discord**, la guida e il server di supporto.
@@ -62,7 +64,7 @@ La scheda è visibile a tutti nel canale, così puoi eseguire il comando dove po
 
 ## `/news`
 
-Le ultime novità su Team Tasks Manager, nella tua lingua: che cosa c'è di nuovo nel bot e come usarlo. Le novità si aprono in un messaggio che vedi solo tu, con la data sotto il titolo.
+Le ultime novità su Team Tasks Manager, nella tua lingua: che cosa c'è di nuovo nel bot e come usarlo. Le novità si aprono in un messaggio che vedi solo tu, con la data sotto il titolo. Puoi aprirla anche da **Altro → News**, sotto una lista, e dal fondo della Home di `/help`.
 
 Sotto il testo, **Server Discord** apre il nostro server di supporto e **Note di rilascio** apre quella versione nella pagina [Note di rilascio](/docs/release-notes/). Quando ci sono novità più vecchie o più recenti, i pulsanti **Precedente** e **Successiva** ti ci portano.
 

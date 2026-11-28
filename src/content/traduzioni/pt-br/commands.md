@@ -1,7 +1,7 @@
 ---
 title: "Referência de comandos"
 description: "Todos os slash commands em um só lugar, com a página que explica cada um — a maior parte do TTM vive em botões, não em comandos."
-fonte: 103a298bf4e4
+fonte: 73df893e5f23
 ---
 
 O TTM mantém os comandos no mínimo: depois que uma lista existe, você faz tudo com botões e menus. Para executar um comando, digite `/` na caixa de mensagem e escolha-o. Você também pode abrir o **Iniciador de apps** na barra de mensagens e escolher **Team Tasks Manager** em *Apps neste servidor*.
@@ -52,6 +52,8 @@ Este comando é o seu ponto de partida dentro do Discord. Ele abre um painel com
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> — como será o plano pago quando a beta terminar, limites do Free incluídos.
 - **Quem somos** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> — quem faz o TTM.
 
+No início, no fim da tela, a opção **News** mostra a última novidade, com o título e a primeira frase, quando há uma. Pressione-a para abrir como em [`/news`](#news).
+
 ## `/invite`
 
 Mostra um cartão para adicionar o Team Tasks Manager a outro servidor: a mesma apresentação da página dele no App Directory (o que ele faz, como começar), o botão **Adicionar ao Discord**, o guia e o servidor de suporte.
@@ -62,7 +64,7 @@ O cartão é visível para todos no canal, então você pode executá-lo onde as
 
 ## `/news`
 
-As últimas novidades do Team Tasks Manager, no seu idioma: o que há de novo no bot e como usá-lo. A novidade abre em uma mensagem que só você vê, com a data sob o título.
+As últimas novidades do Team Tasks Manager, no seu idioma: o que há de novo no bot e como usá-lo. A novidade abre em uma mensagem que só você vê, com a data sob o título. Você também pode abri-la em **Mais → News**, sob uma lista, e no fim do início do `/help`.
 
 Sob o texto, **Servidor do Discord** abre o nosso servidor de suporte e **Notas de versão** abre essa versão na página de [Notas de versão](/docs/release-notes/). Quando há novidades mais antigas ou mais novas, os botões **Anterior** e **Próxima** levam você até elas.
 

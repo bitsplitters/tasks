@@ -1,7 +1,7 @@
 ---
 title: "Référence des commandes"
 description: "Toutes les commandes slash au même endroit, avec la page qui l'explique : l'essentiel de TTM vit dans les boutons, pas dans les commandes."
-fonte: 103a298bf4e4
+fonte: 73df893e5f23
 ---
 
 TTM réduit les commandes au minimum : une fois qu'une liste existe, tu fais tout avec des boutons et des menus. Pour exécuter une commande, tape `/` dans la zone de message et choisis-la. Tu peux aussi ouvrir le **Lanceur d'applications** dans la barre de messages et choisir **Team Tasks Manager** sous *Applications sur ce serveur*.
@@ -52,6 +52,8 @@ Cette commande est ton point de départ dans Discord. Elle ouvre un panneau avec
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> : à quoi ressemblera l'offre payante quand la bêta sera finie, limites de l'offre Free comprises.
 - **Qui sommes-nous** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> : qui construit TTM.
 
+Sur l'accueil, tout en bas, l'entrée **News** montre la dernière nouveauté, avec son titre et sa première phrase, quand il y en a une. Appuie dessus pour l'ouvrir comme avec [`/news`](#news).
+
 ## `/invite`
 
 Affiche une carte pour ajouter Team Tasks Manager à un autre serveur : la même présentation que sa page de l'App Directory (ce qu'il fait, comment commencer), le bouton **Ajouter à Discord**, le guide et le serveur d'assistance.
@@ -62,7 +64,7 @@ La carte est visible de tout le monde dans le salon, donc tu peux exécuter la c
 
 ## `/news`
 
-Les dernières nouveautés de Team Tasks Manager, dans ta langue : ce qu'il y a de nouveau dans le bot et comment l'utiliser. La nouveauté s'ouvre dans un message que toi seul peux voir, avec sa date sous le titre.
+Les dernières nouveautés de Team Tasks Manager, dans ta langue : ce qu'il y a de nouveau dans le bot et comment l'utiliser. La nouveauté s'ouvre dans un message que toi seul peux voir, avec sa date sous le titre. Tu peux aussi l'ouvrir depuis **Autre → News**, sous une liste, et depuis le bas de l'accueil de `/help`.
 
 Sous le texte, **Serveur Discord** ouvre notre serveur d'assistance et **Notes de version** ouvre cette version sur la page [Notes de version](/docs/release-notes/). Quand il y a des nouveautés plus anciennes ou plus récentes, les boutons **Précédente** et **Suivante** t'y emmènent.
 

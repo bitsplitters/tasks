@@ -1,7 +1,7 @@
 ---
 title: "Acciones sobre la lista"
 description: "Limpiar, Reabrir todo, Clonar, Descargar, Sellar y Eliminar: qué hace cada una con la lista completa y dónde la encuentras."
-fonte: d65f7aaf1e14
+fonte: de0e1b484452
 ---
 
 Estas acciones trabajan sobre la **lista completa**, nunca sobre una sola tarea. Dos existen en los dos lugares; las demás, solo en el canal.
@@ -15,7 +15,7 @@ Estas acciones trabajan sobre la **lista completa**, nunca sobre una sola tarea.
 | [Sellar](#seal) | sí, y en `/config lists` | solo desde `/config lists` |
 | [Eliminar](#delete) | sí, y en `/config lists` | solo desde `/config lists` |
 
-<div class="howto" id="how-to-do-it"><div class="howto-t">Cómo se hace</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />En el canal</span><span class="howto-d">La primera fila debajo de la lista, y Más para Clonar, Descargar, Sellar y Eliminar.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />En la Activity</span><span class="howto-d">Limpiar la lista y Reabrir todo, arriba en la lista.</span></a></div></div>
+<div class="howto" id="how-to-do-it"><div class="howto-t">Cómo se hace</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />En el canal</span><span class="howto-d">La primera fila debajo de la lista, y Más para Acciones (Desbloquear, Clonar, Descargar, Sellar, Eliminar) e Info (Guía, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />En la Activity</span><span class="howto-d">Limpiar la lista y Reabrir todo, arriba en la lista.</span></a></div></div>
 
 ## Limpiar
 

@@ -39,7 +39,7 @@ These buttons never touch a single task: they act on the **entire list**. What e
 | **Bulk update** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Edit the title and the whole list as text, in one form. For the owner, tags, reminder or webhook of a single task, use the [second row](#row-2--acts-on-a-single-task). See [Bulk update](#bulk-update). |
 | **Clean list** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Remove every completed task, after a confirmation. |
 | **Reopen all** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Bring every completed task back to to-do. You can also move their reminders to a new date. |
-| **More** <img class="inline-ic" src="/icons/other.png" alt="" /> | Open a panel with the actions you need less often: the in-Discord guide, and clone, download, seal or delete the list. When the list is locked, you unlock it here. |
+| **More** <img class="inline-ic" src="/icons/other.png" alt="" /> | Open a panel with the actions you need less often, in two sections: **Actions** (clone, download, seal or delete the list) and **Info** (the in-Discord guide and the latest news). When the list is locked, you unlock it here. |
 
 ### Bulk update
 
@@ -63,18 +63,24 @@ If someone locks or seals the list before you confirm, nothing changes: see [Whe
 
 ### What's inside More
 
-Discord allows five buttons per row, so the actions you need less often sit in a panel that only you can see:
+Discord allows five buttons per row, so the actions you need less often sit in a panel that only you can see. It has two sections, **Actions** and **Info**, and shows only the entries you can use:
+
+**Actions**
 
 - **Unlock list** <img class="inline-ic" src="/icons/unlock.png" alt="" /> — only while the list is locked. It shows who is editing, and turns the list's buttons back on for everyone. See [When the list is locked](#when-the-list-is-locked).
-- **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> — the quick in-Discord guide, with a link back to this documentation.
 - **Clone list** <img class="inline-ic" src="/icons/clone.png" alt="" /> — clone the list into another channel, even while the list is locked. See [Clone options](#clone-options).
 - **Download** <img class="inline-ic" src="/icons/download.png" alt="" /> — a `.txt` file of the list, sent **only to you**. See [Download](/docs/list-actions/#download).
 - **Seal list** <img class="inline-ic" src="/icons/seal.png" alt="" /> — keeps a finished list in the channel as a record, without buttons or menus. See [Seal](/docs/list-actions/#seal).
 - **Delete list** <img class="inline-ic" src="/icons/delete.png" alt="" /> — deletes the list **permanently**. See [Delete](/docs/list-actions/#delete).
 
+**Info**
+
+- **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> — the quick in-Discord guide, with a link back to this documentation.
+- **News** — the latest news about TTM, with its title in bold and the first sentence of the text, followed by «…». It isn't there when there's no news. Press it to read the news in a message only you can see, the same as [`/news`](/docs/commands/#news): the line at the bottom of the bot's panels goes away for everyone in the server.
+
 Sealing and deleting can't be undone, and the bot asks you to confirm first. Both need *Manage messages* on the channel: the same permission that lets you delete the list's message by hand.
 
-Without it, those two entries aren't there. Guide, Clone list and Download are there for everyone, and so is Unlock list when the list is locked.
+Without it, those two entries aren't there. Guide, Clone list and Download are there for everyone, and so is Unlock list when the list is locked. News is there for everyone too, as long as there's news.
 
 While the list is locked, Seal list and Delete list aren't there. Whoever is editing would save onto a list that no longer exists.
 

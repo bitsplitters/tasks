@@ -1,7 +1,7 @@
 ---
 title: Azioni sulla lista
 description: Pulisci, Riapri tutti, Clona, Download, Sigilla ed Elimina — cosa fa ognuna all'intera lista e dove la trovi.
-fonte: d65f7aaf1e14
+fonte: de0e1b484452
 ---
 
 Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esistono in entrambi i posti; le altre solo nel canale.
@@ -15,7 +15,7 @@ Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esisto
 | [Sigilla](#seal) | sì e in `/config lists` | solo da `/config lists` |
 | [Elimina](#delete) | sì e in `/config lists` | solo da `/config lists` |
 
-<div class="howto" id="how-to-do-it"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">La prima riga sotto la lista e Altro per Clona, Download, Sigilla ed Elimina.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Pulisci la lista e Riapri tutti, in alto nella lista.</span></a></div></div>
+<div class="howto" id="how-to-do-it"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">La prima riga sotto la lista e Altro per le Azioni (Sblocca, Clona, Download, Sigilla, Elimina) e le Info (Guida, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Pulisci la lista e Riapri tutti, in alto nella lista.</span></a></div></div>
 
 ## Pulisci
 

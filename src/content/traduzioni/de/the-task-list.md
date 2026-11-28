@@ -1,7 +1,7 @@
 ---
 title: "Die Liste im Kanal"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, während jemand sie bearbeitet."
-fonte: e4d196dfb02e
+fonte: 1b255946511b
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -37,7 +37,7 @@ Diese Buttons berühren nie eine einzelne Aufgabe: Sie wirken auf die **ganze Li
 | **Sammelbearbeitung** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Bearbeitet den Titel und die ganze Liste als Text, in einem Formular. Für den Besitzer, die Tags, die Erinnerung oder den Webhook einer einzelnen Aufgabe nutze die [zweite Reihe](#row-2--acts-on-a-single-task). Siehe [Sammelbearbeitung](#bulk-update). |
 | **Liste bereinigen** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Entfernt nach einer Bestätigung jede erledigte Aufgabe. |
 | **Alle wieder öffnen** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Setzt jede erledigte Aufgabe wieder auf offen. Du kannst auch ihre Erinnerungen auf ein neues Datum verschieben. |
-| **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> | Öffnet ein Panel mit den Aktionen, die du seltener brauchst: die Anleitung in Discord und Klonen, Herunterladen, Versiegeln oder Löschen der Liste. Wenn die Liste gesperrt ist, entsperrst du sie hier. |
+| **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> | Öffnet ein Panel mit den Aktionen, die du seltener brauchst, in zwei Bereichen: **Aktionen** (die Liste klonen, herunterladen, versiegeln oder löschen) und **Infos** (die Anleitung in Discord und die neueste Neuigkeit). Wenn die Liste gesperrt ist, entsperrst du sie hier. |
 
 ### Sammelbearbeitung
 
@@ -61,18 +61,24 @@ Sperrt oder versiegelt jemand die Liste, bevor du bestätigst, ändert sich nich
 
 ### Was in Mehr steckt
 
-Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du seltener brauchst, in einem Panel, das nur du sehen kannst:
+Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du seltener brauchst, in einem Panel, das nur du sehen kannst. Es hat zwei Bereiche, **Aktionen** und **Infos**, und zeigt nur die Einträge, die du nutzen kannst:
+
+**Aktionen**
 
 - **Liste entsperren** <img class="inline-ic" src="/icons/unlock.png" alt="" />: nur solange die Liste gesperrt ist. Es zeigt, wer sie bearbeitet, und schaltet die Buttons der Liste für alle wieder ein. Siehe [Wenn die Liste gesperrt ist](#when-the-list-is-locked).
-- **Anleitung** <img class="inline-ic" src="/icons/doc.png" alt="" />: die kurze Anleitung in Discord, mit einem Link zurück zu dieser Dokumentation.
 - **Liste klonen** <img class="inline-ic" src="/icons/clone.png" alt="" />: klont die Liste in einen anderen Kanal, auch wenn die Liste gesperrt ist. Siehe [Klon-Optionen](#clone-options).
 - **Herunterladen** <img class="inline-ic" src="/icons/download.png" alt="" />: eine `.txt`-Datei der Liste, **nur an dich** gesendet. Siehe [Herunterladen](/docs/list-actions/#download).
 - **Liste versiegeln** <img class="inline-ic" src="/icons/seal.png" alt="" />: behält eine fertige Liste als Protokoll im Kanal, ohne Buttons oder Menüs. Siehe [Versiegeln](/docs/list-actions/#seal).
 - **Liste löschen** <img class="inline-ic" src="/icons/delete.png" alt="" />: löscht die Liste **endgültig**. Siehe [Löschen](/docs/list-actions/#delete).
 
+**Infos**
+
+- **Anleitung** <img class="inline-ic" src="/icons/doc.png" alt="" />: die kurze Anleitung in Discord, mit einem Link zurück zu dieser Dokumentation.
+- **News**: die neueste Neuigkeit zu TTM, mit dem Titel fett und dem ersten Satz des Textes, gefolgt von «…». Gibt es keine Neuigkeit, fehlt der Eintrag. Drück darauf, um sie in einer Nachricht zu lesen, die nur du siehst, wie bei [`/news`](/docs/commands/#news): Die Zeile am Ende der Panels des Bots verschwindet für den ganzen Server.
+
 Versiegeln und Löschen lassen sich nicht rückgängig machen und der Bot bittet dich vorher um Bestätigung. Beide brauchen *Nachrichten verwalten* im Kanal: dieselbe Berechtigung, mit der du die Nachricht der Liste von Hand löschen könntest.
 
-Ohne sie fehlen diese zwei Einträge. Anleitung, Liste klonen und Herunterladen gibt es für alle, ebenso Liste entsperren, wenn die Liste gesperrt ist.
+Ohne sie fehlen diese zwei Einträge. Anleitung, Liste klonen und Herunterladen gibt es für alle, ebenso Liste entsperren, wenn die Liste gesperrt ist. News gibt es ebenfalls für alle, sobald es eine Neuigkeit gibt.
 
 Solange die Liste gesperrt ist, fehlen Liste versiegeln und Liste löschen. Wer gerade bearbeitet, würde auf eine Liste speichern, die es nicht mehr gibt.
 

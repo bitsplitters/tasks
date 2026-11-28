@@ -1,7 +1,7 @@
 ---
 title: La lista nel canale
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede mentre qualcuno la modifica."
-fonte: e4d196dfb02e
+fonte: 1b255946511b
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -37,7 +37,7 @@ Questi pulsanti non toccano mai un singolo task: agiscono sull'**intera lista**.
 | **Aggiornamento in blocco** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Modifica il titolo e l'intera lista come testo, in un unico modulo. Per il proprietario, i tag, il promemoria o il webhook di un solo task usa la [seconda riga](#row-2--acts-on-a-single-task). Vedi [Aggiornamento in blocco](#bulk-update). |
 | **Pulisci lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Rimuove ogni task completato, dopo una conferma. |
 | **Riapri tutti** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Riporta da fare ogni task completato. Puoi anche spostare i loro promemoria a una nuova data. |
-| **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> | Apre un pannello con le azioni che ti servono meno spesso: la guida dentro Discord e clonare, scaricare, sigillare o eliminare la lista. Quando la lista è bloccata, la sblocchi da qui. |
+| **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> | Apre un pannello con le azioni che ti servono meno spesso, in due sezioni: **Azioni** (clonare, scaricare, sigillare o eliminare la lista) e **Info** (la guida dentro Discord e l'ultima novità). Quando la lista è bloccata, la sblocchi da qui. |
 
 ### Aggiornamento in blocco
 
@@ -61,18 +61,24 @@ Se qualcuno blocca o sigilla la lista prima che tu confermi, non cambia niente: 
 
 ### Che cosa c'è in Altro
 
-Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno spesso stanno in un pannello che solo tu puoi vedere:
+Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno spesso stanno in un pannello che solo tu puoi vedere. Ha due sezioni, **Azioni** e **Info**, e mostra solo le voci che puoi usare:
+
+**Azioni**
 
 - **Sblocca lista** <img class="inline-ic" src="/icons/unlock.png" alt="" />: solo mentre la lista è bloccata. Mostra chi la sta modificando e riaccende i pulsanti della lista per tutti. Vedi [Quando la lista è bloccata](#when-the-list-is-locked).
-- **Guida** <img class="inline-ic" src="/icons/doc.png" alt="" />: la guida rapida dentro Discord, con un link che torna a questa documentazione.
 - **Clona lista** <img class="inline-ic" src="/icons/clone.png" alt="" />: clona la lista in un altro canale, anche mentre la lista è bloccata. Vedi [Opzioni di clonazione](#clone-options).
 - **Download** <img class="inline-ic" src="/icons/download.png" alt="" />: un file `.txt` della lista, inviato **solo a te**. Vedi [Download](/docs/list-actions/#download).
 - **Sigilla lista** <img class="inline-ic" src="/icons/seal.png" alt="" />: conserva nel canale una lista finita come resoconto, senza pulsanti né menu. Vedi [Sigilla](/docs/list-actions/#seal).
 - **Elimina lista** <img class="inline-ic" src="/icons/delete.png" alt="" />: elimina la lista **in modo definitivo**. Vedi [Elimina](/docs/list-actions/#delete).
 
+**Info**
+
+- **Guida** <img class="inline-ic" src="/icons/doc.png" alt="" />: la guida rapida dentro Discord, con un link che torna a questa documentazione.
+- **News**: l'ultima novità su TTM, con il titolo in grassetto e la prima frase del testo seguita da «…». Non c'è se non ci sono novità. Premila per leggerla in un messaggio che vedi solo tu, come con [`/news`](/docs/commands/#news): la riga in fondo ai pannelli del bot sparisce per tutto il server.
+
 Sigillare ed eliminare non si possono annullare e il bot ti chiede prima di confermare. Entrambe richiedono *Gestisci messaggi* sul canale: lo stesso permesso che ti permette di eliminare a mano il messaggio della lista.
 
-Senza, queste due voci non ci sono. Guida, Clona lista e Download ci sono per tutti e così Sblocca lista quando la lista è bloccata.
+Senza, queste due voci non ci sono. Guida, Clona lista e Download ci sono per tutti e così Sblocca lista quando la lista è bloccata. News c'è per tutti, quando c'è una novità.
 
 Mentre la lista è bloccata, Sigilla lista ed Elimina lista non ci sono. Chi la sta modificando salverebbe su una lista che non esiste più.
 

@@ -1,7 +1,7 @@
 ---
 title: "La liste dans le salon"
 description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe pendant que quelqu'un la modifie."
-fonte: e4d196dfb02e
+fonte: 1b255946511b
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
@@ -37,7 +37,7 @@ Ces boutons ne touchent jamais une seule tâche : ils agissent sur la **liste e
 | **Mise à jour groupée** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Modifie le titre et toute la liste sous forme de texte, dans un seul formulaire. Pour le propriétaire, les tags, le rappel ou le webhook d'une seule tâche, utilise la [deuxième rangée](#row-2--acts-on-a-single-task). Voir [Mise à jour groupée](#bulk-update). |
 | **Nettoyer la liste** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Retire toutes les tâches terminées, après une confirmation. |
 | **Tout rouvrir** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Remet à faire toutes les tâches terminées. Tu peux aussi déplacer leurs rappels à une nouvelle date. |
-| **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> | Ouvre un panneau avec les actions dont tu as moins souvent besoin : le guide dans Discord, et cloner, télécharger, sceller ou supprimer la liste. Quand la liste est verrouillée, c'est ici que tu la déverrouilles. |
+| **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> | Ouvre un panneau avec les actions dont tu as moins souvent besoin, en deux sections : **Actions** (cloner, télécharger, sceller ou supprimer la liste) et **Infos** (le guide dans Discord et la dernière nouveauté). Quand la liste est verrouillée, c'est ici que tu la déverrouilles. |
 
 ### Mise à jour groupée
 
@@ -61,18 +61,24 @@ Si quelqu'un verrouille ou scelle la liste avant que tu confirmes, rien ne chang
 
 ### Ce qu'il y a dans Autre
 
-Discord autorise cinq boutons par rangée, donc les actions dont tu as moins souvent besoin se trouvent dans un panneau que toi seul peux voir :
+Discord autorise cinq boutons par rangée, donc les actions dont tu as moins souvent besoin se trouvent dans un panneau que toi seul peux voir. Il a deux sections, **Actions** et **Infos**, et n'affiche que les entrées que tu peux utiliser :
+
+**Actions**
 
 - **Déverrouiller la liste** <img class="inline-ic" src="/icons/unlock.png" alt="" /> : seulement quand la liste est verrouillée. Il montre qui la modifie et réactive les boutons de la liste pour tout le monde. Voir [Quand la liste est verrouillée](#when-the-list-is-locked).
-- **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> : le guide rapide dans Discord, avec un lien vers cette documentation.
 - **Cloner la liste** <img class="inline-ic" src="/icons/clone.png" alt="" /> : clone la liste dans un autre salon, même quand elle est verrouillée. Voir [Options de clonage](#clone-options).
 - **Télécharger** <img class="inline-ic" src="/icons/download.png" alt="" /> : un fichier `.txt` de la liste, envoyé **à toi seul**. Voir [Télécharger](/docs/list-actions/#download).
 - **Sceller la liste** <img class="inline-ic" src="/icons/seal.png" alt="" /> : garde dans le salon une liste terminée comme compte rendu, sans boutons ni menus. Voir [Sceller](/docs/list-actions/#seal).
 - **Supprimer la liste** <img class="inline-ic" src="/icons/delete.png" alt="" /> : supprime la liste **définitivement**. Voir [Supprimer](/docs/list-actions/#delete).
 
+**Infos**
+
+- **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> : le guide rapide dans Discord, avec un lien vers cette documentation.
+- **News** : la dernière nouveauté de TTM, avec le titre en gras et la première phrase du texte, suivie de « … ». Sans nouveauté, l'entrée n'est pas là. Appuie dessus pour la lire dans un message que toi seul vois, comme avec [`/news`](/docs/commands/#news) : la ligne en bas des panneaux du bot disparaît pour tout le serveur.
+
 Sceller et supprimer sont irréversibles, et le bot te demande de confirmer d'abord. Les deux demandent *Gérer les messages* sur le salon : la même permission qui te permet de supprimer à la main le message de la liste.
 
-Sans elle, ces deux entrées ne sont pas là. Guide, Cloner la liste et Télécharger sont là pour tout le monde, et Déverrouiller la liste aussi quand la liste est verrouillée.
+Sans elle, ces deux entrées ne sont pas là. Guide, Cloner la liste et Télécharger sont là pour tout le monde, et Déverrouiller la liste aussi quand la liste est verrouillée. News est là pour tout le monde aussi, tant qu'il y a une nouveauté.
 
 Tant que la liste est verrouillée, Sceller la liste et Supprimer la liste ne sont pas là. La personne qui modifie enregistrerait sur une liste qui n'existe plus.
 

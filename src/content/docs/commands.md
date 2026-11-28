@@ -53,6 +53,8 @@ This command is your starting point inside Discord. It opens a panel with five b
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> — what the paid plan will look like once the beta ends, free limits included.
 - **About us** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> — who builds TTM.
 
+On the Home, at the bottom, **News** shows the latest news, with its title and first sentence, when there is one. Press it to open it like [`/news`](#news).
+
 ## `/invite`
 
 Shows a card to add Team Tasks Manager to another server: the same presentation as its App Directory page (what it does, how to start), the **Add to Discord** button, the guide and the support server.
@@ -63,7 +65,7 @@ The card is visible to everyone in the channel, so you can run it where the peop
 
 ## `/news`
 
-The latest news about Team Tasks Manager, in your language: what's new in the bot and how to use it. The news opens in a message only you can see, with its date under the title.
+The latest news about Team Tasks Manager, in your language: what's new in the bot and how to use it. The news opens in a message only you can see, with its date under the title. You can also open it from **More → News**, under a list, and from the bottom of the Home of `/help`.
 
 Under the text, **Discord server** opens our support server and **Release notes** opens that release on the [Release notes](/docs/release-notes/) page. When there's older or newer news, the **Previous** and **Next** buttons take you to it.
 

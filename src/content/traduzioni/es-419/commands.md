@@ -1,7 +1,7 @@
 ---
 title: "Referencia de comandos"
 description: "Todos los comandos de barra en un solo lugar, con la página que los explica. La mayor parte de TTM vive en botones, no en comandos."
-fonte: 103a298bf4e4
+fonte: 73df893e5f23
 ---
 
 TTM mantiene los comandos al mínimo: una vez creada una lista, lo haces todo con botones y menús. Para ejecutar un comando, escribe `/` en el cuadro de mensajes y elígelo. También puedes abrir el **Lanzador de aplicaciones** en la barra de mensajes y elegir **Team Tasks Manager** en *Aplicaciones en este servidor*.
@@ -52,6 +52,8 @@ Este comando es tu punto de partida dentro de Discord. Abre un panel con cinco b
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" />: cómo será el plan de pago cuando termine la beta, límites gratuitos incluidos.
 - **Quiénes somos** <img class="inline-ic" src="/icons/aboutus.png" alt="" />: quién construye TTM.
 
+En el inicio, al final, la entrada **News** muestra la última novedad, con su título y su primera frase, cuando hay una. Presiónala para abrirla como con [`/news`](#news).
+
 ## `/invite`
 
 Muestra una tarjeta para agregar Team Tasks Manager a otro servidor: la misma presentación que su página del App Directory (qué hace, cómo empezar), el botón **Agregar a Discord**, la guía y el servidor de soporte.
@@ -62,7 +64,7 @@ La tarjeta es visible para todos en el canal, así que puedes ejecutarla donde l
 
 ## `/news`
 
-Las últimas novedades de Team Tasks Manager, en tu idioma: qué hay de nuevo en el bot y cómo usarlo. Las novedades se abren en un mensaje que solo ves tú, con su fecha debajo del título.
+Las últimas novedades de Team Tasks Manager, en tu idioma: qué hay de nuevo en el bot y cómo usarlo. Las novedades se abren en un mensaje que solo ves tú, con su fecha debajo del título. También puedes abrirla desde **Más → News**, debajo de una lista, y desde el final del inicio de `/help`.
 
 Debajo del texto, **Servidor de Discord** abre nuestro servidor de soporte y **Notas de la versión** abre esa versión en la página de [Notas de la versión](/docs/release-notes/). Cuando hay novedades más antiguas o más recientes, los botones **Anterior** y **Siguiente** te llevan a ellas.
 
