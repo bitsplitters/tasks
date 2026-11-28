@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: 1ceb36195dbd
+fonte: aec2f211a2a9
 ---
 
 Diese Seite ist für den Fall, dass du den Text einer Liste lieber selbst änderst, in **Sammelbearbeitung** im Kanal oder in **Liste bearbeiten** in der Activity.
@@ -61,6 +61,8 @@ Im Text werden Personen, Rollen und Kanäle mit Namen geschrieben, wie Discord s
 Beim Speichern macht TTM aus jedem Namen eine Erwähnung, sodass die Liste wie gewohnt benachrichtigt und verlinkt. Öffnest du das Formular wieder, sind die Namen zurück.
 
 Die Zeile unter dem Text, im Kanal und in der Activity, verlinkt hierher, um jemand Neuen hinzuzufügen: Siehe [Jemand Neuen schreiben](#writing-someone-new).
+
+Auch Links und Server-Emoji haben eine kurze Form: Siehe [Links und Emoji mit Namen](#links-and-emoji-by-name).
 
 ## Personen und Rollen erwähnen
 
@@ -168,6 +170,29 @@ Eine Aufgabe kann das Emoji eines Listen-Buttons zeigen, wie es die Lektionen de
 
 Lass einen Namen, wo er ist, und das Emoji bleibt. Schreibe selbst einen, in Kleinbuchstaben, und die Liste zeigt das Emoji des Buttons: praktisch, wenn eine Aufgabe sagt, welchen Button du drücken sollst. Jedes andere Wort zwischen Doppelpunkten bleibt, wie du es geschrieben hast.
 
+## Links und Emoji mit Namen
+
+Im Formular sind ein Link und ein Server-Emoji so kurz wie die Namen um sie herum. Ein Link zeigt eine Nummer anstelle seiner Adresse, und ein Server-Emoji zeigt seinen Namen:
+
+| In der Liste | Im Formular |
+| :--- | :--- |
+| `[das Briefing](https://discord.com/channels/…/…/…)` | `[das Briefing](🔗1)` |
+| `<:rocket_ttm:1312345678901234999>` | `:rocket_ttm:` |
+
+Der Text des Links bleibt, weil ihn die Liste zeigt. Dieselbe Adresse, zweimal geschrieben, hat dieselbe Nummer. Beim Speichern setzt TTM die Adressen und die Emoji wieder ein: Verschiebst du `[das Briefing](🔗1)` auf eine andere Aufgabe oder kopierst es, ergibt es dieselbe Adresse.
+
+Einiges bleibt, wie es ist:
+
+- eine einzelne Adresse, `https://…`, weil die Liste sie so zeigt;
+- ein Link in `Code` und Links auf einen Kanal, die zu `#kanal` werden;
+- zwei Emoji mit demselben Namen und ein Emoji, das wie ein Button-Emoji heißt (`:more:`): Sie behalten ihren Code.
+
+Um ein Emoji hinzuzufügen, das nicht im Formular steht, schreibe seinen Code. Tippe in einem Discord-Chat `\:name:` und sende ab: Die Nachricht zeigt den Code.
+
+Schreibst du eine Nummer, die das Formular nicht hat, wie `[das Briefing](🔗9)`, speichert TTM nicht und sagt dir, welche Zeile: Schreibe stattdessen die Adresse oder öffne das Formular noch einmal aus der Liste.
+
+Ein Discord-Datum im Text, wie `<t:1765213200:F>` aus `@time` oder aus einer Nachricht, wird als geschriebener Text gespeichert, `2025-12-08 18:00 Europe/Rome`, mit deiner Zeitzone. Vor dem Triplet einer Erinnerung bleibt es eine Erinnerung: Siehe [Erinnerungen im Text](#reminders-in-the-text).
+
 ## Erinnerungen im Text
 
 Der Button **Erinnerung** legt eine Erinnerung für dich fest und prüft sie unterwegs: Siehe [Erinnerungen](/docs/reminders/). Im Text ist eine Erinnerung ein Datum gefolgt von einem Triplet, vor dem Besitzer:
@@ -185,6 +210,8 @@ Der Button **Erinnerung** legt eine Erinnerung für dich fest und prüft sie unt
 - **Ein Datum mit Sekunden** zeigt sie: `2026-12-08 18:00:30`.
 - **Wenn die Sommerzeit endet**, laufen die Uhren zweimal durch eine Stunde. Ein Datum in dieser Stunde trägt seinen Offset, etwa `2026-10-25 02:30 +02:00`, damit die beiden 02:30 getrennt bleiben. Ohne Offset nimmt TTM die erste der beiden.
 - **Wenn die Sommerzeit beginnt**, überspringen die Uhren eine Stunde. Ein Datum in dieser Stunde gibt es nicht, und die Zeile bekommt einen Pfeil.
+
+Ein Discord-Datum im Text, wie `<t:1765213200:F>`, ist keine Erinnerung: Es wird zum geschriebenen Datum, mit der Zeitzone dessen, der speichert, damit es nicht verschwindet. Mit den Stilen `d` und `D` ist es nur das Datum. Siehe [Links und Emoji mit Namen](#links-and-emoji-by-name).
 
 **Das Triplet** ist `[Abstand,Intervall,Wiederholungen]`:
 
@@ -233,6 +260,8 @@ Discord speichert **IDs**, keine Namen: lange Zahlen, die sich nie ändern. Hint
 | `@Ava` | `<@123456789012345678>` |
 | `@Moderatoren` | `<@&987654321098765432>` |
 | `#allgemein` | `<#111222333444555666>` |
+| `[das Briefing](🔗1)` | `[das Briefing](https://discord.com/channels/…)`, die ganze Adresse |
+| `:rocket_ttm:` | `<:rocket_ttm:1312345678901234999>` |
 | `2026-12-08 18:00` in UTC, vor einem Triplet | `<t:1796752800>`, das Datum in Sekunden |
 
 Du kannst die Codes weiterhin schreiben oder einfügen: TTM speichert sie, wie sie sind. Eine Datei von Herunterladen oder ein Text, der vor den Namen geschrieben wurde, funktioniert unverändert.

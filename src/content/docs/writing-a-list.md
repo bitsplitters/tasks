@@ -63,6 +63,8 @@ When you save, TTM turns each name into a mention, so the list notifies and link
 
 The line under the text, in the channel and in the Activity, links here for adding someone new: see [Writing someone new](#writing-someone-new).
 
+Links and server emoji have short forms too: see [Links and emoji by name](#links-and-emoji-by-name).
+
 ## Mentioning people and roles
 
 The **Tag** button adds mentions for you: see [Tags](/docs/owners-and-tags/#tags). In the text, write `@` and the name:
@@ -169,6 +171,29 @@ A task can show the emoji of a list button, as the lessons of the [Tutorial](/do
 
 Leave a name where it is and the emoji stays. Write one yourself, in lowercase, and the list shows the button's emoji: handy when a task says which button to press. Any other word between colons stays as you wrote it.
 
+## Links and emoji by name
+
+In the form, a link and a server emoji are as short as the names around them. A link shows a number where its address was, and a server emoji shows its name:
+
+| In the list | In the form |
+| :--- | :--- |
+| `[the brief](https://discord.com/channels/…/…/…)` | `[the brief](🔗1)` |
+| `<:rocket_ttm:1312345678901234999>` | `:rocket_ttm:` |
+
+The text of the link stays, because it is what the list shows. The same address written twice has the same number. When you save, TTM puts the addresses and the emoji back: moving `[the brief](🔗1)` to another task, or copying it, gives the same address.
+
+A few things stay as they are:
+
+- a bare address, `https://…`, because it is what the list shows;
+- a link inside `code`, and links to a channel, which become `#channel`;
+- two emoji with the same name, and an emoji named like a button emoji (`:more:`): they keep their code.
+
+To add an emoji that isn't in the form, write its code. In a Discord chat, type `\:name:` and send: the message shows the code.
+
+If you write a number the form doesn't have, like `[the brief](🔗9)`, TTM doesn't save and tells you which line: write the address instead, or open the form again from the list.
+
+A Discord date in the text, as `<t:1765213200:F>` from `@time` or from a message, is saved as written text, `2025-12-08 18:00 Europe/Rome`, with your time zone. Before a reminder's triplet it stays a reminder: see [Reminders in the text](#reminders-in-the-text).
+
 ## Reminders in the text
 
 The **Reminder** button sets a reminder for you, and checks it as you go: see [Reminders](/docs/reminders/). In the text, a reminder is a date followed by a triplet, before the owner:
@@ -186,6 +211,8 @@ The **Reminder** button sets a reminder for you, and checks it as you go: see [R
 - **A date with seconds** shows them: `2026-12-08 18:00:30`.
 - **When summer time ends**, the clocks go through one hour twice. A date in that hour carries its offset, such as `2026-10-25 02:30 +02:00`, so the two 02:30 stay apart. Without an offset, TTM takes the first of the two.
 - **When summer time starts**, the clocks skip an hour. A date in that hour doesn't exist, and the line gets an arrow.
+
+A Discord date in the text, such as `<t:1765213200:F>`, isn't a reminder: it becomes the written date, with the zone of whoever saves, so it doesn't vanish. With the styles `d` and `D` it is only the date. See [Links and emoji by name](#links-and-emoji-by-name).
 
 **The triplet** is `[distance,interval,repetitions]`:
 
@@ -234,6 +261,8 @@ Discord stores **IDs**, not names: long numbers that never change. Behind every 
 | `@Ava` | `<@123456789012345678>` |
 | `@Moderators` | `<@&987654321098765432>` |
 | `#general` | `<#111222333444555666>` |
+| `[the brief](🔗1)` | `[the brief](https://discord.com/channels/…)`, the whole address |
+| `:rocket_ttm:` | `<:rocket_ttm:1312345678901234999>` |
 | `2026-12-08 18:00` in UTC, before a triplet | `<t:1796752800>`, the date in seconds |
 
 You can still write or paste the codes: TTM saves them as they are. A Download file, or a text written before the names, works as it is.
