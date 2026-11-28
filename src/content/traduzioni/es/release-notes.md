@@ -1,7 +1,7 @@
 ---
 title: "Notas de la versión"
 description: "Las novedades de Team Tasks Manager, de la más reciente a la más antigua."
-fonte: 627e9e340ad2
+fonte: 4b54ea8fdc6c
 ---
 
 Aquí está cada cambio que ves en Discord, del más reciente al más antiguo. Cada entrada enlaza a la página que lo explica.
@@ -36,7 +36,7 @@ Released 2026-11-24
 Released 2026-11-23
 
 - **Personas, roles y canales por su nombre** — **Actualización en bloque** muestra `@Ava`, `@Moderadores` y `#general` en vez de los códigos de Discord, y el formulario **Contenido** muestra los canales por su nombre. Escribe `@` y un nombre para cada rol y cada canal, y para cualquiera que ya esté en la lista. Añade a alguien nuevo con **Propietario** o **Etiqueta**, o escribe su código. Un nombre que TTM no conoce se queda como texto, salvo como propietario: entonces TTM te avisa y no guarda nada. Consulta [Personas, roles y canales por su nombre](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- **Contenido es solo el texto** — el formulario **Contenido** ya no muestra las etiquetas de la tarea, igual que en la Activity: se quedan en la tarea, y **Etiqueta** las cambia. Una etiqueta escrita en el formulario se quita, y TTM te avisa. Consulta [Contenido](/docs/channel-tasks/#content).
+- **Contenido es solo el texto** — el formulario **Contenido** ya no muestra las etiquetas de la tarea, igual que en la Activity: se quedan en la tarea, y **Etiqueta** las cambia. Una etiqueta escrita en el formulario se quita, y TTM te avisa. Consulta [Contenido](/docs/activity-list/#content).
 - **Fechas de recordatorio que se leen** — en el texto de una lista, la fecha de un recordatorio es `2026-12-08 18:00`, en tu zona horaria, en vez de un código. Cámbiala y guarda, y el recordatorio se mueve. Para conservar una hora que alguien te dio en su zona, escribe la zona detrás: `2026-12-08 18:00 America/New_York`. Consulta [Recordatorios en el texto](/docs/writing-a-list/#reminders-in-the-text).
 - **La guía a un clic** — bajo el texto de **Actualización en bloque** y de `/crear-lista`, una línea explica cómo añadir a alguien nuevo y enlaza a la guía. Cuando un nombre o una fecha no se puede guardar, el mensaje enlaza a la parte de la guía que lo explica. Consulta [Personas, roles y canales por su nombre](/docs/writing-a-list/#people-roles-and-channels-by-name).
 - **También en la Activity** — **Editar la lista** muestra los nombres y las fechas en tu zona horaria. Bajo el texto, **Editar la lista** y **Nueva lista** tienen la misma línea, con el enlace a la guía. Ahora los enlaces se abren, en el texto de una tarea y en los mensajes: Discord te pregunta antes de sacarte de la Activity. Consulta [Editar la lista](/docs/activity-list/#edit-the-list).

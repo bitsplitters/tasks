@@ -1,7 +1,7 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: 627e9e340ad2
+fonte: 4b54ea8fdc6c
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
@@ -36,7 +36,7 @@ Released 2026-11-24
 Released 2026-11-23
 
 - **Personen, Rollen und Kanäle mit Namen** — **Sammelbearbeitung** zeigt `@Ava`, `@Moderatoren` und `#allgemein` statt der Codes von Discord, und das Formular **Inhalt** zeigt Kanäle mit Namen. Schreibe `@` und einen Namen für jede Rolle und jeden Kanal und für alle, die schon in der Liste stehen. Jemand Neuen fügst du mit **Besitzer** oder **Tag** hinzu oder schreibst seinen Code. Ein Name, den TTM nicht kennt, bleibt Text, außer als Besitzer: Dann sagt TTM es dir und speichert nichts. Siehe [Personen, Rollen und Kanäle mit Namen](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- **Inhalt ist nur der Text** — das Formular **Inhalt** zeigt die Tags der Aufgabe nicht mehr, wie in der Activity: Sie bleiben an der Aufgabe, und **Tag** ändert sie. Ein im Formular getippter Tag wird entfernt, und TTM sagt es dir. Siehe [Inhalt](/docs/channel-tasks/#content).
+- **Inhalt ist nur der Text** — das Formular **Inhalt** zeigt die Tags der Aufgabe nicht mehr, wie in der Activity: Sie bleiben an der Aufgabe, und **Tag** ändert sie. Ein im Formular getippter Tag wird entfernt, und TTM sagt es dir. Siehe [Inhalt](/docs/activity-list/#content).
 - **Lesbare Erinnerungsdaten** — im Text einer Liste steht das Datum einer Erinnerung als `2026-12-08 18:00`, in deiner Zeitzone, statt als Code. Ändere es und speichere, dann wandert die Erinnerung. Um eine Uhrzeit zu behalten, die dir jemand in seiner Zone genannt hat, schreibe die Zone dahinter: `2026-12-08 18:00 America/New_York`. Siehe [Erinnerungen im Text](/docs/writing-a-list/#reminders-in-the-text).
 - **Die Anleitung einen Klick entfernt** — unter dem Text von **Sammelbearbeitung** und `/liste-erstellen` sagt eine Zeile, wie du jemand Neuen hinzufügst, und verlinkt auf die Anleitung. Wenn ein Name oder ein Datum nicht gespeichert werden kann, verlinkt die Meldung auf den Teil der Anleitung, der es erklärt. Siehe [Personen, Rollen und Kanäle mit Namen](/docs/writing-a-list/#people-roles-and-channels-by-name).
 - **Auch in der Activity** — **Liste bearbeiten** zeigt die Namen und die Daten in deiner Zeitzone. Unter dem Text haben **Liste bearbeiten** und **Neue Liste** dieselbe Zeile mit dem Link zur Anleitung. Links öffnen sich jetzt, im Text einer Aufgabe und in Nachrichten: Discord fragt dich zuerst, bevor es dich hinausführt. Siehe [Liste bearbeiten](/docs/activity-list/#edit-the-list).

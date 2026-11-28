@@ -1,7 +1,7 @@
 ---
 title: Note di rilascio
 description: Le novità di Team Tasks Manager, dalla più recente.
-fonte: 627e9e340ad2
+fonte: 4b54ea8fdc6c
 ---
 
 Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voce rimanda alla pagina che lo spiega.
@@ -36,7 +36,7 @@ Released 2026-11-24
 Released 2026-11-23
 
 - **Persone, ruoli e canali per nome** — **Aggiornamento in blocco** mostra `@Ava`, `@Moderatori` e `#generale` al posto dei codici di Discord; la form **Contenuto** mostra i canali per nome. Scrivi `@` e un nome per ogni ruolo, ogni canale e chiunque sia già nella lista. Aggiungi qualcuno di nuovo con **Proprietario** o **Tag**, oppure scrivi il suo codice. Un nome che TTM non conosce resta testo, tranne come proprietario: allora TTM te lo dice e non salva nulla. Vedi [Persone, ruoli e canali per nome](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- **Contenuto è solo il testo** — la form **Contenuto** non mostra più i tag del task, come nell'Activity: restano sul task e **Tag** li cambia. Un tag scritto nella form viene rimosso e TTM te lo dice. Vedi [Contenuto](/docs/channel-tasks/#content).
+- **Contenuto è solo il testo** — la form **Contenuto** non mostra più i tag del task, come nell'Activity: restano sul task e **Tag** li cambia. Un tag scritto nella form viene rimosso e TTM te lo dice. Vedi [Contenuto](/docs/activity-list/#content).
 - **Date dei promemoria leggibili** — nel testo di una lista la data di un promemoria è `2026-12-08 18:00`, nel tuo fuso orario, al posto di un codice. Cambiala e salva: il promemoria si sposta. Per conservare un orario che qualcuno ti ha dato nel suo fuso, scrivi il fuso dopo la data: `2026-12-08 18:00 America/New_York`. Vedi [Promemoria nel testo](/docs/writing-a-list/#reminders-in-the-text).
 - **La guida a un click** — sotto il testo di **Aggiornamento in blocco** e di `/crea-lista`, una riga dice come aggiungere qualcuno di nuovo e rimanda alla guida. Quando un nome o una data non si possono salvare, il messaggio rimanda alla parte della guida che lo spiega. Vedi [Persone, ruoli e canali per nome](/docs/writing-a-list/#people-roles-and-channels-by-name).
 - **Anche nell'Activity** — **Modifica la lista** mostra i nomi e le date nel tuo fuso orario. Sotto il testo, **Modifica la lista** e **Nuova lista** hanno la stessa riga, con il link alla guida. I link ora si aprono, nel testo di un task e nei messaggi: Discord ti chiede conferma prima di portarti fuori. Vedi [Modifica la lista](/docs/activity-list/#edit-the-list).

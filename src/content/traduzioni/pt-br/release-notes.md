@@ -1,7 +1,7 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: 627e9e340ad2
+fonte: 4b54ea8fdc6c
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
@@ -36,7 +36,7 @@ Released 2026-11-24
 Released 2026-11-23
 
 - **Pessoas, cargos e canais pelo nome** — **Atualização em bloco** mostra `@Ava`, `@Moderadores` e `#geral` no lugar dos códigos do Discord, e o formulário **Conteúdo** mostra os canais pelo nome. Escreva `@` e um nome para cada cargo e canal, e para quem já está na lista. Adicione alguém novo com **Proprietário** ou **Tag**, ou escreva o código da pessoa. Um nome que o TTM não conhece continua sendo texto, exceto como proprietário: nesse caso o TTM avisa e não salva nada. Veja [Pessoas, cargos e canais pelo nome](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- **Conteúdo é só o texto** — o formulário **Conteúdo** não mostra mais as tags da tarefa, como na Activity: elas ficam na tarefa, e **Tag** as muda. Uma tag digitada no formulário é removida, e o TTM avisa. Veja [Conteúdo](/docs/channel-tasks/#content).
+- **Conteúdo é só o texto** — o formulário **Conteúdo** não mostra mais as tags da tarefa, como na Activity: elas ficam na tarefa, e **Tag** as muda. Uma tag digitada no formulário é removida, e o TTM avisa. Veja [Conteúdo](/docs/activity-list/#content).
 - **Datas de lembrete legíveis** — no texto de uma lista, a data de um lembrete é `2026-12-08 18:00`, no seu fuso horário, no lugar de um código. Mude-a e salve, e o lembrete se move. Para manter um horário que alguém passou para você no fuso dele, escreva o fuso depois: `2026-12-08 18:00 America/New_York`. Veja [Lembretes no texto](/docs/writing-a-list/#reminders-in-the-text).
 - **O guia a um clique** — sob o texto da **Atualização em bloco** e do `/criar-lista`, uma linha diz como adicionar alguém novo e leva ao guia. Quando um nome ou uma data não pode ser salvo, a mensagem leva à parte do guia que o explica. Veja [Pessoas, cargos e canais pelo nome](/docs/writing-a-list/#people-roles-and-channels-by-name).
 - **Na Activity também** — **Editar a lista** mostra os nomes e as datas no seu fuso horário. Sob o texto, **Editar a lista** e **Nova lista** têm a mesma linha, com o link para o guia. Agora os links abrem, no texto de uma tarefa e nas mensagens: o Discord pergunta antes de tirar você de lá. Veja [Editar a lista](/docs/activity-list/#edit-the-list).

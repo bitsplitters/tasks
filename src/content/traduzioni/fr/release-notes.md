@@ -1,7 +1,7 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: 627e9e340ad2
+fonte: 4b54ea8fdc6c
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
@@ -36,7 +36,7 @@ Released 2026-11-24
 Released 2026-11-23
 
 - **Personnes, rôles et salons par leur nom** — **Mise à jour groupée** affiche `@Ava`, `@Modérateurs` et `#général` au lieu des codes de Discord, et le formulaire **Contenu** affiche les salons par leur nom. Écris `@` et un nom pour chaque rôle et chaque salon, et pour toute personne déjà dans la liste. Ajoute une nouvelle personne avec **Propriétaire** ou **Tag**, ou écris son code. Un nom que TTM ne connaît pas reste du texte, sauf pour un propriétaire : dans ce cas TTM te le dit et n'enregistre rien. Voir [Personnes, rôles et salons par leur nom](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- **Le contenu, c'est seulement le texte** — le formulaire **Contenu** n'affiche plus les tags de la tâche, comme dans l'Activity : ils restent sur la tâche, et **Tag** les modifie. Un tag écrit dans le formulaire est retiré, et TTM te le dit. Voir [Contenu](/docs/channel-tasks/#content).
+- **Le contenu, c'est seulement le texte** — le formulaire **Contenu** n'affiche plus les tags de la tâche, comme dans l'Activity : ils restent sur la tâche, et **Tag** les modifie. Un tag écrit dans le formulaire est retiré, et TTM te le dit. Voir [Contenu](/docs/activity-list/#content).
 - **Des dates de rappel lisibles** — dans le texte d'une liste, la date d'un rappel s'écrit `2026-12-08 18:00`, dans ton fuseau horaire, au lieu d'un code. Change-la et enregistre : le rappel se déplace. Pour garder une heure qu'on t'a donnée dans son fuseau, écris le fuseau après : `2026-12-08 18:00 America/New_York`. Voir [Les rappels dans le texte](/docs/writing-a-list/#reminders-in-the-text).
 - **Le guide à un clic** — sous le texte de **Mise à jour groupée** et de `/creer-liste`, une ligne explique comment ajouter une nouvelle personne et renvoie vers le guide. Quand un nom ou une date ne peut pas être enregistré, le message renvoie vers la partie du guide qui l'explique. Voir [Personnes, rôles et salons par leur nom](/docs/writing-a-list/#people-roles-and-channels-by-name).
 - **Dans l'Activity aussi** — **Modifier la liste** affiche les noms et les dates dans ton fuseau horaire. Sous le texte, **Modifier la liste** et **Nouvelle liste** ont la même ligne, avec le lien vers le guide. Les liens s'ouvrent maintenant, dans le texte d'une tâche et dans les messages : Discord te demande d'abord si tu veux en sortir. Voir [Modifier la liste](/docs/activity-list/#edit-the-list).
