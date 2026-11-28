@@ -1,7 +1,7 @@
 ---
 title: "Trabajar con una lista en la Activity"
-description: "Las casillas, la primera fila, el panel de una tarea (Contenido, Propietario, Etiqueta, Recordatorio y Webhook) y quién está editando qué."
-fonte: 0f9b0e6b28e5
+description: "Las casillas, la primera fila, el panel de una tarea (Zumbido, Contenido, Propietario, Etiqueta, Recordatorio y Webhook) y quién está editando qué."
+fonte: 381a1c1273ff
 ---
 
 Dentro de la Activity la lista es una página propia: una casilla delante de cada tarea, una fila de botones arriba y un panel para cada tarea. Las reglas son las del canal: propietarios, ajustes del servidor, límites del plan. Qué hace cada función: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/), [Acciones sobre la lista](/docs/list-actions/).
@@ -30,7 +30,7 @@ Cuando se rechaza un marcado, un globo sobre la casilla te dice por qué: una ta
 
 ## El panel de una tarea
 
-**Toca el texto de una tarea** para abrir su panel, titulado *Elige qué cambiar en la tarea …*. Tiene los cinco botones de la segunda fila del canal: **Contenido**, **Propietario**, **Etiqueta**, **Recordatorio** y **Webhook**. Cada uno pasa por tres colores:
+**Toca el texto de una tarea** para abrir su panel, titulado *Elige qué cambiar en la tarea …*. Tiene los botones de la segunda fila del canal, **Zumbido**, **Propietario**, **Etiqueta**, **Recordatorio** y **Webhook**, y **Contenido**, que solo existe aquí: en el canal, el texto de una tarea se cambia o se quita en **Actualización en bloque**. El **Zumbido** es un toque, explicado abajo; cada uno de los demás pasa por tres colores:
 
 - <span class="c-grey">Gris</span>: apagado.
 - <span class="c-blue">Azul</span>: editar; el panel muestra los campos y **Guardar**.
@@ -39,6 +39,12 @@ Cuando se rechaza un marcado, un globo sobre la casilla te dice por qué: una ta
 Un tercer toque vuelve a poner el botón en gris. No pasa nada hasta que tocas **Guardar** o **Eliminar**. Tras una acción, el panel se queda en la misma tarea, con los botones en gris, listo para el siguiente cambio. Se cierra con **Cerrar**, con un toque fuera de él o solo, tras 30 segundos sin actividad.
 
 Mientras el panel está abierto, la tarea está bloqueada para los demás: consulta [Quién está editando qué](#who-is-editing-what).
+
+## Zumbido
+
+**Tócalo** para recordarle al instante la tarea a su propietario: TTM envía al canal de la lista un mensaje que lo menciona, con la tarea y un botón a la lista. No hay un segundo color ni nada que guardar: el panel dice *Zumbido enviado*, y la tarea se queda como estaba. A diferencia de los demás cambios, cuyas menciones llegan con el resumen al final de la sesión, el zumbido sale al momento.
+
+Hace falta una tarea con propietario que aún no esté terminada: si no la hay, el panel lo dice y no envía nada. Una tarea tuya no recibe zumbido, porque sirve para recordarle algo a otra persona; y la misma persona puede recibir un zumbido cada 30 minutos en una lista, como en el canal: consulta [Zumbido](/docs/channel-tasks/#nudge).
 
 ## Contenido
 

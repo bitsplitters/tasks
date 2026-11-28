@@ -1,7 +1,7 @@
 ---
 title: Promemoria
 description: "Associa un orario a un task e TTM avvisa il proprietario in tempo: chi lo riceve, i fusi orari, le ripetizioni."
-fonte: 6ce351a678ab
+fonte: abc6d2914854
 ---
 
 Un promemoria trasforma un task in qualcosa che ricorda *a te* e non il contrario. Lo imposti una volta e TTM si occupa degli avvisi. Lo aggiungi con **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" />: nel canale, nella seconda riga sotto la lista; nell'Activity, nel pannello di un task.
@@ -18,6 +18,8 @@ Un promemoria trasforma un task in qualcosa che ricorda *a te* e non il contrari
   Da quel momento solo tu e chi ha *Gestisci messaggi* sul canale potete spuntare quel task. Per darlo a qualcun altro, imposta il proprietario prima o dopo aver creato il promemoria: vedi [Proprietari e tag](/docs/owners-and-tags/).
 - **Non cambia niente finché non salvi.** Quando modifichi un promemoria, Salva resta spento finché non cambi la data o la ricorrenza.
 - **Togliere il proprietario toglie il promemoria**, perché non resta nessuno a riceverlo.
+
+**Serve subito?** Un promemoria aspetta la sua data. Per ricordare subito il task al suo proprietario usa il [Trillo](/docs/channel-tasks/#nudge): una menzione nel canale, con il task e il link alla lista.
 
 Non è arrivato niente? Il proprietario deve accettare i messaggi diretti dai membri di quel server: vedi [Promemoria con messaggio diretto](/docs/known-limits/#reminders-by-direct-message).
 

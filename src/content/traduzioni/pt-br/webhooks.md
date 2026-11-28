@@ -1,7 +1,7 @@
 ---
 title: "Webhooks"
 description: "Dispare uma chamada HTTP quando uma tarefa é concluída ou reaberta: conecte o TTM a qualquer coisa."
-fonte: 1b865a3d554e
+fonte: 5a732b33ec54
 ---
 
 Os webhooks permitem que uma tarefa fale com o mundo externo. Vincule um a uma tarefa: quando essa tarefa for **concluída** ou **reaberta**, o TTM envia uma requisição HTTP. Ela pode ir para um sistema de CI, um chat, uma automação de planilhas ou qualquer outra coisa que aceite uma chamada.
@@ -42,6 +42,6 @@ Se as notificações estão desativadas no servidor, ou o TTM não pode escrever
 
 O vínculo fica na própria tarefa, como o token reservado `{{wb=…}}`. Você o vê em **Atualização em bloco** e em **Editar a lista**: veja [Webhooks no texto](/docs/writing-a-list/#webhooks-in-the-text).
 
-O formulário **Conteúdo** de uma única tarefa não mostra o token e remove um que você digitar ali, avisando você.
+O formulário **Conteúdo** do painel de uma tarefa na Activity não mostra o token e remove um que você digitar ali, avisando você.
 
 O texto de uma tarefa também pode levar **variáveis livres**: escreva `{{chave=valor}}` em qualquer ponto dele, e o webhook pode usar `{{chave}}`. Assim, um mesmo webhook pode enviar valores diferentes para cada tarefa. Veja [Tokens](/docs/config-webhook/#tokens).

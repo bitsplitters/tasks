@@ -1,30 +1,30 @@
 ---
 title: Editing a task in the channel
-description: The second row of buttons under the list — Content, Owner, Tag, Reminder and Webhook — with their forms and menus.
+description: The second row of buttons under the list — Nudge, Owner, Tag, Reminder and Webhook — with their forms and menus.
 group: In the channel
 place: channel
 order: 2
 ---
 
-The second row under the list acts on **one task at a time**: its text, its owner, its tags, its reminder and its webhook. This page shows where to click. What each feature does, and its rules: [Owners and tags](/docs/owners-and-tags/), [Reminders](/docs/reminders/), [Webhooks](/docs/webhooks/).
+The second row under the list acts on **one task at a time**: a nudge to its owner, its owner, its tags, its reminder and its webhook. This page shows where to click. What each feature does, and its rules: [Owners and tags](/docs/owners-and-tags/), [Reminders](/docs/reminders/), [Webhooks](/docs/webhooks/).
 
 ## The second row
 
-Each button in the second row is a **three-state switch**. Click it to cycle through the same colors Discord uses for its buttons:
+Each button in the second row is a **switch**: **Nudge** has two states, the others three. Click it to cycle through the same colors Discord uses for its buttons:
 
 - <span class="c-grey">Grey</span> — off.
 - <span class="c-blue">Blue</span> — active in <span class="c-blue">edit</span> mode.
-- <span class="c-red">Red</span> — active in <span class="c-red">delete</span> mode.
+- <span class="c-red">Red</span> — active in <span class="c-red">delete</span> mode. **Nudge** has no red: it has nothing to remove.
 
 The workflow is always the same: **turn a button blue or red, then pick the task** in the [check selector](/docs/the-task-list/#the-check-selector). TTM applies the action to that task.
 
-While a button is blue or red, the selector says what will happen, for example *Edit task* or *Delete task*; with every button off, it says *Tick a task*: pick a task there to tick or untick it.
+While a button is blue or red, the selector says what will happen, for example *Edit task*, *Delete task* or *Nudge the owner*; with every button off, it says *Tick a task*: pick a task there to tick or untick it.
 
-Until you've picked a task this way once, turning **Content** or **Reminder** blue or red sends you a message only you can see. It says which task to pick and what pressing the button again does. Once you've picked a task with a second-row button on, the message stops, on every server.
+Until you've picked a task this way once, turning **Nudge** or **Reminder** blue or red sends you a message only you can see. It says which task to pick and what pressing the button again does. Once you've picked a task with a second-row button on, the message stops, on every server.
 
 | Button | <span class="c-blue">Blue (edit)</span> | <span class="c-red">Red (delete)</span> |
 | :--- | :--- | :--- |
-| [**Content**](#content) <img class="inline-ic" src="/icons/task.png" alt="" /> | Change the task text, in a form. | Delete the task. |
+| [**Nudge**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Remind the owner of the task now, with a mention in the channel. | — |
 | [**Owner**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Set or change the owner: one person or one role. With [Premium](/docs/premium/), several people too. | Remove the owner, and its reminder too. |
 | [**Tag**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Set the users and roles to notify, several at once. | Remove every tag on the task. |
 | [**Reminder**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Add or edit a reminder. | Remove the reminder. |
@@ -34,21 +34,25 @@ With **Owner**, **Tag**, **Reminder** or **Webhook** red, the selector lists onl
 
 If no task has anything to remove, the selector is off and says so, for example *No owner to remove*, and you get a note on how to add one.
 
-After you use **Owner**, **Tag** or **Reminder**, the button goes back to grey, or stays on for the next task: your server decides, with **Keep the state after a selection** in the **Behavior** menu of [/config app](/docs/configuration/#keep-the-state-after-a-selection). Keeping the state changes what Owner and Tag can do: see [Owner](#owner) and [Tag](#tag).
+After you use **Nudge**, **Owner**, **Tag** or **Reminder**, the button goes back to grey, or stays on for the next task: your server decides, with **Keep the state after a selection** in the **Behavior** menu of [/config app](/docs/configuration/#keep-the-state-after-a-selection). Keeping the state changes what Owner and Tag can do: see [Owner](#owner) and [Tag](#tag).
 
-## Content
+## Nudge
 
-**Blue** opens a form with the task's text. Its tags aren't in the form: they stay on the task, at the end of the text, and the **Tag** button changes them.
+**Blue** reminds the owner of a task right now. You click **Nudge** until it turns blue, then pick the task in the check selector, which lists only the tasks that have an owner and aren't done yet. TTM posts a message in the channel that mentions the owner, with the task's text and a button that opens the list.
 
-- Line breaks become spaces, and channels show by name, as in **Bulk update**.
-- Owners, tags, reminders and webhooks typed there are removed, and TTM tells you what it removed: they have their own buttons.
-- A text left empty, or one that would make the list too long, isn't saved.
+It is the quick way when a reminder would come too late and a mention typed by hand wouldn't say which task you mean. Ticking and unticking the task to make it ring would change the list and its timeline: a nudge changes nothing in the task.
 
-Channels, links and emoji in the text: see [Editing a list by hand](/docs/writing-a-list/).
+- **Who is mentioned:** the owner, whether a person, a role or the role TTM created for several people. Your name in the message is plain text: it alerts nobody.
+- **One nudge every 30 minutes** for the same person in the same list, whoever sends it. If it's too early, TTM tells you when you can send another. The wait protects whoever receives the nudges, even when you nudge them for several tasks in a row.
+- **A task of yours** gets no nudge: TTM says so. A nudge is for reminding someone else. If the owner is a role you belong to, it goes out.
+- **No task to nudge:** the button stays grey and you get a note. A nudge needs a task with an owner, not done yet.
+- **A role nobody can mention** in that channel alerts nobody, and TTM tells you how to fix it.
+- **The message stays in the channel.** Ticking other tasks doesn't delete it, and it goes out with [Notification mode](/docs/configuration/#notification-mode) set to *Disabled*, because the nudge is the action itself. With the timeline on, a line in the list's thread says who nudged whom.
+- **Who can use it:** whoever can use the second row, with the same permissions.
 
-While the form is open, the list is locked for the others. Saving unlocks it; the ✕ doesn't: see [When the list is locked](/docs/the-task-list/#when-the-list-is-locked).
+**There is no red**: a nudge, once sent, can't be taken back.
 
-**Red** deletes the task. Deleting a group with subtasks asks you first. Its subtasks stay in place: they join the group above, or become tasks if there is none. You can't delete the last task: use **Delete list** or **Seal list** in [More](/docs/the-task-list/#whats-inside-more).
+**To change or delete a task**, the second row doesn't do it any more: use [Bulk update](/docs/the-task-list/#bulk-update), which shows the whole list. In the Activity, the [panel of a task](/docs/activity-list/#the-panel-of-a-task) still has **Content**, and the Nudge too.
 
 ## Owner
 
@@ -164,7 +168,7 @@ Webhooks are a [Premium](/docs/premium/) feature.
 
 Click **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> until it turns **blue**, pick the webhook from the selector that appears, then pick the task. From then on, completing or reopening that task fires the call. Click **Webhook** until it turns **red** and pick the task to remove the link.
 
-The webhooks themselves are created with [/config webhook](/docs/config-webhook/), by whoever manages the server. The **Content** form doesn't show the webhook of a task, and removes one you type there, telling you. In **Bulk update** it shows as a token: see [Webhooks in the text](/docs/writing-a-list/#webhooks-in-the-text).
+The webhooks themselves are created with [/config webhook](/docs/config-webhook/), by whoever manages the server. In **Bulk update** the webhook of a task shows as a token: see [Webhooks in the text](/docs/writing-a-list/#webhooks-in-the-text).
 
 ## Where to go next
 

@@ -1,7 +1,7 @@
 ---
 title: "Rappels"
 description: "Associe un horaire à une tâche pour que TTM prévienne son propriétaire à temps : qui le reçoit, les fuseaux horaires, les répétitions."
-fonte: 6ce351a678ab
+fonte: abc6d2914854
 ---
 
 Un rappel fait d'une tâche quelque chose qui te rappelle *à toi*, et non l'inverse. Tu le définis une fois, et TTM s'occupe des alertes. Tu en ajoutes un avec **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> : dans le salon, dans la deuxième rangée sous la liste ; dans l'Activity, dans le panneau d'une tâche.
@@ -18,6 +18,8 @@ Un rappel fait d'une tâche quelque chose qui te rappelle *à toi*, et non l'inv
   À partir de là, toi et ceux qui ont *Gérer les messages* sur le salon êtes les seuls à pouvoir cocher cette tâche. Pour la donner à quelqu'un d'autre, définis le propriétaire avant ou après avoir créé le rappel : voir [Propriétaires et tags](/docs/owners-and-tags/).
 - **Rien ne change tant que tu n'enregistres pas.** Quand tu modifies un rappel, Enregistrer reste éteint tant que tu ne changes pas la date ou la récurrence.
 - **Retirer le propriétaire retire le rappel**, parce que plus personne ne peut le recevoir.
+
+**Besoin tout de suite ?** Un rappel attend sa date. Pour rappeler tout de suite sa tâche à son propriétaire, utilise le [Wizz](/docs/channel-tasks/#nudge) : une mention dans le salon, avec la tâche et un lien vers la liste.
 
 Rien n'est arrivé ? Le propriétaire doit accepter les messages privés des membres de ce serveur : voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
 

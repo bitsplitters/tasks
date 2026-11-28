@@ -1,28 +1,28 @@
 ---
 title: "Modifier une tâche dans le salon"
-description: "La deuxième rangée de boutons sous la liste — Contenu, Propriétaire, Tag, Rappel et Webhook — avec leurs formulaires et leurs menus."
-fonte: 2d23fdacb892
+description: "La deuxième rangée de boutons sous la liste — Wizz, Propriétaire, Tag, Rappel et Webhook — avec leurs formulaires et leurs menus."
+fonte: fc33f4cf081b
 ---
 
-La deuxième rangée sous la liste agit sur **une seule tâche à la fois** : son texte, son propriétaire, ses tags, son rappel et son webhook. Cette page montre où cliquer. Ce que fait chaque fonctionnalité, et ses règles : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/).
+La deuxième rangée sous la liste agit sur **une seule tâche à la fois** : un Wizz à son propriétaire, son propriétaire, ses tags, son rappel et son webhook. Cette page montre où cliquer. Ce que fait chaque fonctionnalité, et ses règles : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/).
 
 ## La deuxième rangée
 
-Chaque bouton de la deuxième rangée est un **interrupteur à trois états**. Clique dessus pour passer d'une couleur à l'autre, les mêmes que Discord utilise pour ses boutons :
+Chaque bouton de la deuxième rangée est un **interrupteur** : le **Wizz** a deux états, les autres trois. Clique dessus pour passer d'une couleur à l'autre, les mêmes que Discord utilise pour ses boutons :
 
 - <span class="c-grey">Gris</span> — désactivé.
 - <span class="c-blue">Bleu</span> — actif en mode <span class="c-blue">modification</span>.
-- <span class="c-red">Rouge</span> — actif en mode <span class="c-red">suppression</span>.
+- <span class="c-red">Rouge</span> — actif en mode <span class="c-red">suppression</span>. Le **Wizz** n'a pas de rouge : il n'a rien à retirer.
 
 Le déroulement est toujours le même : **passe un bouton en bleu ou en rouge, puis choisis la tâche** dans le [menu de cochage](/docs/the-task-list/#the-check-selector). TTM applique l'action à cette tâche.
 
-Tant qu'un bouton est bleu ou rouge, le menu dit ce qui va se passer, par exemple *Modifier la tâche* ou *Supprimer la tâche* ; avec tous les boutons éteints, il dit *Cocher une tâche* : choisis une tâche là pour la cocher ou la décocher.
+Tant qu'un bouton est bleu ou rouge, le menu dit ce qui va se passer, par exemple *Modifier la tâche*, *Supprimer la tâche* ou *Envoyer un Wizz au propriétaire* ; avec tous les boutons éteints, il dit *Cocher une tâche* : choisis une tâche là pour la cocher ou la décocher.
 
-Tant que tu n'as pas choisi une tâche de cette façon au moins une fois, passer **Contenu** ou **Rappel** en bleu ou en rouge t'envoie un message que toi seul peux voir. Il dit quelle tâche choisir et ce que fait un nouvel appui sur le bouton. Dès que tu as choisi une tâche avec un bouton de la deuxième rangée allumé, le message s'arrête, sur tous les serveurs.
+Tant que tu n'as pas choisi une tâche de cette façon au moins une fois, passer **Wizz** ou **Rappel** en bleu ou en rouge t'envoie un message que toi seul peux voir. Il dit quelle tâche choisir et ce que fait un nouvel appui sur le bouton. Dès que tu as choisi une tâche avec un bouton de la deuxième rangée allumé, le message s'arrête, sur tous les serveurs.
 
 | Bouton | <span class="c-blue">Bleu (modification)</span> | <span class="c-red">Rouge (suppression)</span> |
 | :--- | :--- | :--- |
-| [**Contenu**](#content) <img class="inline-ic" src="/icons/task.png" alt="" /> | Change le texte de la tâche, dans un formulaire. | Supprime la tâche. |
+| [**Wizz**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Rappelle tout de suite la tâche à son propriétaire, avec une mention dans le salon. | — |
 | [**Propriétaire**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Définit ou change le propriétaire : une personne ou un rôle. Avec [Premium](/docs/premium/), plusieurs personnes aussi. | Retire le propriétaire, et son rappel aussi. |
 | [**Tag**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Définit les membres et les rôles à prévenir, plusieurs à la fois. | Retire tous les tags de la tâche. |
 | [**Rappel**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Ajoute ou modifie un rappel. | Retire le rappel. |
@@ -32,21 +32,25 @@ Avec **Propriétaire**, **Tag**, **Rappel** ou **Webhook** en rouge, le menu ne 
 
 Si aucune tâche n'a rien à retirer, le menu est désactivé et le dit, par exemple *Aucun propriétaire à retirer*, et tu reçois une note sur la façon d'en ajouter un.
 
-Après avoir utilisé **Propriétaire**, **Tag** ou **Rappel**, le bouton redevient gris, ou reste allumé pour la tâche suivante : c'est ton serveur qui décide, avec **Conserver l'état après la sélection** dans le menu **Comportement** de [/config app](/docs/configuration/#keep-the-state-after-a-selection). Conserver l'état change ce que Propriétaire et Tag peuvent faire : voir [Propriétaire](#owner) et [Tag](#tag).
+Après avoir utilisé **Wizz**, **Propriétaire**, **Tag** ou **Rappel**, le bouton redevient gris, ou reste allumé pour la tâche suivante : c'est ton serveur qui décide, avec **Conserver l'état après la sélection** dans le menu **Comportement** de [/config app](/docs/configuration/#keep-the-state-after-a-selection). Conserver l'état change ce que Propriétaire et Tag peuvent faire : voir [Propriétaire](#owner) et [Tag](#tag).
 
-## Contenu
+## Wizz
 
-**Bleu** ouvre un formulaire avec le texte de la tâche. Ses tags n'y sont pas : ils restent sur la tâche, à la fin du texte, et le bouton **Tag** les modifie.
+Le **bleu** rappelle tout de suite sa tâche à son propriétaire. Clique sur **Wizz** jusqu'à ce qu'il devienne bleu, puis choisis la tâche dans le menu de cochage, qui ne liste que les tâches avec un propriétaire et pas encore terminées. TTM envoie dans le salon un message qui mentionne le propriétaire, avec le texte de la tâche et un bouton qui ouvre la liste.
 
-- Les sauts de ligne deviennent des espaces, et les salons s'affichent par leur nom, comme dans **Mise à jour groupée**.
-- Les propriétaires, tags, rappels et webhooks écrits là sont retirés, et TTM te dit ce qu'il a retiré : ils ont leurs propres boutons.
-- Un texte laissé vide, ou qui rendrait la liste trop longue, n'est pas enregistré.
+C'est la voie rapide quand un rappel arriverait trop tard et qu'une mention écrite à la main ne dirait pas de quelle tâche tu parles. Cocher puis décocher la tâche pour la faire sonner modifierait la liste et sa timeline : un Wizz ne change rien dans la tâche.
 
-Salons, liens et emoji dans le texte : voir [Modifier une liste à la main](/docs/writing-a-list/).
+- **Qui est mentionné :** le propriétaire, qu'il s'agisse d'une personne, d'un rôle ou du rôle créé par TTM pour plusieurs personnes. Ton nom dans le message est du texte simple : il n'avertit personne.
+- **Un Wizz toutes les 30 minutes** pour la même personne dans la même liste, quel que soit celui qui l'envoie. S'il est trop tôt, TTM te dit quand tu pourras en envoyer un autre. L'attente protège celui qui reçoit, même quand tu envoies des Wizz pour plusieurs tâches de suite à la même personne.
+- **Une tâche à toi** ne reçoit pas de Wizz : TTM te le dit. Un Wizz sert à rappeler quelque chose à quelqu'un d'autre. Si le propriétaire est un rôle dont tu fais partie, le Wizz part.
+- **Aucune tâche à rappeler :** le bouton reste gris et tu reçois une note. Un Wizz demande une tâche avec un propriétaire, pas encore terminée.
+- **Un rôle que personne ne peut mentionner** dans ce salon n'avertit personne, et TTM te dit comment y remédier.
+- **Le message reste dans le salon.** Cocher d'autres tâches ne le supprime pas, et il part même avec le [Mode de notification](/docs/configuration/#notification-mode) sur *Notifications désactivées*, car le Wizz est l'action elle-même. Avec la timeline allumée, une ligne dans le fil de la liste dit qui a envoyé un Wizz à qui.
+- **Qui peut l'utiliser :** celui qui peut utiliser la deuxième rangée, avec les mêmes permissions.
 
-Tant que le formulaire est ouvert, la liste est verrouillée pour les autres. Enregistrer la déverrouille ; la ✕ non : voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked).
+**Il n'y a pas de rouge** : un Wizz envoyé ne se reprend pas.
 
-**Rouge** supprime la tâche. Supprimer un groupe qui a des sous-tâches te demande d'abord confirmation. Ses sous-tâches restent en place : elles rejoignent le groupe au-dessus, ou deviennent des tâches s'il n'y en a pas. Tu ne peux pas supprimer la dernière tâche : utilise **Supprimer la liste** ou **Sceller la liste** dans [Autre](/docs/the-task-list/#whats-inside-more).
+**Pour changer ou supprimer une tâche**, la deuxième rangée ne suffit plus : utilise [Mise à jour groupée](/docs/the-task-list/#bulk-update), qui montre toute la liste. Dans l'Activity, le [panneau d'une tâche](/docs/activity-list/#the-panel-of-a-task) a toujours **Contenu**, et aussi le Wizz.
 
 ## Propriétaire
 
@@ -162,7 +166,7 @@ Les webhooks sont une fonctionnalité [Premium](/docs/premium/).
 
 Clique sur **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> jusqu'à ce qu'il soit **bleu**, choisis le webhook dans le menu qui apparaît, puis choisis la tâche. Dès lors, terminer ou rouvrir cette tâche déclenche l'appel. Clique sur **Webhook** jusqu'à ce qu'il soit **rouge** et choisis la tâche pour retirer le lien.
 
-Les webhooks eux-mêmes se créent avec [/config webhook](/docs/config-webhook/), par celui qui gère le serveur. Le formulaire **Contenu** n'affiche pas le webhook d'une tâche, et retire celui que tu y écris, en te le disant. Dans **Mise à jour groupée**, il s'affiche sous forme de jeton : voir [Les webhooks dans le texte](/docs/writing-a-list/#webhooks-in-the-text).
+Les webhooks eux-mêmes se créent avec [/config webhook](/docs/config-webhook/), par celui qui gère le serveur. Dans **Mise à jour groupée**, le webhook d'une tâche s'affiche sous forme de jeton : voir [Les webhooks dans le texte](/docs/writing-a-list/#webhooks-in-the-text).
 
 ## Pour aller plus loin
 

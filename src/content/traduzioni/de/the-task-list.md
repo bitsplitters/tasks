@@ -1,7 +1,7 @@
 ---
 title: "Die Liste im Kanal"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, während jemand sie bearbeitet."
-fonte: 6ef51298ef09
+fonte: e4d196dfb02e
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -34,7 +34,7 @@ Diese Buttons berühren nie eine einzelne Aufgabe: Sie wirken auf die **ganze Li
 | Button | Was er tut |
 | :--- | :--- |
 | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> | Öffnet die Liste in der Activity, einem Fenster in Discord, in dem du gemeinsam mit anderen daran arbeitest. Siehe [Die Activity](/docs/activity/). |
-| **Sammelbearbeitung** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Bearbeitet den Titel und die ganze Liste als Text, in einem Formular. Für eine einzelne Aufgabe nutze die [zweite Reihe](#row-2--acts-on-a-single-task). Siehe [Sammelbearbeitung](#bulk-update). |
+| **Sammelbearbeitung** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Bearbeitet den Titel und die ganze Liste als Text, in einem Formular. Für den Besitzer, die Tags, die Erinnerung oder den Webhook einer einzelnen Aufgabe nutze die [zweite Reihe](#row-2--acts-on-a-single-task). Siehe [Sammelbearbeitung](#bulk-update). |
 | **Liste bereinigen** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Entfernt nach einer Bestätigung jede erledigte Aufgabe. |
 | **Alle wieder öffnen** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Setzt jede erledigte Aufgabe wieder auf offen. Du kannst auch ihre Erinnerungen auf ein neues Datum verschieben. |
 | **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> | Öffnet ein Panel mit den Aktionen, die du seltener brauchst: die Anleitung in Discord und Klonen, Herunterladen, Versiegeln oder Löschen der Liste. Wenn die Liste gesperrt ist, entsperrst du sie hier. |
@@ -89,7 +89,7 @@ Das Dropdown bietet Textkanäle und Sprachkanäle an. Was ein Klon behält und d
 
 ## Reihe 2: wirkt auf eine einzelne Aufgabe
 
-Die zweite Reihe hat fünf Buttons (Inhalt, Besitzer, Tag, Erinnerung und Webhook) und jeder ist ein Schalter mit drei Zuständen: aus, bearbeiten oder löschen. Schalte einen ein und wähle dann die Aufgabe. Jeder Button, seine Formulare und seine Menüs: [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
+Die zweite Reihe hat fünf Buttons (Anstupser, Besitzer, Tag, Erinnerung und Webhook). Besitzer, Tag, Erinnerung und Webhook sind Schalter mit drei Zuständen: aus, bearbeiten oder löschen; der Anstupser hat nur aus und an. Schalte einen ein und wähle dann die Aufgabe. Um den Text einer Aufgabe zu ändern oder zu löschen, nimm **Sammelbearbeitung** (erste Reihe). Jeder Button, seine Formulare und seine Menüs: [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
 
 ## Wenn die Liste gesperrt ist
 
@@ -125,7 +125,7 @@ Wird die Liste gesperrt oder versiegelt, bevor du Bereinigen oder Wieder öffnen
 
 ## Wie es weitergeht
 
-- [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/): die zweite Reihe, also Inhalt, Besitzer, Tags, Erinnerung und Webhook.
+- [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/): die zweite Reihe, also Anstupser, Besitzer, Tags, Erinnerung und Webhook.
 - [Die Activity](/docs/activity/): gemeinsam an einer Liste arbeiten, in einem Fenster in Discord.
 - [Eine Liste von Hand bearbeiten](/docs/writing-a-list/): Erwähnungen, Besitzer, Links und Erinnerungen im Text der Sammelbearbeitung.
 - [/config app](/docs/configuration/): Benachrichtigungen, Verlauf und Berechtigungen steuern.

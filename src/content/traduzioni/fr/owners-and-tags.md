@@ -1,7 +1,7 @@
 ---
 title: "Propriétaires et tags"
 description: "À qui appartient une tâche, qui elle mentionne, et les rôles que TTM crée quand plusieurs personnes possèdent une tâche."
-fonte: 32af5b22a9d3
+fonte: be4b89e1b11a
 ---
 
 Une tâche peut avoir un **propriétaire** et plusieurs **tags**. Le propriétaire est celui ou celle à qui la tâche appartient : la personne qui peut la cocher et qui reçoit son rappel. Les tags sont les utilisateurs et les rôles mentionnés sur la tâche, par exemple les personnes à prévenir quand elle est terminée.
@@ -25,6 +25,8 @@ Tu ne peux pas mélanger personnes et rôles, et tu ne peux choisir qu'un seul r
 **Pour prendre une tâche toi-même**, dans le salon : clique sur **Propriétaire** jusqu'à ce qu'il devienne bleu, puis choisis la tâche sans choisir personne. Ça marche sur une tâche sans propriétaire. Une tâche qui en a déjà un ne change que si tu te choisis toi-même dans le menu : voir [Propriétaire](/docs/channel-tasks/#owner).
 
 **Celui ou celle qui reçoit une tâche de quelqu'un d'autre est mentionné** dans la notification du salon, donc Discord le prévient : une personne, ou tous les membres du rôle. Dans l'Activity, la mention arrive avec le récapitulatif à la fin de la session.
+
+**Pour rappeler sa tâche à un propriétaire**, appuie sur **Wizz** <img class="inline-ic" src="/icons/nudge.png" alt="" /> et choisis la tâche : TTM mentionne le propriétaire dans le salon, sans rien cocher. Voir [Wizz](/docs/channel-tasks/#nudge).
 
 **Retirer le propriétaire retire aussi son rappel**, car plus personne ne peut le recevoir. Si le rappel ne s'est pas encore déclenché, TTM te demande d'abord de confirmer.
 

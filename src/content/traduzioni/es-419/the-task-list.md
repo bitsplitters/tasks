@@ -1,7 +1,7 @@
 ---
 title: "La lista en el canal"
 description: "El mensaje de la lista en un canal de Discord: el selector de marcado, la primera fila de botones, Más y qué pasa mientras alguien la edita."
-fonte: 6ef51298ef09
+fonte: e4d196dfb02e
 ---
 
 Cuando una lista existe, TTM muestra un **selector de marcado** y **dos filas de botones** debajo. Casi nada aquí necesita un comando: basta con hacer clic. La primera fila actúa sobre toda la lista y se explica aquí. La segunda actúa sobre una sola tarea: consulta [Editar una tarea en el canal](/docs/channel-tasks/).
@@ -34,7 +34,7 @@ Estos botones nunca tocan una sola tarea: actúan sobre **toda la lista**. Qué 
 | Botón | Qué hace |
 | :--- | :--- |
 | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> | Abre la lista en la Activity, una ventana dentro de Discord donde trabajan en ella juntos. Consulta [La Activity](/docs/activity/). |
-| **Actualización en bloque** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Edita el título y toda la lista como texto, en un único formulario. Para una sola tarea, usa la [segunda fila](#row-2--acts-on-a-single-task). Consulta [Actualización en bloque](#bulk-update). |
+| **Actualización en bloque** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Edita el título y toda la lista como texto, en un único formulario. Para el propietario, las etiquetas, el recordatorio o el webhook de una sola tarea, usa la [segunda fila](#row-2--acts-on-a-single-task). Consulta [Actualización en bloque](#bulk-update). |
 | **Limpiar lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Quita todas las tareas completadas, tras una confirmación. |
 | **Reabrir todo** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Devuelve a pendientes todas las tareas completadas. También puedes mover sus recordatorios a una nueva fecha. |
 | **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> | Abre un panel con las acciones que necesitas menos a menudo: la guía dentro de Discord y clonar, descargar, sellar o eliminar la lista. Cuando la lista está bloqueada, se desbloquea desde aquí. |
@@ -89,7 +89,7 @@ El menú desplegable ofrece los canales de texto y los canales de voz. Qué cons
 
 ## Fila 2: actúa sobre una sola tarea
 
-La segunda fila tiene cinco botones (Contenido, Propietario, Etiqueta, Recordatorio y Webhook) y cada uno es un interruptor de tres estados: apagado, editar o eliminar. Enciende uno y después elige la tarea. Cada botón, sus formularios y sus menús: [Editar una tarea en el canal](/docs/channel-tasks/).
+La segunda fila tiene cinco botones (Zumbido, Propietario, Etiqueta, Recordatorio y Webhook). Propietario, Etiqueta, Recordatorio y Webhook son interruptores de tres estados: apagado, editar o eliminar; el Zumbido tiene solo apagado y encendido. Enciende uno y después elige la tarea. Para cambiar o eliminar el texto de una tarea, usa **Actualización en bloque** (primera fila). Cada botón, sus formularios y sus menús: [Editar una tarea en el canal](/docs/channel-tasks/).
 
 ## Cuando la lista está bloqueada
 
@@ -125,7 +125,7 @@ Si la lista se bloquea o se sella antes de que confirmes Limpiar o Reabrir, no c
 
 ## Adónde ir después
 
-- [Editar una tarea en el canal](/docs/channel-tasks/): la segunda fila, es decir, contenido, propietario, etiquetas, recordatorio y webhook.
+- [Editar una tarea en el canal](/docs/channel-tasks/): la segunda fila, es decir, zumbido, propietario, etiquetas, recordatorio y webhook.
 - [La Activity](/docs/activity/): trabajen juntos en una lista, en una ventana dentro de Discord.
 - [Editar una lista a mano](/docs/writing-a-list/): menciones, propietarios, enlaces y recordatorios en el texto de Actualización en bloque.
 - [/config app](/docs/configuration/): controla notificaciones, historial y permisos.

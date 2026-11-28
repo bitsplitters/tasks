@@ -44,6 +44,6 @@ If notifications are off on the server, or TTM can't post in that channel, the w
 
 The link lives in the task itself, as the reserved token `{{wb=…}}`. You see it in **Bulk update** and in **Edit the list**: see [Webhooks in the text](/docs/writing-a-list/#webhooks-in-the-text).
 
-The **Content** form of a single task doesn't show the token, and removes one you type there, telling you.
+The **Content** form of the task panel in the Activity doesn't show the token, and removes one you type there, telling you.
 
 A task's text can also carry **free variables**: write `{{key=value}}` anywhere in it, and the webhook can use `{{key}}`. So one webhook can send different values for each task. See [Tokens](/docs/config-webhook/#tokens).

@@ -1,7 +1,7 @@
 ---
 title: "Proprietários e tags"
 description: "A quem uma tarefa pertence, quem ela menciona e os cargos que o TTM cria quando várias pessoas são donas de uma tarefa."
-fonte: 32af5b22a9d3
+fonte: be4b89e1b11a
 ---
 
 Uma tarefa pode ter um **proprietário** e várias **tags**. O proprietário é a quem a tarefa pertence: quem pode marcá-la e quem recebe o lembrete dela. As tags são os usuários e cargos mencionados na tarefa, por exemplo as pessoas a avisar quando ela for concluída.
@@ -25,6 +25,8 @@ Você não pode misturar pessoas e cargos, e pode escolher no máximo um cargo: 
 **Para pegar uma tarefa para você**, no canal: clique em **Proprietário** até ele ficar azul e depois escolha a tarefa sem escolher ninguém. Funciona em uma tarefa sem proprietário. Uma tarefa que já tem proprietário só muda se você escolher a si mesmo no menu: veja [Proprietário](/docs/channel-tasks/#owner).
 
 **Quem recebe uma tarefa de outra pessoa é mencionado** na notificação no canal, então o Discord o avisa: uma pessoa, ou todos do cargo. Na Activity, a menção chega com o resumo no fim da sessão.
+
+**Para lembrar um proprietário da tarefa dele**, aperte **Chamar a atenção** <img class="inline-ic" src="/icons/nudge.png" alt="" /> e escolha a tarefa: o TTM menciona o proprietário no canal, sem marcar nada. Veja [Chamar a atenção](/docs/channel-tasks/#nudge).
 
 **Remover o proprietário remove também o lembrete dele**, porque não sobra ninguém para recebê-lo. Se o lembrete ainda não disparou, o TTM pede que você confirme antes.
 

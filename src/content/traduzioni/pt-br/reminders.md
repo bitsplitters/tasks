@@ -1,7 +1,7 @@
 ---
 title: "Lembretes"
 description: "Associe um horário a uma tarefa para o TTM avisar o proprietário na hora certa: quem recebe, fusos horários, repetições."
-fonte: 6ce351a678ab
+fonte: abc6d2914854
 ---
 
 Um lembrete faz da tarefa algo que lembra *você*, em vez do contrário. Você o define uma vez, e o TTM cuida dos avisos. Você adiciona um com **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" />: no canal, na segunda linha embaixo da lista; na Activity, no painel de uma tarefa.
@@ -18,6 +18,8 @@ Um lembrete faz da tarefa algo que lembra *você*, em vez do contrário. Você o
   A partir daí, só você e quem tem *Gerenciar mensagens* no canal podem marcar essa tarefa. Para dá-la a outra pessoa, defina o proprietário antes ou depois de criar o lembrete: veja [Proprietários e tags](/docs/owners-and-tags/).
 - **Nada muda até você salvar.** Quando você edita um lembrete, Salvar continua desligado até você mudar a data ou a recorrência.
 - **Remover o proprietário remove o lembrete**, porque não sobra ninguém para recebê-lo.
+
+**Precisa agora?** Um lembrete espera a data dele. Para lembrar na hora o proprietário de uma tarefa, use [Chamar a atenção](/docs/channel-tasks/#nudge): uma menção no canal, com a tarefa e um link para a lista.
 
 Nada chegou? O proprietário precisa aceitar mensagens diretas de membros desse servidor: veja [Lembretes por mensagem direta](/docs/known-limits/#reminders-by-direct-message).
 

@@ -1,7 +1,7 @@
 ---
 title: Modificare una lista a mano
 description: Modifica una lista scrivendo il suo testo, per cambiare molte cose insieme o incollare una lista da un'altra parte. Per tutto il resto usa i pulsanti, che sono più semplici e non fanno sbagliare.
-fonte: aec2f211a2a9
+fonte: 67a318b551e0
 ---
 
 Questa pagina è per quando preferisci cambiare tu il testo di una lista, in **Aggiornamento in blocco** nel canale o in **Modifica la lista** nell'Activity.
@@ -10,7 +10,7 @@ I pulsanti fanno le stesse cose senza errori: **Proprietario**, **Tag**, **Prome
 
 Il trattino e gli spazi che fanno task e subtask sono in [Crea la tua prima lista](/docs/getting-started/#2-create-your-first-list). Lo stesso testo è in `/crea-lista`, in **Nuova lista** nell'Activity e nel file che ti dà **Download**.
 
-Nella form **Contenuto** di un singolo task, proprietario, tag, promemoria e webhook hanno i loro pulsanti: la form toglie un proprietario, un promemoria o un webhook che scrivi e te lo dice.
+Nella form **Contenuto** del pannello del task nell'Activity, proprietario, tag, promemoria e webhook hanno i loro pulsanti: la form toglie un proprietario, un promemoria o un webhook che scrivi e te lo dice.
 
 <div class="howto"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#bulk-update"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">Aggiornamento in blocco, nella prima riga sotto la lista.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#edit-the-list"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Modifica la lista, in alto nella lista.</span></a></div></div>
 
@@ -121,7 +121,7 @@ Il pulsante **Proprietario** imposta il proprietario di un task per te: vedi [Pr
 - **Nel resto del task** un nome seguito dai due punti resta testo semplice: in `chiedi a @Ava: le chiavi` nessuno viene menzionato. Per menzionare Ava lì, lascia uno spazio prima dei due punti: `@Ava :`.
 - **Il nome del proprietario** va dalla `@` ai due punti, quindi `@Ava Rossi:` è un errore anche quando TTM conosce Ava.
 - **Un nome che TTM non conosce** è un errore al posto del proprietario. TTM non salva nulla e il messaggio dice di scegliere il proprietario con il pulsante **Proprietario** o di scrivere il suo codice.
-- **Per iniziare un task con `@parola:` come testo semplice**, vedi [Scrivere @ senza una menzione](#writing--without-a-mention). La form Contenuto non ha un proprietario, quindi lì `@parola:` resta testo semplice.
+- **Per iniziare un task con `@parola:` come testo semplice**, vedi [Scrivere @ senza una menzione](#writing--without-a-mention). La form **Contenuto** del pannello del task nell'Activity non ha un proprietario, quindi lì `@parola:` resta testo semplice.
 
 ## Collegare i canali
 
@@ -164,7 +164,7 @@ Un task può mostrare l'emoji di un pulsante della lista, come fanno le lezioni 
 | :--- | :---: | :--- |
 | `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Proprietario** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
 | `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Contenuto** <img class="inline-ic" src="/icons/task.png" alt="" /> |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Contenuto** <img class="inline-ic" src="/icons/task.png" alt="" /> nel pannello del task dell'Activity |
 | `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> |
 | `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
 

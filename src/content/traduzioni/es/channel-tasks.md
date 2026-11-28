@@ -1,28 +1,28 @@
 ---
 title: "Editar una tarea en el canal"
-description: "La segunda fila de botones bajo la lista — Contenido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: 2d23fdacb892
+description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
+fonte: fc33f4cf081b
 ---
 
-La segunda fila bajo la lista actúa sobre **una tarea a la vez**: su texto, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
+La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
 
 ## La segunda fila
 
-Cada botón de la segunda fila es un **interruptor de tres estados**. Haz clic para pasar por los mismos colores que usa Discord en sus botones:
+Cada botón de la segunda fila es un **interruptor**: el **Zumbido** tiene dos estados, los demás tres. Haz clic para pasar por los mismos colores que usa Discord en sus botones:
 
 - <span class="c-grey">Gris</span> — apagado.
 - <span class="c-blue">Azul</span> — activo en modo <span class="c-blue">edición</span>.
-- <span class="c-red">Rojo</span> — activo en modo <span class="c-red">eliminación</span>.
+- <span class="c-red">Rojo</span> — activo en modo <span class="c-red">eliminación</span>. El **Zumbido** no tiene rojo: no tiene nada que quitar.
 
 El procedimiento es siempre el mismo: **pon un botón en azul o en rojo y luego elige la tarea** en el [menú de marcado](/docs/the-task-list/#the-check-selector). TTM aplica la acción a esa tarea.
 
-Mientras un botón está azul o rojo, el selector dice qué va a pasar, por ejemplo *Editar tarea* o *Eliminar tarea*; con todos los botones apagados dice *Marcar tarea*: elige ahí una tarea para marcarla o desmarcarla.
+Mientras un botón está azul o rojo, el selector dice qué va a pasar, por ejemplo *Editar tarea*, *Eliminar tarea* o *Enviar un zumbido al propietario*; con todos los botones apagados dice *Marcar tarea*: elige ahí una tarea para marcarla o desmarcarla.
 
-Hasta que hayas elegido una tarea así una vez, poner **Contenido** o **Recordatorio** en azul o en rojo te envía un mensaje que solo ves tú. Dice qué tarea elegir y qué hace volver a pulsar el botón. Cuando ya has elegido una tarea con un botón de la segunda fila encendido, el mensaje deja de salir, en todos los servidores.
+Hasta que hayas elegido una tarea así una vez, poner **Zumbido** o **Recordatorio** en azul o en rojo te envía un mensaje que solo ves tú. Dice qué tarea elegir y qué hace volver a pulsar el botón. Cuando ya has elegido una tarea con un botón de la segunda fila encendido, el mensaje deja de salir, en todos los servidores.
 
 | Botón | <span class="c-blue">Azul (editar)</span> | <span class="c-red">Rojo (eliminar)</span> |
 | :--- | :--- | :--- |
-| [**Contenido**](#content) <img class="inline-ic" src="/icons/task.png" alt="" /> | Cambia el texto de la tarea, en un formulario. | Elimina la tarea. |
+| [**Zumbido**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Le recuerda al instante la tarea a su propietario, con una mención en el canal. | — |
 | [**Propietario**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Fija o cambia el propietario: una persona o un rol. Con [Premium](/docs/premium/), también varias personas. | Quita el propietario, y su recordatorio también. |
 | [**Etiqueta**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Fija los usuarios y roles a los que avisar, varios a la vez. | Quita todas las etiquetas de la tarea. |
 | [**Recordatorio**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Añade o edita un recordatorio. | Quita el recordatorio. |
@@ -32,21 +32,25 @@ Con **Propietario**, **Etiqueta**, **Recordatorio** o **Webhook** en rojo, el se
 
 Si ninguna tarea tiene algo que quitar, el selector está apagado y lo dice, por ejemplo *Ningún propietario que quitar*, y recibes una nota sobre cómo añadir uno.
 
-Después de usar **Propietario**, **Etiqueta** o **Recordatorio**, el botón vuelve a gris, o se queda encendido para la tarea siguiente: lo decide tu servidor, con **Mantener el estado tras la selección** en el menú **Comportamiento** de [/config app](/docs/configuration/#keep-the-state-after-a-selection). Mantener el estado cambia lo que pueden hacer Propietario y Etiqueta: consulta [Propietario](#owner) y [Etiqueta](#tag).
+Después de usar **Zumbido**, **Propietario**, **Etiqueta** o **Recordatorio**, el botón vuelve a gris, o se queda encendido para la tarea siguiente: lo decide tu servidor, con **Mantener el estado tras la selección** en el menú **Comportamiento** de [/config app](/docs/configuration/#keep-the-state-after-a-selection). Mantener el estado cambia lo que pueden hacer Propietario y Etiqueta: consulta [Propietario](#owner) y [Etiqueta](#tag).
 
-## Contenido
+## Zumbido
 
-**Azul** abre un formulario con el texto de la tarea. Sus etiquetas no están en el formulario: se quedan en la tarea, al final del texto, y el botón **Etiqueta** las cambia.
+El **azul** le recuerda al instante su tarea al propietario. Haz clic en **Zumbido** hasta que se ponga azul y elige después la tarea en el selector de marcado, que lista solo las tareas con propietario que aún no están terminadas. TTM envía al canal un mensaje que menciona al propietario, con el texto de la tarea y un botón que abre la lista.
 
-- Los saltos de línea se convierten en espacios, y los canales se muestran por su nombre, como en **Actualización en bloque**.
-- Los propietarios, etiquetas, recordatorios y webhooks que escribas ahí se quitan, y TTM te dice qué quitó: tienen sus propios botones.
-- Un texto vacío, o uno que dejaría la lista demasiado larga, no se guarda.
+Es el camino rápido cuando un recordatorio llegaría tarde y una mención escrita a mano no diría de qué tarea hablas. Marcar y desmarcar la tarea para que suene cambiaría la lista y su historial: un zumbido no cambia nada en la tarea.
 
-Canales, enlaces y emoji en el texto: consulta [Editar una lista a mano](/docs/writing-a-list/).
+- **A quién se menciona:** al propietario, sea una persona, un rol o el rol que TTM creó para varias personas. Tu nombre en el mensaje es texto sin más: no avisa a nadie.
+- **Un zumbido cada 30 minutos** para la misma persona en la misma lista, lo envíe quien lo envíe. Si es demasiado pronto, TTM te dice cuándo podrás enviar otro. La espera protege a quien lo recibe, incluso cuando envías zumbidos por varias tareas seguidas a la misma persona.
+- **Una tarea tuya** no recibe zumbido: TTM te lo dice. Un zumbido sirve para recordarle algo a otra persona. Si el propietario es un rol del que formas parte, el zumbido sale.
+- **Ninguna tarea a la que enviar un zumbido:** el botón se queda gris y recibes una nota. Un zumbido necesita una tarea con propietario que aún no esté terminada.
+- **Un rol que nadie puede mencionar** en ese canal no avisa a nadie, y TTM te dice cómo arreglarlo.
+- **El mensaje se queda en el canal.** Marcar otras tareas no lo borra, y sale incluso con el [Modo de notificación](/docs/configuration/#notification-mode) en *Notificaciones desactivadas*, porque el zumbido es la acción misma. Con el historial activado, una línea en el hilo de la lista dice quién envió un zumbido a quién.
+- **Quién puede usarlo:** quien puede usar la segunda fila, con los mismos permisos.
 
-Mientras el formulario está abierto, la lista queda bloqueada para los demás. Guardar la desbloquea; la ✕ no: consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+**No hay rojo**: un zumbido enviado no se puede retirar.
 
-**Rojo** elimina la tarea. Eliminar un grupo con subtareas te lo pregunta antes. Sus subtareas se quedan en su sitio: pasan al grupo de arriba, o se convierten en tareas si no hay ninguno. No puedes eliminar la última tarea: usa **Eliminar lista** o **Sellar lista** en [Más](/docs/the-task-list/#whats-inside-more).
+**Para cambiar o eliminar una tarea**, la segunda fila ya no basta: usa [Actualización en bloque](/docs/the-task-list/#bulk-update), que muestra toda la lista. En la Activity, el [panel de una tarea](/docs/activity-list/#the-panel-of-a-task) sigue teniendo **Contenido**, y también el Zumbido.
 
 ## Propietario
 
@@ -162,7 +166,7 @@ Los webhooks son una función [Premium](/docs/premium/).
 
 Haz clic en **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> hasta que se ponga **azul**, elige el webhook en el selector que aparece y luego elige la tarea. A partir de entonces, completar o reabrir esa tarea dispara la llamada. Haz clic en **Webhook** hasta que se ponga **rojo** y elige la tarea para quitar el vínculo.
 
-Los webhooks en sí se crean con [/config webhook](/docs/config-webhook/), por quien gestiona el servidor. El formulario **Contenido** no muestra el webhook de una tarea, y quita el que escribas ahí, avisándote. En **Actualización en bloque** se muestra como un token: consulta [Webhooks en el texto](/docs/writing-a-list/#webhooks-in-the-text).
+Los webhooks en sí se crean con [/config webhook](/docs/config-webhook/), por quien gestiona el servidor. En **Actualización en bloque** el webhook de una tarea se muestra como un token: consulta [Webhooks en el texto](/docs/writing-a-list/#webhooks-in-the-text).
 
 ## Adónde ir después
 

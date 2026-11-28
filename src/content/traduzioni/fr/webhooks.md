@@ -1,7 +1,7 @@
 ---
 title: "Webhooks"
 description: "Déclenche un appel HTTP quand une tâche est terminée ou rouverte : connecte TTM à n'importe quoi."
-fonte: 1b865a3d554e
+fonte: 5a732b33ec54
 ---
 
 Les webhooks permettent à une tâche de parler avec le monde extérieur. Associes-en un à une tâche : quand cette tâche est **terminée** ou **rouverte**, TTM envoie une requête HTTP. Elle peut aller vers un système de CI, un chat, une automatisation de tableur, ou tout ce qui accepte un appel.
@@ -42,6 +42,6 @@ Si les notifications sont désactivées sur le serveur, ou si TTM ne peut pas é
 
 L'association vit dans la tâche elle-même, sous la forme du jeton réservé `{{wb=…}}`. Tu le vois dans **Mise à jour groupée** et dans **Modifier la liste** : voir [Les webhooks dans le texte](/docs/writing-a-list/#webhooks-in-the-text).
 
-Le formulaire **Contenu** d'une seule tâche n'affiche pas le jeton, et retire celui que tu y écris, en te le disant.
+Le formulaire **Contenu** du panneau d'une tâche dans l'Activity n'affiche pas le jeton, et retire celui que tu y écris, en te le disant.
 
 Le texte d'une tâche peut aussi porter des **variables libres** : écris `{{clé=valeur}}` n'importe où dedans, et le webhook peut utiliser `{{clé}}`. Ainsi, un seul webhook peut envoyer des valeurs différentes pour chaque tâche. Voir [Jetons](/docs/config-webhook/#tokens).

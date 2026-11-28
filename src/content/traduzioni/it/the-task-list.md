@@ -1,7 +1,7 @@
 ---
 title: La lista nel canale
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede mentre qualcuno la modifica."
-fonte: 6ef51298ef09
+fonte: e4d196dfb02e
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -34,7 +34,7 @@ Questi pulsanti non toccano mai un singolo task: agiscono sull'**intera lista**.
 | Pulsante | Che cosa fa |
 | :--- | :--- |
 | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> | Apre la lista nell'Activity, una finestra dentro Discord dove ci lavorate insieme. Vedi [L'Activity](/docs/activity/). |
-| **Aggiornamento in blocco** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Modifica il titolo e l'intera lista come testo, in un unico modulo. Per un solo task usa la [seconda riga](#row-2--acts-on-a-single-task). Vedi [Aggiornamento in blocco](#bulk-update). |
+| **Aggiornamento in blocco** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Modifica il titolo e l'intera lista come testo, in un unico modulo. Per il proprietario, i tag, il promemoria o il webhook di un solo task usa la [seconda riga](#row-2--acts-on-a-single-task). Vedi [Aggiornamento in blocco](#bulk-update). |
 | **Pulisci lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Rimuove ogni task completato, dopo una conferma. |
 | **Riapri tutti** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Riporta da fare ogni task completato. Puoi anche spostare i loro promemoria a una nuova data. |
 | **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> | Apre un pannello con le azioni che ti servono meno spesso: la guida dentro Discord e clonare, scaricare, sigillare o eliminare la lista. Quando la lista è bloccata, la sblocchi da qui. |
@@ -89,7 +89,7 @@ Il menu a tendina offre i canali di testo e i canali vocali. Che cosa conserva u
 
 ## Riga 2: agisce su un singolo task
 
-La seconda riga ha cinque pulsanti (Contenuto, Proprietario, Tag, Promemoria e Webhook) e ognuno è un interruttore a tre stati: spento, modifica o elimina. Accendine uno e poi scegli il task. Ogni pulsante, i suoi moduli e i suoi menu: [Modificare un task nel canale](/docs/channel-tasks/).
+La seconda riga ha cinque pulsanti (Trillo, Proprietario, Tag, Promemoria e Webhook). Proprietario, Tag, Promemoria e Webhook sono interruttori a tre stati: spento, modifica o elimina; il Trillo ha solo spento e acceso. Accendine uno e poi scegli il task. Per cambiare o eliminare il testo di un task usa **Aggiornamento in blocco** (prima riga). Ogni pulsante, i suoi moduli e i suoi menu: [Modificare un task nel canale](/docs/channel-tasks/).
 
 ## Quando la lista è bloccata
 
@@ -125,7 +125,7 @@ Se la lista viene bloccata o sigillata prima che tu confermi Pulisci o Riapri, n
 
 ## Dove andare dopo
 
-- [Modificare un task nel canale](/docs/channel-tasks/): la seconda riga, cioè contenuto, proprietario, tag, promemoria e webhook.
+- [Modificare un task nel canale](/docs/channel-tasks/): la seconda riga, cioè trillo, proprietario, tag, promemoria e webhook.
 - [L'Activity](/docs/activity/): lavorate insieme su una lista, in una finestra dentro Discord.
 - [Modificare una lista a mano](/docs/writing-a-list/): menzioni, proprietari, link e promemoria nel testo di Aggiornamento in blocco.
 - [/config app](/docs/configuration/): controlla notifiche, cronologia e permessi.

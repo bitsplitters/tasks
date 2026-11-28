@@ -1,7 +1,7 @@
 ---
 title: "Webhooks"
 description: "Löse einen HTTP-Aufruf aus, wenn eine Aufgabe erledigt oder wieder geöffnet wird — verbinde TTM mit allem."
-fonte: 1b865a3d554e
+fonte: 5a732b33ec54
 ---
 
 Mit Webhooks kann eine Aufgabe mit der Außenwelt sprechen. Verknüpfe einen mit einer Aufgabe: Wenn diese Aufgabe **erledigt** oder **wieder geöffnet** wird, sendet TTM eine HTTP-Anfrage. Sie kann an ein CI-System gehen, an einen Chat, an eine Tabellenautomatisierung oder an alles andere, was einen Aufruf annimmt.
@@ -42,6 +42,6 @@ Wenn Benachrichtigungen auf dem Server aus sind oder TTM in diesem Kanal nicht s
 
 Die Verknüpfung steckt in der Aufgabe selbst, als reserviertes Token `{{wb=…}}`. Du siehst es in **Sammelbearbeitung** und in **Liste bearbeiten**: siehe [Webhooks im Text](/docs/writing-a-list/#webhooks-in-the-text).
 
-Das Formular **Inhalt** einer einzelnen Aufgabe zeigt das Token nicht an und entfernt eines, das du dort eingibst, und sagt es dir.
+Das Formular **Inhalt** des Aufgaben-Panels in der Activity zeigt das Token nicht an und entfernt eines, das du dort eingibst, und sagt es dir.
 
 Der Text einer Aufgabe kann auch **freie Variablen** enthalten: Schreib `{{schluessel=wert}}` an eine beliebige Stelle, und der Webhook kann `{{schluessel}}` verwenden. So kann ein einziger Webhook für jede Aufgabe andere Werte senden. Siehe [Tokens](/docs/config-webhook/#tokens).

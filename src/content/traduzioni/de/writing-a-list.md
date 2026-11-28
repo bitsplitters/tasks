@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: aec2f211a2a9
+fonte: 67a318b551e0
 ---
 
 Diese Seite ist für den Fall, dass du den Text einer Liste lieber selbst änderst, in **Sammelbearbeitung** im Kanal oder in **Liste bearbeiten** in der Activity.
@@ -10,7 +10,7 @@ Die Buttons machen dasselbe ohne Fehler: **Besitzer**, **Tag**, **Erinnerung** u
 
 Der Strich und die Leerzeichen, die Aufgaben und Unteraufgaben machen, stehen unter [Erstelle deine erste Liste](/docs/getting-started/#2-create-your-first-list). Derselbe Text steht in `/liste-erstellen`, in **Neue Liste** in der Activity und in der Datei, die **Herunterladen** dir gibt.
 
-Im Formular **Inhalt** einer einzelnen Aufgabe haben Besitzer, Tags, Erinnerung und Webhook ihre eigenen Buttons: Das Formular entfernt einen Besitzer, eine Erinnerung oder einen Webhook, den du tippst, und sagt es dir.
+Im Formular **Inhalt** des Aufgaben-Panels in der Activity haben Besitzer, Tags, Erinnerung und Webhook ihre eigenen Buttons: Das Formular entfernt einen Besitzer, eine Erinnerung oder einen Webhook, den du tippst, und sagt es dir.
 
 <div class="howto"><div class="howto-t">So geht's</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#bulk-update"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Im Kanal</span><span class="howto-d">Sammelbearbeitung, in der ersten Reihe unter der Liste.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#edit-the-list"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In der Activity</span><span class="howto-d">Liste bearbeiten, oben in der Liste.</span></a></div></div>
 
@@ -121,7 +121,7 @@ Der Button **Besitzer** legt den Besitzer einer Aufgabe für dich fest: Siehe [B
 - **Im Rest der Aufgabe** bleibt ein Name mit Doppelpunkt einfacher Text: In `frag @Ava: die Schlüssel` wird niemand erwähnt. Um Ava dort zu erwähnen, lass vor dem Doppelpunkt ein Leerzeichen: `@Ava :`.
 - **Der Name des Besitzers** reicht vom `@` bis zum Doppelpunkt, also ist `@Ava Rossi:` ein Fehler, auch wenn TTM Ava kennt.
 - **Ein Name, den TTM nicht kennt**, ist an der Stelle des Besitzers ein Fehler. TTM speichert nichts, und die Nachricht sagt, du sollst den Besitzer mit dem Button **Besitzer** wählen oder seinen Code schreiben.
-- **Um eine Aufgabe mit `@Wort:` als einfachem Text zu beginnen**, siehe [@ ohne Erwähnung schreiben](#writing--without-a-mention). Das Formular **Inhalt** hat keinen Besitzer, also bleibt dort `@Wort:` einfacher Text.
+- **Um eine Aufgabe mit `@Wort:` als einfachem Text zu beginnen**, siehe [@ ohne Erwähnung schreiben](#writing--without-a-mention). Das Formular **Inhalt** des Aufgaben-Panels in der Activity hat keinen Besitzer, also bleibt dort `@Wort:` einfacher Text.
 
 ## Kanäle verlinken
 
@@ -164,7 +164,7 @@ Eine Aufgabe kann das Emoji eines Listen-Buttons zeigen, wie es die Lektionen de
 | :--- | :---: | :--- |
 | `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Besitzer** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
 | `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Inhalt** <img class="inline-ic" src="/icons/task.png" alt="" /> |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Inhalt** <img class="inline-ic" src="/icons/task.png" alt="" /> im Aufgaben-Panel der Activity |
 | `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> |
 | `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
 

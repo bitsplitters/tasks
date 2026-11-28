@@ -1,7 +1,7 @@
 ---
 title: "Recordatorios"
 description: "Asocia un horario a una tarea para que TTM avise a su propietario a tiempo: quién lo recibe, zonas horarias, repeticiones."
-fonte: 6ce351a678ab
+fonte: abc6d2914854
 ---
 
 Un recordatorio convierte una tarea en algo que te recuerda *a ti*, en lugar de al revés. Lo configuras una vez; TTM se encarga de los avisos. Se añade con **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" />: en el canal, en la segunda fila bajo la lista; en la Activity, en el panel de una tarea.
@@ -18,6 +18,8 @@ Un recordatorio convierte una tarea en algo que te recuerda *a ti*, en lugar de 
   Desde entonces, solo tú y quien tenga *Gestionar mensajes* en el canal pueden marcar esa tarea. Para dársela a otra persona, fija el propietario antes o después de crear el recordatorio: consulta [Propietarios y etiquetas](/docs/owners-and-tags/).
 - **No cambia nada hasta que guardas.** Cuando editas un recordatorio, Guardar se queda apagado hasta que cambies la fecha o la recurrencia.
 - **Quitar el propietario quita el recordatorio**, porque no queda nadie que lo reciba.
+
+**¿Lo necesitas ya?** Un recordatorio espera a su fecha. Para recordarle una tarea a su propietario al instante, usa el [Zumbido](/docs/channel-tasks/#nudge): una mención en el canal, con la tarea y un enlace a la lista.
 
 ¿No ha llegado nada? El propietario debe aceptar mensajes directos de los miembros de ese servidor: consulta [Recordatorios por mensaje directo](/docs/known-limits/#reminders-by-direct-message).
 

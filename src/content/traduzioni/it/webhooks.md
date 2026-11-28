@@ -1,7 +1,7 @@
 ---
 title: Webhook
 description: "Fai partire una chiamata HTTP quando un task viene completato o riaperto: collega TTM a qualsiasi cosa."
-fonte: 1b865a3d554e
+fonte: 5a732b33ec54
 ---
 
 I webhook permettono a un task di parlare con il mondo esterno. Collegane uno a un task: quando quel task viene **completato** o **riaperto**, TTM invia una richiesta HTTP. Può andare a un sistema di CI, a una chat, a un'automazione di fogli di calcolo o a qualsiasi altra cosa che accetti una chiamata.
@@ -42,6 +42,6 @@ Se le notifiche sono spente sul server o TTM non può scrivere in quel canale, l
 
 Il collegamento sta nel task stesso, come token riservato `{{wb=…}}`. Lo vedi in **Aggiornamento in blocco** e in **Modifica la lista**: vedi [I webhook nel testo](/docs/writing-a-list/#webhooks-in-the-text).
 
-La form **Contenuto** di un singolo task non mostra il token e ne rimuove uno che scrivi lì, avvisandoti.
+La form **Contenuto** del pannello del task nell'Activity non mostra il token e ne rimuove uno che scrivi lì, avvisandoti.
 
 Il testo di un task può portare anche delle **variabili libere**: scrivi `{{chiave=valore}}` in un punto qualsiasi e il webhook può usare `{{chiave}}`. Così un solo webhook può inviare valori diversi per ogni task. Vedi [Token](/docs/config-webhook/#tokens).

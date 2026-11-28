@@ -1,7 +1,7 @@
 ---
 title: "La liste dans le salon"
 description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe pendant que quelqu'un la modifie."
-fonte: 6ef51298ef09
+fonte: e4d196dfb02e
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
@@ -34,7 +34,7 @@ Ces boutons ne touchent jamais une seule tâche : ils agissent sur la **liste e
 | Bouton | Ce qu'il fait |
 | :--- | :--- |
 | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> | Ouvre la liste dans l'Activity, une fenêtre dans Discord où vous travaillez dessus ensemble. Voir [L'Activity](/docs/activity/). |
-| **Mise à jour groupée** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Modifie le titre et toute la liste sous forme de texte, dans un seul formulaire. Pour une seule tâche, utilise la [deuxième rangée](#row-2--acts-on-a-single-task). Voir [Mise à jour groupée](#bulk-update). |
+| **Mise à jour groupée** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Modifie le titre et toute la liste sous forme de texte, dans un seul formulaire. Pour le propriétaire, les tags, le rappel ou le webhook d'une seule tâche, utilise la [deuxième rangée](#row-2--acts-on-a-single-task). Voir [Mise à jour groupée](#bulk-update). |
 | **Nettoyer la liste** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Retire toutes les tâches terminées, après une confirmation. |
 | **Tout rouvrir** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Remet à faire toutes les tâches terminées. Tu peux aussi déplacer leurs rappels à une nouvelle date. |
 | **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> | Ouvre un panneau avec les actions dont tu as moins souvent besoin : le guide dans Discord, et cloner, télécharger, sceller ou supprimer la liste. Quand la liste est verrouillée, c'est ici que tu la déverrouilles. |
@@ -89,7 +89,7 @@ Le menu déroulant propose les salons textuels et les salons vocaux. Ce que gard
 
 ## Rangée 2 : agit sur une seule tâche
 
-La deuxième rangée a cinq boutons (Contenu, Propriétaire, Tag, Rappel et Webhook) et chacun est un interrupteur à trois états : éteint, modifier ou supprimer. Allume-en un, puis choisis la tâche. Chaque bouton, ses formulaires et ses menus : [Modifier une tâche dans le salon](/docs/channel-tasks/).
+La deuxième rangée a cinq boutons (Wizz, Propriétaire, Tag, Rappel et Webhook). Propriétaire, Tag, Rappel et Webhook sont des interrupteurs à trois états : éteint, modifier ou supprimer ; le Wizz n'a que éteint et allumé. Allume-en un, puis choisis la tâche. Pour changer ou supprimer le texte d'une tâche, utilise **Mise à jour groupée** (première rangée). Chaque bouton, ses formulaires et ses menus : [Modifier une tâche dans le salon](/docs/channel-tasks/).
 
 ## Quand la liste est verrouillée
 
@@ -125,7 +125,7 @@ Si la liste est verrouillée ou scellée avant que tu confirmes Nettoyer ou Rouv
 
 ## Et ensuite
 
-- [Modifier une tâche dans le salon](/docs/channel-tasks/) : la deuxième rangée, avec le contenu, le propriétaire, les tags, le rappel et le webhook.
+- [Modifier une tâche dans le salon](/docs/channel-tasks/) : la deuxième rangée, avec le Wizz, le propriétaire, les tags, le rappel et le webhook.
 - [L'Activity](/docs/activity/) : travaillez ensemble sur une liste, dans une fenêtre à l'intérieur de Discord.
 - [Modifier une liste à la main](/docs/writing-a-list/) : mentions, propriétaires, liens et rappels dans le texte de Mise à jour groupée.
 - [/config app](/docs/configuration/) : contrôle les notifications, l'historique et les permissions.

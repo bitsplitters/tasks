@@ -1,7 +1,7 @@
 ---
 title: "Trabalhando em uma lista na Activity"
-description: "As caixas, a primeira linha, o painel de uma tarefa (Conteúdo, Proprietário, Tag, Lembrete e Webhook) e quem está editando o quê."
-fonte: 0f9b0e6b28e5
+description: "As caixas, a primeira linha, o painel de uma tarefa (Chamar a atenção, Conteúdo, Proprietário, Tag, Lembrete e Webhook) e quem está editando o quê."
+fonte: 381a1c1273ff
 ---
 
 Dentro da Activity, a lista é uma página própria: uma caixa na frente de cada tarefa, uma linha de botões no alto e um painel para cada tarefa. As regras são as do canal: proprietários, configurações do servidor, limites do plano. O que cada recurso faz: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/), [Ações da lista](/docs/list-actions/).
@@ -30,7 +30,7 @@ Quando uma marcação é recusada, um balão na caixa diz por quê: uma tarefa c
 
 ## O painel de uma tarefa
 
-**Toque no texto de uma tarefa** para abrir o painel dela, com o título *Escolha o que alterar na tarefa …*. Ele tem os cinco botões da segunda linha do canal: **Conteúdo**, **Proprietário**, **Tag**, **Lembrete** e **Webhook**. Cada um alterna entre três cores:
+**Toque no texto de uma tarefa** para abrir o painel dela, com o título *Escolha o que alterar na tarefa …*. Ele tem os botões da segunda linha do canal, **Chamar a atenção**, **Proprietário**, **Tag**, **Lembrete** e **Webhook**, e **Conteúdo**, que só existe aqui: no canal, o texto de uma tarefa se muda ou se exclui em **Atualização em bloco**. **Chamar a atenção** é um toque, explicado abaixo; cada um dos outros alterna entre três cores:
 
 - <span class="c-grey">Cinza</span> — desligado.
 - <span class="c-blue">Azul</span> — alterar: o painel mostra os campos e **Salvar**.
@@ -39,6 +39,12 @@ Quando uma marcação é recusada, um balão na caixa diz por quê: uma tarefa c
 Um terceiro toque deixa o botão cinza de novo. Nada acontece até você tocar em **Salvar** ou **Excluir**. Depois de uma ação, o painel continua na mesma tarefa, com os botões cinza, pronto para a próxima alteração. Ele fecha com **Fechar**, com um toque fora dele ou sozinho, depois de 30 segundos sem atividade.
 
 Enquanto o painel está aberto, a tarefa fica bloqueada para os outros: veja [Quem está editando o quê](#who-is-editing-what).
+
+## Chamar a atenção
+
+**Toque nele** para lembrar na hora o proprietário da tarefa: o TTM manda no canal da lista uma mensagem que o menciona, com a tarefa e um botão para a lista. Não há uma segunda cor nem nada para salvar: o painel diz *Chamada de atenção enviada*, e a tarefa fica como estava. Diferente das outras alterações, cujas menções chegam com o resumo no fim da sessão, a chamada de atenção sai na hora.
+
+Ela precisa de uma tarefa com proprietário que ainda não esteja concluída: sem isso, o painel avisa e não envia nada. Uma tarefa sua não recebe a chamada, porque ela serve para lembrar algo a outra pessoa; e a mesma pessoa pode receber uma chamada de atenção a cada 30 minutos em uma lista, como no canal: veja [Chamar a atenção](/docs/channel-tasks/#nudge).
 
 ## Conteúdo
 

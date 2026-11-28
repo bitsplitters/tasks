@@ -1,7 +1,7 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: aec2f211a2a9
+fonte: 67a318b551e0
 ---
 
 Cette page est pour quand tu préfères modifier toi-même le texte d'une liste, dans **Mise à jour groupée** dans le salon ou dans **Modifier la liste** dans l'Activity.
@@ -10,7 +10,7 @@ Les boutons font les mêmes choses sans erreurs : **Propriétaire**, **Tag**, *
 
 Le tiret et les espaces qui font les tâches et les sous-tâches sont dans [Crée ta première liste](/docs/getting-started/#2-create-your-first-list). Le même texte se trouve dans `/creer-liste`, dans **Nouvelle liste** dans l'Activity et dans le fichier que te donne **Télécharger**.
 
-Dans le formulaire **Contenu** d'une seule tâche, le propriétaire, les tags, le rappel et le webhook ont leurs propres boutons : le formulaire retire un propriétaire, un rappel ou un webhook que tu écris, et te le dit.
+Dans le formulaire **Contenu** du panneau d'une tâche dans l'Activity, le propriétaire, les tags, le rappel et le webhook ont leurs propres boutons : le formulaire retire un propriétaire, un rappel ou un webhook que tu écris, et te le dit.
 
 <div class="howto"><div class="howto-t">Comment faire</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#bulk-update"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Dans le salon</span><span class="howto-d">Mise à jour groupée, dans la première rangée sous la liste.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#edit-the-list"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Dans l'Activity</span><span class="howto-d">Modifier la liste, en haut de la liste.</span></a></div></div>
 
@@ -121,7 +121,7 @@ Le bouton **Propriétaire** définit le propriétaire d'une tâche pour toi : v
 - **Dans le reste de la tâche**, un nom suivi des deux-points reste du texte simple : dans `demander à @Ava: les clés`, personne n'est mentionné. Pour mentionner Ava à cet endroit, laisse une espace avant les deux-points : `@Ava :`.
 - **Le nom du propriétaire** va du `@` aux deux-points, donc `@Ava Rossi:` est une erreur même quand TTM connaît Ava.
 - **Un nom que TTM ne connaît pas** est une erreur à la place du propriétaire. TTM n'enregistre rien, et le message dit de choisir le propriétaire avec le bouton **Propriétaire** ou d'écrire son code.
-- **Pour commencer une tâche par `@mot:` en texte simple**, voir [Écrire @ sans mention](#writing--without-a-mention). Le formulaire Contenu n'a pas de propriétaire, donc là `@mot:` reste du texte simple.
+- **Pour commencer une tâche par `@mot:` en texte simple**, voir [Écrire @ sans mention](#writing--without-a-mention). Le formulaire **Contenu** du panneau d'une tâche dans l'Activity n'a pas de propriétaire, donc là `@mot:` reste du texte simple.
 
 ## Lier des salons
 
@@ -164,7 +164,7 @@ Une tâche peut afficher l'emoji d'un bouton de la liste, comme le font les leç
 | :--- | :---: | :--- |
 | `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Propriétaire** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
 | `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Contenu** <img class="inline-ic" src="/icons/task.png" alt="" /> |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Contenu** <img class="inline-ic" src="/icons/task.png" alt="" /> dans le panneau d'une tâche de l'Activity |
 | `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> |
 | `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
 

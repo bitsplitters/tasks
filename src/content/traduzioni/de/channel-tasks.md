@@ -1,28 +1,28 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
-description: "Die zweite Reihe von Buttons unter der Liste — Inhalt, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: 2d23fdacb892
+description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
+fonte: fc33f4cf081b
 ---
 
-Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: ihren Text, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
+Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
 
 ## Die zweite Reihe
 
-Jeder Button der zweiten Reihe ist ein **Schalter mit drei Zuständen**. Klicke ihn, um durch dieselben Farben zu wechseln, die Discord für seine Buttons nutzt:
+Jeder Button der zweiten Reihe ist ein **Schalter**: Der **Anstupser** hat zwei Zustände, die anderen drei. Klicke ihn, um durch dieselben Farben zu wechseln, die Discord für seine Buttons nutzt:
 
 - <span class="c-grey">Grau</span> — aus.
 - <span class="c-blue">Blau</span> — aktiv im <span class="c-blue">Bearbeiten</span>-Modus.
-- <span class="c-red">Rot</span> — aktiv im <span class="c-red">Löschen</span>-Modus.
+- <span class="c-red">Rot</span> — aktiv im <span class="c-red">Löschen</span>-Modus. Der **Anstupser** hat kein Rot: Er hat nichts zu entfernen.
 
 Der Ablauf ist immer derselbe: **Schalte einen Button auf blau oder rot, dann wähle die Aufgabe** im [Abhak-Menü](/docs/the-task-list/#the-check-selector). TTM wendet die Aktion auf diese Aufgabe an.
 
-Solange ein Button blau oder rot ist, sagt das Menü, was passieren wird, zum Beispiel *Aufgabe bearbeiten* oder *Aufgabe löschen*; sind alle Buttons aus, sagt es *Aufgabe abhaken*: Wähle dort eine Aufgabe, um sie abzuhaken oder den Haken zu entfernen.
+Solange ein Button blau oder rot ist, sagt das Menü, was passieren wird, zum Beispiel *Aufgabe bearbeiten*, *Aufgabe löschen* oder *Besitzer anstupsen*; sind alle Buttons aus, sagt es *Aufgabe abhaken*: Wähle dort eine Aufgabe, um sie abzuhaken oder den Haken zu entfernen.
 
-Bis du auf diese Weise einmal eine Aufgabe gewählt hast, schickt dir **Inhalt** oder **Erinnerung** auf blau oder rot eine Nachricht, die nur du siehst. Sie sagt, welche Aufgabe du wählen sollst und was ein erneutes Drücken des Buttons bewirkt. Hast du einmal bei eingeschaltetem Button der zweiten Reihe eine Aufgabe gewählt, hört die Nachricht auf, auf jedem Server.
+Bis du auf diese Weise einmal eine Aufgabe gewählt hast, schickt dir **Anstupser** oder **Erinnerung** auf blau oder rot eine Nachricht, die nur du siehst. Sie sagt, welche Aufgabe du wählen sollst und was ein erneutes Drücken des Buttons bewirkt. Hast du einmal bei eingeschaltetem Button der zweiten Reihe eine Aufgabe gewählt, hört die Nachricht auf, auf jedem Server.
 
 | Button | <span class="c-blue">Blau (bearbeiten)</span> | <span class="c-red">Rot (löschen)</span> |
 | :--- | :--- | :--- |
-| [**Inhalt**](#content) <img class="inline-ic" src="/icons/task.png" alt="" /> | Den Text der Aufgabe in einem Formular ändern. | Die Aufgabe löschen. |
+| [**Anstupser**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Den Besitzer sofort an die Aufgabe erinnern, mit einer Erwähnung im Kanal. | — |
 | [**Besitzer**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Den Besitzer festlegen oder ändern: eine Person oder eine Rolle. Mit [Premium](/docs/premium/) auch mehrere Personen. | Den Besitzer entfernen, und seine Erinnerung auch. |
 | [**Tag**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Die Benutzer und Rollen festlegen, die benachrichtigt werden, mehrere auf einmal. | Alle Tags der Aufgabe entfernen. |
 | [**Erinnerung**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Eine Erinnerung hinzufügen oder bearbeiten. | Die Erinnerung entfernen. |
@@ -32,21 +32,25 @@ Ist **Besitzer**, **Tag**, **Erinnerung** oder **Webhook** rot, listet das Menü
 
 Hat keine Aufgabe etwas zum Entfernen, ist das Menü aus und sagt es, zum Beispiel *Kein Besitzer zum Entfernen*, und du bekommst einen Hinweis, wie du einen hinzufügst.
 
-Nachdem du **Besitzer**, **Tag** oder **Erinnerung** benutzt hast, wird der Button wieder grau oder bleibt für die nächste Aufgabe an: Das entscheidet dein Server mit **Zustand nach der Auswahl beibehalten** im Menü **Verhalten** von [/config app](/docs/configuration/#keep-the-state-after-a-selection). Das Beibehalten des Zustands ändert, was Besitzer und Tag können: Siehe [Besitzer](#owner) und [Tag](#tag).
+Nachdem du **Anstupser**, **Besitzer**, **Tag** oder **Erinnerung** benutzt hast, wird der Button wieder grau oder bleibt für die nächste Aufgabe an: Das entscheidet dein Server mit **Zustand nach der Auswahl beibehalten** im Menü **Verhalten** von [/config app](/docs/configuration/#keep-the-state-after-a-selection). Das Beibehalten des Zustands ändert, was Besitzer und Tag können: Siehe [Besitzer](#owner) und [Tag](#tag).
 
-## Inhalt
+## Anstupser
 
-**Blau** öffnet ein Formular mit dem Text der Aufgabe. Ihre Tags sind nicht im Formular: Sie bleiben an der Aufgabe, am Ende des Textes, und der Button **Tag** ändert sie.
+**Blau** erinnert den Besitzer einer Aufgabe sofort daran. Klicke **Anstupser**, bis er blau ist, und wähle dann die Aufgabe im Abhak-Menü, das nur Aufgaben mit Besitzer zeigt, die noch nicht erledigt sind. TTM postet im Kanal eine Nachricht, die den Besitzer erwähnt, mit dem Text der Aufgabe und einem Button, der die Liste öffnet.
 
-- Zeilenumbrüche werden zu Leerzeichen, und Kanäle erscheinen mit Namen, wie in **Sammelbearbeitung**.
-- Dort getippte Besitzer, Tags, Erinnerungen und Webhooks werden entfernt, und TTM sagt dir, was es entfernt hat: Sie haben ihre eigenen Buttons.
-- Ein leer gelassener Text oder einer, der die Liste zu lang machen würde, wird nicht gespeichert.
+Das ist der schnelle Weg, wenn eine Erinnerung zu spät käme und eine von Hand getippte Erwähnung nicht sagen würde, welche Aufgabe du meinst. Die Aufgabe abzuhaken und wieder freizugeben, damit es klingelt, würde die Liste und ihren Verlauf ändern: Ein Anstupser ändert nichts an der Aufgabe.
 
-Kanäle, Links und Emoji im Text: Siehe [Eine Liste von Hand bearbeiten](/docs/writing-a-list/).
+- **Wer erwähnt wird:** der Besitzer, ob Person, Rolle oder die Rolle, die TTM für mehrere Personen erstellt hat. Dein Name in der Nachricht ist einfacher Text: Er benachrichtigt niemanden.
+- **Ein Anstupser alle 30 Minuten** für dieselbe Person in derselben Liste, egal wer ihn schickt. Ist es zu früh, sagt TTM dir, wann du den nächsten schicken kannst. Die Wartezeit schützt die Person, die ihn bekommt, auch wenn du sie für mehrere Aufgaben hintereinander anstupsen willst.
+- **Eine Aufgabe von dir** bekommt keinen Anstupser: TTM sagt es dir. Ein Anstupser erinnert jemand anderen. Ist der Besitzer eine Rolle, zu der du gehörst, geht er raus.
+- **Keine Aufgabe zum Anstupsen:** Der Button bleibt grau, und du bekommst einen Hinweis. Ein Anstupser braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist.
+- **Eine Rolle, die niemand erwähnen kann**, benachrichtigt in diesem Kanal niemanden, und TTM sagt dir, wie du das behebst.
+- **Die Nachricht bleibt im Kanal.** Das Abhaken anderer Aufgaben löscht sie nicht, und sie geht auch mit dem [Benachrichtigungsmodus](/docs/configuration/#notification-mode) auf *Deaktiviert* raus, denn der Anstupser ist die Aktion selbst. Bei eingeschaltetem Verlauf sagt eine Zeile im Thread der Liste, wer wen angestupst hat.
+- **Wer ihn nutzen kann:** wer die zweite Reihe nutzen kann, mit denselben Berechtigungen.
 
-Solange das Formular offen ist, ist die Liste für die anderen gesperrt. Speichern entsperrt sie; das ✕ nicht: Siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked).
+**Rot gibt es nicht**: Ein gesendeter Anstupser lässt sich nicht zurücknehmen.
 
-**Rot** löscht die Aufgabe. Eine Gruppe mit Unteraufgaben zu löschen fragt dich vorher. Ihre Unteraufgaben bleiben an ihrem Platz: Sie schließen sich der Gruppe darüber an oder werden zu Aufgaben, wenn es keine gibt. Die letzte Aufgabe kannst du nicht löschen: Nimm **Liste löschen** oder **Liste versiegeln** unter [Mehr](/docs/the-task-list/#whats-inside-more).
+**Um eine Aufgabe zu ändern oder zu löschen**, reicht die zweite Reihe nicht mehr: Nimm die [Sammelbearbeitung](/docs/the-task-list/#bulk-update), die die ganze Liste zeigt. In der Activity hat das [Panel einer Aufgabe](/docs/activity-list/#the-panel-of-a-task) weiterhin **Inhalt**, und auch den Anstupser.
 
 ## Besitzer
 
@@ -162,7 +166,7 @@ Webhooks sind eine [Premium](/docs/premium/)-Funktion.
 
 Klicke **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />, bis er **blau** wird, wähle den Webhook in der erscheinenden Auswahl und dann die Aufgabe. Von da an löst das Erledigen oder Wieder-Öffnen dieser Aufgabe den Aufruf aus. Klicke **Webhook**, bis er **rot** wird, und wähle die Aufgabe, um die Verknüpfung zu entfernen.
 
-Die Webhooks selbst werden mit [/config webhook](/docs/config-webhook/) von den Personen erstellt, die den Server verwalten. Das Formular **Inhalt** zeigt den Webhook einer Aufgabe nicht und entfernt einen, den du dort tippst, und sagt es dir. In **Sammelbearbeitung** erscheint er als Token: Siehe [Webhooks im Text](/docs/writing-a-list/#webhooks-in-the-text).
+Die Webhooks selbst werden mit [/config webhook](/docs/config-webhook/) von den Personen erstellt, die den Server verwalten. In **Sammelbearbeitung** erscheint der Webhook einer Aufgabe als Token: Siehe [Webhooks im Text](/docs/writing-a-list/#webhooks-in-the-text).
 
 ## Wie es weitergeht
 

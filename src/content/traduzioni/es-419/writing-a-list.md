@@ -1,7 +1,7 @@
 ---
 title: "Editar una lista a mano"
 description: "Edita una lista escribiendo su texto, para cambiar muchas cosas a la vez o pegar una lista de otro lugar. Para todo lo demás usa los botones, que son más sencillos y evitan errores."
-fonte: aec2f211a2a9
+fonte: 67a318b551e0
 ---
 
 Esta página es para cuando prefieres cambiar tú el texto de una lista, en **Actualización en bloque** en el canal o en **Editar la lista** en la Activity.
@@ -10,7 +10,7 @@ Los botones hacen lo mismo sin errores: **Propietario**, **Etiqueta**, **Recorda
 
 El guion y los espacios que forman tareas y subtareas están en [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list). El mismo texto está en `/crear-lista`, en **Nueva lista** en la Activity y en el archivo que te da **Descargar**.
 
-En el formulario **Contenido** de una sola tarea, el propietario, las etiquetas, el recordatorio y el webhook tienen sus propios botones: el formulario quita un propietario, un recordatorio o un webhook que escribas, y te lo dice.
+En el formulario **Contenido** del panel de una tarea en la Activity, el propietario, las etiquetas, el recordatorio y el webhook tienen sus propios botones: el formulario quita un propietario, un recordatorio o un webhook que escribas, y te lo dice.
 
 <div class="howto"><div class="howto-t">Cómo se hace</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#bulk-update"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />En el canal</span><span class="howto-d">Actualización en bloque, en la primera fila bajo la lista.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#edit-the-list"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />En la Activity</span><span class="howto-d">Editar la lista, arriba de la lista.</span></a></div></div>
 
@@ -121,7 +121,7 @@ El botón **Propietario** fija por ti el propietario de una tarea: consulta [Pro
 - **En el resto de la tarea**, un nombre seguido de dos puntos queda como texto simple: en `pedir a @Ava: las llaves` no se menciona a nadie. Para mencionar a Ava ahí, deja un espacio antes de los dos puntos: `@Ava :`.
 - **El nombre del propietario** va desde la `@` hasta los dos puntos, así que `@Ava Rossi:` es un error aunque TTM conozca a Ava.
 - **Un nombre que TTM no conoce** es un error en el lugar del propietario. TTM no guarda nada, y el mensaje dice que elijas al propietario con el botón **Propietario** o que escribas su código.
-- **Para empezar una tarea con `@palabra:` como texto sin más**, consulta [Escribir @ sin mención](#writing--without-a-mention). El formulario Contenido no tiene propietario, así que ahí `@palabra:` se queda como texto.
+- **Para empezar una tarea con `@palabra:` como texto sin más**, consulta [Escribir @ sin mención](#writing--without-a-mention). El formulario **Contenido** del panel de una tarea en la Activity no tiene propietario, así que ahí `@palabra:` se queda como texto.
 
 ## Enlazar canales
 
@@ -164,7 +164,7 @@ Una tarea puede mostrar el emoji de un botón de la lista, como hacen las leccio
 | :--- | :---: | :--- |
 | `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Propietario** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
 | `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Contenido** <img class="inline-ic" src="/icons/task.png" alt="" /> |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Contenido** <img class="inline-ic" src="/icons/task.png" alt="" /> en el panel de una tarea de la Activity |
 | `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> |
 | `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
 

@@ -1,7 +1,7 @@
 ---
 title: "Editando uma lista à mão"
 description: "Edite uma lista escrevendo o texto dela, para mudar muitas coisas de uma vez ou colar uma lista de outro lugar. Para todo o resto, use os botões, que são mais simples e evitam erros."
-fonte: aec2f211a2a9
+fonte: 67a318b551e0
 ---
 
 Esta página é para quando você prefere mudar o texto de uma lista por conta própria, em **Atualização em bloco** no canal ou em **Editar a lista** na Activity.
@@ -10,7 +10,7 @@ Os botões fazem as mesmas coisas sem erros: **Proprietário**, **Tag**, **Lembr
 
 O traço e os espaços que formam tarefas e subtarefas estão em [Crie sua primeira lista](/docs/getting-started/#2-create-your-first-list). O mesmo texto está no `/criar-lista`, em **Nova lista** na Activity e no arquivo que o **Download** entrega.
 
-No formulário **Conteúdo** de uma única tarefa, proprietário, tags, lembrete e webhook têm botões próprios: o formulário remove um proprietário, um lembrete ou um webhook que você digitar, e avisa.
+No formulário **Conteúdo** do painel de uma tarefa na Activity, proprietário, tags, lembrete e webhook têm botões próprios: o formulário remove um proprietário, um lembrete ou um webhook que você digitar, e avisa.
 
 <div class="howto"><div class="howto-t">Como fazer</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#bulk-update"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />No canal</span><span class="howto-d">Atualização em bloco, na primeira linha sob a lista.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#edit-the-list"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Na Activity</span><span class="howto-d">Editar a lista, no alto da lista.</span></a></div></div>
 
@@ -121,7 +121,7 @@ O botão **Proprietário** define o proprietário de uma tarefa para você: veja
 - **No resto da tarefa**, um nome seguido de dois-pontos fica como texto simples: em `pedir para @Ava: as chaves` ninguém é mencionado. Para mencionar a Ava ali, deixe um espaço antes dos dois-pontos: `@Ava :`.
 - **O nome do proprietário** vai do `@` até os dois-pontos, então `@Ava Rossi:` é um erro mesmo quando o TTM conhece a Ava.
 - **Um nome que o TTM não conhece** é um erro no lugar do proprietário. O TTM não salva nada, e a mensagem diz para escolher o proprietário com o botão **Proprietário** ou escrever o código dele.
-- **Para começar uma tarefa com `@palavra:` como texto simples**, veja [Escrevendo @ sem uma menção](#writing--without-a-mention). O formulário Conteúdo não tem proprietário, então ali `@palavra:` continua sendo texto simples.
+- **Para começar uma tarefa com `@palavra:` como texto simples**, veja [Escrevendo @ sem uma menção](#writing--without-a-mention). O formulário **Conteúdo** do painel de uma tarefa na Activity não tem proprietário, então ali `@palavra:` continua sendo texto simples.
 
 ## Vinculando canais
 
@@ -164,7 +164,7 @@ Uma tarefa pode mostrar o emoji de um botão da lista, como fazem as lições do
 | :--- | :---: | :--- |
 | `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Proprietário** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
 | `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Conteúdo** <img class="inline-ic" src="/icons/task.png" alt="" /> |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Conteúdo** <img class="inline-ic" src="/icons/task.png" alt="" /> no painel de uma tarefa da Activity |
 | `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> |
 | `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
 

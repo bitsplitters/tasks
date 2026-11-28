@@ -1,7 +1,7 @@
 ---
 title: Lavorare su una lista nell'Activity
-description: Le caselle, la prima riga, il pannello di un task (Contenuto, Proprietario, Tag, Promemoria e Webhook) e chi sta modificando che cosa.
-fonte: 0f9b0e6b28e5
+description: Le caselle, la prima riga, il pannello di un task (Trillo, Contenuto, Proprietario, Tag, Promemoria e Webhook) e chi sta modificando che cosa.
+fonte: 381a1c1273ff
 ---
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
@@ -30,7 +30,7 @@ Quando una spunta viene rifiutata, un fumetto sulla casella ti dice perché: un 
 
 ## Il pannello di un task
 
-**Tocca il testo di un task** per aprire il suo pannello, intitolato *Scegli che cosa cambiare nel task …*. Ha i cinque pulsanti della seconda riga del canale: **Contenuto**, **Proprietario**, **Tag**, **Promemoria** e **Webhook**. Ognuno passa per tre colori:
+**Tocca il testo di un task** per aprire il suo pannello, intitolato *Scegli che cosa cambiare nel task …*. Ha i pulsanti della seconda riga del canale, **Trillo**, **Proprietario**, **Tag**, **Promemoria** e **Webhook**, più **Contenuto**, che c'è solo qui: nel canale il testo di un task si cambia o si toglie da **Aggiornamento in blocco**. Il **Trillo** è un tocco, spiegato sotto; ognuno degli altri passa per tre colori:
 
 - <span class="c-grey">Grigio</span>: spento.
 - <span class="c-blue">Blu</span>: modifica e il pannello mostra i campi e **Salva**.
@@ -39,6 +39,12 @@ Quando una spunta viene rifiutata, un fumetto sulla casella ti dice perché: un 
 Un terzo tocco rende di nuovo grigio il pulsante. Non succede niente finché non tocchi **Salva** o **Elimina**. Dopo un'azione il pannello resta sullo stesso task, con i pulsanti grigi, pronto per la modifica successiva. Si chiude con **Chiudi**, con un tocco fuori dal pannello o da solo dopo 30 secondi senza attività.
 
 Mentre il pannello è aperto, il task è bloccato per gli altri: vedi [Chi sta modificando che cosa](#who-is-editing-what).
+
+## Trillo
+
+**Toccalo** per ricordare subito al proprietario che quel task è ancora da fare: TTM manda nel canale della lista un messaggio che lo menziona, con il task e un pulsante che apre la lista. Non c'è un secondo colore e non c'è niente da salvare: il pannello dice *Trillo mandato* e il task resta com'era. A differenza delle altre modifiche, le cui menzioni arrivano con il riepilogo a fine sessione, il trillo parte subito.
+
+Serve un task con un proprietario, non ancora completato: senza, il pannello lo dice e non manda niente. Un task tuo non riceve un trillo, perché serve a ricordare qualcosa a qualcun altro; e la stessa persona può riceverne uno ogni 30 minuti in una lista, come nel canale: vedi [Trillo](/docs/channel-tasks/#nudge).
 
 ## Contenuto
 

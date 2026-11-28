@@ -27,6 +27,8 @@ You can't mix people and roles, and you can pick one role at most: a task has on
 
 **Whoever gets a task from someone else is mentioned** in the notification in the channel, so Discord notifies them: a person, or everyone in the role. In the Activity, the mention arrives with the summary at the end of the session.
 
+**To remind an owner of their task**, press **Nudge** <img class="inline-ic" src="/icons/nudge.png" alt="" /> and pick the task: TTM mentions the owner in the channel, without ticking anything. See [Nudge](/docs/channel-tasks/#nudge).
+
 **Removing the owner removes its reminder too**, because nobody is left to receive it. If the reminder hasn't fired yet, TTM asks you to confirm first.
 
 How the reminder reaches a person or a role: see [How the reminder arrives](/docs/reminders/#how-the-reminder-arrives). Who can tick a task with an owner: see [Who can tick a task](/docs/core-concepts/#who-can-tick-a-task).

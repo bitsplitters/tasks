@@ -1,7 +1,7 @@
 ---
 title: "An einer Liste in der Activity arbeiten"
-description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
-fonte: 0f9b0e6b28e5
+description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser, Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
+fonte: 381a1c1273ff
 ---
 
 In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
@@ -30,7 +30,7 @@ Wird ein Haken abgelehnt, sagt dir eine Sprechblase am Kästchen, warum: Eine Au
 
 ## Das Panel einer Aufgabe
 
-**Tippe auf den Text einer Aufgabe**, um ihr Panel zu öffnen, mit dem Titel *Wähle, was du an Aufgabe … ändern möchtest*. Es hat die fünf Buttons der zweiten Reihe des Kanals: **Inhalt**, **Besitzer**, **Tag**, **Erinnerung** und **Webhook**. Jeder wechselt durch drei Farben:
+**Tippe auf den Text einer Aufgabe**, um ihr Panel zu öffnen, mit dem Titel *Wähle, was du an Aufgabe … ändern möchtest*. Es hat die Buttons der zweiten Reihe des Kanals, **Anstupser**, **Besitzer**, **Tag**, **Erinnerung** und **Webhook**, und dazu **Inhalt**, den es nur hier gibt: Im Kanal änderst oder löschst du den Text einer Aufgabe in der **Sammelbearbeitung**. Der **Anstupser** ist ein Tippen, unten erklärt; jeder der anderen wechselt durch drei Farben:
 
 - <span class="c-grey">Grau</span>: aus.
 - <span class="c-blue">Blau</span>: ändern, das Panel zeigt die Felder und **Speichern**.
@@ -39,6 +39,12 @@ Wird ein Haken abgelehnt, sagt dir eine Sprechblase am Kästchen, warum: Eine Au
 Ein drittes Tippen macht den Button wieder grau. Nichts passiert, bis du auf **Speichern** oder **Löschen** tippst. Nach einer Aktion bleibt das Panel bei derselben Aufgabe, mit grauen Buttons, bereit für die nächste Änderung. Es schließt mit **Schließen**, mit einem Tippen außerhalb oder von selbst nach 30 Sekunden ohne Aktivität.
 
 Solange das Panel offen ist, ist die Aufgabe für die anderen gesperrt: Siehe [Wer bearbeitet was](#who-is-editing-what).
+
+## Anstupser
+
+**Tippe darauf**, um den Besitzer der Aufgabe sofort zu erinnern: TTM schickt im Kanal der Liste eine Nachricht, die ihn erwähnt, mit der Aufgabe und einem Button zur Liste. Es gibt keine zweite Farbe und nichts zu speichern: Das Panel sagt *Anstupser gesendet*, und die Aufgabe bleibt, wie sie war. Anders als bei den übrigen Änderungen, deren Erwähnungen mit der Zusammenfassung am Ende der Sitzung ankommen, geht der Anstupser sofort raus.
+
+Er braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist: Ohne sagt das Panel es und schickt nichts. Eine Aufgabe von dir bekommt keinen Anstupser, denn er erinnert jemand anderen; dieselbe Person kann in einer Liste alle 30 Minuten einen bekommen, wie im Kanal: Siehe [Anstupser](/docs/channel-tasks/#nudge).
 
 ## Inhalt
 

@@ -1,7 +1,7 @@
 ---
 title: "Propietarios y etiquetas"
 description: "A quién pertenece una tarea, a quién menciona y los roles que crea TTM cuando varias personas son propietarias de una tarea."
-fonte: 32af5b22a9d3
+fonte: be4b89e1b11a
 ---
 
 Una tarea puede tener un **propietario** y varias **etiquetas**. El propietario es a quien pertenece la tarea: quien puede marcarla y quien recibe su recordatorio. Las etiquetas son los usuarios y roles mencionados en la tarea, por ejemplo las personas a las que avisar cuando se completa.
@@ -25,6 +25,8 @@ No puedes mezclar personas y roles, y como máximo puedes elegir un rol: una tar
 **Para quedarte tú con una tarea**, en el canal: haz clic en **Propietario** hasta que se ponga azul y elige la tarea sin escoger a nadie. Funciona en una tarea sin propietario. Una tarea que ya tiene uno solo cambia si te eliges a ti en el menú: consulta [Propietario](/docs/channel-tasks/#owner).
 
 **Quien recibe una tarea de otra persona es mencionado** en la notificación del canal, así que Discord le avisa: a una persona, o a todos los del rol. En la Activity, la mención llega con el resumen al final de la sesión.
+
+**Para recordarle su tarea a un propietario**, pulsa **Zumbido** <img class="inline-ic" src="/icons/nudge.png" alt="" /> y elige la tarea: TTM menciona al propietario en el canal, sin marcar nada. Consulta [Zumbido](/docs/channel-tasks/#nudge).
 
 **Quitar el propietario también quita su recordatorio**, porque ya no queda nadie que lo reciba. Si el recordatorio aún no ha llegado, TTM te pide confirmación antes.
 

@@ -1,6 +1,6 @@
 ---
 title: Working on a list in the Activity
-description: The boxes, the first row, the panel of a task — Content, Owner, Tag, Reminder and Webhook — and who is editing what.
+description: The boxes, the first row, the panel of a task — Nudge, Content, Owner, Tag, Reminder and Webhook — and who is editing what.
 group: In the Activity
 place: activity
 order: 2
@@ -32,7 +32,7 @@ When a tick is refused, a bubble on the box tells you why: a task with an owner 
 
 ## The panel of a task
 
-**Tap the text of a task** to open its panel, titled *Choose what to change in task …*. It has the five buttons of the channel's second row: **Content**, **Owner**, **Tag**, **Reminder** and **Webhook**. Each one cycles through three colors:
+**Tap the text of a task** to open its panel, titled *Choose what to change in task …*. It has the buttons of the channel's second row, **Nudge**, **Owner**, **Tag**, **Reminder** and **Webhook**, and **Content**, which exists only here: in the channel, a task's text is changed or deleted in **Bulk update**. **Nudge** is a tap, explained below; each of the others cycles through three colors:
 
 - <span class="c-grey">Grey</span> — off.
 - <span class="c-blue">Blue</span> — change: the panel shows the fields, and **Save**.
@@ -41,6 +41,12 @@ When a tick is refused, a bubble on the box tells you why: a task with an owner 
 A third tap turns the button grey again. Nothing happens until you tap **Save** or **Delete**. After an action the panel stays on the same task, with the buttons grey, ready for the next change. It closes with **Close**, with a tap outside it, or by itself after 30 seconds without activity.
 
 While the panel is open, the task is locked for the others: see [Who is editing what](#who-is-editing-what).
+
+## Nudge
+
+**Tap it** to remind the owner of the task right now: TTM posts a message in the list's channel that mentions them, with the task and a button to the list. There is no second color and nothing to save: the panel says *Nudge sent*, and the task stays as it was. Unlike the other changes, whose mentions arrive with the summary at the end of the session, the nudge goes out at once.
+
+It needs a task with an owner, not done yet: with none, the panel says so and sends nothing. A task of yours gets no nudge, since it reminds someone else, and the same person can be nudged once every 30 minutes in a list, as in the channel: see [Nudge](/docs/channel-tasks/#nudge).
 
 ## Content
 

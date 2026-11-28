@@ -1,7 +1,7 @@
 ---
 title: Proprietari e tag
 description: A chi appartiene un task, chi menziona e i ruoli che crea TTM quando un task ha più proprietari.
-fonte: 32af5b22a9d3
+fonte: be4b89e1b11a
 ---
 
 Un task può avere un **proprietario** e più **tag**. Il proprietario è la persona a cui il task appartiene: chi può spuntarlo e chi riceve il suo promemoria. I tag sono gli utenti e i ruoli menzionati sul task, per esempio le persone da avvisare quando viene completato.
@@ -25,6 +25,8 @@ Non puoi mischiare persone e ruoli e puoi scegliere al massimo un ruolo: un task
 **Per prendere un task per te**, nel canale: clicca **Proprietario** finché diventa blu, poi scegli il task senza scegliere nessuno. Funziona su un task senza proprietario. Un task che ne ha già uno cambia solo se scegli te stesso nel menu: vedi [Proprietario](/docs/channel-tasks/#owner).
 
 **Chi riceve un task da qualcun altro viene menzionato** nella notifica nel canale, così Discord lo avvisa: una persona o tutti quelli del ruolo. Nell'Activity la menzione arriva con il riepilogo alla fine della sessione.
+
+**Per ricordare a un proprietario il suo task**, premi **Trillo** <img class="inline-ic" src="/icons/nudge.png" alt="" /> e scegli il task: TTM menziona il proprietario nel canale, senza spuntare niente. Vedi [Trillo](/docs/channel-tasks/#nudge).
 
 **Togliere il proprietario toglie anche il suo promemoria**, perché non resta nessuno a riceverlo. Se il promemoria non è ancora scattato, TTM ti chiede prima di confermare.
 

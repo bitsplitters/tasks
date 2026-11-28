@@ -1,7 +1,7 @@
 ---
 title: "Travailler sur une liste dans l'Activity"
-description: "Les cases, la première rangée, le panneau d'une tâche (Contenu, Propriétaire, Tag, Rappel et Webhook) et qui modifie quoi."
-fonte: 0f9b0e6b28e5
+description: "Les cases, la première rangée, le panneau d'une tâche (Wizz, Contenu, Propriétaire, Tag, Rappel et Webhook) et qui modifie quoi."
+fonte: 381a1c1273ff
 ---
 
 Dans l'Activity, la liste est une page à part : une case devant chaque tâche, une rangée de boutons en haut et un panneau pour chaque tâche. Les règles sont celles du salon : propriétaires, réglages du serveur, limites de l'offre. Ce que fait chaque fonctionnalité : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/), [Actions sur la liste](/docs/list-actions/).
@@ -30,7 +30,7 @@ Quand un cochage est refusé, une bulle sur la case t'en donne la raison : une 
 
 ## Le panneau d'une tâche
 
-**Touche le texte d'une tâche** pour ouvrir son panneau, intitulé *Choisis ce que tu veux modifier dans la tâche …*. Il a les cinq boutons de la deuxième rangée du salon : **Contenu**, **Propriétaire**, **Tag**, **Rappel** et **Webhook**. Chacun passe par trois couleurs :
+**Touche le texte d'une tâche** pour ouvrir son panneau, intitulé *Choisis ce que tu veux modifier dans la tâche …*. Il a les boutons de la deuxième rangée du salon, **Wizz**, **Propriétaire**, **Tag**, **Rappel** et **Webhook**, et **Contenu**, qui n'existe qu'ici : dans le salon, le texte d'une tâche se change ou se supprime dans **Mise à jour groupée**. Le **Wizz** est un simple toucher, expliqué plus bas ; chacun des autres passe par trois couleurs :
 
 - <span class="c-grey">Gris</span> : éteint.
 - <span class="c-blue">Bleu</span> : modifier. Le panneau montre les champs, et **Enregistrer**.
@@ -39,6 +39,12 @@ Quand un cochage est refusé, une bulle sur la case t'en donne la raison : une 
 Un troisième appui remet le bouton au gris. Rien ne se passe tant que tu ne touches pas **Enregistrer** ou **Supprimer**. Après une action, le panneau reste sur la même tâche, avec les boutons gris, prêt pour la modification suivante. Il se ferme avec **Fermer**, avec un appui en dehors, ou tout seul après 30 secondes sans activité.
 
 Tant que le panneau est ouvert, la tâche est verrouillée pour les autres : voir [Qui modifie quoi](#who-is-editing-what).
+
+## Wizz
+
+**Touche-le** pour rappeler tout de suite sa tâche à son propriétaire : TTM envoie dans le salon de la liste un message qui le mentionne, avec la tâche et un bouton vers la liste. Il n'y a pas de deuxième couleur ni rien à enregistrer : le panneau dit *Wizz envoyé*, et la tâche reste comme elle était. Contrairement aux autres modifications, dont les mentions arrivent avec le récapitulatif de fin de session, le Wizz part tout de suite.
+
+Il faut une tâche avec un propriétaire, pas encore terminée : sans cela, le panneau le dit et n'envoie rien. Une tâche à toi ne reçoit pas de Wizz, puisqu'il sert à rappeler quelque chose à quelqu'un d'autre ; et la même personne peut en recevoir un toutes les 30 minutes dans une liste, comme dans le salon : voir [Wizz](/docs/channel-tasks/#nudge).
 
 ## Contenu
 

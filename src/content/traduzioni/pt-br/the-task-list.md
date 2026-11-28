@@ -1,7 +1,7 @@
 ---
 title: "A lista no canal"
 description: "A mensagem da lista em um canal do Discord: o seletor de marcação, a primeira linha de botões, Mais e o que acontece enquanto alguém a edita."
-fonte: 6ef51298ef09
+fonte: e4d196dfb02e
 ---
 
 Quando uma lista existe, o TTM mostra um **seletor de marcação** e **duas linhas de botões** embaixo dela. Quase nada aqui precisa de um comando: basta clicar. A primeira linha age sobre a lista inteira e é explicada aqui. A segunda age sobre uma única tarefa: veja [Editando uma tarefa no canal](/docs/channel-tasks/).
@@ -34,7 +34,7 @@ Esses botões nunca tocam em uma única tarefa: eles agem sobre a **lista inteir
 | Botão | O que faz |
 | :--- | :--- |
 | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> | Abre a lista na Activity, uma janela dentro do Discord onde vocês trabalham nela juntos. Veja [A Activity](/docs/activity/). |
-| **Atualização em bloco** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Edita o título e a lista inteira como texto, em um só formulário. Para uma única tarefa, use a [segunda linha](#row-2--acts-on-a-single-task). Veja [Atualização em bloco](#bulk-update). |
+| **Atualização em bloco** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Edita o título e a lista inteira como texto, em um só formulário. Para o proprietário, as tags, o lembrete ou o webhook de uma única tarefa, use a [segunda linha](#row-2--acts-on-a-single-task). Veja [Atualização em bloco](#bulk-update). |
 | **Limpar lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Remove todas as tarefas concluídas, depois de uma confirmação. |
 | **Reabrir tudo** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Devolve todas as tarefas concluídas para pendentes. Você também pode mover os lembretes delas para uma nova data. |
 | **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> | Abre um painel com as ações de que você precisa menos: o guia dentro do Discord e clonar, baixar, selar ou excluir a lista. Quando a lista está bloqueada, você a desbloqueia por aqui. |
@@ -89,7 +89,7 @@ O menu suspenso oferece canais de texto e canais de voz. O que uma clonagem mant
 
 ## Linha 2: age sobre uma única tarefa
 
-A segunda linha tem cinco botões (Conteúdo, Proprietário, Tag, Lembrete e Webhook) e cada um é um interruptor de três estados: desligado, editar ou excluir. Ligue um e depois escolha a tarefa. Cada botão, seus formulários e seus menus: [Editando uma tarefa no canal](/docs/channel-tasks/).
+A segunda linha tem cinco botões (Chamar a atenção, Proprietário, Tag, Lembrete e Webhook). Proprietário, Tag, Lembrete e Webhook são interruptores de três estados: desligado, editar ou excluir; Chamar a atenção tem só desligado e ligado. Ligue um e depois escolha a tarefa. Para mudar ou excluir o texto de uma tarefa, use **Atualização em bloco** (primeira linha). Cada botão, seus formulários e seus menus: [Editando uma tarefa no canal](/docs/channel-tasks/).
 
 ## Quando a lista está bloqueada
 
@@ -125,7 +125,7 @@ Se a lista for bloqueada ou selada antes de você confirmar Limpar ou Reabrir, n
 
 ## Para onde ir depois
 
-- [Editando uma tarefa no canal](/docs/channel-tasks/) — a segunda linha: conteúdo, proprietário, tags, lembrete e webhook.
+- [Editando uma tarefa no canal](/docs/channel-tasks/) — a segunda linha: chamar a atenção, proprietário, tags, lembrete e webhook.
 - [A Activity](/docs/activity/) — trabalhem juntos em uma lista, em uma janela dentro do Discord.
 - [Editando uma lista à mão](/docs/writing-a-list/) — menções, proprietários, links e lembretes no texto da Atualização em bloco.
 - [/config app](/docs/configuration/) — controle notificações, histórico e permissões.

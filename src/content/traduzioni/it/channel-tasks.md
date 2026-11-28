@@ -1,28 +1,28 @@
 ---
 title: Modificare un task nel canale
-description: La seconda riga di pulsanti sotto la lista — Contenuto, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
-fonte: 2d23fdacb892
+description: La seconda riga di pulsanti sotto la lista — Trillo, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
+fonte: fc33f4cf081b
 ---
 
-La seconda riga sotto la lista agisce su **un task alla volta**: il suo testo, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
+La seconda riga sotto la lista agisce su **un task alla volta**: un trillo al suo proprietario, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
 
 ## La seconda riga
 
-Ogni pulsante della seconda riga è un **interruttore a tre stati**. Cliccalo per passare da un colore all'altro, gli stessi che Discord usa per i suoi pulsanti:
+Ogni pulsante della seconda riga è un **interruttore**: il **Trillo** ha due stati, gli altri tre. Cliccalo per passare da un colore all'altro, gli stessi che Discord usa per i suoi pulsanti:
 
 - <span class="c-grey">Grigio</span> — spento.
 - <span class="c-blue">Blu</span> — attivo in modalità <span class="c-blue">modifica</span>.
-- <span class="c-red">Rosso</span> — attivo in modalità <span class="c-red">eliminazione</span>.
+- <span class="c-red">Rosso</span> — attivo in modalità <span class="c-red">eliminazione</span>. Il **Trillo** non ha il rosso: non c'è niente da togliere.
 
 Il procedimento è sempre lo stesso: **fai diventare un pulsante blu o rosso, poi scegli il task** nel [menu di spunta](/docs/the-task-list/#the-check-selector). TTM applica l'azione a quel task.
 
-Finché un pulsante è blu o rosso, il menu dice cosa succederà, per esempio *Modifica task* o *Elimina task*; con tutti i pulsanti spenti dice *Spunta task*: scegli un task lì per spuntarlo o toglierne la spunta.
+Finché un pulsante è blu o rosso, il menu dice cosa succederà, per esempio *Modifica task*, *Elimina task* o *Manda un trillo al proprietario*; con tutti i pulsanti spenti dice *Spunta task*: scegli un task lì per spuntarlo o toglierne la spunta.
 
-Finché non hai scelto un task in questo modo almeno una volta, portare **Contenuto** o **Promemoria** su blu o su rosso ti manda un messaggio che vedi solo tu. Ti dice quale task scegliere e cosa fa premere di nuovo il pulsante. Dopo che hai scelto un task con un pulsante della seconda riga acceso, il messaggio non compare più, su qualsiasi server.
+Finché non hai scelto un task in questo modo almeno una volta, portare **Trillo** o **Promemoria** su blu o su rosso ti manda un messaggio che vedi solo tu. Ti dice quale task scegliere e cosa fa premere di nuovo il pulsante. Dopo che hai scelto un task con un pulsante della seconda riga acceso, il messaggio non compare più, su qualsiasi server.
 
 | Pulsante | <span class="c-blue">Blu (modifica)</span> | <span class="c-red">Rosso (eliminazione)</span> |
 | :--- | :--- | :--- |
-| [**Contenuto**](#content) <img class="inline-ic" src="/icons/task.png" alt="" /> | Cambia il testo del task, in una finestra. | Elimina il task. |
+| [**Trillo**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Ricorda subito il task al suo proprietario, con una menzione nel canale. | — |
 | [**Proprietario**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Imposta o cambia il proprietario: una persona o un ruolo. Con [Premium](/docs/premium/) anche più persone. | Toglie il proprietario e anche il suo promemoria. |
 | [**Tag**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Imposta gli utenti e i ruoli da avvisare, anche più d'uno insieme. | Toglie tutti i tag dal task. |
 | [**Promemoria**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Aggiunge o modifica un promemoria. | Toglie il promemoria. |
@@ -32,21 +32,25 @@ Con **Proprietario**, **Tag**, **Promemoria** o **Webhook** su rosso, il menu el
 
 Se nessun task ha qualcosa da togliere, il menu è spento e lo dice, per esempio *Nessun proprietario da eliminare* e ricevi una nota su come aggiungerne uno.
 
-Dopo che usi **Proprietario**, **Tag** o **Promemoria**, il pulsante torna grigio oppure resta acceso per il task successivo: lo decide il tuo server con **Mantieni lo stato dopo la selezione** nel menu **Comportamento** di [/config app](/docs/configuration/#keep-the-state-after-a-selection). Mantenere lo stato cambia cosa possono fare Proprietario e Tag: vedi [Proprietario](#owner) e [Tag](#tag).
+Dopo che usi **Trillo**, **Proprietario**, **Tag** o **Promemoria**, il pulsante torna grigio oppure resta acceso per il task successivo: lo decide il tuo server con **Mantieni lo stato dopo la selezione** nel menu **Comportamento** di [/config app](/docs/configuration/#keep-the-state-after-a-selection). Mantenere lo stato cambia cosa possono fare Proprietario e Tag: vedi [Proprietario](#owner) e [Tag](#tag).
 
-## Contenuto
+## Trillo
 
-Il **blu** apre una finestra con il testo del task. I suoi tag non sono nella finestra: restano sul task in fondo al testo e li cambia il pulsante **Tag**.
+Il **blu** ricorda subito al proprietario di un task che il task lo aspetta. Clicca **Trillo** finché diventa blu, poi scegli il task nel menu di spunta, che elenca solo i task con un proprietario e non ancora completati. TTM manda nel canale un messaggio che menziona il proprietario, con il testo del task e un pulsante che apre la lista.
 
-- Gli a capo diventano spazi e i canali compaiono con il nome, come in **Aggiornamento in blocco**.
-- Proprietari, tag, promemoria e webhook scritti lì vengono tolti e TTM ti dice cosa ha tolto: hanno i loro pulsanti.
-- Un testo lasciato vuoto, o uno che renderebbe la lista troppo lunga, non viene salvato.
+È la strada veloce quando un promemoria arriverebbe tardi e una menzione scritta a mano non direbbe di quale task parli. Spuntare e rispuntare il task per farlo squillare cambierebbe la lista e la sua cronologia: il trillo non cambia niente nel task.
 
-Canali, link ed emoji nel testo: vedi [Modificare una lista a mano](/docs/writing-a-list/).
+- **Chi viene menzionato:** il proprietario, che sia una persona, un ruolo o il ruolo creato da TTM per più persone. Il tuo nome nel messaggio è testo semplice: non avvisa nessuno.
+- **Un trillo ogni 30 minuti** per la stessa persona nella stessa lista, chiunque lo mandi. Se è troppo presto, TTM ti dice quando potrai mandarne un altro. L'attesa protegge chi riceve, anche quando mandi trilli per più task di fila alla stessa persona.
+- **Un task tuo** non riceve un trillo: TTM te lo dice. Il trillo serve a ricordare qualcosa a qualcun altro. Se il proprietario è un ruolo di cui fai parte, il trillo parte.
+- **Nessun task da ricordare:** il pulsante resta grigio e ricevi una nota. Il trillo vuole un task con un proprietario, non ancora completato.
+- **Un ruolo che nessuno può menzionare** in quel canale non avvisa nessuno, e TTM ti dice come sistemarlo.
+- **Il messaggio resta nel canale.** Spuntare altri task non lo cancella, e parte anche con la [Modalità notifica](/docs/configuration/#notification-mode) su *Notifiche disabilitate*, perché il trillo è l'azione stessa. Con la cronologia accesa, una riga nel thread della lista dice chi ha mandato il trillo a chi.
+- **Chi può usarlo:** chi può usare la seconda riga, con gli stessi permessi.
 
-Finché la finestra è aperta, la lista è bloccata per gli altri. Salvando la sblocchi; la ✕ no: vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
+**Non c'è il rosso**: un trillo mandato non si può ritirare.
 
-Il **rosso** elimina il task. Eliminare un gruppo con dei subtask ti chiede prima una conferma. I suoi subtask restano al loro posto: passano al gruppo sopra oppure diventano task se non ce n'è uno. Non puoi eliminare l'ultimo task: usa **Elimina lista** o **Sigilla lista** in [Altro](/docs/the-task-list/#whats-inside-more).
+**Per cambiare o eliminare un task** la seconda riga non basta più: usa [Aggiornamento in blocco](/docs/the-task-list/#bulk-update), che mostra l'intera lista. Nell'Activity il [pannello di un task](/docs/activity-list/#the-panel-of-a-task) ha ancora **Contenuto**, e ha anche il Trillo.
 
 ## Proprietario
 
@@ -162,7 +166,7 @@ I webhook sono una funzione [Premium](/docs/premium/).
 
 Clicca **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> finché diventa **blu**, scegli il webhook dal menu che compare, poi scegli il task. Da quel momento, completare o riaprire quel task fa partire la chiamata. Clicca **Webhook** finché diventa **rosso** e scegli il task per togliere il collegamento.
 
-I webhook si creano con [/config webhook](/docs/config-webhook/), da chi gestisce il server. La finestra **Contenuto** non mostra il webhook di un task e toglie quello che scrivi lì, avvisandoti. In **Aggiornamento in blocco** compare come un token: vedi [Webhook nel testo](/docs/writing-a-list/#webhooks-in-the-text).
+I webhook si creano con [/config webhook](/docs/config-webhook/), da chi gestisce il server. In **Aggiornamento in blocco** il webhook di un task compare come un token: vedi [Webhook nel testo](/docs/writing-a-list/#webhooks-in-the-text).
 
 ## Dove andare dopo
 

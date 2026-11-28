@@ -1,7 +1,7 @@
 ---
 title: "Besitzer und Tags"
 description: "Wem eine Aufgabe gehört, wen sie erwähnt und welche Rollen TTM erstellt, wenn mehrere Personen eine Aufgabe besitzen."
-fonte: 32af5b22a9d3
+fonte: be4b89e1b11a
 ---
 
 Eine Aufgabe kann einen **Besitzer** und mehrere **Tags** haben. Der Besitzer ist, wem die Aufgabe gehört: wer sie abhaken darf und wer ihre Erinnerung bekommt. Tags sind die Benutzer und Rollen, die an der Aufgabe erwähnt werden, zum Beispiel die Personen, die bei ihrem Abschluss benachrichtigt werden sollen.
@@ -25,6 +25,8 @@ Du kannst Personen und Rollen nicht mischen und höchstens eine Rolle wählen: E
 **Um eine Aufgabe selbst zu übernehmen**, im Kanal: Klicke auf **Besitzer**, bis der Button blau wird, und wähle dann die Aufgabe, ohne jemanden auszuwählen. Das funktioniert bei einer Aufgabe ohne Besitzer. Eine Aufgabe, die schon einen hat, ändert sich nur, wenn du im Menü dich selbst auswählst: siehe [Besitzer](/docs/channel-tasks/#owner).
 
 **Wer eine Aufgabe von jemand anderem bekommt, wird erwähnt**, und zwar in der Benachrichtigung im Kanal, sodass Discord ihn benachrichtigt: eine Person oder alle in der Rolle. In der Activity kommt die Erwähnung mit der Zusammenfassung am Ende der Sitzung.
+
+**Um einen Besitzer an seine Aufgabe zu erinnern**, drücke **Anstupser** <img class="inline-ic" src="/icons/nudge.png" alt="" /> und wähle die Aufgabe: TTM erwähnt den Besitzer im Kanal, ohne etwas abzuhaken. Siehe [Anstupser](/docs/channel-tasks/#nudge).
 
 **Wenn du den Besitzer entfernst, verschwindet auch seine Erinnerung**, weil niemand mehr da ist, der sie bekommt. Ist die Erinnerung noch nicht ausgelöst, bittet TTM dich vorher um Bestätigung.
 

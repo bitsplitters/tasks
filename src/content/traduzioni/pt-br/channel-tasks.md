@@ -1,28 +1,28 @@
 ---
 title: "Editando uma tarefa no canal"
-description: "A segunda linha de botões sob a lista — Conteúdo, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
-fonte: 2d23fdacb892
+description: "A segunda linha de botões sob a lista — Chamar a atenção, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
+fonte: fc33f4cf081b
 ---
 
-A segunda linha sob a lista age sobre **uma tarefa por vez**: o texto dela, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
+A segunda linha sob a lista age sobre **uma tarefa por vez**: uma chamada de atenção ao proprietário, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
 
 ## A segunda linha
 
-Cada botão da segunda linha é um **interruptor de três estados**. Clique nele para passar de uma cor para outra, as mesmas que o Discord usa nos botões dele:
+Cada botão da segunda linha é um **interruptor**: **Chamar a atenção** tem dois estados, os outros três. Clique nele para passar de uma cor para outra, as mesmas que o Discord usa nos botões dele:
 
 - <span class="c-grey">Cinza</span> — desligado.
 - <span class="c-blue">Azul</span> — ativo no modo <span class="c-blue">edição</span>.
-- <span class="c-red">Vermelho</span> — ativo no modo <span class="c-red">exclusão</span>.
+- <span class="c-red">Vermelho</span> — ativo no modo <span class="c-red">exclusão</span>. **Chamar a atenção** não tem vermelho: não há nada a remover.
 
 O procedimento é sempre o mesmo: **deixe um botão azul ou vermelho e depois escolha a tarefa** no [seletor de marcação](/docs/the-task-list/#the-check-selector). O TTM aplica a ação a essa tarefa.
 
-Enquanto um botão está azul ou vermelho, o seletor diz o que vai acontecer, por exemplo *Editar tarefa* ou *Excluir tarefa*; com todos os botões desligados, ele diz *Marcar tarefa*: escolha uma tarefa ali para marcá-la ou desmarcá-la.
+Enquanto um botão está azul ou vermelho, o seletor diz o que vai acontecer, por exemplo *Editar tarefa*, *Excluir tarefa* ou *Chamar a atenção do proprietário*; com todos os botões desligados, ele diz *Marcar tarefa*: escolha uma tarefa ali para marcá-la ou desmarcá-la.
 
-Até você escolher uma tarefa desse jeito uma vez, deixar **Conteúdo** ou **Lembrete** azul ou vermelho envia uma mensagem que só você vê. Ela diz qual tarefa escolher e o que acontece se você apertar o botão de novo. Depois que você escolhe uma tarefa com um botão da segunda linha ligado, a mensagem para de aparecer, em todos os servidores.
+Até você escolher uma tarefa desse jeito uma vez, deixar **Chamar a atenção** ou **Lembrete** azul ou vermelho envia uma mensagem que só você vê. Ela diz qual tarefa escolher e o que acontece se você apertar o botão de novo. Depois que você escolhe uma tarefa com um botão da segunda linha ligado, a mensagem para de aparecer, em todos os servidores.
 
 | Botão | <span class="c-blue">Azul (edição)</span> | <span class="c-red">Vermelho (exclusão)</span> |
 | :--- | :--- | :--- |
-| [**Conteúdo**](#content) <img class="inline-ic" src="/icons/task.png" alt="" /> | Muda o texto da tarefa, em um formulário. | Exclui a tarefa. |
+| [**Chamar a atenção**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Lembra na hora a tarefa ao proprietário, com uma menção no canal. | — |
 | [**Proprietário**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Define ou muda o proprietário: uma pessoa ou um cargo. Com o [Premium](/docs/premium/), também várias pessoas. | Remove o proprietário e também o lembrete dele. |
 | [**Tag**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Define os usuários e cargos a avisar, vários de uma vez. | Remove todas as tags da tarefa. |
 | [**Lembrete**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Adiciona ou edita um lembrete. | Remove o lembrete. |
@@ -32,21 +32,25 @@ Com **Proprietário**, **Tag**, **Lembrete** ou **Webhook** em vermelho, o selet
 
 Se nenhuma tarefa tem algo a remover, o seletor fica desligado e diz isso, por exemplo *Nenhum proprietário para remover*, e você recebe uma nota sobre como adicionar um.
 
-Depois que você usa **Proprietário**, **Tag** ou **Lembrete**, o botão volta para cinza ou continua ligado para a próxima tarefa: quem decide é o seu servidor, com **Manter o estado após a seleção** no menu **Comportamento** do [/config app](/docs/configuration/#keep-the-state-after-a-selection). Manter o estado muda o que Proprietário e Tag podem fazer: veja [Proprietário](#owner) e [Tag](#tag).
+Depois que você usa **Chamar a atenção**, **Proprietário**, **Tag** ou **Lembrete**, o botão volta para cinza ou continua ligado para a próxima tarefa: quem decide é o seu servidor, com **Manter o estado após a seleção** no menu **Comportamento** do [/config app](/docs/configuration/#keep-the-state-after-a-selection). Manter o estado muda o que Proprietário e Tag podem fazer: veja [Proprietário](#owner) e [Tag](#tag).
 
-## Conteúdo
+## Chamar a atenção
 
-O **azul** abre um formulário com o texto da tarefa. As tags dela não estão no formulário: ficam na tarefa, no fim do texto, e o botão **Tag** as muda.
+O **azul** lembra na hora o proprietário de uma tarefa. Clique em **Chamar a atenção** até ficar azul e escolha a tarefa no seletor de marcação, que lista só as tarefas com proprietário que ainda não foram concluídas. O TTM manda no canal uma mensagem que menciona o proprietário, com o texto da tarefa e um botão que abre a lista.
 
-- As quebras de linha viram espaços, e os canais aparecem pelo nome, como em **Atualização em bloco**.
-- Proprietários, tags, lembretes e webhooks digitados ali são removidos, e o TTM diz o que removeu: eles têm botões próprios.
-- Um texto deixado vazio, ou que deixaria a lista longa demais, não é salvo.
+É o caminho rápido quando um lembrete chegaria tarde e uma menção digitada à mão não diria de qual tarefa você fala. Marcar e desmarcar a tarefa para ela tocar mudaria a lista e a timeline dela: uma chamada de atenção não muda nada na tarefa.
 
-Canais, links e emojis no texto: veja [Editando uma lista à mão](/docs/writing-a-list/).
+- **Quem é mencionado:** o proprietário, seja uma pessoa, um cargo ou o cargo que o TTM criou para várias pessoas. Seu nome na mensagem é texto simples: não avisa ninguém.
+- **Uma chamada de atenção a cada 30 minutos** para a mesma pessoa na mesma lista, não importa quem a mande. Se for cedo demais, o TTM diz quando você poderá mandar outra. A espera protege quem recebe, mesmo quando você chama a atenção da mesma pessoa por várias tarefas seguidas.
+- **Uma tarefa sua** não recebe chamada de atenção: o TTM avisa. Ela serve para lembrar algo a outra pessoa. Se o proprietário é um cargo do qual você faz parte, a chamada sai.
+- **Nenhuma tarefa para chamar a atenção:** o botão fica cinza e você recebe uma nota. A chamada de atenção precisa de uma tarefa com proprietário que ainda não esteja concluída.
+- **Um cargo que ninguém pode mencionar** nesse canal não avisa ninguém, e o TTM diz como resolver.
+- **A mensagem fica no canal.** Marcar outras tarefas não a apaga, e ela sai mesmo com o [Modo de notificação](/docs/configuration/#notification-mode) em *Desativado*, porque a chamada de atenção é a própria ação. Com a timeline ligada, uma linha no tópico da lista diz quem chamou a atenção de quem.
+- **Quem pode usar:** quem pode usar a segunda linha, com as mesmas permissões.
 
-Enquanto o formulário está aberto, a lista fica bloqueada para os outros. Salvar a desbloqueia; o ✕ não: veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+**Não existe vermelho**: uma chamada de atenção enviada não pode ser retirada.
 
-O **vermelho** exclui a tarefa. Excluir um grupo com subtarefas pede confirmação antes. As subtarefas dele ficam no lugar: entram no grupo acima ou viram tarefas, se não houver um. Você não pode excluir a última tarefa: use **Excluir lista** ou **Selar lista** em [Mais](/docs/the-task-list/#whats-inside-more).
+**Para mudar ou excluir uma tarefa**, a segunda linha não basta mais: use [Atualização em bloco](/docs/the-task-list/#bulk-update), que mostra a lista inteira. Na Activity, o [painel de uma tarefa](/docs/activity-list/#the-panel-of-a-task) ainda tem **Conteúdo**, e também a chamada de atenção.
 
 ## Proprietário
 
@@ -162,7 +166,7 @@ Os webhooks são um recurso [Premium](/docs/premium/).
 
 Clique em **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> até ficar **azul**, escolha o webhook no seletor que aparece e depois escolha a tarefa. A partir daí, concluir ou reabrir essa tarefa dispara a chamada. Clique em **Webhook** até ficar **vermelho** e escolha a tarefa para remover o vínculo.
 
-Os webhooks em si são criados com o [/config webhook](/docs/config-webhook/), por quem gerencia o servidor. O formulário **Conteúdo** não mostra o webhook de uma tarefa, e remove um que você digite ali, avisando. Em **Atualização em bloco** ele aparece como um token: veja [Webhooks no texto](/docs/writing-a-list/#webhooks-in-the-text).
+Os webhooks em si são criados com o [/config webhook](/docs/config-webhook/), por quem gerencia o servidor. Em **Atualização em bloco** o webhook de uma tarefa aparece como um token: veja [Webhooks no texto](/docs/writing-a-list/#webhooks-in-the-text).
 
 ## Para onde ir depois
 

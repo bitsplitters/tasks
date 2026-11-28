@@ -11,7 +11,7 @@ The buttons do the same things without mistakes: **Owner**, **Tag**, **Reminder*
 
 The dash and the spaces that make tasks and subtasks are in [Create your first list](/docs/getting-started/#2-create-your-first-list). The same text is in `/create-list`, in **New list** in the Activity and in the file that **Download** gives you.
 
-In the **Content** form of a single task, owner, tags, reminder and webhook have their own buttons: the form removes an owner, a reminder or a webhook you type, and tells you.
+In the **Content** form of the task panel in the Activity, owner, tags, reminder and webhook have their own buttons: the form removes an owner, a reminder or a webhook you type, and tells you.
 
 <div class="howto"><div class="howto-t">How to do it</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#bulk-update"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />In the channel</span><span class="howto-d">Bulk update, in the first row under the list.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#edit-the-list"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In the Activity</span><span class="howto-d">Edit the list, at the top of the list.</span></a></div></div>
 
@@ -122,7 +122,7 @@ The **Owner** button sets a task's owner for you: see [Owner](/docs/owners-and-t
 - **Elsewhere in the task**, a name followed by a colon stays plain text: in `ask @Ava: the keys` nobody is mentioned. To mention Ava there, leave a space before the colon: `@Ava :`.
 - **The owner's name** runs from the `@` to the colon, so `@Ava Rossi:` is an error even when TTM knows Ava.
 - **A name TTM doesn't know** is an error in the owner's place. TTM saves nothing, and the message says to pick the owner with the **Owner** button or write their code.
-- **To start a task with `@word:` as plain text**, see [Writing @ without a mention](#writing--without-a-mention). The Content form has no owner, so there `@word:` stays plain text.
+- **To start a task with `@word:` as plain text**, see [Writing @ without a mention](#writing--without-a-mention). The **Content** form of the Activity's task panel has no owner, so there `@word:` stays plain text.
 
 ## Linking channels
 
@@ -165,7 +165,7 @@ A task can show the emoji of a list button, as the lessons of the [Tutorial](/do
 | :--- | :---: | :--- |
 | `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Owner** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
 | `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Reminder** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Content** <img class="inline-ic" src="/icons/task.png" alt="" /> |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Content** <img class="inline-ic" src="/icons/task.png" alt="" /> in the Activity's task panel |
 | `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **More** <img class="inline-ic" src="/icons/other.png" alt="" /> |
 | `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
 
