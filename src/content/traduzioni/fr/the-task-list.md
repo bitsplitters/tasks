@@ -1,7 +1,7 @@
 ---
 title: "La liste dans le salon"
 description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe pendant que quelqu'un la modifie."
-fonte: 1b255946511b
+fonte: 42ba5b071aea
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
@@ -74,7 +74,7 @@ Discord autorise cinq boutons par rangée, donc les actions dont tu as moins sou
 **Infos**
 
 - **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> : le guide rapide dans Discord, avec un lien vers cette documentation.
-- **News** : la dernière nouveauté de TTM, avec le titre en gras et la première phrase du texte, suivie de « … ». Sans nouveauté, l'entrée n'est pas là. Appuie dessus pour la lire dans un message que toi seul vois, comme avec [`/news`](/docs/commands/#news) : la ligne en bas des panneaux du bot disparaît pour tout le serveur.
+- **News** <img class="inline-ic" src="/icons/news.png" alt="" /> : la dernière nouveauté de TTM, avec le titre en gras et la première phrase du texte, suivie de « … ». Sans nouveauté, l'entrée n'est pas là. Appuie dessus pour la lire dans un message que toi seul vois, comme avec [`/news`](/docs/commands/#news) : la ligne en bas des panneaux du bot disparaît pour tout le serveur.
 
 Sceller et supprimer sont irréversibles, et le bot te demande de confirmer d'abord. Les deux demandent *Gérer les messages* sur le salon : la même permission qui te permet de supprimer à la main le message de la liste.
 

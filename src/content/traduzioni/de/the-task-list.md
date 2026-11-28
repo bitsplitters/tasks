@@ -1,7 +1,7 @@
 ---
 title: "Die Liste im Kanal"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, während jemand sie bearbeitet."
-fonte: 1b255946511b
+fonte: 42ba5b071aea
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -74,7 +74,7 @@ Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du sel
 **Infos**
 
 - **Anleitung** <img class="inline-ic" src="/icons/doc.png" alt="" />: die kurze Anleitung in Discord, mit einem Link zurück zu dieser Dokumentation.
-- **News**: die neueste Neuigkeit zu TTM, mit dem Titel fett und dem ersten Satz des Textes, gefolgt von «…». Gibt es keine Neuigkeit, fehlt der Eintrag. Drück darauf, um sie in einer Nachricht zu lesen, die nur du siehst, wie bei [`/news`](/docs/commands/#news): Die Zeile am Ende der Panels des Bots verschwindet für den ganzen Server.
+- **News** <img class="inline-ic" src="/icons/news.png" alt="" />: die neueste Neuigkeit zu TTM, mit dem Titel fett und dem ersten Satz des Textes, gefolgt von «…». Gibt es keine Neuigkeit, fehlt der Eintrag. Drück darauf, um sie in einer Nachricht zu lesen, die nur du siehst, wie bei [`/news`](/docs/commands/#news): Die Zeile am Ende der Panels des Bots verschwindet für den ganzen Server.
 
 Versiegeln und Löschen lassen sich nicht rückgängig machen und der Bot bittet dich vorher um Bestätigung. Beide brauchen *Nachrichten verwalten* im Kanal: dieselbe Berechtigung, mit der du die Nachricht der Liste von Hand löschen könntest.
 

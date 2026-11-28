@@ -76,7 +76,7 @@ Discord allows five buttons per row, so the actions you need less often sit in a
 **Info**
 
 - **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> — the quick in-Discord guide, with a link back to this documentation.
-- **News** — the latest news about TTM, with its title in bold and the first sentence of the text, followed by «…». It isn't there when there's no news. Press it to read the news in a message only you can see, the same as [`/news`](/docs/commands/#news): the line at the bottom of the bot's panels goes away for everyone in the server.
+- **News** <img class="inline-ic" src="/icons/news.png" alt="" /> — the latest news about TTM, with its title in bold and the first sentence of the text, followed by «…». It isn't there when there's no news. Press it to read the news in a message only you can see, the same as [`/news`](/docs/commands/#news): the line at the bottom of the bot's panels goes away for everyone in the server.
 
 Sealing and deleting can't be undone, and the bot asks you to confirm first. Both need *Manage messages* on the channel: the same permission that lets you delete the list's message by hand.
 

@@ -1,7 +1,7 @@
 ---
 title: "A lista no canal"
 description: "A mensagem da lista em um canal do Discord: o seletor de marcação, a primeira linha de botões, Mais e o que acontece enquanto alguém a edita."
-fonte: 1b255946511b
+fonte: 42ba5b071aea
 ---
 
 Quando uma lista existe, o TTM mostra um **seletor de marcação** e **duas linhas de botões** embaixo dela. Quase nada aqui precisa de um comando: basta clicar. A primeira linha age sobre a lista inteira e é explicada aqui. A segunda age sobre uma única tarefa: veja [Editando uma tarefa no canal](/docs/channel-tasks/).
@@ -74,7 +74,7 @@ O Discord permite cinco botões por linha, então as ações de que você precis
 **Info**
 
 - **Guia** <img class="inline-ic" src="/icons/doc.png" alt="" />: o guia rápido dentro do Discord, com um link de volta a esta documentação.
-- **News**: a última novidade sobre o TTM, com o título em negrito e a primeira frase do texto, seguida de «…». Se não há novidade, a opção não aparece. Pressione-a para ler em uma mensagem que só você vê, como em [`/news`](/docs/commands/#news): a linha no fim dos painéis do bot some para todo o servidor.
+- **News** <img class="inline-ic" src="/icons/news.png" alt="" />: a última novidade sobre o TTM, com o título em negrito e a primeira frase do texto, seguida de «…». Se não há novidade, a opção não aparece. Pressione-a para ler em uma mensagem que só você vê, como em [`/news`](/docs/commands/#news): a linha no fim dos painéis do bot some para todo o servidor.
 
 Selar e excluir não podem ser desfeitos, e o bot pede que você confirme antes. As duas ações exigem *Gerenciar mensagens* no canal: a mesma permissão que permite excluir a mensagem da lista à mão.
 

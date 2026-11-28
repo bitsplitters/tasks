@@ -1,7 +1,7 @@
 ---
 title: "La lista en el canal"
 description: "El mensaje de la lista en un canal de Discord: el menú de marcado, la primera fila de botones, Más y qué pasa mientras alguien la edita."
-fonte: 1b255946511b
+fonte: 42ba5b071aea
 ---
 
 Cuando una lista existe, TTM muestra un **menú de marcado** y **dos filas de botones** debajo. Casi nada aquí necesita un comando: basta con hacer clic. La primera fila actúa sobre toda la lista y se explica aquí. La segunda actúa sobre una sola tarea: consulta [Editar una tarea en el canal](/docs/channel-tasks/).
@@ -74,7 +74,7 @@ Discord permite cinco botones por fila, así que las acciones que necesitas meno
 **Info**
 
 - **Guía** <img class="inline-ic" src="/icons/doc.png" alt="" />: la guía rápida dentro de Discord, con un enlace de vuelta a esta documentación.
-- **News**: la última novedad sobre TTM, con el título en negrita y la primera frase del texto, seguida de «…». Si no hay novedades, la entrada no aparece. Púlsala para leerla en un mensaje que solo ves tú, como con [`/news`](/docs/commands/#news): la línea al pie de los paneles del bot desaparece para todo el servidor.
+- **News** <img class="inline-ic" src="/icons/news.png" alt="" />: la última novedad sobre TTM, con el título en negrita y la primera frase del texto, seguida de «…». Si no hay novedades, la entrada no aparece. Púlsala para leerla en un mensaje que solo ves tú, como con [`/news`](/docs/commands/#news): la línea al pie de los paneles del bot desaparece para todo el servidor.
 
 Sellar y eliminar no se pueden deshacer, y el bot te pide confirmación antes. Las dos necesitan *Gestionar mensajes* en el canal: el mismo permiso que te permite eliminar a mano el mensaje de la lista.
 

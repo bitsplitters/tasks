@@ -1,7 +1,7 @@
 ---
 title: La lista nel canale
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede mentre qualcuno la modifica."
-fonte: 1b255946511b
+fonte: 42ba5b071aea
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -74,7 +74,7 @@ Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno 
 **Info**
 
 - **Guida** <img class="inline-ic" src="/icons/doc.png" alt="" />: la guida rapida dentro Discord, con un link che torna a questa documentazione.
-- **News**: l'ultima novità su TTM, con il titolo in grassetto e la prima frase del testo seguita da «…». Non c'è se non ci sono novità. Premila per leggerla in un messaggio che vedi solo tu, come con [`/news`](/docs/commands/#news): la riga in fondo ai pannelli del bot sparisce per tutto il server.
+- **News** <img class="inline-ic" src="/icons/news.png" alt="" />: l'ultima novità su TTM, con il titolo in grassetto e la prima frase del testo seguita da «…». Non c'è se non ci sono novità. Premila per leggerla in un messaggio che vedi solo tu, come con [`/news`](/docs/commands/#news): la riga in fondo ai pannelli del bot sparisce per tutto il server.
 
 Sigillare ed eliminare non si possono annullare e il bot ti chiede prima di confermare. Entrambe richiedono *Gestisci messaggi* sul canale: lo stesso permesso che ti permette di eliminare a mano il messaggio della lista.
 
