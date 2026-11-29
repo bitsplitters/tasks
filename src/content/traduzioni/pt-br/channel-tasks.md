@@ -1,7 +1,7 @@
 ---
 title: "Editando uma tarefa no canal"
 description: "A segunda linha de botões sob a lista — Chamar a atenção, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
-fonte: baf15dcd3492
+fonte: 343c153627cd
 ---
 
 A segunda linha sob a lista age sobre **uma tarefa por vez**: uma chamada de atenção ao proprietário, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -49,8 +49,6 @@ O **azul** lembra na hora o proprietário de uma tarefa. Clique em **Chamar a at
 - **Quem pode usar:** quem pode usar a segunda linha, com as mesmas permissões.
 
 **Não existe vermelho**: uma chamada de atenção enviada não pode ser retirada.
-
-**Para mudar ou excluir uma tarefa**, a segunda linha não basta mais: use [Atualização em bloco](/docs/the-task-list/#bulk-update), que mostra a lista inteira. Na Activity, o [painel de uma tarefa](/docs/activity-list/#the-panel-of-a-task) ainda tem **Conteúdo**, e também a chamada de atenção.
 
 ## Proprietário
 

@@ -52,8 +52,6 @@ It is the quick way when a reminder would come too late and a mention typed by h
 
 **There is no red**: a nudge, once sent, can't be taken back.
 
-**To change or delete a task**, the second row doesn't do it any more: use [Bulk update](/docs/the-task-list/#bulk-update), which shows the whole list. In the Activity, the [panel of a task](/docs/activity-list/#the-panel-of-a-task) still has **Content**, and the Nudge too.
-
 ## Owner
 
 **Blue** shows a menu under the buttons, labelled *Pick a task in the menu above to take it, or choose who gets it*.

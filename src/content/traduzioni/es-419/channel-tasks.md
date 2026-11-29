@@ -1,7 +1,7 @@
 ---
 title: "Editar una tarea en el canal"
 description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: baf15dcd3492
+fonte: 343c153627cd
 ---
 
 La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -49,8 +49,6 @@ Es el camino rápido cuando un recordatorio llegaría tarde y una mención escri
 - **Quién puede usarlo:** quien puede usar la segunda fila, con los mismos permisos.
 
 **No hay rojo**: un zumbido enviado no se puede retirar.
-
-**Para cambiar o eliminar una tarea**, la segunda fila ya no basta: usa [Actualización en bloque](/docs/the-task-list/#bulk-update), que muestra toda la lista. En la Activity, el [panel de una tarea](/docs/activity-list/#the-panel-of-a-task) sigue teniendo **Contenido**, y también el Zumbido.
 
 ## Propietario
 

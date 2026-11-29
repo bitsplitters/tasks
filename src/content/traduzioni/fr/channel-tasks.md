@@ -1,7 +1,7 @@
 ---
 title: "Modifier une tâche dans le salon"
 description: "La deuxième rangée de boutons sous la liste — Wizz, Propriétaire, Tag, Rappel et Webhook — avec leurs formulaires et leurs menus."
-fonte: baf15dcd3492
+fonte: 343c153627cd
 ---
 
 La deuxième rangée sous la liste agit sur **une seule tâche à la fois** : un Wizz à son propriétaire, son propriétaire, ses tags, son rappel et son webhook. Cette page montre où cliquer. Ce que fait chaque fonctionnalité, et ses règles : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -49,8 +49,6 @@ C'est la voie rapide quand un rappel arriverait trop tard et qu'une mention écr
 - **Qui peut l'utiliser :** celui qui peut utiliser la deuxième rangée, avec les mêmes permissions.
 
 **Il n'y a pas de rouge** : un Wizz envoyé ne se reprend pas.
-
-**Pour changer ou supprimer une tâche**, la deuxième rangée ne suffit plus : utilise [Mise à jour groupée](/docs/the-task-list/#bulk-update), qui montre toute la liste. Dans l'Activity, le [panneau d'une tâche](/docs/activity-list/#the-panel-of-a-task) a toujours **Contenu**, et aussi le Wizz.
 
 ## Propriétaire
 

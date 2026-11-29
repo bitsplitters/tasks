@@ -1,7 +1,7 @@
 ---
 title: Modificare un task nel canale
 description: La seconda riga di pulsanti sotto la lista — Trillo, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
-fonte: baf15dcd3492
+fonte: 343c153627cd
 ---
 
 La seconda riga sotto la lista agisce su **un task alla volta**: un trillo al suo proprietario, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
@@ -49,8 +49,6 @@ Il **blu** ricorda subito al proprietario di un task che il task lo aspetta. Cli
 - **Chi può usarlo:** chi può usare la seconda riga, con gli stessi permessi.
 
 **Non c'è il rosso**: un trillo mandato non si può ritirare.
-
-**Per cambiare o eliminare un task** la seconda riga non basta più: usa [Aggiornamento in blocco](/docs/the-task-list/#bulk-update), che mostra l'intera lista. Nell'Activity il [pannello di un task](/docs/activity-list/#the-panel-of-a-task) ha ancora **Contenuto**, e ha anche il Trillo.
 
 ## Proprietario
 

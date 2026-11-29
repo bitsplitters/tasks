@@ -1,7 +1,7 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
 description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: baf15dcd3492
+fonte: 343c153627cd
 ---
 
 Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -49,8 +49,6 @@ Das ist der schnelle Weg, wenn eine Erinnerung zu spät käme und eine von Hand 
 - **Wer ihn nutzen kann:** wer die zweite Reihe nutzen kann, mit denselben Berechtigungen.
 
 **Rot gibt es nicht**: Ein gesendeter Anstupser lässt sich nicht zurücknehmen.
-
-**Um eine Aufgabe zu ändern oder zu löschen**, reicht die zweite Reihe nicht mehr: Nimm die [Sammelbearbeitung](/docs/the-task-list/#bulk-update), die die ganze Liste zeigt. In der Activity hat das [Panel einer Aufgabe](/docs/activity-list/#the-panel-of-a-task) weiterhin **Inhalt**, und auch den Anstupser.
 
 ## Besitzer
 
