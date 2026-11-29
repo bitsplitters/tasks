@@ -20,7 +20,7 @@ A reminder turns a task into something that reminds *you*, instead of the other 
 - **Nothing changes until you save.** When you edit a reminder, Save stays off until you change the date or the recurrence.
 - **Removing the owner removes the reminder**, because nobody is left to receive it.
 
-**Need it right now?** A reminder waits for its date. To remind the owner of a task at once, use [Nudge](/docs/channel-tasks/#nudge): a mention in the channel, with the task and a link to the list.
+**Need it right now?** A reminder waits for its date. To remind the owner of a task at once, use [Nudge](/docs/channel-tasks/#nudge): a mention in the channel, with the task's text.
 
 Nothing arrived? The owner must accept direct messages from members of that server: see [Reminders by direct message](/docs/known-limits/#reminders-by-direct-message).
 

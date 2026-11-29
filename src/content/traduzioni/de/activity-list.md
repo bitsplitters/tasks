@@ -1,7 +1,7 @@
 ---
 title: "An einer Liste in der Activity arbeiten"
 description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser, Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
-fonte: 381a1c1273ff
+fonte: 733d529e520d
 ---
 
 In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
@@ -42,7 +42,7 @@ Solange das Panel offen ist, ist die Aufgabe für die anderen gesperrt: Siehe [W
 
 ## Anstupser
 
-**Tippe darauf**, um den Besitzer der Aufgabe sofort zu erinnern: TTM schickt im Kanal der Liste eine Nachricht, die ihn erwähnt, mit der Aufgabe und einem Button zur Liste. Es gibt keine zweite Farbe und nichts zu speichern: Das Panel sagt *Anstupser gesendet*, und die Aufgabe bleibt, wie sie war. Anders als bei den übrigen Änderungen, deren Erwähnungen mit der Zusammenfassung am Ende der Sitzung ankommen, geht der Anstupser sofort raus.
+**Tippe darauf**, um den Besitzer der Aufgabe sofort zu erinnern: TTM schickt im Kanal der Liste eine Nachricht, die ihn erwähnt, mit der Aufgabe. Es gibt keine zweite Farbe und nichts zu speichern: Das Panel sagt *Anstupser gesendet*, und die Aufgabe bleibt, wie sie war. Anders als bei den übrigen Änderungen, deren Erwähnungen mit der Zusammenfassung am Ende der Sitzung ankommen, geht der Anstupser sofort raus.
 
 Er braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist: Ohne sagt das Panel es und schickt nichts. Eine Aufgabe von dir bekommt keinen Anstupser, denn er erinnert jemand anderen; dieselbe Person kann in einer Liste alle 30 Minuten einen bekommen, wie im Kanal: Siehe [Anstupser](/docs/channel-tasks/#nudge).
 

@@ -1,7 +1,7 @@
 ---
 title: "Travailler sur une liste dans l'Activity"
 description: "Les cases, la première rangée, le panneau d'une tâche (Wizz, Contenu, Propriétaire, Tag, Rappel et Webhook) et qui modifie quoi."
-fonte: 381a1c1273ff
+fonte: 733d529e520d
 ---
 
 Dans l'Activity, la liste est une page à part : une case devant chaque tâche, une rangée de boutons en haut et un panneau pour chaque tâche. Les règles sont celles du salon : propriétaires, réglages du serveur, limites de l'offre. Ce que fait chaque fonctionnalité : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/), [Actions sur la liste](/docs/list-actions/).
@@ -42,7 +42,7 @@ Tant que le panneau est ouvert, la tâche est verrouillée pour les autres : vo
 
 ## Wizz
 
-**Touche-le** pour rappeler tout de suite sa tâche à son propriétaire : TTM envoie dans le salon de la liste un message qui le mentionne, avec la tâche et un bouton vers la liste. Il n'y a pas de deuxième couleur ni rien à enregistrer : le panneau dit *Wizz envoyé*, et la tâche reste comme elle était. Contrairement aux autres modifications, dont les mentions arrivent avec le récapitulatif de fin de session, le Wizz part tout de suite.
+**Touche-le** pour rappeler tout de suite sa tâche à son propriétaire : TTM envoie dans le salon de la liste un message qui le mentionne, avec la tâche. Il n'y a pas de deuxième couleur ni rien à enregistrer : le panneau dit *Wizz envoyé*, et la tâche reste comme elle était. Contrairement aux autres modifications, dont les mentions arrivent avec le récapitulatif de fin de session, le Wizz part tout de suite.
 
 Il faut une tâche avec un propriétaire, pas encore terminée : sans cela, le panneau le dit et n'envoie rien. Une tâche à toi ne reçoit pas de Wizz, puisqu'il sert à rappeler quelque chose à quelqu'un d'autre ; et la même personne peut en recevoir un toutes les 30 minutes dans une liste, comme dans le salon : voir [Wizz](/docs/channel-tasks/#nudge).
 

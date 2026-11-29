@@ -44,7 +44,7 @@ While the panel is open, the task is locked for the others: see [Who is editing 
 
 ## Nudge
 
-**Tap it** to remind the owner of the task right now: TTM posts a message in the list's channel that mentions them, with the task and a button to the list. There is no second color and nothing to save: the panel says *Nudge sent*, and the task stays as it was. Unlike the other changes, whose mentions arrive with the summary at the end of the session, the nudge goes out at once.
+**Tap it** to remind the owner of the task right now: TTM posts a message in the list's channel that mentions them, with the task. There is no second color and nothing to save: the panel says *Nudge sent*, and the task stays as it was. Unlike the other changes, whose mentions arrive with the summary at the end of the session, the nudge goes out at once.
 
 It needs a task with an owner, not done yet: with none, the panel says so and sends nothing. A task of yours gets no nudge, since it reminds someone else, and the same person can be nudged once every 30 minutes in a list, as in the channel: see [Nudge](/docs/channel-tasks/#nudge).
 

@@ -1,7 +1,7 @@
 ---
 title: "Editar una tarea en el canal"
 description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: fc33f4cf081b
+fonte: baf15dcd3492
 ---
 
 La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -36,7 +36,7 @@ Después de usar **Zumbido**, **Propietario**, **Etiqueta** o **Recordatorio**, 
 
 ## Zumbido
 
-El **azul** le recuerda al instante su tarea al propietario. Haz clic en **Zumbido** hasta que se ponga azul y elige después la tarea en el selector de marcado, que lista solo las tareas con propietario que aún no están terminadas. TTM envía al canal un mensaje que menciona al propietario, con el texto de la tarea y un botón que abre la lista.
+El **azul** le recuerda al instante su tarea al propietario. Haz clic en **Zumbido** hasta que se ponga azul y elige después la tarea en el selector de marcado, que lista solo las tareas con propietario que aún no están terminadas. TTM envía al canal un mensaje que menciona al propietario, con el texto de la tarea.
 
 Es el camino rápido cuando un recordatorio llegaría tarde y una mención escrita a mano no diría de qué tarea hablas. Marcar y desmarcar la tarea para que suene cambiaría la lista y su historial: un zumbido no cambia nada en la tarea.
 
@@ -45,7 +45,7 @@ Es el camino rápido cuando un recordatorio llegaría tarde y una mención escri
 - **Una tarea tuya** no recibe zumbido: TTM te lo dice. Un zumbido sirve para recordarle algo a otra persona. Si el propietario es un rol del que formas parte, el zumbido sale.
 - **Ninguna tarea a la que enviar un zumbido:** el botón se queda gris y recibes una nota. Un zumbido necesita una tarea con propietario que aún no esté terminada.
 - **Un rol que nadie puede mencionar** en ese canal no avisa a nadie, y TTM te dice cómo arreglarlo.
-- **El mensaje se queda en el canal.** Marcar otras tareas no lo borra, y sale incluso con el [Modo de notificación](/docs/configuration/#notification-mode) en *Notificaciones desactivadas*, porque el zumbido es la acción misma. Con el historial activado, una línea en el hilo de la lista dice quién envió un zumbido a quién.
+- **El mensaje sigue el Modo de notificación.** Como las demás notificaciones, se limpia según el [Modo de notificación](/docs/configuration/#notification-mode), pero no mientras su tarea siga abierta: se va cuando la tarea se marca o se borra, o cuando la lista se reescribe, por ejemplo con Actualización en bloque. Sale incluso con *Notificaciones desactivadas*, porque el zumbido es la acción misma. Con el historial activado, una línea en el hilo de la lista dice quién envió un zumbido a quién.
 - **Quién puede usarlo:** quien puede usar la segunda fila, con los mismos permisos.
 
 **No hay rojo**: un zumbido enviado no se puede retirar.

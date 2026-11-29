@@ -1,7 +1,7 @@
 ---
 title: "Trabajar con una lista en la Activity"
 description: "Las casillas, la primera fila, el panel de una tarea (Zumbido, Contenido, Propietario, Etiqueta, Recordatorio y Webhook) y quién está editando qué."
-fonte: 381a1c1273ff
+fonte: 733d529e520d
 ---
 
 Dentro de la Activity la lista es una página propia: una casilla delante de cada tarea, una fila de botones arriba y un panel para cada tarea. Las reglas son las del canal: propietarios, configuración del servidor, límites del plan. Qué hace cada función: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/), [Acciones sobre la lista](/docs/list-actions/).
@@ -42,7 +42,7 @@ Mientras el panel está abierto, la tarea está bloqueada para los demás: consu
 
 ## Zumbido
 
-**Tócalo** para recordarle al instante la tarea a su propietario: TTM envía al canal de la lista un mensaje que lo menciona, con la tarea y un botón a la lista. No hay un segundo color ni nada que guardar: el panel dice *Zumbido enviado*, y la tarea se queda como estaba. A diferencia de los demás cambios, cuyas menciones llegan con el resumen al final de la sesión, el zumbido sale al momento.
+**Tócalo** para recordarle al instante la tarea a su propietario: TTM envía al canal de la lista un mensaje que lo menciona, con la tarea. No hay un segundo color ni nada que guardar: el panel dice *Zumbido enviado*, y la tarea se queda como estaba. A diferencia de los demás cambios, cuyas menciones llegan con el resumen al final de la sesión, el zumbido sale al momento.
 
 Hace falta una tarea con propietario que aún no esté terminada: si no la hay, el panel lo dice y no envía nada. Una tarea tuya no recibe zumbido, porque sirve para recordarle algo a otra persona; y la misma persona puede recibir un zumbido cada 30 minutos en una lista, como en el canal: consulta [Zumbido](/docs/channel-tasks/#nudge).
 

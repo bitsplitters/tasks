@@ -1,7 +1,7 @@
 ---
 title: "Editando uma tarefa no canal"
 description: "A segunda linha de botões sob a lista — Chamar a atenção, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
-fonte: fc33f4cf081b
+fonte: baf15dcd3492
 ---
 
 A segunda linha sob a lista age sobre **uma tarefa por vez**: uma chamada de atenção ao proprietário, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -36,7 +36,7 @@ Depois que você usa **Chamar a atenção**, **Proprietário**, **Tag** ou **Lem
 
 ## Chamar a atenção
 
-O **azul** lembra na hora o proprietário de uma tarefa. Clique em **Chamar a atenção** até ficar azul e escolha a tarefa no seletor de marcação, que lista só as tarefas com proprietário que ainda não foram concluídas. O TTM manda no canal uma mensagem que menciona o proprietário, com o texto da tarefa e um botão que abre a lista.
+O **azul** lembra na hora o proprietário de uma tarefa. Clique em **Chamar a atenção** até ficar azul e escolha a tarefa no seletor de marcação, que lista só as tarefas com proprietário que ainda não foram concluídas. O TTM manda no canal uma mensagem que menciona o proprietário, com o texto da tarefa.
 
 É o caminho rápido quando um lembrete chegaria tarde e uma menção digitada à mão não diria de qual tarefa você fala. Marcar e desmarcar a tarefa para ela tocar mudaria a lista e a timeline dela: uma chamada de atenção não muda nada na tarefa.
 
@@ -45,7 +45,7 @@ O **azul** lembra na hora o proprietário de uma tarefa. Clique em **Chamar a at
 - **Uma tarefa sua** não recebe chamada de atenção: o TTM avisa. Ela serve para lembrar algo a outra pessoa. Se o proprietário é um cargo do qual você faz parte, a chamada sai.
 - **Nenhuma tarefa para chamar a atenção:** o botão fica cinza e você recebe uma nota. A chamada de atenção precisa de uma tarefa com proprietário que ainda não esteja concluída.
 - **Um cargo que ninguém pode mencionar** nesse canal não avisa ninguém, e o TTM diz como resolver.
-- **A mensagem fica no canal.** Marcar outras tarefas não a apaga, e ela sai mesmo com o [Modo de notificação](/docs/configuration/#notification-mode) em *Desativado*, porque a chamada de atenção é a própria ação. Com a timeline ligada, uma linha no tópico da lista diz quem chamou a atenção de quem.
+- **A mensagem segue o Modo de notificação.** Como as outras notificações, ela é limpa conforme o [Modo de notificação](/docs/configuration/#notification-mode), mas não enquanto a tarefa dela estiver aberta: sai quando a tarefa é marcada ou apagada, ou quando a lista é reescrita, por exemplo com Atualização em bloco. Ela sai mesmo com *Desativado*, porque a chamada de atenção é a própria ação. Com a timeline ligada, uma linha no tópico da lista diz quem chamou a atenção de quem.
 - **Quem pode usar:** quem pode usar a segunda linha, com as mesmas permissões.
 
 **Não existe vermelho**: uma chamada de atenção enviada não pode ser retirada.

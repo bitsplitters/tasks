@@ -1,7 +1,7 @@
 ---
 title: "Erinnerungen"
 description: "Hänge einer Aufgabe einen Zeitplan an, damit TTM ihren Besitzer rechtzeitig erinnert: wer sie bekommt, Zeitzonen, Wiederholungen."
-fonte: abc6d2914854
+fonte: f027afda4797
 ---
 
 Eine Erinnerung macht aus einer Aufgabe etwas, das *dich* erinnert, statt umgekehrt. Du setzt sie einmal, und TTM kümmert sich um die Pings. Du fügst eine mit **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> hinzu: im Kanal in der zweiten Reihe unter der Liste, in der Activity im Panel einer Aufgabe.
@@ -19,7 +19,7 @@ Eine Erinnerung macht aus einer Aufgabe etwas, das *dich* erinnert, statt umgeke
 - **Nichts ändert sich, bis du speicherst.** Wenn du eine Erinnerung bearbeitest, bleibt Speichern aus, bis du das Datum oder die Wiederholung änderst.
 - **Wer den Besitzer entfernt, entfernt die Erinnerung**, weil niemand sie mehr bekommen würde.
 
-**Brauchst du es sofort?** Eine Erinnerung wartet auf ihr Datum. Um den Besitzer einer Aufgabe sofort zu erinnern, nimm den [Anstupser](/docs/channel-tasks/#nudge): eine Erwähnung im Kanal, mit der Aufgabe und einem Link zur Liste.
+**Brauchst du es sofort?** Eine Erinnerung wartet auf ihr Datum. Um den Besitzer einer Aufgabe sofort zu erinnern, nimm den [Anstupser](/docs/channel-tasks/#nudge): eine Erwähnung im Kanal, mit dem Text der Aufgabe.
 
 Ist nichts angekommen? Der Besitzer muss Direktnachrichten von Mitgliedern dieses Servers annehmen: Siehe [Erinnerungen per Direktnachricht](/docs/known-limits/#reminders-by-direct-message).
 

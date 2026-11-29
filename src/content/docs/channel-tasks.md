@@ -38,7 +38,7 @@ After you use **Nudge**, **Owner**, **Tag** or **Reminder**, the button goes bac
 
 ## Nudge
 
-**Blue** reminds the owner of a task right now. You click **Nudge** until it turns blue, then pick the task in the check selector, which lists only the tasks that have an owner and aren't done yet. TTM posts a message in the channel that mentions the owner, with the task's text and a button that opens the list.
+**Blue** reminds the owner of a task right now. You click **Nudge** until it turns blue, then pick the task in the check selector, which lists only the tasks that have an owner and aren't done yet. TTM posts a message in the channel that mentions the owner, with the task's text.
 
 It is the quick way when a reminder would come too late and a mention typed by hand wouldn't say which task you mean. Ticking and unticking the task to make it ring would change the list and its timeline: a nudge changes nothing in the task.
 
@@ -47,7 +47,7 @@ It is the quick way when a reminder would come too late and a mention typed by h
 - **A task of yours** gets no nudge: TTM says so. A nudge is for reminding someone else. If the owner is a role you belong to, it goes out.
 - **No task to nudge:** the button stays grey and you get a note. A nudge needs a task with an owner, not done yet.
 - **A role nobody can mention** in that channel alerts nobody, and TTM tells you how to fix it.
-- **The message stays in the channel.** Ticking other tasks doesn't delete it, and it goes out with [Notification mode](/docs/configuration/#notification-mode) set to *Disabled*, because the nudge is the action itself. With the timeline on, a line in the list's thread says who nudged whom.
+- **The message follows Notification mode.** Like the other notifications, it is cleaned up as your [Notification mode](/docs/configuration/#notification-mode) says, but not while its task is open: it goes when the task is ticked or deleted, or when the list is rewritten, for example with Bulk update. It goes out even with *Disabled*, because the nudge is the action itself. With the timeline on, a line in the list's thread says who nudged whom.
 - **Who can use it:** whoever can use the second row, with the same permissions.
 
 **There is no red**: a nudge, once sent, can't be taken back.

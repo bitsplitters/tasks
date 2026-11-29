@@ -1,7 +1,7 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
 description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: fc33f4cf081b
+fonte: baf15dcd3492
 ---
 
 Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -36,7 +36,7 @@ Nachdem du **Anstupser**, **Besitzer**, **Tag** oder **Erinnerung** benutzt hast
 
 ## Anstupser
 
-**Blau** erinnert den Besitzer einer Aufgabe sofort daran. Klicke **Anstupser**, bis er blau ist, und wähle dann die Aufgabe im Abhak-Menü, das nur Aufgaben mit Besitzer zeigt, die noch nicht erledigt sind. TTM postet im Kanal eine Nachricht, die den Besitzer erwähnt, mit dem Text der Aufgabe und einem Button, der die Liste öffnet.
+**Blau** erinnert den Besitzer einer Aufgabe sofort daran. Klicke **Anstupser**, bis er blau ist, und wähle dann die Aufgabe im Abhak-Menü, das nur Aufgaben mit Besitzer zeigt, die noch nicht erledigt sind. TTM postet im Kanal eine Nachricht, die den Besitzer erwähnt, mit dem Text der Aufgabe.
 
 Das ist der schnelle Weg, wenn eine Erinnerung zu spät käme und eine von Hand getippte Erwähnung nicht sagen würde, welche Aufgabe du meinst. Die Aufgabe abzuhaken und wieder freizugeben, damit es klingelt, würde die Liste und ihren Verlauf ändern: Ein Anstupser ändert nichts an der Aufgabe.
 
@@ -45,7 +45,7 @@ Das ist der schnelle Weg, wenn eine Erinnerung zu spät käme und eine von Hand 
 - **Eine Aufgabe von dir** bekommt keinen Anstupser: TTM sagt es dir. Ein Anstupser erinnert jemand anderen. Ist der Besitzer eine Rolle, zu der du gehörst, geht er raus.
 - **Keine Aufgabe zum Anstupsen:** Der Button bleibt grau, und du bekommst einen Hinweis. Ein Anstupser braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist.
 - **Eine Rolle, die niemand erwähnen kann**, benachrichtigt in diesem Kanal niemanden, und TTM sagt dir, wie du das behebst.
-- **Die Nachricht bleibt im Kanal.** Das Abhaken anderer Aufgaben löscht sie nicht, und sie geht auch mit dem [Benachrichtigungsmodus](/docs/configuration/#notification-mode) auf *Deaktiviert* raus, denn der Anstupser ist die Aktion selbst. Bei eingeschaltetem Verlauf sagt eine Zeile im Thread der Liste, wer wen angestupst hat.
+- **Die Nachricht folgt dem Benachrichtigungsmodus.** Wie die anderen Benachrichtigungen wird sie nach dem [Benachrichtigungsmodus](/docs/configuration/#notification-mode) aufgeräumt, aber nicht, solange ihre Aufgabe offen ist: Sie verschwindet, wenn die Aufgabe abgehakt oder gelöscht wird oder die Liste neu geschrieben wird, zum Beispiel mit der Sammelbearbeitung. Sie geht auch mit *Deaktiviert* raus, denn der Anstupser ist die Aktion selbst. Bei eingeschaltetem Verlauf sagt eine Zeile im Thread der Liste, wer wen angestupst hat.
 - **Wer ihn nutzen kann:** wer die zweite Reihe nutzen kann, mit denselben Berechtigungen.
 
 **Rot gibt es nicht**: Ein gesendeter Anstupser lässt sich nicht zurücknehmen.

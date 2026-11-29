@@ -1,7 +1,7 @@
 ---
 title: Lavorare su una lista nell'Activity
 description: Le caselle, la prima riga, il pannello di un task (Trillo, Contenuto, Proprietario, Tag, Promemoria e Webhook) e chi sta modificando che cosa.
-fonte: 381a1c1273ff
+fonte: 733d529e520d
 ---
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
@@ -42,7 +42,7 @@ Mentre il pannello è aperto, il task è bloccato per gli altri: vedi [Chi sta m
 
 ## Trillo
 
-**Toccalo** per ricordare subito al proprietario che quel task è ancora da fare: TTM manda nel canale della lista un messaggio che lo menziona, con il task e un pulsante che apre la lista. Non c'è un secondo colore e non c'è niente da salvare: il pannello dice *Trillo mandato* e il task resta com'era. A differenza delle altre modifiche, le cui menzioni arrivano con il riepilogo a fine sessione, il trillo parte subito.
+**Toccalo** per ricordare subito al proprietario che quel task è ancora da fare: TTM manda nel canale della lista un messaggio che lo menziona, con il task. Non c'è un secondo colore e non c'è niente da salvare: il pannello dice *Trillo mandato* e il task resta com'era. A differenza delle altre modifiche, le cui menzioni arrivano con il riepilogo a fine sessione, il trillo parte subito.
 
 Serve un task con un proprietario, non ancora completato: senza, il pannello lo dice e non manda niente. Un task tuo non riceve un trillo, perché serve a ricordare qualcosa a qualcun altro; e la stessa persona può riceverne uno ogni 30 minuti in una lista, come nel canale: vedi [Trillo](/docs/channel-tasks/#nudge).
 

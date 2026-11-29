@@ -1,7 +1,7 @@
 ---
 title: Modificare un task nel canale
 description: La seconda riga di pulsanti sotto la lista — Trillo, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
-fonte: fc33f4cf081b
+fonte: baf15dcd3492
 ---
 
 La seconda riga sotto la lista agisce su **un task alla volta**: un trillo al suo proprietario, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
@@ -36,7 +36,7 @@ Dopo che usi **Trillo**, **Proprietario**, **Tag** o **Promemoria**, il pulsante
 
 ## Trillo
 
-Il **blu** ricorda subito al proprietario di un task che il task lo aspetta. Clicca **Trillo** finché diventa blu, poi scegli il task nel menu di spunta, che elenca solo i task con un proprietario e non ancora completati. TTM manda nel canale un messaggio che menziona il proprietario, con il testo del task e un pulsante che apre la lista.
+Il **blu** ricorda subito al proprietario di un task che il task lo aspetta. Clicca **Trillo** finché diventa blu, poi scegli il task nel menu di spunta, che elenca solo i task con un proprietario e non ancora completati. TTM manda nel canale un messaggio che menziona il proprietario, con il testo del task.
 
 È la strada veloce quando un promemoria arriverebbe tardi e una menzione scritta a mano non direbbe di quale task parli. Spuntare e rispuntare il task per farlo squillare cambierebbe la lista e la sua cronologia: il trillo non cambia niente nel task.
 
@@ -45,7 +45,7 @@ Il **blu** ricorda subito al proprietario di un task che il task lo aspetta. Cli
 - **Un task tuo** non riceve un trillo: TTM te lo dice. Il trillo serve a ricordare qualcosa a qualcun altro. Se il proprietario è un ruolo di cui fai parte, il trillo parte.
 - **Nessun task da ricordare:** il pulsante resta grigio e ricevi una nota. Il trillo vuole un task con un proprietario, non ancora completato.
 - **Un ruolo che nessuno può menzionare** in quel canale non avvisa nessuno, e TTM ti dice come sistemarlo.
-- **Il messaggio resta nel canale.** Spuntare altri task non lo cancella, e parte anche con la [Modalità notifica](/docs/configuration/#notification-mode) su *Notifiche disabilitate*, perché il trillo è l'azione stessa. Con la cronologia accesa, una riga nel thread della lista dice chi ha mandato il trillo a chi.
+- **Il messaggio segue la Modalità notifica.** Come le altre notifiche, la pulizia lo toglie secondo la [Modalità notifica](/docs/configuration/#notification-mode), ma non finché il suo task è aperto: va via quando il task si spunta o si cancella, o quando la lista è riscritta, per esempio con Aggiornamento in blocco. Parte anche con *Notifiche disabilitate*, perché il trillo è l'azione stessa. Con la cronologia accesa, una riga nel thread della lista dice chi ha mandato il trillo a chi.
 - **Chi può usarlo:** chi può usare la seconda riga, con gli stessi permessi.
 
 **Non c'è il rosso**: un trillo mandato non si può ritirare.
