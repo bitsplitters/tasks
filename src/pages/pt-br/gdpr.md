@@ -2,7 +2,7 @@
 layout: ../../layouts/Legal.astro
 title: "GDPR e seus direitos sobre os dados"
 description: "Como o Team Tasks Manager cumpre o Regulamento Geral sobre a Proteção de Dados da União Europeia."
-updated: "Última atualização: 24 de novembro de 2026"
+updated: "Última atualização: 1º de dezembro de 2026"
 fonte: fa5f0fb93d8f
 ---
 

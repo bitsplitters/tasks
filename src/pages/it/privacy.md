@@ -2,7 +2,7 @@
 layout: ../../layouts/Legal.astro
 title: "Informativa sulla privacy"
 description: "Quali dati raccoglie il bot Discord Team Tasks Manager, perché e come vengono trattati."
-updated: "Ultimo aggiornamento: 24 novembre 2026"
+updated: "Ultimo aggiornamento: 1° dicembre 2026"
 fonte: 03fd7ecc0a4d
 ---
 

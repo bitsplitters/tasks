@@ -2,7 +2,7 @@
 layout: ../../layouts/Legal.astro
 title: "RGPD y tus derechos sobre los datos"
 description: "Cómo cumple Team Tasks Manager el Reglamento General de Protección de Datos de la Unión Europea."
-updated: "Última actualización: 24 de noviembre de 2026"
+updated: "Última actualización: 1 de diciembre de 2026"
 fonte: fa5f0fb93d8f
 ---
 

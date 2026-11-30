@@ -2,7 +2,7 @@
 layout: ../../layouts/Legal.astro
 title: "Política de privacidad"
 description: "Qué datos recoge el bot de Discord Team Tasks Manager, por qué y cómo se tratan."
-updated: "Última actualización: 24 de noviembre de 2026"
+updated: "Última actualización: 1 de diciembre de 2026"
 fonte: 03fd7ecc0a4d
 ---
 

@@ -2,7 +2,7 @@
 layout: ../../layouts/Legal.astro
 title: "DSGVO und deine Datenrechte"
 description: "Wie Team Tasks Manager die Datenschutz-Grundverordnung der EU einhält."
-updated: "Zuletzt aktualisiert: 24. November 2026"
+updated: "Zuletzt aktualisiert: 1. Dezember 2026"
 fonte: fa5f0fb93d8f
 ---
 

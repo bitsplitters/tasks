@@ -2,7 +2,7 @@
 layout: ../../layouts/Legal.astro
 title: "Datenschutzerklärung"
 description: "Welche Daten der Discord-Bot Team Tasks Manager erhebt, warum und wie sie behandelt werden."
-updated: "Zuletzt aktualisiert: 24. November 2026"
+updated: "Zuletzt aktualisiert: 1. Dezember 2026"
 fonte: 03fd7ecc0a4d
 ---
 
