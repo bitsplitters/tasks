@@ -80,7 +80,7 @@ const MISURE = [{ misura: 'desktop', larghezza: 847 }, { misura: 'mobile', largh
   <body>
     {MISURE.map((m) => (
       <div class="sc-box sl-box" data-misura={m.misura} style={`width: ${m.larghezza}px`}>
-        <div class="scene"><ChannelScene lista={lista} lingua={lingua} /></div>
+        <div class="scene"><ChannelScene lista={lista} lingua={lingua} newsLetta /></div>
       </div>
     ))}
   </body>

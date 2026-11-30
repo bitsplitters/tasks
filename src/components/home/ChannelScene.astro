@@ -31,8 +31,11 @@ interface Props {
   inActivity?: boolean;
   /** I Tips del server (/config app), accesi di default: i video li spengono, perché non ci starebbero. */
   tips?: boolean;
+  /** La news già letta: More fermo. Le schermate statiche la vogliono, perché di una GIF prenderebbero un fotogramma
+   *  qualunque; la demo della home parte invece con la news da leggere (scene-news.ts). */
+  newsLetta?: boolean;
 }
-const { lista, lingua, inActivity = false, tips: conTips = true } = Astro.props;
+const { lista, lingua, inActivity = false, tips: conTips = true, newsLetta = false } = Astro.props;
 usaLingua(lingua);
 const stato = { ...statoIniziale(lista), inActivity };
 const accesi = pulsantiAccesi(stato);
@@ -81,7 +84,7 @@ const rigaActivity = testo('tasklist.activity.line', '').replace(/^-#\s*/, '').t
             <button
               type="button" class="sc-btn sc-blue" data-k={`b-${p.k}`} data-tt={`ch-${p.k}`} aria-label={p.nome}
               aria-disabled={spento(p.k)} data-news={p.k === 'more' ? 'nuova' : undefined}
-            >{p.k === 'more' ? <Fragment set:html={htmlIconaDiMore(false)} /> : <img src={icona(p.icona)} alt="" />}</button>
+            >{p.k === 'more' ? <Fragment set:html={htmlIconaDiMore(newsLetta)} /> : <img src={icona(p.icona)} alt="" />}</button>
           ))}
         </div>
         <div class="sc-btns">
