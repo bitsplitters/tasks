@@ -13,6 +13,7 @@ export const testi = {
   'tooltip.reopen': 'Bring every completed task back to to-do.',
   'tooltip.more': 'Clone, download, seal or delete the list, plus the guide to every button.',
   // La seconda riga e il pannello dell'Activity
+  'tooltip.nudge': 'Nudge the owner of a task: a message in the channel reminds them, and the list stays as it is.',
   'tooltip.content': 'Edit or delete a task.',
   'tooltip.owner': 'Give a task its owner: a person, a role, or several people.',
   'tooltip.tag': 'Choose who hears about it when the task is done.',
@@ -41,6 +42,12 @@ export const testi = {
   'discord.scrivi': 'Message #{nome}',
 
   'avviso': "For illustration only: this demo doesn't fully replicate how TTM works.",
+
+  // La voce News del pannello More: il titolo e la prima frase di una news d'esempio, sul Trillo (2.8.0)
+  'news.titolo': '2.8.0 — Nudge the owner of a task',
+  'news.frase': "A task has stalled and you don't want to write to its owner? The new Nudge button mentions them in the channel…",
+  // L'Activity, il Trillo partito dal pannello del task
+  'nudgeSent': 'Nudge sent',
 
   // La lista della demo e dei video, coi nomi del server
   'lista.titolo': 'Roster & scrims — week 12',

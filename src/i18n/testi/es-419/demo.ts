@@ -1,5 +1,5 @@
 // Los textos de la demo en español de América Latina: las claves de src/i18n/testi/en/demo.ts. `{n}` y `{nome}` son marcadores.
-export const fonte = '260679e7b603';
+export const fonte = 'c8583bc2bffe';
 
 export const testi = {
   // Qué hacen los botones, en los tooltips: la primera fila del canal
@@ -9,6 +9,7 @@ export const testi = {
   'tooltip.reopen': 'Devuelve a pendiente todas las tareas completadas.',
   'tooltip.more': 'Clona, descarga, sella o elimina la lista, además de la guía de cada botón.',
   // La segunda fila y el panel de la Activity
+  'tooltip.nudge': 'Recuerda la tarea a su propietario: un mensaje en el canal lo menciona y la lista no cambia.',
   'tooltip.content': 'Edita o elimina una tarea.',
   'tooltip.owner': 'Asigna un propietario a una tarea: una persona, un rol o varias personas.',
   'tooltip.tag': 'Elige a quién se avisa cuando se completa la tarea.',
@@ -37,6 +38,12 @@ export const testi = {
   'discord.scrivi': 'Enviar mensaje a #{nome}',
 
   'avviso': 'Solo ilustrativo: esta demo no reproduce del todo cómo funciona TTM.',
+
+  // La voce News del pannello More: il titolo e la prima frase di una news d'esempio, sul Trillo (2.8.0)
+  'news.titolo': '2.8.0 — Un zumbido al propietario de una tarea',
+  'news.frase': '¿Una tarea se detuvo y no quieres escribirle a su propietario? El nuevo botón Zumbido lo menciona en el canal…',
+  // L'Activity, il Trillo partito dal pannello del task
+  'nudgeSent': 'Zumbido enviado',
 
   // La lista de la demo y de los videos, con los nombres del servidor
   'lista.titolo': 'Alineación y scrims — semana 12',

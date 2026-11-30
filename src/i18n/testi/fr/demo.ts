@@ -1,6 +1,6 @@
 // Les textes de la démo de la home et des vidéos en français : les mêmes clés que src/i18n/testi/en/demo.ts. Ceux du
 // bot sont dans src/components/home/demo/testi/.
-export const fonte = '260679e7b603';
+export const fonte = 'c8583bc2bffe';
 
 export const testi = {
   // Ce que font les boutons, dans les infobulles : la première ligne du salon
@@ -10,6 +10,7 @@ export const testi = {
   'tooltip.reopen': 'Remet à faire toutes les tâches terminées.',
   'tooltip.more': 'Cloner, télécharger, sceller ou supprimer la liste, plus le guide de chaque bouton.',
   // La deuxième ligne et le panneau de l'Activity
+  'tooltip.nudge': 'Rappelle sa tâche à son propriétaire : un message dans le salon le mentionne, la liste ne change pas.',
   'tooltip.content': 'Modifier ou supprimer une tâche.',
   'tooltip.owner': 'Donne un propriétaire à une tâche : une personne, un rôle, ou plusieurs personnes.',
   'tooltip.tag': 'Choisis qui est prévenu quand la tâche est terminée.',
@@ -38,6 +39,12 @@ export const testi = {
   'discord.scrivi': 'Envoyer un message dans #{nome}',
 
   'avviso': 'À titre d’illustration uniquement : cette démo ne reproduit pas entièrement le fonctionnement de TTM.',
+
+  // La voce News del pannello More: il titolo e la prima frase di una news d'esempio, sul Trillo (2.8.0)
+  'news.titolo': "2.8.0 — Un Wizz au propriétaire d'une tâche",
+  'news.frase': "Une tâche est à l'arrêt et tu ne veux pas écrire à son propriétaire ? Le nouveau bouton Wizz le mentionne dans le salon…",
+  // L'Activity, il Trillo partito dal pannello del task
+  'nudgeSent': 'Wizz envoyé',
 
   // La liste de la démo et des vidéos, avec les noms du serveur
   'lista.titolo': 'Roster et scrims — semaine 12',

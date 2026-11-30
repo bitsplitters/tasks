@@ -1,5 +1,5 @@
 // Die Texte der Demo auf Deutsch: die gleichen Schlüssel wie src/i18n/testi/en/demo.ts.
-export const fonte = '260679e7b603';
+export const fonte = 'c8583bc2bffe';
 
 export const testi = {
   // Was die Buttons tun, in den Tooltips: die erste Zeile des Kanals
@@ -9,6 +9,7 @@ export const testi = {
   'tooltip.reopen': 'Setze jede erledigte Aufgabe wieder auf „zu tun“.',
   'tooltip.more': 'Klone, lade herunter, versiegle oder lösche die Liste, dazu die Anleitung zu jedem Button.',
   // Die zweite Zeile und das Panel der Activity
+  'tooltip.nudge': 'Erinnere den Besitzer an seine Aufgabe: Eine Nachricht im Kanal erwähnt ihn, die Liste bleibt unverändert.',
   'tooltip.content': 'Bearbeite oder lösche eine Aufgabe.',
   'tooltip.owner': 'Gib einer Aufgabe ihren Besitzer: eine Person, eine Rolle oder mehrere Personen.',
   'tooltip.tag': 'Wähle, wer Bescheid bekommt, wenn die Aufgabe erledigt ist.',
@@ -37,6 +38,12 @@ export const testi = {
   'discord.scrivi': 'Nachricht an #{nome}',
 
   'avviso': 'Nur zur Veranschaulichung: Diese Demo bildet die Funktionsweise von TTM nicht vollständig nach.',
+
+  // La voce News del pannello More: il titolo e la prima frase di una news d'esempio, sul Trillo (2.8.0)
+  'news.titolo': '2.8.0 — Ein Anstupser an den Besitzer einer Aufgabe',
+  'news.frase': 'Eine Aufgabe steht still und du willst dem Besitzer nicht extra schreiben? Der neue Anstupser-Button erwähnt ihn im Kanal…',
+  // L'Activity, il Trillo partito dal pannello del task
+  'nudgeSent': 'Anstupser gesendet',
 
   // Die Liste der Demo und der Videos, mit den Namen des Servers
   'lista.titolo': 'Roster und Scrims — Woche 12',
