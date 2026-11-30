@@ -1,10 +1,22 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: 4b54ea8fdc6c
+fonte: aac8b84a1ddb
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
+
+## 2.8.0 — Chame a atenção com um clique
+
+Released 2026-12-01
+
+- **Chamar a atenção** — a segunda fileira começa com **Chamar a atenção**, no lugar de **Conteúdo**. Clique até ficar azul e escolha uma tarefa com proprietário: o TTM publica no canal uma mensagem que menciona o proprietário, com a tarefa. Uma chamada a cada 30 minutos para a mesma pessoa em uma lista; a limpeza das notificações deixa a mensagem no lugar até a tarefa ser marcada ou excluída. Veja [Chamar a atenção](/docs/channel-tasks/#nudge).
+- **Chamar a atenção na Activity** — o painel da tarefa também tem **Chamar a atenção**, ativo quando a tarefa tem um proprietário que não é você e não está concluída. A mensagem vai para o canal da lista, com a mesma espera de 30 minutos. Veja [Chamar a atenção](/docs/activity-list/#nudge).
+- **Conteúdo sai do canal** — para mudar ou excluir uma tarefa no canal, use **Atualização em bloco**; na Activity, **Conteúdo** continua. Em uma lista publicada antes da 2.8.0, o botão antigo redesenha a fileira nova e diz aonde ir. O tutorial e o Guia também usam **Atualização em bloco**. Veja [Atualização em bloco](/docs/the-task-list/#bulk-update).
+- **Links e emojis pelo nome** — na **Atualização em bloco**, em **Editar a lista** e em **Conteúdo** da Activity, um link aparece como `[texto](🔗1)` e um emoji do servidor como `:nome:`; ao salvar, voltam a ser o endereço e o código. Uma lista com muitos links que não cabia no formulário agora abre e salva. Veja [Links e emojis pelo nome](/docs/writing-a-list/#links-and-emoji-by-name).
+- **As datas do Discord ficam no texto** — uma data do Discord colada no texto de uma tarefa, como `<t:1765213200:F>`, vira a data escrita com o fuso horário de quem salva, em vez de sumir. O mesmo vale para um arquivo importado com `/create-list`. Veja [Links e emojis pelo nome](/docs/writing-a-list/#links-and-emoji-by-name).
+- **Mais em duas seções** — **Mais** abre com **Info**: a última novidade, com o título e a primeira frase, depois o **Guia**. Em seguida vêm as **Ações**: Desbloquear, Clonar, Download, Selar e Excluir. **News** abre a novidade em uma mensagem nova, e o painel continua. Veja [O que há em Mais](/docs/the-task-list/#whats-inside-more).
+- **Novidades que você não perde** — quando sai uma novidade, **Mais** sob as listas se acende até alguém do servidor abri-la. No painel, uma linha diz se você já leu: **News** fica azul e animado até você ler, cinza depois. A página inicial do `/help` mostra a mesma novidade embaixo. Na Activity, um cometa gira em volta de **Guia** até você ler, e a novidade fica no topo do Guia. Para deixar **Mais** parado, desligue [Aviso de novidades](/docs/configuration/#news-notification) em `/config app`.
 
 ## 2.7.0 — Entre nas tags com um clique
 

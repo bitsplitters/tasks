@@ -1,10 +1,22 @@
 ---
 title: Note di rilascio
 description: Le novità di Team Tasks Manager, dalla più recente.
-fonte: 4b54ea8fdc6c
+fonte: aac8b84a1ddb
 ---
 
 Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voce rimanda alla pagina che lo spiega.
+
+## 2.8.0 — Ricorda un task con un trillo
+
+Released 2026-12-01
+
+- **Trillo** — la seconda riga comincia con **Trillo**, al posto di **Contenuto**. Cliccalo finché diventa blu, poi scegli un task con un proprietario: TTM scrive nel canale un messaggio che menziona il proprietario, col task. Un trillo ogni 30 minuti per la stessa persona in una lista; la pulizia delle notifiche lascia il messaggio al suo posto finché il task non viene spuntato o eliminato. Vedi [Trillo](/docs/channel-tasks/#nudge).
+- **Il Trillo nell'Activity** — anche il pannello del task ha **Trillo**, acceso quando il task ha un proprietario diverso da te e non è completato. Il messaggio va nel canale della lista, con la stessa attesa di 30 minuti. Vedi [Trillo](/docs/activity-list/#nudge).
+- **Contenuto lascia il canale** — per cambiare o eliminare un task nel canale usa **Aggiornamento in blocco**; nell'Activity **Contenuto** resta. Su una lista pubblicata prima della 2.8.0 il vecchio pulsante ridisegna la riga nuova e ti dice dove andare. Anche il tutorial e la Guida usano **Aggiornamento in blocco**. Vedi [Aggiornamento in blocco](/docs/the-task-list/#bulk-update).
+- **Link ed emoji per nome** — in **Aggiornamento in blocco**, in **Modifica la lista** e in **Contenuto** dell'Activity un link si legge `[testo](🔗1)` e un'emoji del server `:nome:`; quando salvi tornano l'indirizzo e il codice. Una lista con tanti link che non entrava nella form ora si apre e si salva. Vedi [Link ed emoji per nome](/docs/writing-a-list/#links-and-emoji-by-name).
+- **Le date di Discord nel testo restano** — una data di Discord incollata nel testo di un task, per esempio `<t:1765213200:F>`, diventa la data scritta col fuso di chi salva invece di sparire. Succede anche in un file importato con `/create-list`. Vedi [Link ed emoji per nome](/docs/writing-a-list/#links-and-emoji-by-name).
+- **Altro in due sezioni** — **Altro** si apre con **Info**: l'ultima news, col titolo e la prima frase, poi la **Guida**. Seguono le **Azioni**: Sblocca, Clona, Download, Sigilla ed Elimina. **News** apre la news in un messaggio nuovo: il pannello resta. Vedi [Che cosa c'è in Altro](/docs/the-task-list/#whats-inside-more).
+- **Le news non ti sfuggono** — quando esce una news, **Altro** sotto le liste si illumina finché qualcuno del server non la apre. Nel pannello una riga dice se l'hai letta: **News** è blu e animata finché non la leggi, grigia dopo. La Home di `/help` mostra la stessa news in fondo. Nell'Activity una cometa gira intorno a **Guida** finché non la leggi; la news è in cima alla Guida. Per tenere **Altro** fermo spegni [Notifica news](/docs/configuration/#news-notification) in `/config app`.
 
 ## 2.7.0 — Taggarti con un clic
 

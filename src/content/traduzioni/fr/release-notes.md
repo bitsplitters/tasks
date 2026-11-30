@@ -1,10 +1,22 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: 4b54ea8fdc6c
+fonte: aac8b84a1ddb
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
+
+## 2.8.0 — Un Wizz en un clic
+
+Released 2026-12-01
+
+- **Wizz** — la deuxième rangée commence par **Wizz**, à la place de **Contenu**. Clique dessus jusqu'à ce qu'il devienne bleu, puis choisis une tâche qui a un propriétaire : TTM publie dans le salon un message qui mentionne le propriétaire, avec la tâche. Un Wizz toutes les 30 minutes pour la même personne dans une liste ; le nettoyage des notifications laisse le message en place jusqu'à ce que la tâche soit cochée ou supprimée. Voir [Wizz](/docs/channel-tasks/#nudge).
+- **Le Wizz dans l'Activity** — le panneau de la tâche a aussi **Wizz**, actif quand la tâche a un propriétaire autre que toi et n'est pas terminée. Le message part dans le salon de la liste, avec la même attente de 30 minutes. Voir [Wizz](/docs/activity-list/#nudge).
+- **Contenu quitte le salon** — pour modifier ou supprimer une tâche dans le salon, utilise **Mise à jour groupée** ; dans l'Activity, **Contenu** reste. Sur une liste publiée avant la 2.8.0, l'ancien bouton redessine la nouvelle rangée et t'indique où aller. Le tutoriel et le Guide utilisent aussi **Mise à jour groupée**. Voir [Mise à jour groupée](/docs/the-task-list/#bulk-update).
+- **Liens et emojis par leur nom** — dans **Mise à jour groupée**, dans **Modifier la liste** et dans **Contenu** de l'Activity, un lien se lit `[texte](🔗1)` et un emoji du serveur `:nom:` ; à l'enregistrement, ils redeviennent l'adresse et le code. Une liste avec beaucoup de liens qui n'entrait pas dans le formulaire s'ouvre et s'enregistre maintenant. Voir [Liens et emojis par leur nom](/docs/writing-a-list/#links-and-emoji-by-name).
+- **Les dates Discord restent dans le texte** — une date Discord collée dans le texte d'une tâche, par exemple `<t:1765213200:F>`, devient la date écrite avec le fuseau de la personne qui enregistre, au lieu de disparaître. C'est pareil dans un fichier importé avec `/create-list`. Voir [Liens et emojis par leur nom](/docs/writing-a-list/#links-and-emoji-by-name).
+- **Autre en deux sections** — **Autre** s'ouvre sur **Infos** : la dernière nouveauté, avec son titre et sa première phrase, puis le **Guide**. Les **Actions** suivent : Déverrouiller, Cloner, Télécharger, Sceller et Supprimer. **News** ouvre la nouveauté dans un nouveau message, et le panneau reste. Voir [Ce que contient Autre](/docs/the-task-list/#whats-inside-more).
+- **Des nouveautés que tu ne rates pas** — quand une nouveauté sort, **Autre** sous les listes s'illumine jusqu'à ce que quelqu'un du serveur l'ouvre. Dans le panneau, une ligne dit si tu l'as lue : **News** est bleu et animé jusqu'à ce que tu la lises, gris ensuite. L'accueil de `/help` montre la même nouveauté en bas. Dans l'Activity, une comète tourne autour de **Guide** jusqu'à ce que tu la lises, et la nouveauté est en haut du Guide. Pour garder **Autre** immobile, désactive [Notification des nouveautés](/docs/configuration/#news-notification) dans `/config app`.
 
 ## 2.7.0 — T'ajouter aux tags en un clic
 
