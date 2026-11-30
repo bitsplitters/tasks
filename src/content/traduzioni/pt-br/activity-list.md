@@ -1,7 +1,7 @@
 ---
 title: "Trabalhando em uma lista na Activity"
 description: "As caixas, a primeira linha, o painel de uma tarefa (Chamar a atenção, Conteúdo, Proprietário, Tag, Lembrete e Webhook) e quem está editando o quê."
-fonte: 733d529e520d
+fonte: c8f9fbc6a9a8
 ---
 
 Dentro da Activity, a lista é uma página própria: uma caixa na frente de cada tarefa, uma linha de botões no alto e um painel para cada tarefa. As regras são as do canal: proprietários, configurações do servidor, limites do plano. O que cada recurso faz: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/), [Ações da lista](/docs/list-actions/).
@@ -14,7 +14,7 @@ Esses botões agem sobre a lista inteira.
 
 | Botão | O que faz |
 | :--- | :--- |
-| **Guia** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Um guia curto da Activity, em cinco páginas. |
+| **Guia** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Um guia curto da Activity, em cinco páginas. Abre com a última novidade no topo: *Não lida* ou *Lida* para você, o título, a primeira frase e um botão para ler tudo. Enquanto você não leu a última novidade, um cometa gira em volta do botão **Guia**. Com «reduzir movimento» ativado no dispositivo, a borda fica acesa e parada. |
 | **Editar a lista** <img class="inline-ic" src="/icons/edit.png" alt="" /> | O título e a lista inteira como texto: veja [Editar a lista](#edit-the-list). |
 | **Limpar a lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Remove as tarefas concluídas: veja [Limpar a lista e Reabrir tudo](#clean-the-list-and-reopen-all). |
 | **Reabrir tudo** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Devolve as tarefas concluídas para pendentes; **Nova data** move os lembretes delas. |

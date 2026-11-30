@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personaliza notificaciones, historial, recordatorios, zona horaria y permisos con /config app."
-fonte: bef5208f8910
+fonte: f179ded7b950
 ---
 
 Ejecuta el comando:
@@ -70,7 +70,7 @@ Las listas de los canales de voz no tienen hilo de historial, porque Discord no 
 
 ## Comportamiento
 
-Un menú desplegable con tres opciones: **Notificaciones push legibles**, **Mantener el estado tras la selección** y **Mencionar a los propietarios en listas nuevas**. Deciden qué hace TTM cuando alguien actúa sobre una lista. Marca las que quieras activar: puedes marcar las tres, algunas o ninguna.
+Un menú desplegable con cuatro opciones: **Notificaciones push legibles**, **Mantener el estado tras la selección**, **Mencionar a los propietarios en listas nuevas** y **Aviso de novedades**. Deciden qué hace TTM cuando alguien actúa sobre una lista. Marca las que quieras activar: puedes marcar las cuatro, algunas o ninguna.
 
 ### Notificaciones push legibles
 
@@ -95,6 +95,12 @@ Cuando alguien crea, importa o clona una lista, su primera notificación mencion
 A quien ha creado la lista no se le menciona: ya lo sabe. Tampoco se menciona a @everyone, aunque sea propietario de una tarea: una lista nueva no avisa a todo el servidor.
 
 Activada por defecto, también en los servidores que añadieron TTM antes de que llegara esta opción. Una lista creada dentro de una sesión de la Activity menciona a sus propietarios en el resumen, cuando vuelve al canal. Consulta [Cuando se crea una lista](#when-a-list-is-created).
+
+### Aviso de novedades
+
+Cuando sale una novedad en TTM, el botón **Más** bajo las listas se ilumina con una animación: así quien usa las listas sabe que hay algo nuevo por leer. Vuelve a la normalidad en cuanto alguien del servidor abre la novedad, en la próxima acción sobre cada lista. Desactívala si prefieres que **Más** esté siempre quieto: en el panel **Más** la novedad sigue destacada de todos modos.
+
+Activada por defecto, también en los servidores que añadieron TTM antes de que llegara esta opción.
 
 ## Aspecto de las listas
 

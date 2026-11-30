@@ -1,7 +1,7 @@
 ---
 title: "Referência de comandos"
 description: "Todos os slash commands em um só lugar, com a página que explica cada um — a maior parte do TTM vive em botões, não em comandos."
-fonte: 73df893e5f23
+fonte: 88dd17c82077
 ---
 
 O TTM mantém os comandos no mínimo: depois que uma lista existe, você faz tudo com botões e menus. Para executar um comando, digite `/` na caixa de mensagem e escolha-o. Você também pode abrir o **Iniciador de apps** na barra de mensagens e escolher **Team Tasks Manager** em *Apps neste servidor*.
@@ -52,7 +52,7 @@ Este comando é o seu ponto de partida dentro do Discord. Ele abre um painel com
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> — como será o plano pago quando a beta terminar, limites do Free incluídos.
 - **Quem somos** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> — quem faz o TTM.
 
-No início, no fim da tela, a opção **News** mostra a última novidade, com o título e a primeira frase, quando há uma. Pressione-a para abrir como em [`/news`](#news).
+No início, no fim da tela, a opção **News** mostra a última novidade, com o título e a primeira frase, quando há uma. Acima, uma linha diz se **você** já leu, *Não lida* ou *Lida*, e **News** fica azul e animado até você ler, cinza com o ícone parado depois. É o mesmo bloco de [Mais](/docs/the-task-list/#whats-inside-more). Pressione-a para abrir como em [`/news`](#news).
 
 ## `/invite`
 
@@ -70,7 +70,7 @@ Sob o texto, **Servidor do Discord** abre o nosso servidor de suporte e **Notas 
 
 Voltando, você encontra todas as versões desde a primeira, a 1.0.0, cada uma com o dia em que saiu. Funciona só em servidores e não precisa de permissão.
 
-Quando há uma novidade que ninguém no seu servidor leu ainda, a última linha dos painéis do bot avisa, no lugar do rodapé de sempre: no `/help`, no Guia, em **Mais**, no `/config app` e na explicação que o `/criar-lista` mostra.
+Quando há uma novidade que ninguém no seu servidor leu ainda, a última linha dos painéis do bot avisa, no lugar do rodapé de sempre: no `/help` (menos o início), no Guia, no `/config app` e na explicação que o `/criar-lista` mostra. **Mais** e o início do `/help` não têm a linha: a novidade já está lá, com o seu *Não lida* ou *Lida*.
 
 Assim que alguém no servidor abre o `/news`, a linha some para todos. Um servidor que adiciona o TTM depois de uma novidade não recebe a linha: a novidade está no `/news`.
 

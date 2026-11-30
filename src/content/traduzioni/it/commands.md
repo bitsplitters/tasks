@@ -1,7 +1,7 @@
 ---
 title: Riferimento dei comandi
 description: Tutti gli slash command in un posto solo, con la pagina che li spiega. Gran parte di TTM vive nei pulsanti, non nei comandi.
-fonte: 73df893e5f23
+fonte: 88dd17c82077
 ---
 
 TTM tiene i comandi al minimo: una volta creata una lista, fai tutto con pulsanti e menu. Per eseguire un comando, scrivi `/` nella casella dei messaggi e sceglilo. Puoi anche aprire l'**Avvio app** nella barra dei messaggi e scegliere **Team Tasks Manager** sotto *App su questo server*.
@@ -52,7 +52,7 @@ Questo comando è il tuo punto di partenza dentro Discord. Apre un pannello con 
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> — come sarà il piano a pagamento quando la beta finirà, compresi i limiti del piano Free.
 - **Chi siamo** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> — chi costruisce TTM.
 
-Nella Home, in fondo, la voce **News** mostra l'ultima novità, con il titolo e la prima frase, quando ce n'è una. Premila per aprirla come con [`/news`](#news).
+Nella Home, in fondo, la voce **News** mostra l'ultima novità, con il titolo e la prima frase, quando ce n'è una. Sopra, una riga dice se **tu** l'hai letta, *Da leggere* o *Letta*, e **News** è blu e animata finché non la leggi, grigia con l'icona ferma dopo. È lo stesso blocco di [Altro](/docs/the-task-list/#whats-inside-more). Premila per aprirla come con [`/news`](#news).
 
 ## `/invite`
 
@@ -70,7 +70,7 @@ Sotto il testo, **Server Discord** apre il nostro server di supporto e **Note di
 
 Tornando indietro trovi ogni versione dalla prima, la 1.0.0, ciascuna con il giorno in cui è uscita. Funziona solo nei server e non richiede permessi.
 
-Quando ci sono novità che nessuno nel tuo server ha ancora letto, l'ultima riga dei pannelli del bot lo dice, al posto del solito piè di pagina: in `/help`, nella Guida, in **Altro**, in `/config app` e nella spiegazione che mostra `/crea-lista`.
+Quando ci sono novità che nessuno nel tuo server ha ancora letto, l'ultima riga dei pannelli del bot lo dice, al posto del solito piè di pagina: in `/help` (tranne la Home), nella Guida, in `/config app` e nella spiegazione che mostra `/crea-lista`. **Altro** e la Home di `/help` non hanno la riga: la novità è già lì, con il tuo *Da leggere* o *Letta*.
 
 Appena qualcuno nel server apre `/news`, la riga sparisce per tutti. Un server che aggiunge TTM dopo una novità non ottiene la riga: la novità è in `/news`.
 

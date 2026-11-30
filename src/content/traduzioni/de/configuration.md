@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Passe Benachrichtigungen, Verlauf, Erinnerungen, Zeitzone und Berechtigungen mit /config app an."
-fonte: bef5208f8910
+fonte: f179ded7b950
 ---
 
 Führe den Befehl aus:
@@ -70,7 +70,7 @@ Listen in Sprachkanälen haben keinen Verlaufs-Thread, weil Discord dort keine T
 
 ## Verhalten
 
-Ein Dropdown mit drei Optionen: **Lesbare Push-Benachrichtigungen**, **Zustand nach der Auswahl beibehalten** und **Besitzer in neuen Listen erwähnen**. Sie bestimmen, was TTM tut, wenn jemand eine Liste benutzt. Hake an, was an sein soll: Du kannst alle drei, einige oder keine anhaken.
+Ein Dropdown mit vier Optionen: **Lesbare Push-Benachrichtigungen**, **Zustand nach der Auswahl beibehalten**, **Besitzer in neuen Listen erwähnen** und **Hinweis auf Neuigkeiten**. Sie bestimmen, was TTM tut, wenn jemand eine Liste benutzt. Hake an, was an sein soll: Du kannst alle vier, einige oder keine anhaken.
 
 ### Lesbare Push-Benachrichtigungen
 
@@ -95,6 +95,12 @@ Wenn jemand eine Liste erstellt, importiert oder klont, erwähnt ihre erste Bena
 Die Person, die die Liste erstellt hat, wird nicht erwähnt: Sie weiß es schon. @everyone ebenfalls nicht, auch wenn es eine Aufgabe besitzt: Eine neue Liste benachrichtigt nicht den ganzen Server.
 
 Standardmäßig an, auch auf Servern, die TTM hinzugefügt haben, bevor es diese Option gab. Eine Liste, die innerhalb einer Activity-Sitzung erstellt wird, erwähnt ihre Besitzer in der Zusammenfassung, wenn sie in den Kanal zurückkehrt. Siehe [Wenn eine Liste erstellt wird](#when-a-list-is-created).
+
+### Hinweis auf Neuigkeiten
+
+Wenn eine Neuigkeit zu TTM erscheint, leuchtet der Button **Mehr** unter den Listen mit einer Animation auf: So weiß, wer die Listen nutzt, dass es etwas Neues zu lesen gibt. Er wird wieder normal, sobald jemand auf dem Server die Neuigkeit öffnet, bei der nächsten Aktion auf jeder Liste. Schalte die Option aus, wenn du lieber hast, dass **Mehr** immer ruhig bleibt: Im Panel **Mehr** steht die Neuigkeit trotzdem im Vordergrund.
+
+Standardmäßig an, auch auf Servern, die TTM hinzugefügt haben, bevor es diese Option gab.
 
 ## Darstellung der Listen
 

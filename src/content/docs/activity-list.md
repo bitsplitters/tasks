@@ -16,7 +16,7 @@ These buttons act on the whole list.
 
 | Button | What it does |
 | :--- | :--- |
-| **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> | A short guide to the Activity, in five pages. |
+| **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> | A short guide to the Activity, in five pages. It opens with the latest news at the top: *Unread* or *Read* for you, its title, its first sentence and a button to read it all. Until you have read the latest news, a comet runs around the **Guide** button. With the device's «reduce motion» setting on, the border stays lit and still. |
 | **Edit the list** <img class="inline-ic" src="/icons/edit.png" alt="" /> | The title and the whole list as text: see [Edit the list](#edit-the-list). |
 | **Clean the list** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Removes the completed tasks: see [Clean the list and Reopen all](#clean-the-list-and-reopen-all). |
 | **Reopen all** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Brings the completed tasks back to to-do; **New date** moves their reminders. |

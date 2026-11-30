@@ -1,7 +1,7 @@
 ---
 title: Lavorare su una lista nell'Activity
 description: Le caselle, la prima riga, il pannello di un task (Trillo, Contenuto, Proprietario, Tag, Promemoria e Webhook) e chi sta modificando che cosa.
-fonte: 733d529e520d
+fonte: c8f9fbc6a9a8
 ---
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
@@ -14,7 +14,7 @@ Questi pulsanti agiscono sull'intera lista.
 
 | Pulsante | Che cosa fa |
 | :--- | :--- |
-| **Guida** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Una breve guida all'Activity, in cinque pagine. |
+| **Guida** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Una breve guida all'Activity, in cinque pagine. Si apre con l'ultima novità in cima: *Da leggere* o *Letta* per te, il titolo, la prima frase e un pulsante per leggerla tutta. Finché non hai letto l'ultima novità, una cometa gira intorno al pulsante **Guida**. Con «riduci animazioni» attivo sul dispositivo, il bordo resta acceso e fermo. |
 | **Modifica la lista** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Il titolo e l'intera lista come testo: vedi [Modifica la lista](#edit-the-list). |
 | **Pulisci la lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Rimuove i task completati: vedi [Pulisci la lista e Riapri tutti](#clean-the-list-and-reopen-all). |
 | **Riapri tutti** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Riporta da fare i task completati; **Nuova data** sposta i loro promemoria. |

@@ -1,7 +1,7 @@
 ---
 title: "Die Liste im Kanal"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, während jemand sie bearbeitet."
-fonte: 42ba5b071aea
+fonte: 78ab3574fcb8
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -37,7 +37,7 @@ Diese Buttons berühren nie eine einzelne Aufgabe: Sie wirken auf die **ganze Li
 | **Sammelbearbeitung** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Bearbeitet den Titel und die ganze Liste als Text, in einem Formular. Für den Besitzer, die Tags, die Erinnerung oder den Webhook einer einzelnen Aufgabe nutze die [zweite Reihe](#row-2--acts-on-a-single-task). Siehe [Sammelbearbeitung](#bulk-update). |
 | **Liste bereinigen** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Entfernt nach einer Bestätigung jede erledigte Aufgabe. |
 | **Alle wieder öffnen** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Setzt jede erledigte Aufgabe wieder auf offen. Du kannst auch ihre Erinnerungen auf ein neues Datum verschieben. |
-| **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> | Öffnet ein Panel mit den Aktionen, die du seltener brauchst, in zwei Bereichen: **Aktionen** (die Liste klonen, herunterladen, versiegeln oder löschen) und **Infos** (die Anleitung in Discord und die neueste Neuigkeit). Wenn die Liste gesperrt ist, entsperrst du sie hier. |
+| **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> | Öffnet ein Panel mit den Aktionen, die du seltener brauchst, in zwei Bereichen: **Infos** (die neueste Neuigkeit und die Anleitung in Discord) und **Aktionen** (die Liste klonen, herunterladen, versiegeln oder löschen). Wenn die Liste gesperrt ist, entsperrst du sie hier. Solange der Server eine ungeöffnete Neuigkeit hat, ist **Mehr** animiert: siehe [Was in Mehr steckt](#whats-inside-more). |
 
 ### Sammelbearbeitung
 
@@ -61,7 +61,12 @@ Sperrt oder versiegelt jemand die Liste, bevor du bestätigst, ändert sich nich
 
 ### Was in Mehr steckt
 
-Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du seltener brauchst, in einem Panel, das nur du sehen kannst. Es hat zwei Bereiche, **Aktionen** und **Infos**, und zeigt nur die Einträge, die du nutzen kannst:
+Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du seltener brauchst, in einem Panel, das nur du sehen kannst. Es hat zwei Bereiche, zuerst **Infos**, dann **Aktionen**, und zeigt nur die Einträge, die du nutzen kannst:
+
+**Infos**
+
+- **News** <img class="inline-ic" src="/icons/news.png" alt="" />: die neueste Neuigkeit zu TTM, ganz oben. Eine Zeile sagt, ob **du** sie gelesen hast, *Ungelesen* oder *Gelesen*; darunter stehen der Titel fett und der erste Satz des Textes, gefolgt von «…». Gibt es keine Neuigkeit, fehlt der Eintrag. **News** ist <span class="c-blue">blau</span> und animiert, bis du die Neuigkeit liest, danach <span class="c-grey">grau</span> mit stehendem Symbol. Drück darauf, um sie in einer Nachricht zu lesen, die nur du siehst, wie bei [`/news`](/docs/commands/#news): Für dich gilt sie dann als gelesen, und der Server wird nicht mehr an sie erinnert (siehe [Hinweis auf Neuigkeiten](/docs/configuration/#news-notification)). Die nächste Neuigkeit setzt dich wieder auf *Ungelesen*.
+- **Anleitung** <img class="inline-ic" src="/icons/doc.png" alt="" />: die kurze Anleitung in Discord, mit einem Link zurück zu dieser Dokumentation.
 
 **Aktionen**
 
@@ -71,10 +76,9 @@ Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du sel
 - **Liste versiegeln** <img class="inline-ic" src="/icons/seal.png" alt="" />: behält eine fertige Liste als Protokoll im Kanal, ohne Buttons oder Menüs. Siehe [Versiegeln](/docs/list-actions/#seal).
 - **Liste löschen** <img class="inline-ic" src="/icons/delete.png" alt="" />: löscht die Liste **endgültig**. Siehe [Löschen](/docs/list-actions/#delete).
 
-**Infos**
+Die Fußzeile des Panels zeigt die Zeile über ungelesene Neuigkeiten nicht: Die Neuigkeit steht schon ganz oben.
 
-- **Anleitung** <img class="inline-ic" src="/icons/doc.png" alt="" />: die kurze Anleitung in Discord, mit einem Link zurück zu dieser Dokumentation.
-- **News** <img class="inline-ic" src="/icons/news.png" alt="" />: die neueste Neuigkeit zu TTM, mit dem Titel fett und dem ersten Satz des Textes, gefolgt von «…». Gibt es keine Neuigkeit, fehlt der Eintrag. Drück darauf, um sie in einer Nachricht zu lesen, die nur du siehst, wie bei [`/news`](/docs/commands/#news): Die Zeile am Ende der Panels des Bots verschwindet für den ganzen Server.
+Auch der Button **Mehr** unter der Liste ist animiert, solange der Server eine Neuigkeit hat, die niemand geöffnet hat. Sobald jemand auf dem Server sie öffnet, steht der Button wieder still, aber erst bei der nächsten Aktion auf jeder Liste: Bis dahin behält eine Liste ihre Animation. Wenn du **Mehr** lieber immer ruhig hast, schalte [Hinweis auf Neuigkeiten](/docs/configuration/#news-notification) in `/config app` aus: Die Neuigkeit bleibt oben im Panel.
 
 Versiegeln und Löschen lassen sich nicht rückgängig machen und der Bot bittet dich vorher um Bestätigung. Beide brauchen *Nachrichten verwalten* im Kanal: dieselbe Berechtigung, mit der du die Nachricht der Liste von Hand löschen könntest.
 

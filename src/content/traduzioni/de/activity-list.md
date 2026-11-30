@@ -1,7 +1,7 @@
 ---
 title: "An einer Liste in der Activity arbeiten"
 description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser, Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
-fonte: 733d529e520d
+fonte: c8f9fbc6a9a8
 ---
 
 In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
@@ -14,7 +14,7 @@ Diese Buttons wirken auf die ganze Liste.
 
 | Button | Was er tut |
 | :--- | :--- |
-| **Anleitung** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Eine kurze Anleitung zur Activity, auf fünf Seiten. |
+| **Anleitung** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Eine kurze Anleitung zur Activity, auf fünf Seiten. Sie öffnet sich mit der neuesten Neuigkeit ganz oben: *Ungelesen* oder *Gelesen* für dich, ihr Titel, ihr erster Satz und ein Button, um sie ganz zu lesen. Solange du die neueste Neuigkeit nicht gelesen hast, läuft ein Komet um den Button **Anleitung**. Ist auf dem Gerät «Bewegung reduzieren» aktiv, bleibt der Rand erleuchtet und steht still. |
 | **Liste bearbeiten** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Der Titel und die ganze Liste als Text: Siehe [Liste bearbeiten](#edit-the-list). |
 | **Liste bereinigen** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Entfernt die erledigten Aufgaben: Siehe [Liste bereinigen und Alle wieder öffnen](#clean-the-list-and-reopen-all). |
 | **Alle wieder öffnen** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Setzt die erledigten Aufgaben wieder auf offen; **Neues Datum** verschiebt ihre Erinnerungen. |

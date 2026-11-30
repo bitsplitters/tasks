@@ -71,7 +71,7 @@ Lists in voice channels have no history thread, because Discord doesn't allow th
 
 ## Behavior
 
-One dropdown with three options: **Readable push notifications**, **Keep the state after a selection** and **Mention owners in new lists**. They decide what TTM does when someone acts on a list. Tick the ones you want on: you can tick all three, some, or none.
+One dropdown with four options: **Readable push notifications**, **Keep the state after a selection**, **Mention owners in new lists** and **News notification**. They decide what TTM does when someone acts on a list. Tick the ones you want on: you can tick all four, some, or none.
 
 ### Readable push notifications
 
@@ -96,6 +96,12 @@ When someone creates, imports or clones a list, its first notification mentions 
 Whoever created the list isn't mentioned: they already know. Neither is @everyone, even when it owns a task: a new list doesn't notify the whole server.
 
 On by default, also on servers that added TTM before this option came. A list created inside an Activity session mentions its owners in the summary, when it goes back to the channel. See [When a list is created](#when-a-list-is-created).
+
+### News notification
+
+When a piece of news comes out on TTM, the **More** button under the lists lights up with an animation: so whoever uses the lists knows there is something new to read. It goes back to normal as soon as someone in the server opens the news, at the next action on each list. Turn it off if you prefer **More** to stay always still: in the **More** panel the news stays in the spotlight anyway.
+
+On by default, also on servers that added TTM before this option came.
 
 ## List appearance
 

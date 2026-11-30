@@ -1,7 +1,7 @@
 ---
 title: "Befehlsreferenz"
 description: "Jeder Slash-Befehl an einem Ort, mit der Seite, die ihn erklärt: Das meiste von TTM steckt in Buttons, nicht in Befehlen."
-fonte: 73df893e5f23
+fonte: 88dd17c82077
 ---
 
 TTM hält Befehle auf ein Minimum: Sobald eine Liste existiert, machst du alles mit Buttons und Menüs. Um einen Befehl auszuführen, tippe `/` in das Nachrichtenfeld und wähle ihn. Du kannst auch den **App-Launcher** in der Nachrichtenleiste öffnen und unter *Apps auf diesem Server* **Team Tasks Manager** wählen.
@@ -52,7 +52,7 @@ Dieser Befehl ist dein Ausgangspunkt in Discord. Er öffnet ein Panel mit fünf 
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" />: wie der bezahlte Tarif nach dem Ende der Beta aussehen wird, mit den Free-Grenzen.
 - **Über uns** <img class="inline-ic" src="/icons/aboutus.png" alt="" />: wer TTM baut.
 
-Auf der Startseite zeigt ganz unten der Eintrag **News** die neueste Neuigkeit mit Titel und erstem Satz, wenn es eine gibt. Drück darauf, um sie wie mit [`/news`](#news) zu öffnen.
+Auf der Startseite zeigt ganz unten der Eintrag **News** die neueste Neuigkeit mit Titel und erstem Satz, wenn es eine gibt. Darüber sagt eine Zeile, ob **du** sie gelesen hast, *Ungelesen* oder *Gelesen*, und **News** ist blau und animiert, bis du sie liest, danach grau mit stehendem Symbol. Es ist derselbe Block wie in [Mehr](/docs/the-task-list/#whats-inside-more). Drück darauf, um sie wie mit [`/news`](#news) zu öffnen.
 
 ## `/invite`
 
@@ -70,7 +70,7 @@ Unter dem Text öffnet **Discord-Server** unseren Support-Server und **Versionsh
 
 Gehst du zurück, findest du jede Version seit der ersten, 1.0.0, jeweils mit ihrem Erscheinungsdatum. Es funktioniert nur auf Servern und braucht keine Berechtigung.
 
-Gibt es Neuigkeiten, die noch niemand auf deinem Server gelesen hat, sagt das die letzte Zeile der Panels des Bots, anstelle der üblichen Fußzeile: in `/help`, der Anleitung, **Mehr**, `/config app` und der Erklärung, die `/liste-erstellen` zeigt.
+Gibt es Neuigkeiten, die noch niemand auf deinem Server gelesen hat, sagt das die letzte Zeile der Panels des Bots, anstelle der üblichen Fußzeile: in `/help` (außer der Startseite), der Anleitung, `/config app` und der Erklärung, die `/liste-erstellen` zeigt. **Mehr** und die Startseite von `/help` haben die Zeile nicht: Die Neuigkeit steht dort schon, mit deinem *Ungelesen* oder *Gelesen*.
 
 Sobald jemand auf dem Server `/news` öffnet, verschwindet die Zeile für alle. Ein Server, der TTM nach einer Neuigkeit hinzufügt, bekommt die Zeile nicht: Die Neuigkeit steht in `/news`.
 

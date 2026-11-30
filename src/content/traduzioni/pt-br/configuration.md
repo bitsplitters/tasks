@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personalize notificações, histórico, lembretes, fuso horário e permissões com /config app."
-fonte: bef5208f8910
+fonte: f179ded7b950
 ---
 
 Execute o comando:
@@ -70,7 +70,7 @@ As listas em canais de voz não têm tópico de histórico, porque o Discord nã
 
 ## Comportamento
 
-Um menu suspenso com três opções: **Notificações push legíveis**, **Manter o estado após a seleção** e **Mencionar os proprietários nas listas novas**. Elas decidem o que o TTM faz quando alguém age em uma lista. Marque as que você quer ativadas: pode marcar as três, algumas ou nenhuma.
+Um menu suspenso com quatro opções: **Notificações push legíveis**, **Manter o estado após a seleção**, **Mencionar os proprietários nas listas novas** e **Aviso de novidades**. Elas decidem o que o TTM faz quando alguém age em uma lista. Marque as que você quer ativadas: pode marcar as quatro, algumas ou nenhuma.
 
 ### Notificações push legíveis
 
@@ -95,6 +95,12 @@ Quando alguém cria, importa ou clona uma lista, a primeira notificação dela m
 Quem criou a lista não é mencionado: já sabe. O @everyone também não, mesmo quando é proprietário de uma tarefa: uma lista nova não avisa o servidor inteiro.
 
 Ativada por padrão, inclusive nos servidores que adicionaram o TTM antes de essa opção existir. Uma lista criada dentro de uma sessão da Activity menciona os proprietários no resumo, quando volta ao canal. Veja [Quando uma lista é criada](#when-a-list-is-created).
+
+### Aviso de novidades
+
+Quando sai uma novidade no TTM, o botão **Mais** sob as listas se acende com uma animação: assim quem usa as listas sabe que há algo novo para ler. Ele volta ao normal assim que alguém do servidor abre a novidade, na próxima ação em cada lista. Desligue se você prefere que **Mais** fique sempre parado: no painel **Mais** a novidade continua em destaque de qualquer jeito.
+
+Ativada por padrão, inclusive nos servidores que adicionaram o TTM antes de essa opção existir.
 
 ## Aparência das listas
 

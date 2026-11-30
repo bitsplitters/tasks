@@ -53,7 +53,7 @@ This command is your starting point inside Discord. It opens a panel with five b
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> — what the paid plan will look like once the beta ends, free limits included.
 - **About us** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> — who builds TTM.
 
-On the Home, at the bottom, **News** shows the latest news, with its title and first sentence, when there is one. Press it to open it like [`/news`](#news).
+On the Home, at the bottom, **News** shows the latest news, with its title and first sentence, when there is one. Above them a line says whether **you** have read it, *Unread* or *Read*, and **News** is blue and animated until you do, grey with a still icon after. It's the same block as in [More](/docs/the-task-list/#whats-inside-more). Press it to open the news like [`/news`](#news).
 
 ## `/invite`
 
@@ -71,7 +71,7 @@ Under the text, **Discord server** opens our support server and **Release notes*
 
 Going back, you find every release since the first one, 1.0.0, each with the day it came out. It works in servers only, and needs no permission.
 
-When there's news nobody in your server has read yet, the last line of the bot's panels says so, in place of the usual footer: in `/help`, the Guide, **More**, `/config app` and the explanation that `/create-list` shows.
+When there's news nobody in your server has read yet, the last line of the bot's panels says so, in place of the usual footer: in `/help` (except its Home), the Guide, `/config app` and the explanation that `/create-list` shows. **More** and the Home of `/help` don't have the line: the news is already there, with your own *Unread* or *Read*.
 
 As soon as someone in the server opens `/news`, the line goes away for everyone. A server that adds TTM after a piece of news doesn't get the line: the news is in `/news`.
 

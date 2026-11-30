@@ -1,7 +1,7 @@
 ---
 title: "La lista en el canal"
 description: "El mensaje de la lista en un canal de Discord: el menú de marcado, la primera fila de botones, Más y qué pasa mientras alguien la edita."
-fonte: 42ba5b071aea
+fonte: 78ab3574fcb8
 ---
 
 Cuando una lista existe, TTM muestra un **menú de marcado** y **dos filas de botones** debajo. Casi nada aquí necesita un comando: basta con hacer clic. La primera fila actúa sobre toda la lista y se explica aquí. La segunda actúa sobre una sola tarea: consulta [Editar una tarea en el canal](/docs/channel-tasks/).
@@ -37,7 +37,7 @@ Estos botones nunca tocan una sola tarea: actúan sobre **toda la lista**. Qué 
 | **Actualización en bloque** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Edita el título y toda la lista como texto, en un único formulario. Para el propietario, las etiquetas, el recordatorio o el webhook de una sola tarea, usa la [segunda fila](#row-2--acts-on-a-single-task). Consulta [Actualización en bloque](#bulk-update). |
 | **Limpiar lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Quita todas las tareas completadas, tras una confirmación. |
 | **Reabrir todo** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Devuelve a pendientes todas las tareas completadas. También puedes mover sus recordatorios a una nueva fecha. |
-| **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> | Abre un panel con las acciones que necesitas menos a menudo, en dos secciones: **Acciones** (clonar, descargar, sellar o eliminar la lista) e **Info** (la guía dentro de Discord y la última novedad). Cuando la lista está bloqueada, se desbloquea desde aquí. |
+| **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> | Abre un panel con las acciones que necesitas menos a menudo, en dos secciones: **Info** (la última novedad y la guía dentro de Discord) y **Acciones** (clonar, descargar, sellar o eliminar la lista). Cuando la lista está bloqueada, se desbloquea desde aquí. Mientras el servidor tiene una novedad sin abrir, **Más** está animado: consulta [Qué hay dentro de Más](#whats-inside-more). |
 
 ### Actualización en bloque
 
@@ -61,7 +61,12 @@ Si alguien bloquea o sella la lista antes de que confirmes, no cambia nada: cons
 
 ### Qué hay dentro de Más
 
-Discord permite cinco botones por fila, así que las acciones que necesitas menos a menudo están en un panel que solo tú puedes ver. Tiene dos secciones, **Acciones** e **Info**, y solo muestra las entradas que puedes usar:
+Discord permite cinco botones por fila, así que las acciones que necesitas menos a menudo están en un panel que solo tú puedes ver. Tiene dos secciones, primero **Info** y después **Acciones**, y solo muestra las entradas que puedes usar:
+
+**Info**
+
+- **News** <img class="inline-ic" src="/icons/news.png" alt="" />: la última novedad sobre TTM, arriba del todo. Una línea dice si **tú** la has leído, *Sin leer* o *Leída*, y debajo van el título en negrita y la primera frase del texto, seguida de «…». Si no hay novedades, la entrada no aparece. **News** está <span class="c-blue">azul</span> y animado hasta que lees la novedad, y <span class="c-grey">gris</span> con el icono quieto después. Púlsala para leerla en un mensaje que solo ves tú, como con [`/news`](/docs/commands/#news): para ti cuenta como leída, y el servidor deja de recibir el aviso (consulta [Aviso de novedades](/docs/configuration/#news-notification)). La novedad siguiente te devuelve a *Sin leer*.
+- **Guía** <img class="inline-ic" src="/icons/doc.png" alt="" />: la guía rápida dentro de Discord, con un enlace de vuelta a esta documentación.
 
 **Acciones**
 
@@ -71,10 +76,9 @@ Discord permite cinco botones por fila, así que las acciones que necesitas meno
 - **Sellar lista** <img class="inline-ic" src="/icons/seal.png" alt="" />: conserva en el canal una lista terminada como registro, sin botones ni menús. Consulta [Sellar](/docs/list-actions/#seal).
 - **Eliminar lista** <img class="inline-ic" src="/icons/delete.png" alt="" />: elimina la lista **de forma permanente**. Consulta [Eliminar](/docs/list-actions/#delete).
 
-**Info**
+El pie del panel no lleva la línea de las novedades sin leer: la novedad ya está arriba.
 
-- **Guía** <img class="inline-ic" src="/icons/doc.png" alt="" />: la guía rápida dentro de Discord, con un enlace de vuelta a esta documentación.
-- **News** <img class="inline-ic" src="/icons/news.png" alt="" />: la última novedad sobre TTM, con el título en negrita y la primera frase del texto, seguida de «…». Si no hay novedades, la entrada no aparece. Púlsala para leerla en un mensaje que solo ves tú, como con [`/news`](/docs/commands/#news): la línea al pie de los paneles del bot desaparece para todo el servidor.
+El botón **Más** bajo la lista también se anima, mientras el servidor tiene una novedad que nadie ha abierto. En cuanto alguien del servidor la abre, el botón se queda quieto, pero solo en la próxima acción sobre cada lista: hasta entonces, una lista conserva su animación. Si prefieres **Más** siempre quieto, desactiva [Aviso de novedades](/docs/configuration/#news-notification) en `/config app`: la novedad sigue arriba en el panel.
 
 Sellar y eliminar no se pueden deshacer, y el bot te pide confirmación antes. Las dos necesitan *Gestionar mensajes* en el canal: el mismo permiso que te permite eliminar a mano el mensaje de la lista.
 

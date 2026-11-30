@@ -1,7 +1,7 @@
 ---
 title: "Référence des commandes"
 description: "Toutes les commandes slash au même endroit, avec la page qui l'explique : l'essentiel de TTM vit dans les boutons, pas dans les commandes."
-fonte: 73df893e5f23
+fonte: 88dd17c82077
 ---
 
 TTM réduit les commandes au minimum : une fois qu'une liste existe, tu fais tout avec des boutons et des menus. Pour exécuter une commande, tape `/` dans la zone de message et choisis-la. Tu peux aussi ouvrir le **Lanceur d'applications** dans la barre de messages et choisir **Team Tasks Manager** sous *Applications sur ce serveur*.
@@ -52,7 +52,7 @@ Cette commande est ton point de départ dans Discord. Elle ouvre un panneau avec
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> : à quoi ressemblera l'offre payante quand la bêta sera finie, limites de l'offre Free comprises.
 - **Qui sommes-nous** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> : qui construit TTM.
 
-Sur l'accueil, tout en bas, l'entrée **News** montre la dernière nouveauté, avec son titre et sa première phrase, quand il y en a une. Appuie dessus pour l'ouvrir comme avec [`/news`](#news).
+Sur l'accueil, tout en bas, l'entrée **News** montre la dernière nouveauté, avec son titre et sa première phrase, quand il y en a une. Au-dessus, une ligne dit si **tu** l'as lue, *Non lue* ou *Lue*, et **News** est bleu et animé jusqu'à ce que tu la lises, gris avec l'icône immobile ensuite. C'est le même bloc que dans [Autre](/docs/the-task-list/#whats-inside-more). Appuie dessus pour l'ouvrir comme avec [`/news`](#news).
 
 ## `/invite`
 
@@ -70,7 +70,7 @@ Sous le texte, **Serveur Discord** ouvre notre serveur d'assistance et **Notes d
 
 En remontant, tu trouves toutes les versions depuis la première, la 1.0.0, chacune avec le jour de sa sortie. La commande ne fonctionne que sur les serveurs, et ne demande aucune permission.
 
-Quand il y a une nouveauté que personne sur ton serveur n'a encore lue, la dernière ligne des panneaux du bot le dit, à la place du pied de page habituel : dans `/help`, dans le Guide, dans **Autre**, dans `/config app` et dans l'explication que montre `/creer-liste`.
+Quand il y a une nouveauté que personne sur ton serveur n'a encore lue, la dernière ligne des panneaux du bot le dit, à la place du pied de page habituel : dans `/help` (sauf son accueil), dans le Guide, dans `/config app` et dans l'explication que montre `/creer-liste`. **Autre** et l'accueil de `/help` n'ont pas la ligne : la nouveauté y est déjà, avec ton *Non lue* ou *Lue*.
 
 Dès que quelqu'un du serveur ouvre `/news`, la ligne disparaît pour tout le monde. Un serveur qui ajoute TTM après une nouveauté n'a pas la ligne : la nouveauté est dans `/news`.
 

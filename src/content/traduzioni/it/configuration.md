@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: bef5208f8910
+fonte: f179ded7b950
 ---
 
 Esegui il comando:
@@ -70,7 +70,7 @@ Le liste nei canali vocali non hanno un thread della cronologia, perché Discord
 
 ## Comportamento
 
-Un menu a tendina con tre opzioni: **Notifiche push leggibili**, **Mantieni lo stato dopo la selezione** e **Menziona i proprietari nelle liste nuove**. Decidono cosa fa TTM quando qualcuno agisce su una lista. Spunta quelle che vuoi attive: puoi spuntarle tutte e tre, alcune o nessuna.
+Un menu a tendina con quattro opzioni: **Notifiche push leggibili**, **Mantieni lo stato dopo la selezione**, **Menziona i proprietari nelle liste nuove** e **Notifica news**. Decidono cosa fa TTM quando qualcuno agisce su una lista. Spunta quelle che vuoi attive: puoi spuntarle tutte e quattro, alcune o nessuna.
 
 ### Notifiche push leggibili
 
@@ -95,6 +95,12 @@ Quando qualcuno crea, importa o clona una lista, la sua prima notifica menziona 
 Chi ha creato la lista non viene menzionato: lo sa già. Non viene menzionato nemmeno @everyone, anche quando è proprietario di un task: una lista nuova non avvisa tutto il server.
 
 Attiva di default, anche sui server che hanno aggiunto TTM prima che arrivasse questa opzione. Una lista creata dentro una sessione dell'Activity menziona i suoi proprietari nel riepilogo, quando torna nel canale. Vedi [Quando una lista viene creata](#when-a-list-is-created).
+
+### Notifica news
+
+Quando esce una news su TTM, il pulsante **Altro** sotto le liste si evidenzia con un'animazione: così chi usa le liste sa che c'è qualcosa di nuovo da leggere. Torna normale appena qualcuno del server apre la news, alla prossima azione su ogni lista. Spegnila se preferisci che **Altro** resti sempre fermo: nel pannello **Altro** la news resta comunque in evidenza.
+
+Attiva di default, anche sui server che hanno aggiunto TTM prima che arrivasse questa opzione.
 
 ## Aspetto delle liste
 

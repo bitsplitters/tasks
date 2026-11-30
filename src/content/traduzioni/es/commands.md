@@ -1,7 +1,7 @@
 ---
 title: "Referencia de comandos"
 description: "Todos los comandos de barra en un solo lugar, con la página que los explica. La mayor parte de TTM vive en botones, no en comandos."
-fonte: 73df893e5f23
+fonte: 88dd17c82077
 ---
 
 TTM mantiene los comandos al mínimo: una vez creada una lista, lo haces todo con botones y menús. Para ejecutar un comando, escribe `/` en el cuadro de mensajes y elígelo. También puedes abrir el **Lanzador de aplicaciones** en la barra de mensajes y elegir **Team Tasks Manager** en *Aplicaciones en este servidor*.
@@ -52,7 +52,7 @@ Este comando es tu punto de partida dentro de Discord. Abre un panel con cinco b
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" />: cómo será el plan de pago cuando termine la beta, límites gratuitos incluidos.
 - **Quiénes somos** <img class="inline-ic" src="/icons/aboutus.png" alt="" />: quién construye TTM.
 
-En el inicio, al final, la entrada **News** muestra la última novedad, con su título y su primera frase, cuando hay una. Púlsala para abrirla como con [`/news`](#news).
+En el inicio, al final, la entrada **News** muestra la última novedad, con su título y su primera frase, cuando hay una. Encima, una línea dice si **tú** la has leído, *Sin leer* o *Leída*, y **News** está azul y animado hasta que la lees, gris con el icono quieto después. Es el mismo bloque que en [Más](/docs/the-task-list/#whats-inside-more). Púlsala para abrirla como con [`/news`](#news).
 
 ## `/invite`
 
@@ -70,7 +70,7 @@ Bajo el texto, **Servidor de Discord** abre nuestro servidor de soporte y **Nota
 
 Si retrocedes, encuentras todas las versiones desde la primera, la 1.0.0, cada una con el día en que salió. Funciona solo en servidores y no necesita ningún permiso.
 
-Cuando hay novedades que nadie de tu servidor ha leído aún, la última línea de los paneles del bot lo dice, en lugar del pie habitual: en `/help`, la Guía, **Más**, `/config app` y la explicación que muestra `/crear-lista`.
+Cuando hay novedades que nadie de tu servidor ha leído aún, la última línea de los paneles del bot lo dice, en lugar del pie habitual: en `/help` (salvo su inicio), la Guía, `/config app` y la explicación que muestra `/crear-lista`. **Más** y el inicio de `/help` no llevan la línea: la novedad ya está ahí, con tu *Sin leer* o *Leída*.
 
 En cuanto alguien del servidor abre `/news`, la línea desaparece para todos. Un servidor que añade TTM después de una novedad no recibe la línea: la novedad está en `/news`.
 

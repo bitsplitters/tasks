@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: bef5208f8910
+fonte: f179ded7b950
 ---
 
 Lance la commande :
@@ -70,7 +70,7 @@ Les listes dans les salons vocaux n'ont pas de fil d'historique, parce que Disco
 
 ## Comportement
 
-Un menu déroulant avec trois options : **Notifications push lisibles**, **Conserver l'état après la sélection** et **Mentionner les propriétaires dans les nouvelles listes**. Elles décident de ce que fait TTM quand quelqu'un agit sur une liste. Coche celles que tu veux activer : tu peux cocher les trois, quelques-unes ou aucune.
+Un menu déroulant avec quatre options : **Notifications push lisibles**, **Conserver l'état après la sélection**, **Mentionner les propriétaires dans les nouvelles listes** et **Notification des nouveautés**. Elles décident de ce que fait TTM quand quelqu'un agit sur une liste. Coche celles que tu veux activer : tu peux cocher les quatre, quelques-unes ou aucune.
 
 ### Notifications push lisibles
 
@@ -95,6 +95,12 @@ Quand quelqu'un crée, importe ou clone une liste, sa première notification men
 La personne qui a créé la liste n'est pas mentionnée : elle sait déjà. @everyone ne l'est pas non plus, même s'il est propriétaire d'une tâche : une nouvelle liste ne prévient pas tout le serveur.
 
 Activée par défaut, y compris sur les serveurs qui ont ajouté TTM avant l'arrivée de cette option. Une liste créée pendant une session de l'Activity mentionne ses propriétaires dans le récapitulatif, quand elle revient dans le salon. Voir [Quand une liste est créée](#when-a-list-is-created).
+
+### Notification des nouveautés
+
+Quand une nouveauté sort sur TTM, le bouton **Autre** sous les listes s'illumine avec une animation : ainsi, quiconque utilise les listes sait qu'il y a du nouveau à lire. Il redevient normal dès que quelqu'un du serveur ouvre la nouveauté, à la prochaine action sur chaque liste. Désactive-la si tu préfères que **Autre** reste toujours immobile : dans le panneau **Autre**, la nouveauté reste de toute façon mise en avant.
+
+Activée par défaut, y compris sur les serveurs qui ont ajouté TTM avant l'arrivée de cette option.
 
 ## Apparence des listes
 

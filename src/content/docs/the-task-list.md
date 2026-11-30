@@ -39,7 +39,7 @@ These buttons never touch a single task: they act on the **entire list**. What e
 | **Bulk update** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Edit the title and the whole list as text, in one form. For the owner, tags, reminder or webhook of a single task, use the [second row](#row-2--acts-on-a-single-task). See [Bulk update](#bulk-update). |
 | **Clean list** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Remove every completed task, after a confirmation. |
 | **Reopen all** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Bring every completed task back to to-do. You can also move their reminders to a new date. |
-| **More** <img class="inline-ic" src="/icons/other.png" alt="" /> | Open a panel with the actions you need less often, in two sections: **Actions** (clone, download, seal or delete the list) and **Info** (the in-Discord guide and the latest news). When the list is locked, you unlock it here. |
+| **More** <img class="inline-ic" src="/icons/other.png" alt="" /> | Open a panel with the actions you need less often, in two sections: **Info** (the latest news and the in-Discord guide) and **Actions** (clone, download, seal or delete the list). When the list is locked, you unlock it here. While the server has news nobody has opened, **More** is animated: see [What's inside More](#whats-inside-more). |
 
 ### Bulk update
 
@@ -63,7 +63,12 @@ If someone locks or seals the list before you confirm, nothing changes: see [Whe
 
 ### What's inside More
 
-Discord allows five buttons per row, so the actions you need less often sit in a panel that only you can see. It has two sections, **Actions** and **Info**, and shows only the entries you can use:
+Discord allows five buttons per row, so the actions you need less often sit in a panel that only you can see. It has two sections, **Info** first and **Actions** after, and shows only the entries you can use:
+
+**Info**
+
+- **News** <img class="inline-ic" src="/icons/news.png" alt="" /> — the latest news about TTM, at the top. A line says whether **you** have read it, *Unread* or *Read*, and under it come the title in bold and the first sentence of the text, followed by «…». It isn't there when there's no news. **News** is <span class="c-blue">blue</span> and animated until you read the news, and <span class="c-grey">grey</span> with a still icon after. Press it to read the news in a message only you can see, the same as [`/news`](/docs/commands/#news): it counts as read for you, and the server stops being reminded of it (see [News notification](/docs/configuration/#news-notification)). The next piece of news puts you back at *Unread*.
+- **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> — the quick in-Discord guide, with a link back to this documentation.
 
 **Actions**
 
@@ -73,10 +78,9 @@ Discord allows five buttons per row, so the actions you need less often sit in a
 - **Seal list** <img class="inline-ic" src="/icons/seal.png" alt="" /> — keeps a finished list in the channel as a record, without buttons or menus. See [Seal](/docs/list-actions/#seal).
 - **Delete list** <img class="inline-ic" src="/icons/delete.png" alt="" /> — deletes the list **permanently**. See [Delete](/docs/list-actions/#delete).
 
-**Info**
+The panel's footer doesn't carry the line about unread news: the news is already at the top.
 
-- **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> — the quick in-Discord guide, with a link back to this documentation.
-- **News** <img class="inline-ic" src="/icons/news.png" alt="" /> — the latest news about TTM, with its title in bold and the first sentence of the text, followed by «…». It isn't there when there's no news. Press it to read the news in a message only you can see, the same as [`/news`](/docs/commands/#news): the line at the bottom of the bot's panels goes away for everyone in the server.
+The **More** button under the list is animated too, while the server has news that nobody has opened. As soon as someone in the server opens it, the button goes still, but only at the next action on each list: until then, a list keeps its animation. If you prefer **More** always still, turn off [News notification](/docs/configuration/#news-notification) in `/config app`: the news stays at the top of the panel.
 
 Sealing and deleting can't be undone, and the bot asks you to confirm first. Both need *Manage messages* on the channel: the same permission that lets you delete the list's message by hand.
 

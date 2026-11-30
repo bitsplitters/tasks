@@ -1,7 +1,7 @@
 ---
 title: "Travailler sur une liste dans l'Activity"
 description: "Les cases, la première rangée, le panneau d'une tâche (Wizz, Contenu, Propriétaire, Tag, Rappel et Webhook) et qui modifie quoi."
-fonte: 733d529e520d
+fonte: c8f9fbc6a9a8
 ---
 
 Dans l'Activity, la liste est une page à part : une case devant chaque tâche, une rangée de boutons en haut et un panneau pour chaque tâche. Les règles sont celles du salon : propriétaires, réglages du serveur, limites de l'offre. Ce que fait chaque fonctionnalité : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/), [Actions sur la liste](/docs/list-actions/).
@@ -14,7 +14,7 @@ Ces boutons agissent sur toute la liste.
 
 | Bouton | Ce qu'il fait |
 | :--- | :--- |
-| **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Un court guide de l'Activity, en cinq pages. |
+| **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Un court guide de l'Activity, en cinq pages. Il s'ouvre avec la dernière nouveauté en haut : *Non lue* ou *Lue* pour toi, son titre, sa première phrase et un bouton pour la lire en entier. Tant que tu n'as pas lu la dernière nouveauté, une comète tourne autour du bouton **Guide**. Avec le réglage « réduire les animations » de l'appareil, la bordure reste allumée et immobile. |
 | **Modifier la liste** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Le titre et toute la liste sous forme de texte : voir [Modifier la liste](#edit-the-list). |
 | **Nettoyer la liste** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Retire les tâches terminées : voir [Nettoyer la liste et Tout rouvrir](#clean-the-list-and-reopen-all). |
 | **Tout rouvrir** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Remet à faire les tâches terminées ; **Nouvelle date** déplace leurs rappels. |
