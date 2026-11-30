@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "DSGVO und deine Datenrechte"
 description: "Wie Team Tasks Manager die Datenschutz-Grundverordnung der EU einhält."
 updated: "Zuletzt aktualisiert: 24. November 2026"
-fonte: deedb9d3e060
+fonte: fa5f0fb93d8f
 ---
 
 Weil **bitsplitters** in der Europäischen Union tätig ist, unterliegt die Nutzung von **Team Tasks Manager** („TTM“) der **Datenschutz-Grundverordnung (DSGVO)**. Diese Seite erklärt die Rechtsgrundlage der Verarbeitung und die Rechte, die du hast. Sie ergänzt unsere [Datenschutzerklärung](/de/privacy/), die genau auflistet, welche Daten wir verarbeiten.
@@ -33,17 +33,17 @@ Nach der DSGVO hast du das Recht auf:
 - **Widerspruch** — einer Verarbeitung zu widersprechen, die auf berechtigtem Interesse beruht.
 - **Widerruf der Einwilligung** — wo die Verarbeitung auf einer Einwilligung beruht, sie jederzeit zu widerrufen.
 
-Ein großer Teil deiner Daten liegt auch direkt in deiner Hand, innerhalb von Discord: Aufgaben, Erinnerungen, Webhooks und Konfiguration zu bearbeiten oder zu löschen, entfernt sie; das **Löschen einer Liste** (der Button *Liste löschen* in ihrem Panel *Mehr* oder `/config lists`) entfernt diese Liste mit ihren Aufgaben, Erinnerungen und ihrem Verlauf, und das **Versiegeln** (*Liste versiegeln*, dasselbe Panel) tut dasselbe, lässt aber ihre Nachricht im Kanal; und das **Entfernen des Bots von einem Server** löscht die Listen, Aufgaben, Erinnerungen, Webhooks und den Verlauf, die er hält, und die Aufzeichnungen der Rollen, die er für Aufgaben mit mehreren Besitzern erstellt hat (die Rollen bleiben im Server). Einige Aufzeichnungen auf Serverebene bleiben erhalten: Die genaue Liste steht unter [Speicherdauer](/de/privacy/#speicherdauer) in der Datenschutzerklärung, ebenso die Daten, die zu deiner Discord-Benutzer-ID gespeichert sind (deine persönliche Zeitzone, dein Kanal für Direktnachrichten mit dem Bot und ob du die zweite Reihe gelernt hast), die das Entfernen des Bots nicht berührt und die wir auf Anfrage löschen. Deine persönliche Zeitzone kannst du auch selbst löschen, mit **Meine Zeitzone entfernen** in `/my timezone` oder im Zahnrad der Activity.
+Ein großer Teil deiner Daten liegt auch direkt in deiner Hand, innerhalb von Discord: Aufgaben, Erinnerungen, Webhooks und Konfiguration zu bearbeiten oder zu löschen, entfernt sie; das **Löschen einer Liste** (der Button *Liste löschen* in ihrem Panel *Mehr* oder `/config lists`) entfernt diese Liste mit ihren Aufgaben, Erinnerungen und ihrem Verlauf, und das **Versiegeln** (*Liste versiegeln*, dasselbe Panel) tut dasselbe, lässt aber ihre Nachricht im Kanal; und das **Entfernen des Bots von einem Server** löscht die Listen, Aufgaben, Erinnerungen, Webhooks und den Verlauf, die er hält, und die Aufzeichnungen der Rollen, die er für Aufgaben mit mehreren Besitzern erstellt hat (die Rollen bleiben im Server). Einige Aufzeichnungen auf Serverebene bleiben erhalten: Die genaue Liste steht unter [Speicherdauer](/de/privacy/#speicherdauer) in der Datenschutzerklärung, ebenso die Daten, die zu deiner Discord-Benutzer-ID gespeichert sind (deine persönliche Zeitzone, dein Kanal für Direktnachrichten mit dem Bot, ob du die zweite Reihe gelernt hast und welche Neuigkeiten du gelesen hast), die das Entfernen des Bots nicht berührt und die wir auf Anfrage löschen. Deine persönliche Zeitzone kannst du auch selbst löschen, mit **Meine Zeitzone entfernen** in `/my timezone` oder im Zahnrad der Activity.
 
 ## So übst du deine Rechte aus
 
-Schreibe an **info@bitsplitters.app** mit deiner Anfrage und genügend Angaben, um den betreffenden Server oder die betreffenden Daten zu erkennen (z. B. die Discord-Server-ID oder deine Discord-Benutzer-ID für deine persönliche Zeitzone, deinen Kanal für Direktnachrichten und die zweite Reihe). Wir antworten innerhalb der Fristen der DSGVO (normalerweise innerhalb eines Monats).
+Schreibe an **info@bitsplitters.app** mit deiner Anfrage und genügend Angaben, um den betreffenden Server oder die betreffenden Daten zu erkennen (z. B. die Discord-Server-ID oder deine Discord-Benutzer-ID für deine persönliche Zeitzone, deinen Kanal für Direktnachrichten, die zweite Reihe und die gelesenen Neuigkeiten). Wir antworten innerhalb der Fristen der DSGVO (normalerweise innerhalb eines Monats).
 
 Eine E-Mail-Adresse beweist nicht, wem ein Discord-Konto gehört. Bevor wir eine Anfrage zu Daten bearbeiten, die zu einer Discord-Benutzer-ID gespeichert sind, können wir dich bitten, sie **von diesem Konto aus** zu bestätigen, zum Beispiel indem du auf unserem [Community-Server](/docs/community/) ein Support-Ticket öffnest. Wir fragen nur das, was nötig ist, um sicher zu sein, dass die Anfrage von dir ist.
 
 ## Speicherdauer
 
-Wir speichern Daten nur so lange, wie es nötig ist, um den Dienst bereitzustellen, wie in der [Datenschutzerklärung](/de/privacy/) beschrieben. Aus dem Dienst gelöschte Daten bleiben bis zu 14 Tage in unseren Backups. Das Entfernen des Bots löscht die Inhaltsdaten dieses Servers; die übrigen Aufzeichnungen auf Serverebene und die zu deiner Discord-Benutzer-ID gespeicherten Daten (persönliche Zeitzone, Kanal für Direktnachrichten und zweite Reihe) werden bei einem gültigen Löschantrag gelöscht, sofern das Gesetz nichts anderes verlangt.
+Wir speichern Daten nur so lange, wie es nötig ist, um den Dienst bereitzustellen, wie in der [Datenschutzerklärung](/de/privacy/) beschrieben. Aus dem Dienst gelöschte Daten bleiben bis zu 14 Tage in unseren Backups. Das Entfernen des Bots löscht die Inhaltsdaten dieses Servers; die übrigen Aufzeichnungen auf Serverebene und die zu deiner Discord-Benutzer-ID gespeicherten Daten (persönliche Zeitzone, Kanal für Direktnachrichten, zweite Reihe und gelesene Neuigkeiten) werden bei einem gültigen Löschantrag gelöscht, sofern das Gesetz nichts anderes verlangt.
 
 ## Internationale Datentransfers
 

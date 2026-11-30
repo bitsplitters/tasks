@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "GDPR e seus direitos sobre os dados"
 description: "Como o Team Tasks Manager cumpre o Regulamento Geral sobre a Proteção de Dados da União Europeia."
 updated: "Última atualização: 24 de novembro de 2026"
-fonte: deedb9d3e060
+fonte: fa5f0fb93d8f
 ---
 
 Como a **bitsplitters** opera na União Europeia, o uso do **Team Tasks Manager** (“TTM”) está sujeito ao **Regulamento Geral sobre a Proteção de Dados (GDPR)**. Esta página explica a base legal do tratamento e os direitos que você tem. Ela complementa a nossa [Política de Privacidade](/pt-br/privacy/), que lista exatamente quais dados tratamos.
@@ -33,17 +33,17 @@ Pelo GDPR, você tem o direito de:
 - **Oposição** — opor-se ao tratamento baseado em interesse legítimo.
 - **Retirar o consentimento** — quando o tratamento se baseia em consentimento, retirá-lo a qualquer momento.
 
-Boa parte dos seus dados também está diretamente sob o seu controle dentro do Discord: editar ou excluir tarefas, lembretes, webhooks e configuração os remove; **excluir uma lista** (o botão *Excluir lista* no painel *Mais* dela, ou `/config lists`) remove essa lista com suas tarefas, lembretes e histórico; **selá-la** (*Selar lista*, no mesmo painel) faz o mesmo, mas deixa a mensagem dela no canal; e **remover o bot de um servidor** exclui as listas, tarefas, lembretes, webhooks e histórico que ele guarda, e os registros dos cargos que criou para tarefas com vários proprietários (os cargos ficam no servidor). Alguns registros no nível do servidor são mantidos: veja [Retenção](/pt-br/privacy/#retenção) na Política de Privacidade para a lista exata e para os dados armazenados junto ao seu ID de usuário do Discord (seu fuso horário pessoal, seu canal de mensagens diretas com o bot e se você aprendeu a segunda linha), que a remoção do bot não toca e que excluímos a pedido. O fuso horário pessoal você também pode excluir sozinho, com **Remover meu fuso** em `/my timezone` ou na engrenagem da Activity.
+Boa parte dos seus dados também está diretamente sob o seu controle dentro do Discord: editar ou excluir tarefas, lembretes, webhooks e configuração os remove; **excluir uma lista** (o botão *Excluir lista* no painel *Mais* dela, ou `/config lists`) remove essa lista com suas tarefas, lembretes e histórico; **selá-la** (*Selar lista*, no mesmo painel) faz o mesmo, mas deixa a mensagem dela no canal; e **remover o bot de um servidor** exclui as listas, tarefas, lembretes, webhooks e histórico que ele guarda, e os registros dos cargos que criou para tarefas com vários proprietários (os cargos ficam no servidor). Alguns registros no nível do servidor são mantidos: veja [Retenção](/pt-br/privacy/#retenção) na Política de Privacidade para a lista exata e para os dados armazenados junto ao seu ID de usuário do Discord (seu fuso horário pessoal, seu canal de mensagens diretas com o bot, se você aprendeu a segunda linha e as novidades que você leu), que a remoção do bot não toca e que excluímos a pedido. O fuso horário pessoal você também pode excluir sozinho, com **Remover meu fuso** em `/my timezone` ou na engrenagem da Activity.
 
 ## Como exercer seus direitos
 
-Envie um e-mail para **info@bitsplitters.app** com o seu pedido e informações suficientes para identificar o servidor ou os dados em questão (por exemplo, o ID do servidor do Discord, ou o seu ID de usuário do Discord para o fuso horário pessoal, o canal de mensagens diretas e a segunda linha). Responderemos dentro dos prazos previstos no GDPR (normalmente em até um mês).
+Envie um e-mail para **info@bitsplitters.app** com o seu pedido e informações suficientes para identificar o servidor ou os dados em questão (por exemplo, o ID do servidor do Discord, ou o seu ID de usuário do Discord para o fuso horário pessoal, o canal de mensagens diretas, a segunda linha e as novidades lidas). Responderemos dentro dos prazos previstos no GDPR (normalmente em até um mês).
 
 Um endereço de e-mail não prova quem é o dono de uma conta do Discord. Antes de dar andamento a um pedido sobre dados armazenados junto a um ID de usuário do Discord, podemos pedir que você o confirme **a partir dessa conta**, por exemplo abrindo um ticket de suporte no nosso [servidor da comunidade](/docs/community/). Pedimos só o que precisamos para ter certeza de que o pedido é seu.
 
 ## Retenção
 
-Mantemos os dados apenas pelo tempo necessário para fornecer o serviço, como descrito na [Política de Privacidade](/pt-br/privacy/). Os dados excluídos do serviço sobrevivem nos nossos backups por até 14 dias. A remoção do bot exclui os dados de conteúdo daquele servidor; os registros residuais no nível do servidor e os dados armazenados junto ao seu ID de usuário do Discord (fuso horário pessoal, canal de mensagens diretas e segunda linha) são excluídos mediante um pedido de apagamento válido, salvo se a lei exigir o contrário.
+Mantemos os dados apenas pelo tempo necessário para fornecer o serviço, como descrito na [Política de Privacidade](/pt-br/privacy/). Os dados excluídos do serviço sobrevivem nos nossos backups por até 14 dias. A remoção do bot exclui os dados de conteúdo daquele servidor; os registros residuais no nível do servidor e os dados armazenados junto ao seu ID de usuário do Discord (fuso horário pessoal, canal de mensagens diretas, segunda linha e novidades lidas) são excluídos mediante um pedido de apagamento válido, salvo se a lei exigir o contrário.
 
 ## Transferências internacionais
 

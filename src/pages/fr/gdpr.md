@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "RGPD et tes droits sur tes données"
 description: "Comment Team Tasks Manager respecte le Règlement général européen sur la protection des données."
 updated: "Dernière mise à jour : 24 novembre 2026"
-fonte: deedb9d3e060
+fonte: fa5f0fb93d8f
 ---
 
 Comme **bitsplitters** opère dans l'Union européenne, l'utilisation de **Team Tasks Manager** (« TTM ») est soumise au **Règlement général sur la protection des données (RGPD)**. Cette page explique la base juridique du traitement et les droits dont tu disposes. Elle complète notre [Politique de confidentialité](/fr/privacy/), qui liste exactement les données que nous traitons.
@@ -33,17 +33,17 @@ Au titre du RGPD, tu as le droit de :
 - **Opposition** — t'opposer à un traitement fondé sur l'intérêt légitime.
 - **Retrait du consentement** — lorsque le traitement repose sur le consentement, le retirer à tout moment.
 
-Une grande partie de tes données est aussi directement sous ton contrôle dans Discord : modifier ou supprimer des tâches, des rappels, des webhooks et la configuration les retire ; **supprimer une liste** (le bouton *Supprimer la liste* dans son panneau *Autre*, ou `/config lists`) retire cette liste avec ses tâches, ses rappels et son historique, et la **sceller** (*Sceller la liste*, même panneau) fait de même en laissant son message dans le salon ; et **retirer le bot d'un serveur** supprime les listes, les tâches, les rappels, les webhooks et l'historique qu'il conserve, ainsi que les enregistrements des rôles qu'il a créés pour les tâches ayant plusieurs propriétaires (les rôles restent dans le serveur). Quelques enregistrements au niveau du serveur sont conservés — voir [Conservation](/fr/privacy/#conservation) dans la Politique de confidentialité pour la liste exacte, et pour les données enregistrées avec ton ID utilisateur Discord (ton fuseau horaire personnel, ton canal de messages privés avec le bot et le fait que tu aies appris la deuxième rangée), que le retrait du bot ne touche pas et que nous supprimons sur demande. Ton fuseau horaire personnel, tu peux aussi le supprimer toi-même, avec **Retirer mon fuseau** dans `/my timezone` ou dans l'engrenage de l'Activity.
+Une grande partie de tes données est aussi directement sous ton contrôle dans Discord : modifier ou supprimer des tâches, des rappels, des webhooks et la configuration les retire ; **supprimer une liste** (le bouton *Supprimer la liste* dans son panneau *Autre*, ou `/config lists`) retire cette liste avec ses tâches, ses rappels et son historique, et la **sceller** (*Sceller la liste*, même panneau) fait de même en laissant son message dans le salon ; et **retirer le bot d'un serveur** supprime les listes, les tâches, les rappels, les webhooks et l'historique qu'il conserve, ainsi que les enregistrements des rôles qu'il a créés pour les tâches ayant plusieurs propriétaires (les rôles restent dans le serveur). Quelques enregistrements au niveau du serveur sont conservés — voir [Conservation](/fr/privacy/#conservation) dans la Politique de confidentialité pour la liste exacte, et pour les données enregistrées avec ton ID utilisateur Discord (ton fuseau horaire personnel, ton canal de messages privés avec le bot, le fait que tu aies appris la deuxième rangée et les nouveautés que tu as lues), que le retrait du bot ne touche pas et que nous supprimons sur demande. Ton fuseau horaire personnel, tu peux aussi le supprimer toi-même, avec **Retirer mon fuseau** dans `/my timezone` ou dans l'engrenage de l'Activity.
 
 ## Comment exercer tes droits
 
-Écris à **info@bitsplitters.app** avec ta demande et assez d'informations pour identifier le serveur ou les données concernés (par exemple l'ID du serveur Discord, ou ton ID utilisateur Discord pour ton fuseau horaire personnel, ton canal de messages privés et la deuxième rangée). Nous répondrons dans les délais fixés par le RGPD (normalement dans un délai d'un mois).
+Écris à **info@bitsplitters.app** avec ta demande et assez d'informations pour identifier le serveur ou les données concernés (par exemple l'ID du serveur Discord, ou ton ID utilisateur Discord pour ton fuseau horaire personnel, ton canal de messages privés, la deuxième rangée et les nouveautés lues). Nous répondrons dans les délais fixés par le RGPD (normalement dans un délai d'un mois).
 
 Une adresse e-mail ne prouve pas à qui appartient un compte Discord. Avant de donner suite à une demande portant sur des données enregistrées avec un ID utilisateur Discord, nous pouvons te demander de la confirmer **depuis ce compte** — par exemple en ouvrant un ticket d'assistance sur notre [serveur communautaire](/docs/community/). Nous ne demandons que ce qu'il nous faut pour être sûrs que la demande est bien la tienne.
 
 ## Conservation
 
-Nous ne conservons les données que le temps nécessaire pour fournir le service, comme décrit dans la [Politique de confidentialité](/fr/privacy/). Les données supprimées du service survivent dans nos sauvegardes jusqu'à 14 jours. Retirer le bot supprime les données de contenu de ce serveur ; les enregistrements résiduels au niveau du serveur et les données enregistrées avec ton ID utilisateur Discord (fuseau horaire personnel, canal de messages privés et deuxième rangée) sont supprimés sur demande d'effacement valable, sauf si la loi exige le contraire.
+Nous ne conservons les données que le temps nécessaire pour fournir le service, comme décrit dans la [Politique de confidentialité](/fr/privacy/). Les données supprimées du service survivent dans nos sauvegardes jusqu'à 14 jours. Retirer le bot supprime les données de contenu de ce serveur ; les enregistrements résiduels au niveau du serveur et les données enregistrées avec ton ID utilisateur Discord (fuseau horaire personnel, canal de messages privés, deuxième rangée et nouveautés lues) sont supprimés sur demande d'effacement valable, sauf si la loi exige le contraire.
 
 ## Transferts internationaux
 

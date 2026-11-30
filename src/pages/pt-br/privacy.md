@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "Política de Privacidade"
 description: "Quais dados o bot do Discord Team Tasks Manager coleta, por quê e como são tratados."
 updated: "Última atualização: 24 de novembro de 2026"
-fonte: fbdb53671f51
+fonte: 03fd7ecc0a4d
 ---
 
 Esta Política de Privacidade explica quais dados o bot **Team Tasks Manager** (“TTM”) coleta e como os tratamos. Ela vale para o uso do bot no Discord, Activity incluída (veja [A Activity](#a-activity)), para o nosso servidor da comunidade no Discord (veja [Nosso servidor da comunidade](#nosso-servidor-da-comunidade)) e para os nossos sites (veja [Nossos sites](#nossos-sites)). Para saber dos seus direitos segundo a lei de proteção de dados da UE, veja também a nossa [página do GDPR](/pt-br/gdpr/).
@@ -22,6 +22,7 @@ O TTM guarda apenas o que é necessário para manter listas de tarefas dentro do
 - **Seu fuso horário pessoal** — o fuso que você escolhe com `/my timezone` ou na engrenagem da [Activity](#a-activity). Ele é guardado junto ao seu ID de usuário do Discord e reaproveitado entre servidores. Um fuso diferente escolhido para uma data não é guardado, e **Remover meu fuso** o exclui.
 - **Seu canal de mensagens diretas** — quando você é proprietário de uma tarefa, os lembretes dela chegam a você por mensagem direta, então o bot guarda o ID do canal de mensagens diretas dele com você, para entregá-los com uma única requisição ao Discord. Se você não aceita mensagens diretas, ele guarda também até quando não tentar de novo (seis horas depois da tentativa que falhou). Os dois são guardados junto ao seu ID de usuário do Discord, como o fuso horário; as mensagens em si não são guardadas.
 - **Se você aprendeu a segunda linha** — quando você aperta **Conteúdo** ou **Lembrete** sob uma lista, o bot envia uma dica curta com o passo seguinte, até a primeira vez que você escolhe uma tarefa no menu da lista com um deles ativado. Daí em diante a dica não volta, em nenhum servidor: para isso o bot guarda o seu ID de usuário do Discord e quando você fez isso, nada mais.
+- **Quais novidades você leu** — quando você abre uma novidade, o bot passa a mostrá-la como lida, em qualquer servidor: para isso guarda o seu ID de usuário do Discord, o ID da última novidade que você abriu e quando fez isso, nada mais. Uma novidade mais recente volta a aparecer como não lida.
 - **Cargos que o TTM cria** — quando uma tarefa é dada a várias pessoas, o TTM cria um cargo e guarda o ID dele, o nome que deu, os IDs de usuário das pessoas a quem o deu, quem o pediu, quando e em qual dos idiomas do bot: para mostrar essas pessoas quando a tarefa é editada, para excluir o cargo quando nenhuma lista o usa mais e — o idioma — para escrever o aviso que acompanha um lembrete enviado a essas pessoas por mensagem direta quando o TTM não consegue publicar no canal da lista.
 - **Configuração** — ajustes por servidor, como modo de notificação, registro do histórico, opção de push e fuso horário.
 - **Webhooks** — o método HTTP, a URL, os cabeçalhos e o corpo que você define, e a associação deles às tarefas.
@@ -60,7 +61,7 @@ Os dados são mantidos enquanto o bot estiver presente e em uso no seu servidor.
 
 **E-mails** — guardamos os e-mails que você nos envia, com as nossas respostas, por **12 meses** após a nossa última resposta, para poder acompanhar a mesma solicitação; antes disso, se você pedir.
 
-**Seu fuso horário pessoal, canal de mensagens diretas e segunda linha** — o fuso horário que você escolheu (você mesmo pode excluí-lo com **Remover meu fuso**), o ID do seu canal de mensagens diretas com o bot (com, se você não aceita mensagens diretas, até quando não tentar de novo) e o registro de que você aprendeu a segunda linha são guardados junto ao seu ID de usuário do Discord e não estão ligados a nenhum servidor em particular, então remover o bot de um servidor não os exclui. Escreva para **info@bitsplitters.app** com o seu ID de usuário do Discord e nós os excluiremos. Excluir o registro da segunda linha só faz a dica voltar.
+**Seu fuso horário pessoal, canal de mensagens diretas, segunda linha e novidades lidas** — o fuso horário que você escolheu (você mesmo pode excluí-lo com **Remover meu fuso**), o ID do seu canal de mensagens diretas com o bot (com, se você não aceita mensagens diretas, até quando não tentar de novo), o registro de que você aprendeu a segunda linha e o da última novidade que você abriu são guardados junto ao seu ID de usuário do Discord e não estão ligados a nenhum servidor em particular, então remover o bot de um servidor não os exclui. Escreva para **info@bitsplitters.app** com o seu ID de usuário do Discord e nós os excluiremos. Excluir o registro da segunda linha só faz a dica voltar. Excluir o das novidades só faz a novidade voltar a aparecer como não lida.
 
 **A Activity** — a chave da janela dura 24 horas, e a impressão digital dela é excluída em até uma hora depois de expirar. O registro das alterações feitas ali é excluído quando a lista volta ao canal. Veja [A Activity](#a-activity).
 

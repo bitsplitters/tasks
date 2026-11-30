@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "Informativa sulla privacy"
 description: "Quali dati raccoglie il bot Discord Team Tasks Manager, perché e come vengono trattati."
 updated: "Ultimo aggiornamento: 24 novembre 2026"
-fonte: fbdb53671f51
+fonte: 03fd7ecc0a4d
 ---
 
 Questa Informativa sulla privacy spiega quali dati raccoglie il bot **Team Tasks Manager** («TTM») e come li trattiamo. Si applica all'uso del bot su Discord, Activity compresa (vedi [L'Activity](#lactivity)), al nostro server community su Discord (vedi [Il nostro server community](#il-nostro-server-community)) e ai nostri siti web (vedi [I nostri siti web](#i-nostri-siti-web)). Per i tuoi diritti ai sensi della normativa UE sulla protezione dei dati, consulta anche la nostra [pagina GDPR](/it/gdpr/).
@@ -22,6 +22,7 @@ TTM conserva solo ciò che serve per far funzionare le liste di task nel tuo ser
 - **Il tuo fuso orario personale** — il fuso orario che scegli con `/my timezone` o con l'ingranaggio dell'[Activity](#lactivity). È associato al tuo ID utente Discord e viene riutilizzato da un server all'altro. Un fuso diverso scelto per una data non viene salvato; **Togli il mio fuso** lo cancella.
 - **Il tuo canale di messaggi diretti** — quando sei il proprietario di un task, i suoi promemoria ti arrivano per messaggio diretto, quindi il bot conserva l'ID del suo canale di messaggi diretti con te, per recapitarli con una sola richiesta a Discord. Se non accetti messaggi diretti, conserva anche il momento fino al quale non riprovare (sei ore dopo il tentativo non riuscito). Entrambi sono associati al tuo ID utente Discord, come il fuso orario; i messaggi in sé non vengono conservati.
 - **Se hai imparato la seconda riga** — quando premi **Contenuto** o **Promemoria** sotto una lista, il bot ti manda un breve aiuto col passo successivo, finché non scegli per la prima volta un task dal menu della lista con uno dei due acceso. Da lì l'aiuto non torna più, in nessun server: per questo il bot conserva il tuo ID utente Discord e il momento in cui l'hai fatto, nient'altro.
+- **Quali news hai letto** — quando apri una news, il bot da allora in poi te la mostra come letta, in ogni server: per questo conserva il tuo ID utente Discord, l'ID dell'ultima news che hai aperto e il momento in cui l'hai fatto, nient'altro. Una news più recente torna a mostrarsi da leggere.
 - **Ruoli creati da TTM** — quando un task viene assegnato a più persone, TTM crea un ruolo e ne conserva l'ID, il nome che gli ha dato, gli ID utente delle persone a cui l'ha assegnato, chi l'ha richiesto, quando e in quale lingua del bot: per mostrare quelle persone quando il task viene modificato, per eliminare il ruolo quando nessuna lista lo usa più e, quanto alla lingua, per scrivere l'avviso che accompagna un promemoria mandato a quelle persone in privato quando TTM non può scrivere nel canale della lista.
 - **Configurazione** — impostazioni di ciascun server come la modalità di notifica, la registrazione della cronologia, l'opzione push e il fuso orario.
 - **Webhook** — il metodo HTTP, l'URL, gli header e il body che definisci e la loro associazione ai task.
@@ -60,7 +61,7 @@ I dati sono conservati finché il bot è presente e in uso nel tuo server.
 
 **Email** — conserviamo le email che ci mandi, con le nostre risposte, per **12 mesi** dall'ultima risposta, per poter seguire la stessa richiesta; prima, se ce lo chiedi.
 
-**Il tuo fuso orario personale, il tuo canale di messaggi diretti e la seconda riga** — il fuso orario che scegli (puoi cancellarlo tu con **Togli il mio fuso**), l'ID del tuo canale di messaggi diretti con il bot (insieme, se non accetti messaggi diretti, al momento fino al quale non riprovare) e il ricordo che hai imparato la seconda riga sono associati al tuo ID utente Discord e non sono legati a un singolo server, quindi rimuovere il bot da un server non li elimina. Scrivi a **info@bitsplitters.app** indicando il tuo ID utente Discord e li elimineremo. Cancellare il ricordo della seconda riga fa solo tornare l'aiuto.
+**Il tuo fuso orario personale, il tuo canale di messaggi diretti, la seconda riga e le news che hai letto** — il fuso orario che scegli (puoi cancellarlo tu con **Togli il mio fuso**), l'ID del tuo canale di messaggi diretti con il bot (insieme, se non accetti messaggi diretti, al momento fino al quale non riprovare), il ricordo che hai imparato la seconda riga e quello dell'ultima news che hai aperto sono associati al tuo ID utente Discord e non sono legati a un singolo server, quindi rimuovere il bot da un server non li elimina. Scrivi a **info@bitsplitters.app** indicando il tuo ID utente Discord e li elimineremo. Cancellare il ricordo della seconda riga fa solo tornare l'aiuto. Cancellare quello delle news fa solo tornare la news da leggere.
 
 **L'Activity** — la chiave della sua finestra vale 24 ore: la sua impronta viene eliminata entro un'ora dalla scadenza. La registrazione delle modifiche fatte lì viene eliminata quando la lista torna nel canale. Vedi [L'Activity](#lactivity).
 

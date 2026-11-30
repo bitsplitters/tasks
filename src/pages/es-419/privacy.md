@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "Política de privacidad"
 description: "Qué datos recoge el bot de Discord Team Tasks Manager, por qué y cómo se tratan."
 updated: "Última actualización: 24 de noviembre de 2026"
-fonte: fbdb53671f51
+fonte: 03fd7ecc0a4d
 ---
 
 Esta Política de privacidad explica qué datos recoge el bot **Team Tasks Manager** («TTM») y cómo los tratamos. Se aplica al uso del bot en Discord, Activity incluida (consulta [La Activity](#la-activity)), a nuestro servidor de la comunidad en Discord (consulta [Nuestro servidor de la comunidad](#nuestro-servidor-de-la-comunidad)) y a nuestros sitios web (consulta [Nuestros sitios web](#nuestros-sitios-web)). Para tus derechos según la normativa de protección de datos de la UE, consulta también nuestra [página del RGPD](/es-419/gdpr/).
@@ -22,6 +22,7 @@ TTM solo almacena lo necesario para administrar listas de tareas dentro de tu se
 - **Tu zona horaria personal**: la zona horaria que eliges con `/my timezone` o en el engranaje de la [Activity](#la-activity). Se almacena con tu ID de usuario de Discord y se reutiliza en todos los servidores. Una zona distinta que eliges para una fecha no se almacena, y **Quitar mi zona horaria** la elimina.
 - **Tu canal de mensajes directos**: cuando eres propietario de una tarea, sus recordatorios te llegan por mensaje directo, así que el bot guarda el ID de su canal de mensajes directos contigo, para entregarlos con una sola solicitud a Discord. Si no aceptas mensajes directos, también guarda hasta cuándo no volver a intentarlo (seis horas después del intento fallido). Ambos datos se almacenan con tu ID de usuario de Discord, como la zona horaria; los mensajes en sí no se almacenan.
 - **Si aprendiste la segunda fila**: cuando presionas **Contenido** o **Recordatorio** debajo de una lista, el bot te envía un consejo breve con el paso siguiente, hasta la primera vez que eliges una tarea en el menú de la lista con uno de ellos activado. A partir de entonces el consejo no vuelve, en ningún servidor: para ello el bot guarda tu ID de usuario de Discord y cuándo lo hiciste, nada más.
+- **Qué novedades leíste**: cuando abres una novedad, el bot te la muestra como leída a partir de entonces, en cualquier servidor: para ello guarda tu ID de usuario de Discord, el ID de la última novedad que abriste y cuándo lo hiciste, nada más. Una novedad más reciente vuelve a mostrarse sin leer.
 - **Roles que crea TTM**: cuando una tarea se asigna a varias personas, TTM crea un rol y guarda su ID, el nombre que le dio, los ID de usuario de las personas a las que se lo dio, quién lo pidió, cuándo y en cuál de los idiomas del bot: para mostrar a esas personas cuando se edita la tarea, para eliminar el rol cuando ninguna lista lo use ya y, el idioma, para redactar el aviso que acompaña a un recordatorio enviado a esas personas por mensaje directo cuando TTM no puede publicar en el canal de la lista.
 - **Configuración**: ajustes por servidor como el modo de notificación, el registro del historial, la opción push y la zona horaria.
 - **Webhooks**: el método HTTP, la URL, los encabezados y el cuerpo que defines, y su asociación con las tareas.
@@ -60,7 +61,7 @@ Los datos se conservan mientras el bot esté presente y en uso en tu servidor.
 
 **Correos electrónicos**: conservamos los correos que nos envías, con nuestras respuestas, durante **12 meses** desde nuestra última respuesta, para poder dar seguimiento a la misma solicitud; antes, si nos lo pides.
 
-**Tu zona horaria personal, tu canal de mensajes directos y la segunda fila**: la zona horaria que elegiste (puedes eliminarla tú mismo con **Quitar mi zona horaria**), el ID de tu canal de mensajes directos con el bot (con, si no aceptas mensajes directos, hasta cuándo no volver a intentarlo) y el registro de que aprendiste la segunda fila se almacenan con tu ID de usuario de Discord y no están ligados a ningún servidor concreto, así que quitar el bot de un servidor no los elimina. Escribe a **info@bitsplitters.app** con tu ID de usuario de Discord y los eliminaremos. Eliminar el registro de la segunda fila solo hace que el consejo vuelva.
+**Tu zona horaria personal, tu canal de mensajes directos, la segunda fila y las novedades leídas**: la zona horaria que elegiste (puedes eliminarla tú mismo con **Quitar mi zona horaria**), el ID de tu canal de mensajes directos con el bot (con, si no aceptas mensajes directos, hasta cuándo no volver a intentarlo), el registro de que aprendiste la segunda fila y el de la última novedad que abriste se almacenan con tu ID de usuario de Discord y no están ligados a ningún servidor concreto, así que quitar el bot de un servidor no los elimina. Escribe a **info@bitsplitters.app** con tu ID de usuario de Discord y los eliminaremos. Eliminar el registro de la segunda fila solo hace que el consejo vuelva. Eliminar el de las novedades solo hace que la novedad vuelva a aparecer sin leer.
 
 **La Activity**: la clave de su ventana dura 24 horas, y su huella se elimina en la hora siguiente a su caducidad. El registro de los cambios hechos allí se elimina cuando la lista vuelve al canal. Consulta [La Activity](#la-activity).
 
