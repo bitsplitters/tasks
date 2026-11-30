@@ -52,7 +52,7 @@ Questo comando è il tuo punto di partenza dentro Discord. Apre un pannello con 
 - **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> — come sarà il piano a pagamento quando la beta finirà, compresi i limiti del piano Free.
 - **Chi siamo** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> — chi costruisce TTM.
 
-Nella Home, in fondo, la voce **News** mostra l'ultima novità, con il titolo e la prima frase, quando ce n'è una. Sopra, una riga dice se **tu** l'hai letta, *Da leggere* o *Letta*, e **News** è blu e animata finché non la leggi, grigia con l'icona ferma dopo. È lo stesso blocco di [Altro](/docs/the-task-list/#whats-inside-more). Premila per aprirla come con [`/news`](#news).
+Nella Home, in fondo, la voce **News** mostra l'ultima novità, con il titolo e la prima frase, quando ce n'è una. Sopra, una riga dice se **tu** l'hai letta (*Da leggere* o *Letta*); **News** è blu e animata finché non la leggi, grigia con l'icona ferma dopo. È lo stesso blocco di [Altro](/docs/the-task-list/#whats-inside-more). Premila per aprirla come con [`/news`](#news).
 
 ## `/invite`
 

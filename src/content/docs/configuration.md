@@ -99,7 +99,7 @@ On by default, also on servers that added TTM before this option came. A list cr
 
 ### News notification
 
-When a piece of news comes out on TTM, the **More** button under the lists lights up with an animation: so whoever uses the lists knows there is something new to read. It goes back to normal as soon as someone in the server opens the news, at the next action on each list. Turn it off if you prefer **More** to stay always still: in the **More** panel the news stays in the spotlight anyway.
+When TTM publishes a news item, the **More** button under the lists lights up with an animation, so whoever uses the lists knows there's something new to read. It goes back to normal as soon as someone in the server opens the news, at the next action on each list. Turn it off if you prefer **More** to stay always still: in the **More** panel the news stays in the spotlight anyway.
 
 On by default, also on servers that added TTM before this option came.
 

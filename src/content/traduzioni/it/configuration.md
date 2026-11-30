@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: f179ded7b950
+fonte: 6d2d54ad193f
 ---
 
 Esegui il comando:

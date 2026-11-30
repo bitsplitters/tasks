@@ -61,11 +61,11 @@ Se qualcuno blocca o sigilla la lista prima che tu confermi, non cambia niente: 
 
 ### Che cosa c'è in Altro
 
-Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno spesso stanno in un pannello che solo tu puoi vedere. Ha due sezioni, **Info** prima e **Azioni** dopo, e mostra solo le voci che puoi usare:
+Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno spesso stanno in un pannello che solo tu puoi vedere. Ha due sezioni, prima **Info** e poi **Azioni**. Mostra solo le voci che puoi usare:
 
 **Info**
 
-- **News** <img class="inline-ic" src="/icons/news.png" alt="" />: l'ultima novità su TTM, in cima. Una riga dice se **tu** l'hai letta, *Da leggere* o *Letta*, e sotto ci sono il titolo in grassetto e la prima frase del testo seguita da «…». Non c'è se non ci sono novità. **News** è <span class="c-blue">blu</span> e animata finché non leggi la novità, poi <span class="c-grey">grigia</span> con l'icona ferma. Premila per leggerla in un messaggio che vedi solo tu, come con [`/news`](/docs/commands/#news): per te risulta letta e il server smette di ricevere l'avviso (vedi [Notifica news](/docs/configuration/#news-notification)). La novità successiva ti riporta a *Da leggere*.
+- **News** <img class="inline-ic" src="/icons/news.png" alt="" />: l'ultima novità su TTM, in cima. Una riga dice se **tu** l'hai letta (*Da leggere* o *Letta*); sotto ci sono il titolo in grassetto e la prima frase del testo seguita da «…». Non c'è se non ci sono novità. **News** è <span class="c-blue">blu</span> e animata finché non leggi la novità, poi <span class="c-grey">grigia</span> con l'icona ferma. Premila per leggerla in un messaggio che vedi solo tu, come con [`/news`](/docs/commands/#news): per te risulta letta e il server smette di ricevere l'avviso (vedi [Notifica news](/docs/configuration/#news-notification)). La novità successiva ti riporta a *Da leggere*.
 - **Guida** <img class="inline-ic" src="/icons/doc.png" alt="" />: la guida rapida dentro Discord, con un link che torna a questa documentazione.
 
 **Azioni**

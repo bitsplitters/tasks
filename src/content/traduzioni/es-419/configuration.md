@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personaliza notificaciones, historial, recordatorios, zona horaria y permisos con /config app."
-fonte: f179ded7b950
+fonte: 6d2d54ad193f
 ---
 
 Ejecuta el comando:

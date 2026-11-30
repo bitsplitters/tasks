@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: f179ded7b950
+fonte: 6d2d54ad193f
 ---
 
 Lance la commande :
