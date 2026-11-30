@@ -27,7 +27,9 @@ const chan = (s: HTMLElement) => q(s, 'chan');
 export function copioneDelCanale(): Copione {
   // Gli stati qui dentro, non nel modulo: un'azione che le regole rifiutano diventa l'errore nel titolo della pagina
   // (registrazione.ts), invece di rompere l'import prima del suo catch.
-  const S0 = statoIniziale(listaDeiVideo());
+  // La news già letta: More fermo e la Guida senza cometa. I video restano sul sito per mesi e mostrano la lista, non la
+  // news; e le GIF e la cometa corrono col tempo vero, non con quello dei fotogrammi (render(t)).
+  const S0 = { ...statoIniziale(listaDeiVideo()), newsLetta: true };
   const S1 = spunta(S0, '2', true);
   const S2 = statoDopo(applicaOwner(S1, '3', [MIA], []));
   // Data e ora già proposte nella modale, adesso più dieci minuti, nel fuso del server.
