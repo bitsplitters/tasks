@@ -11,7 +11,7 @@
  * demo/pannello.ts, nella demo e nei video. Il posto del dialogo della pagina (dlg) nasce vuoto.
  */
 import ChannelScene from './ChannelScene.astro';
-import { fraseDelPannello, inCimaActivity, primaRigaActivity, tasti } from './scene-data';
+import { fraseDelPannello, inCimaActivity, primaRigaActivity, tastiDelPannello } from './scene-data';
 import { NELL_ACTIVITY, PERSONE, statoIniziale } from './demo/modello.ts';
 import type { Lista } from './demo/modello.ts';
 import { avanzamento } from './demo/regole.ts';
@@ -90,21 +90,22 @@ const notaDiUscita = escape(testo('activity.exit.hint', '\u0000'))
       <div class="sc-afirst">
         {primaRigaActivity().map((p) => (
           <button
-            type="button" class:list={['sc-abtn', { 'sc-blue': p.k !== 'exit' }]} data-k={`a-${p.k}`}
+            type="button" class:list={['sc-abtn', { 'sc-blue': p.k !== 'exit', 'news-nuova': p.k === 'guide' }]}
+            data-k={`a-${p.k}`}
             data-tt={`ac-${p.k}`} aria-label={p.nome}
           ><img src={icona(p.icona)} alt="" /></button>
         ))}
       </div>
       {/* activity.exit.hint, con l'emoji di Exit al posto di {0} */}
       <p class="sc-exitnote" set:html={notaDiUscita} />
-      {/* Il pannello del task (TaskPanel.tsx): la frase, la X, i cinque pulsanti, l'area, Close e Save o Delete. */}
+      {/* Il pannello del task (TaskPanel.tsx): la frase, la X, i sei pulsanti, l'area, Close e Save o Delete. */}
       <section class="sc-panel" data-k="panel" aria-label={testo('activity.panel.label', '3')}>
         <div class="sc-phead">
           <p class="sc-phrase" data-k="p-phrase" aria-live="polite">{fraseDelPannello('3')}</p>
           <button type="button" class="sc-px" data-k="p-x" aria-label={testo('activity.panel.close')}>&times;</button>
         </div>
         <div class="sc-pbtns" role="toolbar">
-          {tasti().map((t) => (
+          {tastiDelPannello().map((t) => (
             <button
               type="button" class="sc-abtn" data-k={`p-${t.k}`} data-ptasto={t.k} data-tt={`ac-p-${t.k}`}
               aria-label={t.nome} aria-pressed="false"

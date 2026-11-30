@@ -14,6 +14,11 @@ export interface Condiviso {
   /** Lo stato nuovo: ridisegna i due tab; «Start over» compare se la lista non è più quella di partenza. */
   cambia(stato: Stato): void;
   /**
+   * La news letta (spec 2026-11-30-news-in-evidenza-design.md): la cometa della Guida si spegne subito, More sotto la
+   * lista resta animato fino al disegno successivo, come nel bot.
+   */
+  leggiLaNews(): void;
+  /**
    * Il fumetto del tab aperto, in HTML (markdown.ts): sopra l'elemento dato (sotto, se sopra non c'è spazio), con la
    * testa della mascotte nell'umore dato (umoreDelFumetto).
    */
@@ -30,9 +35,9 @@ export interface Acceso {
   colore: Colore;
 }
 
-/** Grigio, blu, rosso, di nuovo grigio; un altro pulsante si accende in blu e spegne il primo. */
+/** Grigio, blu, rosso, di nuovo grigio (il Trillo: grigio e blu); un altro pulsante si accende in blu e spegne il primo. */
 export function dopoIlClic(prima: Acceso | null, tasto: Tasto): Acceso | null {
-  const colore = prossimoColore(prima?.tasto === tasto ? prima.colore : null);
+  const colore = prossimoColore(prima?.tasto === tasto ? prima.colore : null, tasto);
   return colore ? { tasto, colore } : null;
 }
 

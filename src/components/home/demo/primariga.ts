@@ -9,6 +9,7 @@ import { avvisoIllustrativo } from '../scene-data.ts';
 import { bloccaLaPrimaRiga } from '../scene-dom.ts';
 import { MAX_VALUE_LENGTH, TITOLO_MAX } from './componenti.ts';
 import type { Condiviso } from './condiviso.ts';
+import { delSito } from './sito.ts';
 import { escape, markdown } from './markdown.ts';
 import { coiNomi, legendaDeiNomi, rubricaDi } from './nomi.ts';
 import { ADESSO, NELL_ACTIVITY, PROPOSTO, SAM, ZONA } from './modello.ts';
@@ -113,7 +114,29 @@ export function corpoDellaModifica(stato: Stato, n: number): string {
     markdown(legendaDeiNomi(), contestoDellActivity(stato));
 }
 
-/** La guida (GuideDialog): le pagine una sull'altra, la prima in vista; a pagina 4 la legenda della prima riga. */
+/**
+ * Il blocco della news in cima alla Guida (GuideDialog, piano 2026-11-30-news-in-evidenza.md, Lotto 6): la riga di
+ * stato, il titolo in grassetto e la prima frase, col pulsante «Leggi la news». Letta la news, al posto
+ * dell'anteprima c'è il testo intero e il pulsante non serve più: la news si legge dove la si apre.
+ */
+export function htmlDelBloccoDellaNews(stato: Stato, intera = false): string {
+  const c = contestoDellActivity(stato);
+  const riga = `${testo(stato.newsLetta ? 'news.voce.stato.letta' : 'news.voce.stato.daleggere')}`;
+  if (intera) {
+    return `<div class="ui-guidanews" data-k="d-newsblocco"><div class="ui-td">` +
+      `${markdown(`${riga}
+# ${delSito('news.titolo')}
+${delSito('news.corpo')}`, c)}</div></div>`;
+  }
+  return `<div class="ui-guidanews" data-k="d-newsblocco"><div class="ui-td">` +
+    `${markdown(`${riga}
+**${delSito('news.titolo')}**
+${delSito('news.frase')}`, c)}</div>` +
+    `<button type="button" class="sc-abtn sc-blue" data-k="d-news"><span class="ui-dlgbtesto">` +
+    `${escape(delSito('news.leggi'))}</span></button></div>`;
+}
+
+/** La guida (GuideDialog): il blocco della news, poi le pagine una sull'altra, la prima in vista; a pagina 4 la legenda della prima riga. */
 export function htmlDellaGuida(stato: Stato): string {
   const c = contestoDellActivity(stato);
   const legenda = '<ul class="ui-legenda" role="list">' + LEGENDA.map(([icona, nome]) =>
@@ -122,7 +145,7 @@ export function htmlDellaGuida(stato: Stato): string {
   const fogli = Array.from({ length: PAGINE }, (_, i) => i + 1).map((n) =>
     `<div class="ui-foglio" data-pagina="${n}"${n === 1 ? ' data-current' : ''}>` +
     `${markdown(testo(`activity.guide.${n}`), c)}${n === 4 ? legenda : ''}</div>`);
-  return `<div class="ui-dlgtesto ui-guida">${fogli.join('')}</div>`;
+  return `<div class="ui-dlgtesto">${htmlDelBloccoDellaNews(stato)}<div class="ui-guida">${fogli.join('')}</div></div>`;
 }
 
 /** Il fondo della guida: ‹ spenta a pagina 1, › all'ultima, in mezzo il numero della pagina. */
@@ -260,6 +283,11 @@ export function montaPrimaRiga(scena: HTMLElement, condiviso: Condiviso,
       clic: (id) => {
         if (id === 'prev') volta(pagina - 1);
         else if (id === 'next') volta(pagina + 1);
+        else if (id === 'news') {
+          condiviso.leggiLaNews();
+          const blocco = dove.querySelector<HTMLElement>('[data-k="d-newsblocco"]');
+          if (blocco) blocco.outerHTML = htmlDelBloccoDellaNews(condiviso.stato(), true);
+        }
       },
       chiusura: dimentica,
     });

@@ -35,7 +35,7 @@ test('i testi del bot e i nomi dei pulsanti in italiano, dal bundle', () => {
     assert.equal(testo('activity.here.list', 2), '2 persone in questa lista');
     assert.equal(testo('activity.here.list', 1), '1 persona in questa lista');
     assert.equal(fraseSpunta(), testo('tasklist.slct.activities.hint.check'));
-    assert.deepEqual(tasti().map((t) => t.nome), ['Contenuto', 'Proprietario', 'Tag', 'Promemoria', 'Webhook']);
+    assert.deepEqual(tasti().map((t) => t.nome), ['Trillo', 'Proprietario', 'Tag', 'Promemoria', 'Webhook']);
     const tooltip = tooltipDellaDemo();
     assert.equal(tooltip['ch-owner'].nome, 'Proprietario');
     assert.equal(tooltip['ch-owner'].nota, 'Il blu modifica, il rosso elimina.');

@@ -12,6 +12,7 @@
  * un velo suo. I testi sono quelli del bot, con la chiave del bundle accanto.
  */
 import { CHEV, discord, fraseSpunta, primaRiga, tasti } from './scene-data';
+import { htmlIconaDiMore } from './scene-news';
 import { ADESSO, NOME_DEL_CANALE, dataDelCanale, statoIniziale } from './demo/modello.ts';
 import type { Lista } from './demo/modello.ts';
 import { avanzamento, pulsantiAccesi } from './demo/regole.ts';
@@ -30,8 +31,11 @@ interface Props {
   inActivity?: boolean;
   /** I Tips del server (/config app), accesi di default: i video li spengono, perché non ci starebbero. */
   tips?: boolean;
+  /** La news già letta: More fermo. Le schermate statiche la vogliono, perché di una GIF prenderebbero un fotogramma
+   *  qualunque; la demo della home parte invece con la news da leggere (scene-news.ts). */
+  newsLetta?: boolean;
 }
-const { lista, lingua, inActivity = false, tips: conTips = true } = Astro.props;
+const { lista, lingua, inActivity = false, tips: conTips = true, newsLetta = false } = Astro.props;
 usaLingua(lingua);
 const stato = { ...statoIniziale(lista), inActivity };
 const accesi = pulsantiAccesi(stato);
@@ -79,8 +83,8 @@ const rigaActivity = testo('tasklist.activity.line', '').replace(/^-#\s*/, '').t
           {primaRiga().map((p) => (
             <button
               type="button" class="sc-btn sc-blue" data-k={`b-${p.k}`} data-tt={`ch-${p.k}`} aria-label={p.nome}
-              aria-disabled={spento(p.k)}
-            ><img src={icona(p.icona)} alt="" /></button>
+              aria-disabled={spento(p.k)} data-news={p.k === 'more' ? 'nuova' : undefined}
+            >{p.k === 'more' ? <Fragment set:html={htmlIconaDiMore(newsLetta)} /> : <img src={icona(p.icona)} alt="" />}</button>
           ))}
         </div>
         <div class="sc-btns">
@@ -102,6 +106,8 @@ const rigaActivity = testo('tasklist.activity.line', '').replace(/^-#\s*/, '').t
         </button>
       </div>
     </div>
+    {/* I trilli mandati (demo/trillo.ts): messaggi del bot nel canale, che la demo scrive dallo stato. */}
+    <div class="sc-trilli" data-k="trilli"></div>
     {/* Il messaggio effimero sotto la lista, che vede solo chi agisce: lo scrive la demo. */}
     <div class="sc-eph" data-k="eph" hidden></div>
   </div>

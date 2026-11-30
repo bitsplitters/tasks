@@ -76,6 +76,22 @@ export interface Stato {
   ruoli: Ruolo[];
   bloccata: boolean;
   inActivity: boolean;
+  /**
+   * I trilli mandati dal canale (regole del Trillo, demo/trillo.ts): il task e a chi sono andati, nell'ordine. Il
+   * messaggio nel canale e il tetto di 30 minuti per destinatario vengono da qui; Start over li azzera.
+   */
+  trilli: TrilloMandato[];
+  /**
+   * La news in evidenza (spec 2026-11-30-news-in-evidenza-design.md): letta, More e News smettono di segnalarla e la
+   * Guida dell'Activity perde la cometa. Un solo stato per i due tab; Start over lo azzera.
+   */
+  newsLetta: boolean;
+}
+
+/** Un trillo mandato: la posizione del task e l'owner a cui è andato (persona o ruolo). */
+export interface TrilloMandato {
+  pos: string;
+  owner: Owner;
 }
 
 /*
@@ -164,6 +180,8 @@ export function statoIniziale(lista: Lista = listaDellaDemo()): Stato {
     ruoli: [{ id: COACHES, nome: delSito('lista.ruolo'), membri: [MIA, LEO], diTtm: false }],
     bloccata: false,
     inActivity: false,
+    trilli: [],
+    newsLetta: false,
   };
 }
 
@@ -232,7 +250,29 @@ export function daiCampi(giorno: number, mese: number, anno: number, ora: string
  * italiano «15 novembre 2026 18:14».
  */
 export function dataDelCanale(at: number, stile = ''): string {
+  if (stile === 'R') return trascorso(at);
   return dataDiDiscord(at, stile, ZONA, linguaDellaDemo());
+}
+
+const RELATIVI = new Map<Lingua, Intl.RelativeTimeFormat>();
+
+/**
+ * `<t:N:R>`: la distanza da adesso (l'orologio fermo della demo), «in 30 minutes», «tra 30 minuti». Discord sceglie
+ * l'unità più grande che ci sta: secondi, minuti, ore, giorni.
+ */
+function trascorso(at: number): string {
+  const lingua = linguaDellaDemo();
+  let f = RELATIVI.get(lingua);
+  if (!f) {
+    f = new Intl.RelativeTimeFormat(datiDi(lingua).intl, { numeric: 'always' });
+    RELATIVI.set(lingua, f);
+  }
+  const secondi = at - ADESSO;
+  const assoluti = Math.abs(secondi);
+  const [valore, unita]: [number, Intl.RelativeTimeFormatUnit] =
+    assoluti < 60 ? [secondi, 'second'] : assoluti < 3600 ? [Math.round(secondi / 60), 'minute']
+      : assoluti < 86400 ? [Math.round(secondi / 3600), 'hour'] : [Math.round(secondi / 86400), 'day'];
+  return f.format(valore, unita);
 }
 
 const DELL_ACTIVITY = new Map<Lingua, Intl.DateTimeFormat>();

@@ -1,5 +1,5 @@
 // I testi della demo in italiano: le stesse chiavi di src/i18n/testi/en/demo.ts.
-export const fonte = '260679e7b603';
+export const fonte = '0a5ec37760b8';
 
 export const testi = {
   // Cosa fanno i pulsanti, nei tooltip: la prima riga del canale
@@ -9,6 +9,7 @@ export const testi = {
   'tooltip.reopen': 'Riporta da fare tutti i task completati.',
   'tooltip.more': 'Clona, scarica, sigilla o elimina la lista. Dentro c\'è anche la guida a ogni pulsante.',
   // La seconda riga e il pannello dell'Activity
+  'tooltip.nudge': 'Ricorda il task al suo proprietario: un messaggio nel canale lo menziona, la lista non cambia.',
   'tooltip.content': 'Modifica o elimina un task.',
   'tooltip.owner': 'Dai al task il suo proprietario: una persona, un ruolo o più persone.',
   'tooltip.tag': 'Scegli chi viene avvisato quando il task è completato.',
@@ -37,6 +38,14 @@ export const testi = {
   'discord.scrivi': 'Invia un messaggio in #{nome}',
 
   'avviso': 'Solo a scopo illustrativo: questa demo non riproduce del tutto il funzionamento di TTM.',
+
+  // La voce News del pannello More: il titolo e la prima frase di una news d'esempio, sul Trillo (2.8.0)
+  'news.titolo': '2.8.0 — Ricorda un task con un trillo',
+  'news.frase': '🤔 Un task aspettava qualcuno: per ricordarglielo dovevi scrivere in chat e indicargli la lista…',
+  'news.corpo': '> 🤔 **Un task aspettava qualcuno: per ricordarglielo dovevi scrivere in chat e indicargli la lista.**\n\nAdesso basta un clic.\n📳 **Trillo:** premi **Trillo** sotto una lista finché è blu, poi scegli un task con un proprietario. TTM menziona il proprietario nel canale, col task. Un trillo ogni 30 minuti per la stessa persona in una lista; la pulizia delle notifiche lo lascia lì finché il task non è fatto.',
+  'news.leggi': 'Leggi la news',
+  // L'Activity, il Trillo partito dal pannello del task
+  'nudgeSent': 'Trillo mandato',
 
   // La lista della demo e dei video, coi nomi del server
   'lista.titolo': 'Roster e scrim — settimana 12',

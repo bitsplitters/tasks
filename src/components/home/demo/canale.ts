@@ -3,8 +3,9 @@
  * team-tasks-manager): ciò che succede a ogni clic. Il selettore a riposo spunta il task scelto con la cascata dei
  * gruppi. La seconda riga passa da grigio a blu a rosso e il task scelto col pulsante acceso fa ciò che fa il bot
  * (compito 9): Owner e Tag blu aprono il menu di menzioni sotto i pulsanti, Webhook blu il menu dei webhook;
- * Contenuto e Promemoria blu aprono la loro modale, che blocca la lista finché non si manda; le domande del bot hanno
- * la loro modale. La prima riga (compito 10): il 🚀 porta la lista nell'altro tab; Pulisci chiede nella sua modale;
+ * Promemoria blu apre la sua modale, che blocca la lista finché non si manda; le domande del bot hanno la loro
+ * modale. Il Trillo (2.8.0) ha solo grigio e blu: blu, il menu offre i task con un owner e non completati, e il task
+ * scelto manda il messaggio nel canale (demo/trillo.ts) senza cambiare la lista; un rifiuto lo lascia blu. La prima riga (compito 10): il 🚀 porta la lista nell'altro tab; Pulisci chiede nella sua modale;
  * Riapri tutti e More rispondono con un messaggio effimero sotto la lista, coi suoi pulsanti; Modifica in blocco apre
  * la sua modale in sola lettura. Le risposte brevi del bot vanno nel fumetto; dopo ogni azione sulla lista i pulsanti
  * tornano grigi.
@@ -12,24 +13,23 @@
 import type { Tasto } from '../scene-data.ts';
 import { accendiNelCanale, apriSelettore, chatInBasso } from '../scene-dom.ts';
 import {
-  campiDalPromemoria, divisa, modaleDelPromemoria, modaleDelTesto, modaleDellaDomanda, modaleDellaNuovaData,
+  campiDalPromemoria, divisa, modaleDelPromemoria, modaleDellaDomanda, modaleDellaNuovaData,
   modaleDiModificaInBlocco, opzioniDeiWebhook, vociDelMenu,
 } from './componenti.ts';
 import { dentro, dopoIlClic, type Acceso, type Condiviso } from './condiviso.ts';
 import { markdown } from './markdown.ts';
-import { esitoDelPonte, htmlDellAnnullamento, htmlDelPannello, htmlDelPonte } from './messaggi.ts';
-import { coiCodici, rubricaDi } from './nomi.ts';
-import { posizione } from './modello.ts';
+import { esitoDelPonte, htmlDellAnnullamento, htmlDellaNews, htmlDelPannello, htmlDelPonte } from './messaggi.ts';
 import type { Stato } from './modello.ts';
 import {
-  applicaOwner, applicaPromemoria, applicaTag, applicaWebhook, campiDellaNuovaData, campiDelPromemoria, eliminaTask,
+  applicaOwner, applicaPromemoria, applicaTag, applicaWebhook, campiDellaNuovaData, campiDelPromemoria,
   eliminaTaskConfermato, invertiSpunta, nellActivity, pulisci, pulisciConfermato, riapri, riapriConfermato,
-  prosaDelTask, rifiutoDelCarrello, salvaTesto, togliOwner, togliOwnerConfermato,
+  rifiutoDelCarrello, togliOwner, togliOwnerConfermato,
   togliPromemoria,
   togliTag, togliWebhook, validaNuovaData, validaPromemoria,
 } from './regole.ts';
 import type { Domanda, Esito } from './regole.ts';
 import { contestoDelCanale } from './righe.ts';
+import { avvisoSenzaTask, cEUnTaskDaTrillare, trilla } from './trillo.ts';
 import {
   avviso, rispostaDellEsito, testo, testoDegliErrori, testoDelPromemoria, testoDi, umoreDelFumetto,
 } from './testi.ts';
@@ -157,6 +157,13 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
   function premi(tasto: Tasto): void {
     const dopo = dopoIlClic(acceso, tasto);
     smontaIMenu();
+    if (dopo?.tasto === 'nudge' && !cEUnTaskDaTrillare(stato())) {
+      // Nessun task da trillare: il bot lo dice e il pulsante resta com'è, grigio (TaskListBtnNudge).
+      acceso = null;
+      accendiNelCanale(chan, null, null);
+      rispondi(avvisoSenzaTask(), scena.querySelector('[data-k="b-nudge"]') ?? sel);
+      return;
+    }
     acceso = dopo;
     accendiNelCanale(chan, dopo?.tasto ?? null, dopo?.colore ?? null);
     if (dopo?.colore !== 'blue') return;
@@ -210,25 +217,6 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
   }
 
   /**
-   * Contenuto blu sul task: la modale col testo; la lista si blocca (TaskLogic.updateTask). Submit la sblocca, anche
-   * quando il bot rifiuta il testo (TaskListMdlTask). Cancel e la ✕ non mandano niente: la lista resta bloccata, col
-   * pulsante acceso e spento come gli altri, finché More → Unlock list non la sblocca.
-   */
-  function modificaIlTesto(pos: string): void {
-    const modale = modaleDelTesto(stato(), pos);
-    // Il testo con gli id con cui la modale si apre: la prosa senza i tag, che hanno il loro menu. Una persona scritta
-    // per nome resta testo: le persone si aggiungono con Owner e Tag. Anche `@nome:` in testa è testo: il Contenuto non
-    // ha l'owner (scelta dell'utente del 2026-11-22).
-    const task = stato().lista.tasks.find((t) => posizione(t.pos) === pos);
-    const aperto = task ? prosaDelTask(task) : '';
-    condiviso.cambia({ ...stato(), bloccata: true });
-    apri(modale, (valori) => {
-      condiviso.cambia({ ...stato(), bloccata: false });
-      esegui(salvaTesto(stato(), pos, coiCodici(valori.task ?? '', rubricaDi(stato()), aperto, 'contenuto').testo));
-    });
-  }
-
-  /**
    * Promemoria blu sul task: la modale coi campi proposti; la lista si blocca (AlertLogic.openWhenModal). Submit la
    * sblocca: con un errore il bot lo dice e rimette i pulsanti com'erano (TaskListMdlWhen), altrimenti salva subito,
    * perché i promemoria ricorrenti sono spenti (ReminderSaver). Cancel e la ✕ la lasciano bloccata, come il contenuto.
@@ -265,10 +253,14 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
       case 'tag':
         esegui(rosso ? togliTag(s, pos) : applicaTag(s, pos, persone, ruoli));
         break;
-      case 'content':
-        if (rosso) esegui(eliminaTask(s, pos));
-        else modificaIlTesto(pos);
+      case 'nudge': {
+        // Un rifiuto (il task è tuo, o è appena partito un trillo a quella persona) lascia il pulsante blu, con
+        // l'avviso (ripristinaEMostra); un trillo riuscito lo spegne, e il messaggio compare nel canale.
+        const esito = trilla(s, pos);
+        if (esito.tipo === 'rifiuto') rispondi(rispostaDellEsito(esito));
+        else esegui(esito);
         break;
+      }
       case 'reminder':
         if (rosso) esegui(togliPromemoria(s, pos));
         else scriviIlPromemoria(pos);
@@ -391,6 +383,10 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
       riapriTutti(b);
     } else if (k === 'b-more') {
       mostra(htmlDelPannello(stato()));
+    } else if (k === 'e-news') {
+      condiviso.leggiLaNews();
+      mostra(htmlDellaNews(stato()));
+      focusNelMessaggio();
     } else if (k === 'e-reopen') {
       chiudiIlPonte(riapriConfermato(stato()));
     } else if (k === 'e-newdate') {

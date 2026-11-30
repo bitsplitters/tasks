@@ -1,6 +1,6 @@
 // Les textes de la démo de la home et des vidéos en français : les mêmes clés que src/i18n/testi/en/demo.ts. Ceux du
 // bot sont dans src/components/home/demo/testi/.
-export const fonte = '260679e7b603';
+export const fonte = '0a5ec37760b8';
 
 export const testi = {
   // Ce que font les boutons, dans les infobulles : la première ligne du salon
@@ -10,6 +10,7 @@ export const testi = {
   'tooltip.reopen': 'Remet à faire toutes les tâches terminées.',
   'tooltip.more': 'Cloner, télécharger, sceller ou supprimer la liste, plus le guide de chaque bouton.',
   // La deuxième ligne et le panneau de l'Activity
+  'tooltip.nudge': 'Rappelle sa tâche à son propriétaire : un message dans le salon le mentionne, la liste ne change pas.',
   'tooltip.content': 'Modifier ou supprimer une tâche.',
   'tooltip.owner': 'Donne un propriétaire à une tâche : une personne, un rôle, ou plusieurs personnes.',
   'tooltip.tag': 'Choisis qui est prévenu quand la tâche est terminée.',
@@ -38,6 +39,14 @@ export const testi = {
   'discord.scrivi': 'Envoyer un message dans #{nome}',
 
   'avviso': 'À titre d’illustration uniquement : cette démo ne reproduit pas entièrement le fonctionnement de TTM.',
+
+  // La voce News del pannello More: il titolo e la prima frase di una news d'esempio, sul Trillo (2.8.0)
+  'news.titolo': '2.8.0 — Un Wizz en un clic',
+  'news.frase': '🤔 Une tâche attendait quelqu\'un, et pour le lui rappeler il fallait écrire dans le chat et montrer la liste…',
+  'news.corpo': '> 🤔 **Une tâche attendait quelqu\'un, et pour le lui rappeler il fallait écrire dans le chat et montrer la liste.**\n\nDésormais, un clic suffit.\n📳 **Wizz :** appuie sur **Wizz** sous une liste jusqu\'à ce qu\'il soit bleu, puis choisis une tâche qui a un propriétaire. TTM mentionne le propriétaire dans le salon, avec la tâche. Un Wizz toutes les 30 minutes pour la même personne dans une liste, et le nettoyage des notifications le laisse en place jusqu\'à ce que la tâche soit faite.',
+  'news.leggi': 'Lire la nouveauté',
+  // L'Activity, il Trillo partito dal pannello del task
+  'nudgeSent': 'Wizz envoyé',
 
   // La liste de la démo et des vidéos, avec les noms du serveur
   'lista.titolo': 'Roster et scrims — semaine 12',

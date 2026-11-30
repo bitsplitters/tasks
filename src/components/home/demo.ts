@@ -9,7 +9,7 @@
  * dell'Activity porta lassù la lista, sbloccandola se serve; quello del canale la riporta nel messaggio.
  */
 import type { Modo } from './scene-data';
-import { chatInBasso, disegnaLista } from './scene-dom';
+import { chatInBasso, cometaDellaGuida, disegnaLista } from './scene-dom';
 import { collegaTab } from './tabs';
 import { avviaTooltip } from './tooltip';
 import { montaActivity } from './demo/activity.ts';
@@ -157,6 +157,12 @@ function avvia(radice: HTMLElement): void {
     cambia(nuovo) {
       stato = nuovo;
       disegna();
+    },
+    leggiLaNews() {
+      if (stato.newsLetta) return;
+      stato = { ...stato, newsLetta: true };
+      daCapo.hidden = impronta(stato) === partenza;
+      radice.querySelectorAll<HTMLElement>('.sc-win').forEach((w) => cometaDellaGuida(w, stato));
     },
     fumetto,
     vaiA,

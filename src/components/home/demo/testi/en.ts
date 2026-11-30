@@ -21,6 +21,13 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.owner.remove.question':
     '{0} Task **{1}** has a reminder: without an owner it would reach no one, so the reminder is removed too.\n\n' +
     'Submit to remove the owner and its reminder, or close the window to leave everything as it is.',
+  // Il Trillo (Nudge): gli avvisi e il messaggio nel canale; la frase push chiude il testo con `config.slct.push.msg`
+  'tasklist.btn.nudge.none.warning': "No task to nudge. A nudge goes to a task with an owner that isn't done yet.",
+  'tasklist.slct.nudge.self.warning': 'This task is yours. A nudge reminds someone else of their task.',
+  'tasklist.slct.nudge.wait.warning': '{0} already got a nudge for this list. You can send another one <t:{1}:R>.',
+  'tasklist.slct.nudge.message': '{0}, a nudge from **{1}** about this task..',
+  'tasklist.slct.nudge.embed': '> {1}  *I sent the nudge to {2} about the following task*\n\n{0}',
+  'config.slct.push.msg': '\n-# Push notification',
   // I tag
   'tasklist.slct.tag.me': 'Pick a task in the menu above to tag yourself, or choose the tags',
   'tasklist.slct.tag.me.full.error':
@@ -28,9 +35,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.slct.tag.delete.notpresent.error': 'There are no tags in the selected task.',
   'tasklist.slct.tag.delete.blank.error':
     'The task contains only tags: removing them would leave it without text, so they stay. No change applied.',
-  // Il contenuto
-  'tasklist.modal.task.title': 'Edit the content of your task',
-  'tasklist.modal.task.label': 'Mandatory field',
+  // Il contenuto (solo nell'Activity, dalla 2.8.0)
   'tasklist.modal.task.blank.error':
     'The task was left without text, so the change was not saved. Reminders, owners and webhooks don\'t count as ' +
     'text: you set them with their buttons.',
@@ -47,10 +52,8 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.task.delete.question.first':
     '{0} Task **{1}** has subtasks. If you delete it, its subtasks stay where they are and, with no group above, all ' +
     'become main tasks.\n\nSubmit to delete the task, or close the window to leave everything as it is.',
-  'tasklist.modal.lock.hint':
-    '-# Closing this form with *Cancel* or ✕ leaves the list locked: unlock it from **More → Unlock list**.',
   'tasklist.modal.names.legend.people.new':
-    'Someone new: add them with **Owner** or **Tag**. [How to write the list]' +
+    'Someone new: add them using the **Owner** and **Tag** buttons. [How to write the list]' +
     '(https://tasks.bitsplitters.app/docs/writing-a-list/#people-roles-and-channels-by-name)',
   'tasklist.slct.task.last.error':
     'It is not possible to delete the last remaining task. To delete the list, use **Delete list** in **More**.',
@@ -136,6 +139,8 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.action.unavailable.error':
     "{0} This list can't be changed right now: someone is editing it, or it has been sealed.",
   // More
+  'tasklist.btn.other.section.info': 'Info',
+  'tasklist.btn.other.section.actions': 'Actions',
   'tasklist.btn.other.listunlock': 'Unlock list',
   'tasklist.btn.listunlock.desc.who':
     '{0} is editing the list: its buttons are off. If they closed without saving, turn it back on for everyone here.',
@@ -161,6 +166,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.guide.card.clean': 'Clean list',
   'tasklist.guide.card.reopen': 'Reopen all',
   'tasklist.guide.card.other': 'More',
+  'tasklist.guide.card.nudge': 'Nudge',
   'tasklist.guide.card.content': 'Content',
   'tasklist.guide.card.owner': 'Owner',
   'tasklist.guide.card.tag': 'Tag',
@@ -169,6 +175,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.activity.line': '-# {0} This list is being worked on in the Activity.',
   // Il selettore dei task
   'tasklist.slct.activities.hint.check': 'Tick a task',
+  'tasklist.slct.activities.hint.nudge': 'Nudge the owner',
   'tasklist.slct.activities.hint.content.edit': 'Edit task',
   'tasklist.slct.activities.hint.content.delete': 'Delete task',
   'tasklist.slct.activities.hint.owner.edit': 'Edit owner',
@@ -274,4 +281,6 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     '{0} All the tasks are completed: cleaning would leave the list empty. To delete a list, use the channel.',
   'activity.lock.mine':
     '{0} You are changing task {1}: Edit, Clean and Reopen all wait until you save or close its panel.',
+  'news.voce.stato.daleggere': '● Unread',
+  'news.voce.stato.letta': '✓ Read',
 });

@@ -6,7 +6,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  esitoDelPonte, htmlDellAnnullamento, htmlDelPannello, htmlDelPonte,
+  esitoDelPonte, htmlDellAnnullamento, htmlDellaNews, htmlDelPannello, htmlDelPonte,
 } from '../src/components/home/demo/messaggi.ts';
 import { statoIniziale } from '../src/components/home/demo/modello.ts';
 import type { Stato } from '../src/components/home/demo/modello.ts';
@@ -68,16 +68,34 @@ const CHIUSURA = '<div class="ui-spazio"></div><div class="ui-td">' +
   '<img class="sc-emoji" src="/icons/separator.png" alt="">'.repeat(3) +
   '<span class="sc-subtext">Team Tasks Manager is in beta. What does it mean? /beta</span></div></div>';
 
-test('More: l\'avviso della demo, poi Guide, Clone list, Download, Seal list e Delete list coi pulsanti spenti', () => {
+/** I titoli grandi delle due sezioni (`# Info`, `# Azioni`): Info prima di Azioni (D1, 2026-11-30). */
+const INFO = '<div class="ui-td ui-sezione"><span class="sc-h1">Info</span></div>';
+const AZIONI = '<div class="ui-td ui-sezione"><span class="sc-h1">Actions</span></div>';
+const GRANDE = '<div class="ui-linea ui-grande"></div>';
+const LINEA_PICCOLA = '<div class="ui-linea"></div>';
+
+/** La voce News della demo: la riga di stato, il titolo in grassetto e la prima frase con «…», il pulsante News a destra. */
+const TITOLO = '2.8.0 — Nudge a teammate in one click';
+const FRASE = '🤔 A task was waiting on someone, and reminding them meant writing in the chat and pointing at the list…';
+const NEWS = '<div class="ui-voce"><div class="ui-td">● Unread<br>' +
+  `<strong>${TITOLO}</strong><br>${FRASE}</div>` +
+  `<button type="button" class="sc-btn sc-blue" data-k="e-news" aria-label="${TITOLO}">` +
+  '<picture><source media="(prefers-reduced-motion: reduce)" srcset="/icons/news_new_fermo.png">' +
+  '<img src="/icons/news_new.gif" alt="" draggable="false"></picture></button></div>';
+
+test("More: l'avviso, # Info con News e Guida, il divisore grande, # Azioni con Clone, Download, Seal e Delete", () => {
   const html = htmlDelPannello(statoIniziale());
+  const guida = '<div class="ui-voce"><div class="ui-td"><strong>Guide</strong><br>How every button of the list ' +
+    'works, in short.</div><button type="button" class="sc-btn sc-blue" data-k="e-guide" aria-label="Guide" ' +
+    'aria-disabled="true"><img src="/icons/doc.png" alt=""></button></div>';
   assert.ok(html.startsWith(`<div class="ui-cont"><div class="ui-avviso" role="note">${avvisoIllustrativo()}</div>` +
-    '<div class="ui-voce"><div class="ui-td"><strong>Guide</strong><br>How every button of the list works, in ' +
-    'short.</div><button type="button" class="sc-btn sc-blue" data-k="e-guide" aria-label="Guide" ' +
-    'aria-disabled="true"><img src="/icons/doc.png" alt=""></button></div>'), html);
+    `${INFO}${NEWS}${LINEA_PICCOLA}${guida}${GRANDE}${AZIONI}<div class="ui-voce">`), html);
   assert.ok(html.endsWith(CHIUSURA), html);
-  assert.deepEqual(tasti(html), ['guide', 'clone', 'download', 'seal', 'delete']);
+  assert.deepEqual(tasti(html), ['news', 'guide', 'clone', 'download', 'seal', 'delete']);
   assert.equal(quante(html, 'aria-disabled="true"'), 5);
-  assert.equal(quante(html, '<div class="ui-linea"></div>'), 4);
+  assert.equal(quante(html, LINEA_PICCOLA), 4);
+  assert.equal(quante(html, GRANDE), 1);
+  assert.ok(html.indexOf(INFO) < html.indexOf(GRANDE) && html.indexOf(GRANDE) < html.indexOf(AZIONI));
   assert.match(html, /<strong>Clone list<\/strong><br>Copies the list into another channel/);
   assert.match(html, /<strong>Download<\/strong><br>Downloads the list as a \.txt file/);
   assert.ok(html.includes('class="sc-btn ui-verde" data-k="e-seal" aria-label="Seal list" aria-disabled="true">' +
@@ -86,23 +104,38 @@ test('More: l\'avviso della demo, poi Guide, Clone list, Download, Seal list e D
     'aria-disabled="true"><img src="/icons/delete.png" alt="">'));
 });
 
-test('More con la lista bloccata: Unlock list in cima, accesa, per chi la modifica; niente Seal e Delete', () => {
+test('More con la lista bloccata: in Azioni Unlock list, accesa, e Download; niente Seal e Delete', () => {
   const html = htmlDelPannello({ ...statoIniziale(), bloccata: true });
-  assert.deepEqual(tasti(html), ['unlock', 'guide', 'clone', 'download']);
-  assert.ok(html.includes(`${avvisoIllustrativo()}</div><div class="ui-voce"><div class="ui-td"><strong>Unlock ` +
+  assert.deepEqual(tasti(html), ['news', 'guide', 'unlock', 'clone', 'download']);
+  assert.ok(html.includes(`${AZIONI}<div class="ui-voce"><div class="ui-td"><strong>Unlock ` +
     'list</strong><br><span class="sc-mention">@Sam</span> is editing the list: its buttons are off. If they closed ' +
     'without saving, turn it back on for everyone here.</div><button type="button" class="sc-btn sc-blue" ' +
     'data-k="e-unlock" aria-label="Unlock list"><img src="/icons/unlock.png" alt=""></button></div>'), html);
   assert.equal(quante(html, 'aria-disabled="true"'), 3);
-  assert.equal(quante(html, '<div class="ui-linea"></div>'), 3);
+  assert.equal(quante(html, LINEA_PICCOLA), 3);
   assert.ok(html.endsWith(CHIUSURA));
 });
 
-test('More dopo Unlock list: l\'esito in cima, una linea davanti alla prima voce, di nuovo Seal e Delete', () => {
+test("More dopo Unlock list: l'esito in cima con la sua linea, poi le sezioni, di nuovo Seal e Delete", () => {
   const html = htmlDelPannello(statoIniziale(), true);
   assert.ok(html.includes(`${avvisoIllustrativo()}</div><div class="ui-td ui-esito"><img class="sc-emoji" ` +
-    'src="/icons/unlock_blue.png" alt="">  List unlocked: its buttons work again.</div><div class="ui-linea"></div>' +
-    '<div class="ui-voce">'), html);
-  assert.deepEqual(tasti(html), ['guide', 'clone', 'download', 'seal', 'delete']);
-  assert.equal(quante(html, '<div class="ui-linea"></div>'), 5);
+    `src="/icons/unlock_blue.png" alt="">  List unlocked: its buttons work again.</div>${LINEA_PICCOLA}${INFO}`), html);
+  assert.deepEqual(tasti(html), ['news', 'guide', 'clone', 'download', 'seal', 'delete']);
+  assert.equal(quante(html, LINEA_PICCOLA), 5);
+});
+
+test("More con la news letta: «✓ Read» sopra il titolo, News grigio con l'icona col bordo", () => {
+  const html = htmlDelPannello({ ...statoIniziale(), newsLetta: true });
+  assert.ok(html.includes(`✓ Read<br><strong>${TITOLO}</strong>`), html);
+  assert.ok(html.includes(`<button type="button" class="sc-btn" data-k="e-news" aria-label="${TITOLO}">` +
+    '<img src="/icons/news_border.png" alt=""></button>'), html);
+  assert.doesNotMatch(html, /Unread|news_new/);
+});
+
+test('la news aperta da News: titolo grande e testo della 2.8.0, con la citazione e il Trillo', () => {
+  const html = htmlDellaNews(statoIniziale());
+  assert.match(html, new RegExp(`<span class="sc-h1">${TITOLO}</span>`));
+  assert.match(html, /<span class="sc-quote">🤔 <strong>A task was waiting on someone, and reminding them meant/);
+  assert.match(html, /Now one click does it\./);
+  assert.match(html, /📳 <strong>Nudge:<\/strong> press <strong>Nudge<\/strong> under a list until it's blue/);
 });

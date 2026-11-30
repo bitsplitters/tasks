@@ -134,6 +134,13 @@
    delle righe dei task fatti. */
 .sc-subtext { display: block; font-size: calc(13 * var(--u)); line-height: 1.25; color: var(--dc-text-muted); }
 .sc-li { display: list-item; margin-left: calc(20 * var(--u)); list-style: disc outside; }
+/* Il titolo grande (`# `, le sezioni del pannello More) e la citazione (`> `, il messaggio del Trillo). */
+.sc-h1 { display: block; margin: calc(4 * var(--u)) 0; font-size: calc(24 * var(--u)); line-height: 1.25; font-weight: 700; color: var(--dc-text-title); }
+.sc-quote {
+  display: block; padding-left: calc(10 * var(--u)); border-left: calc(4 * var(--u)) solid var(--dc-text-faint);
+  border-radius: calc(2 * var(--u));
+}
+.sc-quote .sc-emoji { display: inline-block; vertical-align: -.35em; }
 /* La riga dei Tips: una riga vuota, poi il subtext, coi link di Discord. Nell'Activity la sostituisce la riga in
    subtext dell'Activity, qui sotto. */
 .sc-tips { margin-top: 1.375em; overflow-wrap: anywhere; }
@@ -409,6 +416,26 @@ textarea.ui-minput {
 .ui-linea { height: 1px; margin: calc(8 * var(--u)) 0; background: #3a3a40; }
 .ui-spazio { height: calc(8 * var(--u)); }
 .ui-esito { white-space: pre-wrap; }
+/* Il divisore grande fra Info e Azioni (Separator.Spacing.LARGE) e il titolo di ogni sezione. */
+.ui-linea.ui-grande { margin: calc(16 * var(--u)) 0; }
+.ui-sezione { margin-bottom: calc(4 * var(--u)); }
+/* Il Trillo (2.8.0): i messaggi che il bot scrive nel canale, uno sotto l'altro; il testo con la menzione e, sotto, un
+   embed con chi manda come autore e la citazione sopra la riga del task (demo/trillo.ts). */
+.sc-trilli { flex: none; }
+.ui-trtesto { font-size: calc(16 * var(--u)); line-height: calc(22 * var(--u)); color: var(--dc-text); overflow-wrap: anywhere; }
+.ui-trillo .sc-embed { margin-top: calc(4 * var(--u)); }
+.ui-autore {
+  display: flex; align-items: center; gap: calc(8 * var(--u)); margin-bottom: calc(4 * var(--u));
+  font-size: calc(14 * var(--u)); font-weight: 600; color: var(--dc-text-header);
+}
+.ui-av {
+  display: inline-flex; align-items: center; justify-content: center; width: calc(24 * var(--u)); height: calc(24 * var(--u));
+  border-radius: 50%; background: #f0b232; color: #1e1f22; font-size: calc(13 * var(--u)); font-weight: 700;
+}
+.ui-trillo .ui-td { font-size: calc(14 * var(--u)); line-height: calc(18 * var(--u)); }
+.ui-trillo .ui-trtesto .sc-subtext { margin-top: calc(2 * var(--u)); }
+/* Col Trillo blu il menu dei task offre solo quelli con un owner e non completati (Trillo.prepara del bot). */
+.sc-chan[data-trillo] .sc-opt:not([data-idoneo]) { display: none; }
 /* Le modali e i dialoghi si aprono come in Discord e nella pagina, se chi guarda non ha chiesto meno movimento. */
 @media (prefers-reduced-motion: no-preference) {
   .sc-live .ui-modale, .sc-live .ui-dlg { animation: ui-pop .15s ease-out; }
@@ -513,6 +540,32 @@ textarea.ui-minput {
 .sc-abtn.sc-raised { background: var(--dc-grey); }
 .sc-abtn.sc-raised:is(:hover, .is-hover) { background: var(--dc-grey-hover); }
 .sc-abtn:disabled { opacity: .5; cursor: not-allowed; }
+
+/*
+ * La cometa sul bordo di Guida finché la news non è letta (piano 2026-11-30-news-in-evidenza.md, Lotto 6): un
+ * gradiente conico che gira sul perimetro, la punta intensa e la coda che si spegne. I colori sono quelli delle emoji
+ * (la coda ambra, la punta quasi bianca); il blu del pulsante non farebbe vedere una cometa blu.
+ */
+@property --angolo { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+.news-nuova { position: relative; }
+.news-nuova::before {
+  content: ""; position: absolute; inset: -2px; border-radius: inherit; padding: 2px; pointer-events: none;
+  background: conic-gradient(from var(--angolo), transparent 0deg, transparent 250deg,
+    rgb(255 205 120 / .25) 300deg, rgb(255 205 120) 345deg, #FFF8E4 358deg, transparent 360deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor; mask-composite: exclude;
+  animation: giro-cometa 2s linear infinite;
+}
+@keyframes giro-cometa { to { --angolo: 360deg; } }
+/* «Riduci animazioni»: un bordo acceso e fermo. */
+@media (prefers-reduced-motion: reduce) {
+  .news-nuova::before { animation: none; background: rgb(255 205 120); }
+}
+
+/* Il blocco della news in cima alla Guida (GuideDialog): stato, titolo, prima frase, e il pulsante per leggerla. */
+.ui-guidanews { display: flex; align-items: center; gap: calc(12 * var(--u)); margin-bottom: calc(12 * var(--u)); padding-bottom: calc(12 * var(--u)); border-bottom: 1px solid var(--dc-border-dialog); }
+.ui-guidanews .ui-td { flex: 1; min-width: 0; }
+.ui-guidanews .sc-abtn { flex: none; width: auto; padding: 0 calc(14 * var(--u)); }
 
 /* il dialogo (ui/dialogo.ts), com'è Dialog.css: il velo sotto la barra della finestra, la ✕, i pulsanti in fondo */
 .sc-dlg {

@@ -845,8 +845,11 @@ export function validaNuovaData(campi: Campi, adesso = ADESSO): { at: number } |
   return controlliDelQuando(campi, adesso, 'tasklist.modal.clone.date.now.error');
 }
 
-/** I pulsanti sotto la lista coi nomi della scena: la prima riga (CreateListUI.getFirstButtonsLine), poi la seconda. */
-const PULSANTI = ['activity', 'bulk', 'clean', 'reopen', 'more', 'content', 'owner', 'tag', 'reminder', 'webhook'];
+/** Un task che si può trillare: ha un owner e non è completato (il menu del Trillo blu mostra solo questi). */
+export const idoneo = (task: Task): boolean => task.owner !== undefined && !task.fatto;
+
+/** I pulsanti sotto la lista coi nomi della scena: la prima riga (CreateListUI.getFirstButtonsLine), poi la seconda (dalla 2.8.0 col Trillo al posto del Contenuto). */
+const PULSANTI = ['activity', 'bulk', 'clean', 'reopen', 'more', 'nudge', 'owner', 'tag', 'reminder', 'webhook'];
 
 /**
  * Ciò che è acceso sotto la lista, coi nomi della scena; `sel` è il selettore dei task. Libera, tutto. Bloccata, solo

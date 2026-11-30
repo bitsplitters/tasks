@@ -13,7 +13,7 @@ import {
 } from '../scene-dom.ts';
 import { dentro, dopoIlClic, type Acceso, type Condiviso } from './condiviso.ts';
 import { markdown } from './markdown.ts';
-import { montaAzione, type Azione } from './pannello.ts';
+import { montaAzione, toccoDelTrillo, type Azione } from './pannello.ts';
 import { TASTI_DELLA_PRIMA_RIGA, montaPrimaRiga } from './primariga.ts';
 import { invertiSpunta } from './regole.ts';
 import { contestoDellActivity } from './righe.ts';
@@ -99,6 +99,17 @@ export function montaActivity(scena: HTMLElement, condiviso: Condiviso): Activit
 
   /** Un pulsante del pannello premuto: il colore dopo e, acceso, la sua azione nell'area (TaskPanel, press). */
   function premi(tasto: Tasto): void {
+    if (tasto === 'nudge') {
+      // Il Trillo parte al tocco e il pulsante resta grigio: l'avviso sta nell'area, senza Save né Delete.
+      via();
+      azzeraIlPannello(win);
+      const pos = win.dataset.panel;
+      const area = el('p-form');
+      if (pos === undefined || !area) return;
+      const esito = toccoDelTrillo(area, condiviso.stato(), pos);
+      if (esito.tipo === 'fatto') condiviso.cambia(esito.stato);
+      return;
+    }
     const dopo = dopoIlClic(acceso, tasto);
     via();
     azzeraIlPannello(win);

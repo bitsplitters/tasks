@@ -1,7 +1,7 @@
 /*
  * I componenti del bot nel canale della demo (piano docs/superpowers/plans/2026-11-15-demo-fedele.md, compiti 9 e 10,
  * nel repo team-tasks-manager): le voci del menu di menzioni di Owner e Tag, le opzioni del menu dei webhook, le
- * modali del contenuto, del promemoria, delle domande, di Modifica in blocco e di New date, come le costruisce il bot.
+ * modali del promemoria, delle domande, di Modifica in blocco e di New date, come le costruisce il bot.
  * Non tocca il DOM: canale.ts li monta coi pezzi di ui/.
  */
 import { datiDi } from '../../../i18n/lingue.ts';
@@ -11,7 +11,7 @@ import { markdown } from './markdown.ts';
 import { coiNomi, legendaDeiNomi, rubricaDi } from './nomi.ts';
 import { NELL_ACTIVITY, PERSONE, posizione, webhookDellaDemo } from './modello.ts';
 import type { Stato } from './modello.ts';
-import { prosaDelTask, testoDellaLista } from './regole.ts';
+import { testoDellaLista } from './regole.ts';
 import type { Campi, Domanda } from './regole.ts';
 import { contestoDelCanale } from './righe.ts';
 import { testo, testoDellaDomanda } from './testi.ts';
@@ -62,31 +62,6 @@ export function opzioniDeiWebhook(): Opzione[] {
 /** Un TextDisplay della modale: il Markdown del bot in HTML. */
 function testoFisso(stato: Stato, md: string): Campo {
   return { tipo: 'testoFisso', html: markdown(md, contestoDelCanale(stato)) };
-}
-
-/**
- * La modale del contenuto (TaskListMdlTask.createTaskModal): il campo a paragrafo obbligatorio col testo del task senza
- * i tag (TaskLogic.testoDellaModale), coi nomi al posto dei codici, poi la riga sul blocco (AvvisoDelBlocco). Niente
- * legenda (SegnapostoDellaModale.apriSenzaLegenda): la modale cambia solo il testo, e tag e owner hanno i loro menu;
- * un `@nome:` in testa è testo.
- * Il tetto è quello di Discord: il
- * bot lo abbassa quando il resto della lista occupa la form di Modifica in blocco (TaskLogic.tettoDelTesto), cosa che
- * la lista corta della demo non fa sentire prima di 3700 caratteri.
- */
-export function modaleDelTesto(stato: Stato, pos: string): Modale {
-  const task = stato.lista.tasks.find((t) => posizione(t.pos) === pos);
-  if (!task) throw new Error(`La demo non ha il task «${pos}»`);
-  const rubrica = rubricaDi(stato);
-  return {
-    titolo: testo('tasklist.modal.task.title'),
-    campi: [
-      {
-        tipo: 'testo', id: 'task', etichetta: testo('tasklist.modal.task.label'), valore: coiNomi(prosaDelTask(task), rubrica),
-        obbligatorio: true, min: 1, max: MAX_VALUE_LENGTH, paragrafo: true,
-      },
-      testoFisso(stato, testo('tasklist.modal.lock.hint')),
-    ],
-  };
 }
 
 /**

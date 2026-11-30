@@ -106,7 +106,9 @@ export function copioneDiEsplora(): Copione {
   }
   // Gli stati qui dentro, non nel modulo: un'azione che le regole rifiutano diventa l'errore nel titolo della pagina
   // (registrazione-esplora.ts), invece di rompere l'import prima del suo catch.
-  const SA0 = statoIniziale(listaDeiVideo());
+  // La news già letta: More fermo e la Guida senza cometa. I video restano sul sito per mesi e mostrano la lista, non la
+  // news; e le GIF e la cometa corrono col tempo vero, non con quello dei fotogrammi (render(t)).
+  const SA0 = { ...statoIniziale(listaDeiVideo()), newsLetta: true };
   const SA1 = spunta(SA0, '2', true);
   const SA2 = statoDopo(applicaOwnerActivity(SA1, '3', [{ ruolo: false, id: MIA }]));
   // Data e ora proposte, adesso più dieci minuti, nel fuso del dispositivo: quello del server.
