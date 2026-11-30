@@ -10,7 +10,7 @@ import { escape, markdown } from './markdown.ts';
 import type { Contesto } from './markdown.ts';
 import { CANALE, NOME_DEL_CANALE, PERSONE, dataDelCanale, dataDellActivity, posizione } from './modello.ts';
 import type { Lista, Pos, Stato, Task } from './modello.ts';
-import { conOwner, senzaSpaziInPiu } from './regole.ts';
+import { conOwner, idoneo, senzaSpaziInPiu } from './regole.ts';
 import { testo } from './testi.ts';
 
 /** I nomi che le menzioni mostrano: undefined per chi non è nel server. */
@@ -258,7 +258,7 @@ export function opzioniDelSelettore(lista: Lista): string {
   return lista.tasks.map((t) => {
     const pos = posizione(t.pos);
     const etichetta = entro(conINomiDeiCanali(etichettaDelTask(t)), ETICHETTA_MASSIMA);
-    return `<button type="button" class="sc-opt" role="option" data-k="opt-${pos}" data-pos="${pos}">`
+    return `<button type="button" class="sc-opt" role="option" data-k="opt-${pos}" data-pos="${pos}"${idoneo(t) ? ' data-idoneo' : ''}>`
       + `<span class="sc-cb"><img src="/icons/${t.fatto ? 'checkbox_marked' : 'checkbox_empty'}.png" alt=""></span>`
       + `<span class="sc-optlab">${escape(etichetta)}</span></button>`;
   }).join('');

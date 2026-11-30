@@ -134,6 +134,13 @@
    delle righe dei task fatti. */
 .sc-subtext { display: block; font-size: calc(13 * var(--u)); line-height: 1.25; color: var(--dc-text-muted); }
 .sc-li { display: list-item; margin-left: calc(20 * var(--u)); list-style: disc outside; }
+/* Il titolo grande (`# `, le sezioni del pannello More) e la citazione (`> `, il messaggio del Trillo). */
+.sc-h1 { display: block; margin: calc(4 * var(--u)) 0; font-size: calc(24 * var(--u)); line-height: 1.25; font-weight: 700; color: var(--dc-text-title); }
+.sc-quote {
+  display: block; padding-left: calc(10 * var(--u)); border-left: calc(4 * var(--u)) solid var(--dc-text-faint);
+  border-radius: calc(2 * var(--u));
+}
+.sc-quote .sc-emoji { display: inline-block; vertical-align: -.35em; }
 /* La riga dei Tips: una riga vuota, poi il subtext, coi link di Discord. Nell'Activity la sostituisce la riga in
    subtext dell'Activity, qui sotto. */
 .sc-tips { margin-top: 1.375em; overflow-wrap: anywhere; }
@@ -409,6 +416,26 @@ textarea.ui-minput {
 .ui-linea { height: 1px; margin: calc(8 * var(--u)) 0; background: #3a3a40; }
 .ui-spazio { height: calc(8 * var(--u)); }
 .ui-esito { white-space: pre-wrap; }
+/* Il divisore grande fra Info e Azioni (Separator.Spacing.LARGE) e il titolo di ogni sezione. */
+.ui-linea.ui-grande { margin: calc(16 * var(--u)) 0; }
+.ui-sezione { margin-bottom: calc(4 * var(--u)); }
+/* Il Trillo (2.8.0): i messaggi che il bot scrive nel canale, uno sotto l'altro; il testo con la menzione e, sotto, un
+   embed con chi manda come autore e la citazione sopra la riga del task (demo/trillo.ts). */
+.sc-trilli { flex: none; }
+.ui-trtesto { font-size: calc(16 * var(--u)); line-height: calc(22 * var(--u)); color: var(--dc-text); overflow-wrap: anywhere; }
+.ui-trillo .sc-embed { margin-top: calc(4 * var(--u)); }
+.ui-autore {
+  display: flex; align-items: center; gap: calc(8 * var(--u)); margin-bottom: calc(4 * var(--u));
+  font-size: calc(14 * var(--u)); font-weight: 600; color: var(--dc-text-header);
+}
+.ui-av {
+  display: inline-flex; align-items: center; justify-content: center; width: calc(24 * var(--u)); height: calc(24 * var(--u));
+  border-radius: 50%; background: #f0b232; color: #1e1f22; font-size: calc(13 * var(--u)); font-weight: 700;
+}
+.ui-trillo .ui-td { font-size: calc(14 * var(--u)); line-height: calc(18 * var(--u)); }
+.ui-trillo .ui-trtesto .sc-subtext { margin-top: calc(2 * var(--u)); }
+/* Col Trillo blu il menu dei task offre solo quelli con un owner e non completati (Trillo.prepara del bot). */
+.sc-chan[data-trillo] .sc-opt:not([data-idoneo]) { display: none; }
 /* Le modali e i dialoghi si aprono come in Discord e nella pagina, se chi guarda non ha chiesto meno movimento. */
 @media (prefers-reduced-motion: no-preference) {
   .sc-live .ui-modale, .sc-live .ui-dlg { animation: ui-pop .15s ease-out; }

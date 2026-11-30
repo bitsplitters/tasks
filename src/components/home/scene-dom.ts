@@ -12,6 +12,7 @@ import type { Stato } from './demo/modello.ts';
 import { avanzamento, pulsantiAccesi } from './demo/regole.ts';
 import { nomiDi, opzioniDelSelettore, righeDelCanale, righeDellActivity } from './demo/righe.ts';
 import { testo } from './demo/testi.ts';
+import { htmlDeiTrilli } from './demo/trillo.ts';
 
 export type Salvataggio = 'off' | 'on' | 'pending';
 
@@ -81,6 +82,8 @@ export function disegnaLista(radice: HTMLElement, stato: Stato): void {
     const nome = b.dataset.k === 'sel' ? 'sel' : (b.dataset.k ?? '').slice(2);
     b.setAttribute('aria-disabled', String(!accesi.has(nome)));
   });
+  const trilli = k(radice, 'trilli');
+  if (trilli) riscrivi(trilli, htmlDeiTrilli(stato));
   attributo(radice, 'data-inact', stato.inActivity ? '' : null);
   if (stato.inActivity) apriSelettore(radice, false);
 }
@@ -94,6 +97,8 @@ export function apriSelettore(chan: HTMLElement, aperto: boolean): void {
 /** Il pulsante acceso della seconda riga, o nessuno (null), con la frase del selettore dei task. */
 export function accendiNelCanale(chan: HTMLElement, tasto: Tasto | null, colore: Colore | null): void {
   accendi(chan, 'tasto', tasto, colore);
+  // Col Trillo blu il menu dei task offre solo quelli da trillare (scene.css).
+  attributo(chan, 'data-trillo', tasto === 'nudge' && colore === 'blue' ? '' : null);
   const sel = k(chan, 'sel-text');
   if (sel) sel.textContent = tasto && colore ? frasiNelCanale()[tasto][colore] : fraseSpunta();
 }

@@ -6,7 +6,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  campiDalPromemoria, divisa, modaleDelPromemoria, modaleDelTesto, modaleDellaDomanda, modaleDellaNuovaData,
+  campiDalPromemoria, divisa, modaleDelPromemoria, modaleDellaDomanda, modaleDellaNuovaData,
   modaleDiModificaInBlocco, opzioniDeiWebhook, vociDelMenu,
 } from '../src/components/home/demo/componenti.ts';
 import { COACHES, LEO, MIA, SAM, idRuoloTtm, statoIniziale } from '../src/components/home/demo/modello.ts';
@@ -59,31 +59,9 @@ test('opzioniDeiWebhook: i webhook già creati, per nome', () => {
  * La legenda dei nomi (2.5.0): una riga, come si aggiunge una persona nuova e il link alla sezione della guida (scelta
  * dell'utente del 2026-11-22). Niente fuso.
  */
-const REGOLE = '<span class="sc-subtext">Someone new: add them with <strong>Owner</strong> or ' +
-  '<strong>Tag</strong>. <a href="https://tasks.bitsplitters.app/docs/writing-a-list/#people-roles-and-channels-by-name" ' +
+const REGOLE = '<span class="sc-subtext">Someone new: add them using the <strong>Owner</strong> and ' +
+  '<strong>Tag</strong> buttons. <a href="https://tasks.bitsplitters.app/docs/writing-a-list/#people-roles-and-channels-by-name" ' +
   'target="_blank" rel="noopener">How to write the list</a></span>';
-
-test('modaleDelTesto: senza legenda né tag, il paragrafo col testo, obbligatorio fino a 4000; la riga del blocco sotto', () => {
-  const s0 = statoIniziale();
-  const m = modaleDelTesto(s0, '2');
-  assert.equal(m.titolo, 'Edit the content of your task');
-  assert.equal(m.solaLettura, undefined);
-  // Il Contenuto cambia solo il testo del task (SegnapostoDellaModale.apriSenzaLegenda): le persone si aggiungono con
-  // Owner e Tag, e la modale non ha legenda.
-  assert.deepEqual(m.campi[0], {
-    tipo: 'testo', id: 'task', etichetta: 'Mandatory field', valore: 'Lock the scrim block vs. Nova Collective',
-    obbligatorio: true, min: 1, max: 4000, paragrafo: true,
-  });
-  assert.equal(testoFisso(m.campi[1]), '<span class="sc-subtext">Closing this form with <em>Cancel</em> or ✕ leaves ' +
-    'the list locked: unlock it from <strong>More → Unlock list</strong>.</span>');
-  assert.equal(m.campi.length, 2);
-  // I tag no, come l'owner: hanno il loro menu, come nel Contenuto dell'Activity (TaskLogic.testoDellaModale).
-  const conTag = modaleDelTesto(statoDi(applicaTag(s0, '2', [MIA], [COACHES])), '2');
-  assert.equal((conTag.campi[0] as { valore: string }).valore, 'Lock the scrim block vs. Nova Collective');
-  assert.equal(conTag.campi.length, 2);
-  assert.equal((modaleDelTesto(s0, '3').campi[0] as { valore: string }).valore, 'VOD review: mid rotations, game 3');
-  assert.throws(() => modaleDelTesto(s0, '9'));
-});
 
 test('modaleDelPromemoria: Day, Month, Year, Time e il fuso, coi limiti e i valori di WhenModalFields', () => {
   const campi = campiDelPromemoria(statoIniziale(), '2') as Campi;

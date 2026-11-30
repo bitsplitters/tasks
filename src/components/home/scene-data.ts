@@ -14,14 +14,26 @@
 import { delSito } from './demo/sito.ts';
 import { testo } from './demo/testi.ts';
 
-export type Tasto = 'content' | 'owner' | 'tag' | 'reminder' | 'webhook';
+/**
+ * I pulsanti del task. Dalla 2.8.0 la seconda riga del canale è Trillo, Owner, Tag, Reminder, Webhook; Content c'è
+ * solo nel pannello dell'Activity, dov'è dopo il Trillo.
+ */
+export type Tasto = 'nudge' | 'content' | 'owner' | 'tag' | 'reminder' | 'webhook';
 export type Colore = 'blue' | 'red';
 
-/** Grigio, blu, rosso, di nuovo grigio: un clic alla volta, come nel bot. */
-export const prossimoColore = (c: Colore | null): Colore | null => (c === null ? 'blue' : c === 'blue' ? 'red' : null);
+/** I pulsanti che hanno anche il rosso: il Trillo non ha niente da togliere. */
+export type TastoConRosso = Exclude<Tasto, 'nudge'>;
 
-/** I pulsanti della seconda riga del canale e del pannello, con le icone. */
+/**
+ * Grigio, blu, rosso, di nuovo grigio: un clic alla volta, come nel bot. Il Trillo ha solo grigio e blu: dal blu si
+ * torna al grigio.
+ */
+export const prossimoColore = (c: Colore | null, tasto?: Tasto): Colore | null =>
+  c === null ? 'blue' : c === 'blue' && tasto !== 'nudge' ? 'red' : null;
+
+/** I pulsanti del task con le icone, nell'ordine del pannello dell'Activity. */
 const I_TASTI: readonly { k: Tasto; icona: string }[] = [
+  { k: 'nudge', icona: 'nudge' },
   { k: 'content', icona: 'task' },
   { k: 'owner', icona: 'owner' },
   { k: 'tag', icona: 'tag' },
@@ -29,9 +41,16 @@ const I_TASTI: readonly { k: Tasto; icona: string }[] = [
   { k: 'webhook', icona: 'api' },
 ];
 
-/** La seconda riga del canale e i pulsanti del pannello (nomi: tasklist.guide.card.*). */
-export const tasti = (): { k: Tasto; icona: string; nome: string }[] =>
-  I_TASTI.map((t) => ({ ...t, nome: testo(`tasklist.guide.card.${t.k}`) }));
+type PulsanteDelTask = { k: Tasto; icona: string; nome: string };
+
+const conNome = (t: { k: Tasto; icona: string }): PulsanteDelTask =>
+  ({ ...t, nome: testo(`tasklist.guide.card.${t.k}`) });
+
+/** La seconda riga del canale (nomi: tasklist.guide.card.*): senza Content, che nel canale non c'è più. */
+export const tasti = (): PulsanteDelTask[] => I_TASTI.filter((t) => t.k !== 'content').map(conNome);
+
+/** I pulsanti del pannello del task nell'Activity: i sei, col Content dopo il Trillo. */
+export const tastiDelPannello = (): PulsanteDelTask[] => I_TASTI.map(conNome);
 
 /** Il selettore a riposo (tasklist.slct.activities.hint.check). */
 export const fraseSpunta = (): string => testo('tasklist.slct.activities.hint.check');
@@ -43,6 +62,8 @@ const due = (k: string, blu: string, rosso: string): Record<Colore, string> => (
 
 /** Il pannello dell'Activity con un pulsante acceso (tasklist.slct.activities.hint.*). */
 export const frasi = (): Record<Tasto, Record<Colore, string>> => ({
+  // Il Trillo non cambia la frase del pannello: parte al tocco, e il suo titolo è questo suggerimento.
+  nudge: { blue: testo('tasklist.slct.activities.hint.nudge'), red: testo('tasklist.slct.activities.hint.nudge') },
   content: due('content', 'edit', 'delete'),
   owner: due('owner', 'edit', 'delete'),
   tag: due('tag', 'edit', 'delete'),
@@ -105,14 +126,17 @@ export interface Tooltip {
   nota?: string;
 }
 
+/** La nota sui colori sta sui pulsanti che ne hanno tre: il Trillo è grigio o blu, e nel pannello parte al tocco. */
+const conLaNota = (k: Tasto, tooltip: Tooltip, nota: string): Tooltip => (k === 'nudge' ? tooltip : { ...tooltip, nota });
+
 /** I tooltip della demo, per chiave: `ch-` nel canale, `ac-` nell'Activity, `ac-p-` nel pannello. */
 export function tooltipDellaDemo(): Record<string, Tooltip> {
   const nota = delSito('tooltip.colori');
   return Object.fromEntries([
     ...primaRiga().map((p) => [`ch-${p.k}`, { nome: p.nome, testo: p.testo }]),
-    ...tasti().map((t) => [`ch-${t.k}`, { nome: t.nome, testo: testoDelTasto(t.k), nota }]),
+    ...tasti().map((t) => [`ch-${t.k}`, conLaNota(t.k, { nome: t.nome, testo: testoDelTasto(t.k) }, nota)]),
     ...primaRigaActivity().map((p) => [`ac-${p.k}`, { nome: p.nome, testo: p.testo }]),
-    ...tasti().map((t) => [`ac-p-${t.k}`, { nome: t.nome, testo: testoDelTasto(t.k), nota }]),
+    ...tastiDelPannello().map((t) => [`ac-p-${t.k}`, conLaNota(t.k, { nome: t.nome, testo: testoDelTasto(t.k) }, nota)]),
     ...Object.entries(inCimaActivity()).map(([k, v]) => [`ac-${k}`, { ...v }]),
   ]);
 }

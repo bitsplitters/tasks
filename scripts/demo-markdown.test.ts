@@ -56,7 +56,9 @@ test("le menzioni di persone, ruoli e canali, anche di chi non c'è più", () =>
 test('le date come le scrive Discord; gli stili che la demo non usa come la data intera', () => {
   assert.equal(md('<t:1794762840>'), '<span class="sc-ts">November 15, 2026 6:14 PM</span>');
   assert.equal(md('<t:1794762840:F>'), '<span class="sc-ts">Sunday, November 15, 2026 6:14 PM</span>');
-  assert.equal(md('<t:1794762840:R>'), '<span class="sc-ts">November 15, 2026 6:14 PM</span>');
+  // Lo stile R è la distanza da adesso, sull'orologio fermo della demo (le 18:04 di Roma): +10 minuti.
+  assert.equal(md('<t:1794762840:R>'), '<span class="sc-ts">in 10 minutes</span>');
+  assert.equal(md('<t:1794763440:R>'), '<span class="sc-ts">in 20 minutes</span>');
 });
 
 test('gli a capo, la riga -# e le voci di un elenco', () => {

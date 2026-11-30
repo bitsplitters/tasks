@@ -3,7 +3,7 @@
  * piano docs/superpowers/plans/2026-11-15-demo-fedele.md, compito 4; tutti e due nel repo team-tasks-manager): un testo
  * del bot, o di chi guarda, diventa HTML sicuro con la parte di Markdown che quei testi usano. Il grassetto, il
  * corsivo, il codice in linea, gli a capo, la riga -#, le voci di un elenco, i link verso http, https, mailto:, tel: e
- * sms: (come in «Writing a list»), le menzioni, le date, le emoji del bot e la barra che fa testo il segno che la segue.
+ * sms: (come in «Writing a list»), il titolo grande `# ` e la citazione `> `, le menzioni, le date, le emoji del bot e la barra che fa testo il segno che la segue.
  * Tutto il resto si scrive com'è, con l'escape.
  */
 
@@ -20,7 +20,7 @@ export interface Contesto {
 /** Le emoji del bot con l'immagine in /icons/: le altre si scrivono col nome, `:nome:`. */
 export const EMOJI: ReadonlySet<string> = new Set([
   'tip', 'owner_blue', 'task_blue', 'clean_blue', 'reopen_blue', 'unlock_blue', 'separator', 'other', 'doc',
-  'alert_blue', 'other_blue', 'activity_blue', 'doc_blue',
+  'alert_blue', 'other_blue', 'activity_blue', 'doc_blue', 'nudge_blue',
 ]);
 
 const ENTITA: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
@@ -63,6 +63,11 @@ export function markdown(testo: string, contesto: Contesto, inLinea = false): st
 
 /** Una riga: se è un blocco, la sua classe e ciò che segue il segno; altrimenti tutta, senza classe. */
 function blocco(riga: string): { classe: string | null; html: string } {
+  // Il titolo grande (`# `, i pannelli a sezioni di More) e la citazione (`> `, il messaggio del Trillo).
+  const titolo = /^# (.*)$/.exec(riga);
+  if (titolo) return { classe: 'sc-h1', html: inline(titolo[1]) };
+  const citazione = /^> (.*)$/.exec(riga);
+  if (citazione) return { classe: 'sc-quote', html: inline(citazione[1]) };
   const sotto = /^-# (.*)$/.exec(riga);
   if (sotto) return { classe: 'sc-subtext', html: inline(sotto[1]) };
   const voce = /^[-*] (.*)$/.exec(riga);

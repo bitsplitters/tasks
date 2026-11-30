@@ -1,5 +1,5 @@
 /*
- * Le cinque azioni del pannello del task nell'Activity della demo (piano 2026-11-15-demo-fedele, compito 11, nel repo
+ * Le azioni del pannello del task nell'Activity della demo (piano 2026-11-15-demo-fedele, compito 11, nel repo
  * team-tasks-manager), come ContentAction, PeopleAction, ReminderAction e WebhookAction della pagina: ciò che l'area
  * mostra per ogni pulsante in blu (Save) o in rosso (Delete), quando il pulsante in fondo si accende, cosa cambia
  * premendolo. L'area è quella di parts.tsx (Area): gli avvisi che accompagnano un modulo stanno sopra, il contenuto
@@ -11,7 +11,7 @@ import type { Acceso } from './condiviso.ts';
 import { escape, markdown } from './markdown.ts';
 import { coiCodici, coiNomi, rubricaDi } from './nomi.ts';
 import type { Contesto } from './markdown.ts';
-import { ADESSO, PROPOSTO, ZONA, posizione, webhookDellaDemo } from './modello.ts';
+import { ADESSO, PROPOSTO, ZONA, dataDelCanale, posizione, webhookDellaDemo } from './modello.ts';
 import type { Stato, Task } from './modello.ts';
 import {
   applicaOwnerActivity, applicaPromemoria, applicaTagActivity, applicaWebhook, eliminaTask, eliminaTaskConfermato,
@@ -26,6 +26,8 @@ import { avviso, testo, testoDellaDomanda, testoDi } from './testi.ts';
 import { chiave, nuovoNumero } from './ui/comune.ts';
 import { montaPersone, stesseScelte } from './ui/persone.ts';
 import { montaQuando } from './ui/quando.ts';
+import { delSito } from './sito.ts';
+import { trilla } from './trillo.ts';
 import { stessaZona } from './zone.ts';
 
 /** Quanto la lista delle webhook del server ci mette ad arrivare (WebhookAction, list === null). */
@@ -53,6 +55,7 @@ function togli(stato: Stato, pos: string, tasto: Tasto): Esito {
     case 'tag': return togliTag(stato, pos);
     case 'reminder': return togliPromemoria(stato, pos);
     case 'webhook': return togliWebhook(stato, pos);
+    case 'nudge': throw new Error('Il Trillo non ha il rosso: parte al tocco');
   }
 }
 
@@ -248,7 +251,29 @@ export function montaAzione(area: HTMLElement, stato: Stato, pos: string, acceso
       return promemoria(contenuto, avvisi, stato, pos, cambio);
     case 'webhook':
       return webhook(contenuto, contesto, task, pos, cambio);
+    case 'nudge':
+      throw new Error("Il Trillo non ha un'azione nell'area: parte al tocco (toccoDelTrillo)");
   }
+}
+
+/** Il contesto dell'Activity, con `<t:N:R>` come «tra 30 minuti»: l'avviso dell'attesa dice quando si potrà rimandare. */
+function contestoDelTrillo(stato: Stato): Contesto {
+  const c = contestoDellActivity(stato);
+  return { ...c, data: (at, stile) => (stile === 'R' ? dataDelCanale(at, 'R') : c.data(at, stile)) };
+}
+
+/**
+ * Il Trillo nel pannello (TaskPanel, nudge): un tocco, il pulsante resta grigio e la risposta è l'avviso nell'area,
+ * sopra il contenuto vuoto: quello del bot se non si può (nessun owner o task completato, task tuo, un trillo già
+ * mandato a quella persona da meno di 30 minuti), altrimenti «Nudge sent». Il trillo riuscito sta nell'esito, e il
+ * messaggio compare nel canale (canale.ts).
+ */
+export function toccoDelTrillo(area: HTMLElement, stato: Stato, pos: string): Esito {
+  const esito = trilla(stato, pos);
+  const md = esito.tipo === 'rifiuto' ? avviso(testoDi(esito.testo)) : delSito('nudgeSent');
+  area.innerHTML = `<div class="sc-pparte" data-k="p-notices">${avvisoHtml(md, contestoDelTrillo(stato))}</div>` +
+    '<div class="sc-pcontent"></div>';
+  return esito;
 }
 
 /** Data, ora e fuso (WhenFields); il fuso apre la sua vista al posto dei campi, senza gli avvisi (ZoneView). */

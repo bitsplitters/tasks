@@ -7,6 +7,7 @@
 import { avvisoIllustrativo } from '../scene-data.ts';
 import { escape, markdown } from './markdown.ts';
 import { SAM } from './modello.ts';
+import { delSito } from './sito.ts';
 import type { Stato } from './modello.ts';
 import type { Domanda, Esito } from './regole.ts';
 import { contestoDelCanale } from './righe.ts';
@@ -78,45 +79,87 @@ export function htmlDellAnnullamento(stato: Stato): string {
 }
 
 const LINEA = '<div class="ui-linea"></div>';
+/** Il divisore grande fra le due sezioni (Separator.Spacing.LARGE). */
+const LINEA_GRANDE = '<div class="ui-linea ui-grande"></div>';
 
 /** Una voce del pannello More (OtherUI.voce): il nome in grassetto, la descrizione sotto, il pulsante a destra. */
 function voce(t: Tasto, descrizione: string, stato: Stato): string {
-  return `<div class="ui-voce">${td(`**${t.nome}**\n${descrizione}`, stato)}${htmlDelTasto(t)}</div>`;
+  return `<div class="ui-voce">${td(`**${t.nome}**
+${descrizione}`, stato)}${htmlDelTasto(t)}</div>`;
+}
+
+/**
+ * La riga sotto l'anteprima della news (spec 2026-11-30-news-in-evidenza-design.md): «Da leggere» o «Letta», con la
+ * sua emoji, e l'icona del pulsante News, che dalla news non letta cambia (la cometa piena). Per ora la voce non le
+ * mostra: chi le aggiunge passa questa struttura a `voceDelleNews`, e il resto del pannello non cambia.
+ */
+export interface StatoDellaNews {
+  /** Il testo Markdown della riga di stato, con l'emoji se c'è (si aggiunge in coda all'anteprima). */
+  riga: string;
+  /** L'icona del pulsante News, senza estensione, in /icons/. */
+  icona?: string;
+}
+
+/**
+ * La voce News (OtherUI, VoceDelleNews): l'anteprima dell'ultima news senza nome né descrizione, perché ha già il suo
+ * titolo in grassetto e la prima frase con «…»; il pulsante News a destra, che nella demo è spento come gli altri.
+ * Il titolo e la frase sono quelli d'esempio della demo (`news.titolo`, `news.frase`), non una news del bot.
+ */
+function voceDelleNews(stato: Stato, news: StatoDellaNews | null = null): string {
+  const anteprima = `**${delSito('news.titolo')}**
+${delSito('news.frase')}${news ? `
+${news.riga}` : ''}`;
+  const pulsante: Tasto = {
+    id: 'news', stile: 'primario', nome: delSito('news.titolo'), icona: news?.icona ?? 'news', spento: true,
+  };
+  return `<div class="ui-voce">${td(anteprima, stato)}${htmlDelTasto(pulsante)}</div>`;
+}
+
+/** Una sezione (OtherUI.sezione): il titolo grande `# `, poi le voci con una linea piccola fra l'una e l'altra. */
+function sezione(titolo: string, voci: string[], stato: Stato): string {
+  return td(`# ${titolo}`, stato, 'ui-td ui-sezione') + voci.join(LINEA);
 }
 
 /**
  * Il pannello More (OtherUI.panel), dove si apre l'Activity: Clone list sta qui, perché nella prima riga c'è il 🚀.
- * In cima l'avviso della demo, che dice perché i pulsanti delle voci sono spenti; poi Guide, Clone list, Download,
- * Seal list e Delete list, che Sam vede tutte perché gestisce i messaggi. Con la lista bloccata la prima voce è
- * Unlock list, accesa, senza Seal e Delete: a bloccarla può essere solo chi guarda, che ha aperto una modale.
- * Dopo Unlock list il pannello si ridisegna con l'esito in cima. Fra due voci una linea, davanti alla prima solo dopo
- * l'esito; in fondo uno spazio e la chiusura dei pannelli V2 (TTMEmbed.chiusuraV2): le tre emoji dei separatori, il
- * footer in grigio.
+ * In cima l'avviso della demo, che dice perché i pulsanti delle voci sono spenti. Poi due sezioni con i titoli grandi,
+ * Info prima di Azioni (decisione dell'utente, 2026-11-30): `# Info` con la News e la Guida, un divisore grande, `#
+ * Azioni` con Unlock list (se serve), Clone list, Download, Seal list e Delete list, che Sam vede tutte perché gestisce
+ * i messaggi. Con la lista bloccata le azioni sono Unlock list, accesa, e Download, senza Seal e Delete: a bloccarla
+ * può essere solo chi guarda, che ha aperto una modale. Dopo Unlock list il pannello si ridisegna con l'esito in cima e
+ * il suo divisore. In fondo uno spazio e la chiusura dei pannelli V2 (TTMEmbed.chiusuraV2): le tre emoji dei
+ * separatori, il footer in grigio.
+ * `news` è la riga di stato della news («Da leggere», «Letta»): per ora non c'è.
  */
-export function htmlDelPannello(stato: Stato, dopoLoSblocco = false): string {
-  const parti: string[] = [];
-  const aggiungi = (html: string) => {
-    if (parti.length > 0) parti.push(LINEA);
-    parti.push(html);
-  };
-  if (dopoLoSblocco) parti.push(td(`${emoji('unlock_blue')}  ${testo('tasklist.btn.listunlock.done')}`, stato,
-    'ui-td ui-esito'));
-  if (stato.bloccata) {
-    aggiungi(voce({ id: 'unlock', stile: 'primario', nome: testo('tasklist.btn.other.listunlock'), icona: 'unlock' },
-      testo('tasklist.btn.listunlock.desc.who', `<@${SAM}>`), stato));
-  }
+export function htmlDelPannello(stato: Stato, dopoLoSblocco = false, news: StatoDellaNews | null = null): string {
   const spento = (id: string, nome: string, icona: string, stile: Stile = 'primario'): Tasto =>
     ({ id, stile, nome: testo(nome), icona, spento: true });
-  aggiungi(voce(spento('guide', 'tasklist.btn.other.guide', 'doc'), testo('tasklist.btn.other.guide.desc'), stato));
-  aggiungi(voce(spento('clone', 'tasklist.btn.other.clone', 'clone'), testo('tasklist.btn.clone.desc'), stato));
-  aggiungi(voce(spento('download', 'tasklist.btn.other.download', 'download'), testo('tasklist.btn.download.desc'),
-    stato));
-  if (!stato.bloccata) {
-    aggiungi(voce(spento('seal', 'tasklist.btn.other.seal', 'seal', 'verde'), testo('tasklist.btn.seal.desc'), stato));
-    aggiungi(voce(spento('delete', 'tasklist.btn.other.delete', 'delete', 'rosso'), testo('tasklist.btn.delete.desc'),
-      stato));
+  const info = [
+    voceDelleNews(stato, news),
+    voce(spento('guide', 'tasklist.btn.other.guide', 'doc'), testo('tasklist.btn.other.guide.desc'), stato),
+  ];
+  const azioni: string[] = [];
+  if (stato.bloccata) {
+    azioni.push(voce({ id: 'unlock', stile: 'primario', nome: testo('tasklist.btn.other.listunlock'), icona: 'unlock' },
+      testo('tasklist.btn.listunlock.desc.who', `<@${SAM}>`), stato));
   }
-  const chiusura = `${emoji('separator').repeat(3)}\n-# ${testo('embed.footer.text')}`;
-  return `<div class="ui-cont">${riquadroAvviso(avvisoIllustrativo())}${parti.join('')}<div class="ui-spazio"></div>` +
-    `${td(chiusura, stato)}</div>`;
+  azioni.push(
+    voce(spento('clone', 'tasklist.btn.other.clone', 'clone'), testo('tasklist.btn.clone.desc'), stato),
+    voce(spento('download', 'tasklist.btn.other.download', 'download'), testo('tasklist.btn.download.desc'), stato),
+  );
+  if (!stato.bloccata) {
+    azioni.push(
+      voce(spento('seal', 'tasklist.btn.other.seal', 'seal', 'verde'), testo('tasklist.btn.seal.desc'), stato),
+      voce(spento('delete', 'tasklist.btn.other.delete', 'delete', 'rosso'), testo('tasklist.btn.delete.desc'), stato),
+    );
+  }
+  const esito = dopoLoSblocco
+    ? td(`${emoji('unlock_blue')}  ${testo('tasklist.btn.listunlock.done')}`, stato, 'ui-td ui-esito') + LINEA
+    : '';
+  const chiusura = `${emoji('separator').repeat(3)}
+-# ${testo('embed.footer.text')}`;
+  return `<div class="ui-cont">${riquadroAvviso(avvisoIllustrativo())}${esito}` +
+    `${sezione(testo('tasklist.btn.other.section.info'), info, stato)}${LINEA_GRANDE}` +
+    `${sezione(testo('tasklist.btn.other.section.actions'), azioni, stato)}` +
+    `<div class="ui-spazio"></div>${td(chiusura, stato)}</div>`;
 }

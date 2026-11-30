@@ -18,8 +18,8 @@ import {
 import { rispostaDellEsito } from '../src/components/home/demo/testi.ts';
 
 /** La riga della persona nuova (2.5.0), col link alla guida: lo stesso testo della legenda delle modali. */
-const REGOLE = '<span class="sc-subtext">Someone new: add them with <strong>Owner</strong> or ' +
-  '<strong>Tag</strong>. <a href="https://tasks.bitsplitters.app/docs/writing-a-list/#people-roles-and-channels-by-name" ' +
+const REGOLE = '<span class="sc-subtext">Someone new: add them using the <strong>Owner</strong> and ' +
+  '<strong>Tag</strong> buttons. <a href="https://tasks.bitsplitters.app/docs/writing-a-list/#people-roles-and-channels-by-name" ' +
   'target="_blank" rel="noopener">How to write the list</a></span>';
 
 const S0 = statoIniziale();
