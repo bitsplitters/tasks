@@ -1,5 +1,5 @@
 // Die Texte der Demo auf Deutsch: die gleichen Schlüssel wie src/i18n/testi/en/demo.ts.
-export const fonte = 'c8583bc2bffe';
+export const fonte = '0a5ec37760b8';
 
 export const testi = {
   // Was die Buttons tun, in den Tooltips: die erste Zeile des Kanals
@@ -40,8 +40,10 @@ export const testi = {
   'avviso': 'Nur zur Veranschaulichung: Diese Demo bildet die Funktionsweise von TTM nicht vollständig nach.',
 
   // La voce News del pannello More: il titolo e la prima frase di una news d'esempio, sul Trillo (2.8.0)
-  'news.titolo': '2.8.0 — Ein Anstupser an den Besitzer einer Aufgabe',
-  'news.frase': 'Eine Aufgabe steht still und du willst dem Besitzer nicht extra schreiben? Der neue Anstupser-Button erwähnt ihn im Kanal…',
+  'news.titolo': '2.8.0 — Mit einem Klick anstupsen',
+  'news.frase': '🤔 Eine Aufgabe wartete auf jemanden, und zum Erinnern musstest du im Chat schreiben und auf die Liste zeigen…',
+  'news.corpo': '> 🤔 **Eine Aufgabe wartete auf jemanden, und zum Erinnern musstest du im Chat schreiben und auf die Liste zeigen.**\n\nJetzt reicht ein Klick.\n📳 **Anstupser:** Drück unter einer Liste **Anstupser**, bis er blau ist, und wähle eine Aufgabe mit Besitzer. TTM erwähnt den Besitzer im Kanal, mit der Aufgabe. Ein Anstupser alle 30 Minuten für dieselbe Person in einer Liste, und das Aufräumen der Benachrichtigungen lässt ihn stehen, bis die Aufgabe erledigt ist.',
+  'news.leggi': 'Neuigkeit lesen',
   // L'Activity, il Trillo partito dal pannello del task
   'nudgeSent': 'Anstupser gesendet',
 

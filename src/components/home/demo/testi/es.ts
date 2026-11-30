@@ -182,4 +182,6 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.clean.none': '{0} Ninguna tarea está completada: no hay nada que limpiar.',
   'activity.clean.all': '{0} Todas las tareas están completadas: al limpiar, la lista se quedaría vacía. Para eliminar una lista, hazlo desde el canal.',
   'activity.lock.mine': '{0} Estás cambiando la tarea {1}: Editar, Limpiar y Reabrir todo esperan a que la guardes o cierres su panel.',
+  'news.voce.stato.daleggere': '● Sin leer',
+  'news.voce.stato.letta': '✓ Leída',
 });

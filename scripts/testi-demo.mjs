@@ -12,6 +12,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { TRADOTTE } from '../src/i18n/lingue.ts';
 import { TESTI } from '../src/components/home/demo/testi/en.ts';
+import { IN_ARRIVO } from '../src/components/home/demo/testi/in-arrivo.ts';
 import { fileDelBundle, leggiProperties, risolvi } from './properties.mjs';
 
 const CARTELLA = new URL('../src/components/home/demo/testi/', import.meta.url);
@@ -26,8 +27,9 @@ for (const lingua of TRADOTTE) {
   const bundle = leggiProperties(readFileSync(file, 'utf8'));
   const righe = [];
   for (const chiave of Object.keys(TESTI)) {
-    if (!bundle.has(chiave)) throw new Error(`${chiave}: non è nel bundle ${file}`);
-    const valore = risolvi(bundle, chiave);
+    const inArrivo = bundle.has(chiave) ? undefined : IN_ARRIVO[lingua.codice]?.[chiave];
+    if (!bundle.has(chiave) && inArrivo === undefined) throw new Error(`${chiave}: non è nel bundle ${file}`);
+    const valore = inArrivo ?? risolvi(bundle, chiave);
     if (valore.includes('${')) throw new Error(`${chiave}: un riferimento che non si risolve in ${file}`);
     righe.push(`  ${letterale(chiave)}: ${letterale(valore)},`);
   }

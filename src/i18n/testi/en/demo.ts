@@ -44,8 +44,10 @@ export const testi = {
   'avviso': "For illustration only: this demo doesn't fully replicate how TTM works.",
 
   // La voce News del pannello More: il titolo e la prima frase di una news d'esempio, sul Trillo (2.8.0)
-  'news.titolo': '2.8.0 — Nudge the owner of a task',
-  'news.frase': "A task has stalled and you don't want to write to its owner? The new Nudge button mentions them in the channel…",
+  'news.titolo': '2.8.0 — Nudge a teammate in one click',
+  'news.frase': '🤔 A task was waiting on someone, and reminding them meant writing in the chat and pointing at the list…',
+  'news.corpo': '> 🤔 **A task was waiting on someone, and reminding them meant writing in the chat and pointing at the list.**\n\nNow one click does it.\n📳 **Nudge:** press **Nudge** under a list until it\'s blue, then pick a task with an owner. TTM mentions the owner in the channel, with the task. One nudge every 30 minutes for the same person in a list, and the notification cleanup leaves it there until the task is done.',
+  'news.leggi': 'Read the news',
   // L'Activity, il Trillo partito dal pannello del task
   'nudgeSent': 'Nudge sent',
 

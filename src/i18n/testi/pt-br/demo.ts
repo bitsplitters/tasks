@@ -1,6 +1,6 @@
 // Os textos da demo da home em português do Brasil: as chaves de src/i18n/testi/en/demo.ts. `fonte` é a impressão
 // digital do inglês traduzido (npm run traduzioni -- --firma).
-export const fonte = 'c8583bc2bffe';
+export const fonte = '0a5ec37760b8';
 
 export const testi = {
   // O que os botões fazem, nos tooltips: a primeira linha do canal
@@ -41,8 +41,10 @@ export const testi = {
   'avviso': 'Apenas ilustrativo: esta demo não reproduz por completo o funcionamento do TTM.',
 
   // La voce News del pannello More: il titolo e la prima frase di una news d'esempio, sul Trillo (2.8.0)
-  'news.titolo': '2.8.0 — Uma chamada de atenção ao proprietário de uma tarefa',
-  'news.frase': 'Uma tarefa parou e você não quer escrever ao proprietário dela? O novo botão Chamar a atenção o menciona no canal…',
+  'news.titolo': '2.8.0 — Chame a atenção com um clique',
+  'news.frase': '🤔 Uma tarefa esperava alguém, e para lembrar a pessoa você tinha que escrever no chat e apontar a lista…',
+  'news.corpo': '> 🤔 **Uma tarefa esperava alguém, e para lembrar a pessoa você tinha que escrever no chat e apontar a lista.**\n\nAgora basta um clique.\n📳 **Chamar a atenção:** aperte **Chamar a atenção** sob uma lista até ficar azul e escolha uma tarefa com proprietário. O TTM menciona o proprietário no canal, com a tarefa. Uma chamada a cada 30 minutos para a mesma pessoa em uma lista, e a limpeza das notificações a deixa lá até a tarefa ser feita.',
+  'news.leggi': 'Ler a novidade',
   // L'Activity, il Trillo partito dal pannello del task
   'nudgeSent': 'Chamada de atenção enviada',
 

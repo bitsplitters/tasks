@@ -13,6 +13,7 @@ import {
   TABELLE, avviso, elencoDeiTolti, emoji, rispostaDellEsito, testo, testoDegliErrori, testoDelPromemoria,
   testoDellaDomanda, testoDi, umoreDelFumetto,
 } from '../src/components/home/demo/testi.ts';
+import { IN_ARRIVO } from '../src/components/home/demo/testi/in-arrivo.ts';
 import { TESTI } from '../src/components/home/demo/testi/en.ts';
 import { frasi, frasiNelCanale } from '../src/components/home/scene-data.ts';
 
@@ -58,8 +59,10 @@ test('ogni testo della demo è quello del bundle della sua lingua, coi riferimen
     assert.deepEqual(Object.keys(tabella), Object.keys(TESTI), `${lingua.codice}: le chiavi non sono quelle inglesi`);
     const bundle = leggiProperties(readFileSync(fileDelBundle(lingua.bundle), 'utf8'));
     for (const [chiave, valore] of Object.entries(tabella)) {
-      assert.ok(bundle.has(chiave), `${lingua.codice} ${chiave}: non è nel bundle`);
-      const atteso = risolvi(bundle, chiave);
+      // Le chiavi che il bundle non ha ancora (in-arrivo.ts) valgono quelle fissate dal piano.
+      const inArrivo = bundle.has(chiave) ? undefined : IN_ARRIVO[lingua.codice]?.[chiave];
+      assert.ok(bundle.has(chiave) || inArrivo !== undefined, `${lingua.codice} ${chiave}: non è nel bundle`);
+      const atteso = inArrivo ?? risolvi(bundle, chiave);
       assert.doesNotMatch(atteso, /\$\{/, `${lingua.codice} ${chiave}: un riferimento che non si risolve`);
       assert.equal(valore, atteso, `${lingua.codice} ${chiave} (npm run testi-demo)`);
     }

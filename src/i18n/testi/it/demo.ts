@@ -1,5 +1,5 @@
 // I testi della demo in italiano: le stesse chiavi di src/i18n/testi/en/demo.ts.
-export const fonte = 'c8583bc2bffe';
+export const fonte = '0a5ec37760b8';
 
 export const testi = {
   // Cosa fanno i pulsanti, nei tooltip: la prima riga del canale
@@ -40,8 +40,10 @@ export const testi = {
   'avviso': 'Solo a scopo illustrativo: questa demo non riproduce del tutto il funzionamento di TTM.',
 
   // La voce News del pannello More: il titolo e la prima frase di una news d'esempio, sul Trillo (2.8.0)
-  'news.titolo': '2.8.0 — Un trillo al proprietario del task',
-  'news.frase': 'Un task si è fermato e non vuoi scrivere al suo proprietario? Il nuovo pulsante Trillo lo menziona nel canale…',
+  'news.titolo': '2.8.0 — Ricorda un task con un trillo',
+  'news.frase': '🤔 Un task aspettava qualcuno: per ricordarglielo dovevi scrivere in chat e indicargli la lista…',
+  'news.corpo': '> 🤔 **Un task aspettava qualcuno: per ricordarglielo dovevi scrivere in chat e indicargli la lista.**\n\nAdesso basta un clic.\n📳 **Trillo:** premi **Trillo** sotto una lista finché è blu, poi scegli un task con un proprietario. TTM menziona il proprietario nel canale, col task. Un trillo ogni 30 minuti per la stessa persona in una lista; la pulizia delle notifiche lo lascia lì finché il task non è fatto.',
+  'news.leggi': 'Leggi la news',
   // L'Activity, il Trillo partito dal pannello del task
   'nudgeSent': 'Trillo mandato',
 

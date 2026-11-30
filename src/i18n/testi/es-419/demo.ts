@@ -1,5 +1,5 @@
 // Los textos de la demo en español de América Latina: las claves de src/i18n/testi/en/demo.ts. `{n}` y `{nome}` son marcadores.
-export const fonte = 'c8583bc2bffe';
+export const fonte = '0a5ec37760b8';
 
 export const testi = {
   // Qué hacen los botones, en los tooltips: la primera fila del canal
@@ -40,8 +40,10 @@ export const testi = {
   'avviso': 'Solo ilustrativo: esta demo no reproduce del todo cómo funciona TTM.',
 
   // La voce News del pannello More: il titolo e la prima frase di una news d'esempio, sul Trillo (2.8.0)
-  'news.titolo': '2.8.0 — Un zumbido al propietario de una tarea',
-  'news.frase': '¿Una tarea se detuvo y no quieres escribirle a su propietario? El nuevo botón Zumbido lo menciona en el canal…',
+  'news.titolo': '2.8.0 — Un zumbido en un clic',
+  'news.frase': '🤔 Una tarea esperaba a alguien, y para recordárselo tenías que escribir en el chat y señalar la lista…',
+  'news.corpo': '> 🤔 **Una tarea esperaba a alguien, y para recordárselo tenías que escribir en el chat y señalar la lista.**\n\nAhora basta un clic.\n📳 **Zumbido:** presiona **Zumbido** bajo una lista hasta que esté azul y elige una tarea con propietario. TTM menciona al propietario en el canal, con la tarea. Un zumbido cada 30 minutos para la misma persona en una lista, y la limpieza de notificaciones lo deja ahí hasta que la tarea esté hecha.',
+  'news.leggi': 'Leer la novedad',
   // L'Activity, il Trillo partito dal pannello del task
   'nudgeSent': 'Zumbido enviado',
 

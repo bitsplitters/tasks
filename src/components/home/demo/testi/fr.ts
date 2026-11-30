@@ -182,4 +182,6 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.clean.none': '{0} Aucune tâche n\'est terminée : il n\'y a rien à nettoyer.',
   'activity.clean.all': '{0} Toutes les tâches sont terminées : en nettoyant, la liste resterait vide. Pour supprimer une liste, passe par le salon.',
   'activity.lock.mine': '{0} Tu es en train de modifier la tâche {1} : Modifier, Nettoyer et Tout rouvrir attendent que tu l\'enregistres ou fermes son panneau.',
+  'news.voce.stato.daleggere': '● Non lue',
+  'news.voce.stato.letta': '✓ Lue',
 });
