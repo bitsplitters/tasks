@@ -77,7 +77,7 @@ const LINEA_PICCOLA = '<div class="ui-linea"></div>';
 /** La voce News della demo: la riga di stato, il titolo in grassetto e la prima frase con «…», il pulsante News a destra. */
 const TITOLO = '2.8.0 — Nudge a teammate in one click';
 const FRASE = '🤔 A task was waiting on someone, and reminding them meant writing in the chat and pointing at the list…';
-const NEWS = '<div class="ui-voce"><div class="ui-td"><span class="sc-subtext">● Unread</span>' +
+const NEWS = '<div class="ui-voce"><div class="ui-td">● Unread<br>' +
   `<strong>${TITOLO}</strong><br>${FRASE}</div>` +
   `<button type="button" class="sc-btn sc-blue" data-k="e-news" aria-label="${TITOLO}">` +
   '<picture><source media="(prefers-reduced-motion: reduce)" srcset="/icons/news_new_fermo.png">' +
@@ -126,7 +126,7 @@ test("More dopo Unlock list: l'esito in cima con la sua linea, poi le sezioni, d
 
 test("More con la news letta: «✓ Read» sopra il titolo, News grigio con l'icona col bordo", () => {
   const html = htmlDelPannello({ ...statoIniziale(), newsLetta: true });
-  assert.ok(html.includes(`<span class="sc-subtext">✓ Read</span><strong>${TITOLO}</strong>`), html);
+  assert.ok(html.includes(`✓ Read<br><strong>${TITOLO}</strong>`), html);
   assert.ok(html.includes(`<button type="button" class="sc-btn" data-k="e-news" aria-label="${TITOLO}">` +
     '<img src="/icons/news_border.png" alt=""></button>'), html);
   assert.doesNotMatch(html, /Unread|news_new/);

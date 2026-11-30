@@ -121,7 +121,7 @@ export function corpoDellaModifica(stato: Stato, n: number): string {
  */
 export function htmlDelBloccoDellaNews(stato: Stato, intera = false): string {
   const c = contestoDellActivity(stato);
-  const riga = `-# ${testo(stato.newsLetta ? 'news.voce.stato.letta' : 'news.voce.stato.daleggere')}`;
+  const riga = `${testo(stato.newsLetta ? 'news.voce.stato.letta' : 'news.voce.stato.daleggere')}`;
   if (intera) {
     return `<div class="ui-guidanews" data-k="d-newsblocco"><div class="ui-td">` +
       `${markdown(`${riga}

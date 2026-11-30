@@ -177,10 +177,10 @@ test('la guida ha in cima il blocco della news: stato, titolo, frase e «Read th
   const html = htmlDellaGuida(S0);
   assert.ok(html.indexOf('ui-guidanews') < html.indexOf('data-pagina="1"'));
   const blocco = htmlDelBloccoDellaNews(S0);
-  assert.match(blocco, /<span class="sc-subtext">● Unread<\/span><strong>2\.8\.0 — Nudge a teammate in one click<\/strong>/);
+  assert.match(blocco, /● Unread<br><strong>2\.8\.0 — Nudge a teammate in one click<\/strong>/);
   assert.match(blocco, /data-k="d-news"><span class="ui-dlgbtesto">Read the news<\/span>/);
   const letta = htmlDelBloccoDellaNews({ ...S0, newsLetta: true }, true);
-  assert.match(letta, /✓ Read<\/span>/);
+  assert.match(letta, /✓ Read<span class="sc-h1">/);
   assert.match(letta, /Now one click does it\./);
   assert.doesNotMatch(letta, /d-news"/);
 });

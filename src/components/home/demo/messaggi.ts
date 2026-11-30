@@ -93,11 +93,11 @@ ${descrizione}`, stato)}${htmlDelTasto(t)}</div>`;
 }
 
 /**
- * La riga di stato della news (spec 2026-11-30-news-in-evidenza-design.md, §4.2): «● Da leggere» o «✓ Letta», in
- * piccolo, sopra il titolo come nel bot. Il simbolo è già nel testo del bundle.
+ * La riga di stato della news (spec 2026-11-30-news-in-evidenza-design.md, §4.2): «● Da leggere» o «✓ Letta», a
+ * grandezza normale, sopra il titolo come nel bot (VoceDelleNews.blocco). Il simbolo è già nel testo del bundle.
  */
 export function rigaDiStatoDellaNews(letta: boolean): string {
-  return `-# ${testo(letta ? 'news.voce.stato.letta' : 'news.voce.stato.daleggere')}`;
+  return `${testo(letta ? 'news.voce.stato.letta' : 'news.voce.stato.daleggere')}`;
 }
 
 /**
