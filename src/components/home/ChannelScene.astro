@@ -12,6 +12,7 @@
  * un velo suo. I testi sono quelli del bot, con la chiave del bundle accanto.
  */
 import { CHEV, discord, fraseSpunta, primaRiga, tasti } from './scene-data';
+import { htmlIconaDiMore } from './scene-news';
 import { ADESSO, NOME_DEL_CANALE, dataDelCanale, statoIniziale } from './demo/modello.ts';
 import type { Lista } from './demo/modello.ts';
 import { avanzamento, pulsantiAccesi } from './demo/regole.ts';
@@ -79,8 +80,8 @@ const rigaActivity = testo('tasklist.activity.line', '').replace(/^-#\s*/, '').t
           {primaRiga().map((p) => (
             <button
               type="button" class="sc-btn sc-blue" data-k={`b-${p.k}`} data-tt={`ch-${p.k}`} aria-label={p.nome}
-              aria-disabled={spento(p.k)}
-            ><img src={icona(p.icona)} alt="" /></button>
+              aria-disabled={spento(p.k)} data-news={p.k === 'more' ? 'nuova' : undefined}
+            >{p.k === 'more' ? <Fragment set:html={htmlIconaDiMore(false)} /> : <img src={icona(p.icona)} alt="" />}</button>
           ))}
         </div>
         <div class="sc-btns">

@@ -90,7 +90,8 @@ const notaDiUscita = escape(testo('activity.exit.hint', '\u0000'))
       <div class="sc-afirst">
         {primaRigaActivity().map((p) => (
           <button
-            type="button" class:list={['sc-abtn', { 'sc-blue': p.k !== 'exit' }]} data-k={`a-${p.k}`}
+            type="button" class:list={['sc-abtn', { 'sc-blue': p.k !== 'exit', 'news-nuova': p.k === 'guide' }]}
+            data-k={`a-${p.k}`}
             data-tt={`ac-${p.k}`} aria-label={p.nome}
           ><img src={icona(p.icona)} alt="" /></button>
         ))}

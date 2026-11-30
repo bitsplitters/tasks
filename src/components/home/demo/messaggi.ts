@@ -13,6 +13,7 @@ import type { Domanda, Esito } from './regole.ts';
 import { contestoDelCanale } from './righe.ts';
 import { avviso, emoji, testo, testoDellaDomanda, testoDi } from './testi.ts';
 import { riquadroAvviso } from './ui/comune.ts';
+import { htmlIconaDiNews } from '../scene-news.ts';
 
 /** Gli stili dei pulsanti di Discord in questi messaggi: primario, secondario, verde (Success), rosso (Danger). */
 type Stile = 'primario' | 'secondario' | 'verde' | 'rosso';
@@ -27,14 +28,17 @@ interface Tasto {
   stile: Stile;
   nome: string;
   icona?: string;
+  /** L'immagine già in HTML (un'icona animata): al posto di `icona`, che è un PNG di /icons/. */
+  immagine?: string;
   spento?: boolean;
 }
 
 function htmlDelTasto(t: Tasto): string {
-  const classe = t.icona ? CLASSI[t.stile] : `${CLASSI[t.stile]} ui-scritta`;
-  const nome = t.icona ? ` aria-label="${escape(t.nome)}"` : '';
+  const conIcona = Boolean(t.icona || t.immagine);
+  const classe = conIcona ? CLASSI[t.stile] : `${CLASSI[t.stile]} ui-scritta`;
+  const nome = conIcona ? ` aria-label="${escape(t.nome)}"` : '';
   const spento = t.spento ? ' aria-disabled="true"' : '';
-  const dentro = t.icona ? `<img src="/icons/${t.icona}.png" alt="">` : escape(t.nome);
+  const dentro = t.immagine ?? (t.icona ? `<img src="/icons/${t.icona}.png" alt="">` : escape(t.nome));
   return `<button type="button" class="${classe}" data-k="e-${t.id}"${nome}${spento}>${dentro}</button>`;
 }
 
@@ -89,30 +93,34 @@ ${descrizione}`, stato)}${htmlDelTasto(t)}</div>`;
 }
 
 /**
- * La riga sotto l'anteprima della news (spec 2026-11-30-news-in-evidenza-design.md): «Da leggere» o «Letta», con la
- * sua emoji, e l'icona del pulsante News, che dalla news non letta cambia (la cometa piena). Per ora la voce non le
- * mostra: chi le aggiunge passa questa struttura a `voceDelleNews`, e il resto del pannello non cambia.
+ * La riga di stato della news (spec 2026-11-30-news-in-evidenza-design.md, §4.2): «● Da leggere» o «✓ Letta», in
+ * piccolo, sopra il titolo come nel bot. Il simbolo è già nel testo del bundle.
  */
-export interface StatoDellaNews {
-  /** Il testo Markdown della riga di stato, con l'emoji se c'è (si aggiunge in coda all'anteprima). */
-  riga: string;
-  /** L'icona del pulsante News, senza estensione, in /icons/. */
-  icona?: string;
+export function rigaDiStatoDellaNews(letta: boolean): string {
+  return `-# ${testo(letta ? 'news.voce.stato.letta' : 'news.voce.stato.daleggere')}`;
 }
 
 /**
- * La voce News (OtherUI, VoceDelleNews): l'anteprima dell'ultima news senza nome né descrizione, perché ha già il suo
- * titolo in grassetto e la prima frase con «…»; il pulsante News a destra, che nella demo è spento come gli altri.
- * Il titolo e la frase sono quelli d'esempio della demo (`news.titolo`, `news.frase`), non una news del bot.
+ * La voce News (OtherUI, VoceDelleNews): la riga di stato, il titolo in grassetto e la prima frase con «…»; il pulsante
+ * News a destra, che si preme: da leggere è blu con l'emoji animata, letta è grigio con l'icona col bordo. Il titolo e
+ * la frase sono quelli della news della 2.8.0 (`news.titolo`, `news.frase`); la news intera si apre premendo News
+ * (`htmlDellaNews`), come /news.
  */
-function voceDelleNews(stato: Stato, news: StatoDellaNews | null = null): string {
-  const anteprima = `**${delSito('news.titolo')}**
-${delSito('news.frase')}${news ? `
-${news.riga}` : ''}`;
+function voceDelleNews(stato: Stato): string {
+  const anteprima = `${rigaDiStatoDellaNews(stato.newsLetta)}
+**${delSito('news.titolo')}**
+${delSito('news.frase')}`;
   const pulsante: Tasto = {
-    id: 'news', stile: 'primario', nome: delSito('news.titolo'), icona: news?.icona ?? 'news', spento: true,
+    id: 'news', stile: stato.newsLetta ? 'secondario' : 'primario', nome: delSito('news.titolo'),
+    immagine: htmlIconaDiNews(stato.newsLetta),
   };
   return `<div class="ui-voce">${td(anteprima, stato)}${htmlDelTasto(pulsante)}</div>`;
+}
+
+/** La news intera, in un effimero nuovo (/news): il titolo grande e il testo della 2.8.0 (`news.corpo`). */
+export function htmlDellaNews(stato: Stato): string {
+  return embed(`# ${delSito('news.titolo')}
+${delSito('news.corpo')}`, stato);
 }
 
 /** Una sezione (OtherUI.sezione): il titolo grande `# `, poi le voci con una linea piccola fra l'una e l'altra. */
@@ -129,13 +137,12 @@ function sezione(titolo: string, voci: string[], stato: Stato): string {
  * può essere solo chi guarda, che ha aperto una modale. Dopo Unlock list il pannello si ridisegna con l'esito in cima e
  * il suo divisore. In fondo uno spazio e la chiusura dei pannelli V2 (TTMEmbed.chiusuraV2): le tre emoji dei
  * separatori, il footer in grigio.
- * `news` è la riga di stato della news («Da leggere», «Letta»): per ora non c'è.
  */
-export function htmlDelPannello(stato: Stato, dopoLoSblocco = false, news: StatoDellaNews | null = null): string {
+export function htmlDelPannello(stato: Stato, dopoLoSblocco = false): string {
   const spento = (id: string, nome: string, icona: string, stile: Stile = 'primario'): Tasto =>
     ({ id, stile, nome: testo(nome), icona, spento: true });
   const info = [
-    voceDelleNews(stato, news),
+    voceDelleNews(stato),
     voce(spento('guide', 'tasklist.btn.other.guide', 'doc'), testo('tasklist.btn.other.guide.desc'), stato),
   ];
   const azioni: string[] = [];

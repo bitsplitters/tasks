@@ -12,7 +12,7 @@ import { escape } from '../src/components/home/demo/markdown.ts';
 import { testoDellaLista } from '../src/components/home/demo/regole.ts';
 import {
   PAGINE, bloccoDellaPrimaRiga, corpoDellUscita, corpoDellaModifica, corpoDellaPulizia, corpoDellaRiapertura,
-  dialogoDellUscita, htmlDelPiedeDellaGuida, htmlDellaGuida, nuovaDataProposta, primaDelDialogo,
+  dialogoDellUscita, htmlDelBloccoDellaNews, htmlDelPiedeDellaGuida, htmlDellaGuida, nuovaDataProposta, primaDelDialogo,
   problemaDellaNuovaData, riaperturaPronta, riapriNellActivity,
 } from '../src/components/home/demo/primariga.ts';
 import { rispostaDellEsito } from '../src/components/home/demo/testi.ts';
@@ -171,4 +171,16 @@ test("Reopen nell'Activity: tutto da fare; con New date i promemoria si spostano
   assert.deepEqual(spostata.lista.tasks[3].promemoria, { at: PROPOSTO + 86400, zona: ZONA });
   const tokyo = riapriNellActivity(s, { ...domani, zona: 'Asia/Tokyo' });
   assert.equal(tokyo.lista.tasks[3].promemoria?.zona, 'Asia/Tokyo');
+});
+
+test('la guida ha in cima il blocco della news: stato, titolo, frase e «Read the news»; letta, il testo intero', () => {
+  const html = htmlDellaGuida(S0);
+  assert.ok(html.indexOf('ui-guidanews') < html.indexOf('data-pagina="1"'));
+  const blocco = htmlDelBloccoDellaNews(S0);
+  assert.match(blocco, /<span class="sc-subtext">● Unread<\/span><strong>2\.8\.0 — Nudge a teammate in one click<\/strong>/);
+  assert.match(blocco, /data-k="d-news"><span class="ui-dlgbtesto">Read the news<\/span>/);
+  const letta = htmlDelBloccoDellaNews({ ...S0, newsLetta: true }, true);
+  assert.match(letta, /✓ Read<\/span>/);
+  assert.match(letta, /Now one click does it\./);
+  assert.doesNotMatch(letta, /d-news"/);
 });

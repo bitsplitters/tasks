@@ -81,6 +81,11 @@ export interface Stato {
    * messaggio nel canale e il tetto di 30 minuti per destinatario vengono da qui; Start over li azzera.
    */
   trilli: TrilloMandato[];
+  /**
+   * La news in evidenza (spec 2026-11-30-news-in-evidenza-design.md): letta, More e News smettono di segnalarla e la
+   * Guida dell'Activity perde la cometa. Un solo stato per i due tab; Start over lo azzera.
+   */
+  newsLetta: boolean;
 }
 
 /** Un trillo mandato: la posizione del task e l'owner a cui è andato (persona o ruolo). */
@@ -176,6 +181,7 @@ export function statoIniziale(lista: Lista = listaDellaDemo()): Stato {
     bloccata: false,
     inActivity: false,
     trilli: [],
+    newsLetta: false,
   };
 }
 

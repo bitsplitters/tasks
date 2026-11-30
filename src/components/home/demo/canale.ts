@@ -18,7 +18,7 @@ import {
 } from './componenti.ts';
 import { dentro, dopoIlClic, type Acceso, type Condiviso } from './condiviso.ts';
 import { markdown } from './markdown.ts';
-import { esitoDelPonte, htmlDellAnnullamento, htmlDelPannello, htmlDelPonte } from './messaggi.ts';
+import { esitoDelPonte, htmlDellAnnullamento, htmlDellaNews, htmlDelPannello, htmlDelPonte } from './messaggi.ts';
 import type { Stato } from './modello.ts';
 import {
   applicaOwner, applicaPromemoria, applicaTag, applicaWebhook, campiDellaNuovaData, campiDelPromemoria,
@@ -383,6 +383,10 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
       riapriTutti(b);
     } else if (k === 'b-more') {
       mostra(htmlDelPannello(stato()));
+    } else if (k === 'e-news') {
+      condiviso.leggiLaNews();
+      mostra(htmlDellaNews(stato()));
+      focusNelMessaggio();
     } else if (k === 'e-reopen') {
       chiudiIlPonte(riapriConfermato(stato()));
     } else if (k === 'e-newdate') {

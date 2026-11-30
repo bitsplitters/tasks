@@ -6,7 +6,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  esitoDelPonte, htmlDellAnnullamento, htmlDelPannello, htmlDelPonte,
+  esitoDelPonte, htmlDellAnnullamento, htmlDellaNews, htmlDelPannello, htmlDelPonte,
 } from '../src/components/home/demo/messaggi.ts';
 import { statoIniziale } from '../src/components/home/demo/modello.ts';
 import type { Stato } from '../src/components/home/demo/modello.ts';
@@ -74,11 +74,14 @@ const AZIONI = '<div class="ui-td ui-sezione"><span class="sc-h1">Actions</span>
 const GRANDE = '<div class="ui-linea ui-grande"></div>';
 const LINEA_PICCOLA = '<div class="ui-linea"></div>';
 
-/** La voce News della demo: il titolo in grassetto e la prima frase con «…», il pulsante News a destra, spento. */
-const NEWS = '<div class="ui-voce"><div class="ui-td"><strong>2.8.0 — Nudge the owner of a task</strong><br>' +
-  "A task has stalled and you don't want to write to its owner? The new Nudge button mentions them in the channel…" +
-  '</div><button type="button" class="sc-btn sc-blue" data-k="e-news" aria-label="2.8.0 — Nudge the owner of a task" ' +
-  'aria-disabled="true"><img src="/icons/news.png" alt=""></button></div>';
+/** La voce News della demo: la riga di stato, il titolo in grassetto e la prima frase con «…», il pulsante News a destra. */
+const TITOLO = '2.8.0 — Nudge a teammate in one click';
+const FRASE = '🤔 A task was waiting on someone, and reminding them meant writing in the chat and pointing at the list…';
+const NEWS = '<div class="ui-voce"><div class="ui-td"><span class="sc-subtext">● Unread</span>' +
+  `<strong>${TITOLO}</strong><br>${FRASE}</div>` +
+  `<button type="button" class="sc-btn sc-blue" data-k="e-news" aria-label="${TITOLO}">` +
+  '<picture><source media="(prefers-reduced-motion: reduce)" srcset="/icons/news_new_fermo.png">' +
+  '<img src="/icons/news_new.gif" alt="" draggable="false"></picture></button></div>';
 
 test("More: l'avviso, # Info con News e Guida, il divisore grande, # Azioni con Clone, Download, Seal e Delete", () => {
   const html = htmlDelPannello(statoIniziale());
@@ -89,7 +92,7 @@ test("More: l'avviso, # Info con News e Guida, il divisore grande, # Azioni con 
     `${INFO}${NEWS}${LINEA_PICCOLA}${guida}${GRANDE}${AZIONI}<div class="ui-voce">`), html);
   assert.ok(html.endsWith(CHIUSURA), html);
   assert.deepEqual(tasti(html), ['news', 'guide', 'clone', 'download', 'seal', 'delete']);
-  assert.equal(quante(html, 'aria-disabled="true"'), 6);
+  assert.equal(quante(html, 'aria-disabled="true"'), 5);
   assert.equal(quante(html, LINEA_PICCOLA), 4);
   assert.equal(quante(html, GRANDE), 1);
   assert.ok(html.indexOf(INFO) < html.indexOf(GRANDE) && html.indexOf(GRANDE) < html.indexOf(AZIONI));
@@ -108,7 +111,7 @@ test('More con la lista bloccata: in Azioni Unlock list, accesa, e Download; nie
     'list</strong><br><span class="sc-mention">@Sam</span> is editing the list: its buttons are off. If they closed ' +
     'without saving, turn it back on for everyone here.</div><button type="button" class="sc-btn sc-blue" ' +
     'data-k="e-unlock" aria-label="Unlock list"><img src="/icons/unlock.png" alt=""></button></div>'), html);
-  assert.equal(quante(html, 'aria-disabled="true"'), 4);
+  assert.equal(quante(html, 'aria-disabled="true"'), 3);
   assert.equal(quante(html, LINEA_PICCOLA), 3);
   assert.ok(html.endsWith(CHIUSURA));
 });
@@ -121,11 +124,18 @@ test("More dopo Unlock list: l'esito in cima con la sua linea, poi le sezioni, d
   assert.equal(quante(html, LINEA_PICCOLA), 5);
 });
 
-test("More: la riga di stato della news, quando arriva, sta sotto l'anteprima e cambia l'icona del pulsante", () => {
-  const html = htmlDelPannello(statoIniziale(), false, { riga: '-# New', icona: 'news-border' });
-  assert.ok(html.includes('…<span class="sc-subtext">New</span></div><button type="button" class="sc-btn sc-blue" ' +
-    'data-k="e-news" aria-label="2.8.0 — Nudge the owner of a task" aria-disabled="true">' +
-    '<img src="/icons/news-border.png" alt=""></button>'), html);
-  // Senza la riga il pannello è quello di sempre.
-  assert.equal(htmlDelPannello(statoIniziale(), false, null), htmlDelPannello(statoIniziale()));
+test("More con la news letta: «✓ Read» sopra il titolo, News grigio con l'icona col bordo", () => {
+  const html = htmlDelPannello({ ...statoIniziale(), newsLetta: true });
+  assert.ok(html.includes(`<span class="sc-subtext">✓ Read</span><strong>${TITOLO}</strong>`), html);
+  assert.ok(html.includes(`<button type="button" class="sc-btn" data-k="e-news" aria-label="${TITOLO}">` +
+    '<img src="/icons/news_border.png" alt=""></button>'), html);
+  assert.doesNotMatch(html, /Unread|news_new/);
+});
+
+test('la news aperta da News: titolo grande e testo della 2.8.0, con la citazione e il Trillo', () => {
+  const html = htmlDellaNews(statoIniziale());
+  assert.match(html, new RegExp(`<span class="sc-h1">${TITOLO}</span>`));
+  assert.match(html, /<span class="sc-quote">🤔 <strong>A task was waiting on someone, and reminding them meant/);
+  assert.match(html, /Now one click does it\./);
+  assert.match(html, /📳 <strong>Nudge:<\/strong> press <strong>Nudge<\/strong> under a list until it's blue/);
 });

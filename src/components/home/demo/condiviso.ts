@@ -14,6 +14,11 @@ export interface Condiviso {
   /** Lo stato nuovo: ridisegna i due tab; «Start over» compare se la lista non è più quella di partenza. */
   cambia(stato: Stato): void;
   /**
+   * La news letta (spec 2026-11-30-news-in-evidenza-design.md): la cometa della Guida si spegne subito, More sotto la
+   * lista resta animato fino al disegno successivo, come nel bot.
+   */
+  leggiLaNews(): void;
+  /**
    * Il fumetto del tab aperto, in HTML (markdown.ts): sopra l'elemento dato (sotto, se sopra non c'è spazio), con la
    * testa della mascotte nell'umore dato (umoreDelFumetto).
    */
