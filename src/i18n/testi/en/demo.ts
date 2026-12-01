@@ -11,7 +11,7 @@ export const testi = {
   'tooltip.bulk': 'Edit the title and every task at once.',
   'tooltip.clean': 'Clear away the completed tasks.',
   'tooltip.reopen': 'Bring every completed task back to to-do.',
-  'tooltip.more': 'Clone, download, seal or delete the list, plus the guide to every button.',
+  'tooltip.more': 'The latest news and the guide to every button, then clone, download, seal or delete the list.',
   // La seconda riga e il pannello dell'Activity
   'tooltip.nudge': 'Nudge the owner of a task: a message in the channel reminds them, and the list stays as it is.',
   'tooltip.content': 'Edit or delete a task.',
@@ -28,6 +28,7 @@ export const testi = {
   'tooltip.people.nome': 'People here',
   'tooltip.people': "Who's working on the list right now.",
   'tooltip.settings': 'Your theme and text size, just for you.',
+  'tooltip.news': 'The latest news from TTM. The comet runs until you read it.',
 
   // Il client Discord in questa lingua
   'discord.annulla': 'Cancel',

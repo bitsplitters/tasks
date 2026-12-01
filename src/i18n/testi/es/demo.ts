@@ -7,7 +7,7 @@ export const testi = {
   'tooltip.bulk': 'Edita el título y todas las tareas a la vez.',
   'tooltip.clean': 'Quita las tareas completadas.',
   'tooltip.reopen': 'Devuelve a pendiente todas las tareas completadas.',
-  'tooltip.more': 'Clona, descarga, sella o elimina la lista, y la guía de cada botón.',
+  'tooltip.more': 'La última novedad y la guía de cada botón; luego clona, descarga, sella o elimina la lista.',
   // La segunda fila y el panel de la Activity
   'tooltip.nudge': 'Recuerda la tarea a su propietario: un mensaje en el canal lo menciona y la lista no cambia.',
   'tooltip.content': 'Edita o elimina una tarea.',
@@ -24,6 +24,7 @@ export const testi = {
   'tooltip.people.nome': 'Quién está aquí',
   'tooltip.people': 'Quién está trabajando en la lista ahora mismo.',
   'tooltip.settings': 'Tu tema y el tamaño del texto, solo para ti.',
+  'tooltip.news': 'La última novedad de TTM. El cometa gira hasta que la lees.',
 
   // El cliente de Discord en este idioma
   'discord.annulla': 'Cancelar',

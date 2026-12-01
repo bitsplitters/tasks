@@ -7,7 +7,7 @@ export const testi = {
   'tooltip.bulk': 'Bearbeite den Titel und alle Aufgaben auf einmal.',
   'tooltip.clean': 'Entferne die erledigten Aufgaben.',
   'tooltip.reopen': 'Setze jede erledigte Aufgabe wieder auf „zu tun“.',
-  'tooltip.more': 'Klone, lade herunter, versiegle oder lösche die Liste, dazu die Anleitung zu jedem Button.',
+  'tooltip.more': 'Die letzte Neuigkeit und die Anleitung zu jedem Button, dann klone, lade herunter, versiegle oder lösche die Liste.',
   // Die zweite Zeile und das Panel der Activity
   'tooltip.nudge': 'Erinnere den Besitzer an seine Aufgabe: Eine Nachricht im Kanal erwähnt ihn, die Liste bleibt unverändert.',
   'tooltip.content': 'Bearbeite oder lösche eine Aufgabe.',
@@ -24,6 +24,7 @@ export const testi = {
   'tooltip.people.nome': 'Wer ist da',
   'tooltip.people': 'Wer gerade an der Liste arbeitet.',
   'tooltip.settings': 'Dein Design und deine Textgröße, nur für dich.',
+  'tooltip.news': 'Die letzte Neuigkeit von TTM. Der Komet kreist, bis du sie liest.',
 
   // Der Discord-Client in dieser Sprache
   'discord.annulla': 'Abbrechen',

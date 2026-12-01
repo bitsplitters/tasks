@@ -8,7 +8,7 @@ export const testi = {
   'tooltip.bulk': 'Modifie le titre et toutes les tâches d’un coup.',
   'tooltip.clean': 'Fait disparaître les tâches terminées.',
   'tooltip.reopen': 'Remet à faire toutes les tâches terminées.',
-  'tooltip.more': 'Cloner, télécharger, sceller ou supprimer la liste, plus le guide de chaque bouton.',
+  'tooltip.more': 'La dernière nouveauté et le guide de chaque bouton, puis cloner, télécharger, sceller ou supprimer la liste.',
   // La deuxième ligne et le panneau de l'Activity
   'tooltip.nudge': 'Rappelle sa tâche à son propriétaire : un message dans le salon le mentionne, la liste ne change pas.',
   'tooltip.content': 'Modifier ou supprimer une tâche.',
@@ -25,6 +25,7 @@ export const testi = {
   'tooltip.people.nome': 'Personnes ici',
   'tooltip.people': 'Qui travaille sur la liste en ce moment.',
   'tooltip.settings': 'Ton thème et la taille du texte, rien que pour toi.',
+  'tooltip.news': 'La dernière nouveauté de TTM. La comète tourne jusqu\'à ce que tu la lises.',
 
   // Le client Discord dans cette langue
   'discord.annulla': 'Annuler',
