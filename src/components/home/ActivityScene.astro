@@ -66,6 +66,11 @@ const notaDiUscita = escape(testo('activity.exit.hint', '\u0000'))
             </span>
             <span>{testo('activity.here.list', qui.length)}</span>
           </button>
+          {/* News: grigio, la sola icona; la cometa gira finché la news non è letta (news in evidenza nell'Activity, ripensata il 2026-12-01) */}
+          <button
+            type="button" class="sc-abtn sc-newsbtn news-nuova" data-k="a-news" data-tt="ac-news"
+            aria-label={inCima.news.nome}
+          ><img src={icona('news')} alt="" /></button>
           <button
             type="button" class="sc-abtn sc-gear" data-k="a-settings" data-tt="ac-settings"
             aria-label={inCima.settings.nome}
@@ -90,7 +95,7 @@ const notaDiUscita = escape(testo('activity.exit.hint', '\u0000'))
       <div class="sc-afirst">
         {primaRigaActivity().map((p) => (
           <button
-            type="button" class:list={['sc-abtn', { 'sc-blue': p.k !== 'exit', 'news-nuova': p.k === 'guide' }]}
+            type="button" class:list={['sc-abtn', { 'sc-blue': p.k !== 'exit' }]}
             data-k={`a-${p.k}`}
             data-tt={`ac-${p.k}`} aria-label={p.nome}
           ><img src={icona(p.icona)} alt="" /></button>

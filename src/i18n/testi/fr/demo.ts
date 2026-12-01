@@ -1,6 +1,6 @@
 // Les textes de la démo de la home et des vidéos en français : les mêmes clés que src/i18n/testi/en/demo.ts. Ceux du
 // bot sont dans src/components/home/demo/testi/.
-export const fonte = '0a5ec37760b8';
+export const fonte = 'da8aad24ac5a';
 
 export const testi = {
   // Ce que font les boutons, dans les infobulles : la première ligne du salon
@@ -45,7 +45,6 @@ export const testi = {
   'news.titolo': '2.8.0 — Un Wizz en un clic',
   'news.frase': '🤔 Une tâche attendait quelqu\'un, et pour le lui rappeler il fallait écrire dans le chat et montrer la liste…',
   'news.corpo': '> 🤔 **Une tâche attendait quelqu\'un, et pour le lui rappeler il fallait écrire dans le chat et montrer la liste.**\n\nDésormais, un clic suffit.\n📳 **Wizz :** appuie sur **Wizz** sous une liste jusqu\'à ce qu\'il soit bleu, puis choisis une tâche qui a un propriétaire. TTM mentionne le propriétaire dans le salon, avec la tâche. Un Wizz toutes les 30 minutes pour la même personne dans une liste, et le nettoyage des notifications le laisse en place jusqu\'à ce que la tâche soit faite.',
-  'news.leggi': 'Lire la nouveauté',
   // L'Activity, il Trillo partito dal pannello del task
   'nudgeSent': 'Wizz envoyé',
 

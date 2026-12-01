@@ -197,6 +197,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.btn.clean': 'Clean the list',
   'activity.btn.reopen': 'Reopen all',
   'activity.btn.exit': 'Exit',
+  'activity.btn.news': 'News',
   'activity.btn.settings': 'Settings',
   'activity.here.list': '{0, plural, one {# person in this list} other {# people in this list}}',
   'activity.panel.choose': 'Choose what to change in task {0}',

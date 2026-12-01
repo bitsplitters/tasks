@@ -73,7 +73,7 @@ export function disegnaLista(radice: HTMLElement, stato: Stato): void {
     attributo(b, 'data-empty', pct === 0 ? '' : null);
   });
   if (nellaPagina) {
-    cometaDellaGuida(radice, stato);
+    cometaDellaNews(radice, stato);
     posizionaPannello(radice);
     return;
   }
@@ -97,9 +97,9 @@ export function disegnaLista(radice: HTMLElement, stato: Stato): void {
   if (stato.inActivity) apriSelettore(radice, false);
 }
 
-/** La cometa sul bordo della Guida dell'Activity: gira finché la news non è letta (classe `news-nuova`, scene.css). */
-export function cometaDellaGuida(win: HTMLElement, stato: Stato): void {
-  win.querySelector('[data-k="a-guide"]')?.classList.toggle('news-nuova', !stato.newsLetta);
+/** La cometa sul bordo del pulsante News in alto a destra nell'Activity: gira finché la news non è letta (classe `news-nuova`, scene.css). */
+export function cometaDellaNews(win: HTMLElement, stato: Stato): void {
+  win.querySelector('[data-k="a-news"]')?.classList.toggle('news-nuova', !stato.newsLetta);
 }
 
 /** Il menu del selettore aperto o chiuso. */

@@ -114,29 +114,13 @@ export function corpoDellaModifica(stato: Stato, n: number): string {
     markdown(legendaDeiNomi(), contestoDellActivity(stato));
 }
 
-/**
- * Il blocco della news in cima alla Guida (GuideDialog, piano 2026-11-30-news-in-evidenza.md, Lotto 6): la riga di
- * stato, il titolo in grassetto e la prima frase, col pulsante «Leggi la news». Letta la news, al posto
- * dell'anteprima c'è il testo intero e il pulsante non serve più: la news si legge dove la si apre.
- */
-export function htmlDelBloccoDellaNews(stato: Stato, intera = false): string {
-  const c = contestoDellActivity(stato);
-  const riga = `${testo(stato.newsLetta ? 'news.voce.stato.letta' : 'news.voce.stato.daleggere')}`;
-  if (intera) {
-    return `<div class="ui-guidanews" data-k="d-newsblocco"><div class="ui-td">` +
-      `${markdown(`${riga}
-# ${delSito('news.titolo')}
-${delSito('news.corpo')}`, c)}</div></div>`;
-  }
-  return `<div class="ui-guidanews" data-k="d-newsblocco"><div class="ui-td">` +
-    `${markdown(`${riga}
-**${delSito('news.titolo')}**
-${delSito('news.frase')}`, c)}</div>` +
-    `<button type="button" class="sc-abtn sc-blue" data-k="d-news"><span class="ui-dlgbtesto">` +
-    `${escape(delSito('news.leggi'))}</span></button></div>`;
+/** La news intera nella finestra del pulsante News: il titolo in grassetto e il testo (news.titolo, news.corpo). */
+export function htmlDellaNews(stato: Stato): string {
+  return `<div class="ui-dlgtesto">${markdown(`**${delSito('news.titolo')}**
+${delSito('news.corpo')}`, contestoDellActivity(stato))}</div>`;
 }
 
-/** La guida (GuideDialog): il blocco della news, poi le pagine una sull'altra, la prima in vista; a pagina 4 la legenda della prima riga. */
+/** La guida (GuideDialog): le pagine una sull'altra, la prima in vista; a pagina 4 la legenda della prima riga. */
 export function htmlDellaGuida(stato: Stato): string {
   const c = contestoDellActivity(stato);
   const legenda = '<ul class="ui-legenda" role="list">' + LEGENDA.map(([icona, nome]) =>
@@ -145,7 +129,7 @@ export function htmlDellaGuida(stato: Stato): string {
   const fogli = Array.from({ length: PAGINE }, (_, i) => i + 1).map((n) =>
     `<div class="ui-foglio" data-pagina="${n}"${n === 1 ? ' data-current' : ''}>` +
     `${markdown(testo(`activity.guide.${n}`), c)}${n === 4 ? legenda : ''}</div>`);
-  return `<div class="ui-dlgtesto">${htmlDelBloccoDellaNews(stato)}<div class="ui-guida">${fogli.join('')}</div></div>`;
+  return `<div class="ui-dlgtesto"><div class="ui-guida">${fogli.join('')}</div></div>`;
 }
 
 /** Il fondo della guida: ‹ spenta a pagina 1, › all'ultima, in mezzo il numero della pagina. */
@@ -190,7 +174,7 @@ export function riapriNellActivity(stato: Stato, q: Quando | null): Stato {
 
 /** I data-k dei pulsanti della prima riga, che montaPrimaRiga prende in carico. */
 export const TASTI_DELLA_PRIMA_RIGA: ReadonlySet<string> =
-  new Set(['a-guide', 'a-edit', 'a-clean', 'a-reopen', 'a-exit']);
+  new Set(['a-news', 'a-guide', 'a-edit', 'a-clean', 'a-reopen', 'a-exit']);
 
 /** Quanto il bot ci mette a rispondere a Clean, Reopen ed Exit: intanto i puntini sul pulsante premuto (useRun). */
 const ATTESA_MS = 400;
@@ -283,11 +267,24 @@ export function montaPrimaRiga(scena: HTMLElement, condiviso: Condiviso,
       clic: (id) => {
         if (id === 'prev') volta(pagina - 1);
         else if (id === 'next') volta(pagina + 1);
-        else if (id === 'news') {
-          condiviso.leggiLaNews();
-          const blocco = dove.querySelector<HTMLElement>('[data-k="d-newsblocco"]');
-          if (blocco) blocco.outerHTML = htmlDelBloccoDellaNews(condiviso.stato(), true);
-        }
+      },
+      chiusura: dimentica,
+    });
+  }
+
+  /**
+   * La news in evidenza (ripensata il 2026-12-01): il pulsante in alto a destra apre la finestra con il titolo in
+   * grassetto e il testo intero, e la segna letta: la cometa si spegne e, nel canale, More e News.
+   */
+  function news(apritore: HTMLElement): void {
+    condiviso.leggiLaNews();
+    chiudiIlDialogo = apriDialogo(dove, {
+      titolo: testo('activity.btn.news'),
+      corpo: htmlDellaNews(condiviso.stato()),
+      piede: [{ id: 'close', testo: testo('activity.dialog.close'), stile: 'grigio' }],
+    }, apritore, {
+      clic: (id) => {
+        if (id === 'close') chiudiDialogo();
       },
       chiusura: dimentica,
     });
@@ -465,6 +462,7 @@ export function montaPrimaRiga(scena: HTMLElement, condiviso: Condiviso,
     if (attesa) return;
     alla.chiudiIlPannello();
     switch (b.dataset.k) {
+      case 'a-news': return news(b);
       case 'a-guide': return guida(b);
       case 'a-edit': return modifica(b);
       case 'a-clean': return pulizia(b);

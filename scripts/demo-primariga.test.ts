@@ -4,6 +4,7 @@
  * activity/src/features/dialogs, la guida, New date di Reopen all. Si lancia dalla radice:
  * node --test "scripts/*.test.ts".
  */
+import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { PROPOSTO, ZONA, posizione, statoIniziale } from '../src/components/home/demo/modello.ts';
@@ -12,9 +13,11 @@ import { escape } from '../src/components/home/demo/markdown.ts';
 import { testoDellaLista } from '../src/components/home/demo/regole.ts';
 import {
   PAGINE, bloccoDellaPrimaRiga, corpoDellUscita, corpoDellaModifica, corpoDellaPulizia, corpoDellaRiapertura,
-  dialogoDellUscita, htmlDelBloccoDellaNews, htmlDelPiedeDellaGuida, htmlDellaGuida, nuovaDataProposta, primaDelDialogo,
+  dialogoDellUscita, htmlDelPiedeDellaGuida, htmlDellaGuida, htmlDellaNews, TASTI_DELLA_PRIMA_RIGA, nuovaDataProposta, primaDelDialogo,
   problemaDellaNuovaData, riaperturaPronta, riapriNellActivity,
 } from '../src/components/home/demo/primariga.ts';
+import { cometaDellaNews } from '../src/components/home/scene-dom.ts';
+import { tooltipDellaDemo } from '../src/components/home/scene-data.ts';
 import { rispostaDellEsito } from '../src/components/home/demo/testi.ts';
 
 /** La riga della persona nuova (2.5.0), col link alla guida: lo stesso testo della legenda delle modali. */
@@ -23,6 +26,7 @@ const REGOLE = '<span class="sc-subtext">Someone new: add them using the <strong
   'target="_blank" rel="noopener">How to write the list</a></span>';
 
 const S0 = statoIniziale();
+const TOOLTIP = tooltipDellaDemo();
 const TUTTI = ['1', '2', '2.1', '3', '4'];
 /** La lista della demo coi soli task di `fatti` completati. */
 const conFatti = (fatti: readonly string[], s: Stato = S0): Stato => ({
@@ -173,14 +177,38 @@ test("Reopen nell'Activity: tutto da fare; con New date i promemoria si spostano
   assert.equal(tokyo.lista.tasks[3].promemoria?.zona, 'Asia/Tokyo');
 });
 
-test('la guida ha in cima il blocco della news: stato, titolo, frase e «Read the news»; letta, il testo intero', () => {
+test('la guida non ha più la news: né il blocco né il pulsante «Read the news»', () => {
   const html = htmlDellaGuida(S0);
-  assert.ok(html.indexOf('ui-guidanews') < html.indexOf('data-pagina="1"'));
-  const blocco = htmlDelBloccoDellaNews(S0);
-  assert.match(blocco, /● Unread<br><strong>2\.8\.0 — Nudge a teammate in one click<\/strong>/);
-  assert.match(blocco, /data-k="d-news"><span class="ui-dlgbtesto">Read the news<\/span>/);
-  const letta = htmlDelBloccoDellaNews({ ...S0, newsLetta: true }, true);
-  assert.match(letta, /✓ Read<span class="sc-h1">/);
-  assert.match(letta, /Now one click does it\./);
-  assert.doesNotMatch(letta, /d-news"/);
+  assert.doesNotMatch(html, /ui-guidanews|d-news|Read the news|Nudge a teammate/);
+  assert.ok(html.startsWith('<div class="ui-dlgtesto"><div class="ui-guida">'));
+});
+
+test('la finestra del pulsante News: il titolo in grassetto e il testo intero', () => {
+  const html = htmlDellaNews(S0);
+  assert.match(html, /<strong>2\.8\.0 — Nudge a teammate in one click<\/strong>/);
+  assert.match(html, /Now one click does it\./);
+  assert.doesNotMatch(html, /Unread|Read<|d-news/);
+});
+
+test("il pulsante News in alto a destra: tra «chi c'è» e la rotella, solo icona, cometa; il clic lo prende la prima riga", () => {
+  const sorgente = readFileSync(new URL('../src/components/home/ActivityScene.astro', import.meta.url), 'utf8');
+  const tools = sorgente.slice(sorgente.indexOf('class="sc-atools"'));
+  assert.ok(tools.indexOf('data-k="a-people"') < tools.indexOf('data-k="a-news"'));
+  assert.ok(tools.indexOf('data-k="a-news"') < tools.indexOf('data-k="a-settings"'));
+  assert.match(tools, /class="sc-abtn sc-newsbtn news-nuova" data-k="a-news" data-tt="ac-news"/);
+  assert.match(tools, /<img src=\{icona\('news'\)\} alt="" \/>/);
+  assert.doesNotMatch(sorgente, /'news-nuova': p\.k === 'guide'/);
+  assert.ok(TASTI_DELLA_PRIMA_RIGA.has('a-news'));
+  assert.equal(TOOLTIP['ac-news'].nome, 'News');
+  assert.equal(TOOLTIP['ac-news'].testo, 'The latest news from TTM. The comet runs until you read it.');
+});
+
+test('la cometa sul pulsante News gira finché la news non è letta', () => {
+  const classi = new Set<string>(['news-nuova']);
+  const bottone = { classList: { toggle: (c: string, on: boolean) => (on ? classi.add(c) : classi.delete(c)) } };
+  const win = { querySelector: (q: string) => (q === '[data-k="a-news"]' ? bottone : null) } as unknown as HTMLElement;
+  cometaDellaNews(win, S0);
+  assert.ok(classi.has('news-nuova'));
+  cometaDellaNews(win, { ...S0, newsLetta: true });
+  assert.ok(!classi.has('news-nuova'));
 });

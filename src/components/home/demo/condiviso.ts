@@ -14,7 +14,7 @@ export interface Condiviso {
   /** Lo stato nuovo: ridisegna i due tab; «Start over» compare se la lista non è più quella di partenza. */
   cambia(stato: Stato): void;
   /**
-   * La news letta (spec 2026-11-30-news-in-evidenza-design.md): la cometa della Guida si spegne subito, More sotto la
+   * La news letta (spec 2026-11-30-news-in-evidenza-design.md): la cometa del pulsante News in alto a destra nell'Activity si spegne subito (ripensata il 2026-12-01), More sotto la
    * lista resta animato fino al disegno successivo, come nel bot.
    */
   leggiLaNews(): void;

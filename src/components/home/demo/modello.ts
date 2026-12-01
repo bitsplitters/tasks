@@ -83,7 +83,7 @@ export interface Stato {
   trilli: TrilloMandato[];
   /**
    * La news in evidenza (spec 2026-11-30-news-in-evidenza-design.md): letta, More e News smettono di segnalarla e la
-   * Guida dell'Activity perde la cometa. Un solo stato per i due tab; Start over lo azzera.
+   * pulsante News in alto a destra nell'Activity perde la cometa (ripensata il 2026-12-01). Un solo stato per i due tab; Start over lo azzera.
    */
   newsLetta: boolean;
 }
