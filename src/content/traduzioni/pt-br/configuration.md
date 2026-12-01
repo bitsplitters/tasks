@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personalize notificações, histórico, lembretes, fuso horário e permissões com /config app."
-fonte: 6d2d54ad193f
+fonte: b6df924ef1ee
 ---
 
 Execute o comando:
@@ -37,14 +37,14 @@ Uma lista assume a mudança na próxima vez que for atualizada. De qualquer modo
 
 ## Modo de notificação
 
-Controla quanto ruído de notificações o bot deixa no canal quando as tarefas são selecionadas:
+Controla quantas notificações o bot deixa no canal quando as listas são usadas (marcações, proprietários, tags, chamadas de atenção, listas novas):
 
 | Opção | Comportamento |
 | :--- | :--- |
 | Excluir todas as notificações exceto a última | Exclui todas as notificações, menos a mais recente. |
 | Excluir todas as notificações exceto as duas últimas | Exclui todas, menos as duas últimas. |
 | Não excluir nenhuma notificação | Nunca exclui as notificações. |
-| Notificações desativadas | Não publica nenhuma notificação de seleção de tarefas. |
+| Notificações desativadas | Não publica nenhuma dessas notificações. |
 
 Quando uma marcação conclui a lista inteira, a notificação dela diz **Lista concluída** embaixo de quem marcou, e o [tópico do histórico](#history-tracking) também.
 

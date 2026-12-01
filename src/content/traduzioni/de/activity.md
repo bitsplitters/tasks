@@ -1,7 +1,7 @@
 ---
 title: "Die Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: 99d19a720890
+fonte: 2c73b8644ee8
 ---
 
 Probiere den Activity-Modus: flüssiger und frei von den Grenzen der Textkanäle, ideal für längere oder gemeinsame Arbeitssitzungen.
@@ -38,7 +38,7 @@ Der Button folgt den Regeln der restlichen Liste, etwa den [synchronisierten Ber
 
 Solange eine Liste in der Activity ist, behält ihre Nachricht einen einzigen Button, **Activity beitreten** <img class="inline-ic" src="/icons/activity.png" alt="" />, und die letzte Zeile sagt <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *An dieser Liste wird gerade in der Activity gearbeitet*. Auch das **Beitreten** von Discord im Profil einer Person, die drin ist, funktioniert. In der Zwischenzeit ändert nichts die Liste vom Kanal aus.
 
-Um jemanden dazuzuholen, drücke **Einladen**, oben rechts auf der Startseite und in jeder Liste, neben den Anwesenden. Discord öffnet sein eigenes Fenster, in dem du Freunde oder einen Kanal wählst, an die die Einladung geht.
+Um jemanden dazuzuholen, drücke **Einladen** <img class="inline-ic" src="/icons/invite.png" alt="" />, oben rechts auf der Startseite und in jeder Liste, neben den Anwesenden. Discord öffnet sein eigenes Fenster, in dem du Freunde oder einen Kanal wählst, an die die Einladung geht.
 
 Dafür braucht es die Discord-Berechtigung *Einladung erstellen* im Kanal: Fehlt sie, sagt dir TTM das am Button und wie ein Administrator sie gewährt.
 

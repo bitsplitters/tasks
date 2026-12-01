@@ -40,7 +40,7 @@ The button follows the rules of the rest of the list, such as the [permissions s
 
 While a list is in the Activity, its message keeps a single button, **Join the Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, and the last line says <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *This list is being worked on in the Activity*. Discord's **Join**, on the profile of someone inside, works too. Nothing changes the list from the channel meanwhile.
 
-To bring someone in, press **Invite**, at the top right of the home and of every list, next to who is there. Discord opens its own window, where you pick friends or a channel to send the invite to.
+To bring someone in, press **Invite** <img class="inline-ic" src="/icons/invite.png" alt="" />, at the top right of the home and of every list, next to who is there. Discord opens its own window, where you pick friends or a channel to send the invite to.
 
 It needs Discord's *Create Invite* permission on the channel: without it, TTM tells you so on the button, and how an administrator grants it.
 

@@ -1,7 +1,7 @@
 ---
 title: "La Activity"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 99d19a720890
+fonte: 2c73b8644ee8
 ---
 
 Prueba el modo Activity: más fluido y libre de los límites de los canales de texto, ideal para sesiones de trabajo largas o colaborativas.
@@ -38,7 +38,7 @@ El botón sigue las reglas del resto de la lista, como los [permisos sincronizad
 
 Mientras una lista está en la Activity, su mensaje conserva un único botón, **Entrar a la Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, y la última línea dice <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Se está trabajando en esta lista en la Activity*. El **Unirse** de Discord, en el perfil de alguien que está dentro, también funciona. Mientras tanto, nada cambia la lista desde el canal.
 
-Para traer a alguien, presiona **Invitar**, arriba a la derecha del inicio y de cada lista, junto a quienes están allí. Discord abre su propia ventana, donde eliges amigos o un canal al que enviar la invitación.
+Para traer a alguien, presiona **Invitar** <img class="inline-ic" src="/icons/invite.png" alt="" />, arriba a la derecha del inicio y de cada lista, junto a quienes están allí. Discord abre su propia ventana, donde eliges amigos o un canal al que enviar la invitación.
 
 Necesita el permiso *Crear invitación* de Discord en el canal: sin él, TTM te lo dice en el botón y te explica cómo puede concedértelo un administrador.
 

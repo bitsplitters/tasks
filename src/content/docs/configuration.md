@@ -38,14 +38,14 @@ A list picks up the change the next time it's updated. Either way the [progress 
 
 ## Notification mode
 
-Controls how much notification noise the bot leaves in the channel when tasks are selected:
+Controls how many notifications the bot leaves in the channel when the lists are used (ticks, owners, tags, nudges, new lists):
 
 | Option | Behaviour |
 | :--- | :--- |
 | Keep last only | Delete all notifications except the most recent one. |
 | Keep last two | Delete all except the last two. |
 | Keep all | Never delete notifications. |
-| Disabled | Don't post task-selection notifications at all. |
+| Disabled | Don't post these notifications at all. |
 
 When a tick completes the whole list, its notification says **List completed** under who ticked it, and so does the [history thread](#history-tracking).
 

@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: 6d2d54ad193f
+fonte: b6df924ef1ee
 ---
 
 Lance la commande :
@@ -37,14 +37,14 @@ Une liste prend en compte le changement à sa prochaine mise à jour. Dans les d
 
 ## Mode de notification
 
-Contrôle combien de bruit de notifications le bot laisse dans le salon quand des tâches sont sélectionnées :
+Contrôle combien de notifications le bot laisse dans le salon quand les listes sont utilisées (coches, propriétaires, tags, Wizz, nouvelles listes) :
 
 | Option | Comportement |
 | :--- | :--- |
 | Supprimer toutes les notifications sauf la dernière | Supprime toutes les notifications sauf la plus récente. |
 | Supprimer toutes les notifications sauf les deux dernières | Supprime toutes les notifications sauf les deux dernières. |
 | Ne supprimer aucune notification | Ne supprime jamais les notifications. |
-| Notifications désactivées | Ne publie aucune notification de sélection de tâche. |
+| Notifications désactivées | Ne publie aucune de ces notifications. |
 
 Quand un cochage termine toute la liste, sa notification indique **Liste terminée** sous le nom de la personne qui a coché, et le [fil de l'historique](#history-tracking) aussi.
 
