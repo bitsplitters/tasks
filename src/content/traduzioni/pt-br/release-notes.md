@@ -1,7 +1,7 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: d99e9c1f87fa
+fonte: 6e70e29dea3e
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
@@ -15,7 +15,7 @@ Released 2026-12-01
 - **Conteúdo sai do canal** — para mudar ou excluir uma tarefa no canal, use **Atualização em bloco**; na Activity, **Conteúdo** continua. Em uma lista publicada antes da 2.8.0, o botão antigo redesenha a fileira nova e diz aonde ir. O tutorial e o Guia também usam **Atualização em bloco**. Veja [Atualização em bloco](/docs/the-task-list/#bulk-update).
 - **Links e emojis pelo nome** — na **Atualização em bloco**, em **Editar a lista** e em **Conteúdo** da Activity, um link aparece como `[texto](🔗1)` e um emoji do servidor como `:nome:`; ao salvar, voltam a ser o endereço e o código. Uma lista com muitos links que não cabia no formulário agora abre e salva. Veja [Links e emojis pelo nome](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Mais em duas seções** — **Mais** abre com **Info**: a última novidade, com o título e a primeira frase, depois o **Guia**. Em seguida vêm as **Ações**: Desbloquear, Clonar, Download, Selar e Excluir. **News** abre a novidade em uma mensagem nova, e o painel continua. Veja [O que há em Mais](/docs/the-task-list/#whats-inside-more).
-- **Novidades que você não perde** — quando sai uma novidade, **Mais** sob as listas se acende até alguém do servidor abri-la. No painel, uma linha diz se você já leu: **News** fica azul e animado até você ler, cinza depois. A página inicial do `/help` mostra a mesma novidade embaixo. Na Activity, um cometa gira em volta de **Guia** até você ler, e a novidade fica no topo do Guia. Para deixar **Mais** parado, desligue [Aviso de novidades](/docs/configuration/#news-notification) em `/config app`.
+- **Novidades que você não perde** — quando sai uma novidade, **Mais** sob as listas se acende até alguém do servidor abri-la. No painel, uma linha diz se você já leu: **News** fica azul e animado até você ler, cinza depois. A página inicial do `/help` mostra a mesma novidade embaixo. Na Activity, a novidade tem o próprio botão **News** no canto superior direito, com um cometa em volta até você ler. Para deixar **Mais** parado, desligue [Aviso de novidades](/docs/configuration/#news-notification) em `/config app`.
 
 ### Bugs corrigidos
 

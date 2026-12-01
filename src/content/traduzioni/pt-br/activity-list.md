@@ -1,7 +1,7 @@
 ---
 title: "Trabalhando em uma lista na Activity"
 description: "As caixas, a primeira linha, o painel de uma tarefa (Chamar a atenção, Conteúdo, Proprietário, Tag, Lembrete e Webhook) e quem está editando o quê."
-fonte: c8f9fbc6a9a8
+fonte: 3f41a0591808
 ---
 
 Dentro da Activity, a lista é uma página própria: uma caixa na frente de cada tarefa, uma linha de botões no alto e um painel para cada tarefa. As regras são as do canal: proprietários, configurações do servidor, limites do plano. O que cada recurso faz: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/), [Ações da lista](/docs/list-actions/).
@@ -14,13 +14,13 @@ Esses botões agem sobre a lista inteira.
 
 | Botão | O que faz |
 | :--- | :--- |
-| **Guia** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Um guia curto da Activity, em cinco páginas. Abre com a última novidade no topo: *Não lida* ou *Lida* para você, o título, a primeira frase e um botão para ler tudo. Enquanto você não leu a última novidade, um cometa gira em volta do botão **Guia**. Com «reduzir movimento» ativado no dispositivo, a borda fica acesa e parada. |
+| **Guia** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Um guia curto da Activity, em cinco páginas. |
 | **Editar a lista** <img class="inline-ic" src="/icons/edit.png" alt="" /> | O título e a lista inteira como texto: veja [Editar a lista](#edit-the-list). |
 | **Limpar a lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Remove as tarefas concluídas: veja [Limpar a lista e Reabrir tudo](#clean-the-list-and-reopen-all). |
 | **Reabrir tudo** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Devolve as tarefas concluídas para pendentes; **Nova data** move os lembretes delas. |
 | **Sair** <img class="inline-ic" src="/icons/back.png" alt="" /> | Leva a lista de volta ao canal: veja [De volta ao canal](/docs/activity/#back-to-the-channel). |
 
-Acima da linha, **Início** leva você ao [início do canal](/docs/activity/#the-home-of-the-channel), e a engrenagem abre [as suas configurações](/docs/activity/#your-settings). Clonar, Download, Selar, Excluir e Desbloquear não estão aqui: eles [ficam no canal](/docs/activity/#what-stays-in-the-channel).
+Acima da linha, **Início** leva você ao [início do canal](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre a última novidade do TTM, e a engrenagem abre [as suas configurações](/docs/activity/#your-settings). Clonar, Download, Selar, Excluir e Desbloquear não estão aqui: eles [ficam no canal](/docs/activity/#what-stays-in-the-channel).
 
 ## Marcar uma tarefa
 

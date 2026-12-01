@@ -1,7 +1,7 @@
 ---
 title: "Trabajar con una lista en la Activity"
 description: "Las casillas, la primera fila, el panel de una tarea (Zumbido, Contenido, Propietario, Etiqueta, Recordatorio y Webhook) y quién está editando qué."
-fonte: c8f9fbc6a9a8
+fonte: 3f41a0591808
 ---
 
 Dentro de la Activity la lista es una página propia: una casilla delante de cada tarea, una fila de botones arriba y un panel para cada tarea. Las reglas son las del canal: propietarios, ajustes del servidor, límites del plan. Qué hace cada función: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/), [Acciones sobre la lista](/docs/list-actions/).
@@ -14,13 +14,13 @@ Estos botones actúan sobre toda la lista.
 
 | Botón | Qué hace |
 | :--- | :--- |
-| **Guía** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Una breve guía de la Activity, en cinco páginas. Se abre con la última novedad arriba: *Sin leer* o *Leída* para ti, su título, su primera frase y un botón para leerla entera. Mientras no hayas leído la última novedad, un cometa gira alrededor del botón **Guía**. Con «reducir movimiento» activado en el dispositivo, el borde queda encendido y quieto. |
+| **Guía** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Una breve guía de la Activity, en cinco páginas. |
 | **Editar la lista** <img class="inline-ic" src="/icons/edit.png" alt="" /> | El título y toda la lista como texto: consulta [Editar la lista](#edit-the-list). |
 | **Limpiar la lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Quita las tareas completadas: consulta [Limpiar la lista y Reabrir todo](#clean-the-list-and-reopen-all). |
 | **Reabrir todo** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Devuelve a pendientes las tareas completadas; **Nueva fecha** mueve sus recordatorios. |
 | **Salir** <img class="inline-ic" src="/icons/back.png" alt="" /> | Devuelve la lista al canal: consulta [Volver al canal](/docs/activity/#back-to-the-channel). |
 
-Sobre la fila, **Inicio** te lleva al [inicio del canal](/docs/activity/#the-home-of-the-channel) y el engranaje abre [tus ajustes](/docs/activity/#your-settings). Clonar, Descargar, Sellar, Eliminar y Desbloquear no están aquí: [se quedan en el canal](/docs/activity/#what-stays-in-the-channel).
+Sobre la fila, **Inicio** te lleva al [inicio del canal](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre la última novedad de TTM y el engranaje abre [tus ajustes](/docs/activity/#your-settings). Clonar, Descargar, Sellar, Eliminar y Desbloquear no están aquí: [se quedan en el canal](/docs/activity/#what-stays-in-the-channel).
 
 ## Marcar una tarea
 

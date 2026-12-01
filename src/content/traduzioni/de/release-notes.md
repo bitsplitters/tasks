@@ -1,7 +1,7 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: d99e9c1f87fa
+fonte: 6e70e29dea3e
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
@@ -15,7 +15,7 @@ Released 2026-12-01
 - **Inhalt verlässt den Kanal** — um im Kanal eine Aufgabe zu ändern oder zu löschen, nimm **Sammelbearbeitung**; in der Activity bleibt **Inhalt**. Auf einer Liste von vor 2.8.0 zeichnet der alte Knopf die neue Reihe und sagt dir, wohin. Auch das Tutorial und die Anleitung nutzen **Sammelbearbeitung**. Siehe [Sammelbearbeitung](/docs/the-task-list/#bulk-update).
 - **Links und Emojis per Name** — in der **Sammelbearbeitung**, in **Liste bearbeiten** und in **Inhalt** der Activity steht ein Link als `[Text](🔗1)` und ein Server-Emoji als `:name:`; beim Speichern werden daraus wieder Adresse und Code. Eine Liste mit vielen Links, die nicht ins Formular passte, öffnet und speichert jetzt. Siehe [Links und Emojis per Name](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Mehr in zwei Bereichen** — **Mehr** beginnt mit **Infos**: die letzte Neuigkeit mit Titel und erstem Satz, dann die **Anleitung**. Danach kommen die **Aktionen**: Entsperren, Klonen, Download, Versiegeln und Löschen. **News** öffnet die Neuigkeit in einer neuen Nachricht, und das Feld bleibt. Siehe [Was in Mehr steckt](/docs/the-task-list/#whats-inside-more).
-- **Neuigkeiten, die du nicht verpasst** — erscheint eine Neuigkeit, leuchtet **Mehr** unter den Listen, bis jemand auf dem Server sie öffnet. Im Feld sagt eine Zeile, ob du sie gelesen hast: **News** ist blau und animiert, bis du sie liest, danach grau. Die Startseite von `/help` zeigt dieselbe Neuigkeit unten. In der Activity läuft ein Komet um **Anleitung**, bis du sie liest, und die Neuigkeit steht oben in der Anleitung. Damit **Mehr** ruhig bleibt, schalte [Hinweis auf Neuigkeiten](/docs/configuration/#news-notification) in `/config app` aus.
+- **Neuigkeiten, die du nicht verpasst** — erscheint eine Neuigkeit, leuchtet **Mehr** unter den Listen, bis jemand auf dem Server sie öffnet. Im Feld sagt eine Zeile, ob du sie gelesen hast: **News** ist blau und animiert, bis du sie liest, danach grau. Die Startseite von `/help` zeigt dieselbe Neuigkeit unten. In der Activity hat die Neuigkeit ihren eigenen Button **News** oben rechts, mit einem Kometen darum, bis du sie liest. Damit **Mehr** ruhig bleibt, schalte [Hinweis auf Neuigkeiten](/docs/configuration/#news-notification) in `/config app` aus.
 
 ### Behobene Fehler
 

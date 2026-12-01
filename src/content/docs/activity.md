@@ -62,6 +62,8 @@ When you start from the **App Launcher** or from a **voice call** (see [Four way
 
 The **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> button, at the top left of every list, takes you back there.
 
+At the top right, here and on every list, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> opens the latest news from TTM. Until you have read it, a comet runs around the button. With the device's «reduce motion» setting on, the border stays lit and still.
+
 ## Back to the channel
 
 **Exit** brings the list back when you are alone. With others, you choose:

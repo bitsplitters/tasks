@@ -1,7 +1,7 @@
 ---
 title: "Notas de la versión"
 description: "Las novedades de Team Tasks Manager, de la más reciente a la más antigua."
-fonte: d99e9c1f87fa
+fonte: 6e70e29dea3e
 ---
 
 Aquí está cada cambio que ves en Discord, del más reciente al más antiguo. Cada entrada enlaza a la página que lo explica.
@@ -15,7 +15,7 @@ Released 2026-12-01
 - **Contenido deja el canal** — para cambiar o eliminar una tarea en el canal, usa **Actualización en bloque**; en la Activity, **Contenido** se queda. En una lista publicada antes de la 2.8.0, el botón anterior redibuja la fila nueva y te dice adónde ir. El tutorial y la Guía también usan **Actualización en bloque**. Consulta [Actualización en bloque](/docs/the-task-list/#bulk-update).
 - **Enlaces y emojis por nombre** — en **Actualización en bloque**, en **Editar la lista** y en **Contenido** de la Activity, un enlace se lee `[texto](🔗1)` y un emoji del servidor `:nombre:`; al guardar vuelven a ser la dirección y el código. Una lista con muchos enlaces que no cabía en el formulario ahora se abre y se guarda. Consulta [Enlaces y emojis por nombre](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Más en dos secciones** — **Más** se abre con **Info**: la última novedad, con su título y su primera frase, y luego la **Guía**. Después vienen las **Acciones**: Desbloquear, Clonar, Descargar, Sellar y Eliminar. **News** abre la novedad en un mensaje nuevo, y el panel se queda. Consulta [Qué hay en Más](/docs/the-task-list/#whats-inside-more).
-- **Novedades que no te pierdes** — cuando sale una novedad, **Más** bajo las listas se ilumina hasta que alguien del servidor la abre. En el panel, una línea dice si la leíste: **News** está azul y animado hasta que la lees, gris después. La página de inicio de `/help` muestra la misma novedad abajo. En la Activity, un cometa gira alrededor de **Guía** hasta que la lees, y la novedad está arriba en la Guía. Para que **Más** se quede quieto, desactiva [Aviso de novedades](/docs/configuration/#news-notification) en `/config app`.
+- **Novedades que no te pierdes** — cuando sale una novedad, **Más** bajo las listas se ilumina hasta que alguien del servidor la abre. En el panel, una línea dice si la leíste: **News** está azul y animado hasta que la lees, gris después. La página de inicio de `/help` muestra la misma novedad abajo. En la Activity, la novedad tiene su propio botón **News** arriba a la derecha, con un cometa alrededor hasta que la lees. Para que **Más** se quede quieto, desactiva [Aviso de novedades](/docs/configuration/#news-notification) en `/config app`.
 
 ### Errores corregidos
 

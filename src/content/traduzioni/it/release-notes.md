@@ -1,7 +1,7 @@
 ---
 title: Note di rilascio
 description: Le novità di Team Tasks Manager, dalla più recente.
-fonte: d99e9c1f87fa
+fonte: 6e70e29dea3e
 ---
 
 Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voce rimanda alla pagina che lo spiega.
@@ -15,7 +15,7 @@ Released 2026-12-01
 - **Contenuto lascia il canale** — per cambiare o eliminare un task nel canale usa **Aggiornamento in blocco**; nell'Activity **Contenuto** resta. Su una lista pubblicata prima della 2.8.0 il vecchio pulsante ridisegna la riga nuova e ti dice dove andare. Anche il tutorial e la Guida usano **Aggiornamento in blocco**. Vedi [Aggiornamento in blocco](/docs/the-task-list/#bulk-update).
 - **Link ed emoji per nome** — in **Aggiornamento in blocco**, in **Modifica la lista** e in **Contenuto** dell'Activity un link si legge `[testo](🔗1)` e un'emoji del server `:nome:`; quando salvi tornano l'indirizzo e il codice. Una lista con tanti link che non entrava nella form ora si apre e si salva. Vedi [Link ed emoji per nome](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Altro in due sezioni** — **Altro** si apre con **Info**: l'ultima news, col titolo e la prima frase, poi la **Guida**. Seguono le **Azioni**: Sblocca, Clona, Download, Sigilla ed Elimina. **News** apre la news in un messaggio nuovo: il pannello resta. Vedi [Che cosa c'è in Altro](/docs/the-task-list/#whats-inside-more).
-- **Le news non ti sfuggono** — quando esce una news, **Altro** sotto le liste si illumina finché qualcuno del server non la apre. Nel pannello una riga dice se l'hai letta: **News** è blu e animata finché non la leggi, grigia dopo. La Home di `/help` mostra la stessa news in fondo. Nell'Activity una cometa gira intorno a **Guida** finché non la leggi; la news è in cima alla Guida. Per tenere **Altro** fermo spegni [Notifica news](/docs/configuration/#news-notification) in `/config app`.
+- **Le news non ti sfuggono** — quando esce una news, **Altro** sotto le liste si illumina finché qualcuno del server non la apre. Nel pannello una riga dice se l'hai letta: **News** è blu e animata finché non la leggi, grigia dopo. La Home di `/help` mostra la stessa news in fondo. Nell'Activity la news ha il suo pulsante **News** in alto a destra, con una cometa intorno finché non la leggi. Per tenere **Altro** fermo spegni [Notifica news](/docs/configuration/#news-notification) in `/config app`.
 
 ### Bug risolti
 

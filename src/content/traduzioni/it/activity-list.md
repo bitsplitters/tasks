@@ -1,7 +1,7 @@
 ---
 title: Lavorare su una lista nell'Activity
 description: Le caselle, la prima riga, il pannello di un task (Trillo, Contenuto, Proprietario, Tag, Promemoria e Webhook) e chi sta modificando che cosa.
-fonte: c8f9fbc6a9a8
+fonte: 3f41a0591808
 ---
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
@@ -14,13 +14,13 @@ Questi pulsanti agiscono sull'intera lista.
 
 | Pulsante | Che cosa fa |
 | :--- | :--- |
-| **Guida** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Una breve guida all'Activity, in cinque pagine. Si apre con l'ultima novità in cima: *Da leggere* o *Letta* per te, il titolo, la prima frase e un pulsante per leggerla tutta. Finché non hai letto l'ultima novità, una cometa gira intorno al pulsante **Guida**. Con «riduci animazioni» attivo sul dispositivo, il bordo resta acceso e fermo. |
+| **Guida** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Una breve guida all'Activity, in cinque pagine. |
 | **Modifica la lista** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Il titolo e l'intera lista come testo: vedi [Modifica la lista](#edit-the-list). |
 | **Pulisci la lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Rimuove i task completati: vedi [Pulisci la lista e Riapri tutti](#clean-the-list-and-reopen-all). |
 | **Riapri tutti** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Riporta da fare i task completati; **Nuova data** sposta i loro promemoria. |
 | **Esci** <img class="inline-ic" src="/icons/back.png" alt="" /> | Riporta la lista nel canale: vedi [Tornare al canale](/docs/activity/#back-to-the-channel). |
 
-Sopra la riga, **Home** ti porta alla [home del canale](/docs/activity/#the-home-of-the-channel) e l'ingranaggio apre [le tue impostazioni](/docs/activity/#your-settings). Clona, Download, Sigilla, Elimina e Sblocca non sono qui: [restano nel canale](/docs/activity/#what-stays-in-the-channel).
+Sopra la riga, **Home** ti porta alla [home del canale](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> apre l'ultima news di TTM e l'ingranaggio apre [le tue impostazioni](/docs/activity/#your-settings). Clona, Download, Sigilla, Elimina e Sblocca non sono qui: [restano nel canale](/docs/activity/#what-stays-in-the-channel).
 
 ## Spuntare un task
 
