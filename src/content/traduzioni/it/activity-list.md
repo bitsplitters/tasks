@@ -42,7 +42,7 @@ Mentre il pannello è aperto, il task è bloccato per gli altri: vedi [Chi sta m
 
 ## Trillo
 
-**Toccalo** per ricordare subito al proprietario che quel task è ancora da fare: TTM manda nel canale della lista un messaggio che lo menziona, con il task. Non c'è un secondo colore e non c'è niente da salvare: il pannello dice *Trillo mandato* e il task resta com'era. A differenza delle altre modifiche, le cui menzioni arrivano con il riepilogo a fine sessione, il trillo parte subito.
+**Toccalo** per ricordare subito al proprietario che quel task è ancora da fare: TTM manda nel canale della lista un messaggio che lo menziona, con il task. Non c'è un secondo colore e non c'è niente da salvare: il pannello dice *Trillo mandato* e il task resta com'era. A differenza delle altre modifiche, le cui menzioni arrivano con il riepilogo a fine sessione, un trillo parte subito.
 
 Serve un task con un proprietario, non ancora completato: senza, il pannello lo dice e non manda niente. Un task tuo non riceve un trillo, perché serve a ricordare qualcosa a qualcun altro; e la stessa persona può riceverne uno ogni 30 minuti in una lista, come nel canale: vedi [Trillo](/docs/channel-tasks/#nudge).
 

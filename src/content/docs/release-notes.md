@@ -17,9 +17,12 @@ Released 2026-12-01
 - **Nudge in the Activity** — the task panel has **Nudge** too, on when the task has an owner other than you and isn't done. The message goes to the list's channel, with the same 30-minute wait. See [Nudge](/docs/activity-list/#nudge).
 - **Content leaves the channel** — to change or delete a task in the channel, use **Bulk update**; in the Activity, **Content** stays. On a list posted before 2.8.0, the old button redraws the new row and tells you where to go. The tutorial and the Guide use **Bulk update** too. See [Bulk update](/docs/the-task-list/#bulk-update).
 - **Links and emoji by name** — in **Bulk update**, in **Edit the list** and in **Content** of the Activity, a link reads `[text](🔗1)` and a server emoji `:name:`; when you save, they become the address and the code again. A list with many links that didn't fit the form now opens and saves. See [Links and emoji by name](/docs/writing-a-list/#links-and-emoji-by-name).
-- **Discord dates in the text stay** — a Discord date pasted in the text of a task, such as `<t:1765213200:F>`, becomes the written date with the time zone of whoever saves, instead of vanishing. The same happens in a file imported with `/create-list`. See [Links and emoji by name](/docs/writing-a-list/#links-and-emoji-by-name).
 - **More in two sections** — **More** opens with **Info**: the latest news, with its title and first sentence, then the **Guide**. **Actions** follow: Unlock, Clone, Download, Seal and Delete. **News** opens the news in a new message, and the panel stays. See [What's inside More](/docs/the-task-list/#whats-inside-more).
 - **News you don't miss** — when a news item comes out, **More** under the lists lights up until someone in the server opens it. In the panel, a line says whether you have read it: **News** is blue and animated until you do, grey after. The Home of `/help` shows the same news at the bottom. In the Activity, a comet runs around **Guide** until you read it, and the news is at the top of the Guide. To keep **More** still, turn off [News notification](/docs/configuration/#news-notification) in `/config app`.
+
+### Bug fixes
+
+- **Discord dates in a task no longer vanish** — a Discord date pasted in the text of a task, such as `<t:1765213200:F>`, becomes the written date with the time zone of whoever saves, instead of vanishing. The same happens in a file imported with `/create-list`. See [Links and emoji by name](/docs/writing-a-list/#links-and-emoji-by-name).
 
 ## 2.7.0 — Tag yourself in one click
 
