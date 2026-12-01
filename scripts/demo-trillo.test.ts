@@ -93,6 +93,11 @@ test('la citazione `> ` e il titolo grande `# ` del Markdown, e lo stile R delle
   const c = contestoDelCanale(S0);
   assert.equal(markdown('> citato', c), '<span class="sc-quote">citato</span>');
   assert.equal(markdown('# Info\nvoce', c), '<span class="sc-h1">Info</span>voce');
+  // Le sezioni della news (dal 2026-12-01): `## ` e `### ` sono blocchi loro; la riga vuota davanti resta.
+  assert.equal(markdown('### 📳 Trillo\nvoce', c), '<span class="sc-h3">📳 Trillo</span>voce');
+  assert.equal(markdown('## Due', c), '<span class="sc-h2">Due</span>');
+  assert.equal(markdown('prima\n\n### Dopo', c), 'prima<br><br><span class="sc-h3">Dopo</span>');
+  assert.equal(markdown('#### quattro', c), '#### quattro');
   usaLingua('it');
   try {
     assert.equal(markdown('<t:1794763440:R>', contestoDelCanale(S0)), '<span class="sc-ts">tra 20 minuti</span>');

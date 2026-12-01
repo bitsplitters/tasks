@@ -66,6 +66,10 @@ function blocco(riga: string): { classe: string | null; html: string } {
   // Il titolo grande (`# `, i pannelli a sezioni di More) e la citazione (`> `, il messaggio del Trillo).
   const titolo = /^# (.*)$/.exec(riga);
   if (titolo) return { classe: 'sc-h1', html: inline(titolo[1]) };
+  // I titoli più piccoli (`## `, `### `), le sezioni della news dal 2026-12-01: in grassetto, come md-heading della
+  // pagina (RichText.css), che li fa grandi 1,25 e 1 volta il testo.
+  const sottotitolo = /^(#{2,3}) (.*)$/.exec(riga);
+  if (sottotitolo) return { classe: `sc-h${sottotitolo[1].length}`, html: inline(sottotitolo[2]) };
   const citazione = /^> (.*)$/.exec(riga);
   if (citazione) return { classe: 'sc-quote', html: inline(citazione[1]) };
   const sotto = /^-# (.*)$/.exec(riga);

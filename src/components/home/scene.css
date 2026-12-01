@@ -136,6 +136,10 @@
 .sc-li { display: list-item; margin-left: calc(20 * var(--u)); list-style: disc outside; }
 /* Il titolo grande (`# `, le sezioni del pannello More) e la citazione (`> `, il messaggio del Trillo). */
 .sc-h1 { display: block; margin: calc(4 * var(--u)) 0; font-size: calc(24 * var(--u)); line-height: 1.25; font-weight: 700; color: var(--dc-text-title); }
+/* `## ` e `### ` (le sezioni della news): 1,25 e 1 volta il testo, come md-heading della pagina (RichText.css). */
+.sc-h2, .sc-h3 { display: block; line-height: 1.375; font-weight: 700; color: var(--dc-text-title); }
+.sc-h2 { font-size: 1.25em; }
+.sc-h3 { font-size: 1em; }
 .sc-quote {
   display: block; padding-left: calc(10 * var(--u)); border-left: calc(4 * var(--u)) solid var(--dc-text-faint);
   border-radius: calc(2 * var(--u));

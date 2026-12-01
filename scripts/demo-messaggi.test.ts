@@ -132,10 +132,16 @@ test("More con la news letta: «✓ Read» sopra il titolo, News grigio con l'ic
   assert.doesNotMatch(html, /Unread|news_new/);
 });
 
-test('la news aperta da News: titolo grande e testo della 2.8.0, con la citazione e il Trillo', () => {
+test('la news aperta da News: titolo grande e testo della 2.8.0, con la citazione e le sezioni', () => {
   const html = htmlDellaNews(statoIniziale());
   assert.match(html, new RegExp(`<span class="sc-h1">${TITOLO}</span>`));
   assert.match(html, /<span class="sc-quote">🤔 <strong>A task was waiting on someone, and reminding them meant/);
   assert.match(html, /Now one click does it\./);
-  assert.match(html, /📳 <strong>Nudge:<\/strong> press <strong>Nudge<\/strong> under a list until it's blue/);
+  // Dal 2026-12-01 la news è a sezioni, senza elenchi, com'è nel bot (deploy/news/2026-11-30-2.8.0.txt): il Trillo,
+  // Contenuto nel canale e nell'Activity, le forme più corte, le news.
+  const sezioni = [...html.matchAll(/<span class="sc-h3">([^<]*)<\/span>/g)].map((m) => m[1]);
+  assert.deepEqual(sezioni, ['📳 Nudge', '✏️ Content', '🔗 Shorter forms', '📰 News']);
+  assert.match(html, /In the channel, press <strong>Nudge<\/strong> under a list until it's blue/);
+  assert.match(html, /<strong>In the Activity<\/strong> it stays/);
+  assert.doesNotMatch(html, /class="sc-li"/);
 });
