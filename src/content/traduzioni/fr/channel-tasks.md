@@ -1,7 +1,7 @@
 ---
 title: "Modifier une tâche dans le salon"
 description: "La deuxième rangée de boutons sous la liste — Wizz, Propriétaire, Tag, Rappel et Webhook — avec leurs formulaires et leurs menus."
-fonte: 343c153627cd
+fonte: bff3b02c8532
 ---
 
 La deuxième rangée sous la liste agit sur **une seule tâche à la fois** : un Wizz à son propriétaire, son propriétaire, ses tags, son rappel et son webhook. Cette page montre où cliquer. Ce que fait chaque fonctionnalité, et ses règles : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -169,5 +169,6 @@ Les webhooks eux-mêmes se créent avec [/config webhook](/docs/config-webhook/)
 ## Pour aller plus loin
 
 - [La liste dans le salon](/docs/the-task-list/) — le menu de cochage, la première rangée et Autre.
+- [Du message à la tâche](/docs/from-a-message/) — un message du chat devient une tâche, ou une nouvelle liste.
 - [Travailler sur une liste dans l'Activity](/docs/activity-list/) — les mêmes cinq boutons, dans le panneau d'une tâche.
 - [FAQ](/docs/troubleshooting/#in-the-channel) — des réponses rapides aux problèmes les plus courants.

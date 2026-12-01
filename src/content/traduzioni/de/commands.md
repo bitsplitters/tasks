@@ -1,7 +1,7 @@
 ---
 title: "Befehlsreferenz"
 description: "Jeder Slash-Befehl an einem Ort, mit der Seite, die ihn erklärt: Das meiste von TTM steckt in Buttons, nicht in Befehlen."
-fonte: 88dd17c82077
+fonte: fd16dde877da
 ---
 
 TTM hält Befehle auf ein Minimum: Sobald eine Liste existiert, machst du alles mit Buttons und Menüs. Um einen Befehl auszuführen, tippe `/` in das Nachrichtenfeld und wähle ihn. Du kannst auch den **App-Launcher** in der Nachrichtenleiste öffnen und unter *Apps auf diesem Server* **Team Tasks Manager** wählen.
@@ -20,6 +20,8 @@ Ist dein Discord in einer anderen Sprache, sind einige Namen übersetzt: siehe [
 | `/help` | Dein Ausgangspunkt in Discord | [Unten](#help) |
 | `/invite` | Eine Karte, um TTM auf einem anderen Server hinzuzufügen | [Unten](#invite) |
 | `/news` | Das Neueste zu TTM | [Unten](#news) |
+| **Zu einer Liste hinzufügen** | Im Menü einer Nachricht: Die Nachricht wird eine Aufgabe einer Liste | [Von der Nachricht zur Aufgabe](/docs/from-a-message/) |
+| **Neue Liste aus Nachricht** | Im Menü einer Nachricht: Die Nachricht wird eine neue Liste | [Von der Nachricht zur Aufgabe](/docs/from-a-message/) |
 
 ## `/liste-erstellen`
 
@@ -74,6 +76,15 @@ Gibt es Neuigkeiten, die noch niemand auf deinem Server gelesen hat, sagt das di
 
 Sobald jemand auf dem Server `/news` öffnet, verschwindet die Zeile für alle. Ein Server, der TTM nach einer Neuigkeit hinzufügt, bekommt die Zeile nicht: Die Neuigkeit steht in `/news`.
 
+## Aus einer Nachricht
+
+Zwei Befehle tippt man nicht: Sie stehen im Menü einer Nachricht. Klicke eine Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, und öffne **Apps**:
+
+- **Zu einer Liste hinzufügen** — die Nachricht wird eine Aufgabe am Ende einer Liste des Kanals, mit einem Link zurück zur Nachricht.
+- **Neue Liste aus Nachricht** — die Nachricht füllt das Erstellungsformular von `/liste-erstellen` aus, eine Aufgabe pro Zeile.
+
+→ Siehe [Von der Nachricht zur Aufgabe](/docs/from-a-message/).
+
 ## Befehlsnamen in deiner Sprache
 
 Discord zeigt jeden Befehl in der Sprache deiner Discord-App und auf Englisch für eine Sprache, in die TTM nicht übersetzt ist. `/config app`, `/config lists`, `/config webhook` (mit seiner Option `webhook`), `/my timezone`, `/beta`, `/help`, `/invite` und `/news` behalten überall denselben Namen.
@@ -88,3 +99,14 @@ Discord zeigt jeden Befehl in der Sprache deiner Discord-App und auf Englisch f�
 | Deutsch | `/liste-erstellen` | `datei` | `aktion` · `ereignis` |
 
 Auch die Auswahlmöglichkeiten innerhalb der Optionen (ansehen, erstellen, bearbeiten, löschen; Abschluss, Wiedereröffnung) erscheinen in deiner Sprache.
+
+Auch die beiden Befehle im Menü einer Nachricht sind übersetzt:
+
+| Sprache | Zu einer Liste hinzufügen | Neue Liste aus Nachricht |
+| :--- | :--- | :--- |
+| Englisch und jede andere Sprache | **Add to a list** | **New list from message** |
+| Italiano | **Aggiungi a una lista** | **Crea nuova lista da messaggio** |
+| Español | **Añadir a una lista** | **Crear lista desde mensaje** |
+| Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
+| Français | **Ajouter à une liste** | **Créer une liste du message** |
+| Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |

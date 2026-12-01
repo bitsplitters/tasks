@@ -11,6 +11,8 @@ The buttons do the same things without mistakes: **Owner**, **Tag**, **Reminder*
 
 The dash and the spaces that make tasks and subtasks are in [Create your first list](/docs/getting-started/#2-create-your-first-list). The same text is in `/create-list`, in **New list** in the Activity and in the file that **Download** gives you.
 
+Already have the text in a message? Turn it into a list from the message's **Apps** menu, with **New list from message**: see [From a message](/docs/from-a-message/#new-list-from-message).
+
 In the **Content** form of the task panel in the Activity, owner, tags, reminder and webhook have their own buttons: the form removes an owner, a reminder or a webhook you type, and tells you.
 
 <div class="howto"><div class="howto-t">How to do it</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#bulk-update"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />In the channel</span><span class="howto-d">Bulk update, in the first row under the list.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#edit-the-list"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In the Activity</span><span class="howto-d">Edit the list, at the top of the list.</span></a></div></div>

@@ -1,7 +1,7 @@
 ---
 title: Promemoria
 description: "Associa un orario a un task e TTM avvisa il proprietario in tempo: chi lo riceve, i fusi orari, le ripetizioni."
-fonte: f027afda4797
+fonte: afba6bd3c989
 ---
 
 Un promemoria trasforma un task in qualcosa che ricorda *a te* e non il contrario. Lo imposti una volta e TTM si occupa degli avvisi. Lo aggiungi con **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" />: nel canale, nella seconda riga sotto la lista; nell'Activity, nel pannello di un task.
@@ -39,6 +39,32 @@ Quando arriva l'ora, TTM avvisa il proprietario del task. Il promemoria mostra i
 In entrambi i casi arriva **entro circa dieci secondi** dall'orario previsto e sempre nel minuto giusto. TTM distribuisce gli invii per restare nei limiti di Discord. Con le [Notifiche push leggibili](/docs/configuration/#readable-push-notifications) spente arriva comunque, ma senza il testo semplice che rende leggibili le anteprime sul telefono.
 
 Un messaggio diretto può essere rifiutato: in quel caso TTM aspetta alcune ore prima di riprovare con quella persona. Vedi [Promemoria con messaggio diretto](/docs/known-limits/#reminders-by-direct-message).
+
+### Fatto e Rimanda nel messaggio diretto
+
+Il messaggio diretto permette al proprietario di agire sul task senza aprire la lista. Sotto il task ci sono un pulsante **Fatto** e un menu **Rimanda di…**:
+
+- **Fatto** completa il task, come quando lo spunti nel canale: anche i suoi subtask vengono completati e il promemoria si ferma. La lista viene ridisegnata. La notifica, il webhook e la riga nella cronologia partono come per una spunta, con il tuo nome.
+- **Rimanda di…** sposta il promemoria a 15 minuti, 1 ora, 3 ore o 1 giorno dal momento in cui scegli. La nuova data compare nella lista e il nuovo promemoria arriva con i suoi Fatto e Rimanda.
+
+Dopo, il messaggio mantiene il link alla lista e dice cos'è successo.
+
+Quali promemoria li hanno:
+
+- **Un promemoria singolo a una persona:** Fatto e Rimanda.
+- **Un promemoria ricorrente:** solo Fatto, che ferma la serie. Rimandare sposterebbe una sola occorrenza, e il promemoria del task non può contenerla.
+- **Un promemoria a un ruolo:** non cambia niente. Nel canale tutti vedrebbero i comandi e il primo che clicca deciderebbe per l'intero ruolo.
+- **Un messaggio diretto inviato prima della 2.9.0** mantiene solo il link.
+
+A volte non cambia niente e TTM ti dice perché:
+
+- **Il task non c'è più.** È stato eliminato, o l'intera lista è stata riscritta, per esempio con **Aggiornamento in blocco**, che dà a ogni task una nuova identità. Apri la lista dal link e spunta il task da lì.
+- **Il task non è più tuo.** Qualcuno lo ha dato a un altro.
+- **La lista è aperta nell'Activity.** Riprova quando viene chiusa, oppure fallo lì: i comandi restano.
+- **Il promemoria è cambiato dopo il messaggio.** Rimanda non sovrascrive la data scelta da qualcun altro.
+- **Il task era già fatto.** Il messaggio lo dice.
+
+I permessi del canale del server e i limiti del tuo piano valgono come nel canale.
 
 ### Non vuoi i promemoria con messaggio diretto?
 
