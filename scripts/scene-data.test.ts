@@ -12,7 +12,7 @@ const TOOLTIP = tooltipDellaDemo();
 test('ogni pulsante delle scene ha il suo tooltip', () => {
   const chiavi = ['activity', 'bulk', 'clean', 'reopen', 'more', 'nudge', 'owner', 'tag', 'reminder', 'webhook']
     .map((k) => `ch-${k}`)
-    .concat(['guide', 'edit', 'clean', 'reopen', 'exit', 'lists', 'people', 'news', 'settings'].map((k) => `ac-${k}`))
+    .concat(['guide', 'edit', 'clean', 'reopen', 'exit', 'home', 'people', 'news', 'invite', 'settings'].map((k) => `ac-${k}`))
     .concat(['nudge', 'content', 'owner', 'tag', 'reminder', 'webhook'].map((k) => `ac-p-${k}`));
   for (const k of chiavi) assert.ok(TOOLTIP[k]?.nome && TOOLTIP[k]?.testo, k);
   assert.equal(TOOLTIP['ch-owner'].nota, 'Blue edits, red deletes.');

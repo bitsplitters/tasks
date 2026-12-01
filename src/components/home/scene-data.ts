@@ -113,11 +113,16 @@ export const primaRigaActivity = (): Pulsante[] => [
   { k: 'exit', icona: 'back', nome: testo('activity.btn.exit'), testo: delSito('tooltip.exit') },
 ];
 
-/** In cima alla pagina dell'Activity: le liste del canale, chi è dentro, la news, la rotella (activity.btn.news, activity.btn.settings). */
+/**
+ * In cima alla pagina dell'Activity (App.tsx, .list-top): Home a sinistra; chi è dentro, News, Invita e la rotella a
+ * destra (activity.btn.home, activity.btn.news, activity.btn.invite, activity.btn.settings). Tutti a sola icona dal
+ * 2026-12-01, come nella pagina.
+ */
 export const inCimaActivity = () => ({
-  lists: { nome: delSito('tooltip.lists.nome'), testo: delSito('tooltip.lists') },
+  home: { nome: testo('activity.btn.home'), testo: delSito('tooltip.home') },
   people: { nome: delSito('tooltip.people.nome'), testo: delSito('tooltip.people') },
   news: { nome: testo('activity.btn.news'), testo: delSito('tooltip.news') },
+  invite: { nome: testo('activity.btn.invite'), testo: delSito('tooltip.invite') },
   settings: { nome: testo('activity.btn.settings'), testo: delSito('tooltip.settings') },
 });
 

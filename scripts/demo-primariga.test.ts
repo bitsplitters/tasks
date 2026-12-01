@@ -190,11 +190,22 @@ test('la finestra del pulsante News: il titolo in grassetto e il testo intero', 
   assert.doesNotMatch(html, /Unread|Read<|d-news/);
 });
 
+test('in cima, come nella pagina dal 2026-12-01: Home a sola icona al posto di Lists, Invita fra News e la rotella', () => {
+  const sorgente = readFileSync(new URL('../src/components/home/ActivityScene.astro', import.meta.url), 'utf8');
+  assert.doesNotMatch(sorgente, /a-lists|inCima\.lists/);
+  assert.ok(sorgente.indexOf('data-k="a-home"') < sorgente.indexOf('class="sc-atools"'));
+  assert.match(sorgente, /data-k="a-home" data-tt="ac-home" aria-label=\{inCima\.home\.nome\}\s*><img src=\{icona\('home'\)\} alt="" \/>/);
+  assert.match(sorgente, /data-k="a-invite" data-tt="ac-invite" aria-label=\{inCima\.invite\.nome\}\s*><img src=\{icona\('invite'\)\} alt="" \/>/);
+  assert.equal(TOOLTIP['ac-home'].nome, 'Home');
+  assert.equal(TOOLTIP['ac-invite'].nome, 'Invite');
+});
+
 test("il pulsante News in alto a destra: tra «chi c'è» e la rotella, solo icona, cometa; il clic lo prende la prima riga", () => {
   const sorgente = readFileSync(new URL('../src/components/home/ActivityScene.astro', import.meta.url), 'utf8');
   const tools = sorgente.slice(sorgente.indexOf('class="sc-atools"'));
   assert.ok(tools.indexOf('data-k="a-people"') < tools.indexOf('data-k="a-news"'));
-  assert.ok(tools.indexOf('data-k="a-news"') < tools.indexOf('data-k="a-settings"'));
+  assert.ok(tools.indexOf('data-k="a-news"') < tools.indexOf('data-k="a-invite"'));
+  assert.ok(tools.indexOf('data-k="a-invite"') < tools.indexOf('data-k="a-settings"'));
   assert.match(tools, /class="sc-abtn sc-newsbtn news-nuova" data-k="a-news" data-tt="ac-news"/);
   assert.match(tools, /<img src=\{icona\('news'\)\} alt="" \/>/);
   assert.doesNotMatch(sorgente, /'news-nuova': p\.k === 'guide'/);

@@ -197,7 +197,9 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.btn.clean': 'Clean the list',
   'activity.btn.reopen': 'Reopen all',
   'activity.btn.exit': 'Exit',
+  'activity.btn.home': 'Home',
   'activity.btn.news': 'News',
+  'activity.btn.invite': 'Invite',
   'activity.btn.settings': 'Settings',
   'activity.here.list': '{0, plural, one {# person in this list} other {# people in this list}}',
   'activity.panel.choose': 'Choose what to change in task {0}',
@@ -206,7 +208,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.panel.delete': 'Delete',
   'activity.panel.close': 'Close',
   'activity.content.label': 'Text of the task',
-  'activity.content.help': '-# A channel: `#` and its name. To write # or @ without a mention: `\\#` `\\@`',
+  'activity.content.help': '-# Want to mention channels or roles? Write them with the prefix `#` for channels and `@` for roles: spelled correctly, they become mentions. Want to name them without a mention? Use the prefix `\\#` or `\\@`.',
   'activity.content.last':
     '{0} This is the last task of the list, and a list can\'t be left empty. To delete the whole list, use the ' +
     'channel.',

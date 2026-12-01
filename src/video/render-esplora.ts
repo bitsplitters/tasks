@@ -15,7 +15,8 @@
  * il dialogo di Exit sono quelli della demo, che ha Sam e Mia nella sessione.
  */
 import {
-  apriPannello, azzeraIlPannello, bloccaLaPrimaRiga, disegnaLista, salva, scorrimentoPerIlPannello, tastoDelPannello,
+  apriPannello, azzeraIlPannello, bloccaLaPrimaRiga, cometaDellaNews, disegnaLista, salva, scorrimentoPerIlPannello,
+  tastoDelPannello,
   unita,
 } from '../components/home/scene-dom';
 import type { Tasto } from '../components/home/scene-data';
@@ -212,6 +213,8 @@ export function copioneDiEsplora(): Copione {
     ],
     eventi: [
       { t: 0, fai: (s) => chiCe(s, 1) },
+      // La news già letta fin dal primo fotogramma, come nel video dell'Activity della home (render-activity.ts).
+      { t: 0, fai: (s) => cometaDellaNews(win(s), SA0) },
       { t: APRE, fai: (s) => win(s).toggleAttribute('data-open', true) },
       // Il canale passa all'Activity quando la finestra è aperta: fino ad allora il ritaglio parte dal pulsante.
       { t: APRE + FINESTRA, fai: (s) => disegnaLista(q(s, 'chan'), { ...SA0, inActivity: true }) },

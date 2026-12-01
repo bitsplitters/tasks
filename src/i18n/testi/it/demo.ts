@@ -19,8 +19,8 @@ export const testi = {
   // L'Activity
   'tooltip.guide': 'Cosa fa ogni pulsante.',
   'tooltip.exit': 'Esci dall\'Activity. L\'ultimo che esce riporta la lista nel canale, con un riepilogo.',
-  'tooltip.lists.nome': 'Liste',
-  'tooltip.lists': 'Guarda le altre liste di questo canale.',
+  'tooltip.home': 'Guarda le altre liste di questo canale.',
+  'tooltip.invite': 'Porta qualcuno nell\'Activity: Discord apre la sua finestra per sceglierlo.',
   'tooltip.people.nome': 'Chi c\'è',
   'tooltip.people': 'Chi sta lavorando alla lista in questo momento.',
   'tooltip.settings': 'Il tuo tema e la dimensione del testo, solo per te.',

@@ -20,8 +20,8 @@ export const testi = {
   // A Activity
   'tooltip.guide': 'O que cada botão faz.',
   'tooltip.exit': 'Sai da Activity. Quem sai por último devolve a lista ao canal, com um resumo.',
-  'tooltip.lists.nome': 'Listas',
-  'tooltip.lists': 'Veja as outras listas deste canal.',
+  'tooltip.home': 'Veja as outras listas deste canal.',
+  'tooltip.invite': 'Traga alguém para a Activity: o Discord abre a janela dele para escolher quem.',
   'tooltip.people.nome': 'Pessoas aqui',
   'tooltip.people': 'Quem está trabalhando na lista agora.',
   'tooltip.settings': 'Seu tema e o tamanho do texto, só para você.',

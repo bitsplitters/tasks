@@ -9,7 +9,8 @@
  * e mosse coi clic del cursore; quello che Save manda deve dare lo stato del copione (comeAtteso).
  */
 import {
-  apriPannello, azzeraIlPannello, bloccaLaPrimaRiga, disegnaLista, salva, scorrimentoPerIlPannello, tastoDelPannello,
+  apriPannello, azzeraIlPannello, bloccaLaPrimaRiga, cometaDellaNews, disegnaLista, salva, scorrimentoPerIlPannello,
+  tastoDelPannello,
   unita,
 } from '../components/home/scene-dom';
 import type { Tasto } from '../components/home/scene-data';
@@ -85,6 +86,10 @@ export function copioneDellActivity(): Copione {
       { t: 13.55, k: 'p-close' },
     ],
     eventi: [
+      // La news già letta fin dal primo fotogramma: il markup della pagina nasce con la cometa (news-nuova), che il
+      // ridisegno toglierebbe solo a 4 s, e ferma nei fotogrammi diventa un arco sul bordo di News (sulla Guida, prima
+      // del 2026-12-01, quando la news stava lì: l'utente l'ha vista nel video).
+      { t: 0, fai: (s) => cometaDellaNews(win(s), SA0) },
       { t: 1.7, fai: (s) => win(s).toggleAttribute('data-open', true) },
       // Il canale passa all'Activity quando la finestra è aperta: fino ad allora il ritaglio parte dal pulsante.
       { t: 2.15, fai: (s) => disegnaLista(q(s, 'chan'), { ...SA0, inActivity: true }) },

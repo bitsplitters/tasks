@@ -2,8 +2,8 @@
 /*
  * L'Activity della home (spec 2026-11-15-home-video-e-demo-design.md, §4.3, §4.5, §5.3 e §5.6; spec
  * 2026-11-15-demo-fedele-design.md): il canale sotto, scurito, con la lista nell'Activity; la finestra di Discord;
- * dentro, la pagina com'è nel codice (activity/src/app/App.tsx): «Lists», chi è dentro e la rotella, l'embed con la
- * barra, la prima riga, l'avviso di Exit e il pannello del task.
+ * dentro, la pagina com'è nel codice (activity/src/app/App.tsx): Home, chi è dentro, News, Invita e la rotella, l'embed
+ * con la barra, la prima riga, l'avviso di Exit e il pannello del task.
  *
  * Nasce dalla lista che riceve, come ChannelScene: le righe vengono da demo/righe.ts. aperta = false è l'inizio del
  * video: la finestra chiusa, il canale com'è prima del clic sull'Activity. Gli stati cambiano con scene-dom.ts
@@ -57,7 +57,10 @@ const notaDiUscita = escape(testo('activity.exit.hint', '\u0000'))
   <div class="sc-apage" data-k="page">
     <div class="sc-apage-in" data-k="page-in">
       <div class="sc-atop">
-        <button type="button" class="sc-abtn" data-k="a-lists" data-tt="ac-lists">{inCima.lists.nome}</button>
+        {/* Home: grigio, la sola icona (App.tsx, .list-top) */}
+        <button
+          type="button" class="sc-abtn" data-k="a-home" data-tt="ac-home" aria-label={inCima.home.nome}
+        ><img src={icona('home')} alt="" /></button>
         <div class="sc-atools">
           {/* activity.here.list */}
           <button type="button" class="sc-who" data-k="a-people" data-tt="ac-people">
@@ -66,22 +69,30 @@ const notaDiUscita = escape(testo('activity.exit.hint', '\u0000'))
             </span>
             <span>{testo('activity.here.list', qui.length)}</span>
           </button>
-          {/* News: grigio, la sola icona; la cometa gira finché la news non è letta (news in evidenza nell'Activity, ripensata il 2026-12-01) */}
-          <button
-            type="button" class="sc-abtn sc-newsbtn news-nuova" data-k="a-news" data-tt="ac-news"
-            aria-label={inCima.news.nome}
-          ><img src={icona('news')} alt="" /></button>
-          <button
-            type="button" class="sc-abtn sc-gear" data-k="a-settings" data-tt="ac-settings"
-            aria-label={inCima.settings.nome}
-          >
-            {/* GearIcon.tsx */}
-            <svg viewBox="0 0 20 20" aria-hidden="true">
-              <circle cx="10" cy="10" r="7.6" fill="none" stroke="currentColor" stroke-width="3.2"
-                stroke-dasharray="2.98 2.99" transform="rotate(-11.25 10 10)" />
-              <circle cx="10" cy="10" r="4.6" fill="none" stroke="currentColor" stroke-width="3.6" />
-            </svg>
-          </button>
+          {/* News, Invita e la rotella insieme (.top-buttons): su una colonna stretta la riga va a capo fra chi c'è e
+              i pulsanti, mai in mezzo a loro. */}
+          <div class="sc-atbtns">
+            {/* News: grigio, la sola icona; la cometa gira finché la news non è letta (news in evidenza nell'Activity, ripensata il 2026-12-01) */}
+            <button
+              type="button" class="sc-abtn sc-newsbtn news-nuova" data-k="a-news" data-tt="ac-news"
+              aria-label={inCima.news.nome}
+            ><img src={icona('news')} alt="" /></button>
+            {/* Invita: grigio, la sola icona dal 2026-12-01 (InviteIcon.tsx; qui l'immagine bianca dello stesso disegno) */}
+            <button
+              type="button" class="sc-abtn" data-k="a-invite" data-tt="ac-invite" aria-label={inCima.invite.nome}
+            ><img src={icona('invite')} alt="" /></button>
+            <button
+              type="button" class="sc-abtn sc-gear" data-k="a-settings" data-tt="ac-settings"
+              aria-label={inCima.settings.nome}
+            >
+              {/* GearIcon.tsx */}
+              <svg viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="7.6" fill="none" stroke="currentColor" stroke-width="3.2"
+                  stroke-dasharray="2.98 2.99" transform="rotate(-11.25 10 10)" />
+                <circle cx="10" cy="10" r="4.6" fill="none" stroke="currentColor" stroke-width="3.6" />
+              </svg>
+            </button>
+          </div>
         </div>
       </div>
       <div class="sc-embed sc-aembed">
