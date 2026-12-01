@@ -114,10 +114,15 @@ export function corpoDellaModifica(stato: Stato, n: number): string {
     markdown(legendaDeiNomi(), contestoDellActivity(stato));
 }
 
-/** La news intera nella finestra del pulsante News: il titolo in grassetto e il testo (news.titolo, news.corpo). */
+/**
+ * La news intera nella finestra del pulsante News: il titolo in grassetto e il testo (news.titolo, news.corpo). Il
+ * testo sta in un blocco suo, come in blocchi: .ui-dlgtesto è una colonna, e senza il blocco ogni grassetto e
+ * ogni emoji diventavano una riga a sé (l'utente il 2026-12-01: «La news che vedo nella demo dell'activity non mi
+ * convince»).
+ */
 export function htmlDellaNews(stato: Stato): string {
-  return `<div class="ui-dlgtesto">${markdown(`**${delSito('news.titolo')}**
-${delSito('news.corpo')}`, contestoDellActivity(stato))}</div>`;
+  return `<div class="ui-dlgtesto"><div>${markdown(`**${delSito('news.titolo')}**
+${delSito('news.corpo')}`, contestoDellActivity(stato))}</div></div>`;
 }
 
 /** La guida (GuideDialog): le pagine una sull'altra, la prima in vista; a pagina 4 la legenda della prima riga. */
