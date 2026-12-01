@@ -1,7 +1,7 @@
 ---
 title: "L'Activity"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 2c73b8644ee8
+fonte: 49d70da7336d
 ---
 
 Essaie le mode Activity : plus fluide et libéré des limites des salons textuels, idéal pour les sessions de travail longues ou collaboratives.
@@ -38,7 +38,7 @@ Le bouton suit les règles du reste de la liste, comme les [permissions synchron
 
 Tant qu'une liste est dans l'Activity, son message garde un seul bouton, **Rejoindre l'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, et la dernière ligne dit <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *On travaille sur cette liste dans l'Activity.* Le **Rejoindre** de Discord, dans le profil d'une personne qui est dedans, marche aussi. Rien ne change la liste depuis le salon pendant ce temps.
 
-Pour faire entrer quelqu'un, appuie sur **Inviter** <img class="inline-ic" src="/icons/invite.png" alt="" />, en haut à droite de l'accueil et de chaque liste, à côté des personnes présentes. Discord ouvre sa propre fenêtre, où tu choisis des amis ou un salon à qui envoyer l'invitation.
+Pour faire entrer quelqu'un, appuie sur **Inviter** <img class="inline-ic" src="/icons/invite.png" alt="" />, en haut à droite de l'accueil et de chaque liste. Discord ouvre sa propre fenêtre, où tu choisis des amis ou un salon à qui envoyer l'invitation.
 
 Il faut la permission Discord *Créer une invitation* sur le salon : sans elle, TTM te le dit sur le bouton, et t'explique comment un administrateur l'accorde.
 
@@ -55,7 +55,7 @@ Quand tu pars du **Lanceur d'applications** ou d'un **appel vocal** (voir [Quatr
 - **Nouvelle liste**, sous le titre : un titre et les tâches, écrits comme dans [Crée ta première liste](/docs/getting-started/#2-create-your-first-list), créée ici et déjà dans l'Activity.
 
   Le récapitulatif qui la suit dans le salon commence par sa création, et peut mentionner les propriétaires de ses tâches : voir [Quand une liste est créée](/docs/configuration/#when-a-list-is-created). Les fichiers s'importent avec `/creer-liste`, dans le salon.
-- **En ce moment dans l'Activity** : qui est sur chaque liste, et qui est en train de modifier. Touches-en une pour la rejoindre.
+- **En ce moment dans l'Activity** : les listes déjà ouvertes, et qui est en train de les modifier. Touches-en une pour la rejoindre.
 - **Dans le salon** : les autres listes, les plus récentes d'abord. Touches-en une pour la lire, puis **Emmener dans l'Activity**, qui attend tant que quelqu'un la modifie dans le salon.
 
 Le bouton **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" />, en haut à gauche de chaque liste, te ramène là.

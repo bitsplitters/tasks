@@ -1,7 +1,7 @@
 ---
 title: "A Activity"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: 2c73b8644ee8
+fonte: 49d70da7336d
 ---
 
 Experimente o modo Activity: mais fluido e livre dos limites dos canais de texto, ideal para sessões de trabalho mais longas ou colaborativas.
@@ -38,7 +38,7 @@ O botão segue as regras do resto da lista, como as [permissões sincronizadas](
 
 Enquanto uma lista está na Activity, a mensagem dela mantém um único botão, **Entrar na Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, e a última linha diz <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Estão trabalhando nesta lista na Activity*. O **Participar** do Discord, no perfil de quem está dentro, também funciona. Enquanto isso, nada muda a lista a partir do canal.
 
-Para trazer alguém, aperte **Convidar** <img class="inline-ic" src="/icons/invite.png" alt="" />, no canto superior direito do início e de cada lista, ao lado de quem está lá. O Discord abre a própria janela, onde você escolhe amigos ou um canal para enviar o convite.
+Para trazer alguém, aperte **Convidar** <img class="inline-ic" src="/icons/invite.png" alt="" />, no canto superior direito do início e de cada lista. O Discord abre a própria janela, onde você escolhe amigos ou um canal para enviar o convite.
 
 Isso exige a permissão *Criar convite* do Discord no canal: sem ela, o TTM avisa você no botão e diz como um administrador a concede.
 
@@ -55,7 +55,7 @@ Quando você começa pelo **Iniciador de apps** ou por uma **chamada de voz** (v
 - **Nova lista**, sob o título — um título e as tarefas, escritos como em [Crie sua primeira lista](/docs/getting-started/#2-create-your-first-list), criada aqui e já na Activity.
 
   O resumo que a acompanha de volta ao canal começa com a criação dela e pode mencionar os proprietários das tarefas: veja [Quando uma lista é criada](/docs/configuration/#when-a-list-is-created). Os arquivos são importados com `/criar-lista`, no canal.
-- **Agora na Activity** — quem está em cada lista e quem está editando. Toque em uma para entrar.
+- **Agora na Activity** — as listas já abertas e quem está editando. Toque em uma para entrar.
 - **No canal** — as outras listas, as mais novas primeiro. Toque em uma para lê-la e depois em **Levar para a Activity**, que espera enquanto alguém a edita no canal.
 
 O botão **Início** <img class="inline-ic" src="/icons/home.png" alt="" />, no canto superior esquerdo de cada lista, leva você de volta para lá.
