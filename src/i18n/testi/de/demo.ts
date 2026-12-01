@@ -1,5 +1,5 @@
 // Die Texte der Demo auf Deutsch: die gleichen Schlüssel wie src/i18n/testi/en/demo.ts.
-export const fonte = 'da8aad24ac5a';
+export const fonte = '3bcdfb372983';
 
 export const testi = {
   // Was die Buttons tun, in den Tooltips: die erste Zeile des Kanals

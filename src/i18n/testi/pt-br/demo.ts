@@ -1,6 +1,6 @@
 // Os textos da demo da home em português do Brasil: as chaves de src/i18n/testi/en/demo.ts. `fonte` é a impressão
 // digital do inglês traduzido (npm run traduzioni -- --firma).
-export const fonte = 'da8aad24ac5a';
+export const fonte = '3bcdfb372983';
 
 export const testi = {
   // O que os botões fazem, nos tooltips: a primeira linha do canal

@@ -1,5 +1,5 @@
 // Los textos de la demo en español de América Latina: las claves de src/i18n/testi/en/demo.ts. `{n}` y `{nome}` son marcadores.
-export const fonte = 'da8aad24ac5a';
+export const fonte = '3bcdfb372983';
 
 export const testi = {
   // Qué hacen los botones, en los tooltips: la primera fila del canal

@@ -1,5 +1,5 @@
 // I testi della demo in italiano: le stesse chiavi di src/i18n/testi/en/demo.ts.
-export const fonte = 'da8aad24ac5a';
+export const fonte = '3bcdfb372983';
 
 export const testi = {
   // Cosa fanno i pulsanti, nei tooltip: la prima riga del canale

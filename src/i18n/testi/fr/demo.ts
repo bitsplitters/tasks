@@ -1,6 +1,6 @@
 // Les textes de la démo de la home et des vidéos en français : les mêmes clés que src/i18n/testi/en/demo.ts. Ceux du
 // bot sont dans src/components/home/demo/testi/.
-export const fonte = 'da8aad24ac5a';
+export const fonte = '3bcdfb372983';
 
 export const testi = {
   // Ce que font les boutons, dans les infobulles : la première ligne du salon
