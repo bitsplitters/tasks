@@ -1,7 +1,7 @@
 ---
 title: "Editar una tarea en el canal"
 description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: 343c153627cd
+fonte: bff3b02c8532
 ---
 
 La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -169,5 +169,6 @@ Los webhooks en sí se crean con [/config webhook](/docs/config-webhook/), por q
 ## Adónde ir después
 
 - [La lista en el canal](/docs/the-task-list/) — el selector de marcado, la primera fila y Más.
+- [Del mensaje a la tarea](/docs/from-a-message/) — un mensaje del chat se convierte en una tarea, o en una lista nueva.
 - [Trabajar con una lista en la Activity](/docs/activity-list/) — los mismos cinco botones, en el panel de una tarea.
 - [FAQ](/docs/troubleshooting/#in-the-channel) — respuestas rápidas a los problemas más comunes.

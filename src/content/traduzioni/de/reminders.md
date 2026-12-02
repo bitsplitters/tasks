@@ -1,7 +1,7 @@
 ---
 title: "Erinnerungen"
 description: "Hänge einer Aufgabe einen Zeitplan an, damit TTM ihren Besitzer rechtzeitig erinnert: wer sie bekommt, Zeitzonen, Wiederholungen."
-fonte: f027afda4797
+fonte: afba6bd3c989
 ---
 
 Eine Erinnerung macht aus einer Aufgabe etwas, das *dich* erinnert, statt umgekehrt. Du setzt sie einmal, und TTM kümmert sich um die Pings. Du fügst eine mit **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> hinzu: im Kanal in der zweiten Reihe unter der Liste, in der Activity im Panel einer Aufgabe.
@@ -39,6 +39,32 @@ Wenn es so weit ist, erinnert TTM den Besitzer der Aufgabe. Die Erinnerung zeigt
 In beiden Fällen kommt sie **innerhalb von etwa zehn Sekunden** nach der geplanten Zeit an und immer in der richtigen Minute. TTM verteilt die Sendungen, um innerhalb der Grenzen von Discord zu bleiben. Sind die [Lesbaren Push-Benachrichtigungen](/docs/configuration/#readable-push-notifications) aus, kommt sie trotzdem an, aber ohne den Klartext, der die Vorschau auf dem Handy lesbar macht.
 
 Eine Direktnachricht kann abgelehnt werden. Dann wartet TTM einige Stunden, bevor es diese Person noch einmal versucht: Siehe [Erinnerungen per Direktnachricht](/docs/known-limits/#reminders-by-direct-message).
+
+### Erledigt und Verschieben in der Direktnachricht
+
+Die Direktnachricht lässt den Besitzer an der Aufgabe handeln, ohne die Liste zu öffnen. Unter der Aufgabe gibt es einen Button **Erledigt** und ein Menü **Verschieben um…**:
+
+- **Erledigt** schließt die Aufgabe ab, wie beim Abhaken im Kanal: Ihre Unteraufgaben werden ebenfalls abgeschlossen, und die Erinnerung endet. Die Liste wird neu gezeichnet. Die Benachrichtigung, der Webhook und die Zeile im Verlauf gehen raus wie bei einem Haken, mit deinem Namen.
+- **Verschieben um…** setzt die Erinnerung auf 15 Minuten, 1 Stunde, 3 Stunden oder 1 Tag ab dem Moment, in dem du wählst. Das neue Datum erscheint in der Liste, und die neue Erinnerung kommt mit ihrem eigenen Erledigt und Verschieben.
+
+Danach behält die Nachricht ihren Link zur Liste und sagt, was passiert ist.
+
+Welche Erinnerungen sie haben:
+
+- **Eine einzelne Erinnerung an eine Person:** Erledigt und Verschieben.
+- **Eine wiederkehrende Erinnerung:** nur Erledigt, das die Serie beendet. Verschieben würde ein einzelnes Vorkommen verschieben, und die Erinnerung der Aufgabe kann das nicht aufnehmen.
+- **Eine Erinnerung an eine Rolle:** Nichts ändert sich. Im Kanal würden alle die Befehle sehen, und wer zuerst klickt, würde für die ganze Rolle entscheiden.
+- **Eine Direktnachricht, die vor der 2.9.0 gesendet wurde,** behält nur den Link.
+
+Manchmal ändert sich nichts, und TTM sagt dir warum:
+
+- **Die Aufgabe gibt es nicht mehr.** Sie wurde gelöscht, oder die ganze Liste wurde neu geschrieben, zum Beispiel mit der **Sammelbearbeitung**, die jeder Aufgabe eine neue Identität gibt. Öffne die Liste über den Link und hake die Aufgabe dort ab.
+- **Die Aufgabe gehört dir nicht mehr.** Jemand hat sie jemand anderem gegeben.
+- **Die Liste ist in der Activity geöffnet.** Versuche es erneut, wenn sie geschlossen ist, oder tu es dort: Die Befehle bleiben.
+- **Die Erinnerung hat sich nach der Nachricht geändert.** Verschieben überschreibt nicht das Datum, das jemand anderes gewählt hat.
+- **Die Aufgabe war schon erledigt.** Die Nachricht sagt es.
+
+Die Berechtigungen des Serverkanals und die Grenzen deines Tarifs gelten wie im Kanal.
 
 ### Du willst keine Erinnerungen per Direktnachricht?
 

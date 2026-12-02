@@ -21,6 +21,8 @@ If your Discord is in another language, some names are translated: see [Command 
 | `/help` | Your starting point inside Discord | [Below](#help) |
 | `/invite` | A card to add TTM to another server | [Below](#invite) |
 | `/news` | The latest news about TTM | [Below](#news) |
+| **Add to a list** | In the menu of a message: the message becomes a task of a list | [From a message](/docs/from-a-message/) |
+| **New list from message** | In the menu of a message: the message becomes a new list | [From a message](/docs/from-a-message/) |
 
 ## `/create-list`
 
@@ -75,6 +77,15 @@ When there's news nobody in your server has read yet, the last line of the bot's
 
 As soon as someone in the server opens `/news`, the line goes away for everyone. A server that adds TTM after a piece of news doesn't get the line: the news is in `/news`.
 
+## From a message
+
+Two commands aren't typed: they are in the menu of a message. Right-click a message, or press and hold it on your phone, then open **Apps**:
+
+- **Add to a list** — the message becomes a task at the bottom of a list in the channel, with a link back to it.
+- **New list from message** — the message fills in the creation form of `/create-list`, one task per line.
+
+→ See [From a message](/docs/from-a-message/).
+
 ## Command names in your language
 
 Discord shows each command in the language of your Discord app, and in English for a language TTM isn't translated into. `/config app`, `/config lists`, `/config webhook` (with its `webhook` option), `/my timezone`, `/beta`, `/help`, `/invite` and `/news` keep the same name everywhere.
@@ -89,3 +100,14 @@ Discord shows each command in the language of your Discord app, and in English f
 | Deutsch | `/liste-erstellen` | `datei` | `aktion` · `ereignis` |
 
 The choices inside the options — view, create, modify, delete; completion, reopen — appear in your language too.
+
+The two commands in the menu of a message are translated too:
+
+| Language | Add to a list | New list from message |
+| :--- | :--- | :--- |
+| English, and any other language | **Add to a list** | **New list from message** |
+| Italiano | **Aggiungi a una lista** | **Crea nuova lista da messaggio** |
+| Español | **Añadir a una lista** | **Crear lista desde mensaje** |
+| Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
+| Français | **Ajouter à une liste** | **Créer une liste du message** |
+| Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |

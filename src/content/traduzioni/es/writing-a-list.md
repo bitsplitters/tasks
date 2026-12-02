@@ -1,7 +1,7 @@
 ---
 title: "Editar una lista a mano"
 description: "Edita una lista escribiendo su texto, para cambiar muchas cosas a la vez o pegar una lista de otro sitio. Para todo lo demás usa los botones, que son más sencillos y evitan errores."
-fonte: 67a318b551e0
+fonte: e6c52dedcf02
 ---
 
 Esta página es para cuando prefieres cambiar tú el texto de una lista, en **Actualización en bloque** en el canal o en **Editar la lista** en la Activity.
@@ -9,6 +9,8 @@ Esta página es para cuando prefieres cambiar tú el texto de una lista, en **Ac
 Los botones hacen lo mismo sin errores: **Propietario**, **Etiqueta**, **Recordatorio** y **Webhook** escriben los códigos por ti, y TTM los comprueba sobre la marcha. Usa primero esos. El texto sirve para muchos cambios a la vez o para una lista que copias de otro sitio.
 
 El guion y los espacios que forman tareas y subtareas están en [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list). El mismo texto está en `/crear-lista`, en **Nueva lista** en la Activity y en el archivo que te da **Descargar**.
+
+¿Ya tienes el texto en un mensaje? Conviértelo en una lista desde el menú **Aplicaciones** del mensaje, con **Crear lista desde mensaje**: consulta [Del mensaje a la tarea](/docs/from-a-message/#new-list-from-message).
 
 En el formulario **Contenido** del panel de una tarea en la Activity, el propietario, las etiquetas, el recordatorio y el webhook tienen sus propios botones: el formulario quita un propietario, un recordatorio o un webhook que escribas, y te lo dice.
 

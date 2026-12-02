@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: 67a318b551e0
+fonte: e6c52dedcf02
 ---
 
 Diese Seite ist für den Fall, dass du den Text einer Liste lieber selbst änderst, in **Sammelbearbeitung** im Kanal oder in **Liste bearbeiten** in der Activity.
@@ -9,6 +9,8 @@ Diese Seite ist für den Fall, dass du den Text einer Liste lieber selbst änder
 Die Buttons machen dasselbe ohne Fehler: **Besitzer**, **Tag**, **Erinnerung** und **Webhook** schreiben die Codes für dich, und TTM prüft sie unterwegs. Nutze sie zuerst. Der Text ist für viele Änderungen auf einmal oder für eine Liste, die du von anderswo kopierst.
 
 Der Strich und die Leerzeichen, die Aufgaben und Unteraufgaben machen, stehen unter [Erstelle deine erste Liste](/docs/getting-started/#2-create-your-first-list). Derselbe Text steht in `/liste-erstellen`, in **Neue Liste** in der Activity und in der Datei, die **Herunterladen** dir gibt.
+
+Hast du den Text schon in einer Nachricht? Mach daraus eine Liste über das **Apps**-Menü der Nachricht, mit **Neue Liste aus Nachricht**: siehe [Von der Nachricht zur Aufgabe](/docs/from-a-message/#new-list-from-message).
 
 Im Formular **Inhalt** des Aufgaben-Panels in der Activity haben Besitzer, Tags, Erinnerung und Webhook ihre eigenen Buttons: Das Formular entfernt einen Besitzer, eine Erinnerung oder einen Webhook, den du tippst, und sagt es dir.
 

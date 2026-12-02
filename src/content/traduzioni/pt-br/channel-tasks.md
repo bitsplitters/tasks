@@ -1,7 +1,7 @@
 ---
 title: "Editando uma tarefa no canal"
 description: "A segunda linha de botões sob a lista — Chamar a atenção, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
-fonte: 343c153627cd
+fonte: bff3b02c8532
 ---
 
 A segunda linha sob a lista age sobre **uma tarefa por vez**: uma chamada de atenção ao proprietário, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -169,5 +169,6 @@ Os webhooks em si são criados com o [/config webhook](/docs/config-webhook/), p
 ## Para onde ir depois
 
 - [A lista no canal](/docs/the-task-list/) — o seletor de marcação, a primeira linha e o Mais.
+- [Da mensagem à tarefa](/docs/from-a-message/) — uma mensagem do chat vira uma tarefa, ou uma lista nova.
 - [Trabalhando em uma lista na Activity](/docs/activity-list/) — os mesmos cinco botões, no painel de uma tarefa.
 - [FAQ](/docs/troubleshooting/#in-the-channel) — respostas rápidas para os problemas mais comuns.

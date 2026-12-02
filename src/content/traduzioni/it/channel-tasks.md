@@ -1,7 +1,7 @@
 ---
 title: Modificare un task nel canale
 description: La seconda riga di pulsanti sotto la lista — Trillo, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
-fonte: 343c153627cd
+fonte: bff3b02c8532
 ---
 
 La seconda riga sotto la lista agisce su **un task alla volta**: un trillo al suo proprietario, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
@@ -169,5 +169,6 @@ I webhook si creano con [/config webhook](/docs/config-webhook/), da chi gestisc
 ## Dove andare dopo
 
 - [La lista nel canale](/docs/the-task-list/) — il menu di spunta, la prima riga e Altro.
+- [Dal messaggio al task](/docs/from-a-message/) — un messaggio della chat diventa un task, o una lista nuova.
 - [Lavorare su una lista nell'Activity](/docs/activity-list/) — gli stessi cinque pulsanti, nel pannello di un task.
 - [FAQ](/docs/troubleshooting/#in-the-channel) — risposte rapide ai problemi più comuni.

@@ -41,6 +41,32 @@ Either way, it arrives **within about ten seconds** of the scheduled time, and a
 
 A direct message can be refused, and then TTM waits some hours before it tries that person again: see [Reminders by direct message](/docs/known-limits/#reminders-by-direct-message).
 
+### Done and Snooze in the direct message
+
+The direct message lets the owner act on the task without opening the list. Under the task there are a **Done** button and a **Snooze for…** menu:
+
+- **Done** completes the task, as ticking it in the channel does: its subtasks are completed too, and the reminder stops. The list is redrawn. The notification, the webhook and the line in the timeline go out as for a tick, with your name.
+- **Snooze for…** moves the reminder to 15 minutes, 1 hour, 3 hours or 1 day from the moment you choose. The new date shows in the list, and the new reminder arrives with its own Done and Snooze.
+
+Afterwards the message keeps its link to the list and says what happened.
+
+Which reminders have them:
+
+- **A single reminder to a person:** Done and Snooze.
+- **A repeating reminder:** only Done, which stops the series. Snooze would move a single occurrence, and the task's reminder can't hold that.
+- **A reminder to a role:** nothing changes. In the channel everyone would see the commands, and the first to click would decide for the whole role.
+- **A direct message sent before 2.9.0** keeps only the link.
+
+Sometimes nothing changes, and TTM tells you why:
+
+- **The task isn't there any more.** It was deleted, or the whole list was rewritten, for example with **Bulk update**, which gives every task a new identity. Open the list from the link and tick the task there.
+- **The task isn't yours any more.** Someone gave it to someone else.
+- **The list is open in the Activity.** Try again when it's closed, or do it there: the commands stay.
+- **The reminder changed after the message.** Snooze doesn't overwrite the date someone else chose.
+- **The task was already done.** The message says so.
+
+The server's channel permissions and the limits of your plan apply as they do in the channel.
+
 ### Don't want reminders by direct message?
 
 You decide, from Discord's own settings:

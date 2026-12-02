@@ -1,7 +1,7 @@
 ---
 title: "Loslegen"
 description: "Lade den Bot ein, erstelle eine Liste, hake dann eine Aufgabe ab und stelle eine Erinnerung ein, im Kanal oder in der Activity."
-fonte: e7a439b39622
+fonte: e987ca1578ba
 ---
 
 Team Tasks Manager (TTM) lässt dein Team Aufgaben teilen und verwalten, **ohne Discord zu verlassen**. Diese Seite führt dich von null zu einer funktionierenden Liste: erstellen, eine Aufgabe abhaken, eine Erinnerung einstellen.
@@ -40,6 +40,8 @@ Die Regeln:
 - **Eine Zeile, die mit `-` beginnt, ist eine Aufgabe.**
 - **Leerzeichen vor dem Strich machen sie zur Unteraufgabe** der Aufgabe darüber. Eine Aufgabe mit Unteraufgaben wird zu einer **Gruppe**.
 - Der Titel darf bis zu **90 Zeichen** haben, die Liste etwa **4000 Zeichen** und **50 Aufgaben**, Unteraufgaben eingeschlossen: siehe [Bekannte Grenzen](/docs/known-limits/).
+
+Hast du die Liste schon in einer Nachricht? Klicke sie mit der rechten Maustaste an, öffne **Apps** und wähle **Neue Liste aus Nachricht**: Das Formular öffnet sich schon ausgefüllt. Siehe [Von der Nachricht zur Aufgabe](/docs/from-a-message/).
 
 Sende das Formular ab, und die Liste erscheint im Kanal. Hier ist dieselbe Liste nach ein paar Schritten. Die erste Aufgabe ist abgehakt, *Die Turnierbäume vorbereiten* hat einen Besitzer und *Das Finale streamen* hat eine Erinnerung.
 

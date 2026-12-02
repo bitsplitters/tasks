@@ -1,7 +1,7 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: 67a318b551e0
+fonte: e6c52dedcf02
 ---
 
 Cette page est pour quand tu préfères modifier toi-même le texte d'une liste, dans **Mise à jour groupée** dans le salon ou dans **Modifier la liste** dans l'Activity.
@@ -9,6 +9,8 @@ Cette page est pour quand tu préfères modifier toi-même le texte d'une liste,
 Les boutons font les mêmes choses sans erreurs : **Propriétaire**, **Tag**, **Rappel** et **Webhook** écrivent les codes pour toi, et TTM les vérifie au fur et à mesure. Utilise-les d'abord. Le texte sert pour beaucoup de changements d'un coup, ou pour une liste que tu copies d'ailleurs.
 
 Le tiret et les espaces qui font les tâches et les sous-tâches sont dans [Crée ta première liste](/docs/getting-started/#2-create-your-first-list). Le même texte se trouve dans `/creer-liste`, dans **Nouvelle liste** dans l'Activity et dans le fichier que te donne **Télécharger**.
+
+Tu as déjà le texte dans un message ? Transforme-le en liste depuis le menu **Applications** du message, avec **Créer une liste du message** : voir [Du message à la tâche](/docs/from-a-message/#new-list-from-message).
 
 Dans le formulaire **Contenu** du panneau d'une tâche dans l'Activity, le propriétaire, les tags, le rappel et le webhook ont leurs propres boutons : le formulaire retire un propriétaire, un rappel ou un webhook que tu écris, et te le dit.
 
