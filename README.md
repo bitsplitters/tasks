@@ -148,6 +148,9 @@ npm run build    # output in dist/
 
 ## Deploy
 
-Push to `main`. GitHub Actions (`.github/workflows/deploy.yml`) builds the site and publishes it to GitHub Pages.
+Push `production`. GitHub Actions (`.github/workflows/deploy.yml`) builds the site and publishes it to GitHub Pages.
+Work happens on `develop`, which nothing publishes; a release merges its `release/X.Y.Z` branch into `production`,
+and an urgent fix is a hotfix branch from `production` (`team-tasks-manager/docs/how-to/rilasciare-una-versione.md`).
 
-Repo settings needed once: **Settings → Pages → Source = GitHub Actions**, and a DNS record `CNAME tasks → bitsplitters.github.io` (DNS only) on Cloudflare.
+Repo settings needed once: **Settings → Pages → Source = GitHub Actions**, `production` among the deployment branches
+of the `github-pages` environment (**Settings → Environments**), `production` as the default branch, and a DNS record `CNAME tasks → bitsplitters.github.io` (DNS only) on Cloudflare.
