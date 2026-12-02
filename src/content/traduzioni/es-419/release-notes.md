@@ -1,10 +1,19 @@
 ---
 title: "Notas de la versión"
 description: "Las novedades de Team Tasks Manager, de la más reciente a la más antigua."
-fonte: 6e70e29dea3e
+fonte: d266ca4473b4
 ---
 
 Aquí está cada cambio que ves en Discord, del más reciente al más antiguo. Cada entrada enlaza a la página que lo explica.
+
+## 2.9.0 — De un mensaje a una tarea
+
+Released 2026-12-07
+
+- **Añadir a una lista** — haz clic con el botón derecho en un mensaje, o mantenlo pulsado en el celular, abre **Aplicaciones** y elige **Añadir a una lista**: el mensaje se convierte en una tarea al final de una lista del canal, con un enlace de vuelta. Si hay varias listas en el canal, TTM pregunta cuál. Consulta [Añadir a una lista](/docs/from-a-message/#add-to-a-list).
+- **Crear lista desde mensaje** — desde el mismo menú se abre el formulario de creación de `/crear-lista`, relleno con el mensaje: la primera línea es el título, las demás son tareas y los elementos con sangría, subtareas. Corrige lo que haga falta y guarda. Consulta [Crear lista desde mensaje](/docs/from-a-message/#new-list-from-message).
+- **Hecho y Posponer en el recordatorio** — el mensaje directo de un recordatorio tiene **Hecho**, que completa la tarea como cuando la marcas en el canal, y **Posponer…**, que mueve el recordatorio 15 minutos, 1 hora, 3 horas o 1 día. Un recordatorio repetido solo tiene **Hecho**, que detiene la serie; un recordatorio a un rol no cambia. Consulta [Hecho y Posponer en el mensaje directo](/docs/reminders/#done-and-snooze-in-the-direct-message).
+- **La Activity se abre más rápido** — desde la segunda vez en el mismo dispositivo, la Activity reutiliza durante 7 días tu acceso a Discord de la vez anterior. La lista aparece enseguida, sin esperar al mensaje del canal: en el celular, cerca de un segundo en lugar de cinco. Los nombres que TTM no recuerda llegan un momento después. Consulta [Abrir una lista en la Activity](/docs/activity/#open-a-list-in-the-activity).
 
 ## 2.8.0 — Un zumbido en un clic
 

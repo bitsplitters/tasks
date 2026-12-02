@@ -1,10 +1,19 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: 6e70e29dea3e
+fonte: d266ca4473b4
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
+
+## 2.9.0 — De uma mensagem a uma tarefa
+
+Released 2026-12-07
+
+- **Adicionar a uma lista** — clique com o botão direito em uma mensagem, ou mantenha-a pressionada no celular, abra **Apps** e escolha **Adicionar a uma lista**: a mensagem vira uma tarefa no fim de uma lista do canal, com um link de volta. Se houver várias listas no canal, o TTM pergunta qual. Veja [Adicionar a uma lista](/docs/from-a-message/#add-to-a-list).
+- **Criar lista da mensagem** — no mesmo menu, abre o formulário de criação do `/criar-lista` preenchido com a mensagem: a primeira linha vira o título, as outras viram tarefas e os itens recuados, subtarefas. Corrija o que precisar e salve. Veja [Criar lista da mensagem](/docs/from-a-message/#new-list-from-message).
+- **Feito e Adiar no lembrete** — a mensagem direta de um lembrete tem **Feito**, que conclui a tarefa como quando você a marca no canal, e **Adiar…**, que move o lembrete em 15 minutos, 1 hora, 3 horas ou 1 dia. Um lembrete repetido só tem **Feito**, que encerra a série; um lembrete para um cargo não muda. Veja [Feito e Adiar na mensagem direta](/docs/reminders/#done-and-snooze-in-the-direct-message).
+- **A Activity abre mais rápido** — a partir da segunda vez no mesmo dispositivo, a Activity reaproveita por 7 dias o seu acesso ao Discord da vez anterior. A lista aparece na hora, sem esperar a mensagem do canal: no celular, cerca de um segundo em vez de cinco. Os nomes que o TTM não lembra chegam um instante depois. Veja [Abrir uma lista na Activity](/docs/activity/#open-a-list-in-the-activity).
 
 ## 2.8.0 — Chame a atenção com um clique
 
