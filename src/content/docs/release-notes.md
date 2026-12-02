@@ -9,6 +9,15 @@ releases: true
 
 Every change you can see in Discord is listed here, newest first. Each entry links to the page that explains it.
 
+## 2.9.0 — From a message to a task
+
+Released 2026-12-07
+
+- **Add to a list** — right-click a message, or press and hold it on your phone, then open **Apps** and choose **Add to a list**: the message becomes a task at the bottom of a list in the channel, with a link back to it. With more lists in the channel, TTM asks which one. See [Add to a list](/docs/from-a-message/#add-to-a-list).
+- **New list from message** — from the same menu, the creation form of `/create-list` opens filled in with the message: the first line becomes the title, the other lines tasks, indented items subtasks. Fix what you need, then save. See [New list from message](/docs/from-a-message/#new-list-from-message).
+- **Done and Snooze in the reminder** — the direct message of a reminder has **Done**, which completes the task as ticking it in the channel does, and **Snooze for…**, which moves the reminder by 15 minutes, 1 hour, 3 hours or 1 day. A repeating reminder has only **Done**, which stops the series; a reminder to a role doesn't change. See [Done and Snooze in the direct message](/docs/reminders/#done-and-snooze-in-the-direct-message).
+- **The Activity opens faster** — from the second time on the same device, the Activity reuses your Discord sign-in from the time before, for 7 days. The list shows up at once, without waiting for the message in the channel: on a phone, about one second instead of five. Names TTM doesn't remember arrive a moment later. See [Open a list in the Activity](/docs/activity/#open-a-list-in-the-activity).
+
 ## 2.8.0 — Nudge a teammate in one click
 
 Released 2026-12-01

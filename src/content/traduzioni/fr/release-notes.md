@@ -1,10 +1,19 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: 6e70e29dea3e
+fonte: d266ca4473b4
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
+
+## 2.9.0 — D'un message à une tâche
+
+Released 2026-12-07
+
+- **Ajouter à une liste** — fais un clic droit sur un message, ou appuie longuement dessus sur ton téléphone, ouvre **Applications** et choisis **Ajouter à une liste** : le message devient une tâche au bas d'une liste du salon, avec un lien de retour. S'il y a plusieurs listes dans le salon, TTM demande laquelle. Voir [Ajouter à une liste](/docs/from-a-message/#add-to-a-list).
+- **Créer une liste du message** — depuis le même menu, le formulaire de création de `/creer-liste` s'ouvre, rempli avec le message : la première ligne devient le titre, les autres des tâches, les éléments en retrait des sous-tâches. Corrige ce qu'il faut, puis enregistre. Voir [Créer une liste du message](/docs/from-a-message/#new-list-from-message).
+- **Fait et Reporter dans le rappel** — le message privé d'un rappel a **Fait**, qui termine la tâche comme quand tu la coches dans le salon, et **Reporter…**, qui décale le rappel de 15 minutes, 1 heure, 3 heures ou 1 jour. Un rappel répété n'a que **Fait**, qui arrête la série ; un rappel à un rôle ne change pas. Voir [Fait et Reporter dans le message privé](/docs/reminders/#done-and-snooze-in-the-direct-message).
+- **L'Activity s'ouvre plus vite** — dès la deuxième fois sur le même appareil, l'Activity réutilise pendant 7 jours ta connexion Discord de la fois précédente. La liste apparaît tout de suite, sans attendre le message du salon : sur téléphone, environ une seconde au lieu de cinq. Les noms que TTM ne connaît pas arrivent un instant après. Voir [Ouvrir une liste dans l'Activity](/docs/activity/#open-a-list-in-the-activity).
 
 ## 2.8.0 — Un Wizz en un clic
 
