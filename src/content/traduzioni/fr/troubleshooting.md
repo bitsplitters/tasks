@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Questions fréquentes : des réponses rapides aux problèmes les plus courants, chacune avec un lien vers la page qui l'explique en entier."
-fonte: a72339b9982f
+fonte: fb056be1f36c
 ---
 
 Trouve ci-dessous le problème que tu rencontres. Chaque réponse est courte et renvoie à la page qui l'explique en entier. Les problèmes de la liste sont répartis par endroit : [dans le salon](#in-the-channel) et [dans l'Activity](#in-the-activity).
@@ -66,6 +66,10 @@ Vérifie ces points, dans cet ordre :
 - **Le bot dit *Je ne vois pas encore l'Activity*.** Ton app Discord ne prend peut-être pas en charge l'Activity. Mets-la à jour ou essaie un autre appareil.
 
 Voir [Quand la liste ne s'ouvre pas](/docs/activity/#when-the-list-doesnt-open).
+
+### Une liste d'un autre salon n'est pas dans l'accueil
+
+L'accueil de l'Activity ne montre que les listes du salon depuis lequel tu l'as ouverte. Pour travailler sur cette liste, va dans son salon et appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sous la liste. Pourquoi : voir [Limites connues](/docs/known-limits/#the-activity).
 
 ### La liste n'affiche que Rejoindre l'Activity
 

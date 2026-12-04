@@ -1,7 +1,7 @@
 ---
 title: "Limites connues"
 description: "Les plafonds sur les listes, les tâches, les rappels et le reste : la plupart viennent de Discord lui-même, et comment travailler avec."
-fonte: abe38a403ccc
+fonte: '06e843108981'
 ---
 
 Team Tasks Manager travaille entièrement dans Discord, donc la plupart des limites ci-dessous ne sont pas un choix de TTM. Elles viennent de Discord lui-même. Par exemple : la longueur maximale d'un message, le nombre de menus qui tiennent dans un message. Quand une limite est celle de Discord, on le dit.
@@ -87,6 +87,15 @@ Quand la timeline est activée, TTM publie chaque action dans un fil à côté d
 Discord autorise **15 webhooks par salon**, donc TTM crée **un webhook par salon** et le réutilise pour chaque liste de ce salon. Le nom et l'image que tu vois sur chaque message sont définis message par message, donc rien ne change visuellement.
 
 Si un salon a déjà atteint les 15 de Discord (à cause d'autres bots ou intégrations), la timeline d'une nouvelle liste ne peut pas démarrer. Libères-en un dans **Paramètres du salon → Intégrations → Webhooks**.
+
+## L'Activity
+
+L'Activity s'ouvre toujours depuis un salon, et son accueil ne montre que les listes de ce salon. Deux règles, toutes deux de Discord, laissent dehors les listes des autres salons :
+
+- **Chaque salon a sa propre Activity.** Discord lance une Activity distincte dans chaque salon et ne peut pas te faire passer de l'une à l'autre. **Rejoindre l'Activity** sous une liste ouvre toujours l'Activity du salon de cette liste.
+- **Les permissions se règlent salon par salon.** Quelqu'un dans l'Activity d'un salon peut ne pas avoir le droit de voir un autre salon. Les permissions de TTM et les [permissions synchronisées](/docs/configuration/#sync-permissions) dans `/config app` changent elles aussi d'un salon à l'autre.
+
+Pour travailler sur une liste d'un autre salon, va dans ce salon et appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sous la liste. Pour voir toutes les listes du serveur au même endroit, utilise une liste de listes.
 
 ## Salons vocaux
 

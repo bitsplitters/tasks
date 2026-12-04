@@ -1,7 +1,7 @@
 ---
 title: "Bekannte Grenzen"
 description: "Die Obergrenzen für Listen, Aufgaben, Erinnerungen und mehr: Die meisten kommen von Discord selbst, und so arbeitest du damit."
-fonte: abe38a403ccc
+fonte: '06e843108981'
 ---
 
 Team Tasks Manager arbeitet komplett innerhalb von Discord, deshalb sind die meisten Grenzen unten nicht die Entscheidung von TTM. Sie kommen von Discord selbst. Zum Beispiel: wie lang eine Nachricht sein darf, wie viele Menüs in eine Nachricht passen. Wo eine Grenze von Discord kommt, sagen wir es dazu.
@@ -87,6 +87,15 @@ Wenn der Verlauf eingeschaltet ist, postet TTM jede Aktion über einen Discord-W
 Discord erlaubt **15 Webhooks pro Kanal**, deshalb erstellt TTM **einen Webhook pro Kanal** und nutzt ihn für jede Liste in diesem Kanal weiter. Name und Bild, die du bei jeder Nachricht siehst, werden pro Nachricht gesetzt, optisch ändert sich also nichts.
 
 Hat ein Kanal die 15 von Discord schon erreicht (wegen anderer Bots oder Integrationen), kann der Verlauf einer neuen Liste nicht starten. Gib einen frei unter **Kanal bearbeiten → Integrationen → Webhooks**.
+
+## Die Activity
+
+Die Activity öffnet sich immer aus einem Kanal, und ihre Startseite zeigt nur die Listen dieses Kanals. Zwei Regeln, beide von Discord, halten die Listen anderer Kanäle draußen:
+
+- **Jeder Kanal hat seine eigene Activity.** Discord startet in jedem Kanal eine eigene Activity und kann dich nicht von einer in die andere bringen. **Activity beitreten** unter einer Liste öffnet immer die Activity des Kanals dieser Liste.
+- **Berechtigungen gelten Kanal für Kanal.** Wer in der Activity eines Kanals ist, darf einen anderen Kanal vielleicht nicht sehen. Auch die Berechtigungen von TTM und die [synchronisierten Berechtigungen](/docs/configuration/#sync-permissions) in `/config app` ändern sich von Kanal zu Kanal.
+
+Um an einer Liste aus einem anderen Kanal zu arbeiten, geh in diesen Kanal und drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> unter der Liste. Um alle Listen des Servers an einem Ort zu sehen, nutze eine Liste von Listen.
 
 ## Sprachkanäle
 

@@ -1,7 +1,7 @@
 ---
 title: "Limites conhecidos"
 description: "Os tetos de listas, tarefas, lembretes e mais: a maioria vem do próprio Discord, e como trabalhar dentro deles."
-fonte: abe38a403ccc
+fonte: '06e843108981'
 ---
 
 O Team Tasks Manager funciona inteiramente dentro do Discord, então a maioria dos limites abaixo não é escolha do TTM. Eles vêm do próprio Discord. Por exemplo: o tamanho máximo de uma mensagem, quantos menus cabem em uma mensagem. Quando um limite é do Discord, nós dizemos.
@@ -87,6 +87,15 @@ Quando a timeline está ativada, o TTM publica cada ação em um tópico ao lado
 O Discord permite **15 webhooks por canal**, então o TTM cria **um webhook por canal** e o reutiliza para todas as listas desse canal. O nome e a imagem que você vê em cada mensagem são definidos por mensagem, então nada muda visualmente.
 
 Se um canal já atingiu os 15 do Discord (por causa de outros bots ou integrações), a timeline de uma lista nova não consegue começar. Libere um em **Configurações do canal → Integrações → Webhooks**.
+
+## A Activity
+
+A Activity sempre abre a partir de um canal, e o início dela mostra só as listas desse canal. Duas regras, ambas do Discord, deixam de fora as listas de outros canais:
+
+- **Cada canal tem a sua Activity.** O Discord inicia uma Activity separada em cada canal e não consegue levar você de uma para outra. **Entrar na Activity** sob uma lista abre sempre a Activity do canal dessa lista.
+- **As permissões valem canal por canal.** Quem está na Activity de um canal pode não ter permissão para ver outro canal. As permissões do TTM e as [permissões sincronizadas](/docs/configuration/#sync-permissions) no `/config app` também mudam de um canal para outro.
+
+Para trabalhar em uma lista de outro canal, vá até esse canal e aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sob a lista. Para ver todas as listas do servidor em um só lugar, use uma lista de listas.
 
 ## Canais de voz
 

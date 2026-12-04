@@ -1,7 +1,7 @@
 ---
 title: L'Activity
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: 49d70da7336d
+fonte: c9afe3f01c44
 ---
 
 Prova la modalità Activity: più fluida e libera dai limiti dei canali testuali, ideale per sessioni di lavoro più lunghe o collaborative.
@@ -59,6 +59,8 @@ Quando parti dall'**Avvio app** o da una **chiamata vocale** (vedi [Quattro modi
 - **Nel canale** — le altre liste, dalla più recente. Tocca una lista per leggerla, poi **Porta nell'Activity**, che resta in attesa finché qualcuno la modifica nel canale.
 
 Il pulsante **Home** <img class="inline-ic" src="/icons/home.png" alt="" />, in alto a sinistra in ogni lista, ti riporta lì.
+
+La home mostra solo le liste di questo canale, mai quelle degli altri: vedi [Limiti noti](/docs/known-limits/#the-activity).
 
 In alto a destra, qui e in ogni lista, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> apre l'ultima news di TTM. Finché non l'hai letta, una cometa gira intorno al pulsante. Con «riduci animazioni» attivo sul dispositivo, il bordo resta acceso e fermo.
 

@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Preguntas frecuentes: respuestas rápidas a los problemas más comunes, cada una con un enlace a la página que lo explica por completo."
-fonte: a72339b9982f
+fonte: fb056be1f36c
 ---
 
 Busca abajo el problema que tienes. Cada respuesta es breve y te lleva a la página que lo explica por completo. Los problemas de la lista están divididos por lugar: [en el canal](#in-the-channel) y [en la Activity](#in-the-activity).
@@ -66,6 +66,10 @@ Revisa estos puntos, por orden:
 - **El bot dice *Todavía no veo la Activity*.** Puede que tu app de Discord no admita la Activity. Actualízala o prueba con otro dispositivo.
 
 Consulta [Cuando la lista no se abre](/docs/activity/#when-the-list-doesnt-open).
+
+### Una lista de otro canal no está en el inicio
+
+El inicio de la Activity muestra solo las listas del canal desde el que la has abierto. Para trabajar en esa lista, ve a su canal y pulsa **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> bajo la lista. Por qué: consulta [Límites conocidos](/docs/known-limits/#the-activity).
 
 ### La lista solo muestra Entrar en la Activity
 

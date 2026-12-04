@@ -1,7 +1,7 @@
 ---
 title: Limiti noti
 description: "I tetti su liste, task, promemoria e altro: la maggior parte viene da Discord stesso e come lavorarci dentro."
-fonte: abe38a403ccc
+fonte: '06e843108981'
 ---
 
 Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte dei limiti qui sotto non è una scelta di TTM. Vengono da Discord stesso. Per esempio: quanto può essere lungo un messaggio, quanti menu stanno in un messaggio. Dove un limite è di Discord, lo diciamo.
@@ -87,6 +87,15 @@ Quando la cronologia è accesa, TTM pubblica ogni azione in un thread accanto al
 Discord permette **15 webhook per canale**, quindi TTM crea **un webhook per canale** e lo riusa per ogni lista di quel canale. Il nome e l'immagine che vedi su ogni messaggio sono impostati per messaggio, quindi visivamente non cambia niente.
 
 Se un canale ha già raggiunto i 15 di Discord (a causa di altri bot o integrazioni), la cronologia di una nuova lista non può partire. Liberane uno in **Impostazioni del canale → Integrazioni → Webhook**.
+
+## L'Activity
+
+L'Activity si apre sempre da un canale e la sua home mostra solo le liste di quel canale. Due regole, entrambe di Discord, tengono fuori le liste degli altri canali:
+
+- **Ogni canale ha la sua Activity.** Discord avvia un'Activity separata in ogni canale e non può spostarti dall'una all'altra. **Entra nell'Activity** sotto una lista apre sempre l'Activity del canale di quella lista.
+- **I permessi valgono canale per canale.** Chi è nell'Activity di un canale può non avere il permesso di vedere un altro canale. Anche i permessi di TTM e i [permessi sincronizzati](/docs/configuration/#sync-permissions) in `/config app` cambiano da canale a canale.
+
+Per lavorare su una lista di un altro canale, vai in quel canale e premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sotto la lista. Per vedere tutte le liste del server in un posto solo, usa una lista di liste.
 
 ## Canali vocali
 

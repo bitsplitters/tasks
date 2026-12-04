@@ -89,6 +89,15 @@ Discord allows **15 webhooks per channel**, so TTM creates **one webhook per cha
 
 If a channel has already reached Discord's 15 (because of other bots or integrations), the timeline for a new list can't start. Free one up in **Channel settings → Integrations → Webhooks**.
 
+## The Activity
+
+The Activity always opens from a channel, and its home shows only that channel's lists. Two rules, both Discord's, keep the lists of other channels out:
+
+- **Each channel has its own Activity.** Discord runs a separate Activity in every channel, and can't move you from one to another. **Join the Activity** under a list always opens the Activity of that list's channel.
+- **Permissions are set channel by channel.** Someone in one channel's Activity may not be allowed to see another channel. TTM's permissions and the [permissions synced](/docs/configuration/#sync-permissions) in `/config app` also change from channel to channel.
+
+To work on a list from another channel, go to that channel and press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> under the list. To see all the server's lists in one place, use a list of lists.
+
 ## Voice channels
 
 Lists work in the chat of a voice channel too, with one difference: there they have no [activity timeline](#the-activity-timeline). The timeline is a thread next to the list, and Discord doesn't allow threads in voice channels.

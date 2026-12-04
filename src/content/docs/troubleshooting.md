@@ -68,6 +68,10 @@ Check these points, in this order:
 
 See [When the list doesn't open](/docs/activity/#when-the-list-doesnt-open).
 
+### A list from another channel isn't in the home
+
+The Activity's home shows only the lists of the channel you opened it from. To work on that list, go to its channel and press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> under the list. Why: see [Known limits](/docs/known-limits/#the-activity).
+
 ### The list shows only Join the Activity
 
 The list is in the [Activity](/docs/activity/), and while it is there it can't be changed in the channel. Press **Join the Activity** to work on it with the others. When everyone leaves, the list comes back to the channel with all its buttons. See [Join the others](/docs/activity/#join-the-others).
