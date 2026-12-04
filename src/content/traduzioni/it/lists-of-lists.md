@@ -1,10 +1,10 @@
 ---
 title: Lista di liste
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: 6f4fe16893bc
+fonte: 7078650657dc
 ---
 
-Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click.
+Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](#in-the-activity) la disponi trascinando le righe.
 
 È una funzione Premium: vedi [Premium](#premium) in fondo.
 
@@ -17,6 +17,8 @@ Lancia `/crea-lista` e imposta la sua opzione **`tipo`** su **Lista di liste**. 
 - **Liste non usate** — le liste di task del server che non ci sono ancora. Prima quelle del canale, poi le altre, dalla modificata più di recente. Una lista di un altro canale ha il nome del canale dopo il titolo.
 
 Sposta le righe che vuoi da **Liste non usate** a **La lista di liste**, poi invia: la lista di liste compare nel canale. **Liste non usate** non si salva mai: serve solo a prendere le righe.
+
+Puoi crearne una anche nell'Activity, senza scrivere: vedi [Crearne una dalla home](#create-one-from-the-home).
 
 ## Come si scrivono le righe
 
@@ -71,17 +73,20 @@ La barra in fondo conta i task fatti di tutte le liste sul loro totale. L'ultima
 
 Nel canale, una lista di liste mostra le liste com'erano quando è stata disegnata. Una lista spuntata, rinominata o eliminata dopo compare com'era finché qualcuno non preme **Aggiorna**. Ridisegnare ogni lista di liste a ogni modifica consumerebbe richieste che Discord limita per tutto il bot, su tutti i suoi server.
 
+Nell'Activity invece si aggiorna da sola: vedi [Lì si aggiorna da sola](#it-updates-by-itself-there).
+
 Il messaggio si ridisegna anche quando nasce, quando qualcuno salva **Modifica** e con **Rigenera** in `/config lists`. Una lista eliminata perde la sua riga; un gruppo rimasto senza liste sparisce.
 
 ## I pulsanti
 
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — apre la lista di liste nell'Activity, per disporla trascinando: vedi [Nell'Activity](#in-the-activity).
 - **Modifica** <img class="inline-ic" src="/icons/edit.png" alt="" /> — il titolo e le liste, nella stessa form della creazione, con le righe che contiene adesso.
 - **Aggiorna** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — ridisegna il messaggio con le liste come sono adesso, titoli e avanzamento. Non cambia niente, quindi lo può premere chiunque veda il messaggio.
 - **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> — la Guida e le novità, poi **Sblocca lista di liste** ed **Elimina lista di liste** quando servono.
 
 ### Modifica e il blocco
 
-Mentre qualcuno ha aperta la form di **Modifica**, **Modifica** è spento per gli altri, come sotto una lista di task. **Aggiorna** e **Altro** restano accesi. Se la form si è chiusa senza salvare, chiunque può riaccendere **Modifica** con **Sblocca lista di liste**, in **Altro**.
+Mentre qualcuno ha aperta la form di **Modifica**, **Modifica** e **Activity** sono spenti per gli altri, come sotto una lista di task. **Aggiorna** e **Altro** restano accesi. Se la form si è chiusa senza salvare, chiunque può riaccendere **Modifica** con **Sblocca lista di liste**, in **Altro**.
 
 Se nel frattempo la lista di liste è cambiata, TTM non salva la tua form: il messaggio mostra la lista di liste com'è adesso. Riapri **Modifica** e rifai le tue modifiche da lì.
 
@@ -93,6 +98,48 @@ Chi può modificare una lista di task nel canale può modificare anche una lista
 
 Eliminare il messaggio a mano non è la stessa cosa: la lista di liste resta in TTM. [`/config lists`](/docs/config-lists/) può riportarla con **Rigenera**, oppure eliminarla.
 
+## Nell'Activity
+
+L'[Activity](/docs/activity/) è dove disponi una lista di liste senza scrivere: trascini le righe al loro posto. La apri lì per cambiarla; per leggerla basta il messaggio nel canale.
+
+### Gli ingressi
+
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sotto la lista di liste — l'Activity si apre direttamente sulla lista di liste.
+- **La home del canale** — le liste di liste vengono per prime in **Nel canale**, per titolo, con la loro icona e quante liste contengono. Toccane una per aprirla. Una in modifica nel canale si vede, ma non si apre.
+- **Entra nell'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sotto una lista di liste che qualcuno sta disponendo — entri e la vedi bloccata finché non ha finito.
+
+L'Activity appartiene al canale da cui si apre: la sua home mostra solo le liste di quel canale. La lista di liste è il modo di vedere le liste di tutto il server da un canale solo. Vedi [Limiti noti](/docs/known-limits/#the-activity).
+
+### Una persona alla volta
+
+Chi apre una lista di liste libera la prende: la pagina diventa l'editor. Gli altri vedono le sue righe in sola lettura, sempre aggiornate, con *In modifica: Marco* sotto.
+
+Intanto il messaggio nel canale tiene le sue righe e i link, con sotto solo **Entra nell'Activity**; l'ultima riga dice *In modifica nell'Activity: Marco*.
+
+Quando la lista di liste torna libera, **Modifica** si accende per tutti quelli che la guardano: il primo che lo preme la prende. Il turno finisce con **Salva** o **Annulla**, dopo 30 secondi senza tocchi (un avviso arriva a 20), oppure quando la connessione cade e non torna entro 30 secondi. Chi ha finito resta sulla lista di liste; **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> riporta alla home.
+
+Per questo blocco non c'è **Sblocca lista di liste**: finisce da solo.
+
+### Disporla
+
+- **Il titolo** è il campo in alto, fino a 90 caratteri.
+- **Trascina** una riga dalla sua maniglia, a sinistra, col mouse o col dito. Da tastiera, porta il fuoco sulla maniglia e usa ↑ e ↓. Una linea mostra dove cade, rientrata quando la lista entra in un gruppo. Un gruppo si porta dietro le sue liste. Una lista lasciata sotto il nome di un gruppo entra nel gruppo; in fondo a un gruppo, spostala verso sinistra per farla uscire.
+- **Aggiungi** una lista da **Liste non usate**: a fianco delle righe su una finestra larga, oppure in un foglio aperto da **+ Lista** sul telefono. Cerca per titolo o canale, poi trascina la lista al suo posto, oppure premi **+** per metterla in fondo.
+- **+ Gruppo** aggiunge un gruppo e ne apre il nome.
+- **×** toglie una riga. Una lista torna fra quelle non usate; un gruppo lascia le sue liste fuori dai gruppi.
+
+Qui i titoli sono sempre interi, mai accorciati come nel messaggio. Ogni titolo ti porta al messaggio della sua lista, anche in un altro canale: Discord chiede conferma prima di uscire dall'Activity.
+
+**Salva** resta spento se niente è cambiato o se una regola non torna. Le regole sono quelle di [Quando non si salva](#when-it-doesnt-save); un gruppo senza liste dice perché sulla sua riga. Quando salvi, TTM ridisegna il messaggio nel canale.
+
+### Crearne una dalla home
+
+**Nuova lista**, nella home del canale, chiede prima il **Tipo di lista**: **Lista di task** o **Lista di liste**. Per una lista di liste hai il titolo e lo stesso editor, vuoto, con le liste del server sotto. Premi **Crea**: la lista di liste nasce libera nel canale dell'Activity e la pagina passa a lei.
+
+### Lì si aggiorna da sola
+
+Mentre l'Activity è aperta, le righe seguono le loro liste: icone e titoli cambiano quando le liste vengono spuntate o rinominate, nell'editor, in sola lettura e nella home. L'ordine che hai scelto non cambia mai. Una lista eliminata nel frattempo esce dalle righe: la striscia in alto la nomina.
+
 ## In /config lists
 
 Le liste di liste vengono prima in `/config lists`, per titolo, con **📋 lista di liste** accanto al canale. **Rigenera** ripubblica il messaggio in fondo al suo canale, disegnato da TTM, poi toglie quello vecchio se c'è ancora. **Elimina** funziona come per una lista di task, da sola o con altre. Una lista di liste non si sigilla, quindi il suo pulsante salta **Sigilla**.
@@ -101,9 +148,11 @@ Le liste di liste vengono prima in `/config lists`, per titolo, con **📋 lista
 
 TTM rifiuta di creare, modificare o aggiornare una lista di liste e dice perché: la lista di liste e l'avanzamento delle sue liste stanno nel database. Riprova fra qualche minuto. Il messaggio resta nel canale com'era.
 
+Nell'Activity una lista di liste non si apre e non si può creare. Un editor già aperto resta com'è, senza aggiornamenti: non può salvare finché il database non torna.
+
 ## Premium
 
-TTM è **completamente sbloccato durante la beta**, quindi questo non vale ancora. Dopo la beta, col piano Free, non puoi creare né modificare una lista di liste. Quelle che hai restano: puoi ancora guardarle, seguire i loro link, aggiornarle ed eliminarle.
+TTM è **completamente sbloccato durante la beta**, quindi questo non vale ancora. Dopo la beta, col piano Free, non puoi creare né modificare una lista di liste, né aprirla nell'Activity. Quelle che hai restano: puoi ancora guardarle, seguire i loro link, aggiornarle ed eliminarle.
 
 Una lista di liste non occupa un posto del tuo piano. Mostrare una lista non conta come lavorarci: vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work).
 

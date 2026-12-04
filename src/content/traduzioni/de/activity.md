@@ -1,7 +1,7 @@
 ---
 title: "Die Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: c9afe3f01c44
+fonte: b728a8193d71
 ---
 
 Probiere den Activity-Modus: flüssiger und frei von den Grenzen der Textkanäle, ideal für längere oder gemeinsame Arbeitssitzungen.
@@ -52,11 +52,11 @@ Discord fragt dich vorher, in dem Fenster, in dem du TTM mitteilst, wer du bist.
 
 Wenn du vom **App-Launcher** oder aus einem **Sprachanruf** startest (siehe [Vier Wege hinein](#four-ways-in)), öffnet TTM die Startseite des Kanals mit dem Namen des Kanals als Titel. Threads, Forenbeiträge, Ankündigungskanäle und Stages bleiben außen vor. Die Startseite hat drei Teile:
 
-- **Neue Liste**, unter dem Titel: ein Titel und die Aufgaben, so geschrieben wie in [Erstelle deine erste Liste](/docs/getting-started/#2-create-your-first-list), hier erstellt und gleich in der Activity.
+- **Neue Liste**, unter dem Titel: eine Aufgabenliste oder eine [Liste von Listen](/docs/lists-of-lists/#create-one-from-the-home). Eine Aufgabenliste ist ein Titel und die Aufgaben, so geschrieben wie in [Erstelle deine erste Liste](/docs/getting-started/#2-create-your-first-list), hier erstellt und gleich in der Activity.
 
   Die Zusammenfassung, die mit ihr in den Kanal zurückkommt, beginnt mit ihrer Erstellung und kann die Besitzer ihrer Aufgaben erwähnen: siehe [Wenn eine Liste erstellt wird](/docs/configuration/#when-a-list-is-created). Dateien importierst du mit `/liste-erstellen` im Kanal.
 - **Jetzt in der Activity**: die schon geöffneten Listen und wer sie bearbeitet. Tippe auf eine, um beizutreten.
-- **Im Kanal**: die anderen Listen, die neueste zuerst. Tippe auf eine, um sie zu lesen, dann auf **In die Activity bringen**; der Button wartet, solange jemand sie im Kanal bearbeitet.
+- **Im Kanal**: zuerst die Listen von Listen, nach Titel, dann die anderen Listen, die neueste zuerst. Tippe auf eine Liste, um sie zu lesen, dann auf **In die Activity bringen**; der Button wartet, solange jemand sie im Kanal bearbeitet. Eine Liste von Listen öffnet sich zum Anordnen: siehe [Liste von Listen](/docs/lists-of-lists/#in-the-activity).
 
 Der Button **Startseite** <img class="inline-ic" src="/icons/home.png" alt="" /> oben links in jeder Liste bringt dich dorthin zurück.
 

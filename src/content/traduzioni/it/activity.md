@@ -1,7 +1,7 @@
 ---
 title: L'Activity
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: c9afe3f01c44
+fonte: b728a8193d71
 ---
 
 Prova la modalità Activity: più fluida e libera dai limiti dei canali testuali, ideale per sessioni di lavoro più lunghe o collaborative.
@@ -52,11 +52,11 @@ Discord te lo chiede prima, nella finestra in cui fai sapere a TTM chi sei. Se r
 
 Quando parti dall'**Avvio app** o da una **chiamata vocale** (vedi [Quattro modi per entrare](#four-ways-in)), TTM apre la home del canale, con il nome del canale come titolo. Thread, post dei forum, canali annunci e stage restano fuori. La home ha tre parti:
 
-- **Nuova lista**, sotto il titolo — un titolo e i task, scritti come in [Crea la tua prima lista](/docs/getting-started/#2-create-your-first-list), creati qui e già nell'Activity.
+- **Nuova lista**, sotto il titolo — una lista di task oppure una [lista di liste](/docs/lists-of-lists/#create-one-from-the-home). Una lista di task è un titolo e i task, scritti come in [Crea la tua prima lista](/docs/getting-started/#2-create-your-first-list), creati qui e già nell'Activity.
 
   Il riepilogo che la riporta nel canale comincia con la sua creazione e può menzionare i proprietari dei suoi task: vedi [Quando una lista viene creata](/docs/configuration/#when-a-list-is-created). I file si importano con `/crea-lista`, nel canale.
 - **Ora nell'Activity** — le liste già aperte e chi le sta modificando. Tocca una lista per unirti.
-- **Nel canale** — le altre liste, dalla più recente. Tocca una lista per leggerla, poi **Porta nell'Activity**, che resta in attesa finché qualcuno la modifica nel canale.
+- **Nel canale** — prima le liste di liste, per titolo, poi le altre liste, dalla più recente. Tocca una lista per leggerla, poi **Porta nell'Activity**, che resta in attesa finché qualcuno la modifica nel canale. Una lista di liste si apre per disporla: vedi [Lista di liste](/docs/lists-of-lists/#in-the-activity).
 
 Il pulsante **Home** <img class="inline-ic" src="/icons/home.png" alt="" />, in alto a sinistra in ogni lista, ti riporta lì.
 

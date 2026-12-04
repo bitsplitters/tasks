@@ -1,7 +1,7 @@
 ---
 title: "A Activity"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: c9afe3f01c44
+fonte: b728a8193d71
 ---
 
 Experimente o modo Activity: mais fluido e livre dos limites dos canais de texto, ideal para sessões de trabalho mais longas ou colaborativas.
@@ -52,11 +52,11 @@ O Discord pergunta antes, na janela em que você deixa o TTM saber quem você é
 
 Quando você começa pelo **Iniciador de apps** ou por uma **chamada de voz** (veja [Quatro jeitos de entrar](#four-ways-in)), o TTM abre o início do canal, com o nome do canal como título. Tópicos, posts de fórum, canais de avisos e palcos ficam de fora. O início tem três partes:
 
-- **Nova lista**, sob o título — um título e as tarefas, escritos como em [Crie sua primeira lista](/docs/getting-started/#2-create-your-first-list), criada aqui e já na Activity.
+- **Nova lista**, sob o título — uma lista de tarefas ou uma [lista de listas](/docs/lists-of-lists/#create-one-from-the-home). Uma lista de tarefas é um título e as tarefas, escritos como em [Crie sua primeira lista](/docs/getting-started/#2-create-your-first-list), criada aqui e já na Activity.
 
   O resumo que a acompanha de volta ao canal começa com a criação dela e pode mencionar os proprietários das tarefas: veja [Quando uma lista é criada](/docs/configuration/#when-a-list-is-created). Os arquivos são importados com `/criar-lista`, no canal.
 - **Agora na Activity** — as listas já abertas e quem está editando. Toque em uma para entrar.
-- **No canal** — as outras listas, as mais novas primeiro. Toque em uma para lê-la e depois em **Levar para a Activity**, que espera enquanto alguém a edita no canal.
+- **No canal** — primeiro as listas de listas, por título, depois as outras listas, as mais novas primeiro. Toque em uma lista para lê-la e depois em **Levar para a Activity**, que espera enquanto alguém a edita no canal. Uma lista de listas abre para você organizá-la: veja [Lista de listas](/docs/lists-of-lists/#in-the-activity).
 
 O botão **Início** <img class="inline-ic" src="/icons/home.png" alt="" />, no canto superior esquerdo de cada lista, leva você de volta para lá.
 

@@ -1,7 +1,7 @@
 ---
 title: "La Activity"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: c9afe3f01c44
+fonte: b728a8193d71
 ---
 
 Prueba el modo Activity: más fluido y libre de los límites de los canales de texto, ideal para sesiones de trabajo largas o colaborativas.
@@ -52,11 +52,11 @@ Discord te lo pregunta antes, en la ventana donde dejas que TTM sepa quién eres
 
 Cuando empiezas desde el **Lanzador de aplicaciones** o desde una **llamada de voz** (consulta [Cuatro formas de entrar](#four-ways-in)), TTM abre el inicio del canal, con el nombre del canal como título. Los hilos, las publicaciones de foros, los canales de anuncios y los de escenario quedan fuera. El inicio tiene tres partes:
 
-- **Nueva lista**, bajo el título: un título y las tareas, escritos como en [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list), que se crea aquí y ya está en la Activity.
+- **Nueva lista**, bajo el título: una lista de tareas o una [lista de listas](/docs/lists-of-lists/#create-one-from-the-home). Una lista de tareas es un título y las tareas, escritos como en [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list), que se crea aquí y ya está en la Activity.
 
   El resumen que la acompaña de vuelta al canal empieza por su creación, y puede mencionar a los propietarios de sus tareas: consulta [Cuando se crea una lista](/docs/configuration/#when-a-list-is-created). Los archivos se importan con `/crear-lista`, en el canal.
 - **Ahora en la Activity**: las listas ya abiertas y quién las está editando. Toca una para unirte.
-- **En el canal**: las demás listas, las más recientes primero. Toca una para leerla y luego **Llevar a la Activity**, que espera mientras alguien la edita en el canal.
+- **En el canal**: primero las listas de listas, por título, y luego las demás listas, las más recientes primero. Toca una lista para leerla y luego **Llevar a la Activity**, que espera mientras alguien la edita en el canal. Una lista de listas se abre para ordenarla: consulta [Lista de listas](/docs/lists-of-lists/#in-the-activity).
 
 El botón **Inicio** <img class="inline-ic" src="/icons/home.png" alt="" />, arriba a la izquierda de cada lista, te lleva de vuelta allí.
 

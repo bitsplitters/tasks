@@ -6,7 +6,7 @@ place: channel
 order: 4
 ---
 
-A team with many lists loses sight of them: each one lives in its own channel, and nobody sees the whole picture. A **list of lists** is one message that gathers them, alone or in groups, with how much of each is done. Each line takes you to its list in one click.
+A team with many lists loses sight of them: each one lives in its own channel, and nobody sees the whole picture. A **list of lists** is one message that gathers them, alone or in groups, with how much of each is done. Each line takes you to its list in one click. In the [Activity](#in-the-activity) you arrange it by dragging the lines.
 
 It is a Premium feature: see [Premium](#premium) at the bottom.
 
@@ -19,6 +19,8 @@ Run `/create-list` and set its **`type`** option to **List of lists**. The form 
 - **Unused lists** — the task lists of the server that aren't in it yet. First those of the channel, then the others, from the most recently changed. A list from another channel has the channel's name after its title.
 
 Move the lines you want from **Unused lists** to **The list of lists**, then submit: the list of lists appears in the channel. **Unused lists** is never saved: it is only where you take the lines from.
+
+You can also create one in the Activity, without writing: see [Create one from the home](#create-one-from-the-home).
 
 ## How the lines are written
 
@@ -73,17 +75,20 @@ The bar at the bottom counts the done tasks of every list against their total. T
 
 In the channel, a list of lists shows the lists as they were when it was drawn. A list ticked, renamed or deleted afterwards shows as it was until someone presses **Refresh**. Redrawing every list of lists at each change would spend requests that Discord limits for the whole bot, across all its servers.
 
+In the Activity it does update by itself: see [It updates by itself there](#it-updates-by-itself-there).
+
 The message is also redrawn when it is created, when someone saves **Edit**, and by **Regenerate** in `/config lists`. A list that was deleted loses its line, and a group left without lists disappears.
 
 ## The buttons
 
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — opens the list of lists in the Activity, to arrange it by dragging: see [In the Activity](#in-the-activity).
 - **Edit** <img class="inline-ic" src="/icons/edit.png" alt="" /> — the title and the lists, in the same form as at creation, with the lines it holds now.
 - **Refresh** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — redraws the message with the lists as they are now, titles and progress. It changes nothing, so anyone who sees the message can press it.
 - **More** <img class="inline-ic" src="/icons/other.png" alt="" /> — the Guide and the news, then **Unlock list of lists** and **Delete list of lists** when they apply.
 
 ### Edit and the lock
 
-While someone has the form of **Edit** open, **Edit** is off for the others, as under a task list. **Refresh** and **More** stay on. If the form was closed without saving, anyone can turn **Edit** back on with **Unlock list of lists**, in **More**.
+While someone has the form of **Edit** open, **Edit** and **Activity** are off for the others, as under a task list. **Refresh** and **More** stay on. If the form was closed without saving, anyone can turn **Edit** back on with **Unlock list of lists**, in **More**.
 
 If the list of lists changed in the meantime, TTM doesn't save your form: the message shows the list of lists as it is now. Open **Edit** again and redo your changes from there.
 
@@ -95,6 +100,48 @@ Whoever can edit a task list in the channel can edit a list of lists, by the ser
 
 Deleting the message by hand is not the same: the list of lists stays in TTM, and [`/config lists`](/docs/config-lists/) can bring it back with **Regenerate**, or delete it.
 
+## In the Activity
+
+The [Activity](/docs/activity/) is where you arrange a list of lists without writing: you drag its lines into place. You open it there to change it; to read it, the message in the channel is enough.
+
+### Ways in
+
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, under the list of lists — the Activity opens straight on it.
+- **The home of the channel** — the lists of lists come first in **In the channel**, by title, with their icon and how many lists they hold. Tap one to open it. One being edited in the channel shows, but doesn't open.
+- **Join the Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, under a list of lists someone is arranging — you get in and see it locked until they are done.
+
+The Activity belongs to the channel it opens from, and its home shows only that channel's lists: a list of lists is how you see the lists of the whole server from one channel. See [Known limits](/docs/known-limits/#the-activity).
+
+### One person at a time
+
+Whoever opens a free list of lists takes it, and the page is the editor. The others see its lines read-only and kept up to date, with *Editing: Marco* under them.
+
+Meanwhile the message in the channel keeps its lines and links, with only **Join the Activity** under them, and its last line says *Being edited in the Activity: Marco*.
+
+When the list of lists is free again, **Edit** lights up for everyone looking at it: the first who presses it takes it. The turn ends with **Save** or **Cancel**, after 30 seconds without a touch (a warning comes at 20), or when the connection drops and doesn't come back within 30 seconds. Whoever is done stays on the list of lists, and **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> goes back to the home.
+
+There is no **Unlock list of lists** for this lock: it ends by itself.
+
+### Arrange it
+
+- **The title** is the field at the top, up to 90 characters.
+- **Drag** a line by its handle, at its left, with the mouse or a finger. On the keyboard, focus the handle and use ↑ and ↓. A line shows where it lands, indented when the list goes into a group. A group brings its lists along. A list dropped under a group's name goes into the group; at the end of a group, move it to the left to take it out.
+- **Add** a list from **Unused lists**: beside the lines on a wide window, or in a sheet opened by **+ List** on a phone. Search by title or channel, then drag the list into place, or press **+** to put it at the bottom.
+- **+ Group** adds a group and opens its name.
+- **×** takes a line away. A list goes back among the unused ones; a group leaves its lists out of the groups.
+
+Titles are always whole here, never shortened as in the message. Each title takes you to its list's message, even in another channel: Discord asks before leaving the Activity.
+
+**Save** stays off until something changes, and while a rule doesn't hold. The rules are those of [When it doesn't save](#when-it-doesnt-save), and a group without lists says why on its line. When you save, TTM redraws the message in the channel.
+
+### Create one from the home
+
+**New list**, in the home of the channel, asks first for the **List type**: **Task list** or **List of lists**. For a list of lists you get the title and the same editor, empty, with the server's lists under it. Press **Create**: the list of lists is born free in the channel of the Activity, and the page goes to it.
+
+### It updates by itself there
+
+While the Activity is open, the lines follow their lists: icons and titles change as the lists are ticked or renamed, in the editor, read-only and in the home. The order you chose never changes. A list deleted in the meantime leaves the lines, and the strip at the top names it.
+
 ## In /config lists
 
 Lists of lists come first in `/config lists`, by title, with **📋 list of lists** next to their channel. **Regenerate** posts the message again at the bottom of its channel, drawn from TTM, and removes the old one if it is still there. **Delete** works as for a task list, alone or with others. A list of lists can't be sealed, so its button skips **Seal**.
@@ -103,9 +150,11 @@ Lists of lists come first in `/config lists`, by title, with **📋 list of list
 
 TTM refuses to create, edit or refresh a list of lists, and says why: the list of lists and the progress of its lists are kept in the database. Try again in a few minutes. The message stays in the channel as it was.
 
+In the Activity a list of lists doesn't open, and can't be created. An editor already open stays as it is, without updates, and can't save until the database is back.
+
 ## Premium
 
-TTM is **fully unlocked during the beta**, so this doesn't apply yet. After the beta, on the Free plan, you can't create or edit a list of lists. The ones you have stay: you can still look at them, follow their links, refresh them and delete them.
+TTM is **fully unlocked during the beta**, so this doesn't apply yet. After the beta, on the Free plan, you can't create or edit a list of lists, nor open it in the Activity. The ones you have stay: you can still look at them, follow their links, refresh them and delete them.
 
 A list of lists doesn't take one of your plan's places, and showing a list doesn't count as working on it: see [How the three places work](/docs/premium/#how-the-three-places-work).
 

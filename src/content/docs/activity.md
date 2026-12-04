@@ -54,11 +54,11 @@ Discord asks you first, in the window where you let TTM know who you are. If you
 
 When you start from the **App Launcher** or from a **voice call** (see [Four ways in](#four-ways-in)), TTM opens the home of the channel, with the channel's name as its title. Threads, forum posts, announcement channels and stages are left out. The home has three parts:
 
-- **New list**, under the title — a title and the tasks, written as in [Create your first list](/docs/getting-started/#2-create-your-first-list), created here and already in the Activity.
+- **New list**, under the title — a task list or a [list of lists](/docs/lists-of-lists/#create-one-from-the-home). A task list is a title and the tasks, written as in [Create your first list](/docs/getting-started/#2-create-your-first-list), created here and already in the Activity.
 
   The summary that follows it back to the channel starts with its creation, and can mention the owners of its tasks: see [When a list is created](/docs/configuration/#when-a-list-is-created). Files are imported with `/create-list`, in the channel.
 - **Now in the Activity** — the lists already open, and who is editing them. Tap one to join.
-- **In the channel** — the other lists, newest first. Tap one to read it, then **Bring into the Activity**, which waits while someone edits it in the channel.
+- **In the channel** — the lists of lists first, by title, then the other lists, newest first. Tap a list to read it, then **Bring into the Activity**, which waits while someone edits it in the channel. A list of lists opens to arrange it: see [List of lists](/docs/lists-of-lists/#in-the-activity).
 
 The **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> button, at the top left of every list, takes you back there.
 

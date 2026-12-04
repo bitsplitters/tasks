@@ -1,10 +1,10 @@
 ---
 title: Liste von Listen
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: 6f4fe16893bc
+fonte: 7078650657dc
 ---
 
-Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste.
+Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](#in-the-activity) ordnest du sie an, indem du die Zeilen ziehst.
 
 Sie ist eine Premium-Funktion: siehe [Premium](#premium) ganz unten.
 
@@ -17,6 +17,8 @@ Führe `/liste-erstellen` aus und setze die Option **`typ`** auf **Liste von Lis
 - **Nicht verwendete Listen** — die Aufgabenlisten des Servers, die noch nicht darin sind. Zuerst die des Kanals, dann die anderen, die zuletzt geänderte zuerst. Eine Liste aus einem anderen Kanal hat den Namen des Kanals nach ihrem Titel.
 
 Verschiebe die Zeilen, die du willst, aus **Nicht verwendete Listen** nach **Die Liste von Listen** und sende ab: Die Liste von Listen erscheint im Kanal. **Nicht verwendete Listen** wird nie gespeichert: Dort nimmst du nur die Zeilen her.
+
+Du kannst auch in der Activity eine erstellen, ohne zu schreiben: siehe [Eine auf der Startseite erstellen](#create-one-from-the-home).
 
 ## Wie die Zeilen geschrieben werden
 
@@ -71,17 +73,20 @@ Der Balken unten zählt die erledigten Aufgaben aller Listen gegen ihre Gesamtza
 
 Im Kanal zeigt eine Liste von Listen die Listen so, wie sie beim Zeichnen waren. Eine Liste, die danach abgehakt, umbenannt oder gelöscht wird, erscheint unverändert, bis jemand **Aktualisieren** drückt. Jede Liste von Listen bei jeder Änderung neu zu zeichnen, würde Anfragen verbrauchen, die Discord für den ganzen Bot begrenzt, über alle seine Server.
 
+In der Activity dagegen aktualisiert sie sich von selbst: siehe [Dort aktualisiert sie sich von selbst](#it-updates-by-itself-there).
+
 Die Nachricht wird auch neu gezeichnet, wenn sie entsteht, wenn jemand **Bearbeiten** speichert und mit **Regenerieren** in `/config lists`. Eine gelöschte Liste verliert ihre Zeile, und eine Gruppe ohne Listen verschwindet.
 
 ## Die Buttons
 
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — öffnet die Liste von Listen in der Activity, um sie durch Ziehen anzuordnen: siehe [In der Activity](#in-the-activity).
 - **Bearbeiten** <img class="inline-ic" src="/icons/edit.png" alt="" /> — der Titel und die Listen, im selben Formular wie beim Erstellen, mit den Zeilen, die sie jetzt hat.
 - **Aktualisieren** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — zeichnet die Nachricht mit den Listen neu, wie sie jetzt sind, Titel und Fortschritt. Er ändert nichts, deshalb kann ihn jeder drücken, der die Nachricht sieht.
 - **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> — die Anleitung und die News, dann **Liste von Listen entsperren** und **Liste von Listen löschen**, wenn sie passen.
 
 ### Bearbeiten und die Sperre
 
-Solange jemand das Formular von **Bearbeiten** offen hat, ist **Bearbeiten** für die anderen aus, wie unter einer Aufgabenliste. **Aktualisieren** und **Mehr** bleiben an. Wurde das Formular ohne Speichern geschlossen, kann jeder **Bearbeiten** mit **Liste von Listen entsperren** in **Mehr** wieder einschalten.
+Solange jemand das Formular von **Bearbeiten** offen hat, sind **Bearbeiten** und **Activity** für die anderen aus, wie unter einer Aufgabenliste. **Aktualisieren** und **Mehr** bleiben an. Wurde das Formular ohne Speichern geschlossen, kann jeder **Bearbeiten** mit **Liste von Listen entsperren** in **Mehr** wieder einschalten.
 
 Hat sich die Liste von Listen inzwischen geändert, speichert TTM dein Formular nicht: Die Nachricht zeigt die Liste von Listen so, wie sie jetzt ist. Öffne **Bearbeiten** noch einmal und mach deine Änderungen von dort aus neu.
 
@@ -93,6 +98,48 @@ Wer im Kanal eine Aufgabenliste bearbeiten darf, darf auch eine Liste von Listen
 
 Die Nachricht von Hand zu löschen ist nicht dasselbe: Die Liste von Listen bleibt in TTM. [`/config lists`](/docs/config-lists/) kann sie mit **Regenerieren** zurückholen oder sie löschen.
 
+## In der Activity
+
+In der [Activity](/docs/activity/) ordnest du eine Liste von Listen an, ohne zu schreiben: Du ziehst ihre Zeilen an ihren Platz. Dort öffnest du sie, um sie zu ändern; zum Lesen reicht die Nachricht im Kanal.
+
+### Wege hinein
+
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, unter der Liste von Listen — die Activity öffnet sich direkt darauf.
+- **Die Startseite des Kanals** — die Listen von Listen stehen in **Im Kanal** ganz oben, nach Titel, mit ihrem Symbol und der Zahl ihrer Listen. Tippe auf eine, um sie zu öffnen. Eine, die gerade im Kanal bearbeitet wird, ist zu sehen, öffnet sich aber nicht.
+- **Activity beitreten** <img class="inline-ic" src="/icons/activity.png" alt="" />, unter einer Liste von Listen, die jemand gerade anordnet — du kommst hinein und siehst sie gesperrt, bis die Person fertig ist.
+
+Die Activity gehört zu dem Kanal, aus dem sie geöffnet wird, und ihre Startseite zeigt nur die Listen dieses Kanals: Mit einer Liste von Listen siehst du die Listen des ganzen Servers aus einem einzigen Kanal. Siehe [Bekannte Grenzen](/docs/known-limits/#the-activity).
+
+### Eine Person nach der anderen
+
+Wer eine freie Liste von Listen öffnet, übernimmt sie, und die Seite wird zum Editor. Die anderen sehen ihre Zeilen schreibgeschützt und immer aktuell, darunter *Marco bearbeitet sie gerade*.
+
+Währenddessen behält die Nachricht im Kanal ihre Zeilen und Links, darunter nur **Activity beitreten**, und ihre letzte Zeile sagt *In der Activity in Bearbeitung: Marco*.
+
+Wird die Liste von Listen wieder frei, geht **Bearbeiten** bei allen an, die sie ansehen: Wer zuerst drückt, übernimmt sie. Die Bearbeitung endet mit **Speichern** oder **Abbrechen**, nach 30 Sekunden ohne Berührung (bei 20 kommt eine Warnung) oder wenn die Verbindung abreißt und nicht innerhalb von 30 Sekunden zurückkommt. Wer fertig ist, bleibt auf der Liste von Listen, und **Startseite** <img class="inline-ic" src="/icons/home.png" alt="" /> führt zurück zur Startseite.
+
+Für diese Sperre gibt es kein **Liste von Listen entsperren**: Sie endet von selbst.
+
+### Anordnen
+
+- **Der Titel** ist das Feld oben, bis zu 90 Zeichen.
+- **Ziehe** eine Zeile an ihrem Griff links, mit der Maus oder dem Finger. Mit der Tastatur setzt du den Fokus auf den Griff und nimmst ↑ und ↓. Eine Linie zeigt, wo sie landet, eingerückt, wenn die Liste in eine Gruppe kommt. Eine Gruppe nimmt ihre Listen mit. Eine Liste, die du unter dem Namen einer Gruppe loslässt, kommt in die Gruppe; am Ende einer Gruppe ziehst du sie nach links, um sie herauszunehmen.
+- **Füge** eine Liste aus **Nicht verwendete Listen** hinzu: neben den Zeilen in einem breiten Fenster, oder auf dem Handy in einem Blatt, das **+ Liste** öffnet. Suche nach Titel oder Kanal, dann ziehe die Liste an ihren Platz oder drücke **+**, um sie ans Ende zu setzen.
+- **+ Gruppe** fügt eine Gruppe hinzu und öffnet ihren Namen.
+- **×** entfernt eine Zeile. Eine Liste kommt zurück zu den nicht verwendeten; eine Gruppe lässt ihre Listen außerhalb der Gruppen.
+
+Hier sind die Titel immer vollständig, nie gekürzt wie in der Nachricht. Jeder Titel bringt dich zur Nachricht seiner Liste, auch in einem anderen Kanal: Discord fragt nach, bevor du die Activity verlässt.
+
+**Speichern** bleibt aus, solange sich nichts geändert hat oder eine Regel nicht erfüllt ist. Es sind die Regeln aus [Wenn nicht gespeichert wird](#when-it-doesnt-save), und eine Gruppe ohne Listen sagt in ihrer Zeile, warum. Beim Speichern zeichnet TTM die Nachricht im Kanal neu.
+
+### Eine auf der Startseite erstellen
+
+**Neue Liste** auf der Startseite des Kanals fragt zuerst nach dem **Listentyp**: **Aufgabenliste** oder **Liste von Listen**. Für eine Liste von Listen bekommst du den Titel und denselben Editor, leer, mit den Listen des Servers darunter. Drücke **Erstellen**: Die Liste von Listen entsteht frei im Kanal der Activity, und die Seite wechselt zu ihr.
+
+### Dort aktualisiert sie sich von selbst
+
+Solange die Activity offen ist, folgen die Zeilen ihren Listen: Symbole und Titel ändern sich, wenn Listen abgehakt oder umbenannt werden, im Editor, schreibgeschützt und auf der Startseite. Die Reihenfolge, die du gewählt hast, ändert sich nie. Eine Liste, die inzwischen gelöscht wurde, verschwindet aus den Zeilen, und der Streifen oben nennt sie.
+
 ## In /config lists
 
 Listen von Listen stehen in `/config lists` zuerst, nach Titel, mit **📋 Liste von Listen** neben ihrem Kanal. **Regenerieren** veröffentlicht die Nachricht neu am Ende ihres Kanals, aus TTM gezeichnet, und entfernt die alte, wenn es sie noch gibt. **Löschen** funktioniert wie bei einer Aufgabenliste, allein oder mit anderen. Eine Liste von Listen kann man nicht versiegeln, deshalb überspringt ihr Button **Versiegeln**.
@@ -101,9 +148,11 @@ Listen von Listen stehen in `/config lists` zuerst, nach Titel, mit **📋 Liste
 
 TTM lehnt es ab, eine Liste von Listen zu erstellen, zu bearbeiten oder zu aktualisieren, und sagt warum: Die Liste von Listen und der Fortschritt ihrer Listen liegen in der Datenbank. Versuch es in ein paar Minuten noch einmal. Die Nachricht bleibt im Kanal, wie sie war.
 
+In der Activity öffnet sich eine Liste von Listen nicht und lässt sich nicht erstellen. Ein schon offener Editor bleibt, wie er ist, ohne Aktualisierungen, und kann nicht speichern, bis die Datenbank wieder da ist.
+
 ## Premium
 
-TTM ist **während der Beta komplett freigeschaltet**, deshalb gilt das noch nicht. Nach der Beta kannst du im Free-Tarif keine Liste von Listen erstellen oder bearbeiten. Die, die du hast, bleiben: Du kannst sie weiter ansehen, ihren Links folgen, sie aktualisieren und löschen.
+TTM ist **während der Beta komplett freigeschaltet**, deshalb gilt das noch nicht. Nach der Beta kannst du im Free-Tarif keine Liste von Listen erstellen, bearbeiten oder in der Activity öffnen. Die, die du hast, bleiben: Du kannst sie weiter ansehen, ihren Links folgen, sie aktualisieren und löschen.
 
 Eine Liste von Listen belegt keinen Platz deines Tarifs, und eine Liste zu zeigen zählt nicht als Arbeit an ihr: siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work).
 
