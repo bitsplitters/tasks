@@ -130,7 +130,7 @@ There is no **Unlock list of lists** for this lock: it ends by itself.
 - **+ Group** adds a group and opens its name.
 - **×** takes a line away. A list goes back among the unused ones; a group leaves its lists out of the groups.
 
-Titles are always whole here, never shortened as in the message. Each title takes you to its list's message, even in another channel: Discord asks before leaving the Activity.
+A line never wraps here: on a narrow screen, a long title ends with «…». Each title takes you to its list's message, even in another channel: Discord asks before leaving the Activity.
 
 **Save** stays off until something changes, and while a rule doesn't hold. The rules are those of [When it doesn't save](#when-it-doesnt-save), and a group without lists says why on its line. When you save, TTM redraws the message in the channel.
 

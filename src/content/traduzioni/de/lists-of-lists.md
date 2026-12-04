@@ -1,7 +1,7 @@
 ---
 title: Liste von Listen
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: 7078650657dc
+fonte: 0dea62bd0b8f
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](#in-the-activity) ordnest du sie an, indem du die Zeilen ziehst.
@@ -128,7 +128,7 @@ Für diese Sperre gibt es kein **Liste von Listen entsperren**: Sie endet von se
 - **+ Gruppe** fügt eine Gruppe hinzu und öffnet ihren Namen.
 - **×** entfernt eine Zeile. Eine Liste kommt zurück zu den nicht verwendeten; eine Gruppe lässt ihre Listen außerhalb der Gruppen.
 
-Hier sind die Titel immer vollständig, nie gekürzt wie in der Nachricht. Jeder Titel bringt dich zur Nachricht seiner Liste, auch in einem anderen Kanal: Discord fragt nach, bevor du die Activity verlässt.
+Hier bricht eine Zeile nie um: Auf einem schmalen Bildschirm endet ein langer Titel mit «…». Jeder Titel bringt dich zur Nachricht seiner Liste, auch in einem anderen Kanal: Discord fragt nach, bevor du die Activity verlässt.
 
 **Speichern** bleibt aus, solange sich nichts geändert hat oder eine Regel nicht erfüllt ist. Es sind die Regeln aus [Wenn nicht gespeichert wird](#when-it-doesnt-save), und eine Gruppe ohne Listen sagt in ihrer Zeile, warum. Beim Speichern zeichnet TTM die Nachricht im Kanal neu.
 

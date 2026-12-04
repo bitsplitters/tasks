@@ -1,7 +1,7 @@
 ---
 title: Lista de listas
 description: "Uma mensagem que reúne listas de tarefas do servidor, até de outros canais, com quanto está feito em cada uma."
-fonte: 7078650657dc
+fonte: 0dea62bd0b8f
 ---
 
 Uma equipe com muitas listas acaba perdendo elas de vista: cada uma vive no seu canal, e ninguém vê o quadro inteiro. Uma **lista de listas** é uma mensagem que reúne elas, sozinhas ou em grupos, com quanto está feito em cada uma. Cada linha leva você à lista dela com um clique. Na [Activity](#in-the-activity) você organiza ela arrastando as linhas.
@@ -128,7 +128,7 @@ Esse bloqueio não tem **Desbloquear lista de listas**: ele acaba sozinho.
 - **+ Grupo** adiciona um grupo e abre o nome dele.
 - **×** tira uma linha. Uma lista volta para as não usadas; um grupo deixa as listas dele fora dos grupos.
 
-Aqui os títulos aparecem sempre inteiros, nunca encurtados como na mensagem. Cada título leva você à mensagem da lista dele, mesmo em outro canal: o Discord pergunta antes de sair da Activity.
+Aqui uma linha nunca quebra: em uma tela estreita, um título longo termina com «…». Cada título leva você à mensagem da lista dele, mesmo em outro canal: o Discord pergunta antes de sair da Activity.
 
 **Salvar** fica apagado enquanto nada mudar ou alguma regra não for cumprida. As regras são as de [Quando não salva](#when-it-doesnt-save), e um grupo sem listas diz o motivo na linha dele. Quando você salva, o TTM redesenha a mensagem no canal.
 

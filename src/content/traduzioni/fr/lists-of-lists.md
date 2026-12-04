@@ -1,7 +1,7 @@
 ---
 title: Liste de listes
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: 7078650657dc
+fonte: 0dea62bd0b8f
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](#in-the-activity), tu l'organises en faisant glisser les lignes.
@@ -128,7 +128,7 @@ Ce verrou n'a pas de **Déverrouiller la liste de listes** : il se lève tout s
 - **+ Groupe** ajoute un groupe et ouvre son nom.
 - **×** retire une ligne. Une liste retourne parmi les inutilisées ; un groupe laisse ses listes hors des groupes.
 
-Ici, les titres sont toujours entiers, jamais raccourcis comme dans le message. Chaque titre t'amène au message de sa liste, même dans un autre salon : Discord demande confirmation avant de quitter l'Activity.
+Ici, une ligne ne se coupe jamais en deux : sur un écran étroit, un titre long se termine par «…». Chaque titre t'amène au message de sa liste, même dans un autre salon : Discord demande confirmation avant de quitter l'Activity.
 
 **Enregistrer** reste éteint tant que rien n'a changé ou qu'une règle n'est pas respectée. Les règles sont celles de [Quand rien n'est enregistré](#when-it-doesnt-save), et un groupe sans listes dit pourquoi sur sa ligne. Quand tu enregistres, TTM redessine le message dans le salon.
 
