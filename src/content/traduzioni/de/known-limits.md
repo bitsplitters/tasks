@@ -1,7 +1,7 @@
 ---
 title: "Bekannte Grenzen"
 description: "Die Obergrenzen für Listen, Aufgaben, Erinnerungen und mehr: Die meisten kommen von Discord selbst, und so arbeitest du damit."
-fonte: '06e843108981'
+fonte: e45d0596458e
 ---
 
 Team Tasks Manager arbeitet komplett innerhalb von Discord, deshalb sind die meisten Grenzen unten nicht die Entscheidung von TTM. Sie kommen von Discord selbst. Zum Beispiel: wie lang eine Nachricht sein darf, wie viele Menüs in eine Nachricht passen. Wo eine Grenze von Discord kommt, sagen wir es dazu.
@@ -23,6 +23,19 @@ Team Tasks Manager arbeitet komplett innerhalb von Discord, deshalb sind die mei
 Es schickt dir eine `.txt`-Datei, nur dir, in einer Nachricht, die nur du sehen kannst. Es ist dieselbe Datei, die `/liste-erstellen` wieder importieren kann.
 
 **Die Nachricht zu löschen ist nicht dasselbe, wie die Liste zu löschen.** Die Liste behält ihren Platz, und ihre Erinnerungen kommen weiter an: siehe [Was mit einer vierten Liste passiert](/docs/premium/#what-happens-to-a-fourth-list).
+
+## Listen von Listen
+
+| Grenze | Wert | Warum |
+| :--- | :--- | :--- |
+| Listen in einer Liste von Listen | **40** | Eine Discord-Nachricht fasst 6000 Zeichen. Jede Zeile verbraucht davon etwa 120 vor ihrem Titel: das Symbol und den Link zur Nachricht der Liste. |
+| Titel in einer Liste von Listen | Bei Bedarf mit «…» gekürzt | Damit 40 Listen immer in die Nachricht passen. |
+
+**Lange Titel werden gekürzt, kurze bleiben ganz.** TTM sucht die größte Länge, die passt, und kürzt nur die Titel, die länger sind, mit «…» am Ende. Die Liste selbst behält ihren ganzen Titel.
+
+TTM lehnt eine Liste von Listen nur ab, wenn sie nicht einmal mit jedem Titel auf 6 Zeichen passen würde, und dafür braucht es viele lange Gruppennamen. Die Nachricht sagt, um wie viele Zeichen es zu viel ist.
+
+**Sie aktualisiert sich nicht von selbst.** Im Kanal zeigt eine Liste von Listen die Listen so, wie sie beim Zeichnen waren, bis jemand **Aktualisieren** drückt: siehe [Sie aktualisiert sich nicht von selbst](/docs/lists-of-lists/#it-doesnt-update-by-itself).
 
 ## Erinnerungen
 
@@ -95,7 +108,7 @@ Die Activity öffnet sich immer aus einem Kanal, und ihre Startseite zeigt nur d
 - **Jeder Kanal hat seine eigene Activity.** Discord startet in jedem Kanal eine eigene Activity und kann dich nicht von einer in die andere bringen. **Activity beitreten** unter einer Liste öffnet immer die Activity des Kanals dieser Liste.
 - **Berechtigungen gelten Kanal für Kanal.** Wer in der Activity eines Kanals ist, darf einen anderen Kanal vielleicht nicht sehen. Auch die Berechtigungen von TTM und die [synchronisierten Berechtigungen](/docs/configuration/#sync-permissions) in `/config app` ändern sich von Kanal zu Kanal.
 
-Um an einer Liste aus einem anderen Kanal zu arbeiten, geh in diesen Kanal und drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> unter der Liste. Um alle Listen des Servers an einem Ort zu sehen, nutze eine Liste von Listen.
+Um an einer Liste aus einem anderen Kanal zu arbeiten, geh in diesen Kanal und drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> unter der Liste. Um alle Listen des Servers an einem Ort zu sehen, nutze eine [Liste von Listen](/docs/lists-of-lists/).
 
 ## Sprachkanäle
 

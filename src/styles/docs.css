@@ -223,9 +223,9 @@
 .prose .inline-ic {
   width: 22px; height: 22px; margin: 0 2px; vertical-align: -5px; border-radius: 0 !important; object-fit: contain;
 }
-/* Nel tema chiaro le icone bianche delle funzioni si scuriscono (--icon-filter). Le emoji blu e le caselle
-   no: mostrano ciò che si vede in Discord (§5.3). */
-.prose .inline-ic:not([src$="_blue.png"]):not([src*="/checkbox"]) { filter: var(--icon-filter); }
+/* Nel tema chiaro le icone bianche delle funzioni si scuriscono (--icon-filter). Le emoji blu, le caselle e le
+   batterie della lista di liste no: mostrano ciò che si vede in Discord (§5.3). */
+.prose .inline-ic:not([src$="_blue.png"]):not([src*="/checkbox"]):not([src*="/battery"]) { filter: var(--icon-filter); }
 .prose td:has(> img.inline-ic:only-child) { text-align: center; }
 /* Nelle tabelle dei pulsanti il nome e la sua icona stanno su una riga: la colonna si allarga quanto serve, invece
    di lasciare l'icona da sola sulla riga sotto. Sono celle corte: il nome di un pulsante, non una frase. */

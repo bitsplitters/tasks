@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Vois toutes les listes du serveur, scelle ou supprime celles dont tu as fini, ou ramène celle dont le message a été supprimé par erreur."
-fonte: 089e6935e4f2
+fonte: fb9eacc31dc3
 ---
 
 Lance la commande :
@@ -17,6 +17,8 @@ Une liste qui occupe l'une des places de ton offre est marquée **utilisée** à
 Pendant la bêta, il n'y a aucune limite, donc aucune liste n'est marquée. Comment une liste prend une place : voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work).
 
 Une liste sur laquelle quelqu'un travaille dans l'[Activity](/docs/activity/) est marquée **dans l'Activity**. Tu peux quand même la régénérer, la sceller ou la supprimer, et la confirmation te prévient d'abord : voir [Ce qui reste dans le salon](/docs/activity/#what-stays-in-the-channel).
+
+Les [listes de listes](/docs/lists-of-lists/) viennent en premier, par titre, marquées **📋 liste de listes**. Tu peux les régénérer ou les supprimer, mais pas les sceller : leur bouton saute **Sceller**.
 
 Par défaut, seuls les membres qui ont la permission *Gérer le serveur* peuvent utiliser `/config lists`, comme le reste de `/config`. Voir [Qui peut ouvrir /config](/docs/config/#who-can-open-config).
 

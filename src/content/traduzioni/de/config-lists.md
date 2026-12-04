@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Sieh jede Liste des Servers, versiegle oder lösche die, mit denen du fertig bist, oder hole eine zurück, deren Nachricht versehentlich gelöscht wurde."
-fonte: 089e6935e4f2
+fonte: fb9eacc31dc3
 ---
 
 Führe den Befehl aus:
@@ -17,6 +17,8 @@ Eine Liste, die einen der Plätze deines Tarifs belegt, ist neben ihrem Kanal al
 Während der Beta gibt es keine Grenze, deshalb ist keine Liste markiert. Wie eine Liste einen Platz belegt: siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work).
 
 Eine Liste, an der jemand in der [Activity](/docs/activity/) arbeitet, ist als **in der Activity** markiert. Du kannst sie trotzdem regenerieren, versiegeln oder löschen, und die Bestätigung warnt dich vorher: siehe [Was im Kanal bleibt](/docs/activity/#what-stays-in-the-channel).
+
+Die [Listen von Listen](/docs/lists-of-lists/) kommen zuerst, nach Titel, markiert mit **📋 Liste von Listen**. Du kannst sie regenerieren oder löschen, aber nicht versiegeln: Ihr Button überspringt **Versiegeln**.
 
 Standardmäßig können nur Mitglieder mit der Berechtigung *Server verwalten* `/config lists` nutzen, wie den Rest von `/config`. Siehe [Wer /config öffnen kann](/docs/config/#who-can-open-config).
 

@@ -1,7 +1,7 @@
 ---
 title: "Befehlsreferenz"
 description: "Jeder Slash-Befehl an einem Ort, mit der Seite, die ihn erklärt: Das meiste von TTM steckt in Buttons, nicht in Befehlen."
-fonte: fd16dde877da
+fonte: 137953fccdb6
 ---
 
 TTM hält Befehle auf ein Minimum: Sobald eine Liste existiert, machst du alles mit Buttons und Menüs. Um einen Befehl auszuführen, tippe `/` in das Nachrichtenfeld und wähle ihn. Du kannst auch den **App-Launcher** in der Nachrichtenleiste öffnen und unter *Apps auf diesem Server* **Team Tasks Manager** wählen.
@@ -10,7 +10,7 @@ Ist dein Discord in einer anderen Sprache, sind einige Namen übersetzt: siehe [
 
 | Befehl | Wofür er da ist | Wo er erklärt wird |
 | :--- | :--- | :--- |
-| `/liste-erstellen` | Eine Liste erstellen oder eine aus einer Datei neu aufbauen | [Erstelle deine erste Liste](/docs/getting-started/#2-create-your-first-list); die Datei [unten](#create-list) |
+| `/liste-erstellen` | Eine Liste oder eine Liste von Listen erstellen, oder eine Liste aus einer Datei neu aufbauen | [Erstelle deine erste Liste](/docs/getting-started/#2-create-your-first-list); seine Optionen [unten](#create-list) |
 | `/config` | Die drei Befehle für alle, die sich auf dem Server um TTM kümmern | [/config](/docs/config/) |
 | `/config app` | Die Einstellungen des Servers: Benachrichtigungen, Verlauf, Tipps, Erinnerungen, Zeitzone, Berechtigungen | [/config app](/docs/configuration/) |
 | `/config lists` | Jede Liste des Servers: mehrere auf einmal regenerieren, versiegeln oder löschen | [/config lists](/docs/config-lists/) |
@@ -25,9 +25,11 @@ Ist dein Discord in einer anderen Sprache, sind einige Namen übersetzt: siehe [
 
 ## `/liste-erstellen`
 
-Um eine Liste von Grund auf zu erstellen, siehe [Erstelle deine erste Liste](/docs/getting-started/#2-create-your-first-list). Dieser Abschnitt handelt von der einzigen Option des Befehls, **`datei`**, die du weglassen kannst.
+Um eine Liste von Grund auf zu erstellen, siehe [Erstelle deine erste Liste](/docs/getting-started/#2-create-your-first-list). Dieser Abschnitt handelt von den zwei Optionen des Befehls, die du weglassen kannst: **`typ`** und **`datei`**.
 
-Hänge die `.txt`-Datei an, die dir **Herunterladen** einer Liste gibt. Sie ist nach der Liste benannt und kann von einem anderen Server stammen. TTM baut die Liste dann aus der Datei neu auf, statt das Formular zum Erstellen zu öffnen.
+**`typ`** wählt, was entsteht: **Aufgabenliste**, die übliche, oder **Liste von Listen**, eine Nachricht, die die Listen des Servers sammelt. Siehe [Liste von Listen](/docs/lists-of-lists/). Eine Liste von Listen kann nicht aus einer Datei kommen, deshalb lehnt TTM **Liste von Listen** zusammen mit `datei` ab.
+
+Mit **`datei`** hängst du die `.txt`-Datei an, die dir **Herunterladen** einer Liste gibt. Sie ist nach der Liste benannt und kann von einem anderen Server stammen. TTM baut die Liste dann aus der Datei neu auf, statt das Formular zum Erstellen zu öffnen.
 
 Die Liste kommt mit ihren Aufgaben und deren Zustand, Besitzern, Tags, Erinnerungen und Webhooks zurück. Wie jede neue Liste braucht sie einen freien Platz in deinem Tarif (siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work)).
 
@@ -89,16 +91,16 @@ Zwei Befehle tippt man nicht: Sie stehen im Menü einer Nachricht. Klicke eine N
 
 Discord zeigt jeden Befehl in der Sprache deiner Discord-App und auf Englisch für eine Sprache, in die TTM nicht übersetzt ist. `/config app`, `/config lists`, `/config webhook` (mit seiner Option `webhook`), `/my timezone`, `/beta`, `/help`, `/invite` und `/news` behalten überall denselben Namen.
 
-| Sprache | `/create-list` | seine Option `file` | Optionen von `/config webhook` |
+| Sprache | `/create-list` | seine Optionen | Optionen von `/config webhook` |
 | :--- | :--- | :--- | :--- |
-| Englisch und jede andere Sprache | `/create-list` | `file` | `action` · `trigger` |
-| Italiano | `/crea-lista` | `file` | `azione` · `evento` |
-| Español | `/crear-lista` | `archivo` | `acción` · `evento` |
-| Português (Brasil) | `/criar-lista` | `arquivo` | `ação` · `evento` |
-| Français | `/creer-liste` | `fichier` | `action` · `événement` |
-| Deutsch | `/liste-erstellen` | `datei` | `aktion` · `ereignis` |
+| Englisch und jede andere Sprache | `/create-list` | `type` · `file` | `action` · `trigger` |
+| Italiano | `/crea-lista` | `tipo` · `file` | `azione` · `evento` |
+| Español | `/crear-lista` | `tipo` · `archivo` | `acción` · `evento` |
+| Português (Brasil) | `/criar-lista` | `tipo` · `arquivo` | `ação` · `evento` |
+| Français | `/creer-liste` | `type` · `fichier` | `action` · `événement` |
+| Deutsch | `/liste-erstellen` | `typ` · `datei` | `aktion` · `ereignis` |
 
-Auch die Auswahlmöglichkeiten innerhalb der Optionen (ansehen, erstellen, bearbeiten, löschen; Abschluss, Wiedereröffnung) erscheinen in deiner Sprache.
+Auch die Auswahlmöglichkeiten innerhalb der Optionen (Aufgabenliste, Liste von Listen; ansehen, erstellen, bearbeiten, löschen; Abschluss, Wiedereröffnung) erscheinen in deiner Sprache.
 
 Auch die beiden Befehle im Menü einer Nachricht sind übersetzt:
 

@@ -45,6 +45,7 @@ export const testi = {
   'premium.4': 'Repeating reminders, up to 50 times',
   'premium.5': 'Tasks for several people, with a role created for them',
   'premium.6': 'Up to 25 webhooks',
+  'premium.7': 'Lists of lists: every list in one message',
   'premium.incluso': 'Active on every server now, for the whole beta',
   'fine.iva':
     '<strong>Prices are before VAT.</strong> VAT depends on the country you buy from: in the EU it goes from 17% to 27%. So the price before VAT is the same for everyone, and the checkout adds your country\'s rate, in your currency, before you pay. Discord handles payments for apps the same way: <a class="h-link" href="https://support-dev.discord.com/hc/en-us/articles/23810643331735-Premium-Apps-Required-Support-for-Monetizing-Apps" target="_blank" rel="noopener noreferrer">all taxes are paid by the buyer<span class="sr-only"> (opens in a new tab)</span></a>.',

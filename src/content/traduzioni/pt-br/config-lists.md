@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Veja todas as listas do servidor, sele ou exclua as que você já terminou, ou traga de volta uma cuja mensagem foi excluída por engano."
-fonte: 089e6935e4f2
+fonte: fb9eacc31dc3
 ---
 
 Execute o comando:
@@ -17,6 +17,8 @@ Uma lista que ocupa uma das vagas do seu plano é marcada como **em uso** ao lad
 Durante a beta não há limite, então nenhuma lista é marcada. Como uma lista ocupa uma vaga: veja [Como funcionam as três vagas](/docs/premium/#how-the-three-places-work).
 
 Uma lista em que alguém está trabalhando na [Activity](/docs/activity/) é marcada como **na Activity**. Você ainda pode regenerá-la, selá-la ou excluí-la, e a confirmação avisa você antes: veja [O que fica no canal](/docs/activity/#what-stays-in-the-channel).
+
+As [listas de listas](/docs/lists-of-lists/) vêm primeiro, por título, marcadas **📋 lista de listas**. Você pode regenerar ou excluir, mas não selar: o botão delas pula **Selar**.
 
 Por padrão, só os membros com a permissão *Gerenciar servidor* podem usar o `/config lists`, como no resto do `/config`. Veja [Quem pode abrir o /config](/docs/config/#who-can-open-config).
 

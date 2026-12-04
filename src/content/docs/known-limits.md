@@ -25,6 +25,19 @@ It sends a `.txt` file to you alone, in a message only you can see. It's the sam
 
 **Deleting the message is not the same as deleting the list.** The list keeps its place, and its reminders keep arriving: see [What happens to a fourth list](/docs/premium/#what-happens-to-a-fourth-list).
 
+## Lists of lists
+
+| Limit | Value | Why |
+| :--- | :--- | :--- |
+| Lists in a list of lists | **40** | A Discord message holds 6000 characters. Each line spends about 120 of them before its title: the icon and the link to the list's message. |
+| Titles in a list of lists | Shortened with «…» when needed | So that 40 lists always fit in the message. |
+
+**Long titles are shortened, short ones stay whole.** TTM finds the longest length that fits, and shortens only the titles longer than that, ending them with «…». The list itself keeps its whole title.
+
+TTM refuses a list of lists only if it wouldn't fit even with every title down to 6 characters, which takes many long group names. The message says by how many characters.
+
+**It doesn't update by itself.** In the channel, a list of lists shows the lists as they were when it was drawn, until someone presses **Refresh**: see [It doesn't update by itself](/docs/lists-of-lists/#it-doesnt-update-by-itself).
+
 ## Reminders
 
 | Limit | Value | Why |
@@ -96,7 +109,7 @@ The Activity always opens from a channel, and its home shows only that channel's
 - **Each channel has its own Activity.** Discord runs a separate Activity in every channel, and can't move you from one to another. **Join the Activity** under a list always opens the Activity of that list's channel.
 - **Permissions are set channel by channel.** Someone in one channel's Activity may not be allowed to see another channel. TTM's permissions and the [permissions synced](/docs/configuration/#sync-permissions) in `/config app` also change from channel to channel.
 
-To work on a list from another channel, go to that channel and press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> under the list. To see all the server's lists in one place, use a list of lists.
+To work on a list from another channel, go to that channel and press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> under the list. To see all the server's lists in one place, use a [list of lists](/docs/lists-of-lists/).
 
 ## Voice channels
 

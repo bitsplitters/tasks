@@ -1,7 +1,7 @@
 ---
 title: Limiti noti
 description: "I tetti su liste, task, promemoria e altro: la maggior parte viene da Discord stesso e come lavorarci dentro."
-fonte: '06e843108981'
+fonte: e45d0596458e
 ---
 
 Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte dei limiti qui sotto non è una scelta di TTM. Vengono da Discord stesso. Per esempio: quanto può essere lungo un messaggio, quanti menu stanno in un messaggio. Dove un limite è di Discord, lo diciamo.
@@ -23,6 +23,19 @@ Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte de
 Ti invia un file `.txt`, solo a te, in un messaggio che solo tu puoi vedere. È lo stesso file che `/crea-lista` può reimportare.
 
 **Eliminare il messaggio non equivale a eliminare la lista.** La lista tiene il suo posto e i suoi promemoria continuano ad arrivare: vedi [Cosa succede a una quarta lista](/docs/premium/#what-happens-to-a-fourth-list).
+
+## Liste di liste
+
+| Limite | Valore | Perché |
+| :--- | :--- | :--- |
+| Liste in una lista di liste | **40** | Un messaggio di Discord tiene 6000 caratteri. Ogni riga ne spende circa 120 prima del titolo: l'icona e il link al messaggio della lista. |
+| Titoli in una lista di liste | Accorciati con «…» quando serve | Perché 40 liste stiano sempre nel messaggio. |
+
+**I titoli lunghi si accorciano, quelli corti restano interi.** TTM trova la lunghezza più grande che ci sta e accorcia solo i titoli più lunghi di lei, chiudendoli con «…». La lista stessa tiene il suo titolo intero.
+
+TTM rifiuta una lista di liste solo se non ci starebbe nemmeno con ogni titolo ridotto a 6 caratteri: servono molti nomi di gruppo lunghi. Il messaggio dice di quanti caratteri sfora.
+
+**Non si aggiorna da sola.** Nel canale, una lista di liste mostra le liste com'erano quando è stata disegnata, finché qualcuno non preme **Aggiorna**: vedi [Non si aggiorna da sola](/docs/lists-of-lists/#it-doesnt-update-by-itself).
 
 ## Promemoria
 
@@ -95,7 +108,7 @@ L'Activity si apre sempre da un canale e la sua home mostra solo le liste di que
 - **Ogni canale ha la sua Activity.** Discord avvia un'Activity separata in ogni canale e non può spostarti dall'una all'altra. **Entra nell'Activity** sotto una lista apre sempre l'Activity del canale di quella lista.
 - **I permessi valgono canale per canale.** Chi è nell'Activity di un canale può non avere il permesso di vedere un altro canale. Anche i permessi di TTM e i [permessi sincronizzati](/docs/configuration/#sync-permissions) in `/config app` cambiano da canale a canale.
 
-Per lavorare su una lista di un altro canale, vai in quel canale e premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sotto la lista. Per vedere tutte le liste del server in un posto solo, usa una lista di liste.
+Per lavorare su una lista di un altro canale, vai in quel canale e premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sotto la lista. Per vedere tutte le liste del server in un posto solo, usa una [lista di liste](/docs/lists-of-lists/).
 
 ## Canali vocali
 

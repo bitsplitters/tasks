@@ -19,6 +19,8 @@ During the beta there is no limit, so no list is marked. How a list takes a plac
 
 A list that someone is working on in the [Activity](/docs/activity/) is marked **in the Activity**. You can still regenerate, seal or delete it, and the confirmation warns you first: see [What stays in the channel](/docs/activity/#what-stays-in-the-channel).
 
+The [lists of lists](/docs/lists-of-lists/) come first, by title, marked **📋 list of lists**. You can regenerate or delete them, but not seal them: their button skips **Seal**.
+
 By default, only members with the *Manage Server* permission can use `/config lists`, like the rest of `/config`. See [Who can open /config](/docs/config/#who-can-open-config).
 
 ## One button, four states

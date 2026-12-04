@@ -1,6 +1,6 @@
 // Les textes de la page des plans en français : les mêmes clés que src/i18n/testi/en/premium.ts. Les montants sont des
 // textes : en français le symbole de l'euro va après le chiffre.
-export const fonte = '58d30f90f911';
+export const fonte = '454121ce7d14';
 
 export const testi = {
   'pagina.titolo': 'Offres et tarifs',
@@ -42,6 +42,7 @@ export const testi = {
   'premium.4': 'Rappels récurrents, jusqu’à 50 fois',
   'premium.5': 'Des tâches pour plusieurs personnes, avec un rôle créé pour elles',
   'premium.6': 'Jusqu’à 25 webhooks',
+  'premium.7': 'Listes de listes : toutes les listes dans un message',
   'premium.incluso': 'Actif sur tous les serveurs dès maintenant, pendant toute la bêta',
   'fine.iva':
     '<strong>Les prix s’entendent hors TVA.</strong> La TVA dépend du pays depuis lequel tu achètes : dans l’UE, elle va de 17 % à 27 %. Le prix hors TVA est donc le même pour tout le monde, et la caisse ajoute le taux de ton pays, dans ta devise, avant que tu paies. Discord gère les paiements des apps de la même façon : <a class="h-link" href="https://support-dev.discord.com/hc/en-us/articles/23810643331735-Premium-Apps-Required-Support-for-Monetizing-Apps" target="_blank" rel="noopener noreferrer">toutes les taxes sont payées par l’acheteur<span class="sr-only"> (s’ouvre dans un nouvel onglet)</span></a>.',

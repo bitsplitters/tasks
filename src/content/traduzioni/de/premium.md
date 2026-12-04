@@ -1,7 +1,7 @@
 ---
 title: "Was Premium freischaltet"
 description: "Was der kostenpflichtige Tarif zu Free hinzufügt und was jede Grenze im Alltag ändert."
-fonte: 99b154c841ca
+fonte: 106eac15063b
 ---
 
 TTM ist **während der Beta komplett freigeschaltet**, deshalb gilt von dieser Seite noch nichts. Sie beschreibt den Free-Tarif und was Premium aufhebt, sobald die Beta endet. Was mit deinem Server passiert, wenn die Beta endet, steht in [So funktioniert die Beta](/docs/beta/).
@@ -29,6 +29,8 @@ Es ist Premium, weil jede Person eine Anfrage an Discord kostet. Discord begrenz
 **Webhooks — keine neuen → bis zu 25 \*.** Ein Webhook lässt eine erledigte Aufgabe einen HTTP-Aufruf an alles senden, was du betreibst: ein Deployment, eine Tabelle, ein Ticketsystem. Es ist das Wichtigste, was Premium hinzufügt. Siehe [Webhooks](/docs/webhooks/).
 
 Im Free-Tarif kannst du keine neuen Webhooks erstellen, aber die während der Beta erstellten bleiben: siehe [Was eine Beta-Liste behält](/docs/beta/#what-a-beta-list-keeps).
+
+**Listen von Listen — keine → unbegrenzt.** Eine Liste von Listen ist eine Nachricht, die die Listen des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste. Im Free-Tarif kannst du keine erstellen oder bearbeiten, aber die, die du hast, bleiben: Du kannst sie ansehen, aktualisieren und löschen. Siehe [Liste von Listen](/docs/lists-of-lists/#premium).
 
 ## So funktionieren die drei Plätze
 

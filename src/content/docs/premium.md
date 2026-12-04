@@ -31,6 +31,8 @@ It is Premium because each person costs a Discord request. Discord limits the re
 
 On the Free plan you can't create new webhooks, but the ones created during the beta stay: see [What a beta list keeps](/docs/beta/#what-a-beta-list-keeps).
 
+**Lists of lists — none → unlimited.** A list of lists is one message that gathers the server's lists, even from other channels, with how much of each is done. On the Free plan you can't create or edit one, but the ones you have stay: you can look at them, refresh them and delete them. See [List of lists](/docs/lists-of-lists/#premium).
+
 ## How the three places work
 
 On the Free plan a server has three places for lists. A list that holds one is **in use**, and `/config lists` marks it that way.

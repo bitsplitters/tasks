@@ -1,7 +1,7 @@
 ---
 title: /config lists
 description: Guarda tutte le liste del server, sigilla o elimina quelle che hai finito, oppure recupera una lista il cui messaggio è stato eliminato per errore.
-fonte: 089e6935e4f2
+fonte: fb9eacc31dc3
 ---
 
 Esegui il comando:
@@ -17,6 +17,8 @@ Una lista che occupa uno dei posti del tuo piano è segnata **in uso** accanto a
 Durante la beta non c'è nessun limite, quindi nessuna lista è segnata. Come una lista occupa un posto: vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work).
 
 Una lista su cui qualcuno sta lavorando nell'[Activity](/docs/activity/) è segnata **nell'Activity**. Puoi comunque rigenerarla, sigillarla o eliminarla e la conferma ti avvisa prima: vedi [Che cosa resta nel canale](/docs/activity/#what-stays-in-the-channel).
+
+Le [liste di liste](/docs/lists-of-lists/) vengono prima, per titolo, segnate **📋 lista di liste**. Puoi rigenerarle o eliminarle, ma non sigillarle: il loro pulsante salta **Sigilla**.
 
 Di base solo i membri con il permesso *Gestisci server* possono usare `/config lists`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
 

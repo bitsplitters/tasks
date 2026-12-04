@@ -1,7 +1,7 @@
 ---
 title: "Ce que Premium débloque"
 description: "Ce que l'offre payante ajoute au Free, et ce que chaque limite change au quotidien."
-fonte: 99b154c841ca
+fonte: 106eac15063b
 ---
 
 TTM est **entièrement débloqué pendant la bêta**, donc rien de cette page ne s'applique encore. Elle décrit l'offre Free, et ce que Premium lèvera quand la bêta se terminera. Ce qui arrive à ton serveur à la fin de la bêta est dans [Comment fonctionne la bêta](/docs/beta/).
@@ -29,6 +29,8 @@ C'est Premium parce que chaque personne coûte une requête à Discord. Discord 
 **Webhooks — aucun nouveau → jusqu'à 25 \*.** Un webhook permet à une tâche terminée d'envoyer un appel HTTP à tout ce que tu gères toi-même : un déploiement, un tableur, un système de tickets. C'est la principale chose que Premium ajoute. Voir [Webhooks](/docs/webhooks/).
 
 Avec l'offre Free, tu ne peux pas créer de nouveaux webhooks, mais ceux créés pendant la bêta restent : voir [Ce que garde une liste de la bêta](/docs/beta/#what-a-beta-list-keeps).
+
+**Listes de listes — aucune → illimitées.** Une liste de listes est un message qui rassemble les listes du serveur, même d'autres salons, avec l'avancement de chacune. Avec l'offre Free, tu ne peux ni en créer ni en modifier, mais celles que tu as restent : tu peux les regarder, les actualiser et les supprimer. Voir [Liste de listes](/docs/lists-of-lists/#premium).
 
 ## Comment fonctionnent les trois places
 

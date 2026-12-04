@@ -11,7 +11,7 @@ If your Discord is in another language, some names are translated: see [Command 
 
 | Command | What it's for | Where it's explained |
 | :--- | :--- | :--- |
-| `/create-list` | Create a list, or rebuild one from a file | [Create your first list](/docs/getting-started/#2-create-your-first-list); the file [below](#create-list) |
+| `/create-list` | Create a list or a list of lists, or rebuild a list from a file | [Create your first list](/docs/getting-started/#2-create-your-first-list); its options [below](#create-list) |
 | `/config` | The three commands for whoever looks after TTM on the server | [/config](/docs/config/) |
 | `/config app` | The server's settings: notifications, history, tips, reminders, time zone, permissions | [/config app](/docs/configuration/) |
 | `/config lists` | Every list of the server: regenerate, seal or delete several at once | [/config lists](/docs/config-lists/) |
@@ -26,9 +26,11 @@ If your Discord is in another language, some names are translated: see [Command 
 
 ## `/create-list`
 
-To create a list from scratch, see [Create your first list](/docs/getting-started/#2-create-your-first-list). This section is about the command's only option, **`file`**, which you can leave out.
+To create a list from scratch, see [Create your first list](/docs/getting-started/#2-create-your-first-list). This section is about the command's two options, which you can leave out: **`type`** and **`file`**.
 
-Attach the `.txt` file that a list's **Download** gives you. It is named after the list, and it can come from another server. TTM then rebuilds the list from the file instead of opening the creation form.
+**`type`** chooses what to create: **Task list**, the usual one, or **List of lists**, one message that gathers the server's lists. See [List of lists](/docs/lists-of-lists/). A list of lists can't come from a file, so TTM refuses **List of lists** together with `file`.
+
+With **`file`**, attach the `.txt` file that a list's **Download** gives you. It is named after the list, and it can come from another server. TTM then rebuilds the list from the file instead of opening the creation form.
 
 The list comes back with its tasks and their state, owners, tags, reminders and webhooks. Like any new list, it needs a free place on your plan (see [How the three places work](/docs/premium/#how-the-three-places-work)).
 
@@ -90,16 +92,16 @@ Two commands aren't typed: they are in the menu of a message. Right-click a mess
 
 Discord shows each command in the language of your Discord app, and in English for a language TTM isn't translated into. `/config app`, `/config lists`, `/config webhook` (with its `webhook` option), `/my timezone`, `/beta`, `/help`, `/invite` and `/news` keep the same name everywhere.
 
-| Language | `/create-list` | its `file` option | `/config webhook` options |
+| Language | `/create-list` | its options | `/config webhook` options |
 | :--- | :--- | :--- | :--- |
-| English, and any other language | `/create-list` | `file` | `action` · `trigger` |
-| Italiano | `/crea-lista` | `file` | `azione` · `evento` |
-| Español | `/crear-lista` | `archivo` | `acción` · `evento` |
-| Português (Brasil) | `/criar-lista` | `arquivo` | `ação` · `evento` |
-| Français | `/creer-liste` | `fichier` | `action` · `événement` |
-| Deutsch | `/liste-erstellen` | `datei` | `aktion` · `ereignis` |
+| English, and any other language | `/create-list` | `type` · `file` | `action` · `trigger` |
+| Italiano | `/crea-lista` | `tipo` · `file` | `azione` · `evento` |
+| Español | `/crear-lista` | `tipo` · `archivo` | `acción` · `evento` |
+| Português (Brasil) | `/criar-lista` | `tipo` · `arquivo` | `ação` · `evento` |
+| Français | `/creer-liste` | `type` · `fichier` | `action` · `événement` |
+| Deutsch | `/liste-erstellen` | `typ` · `datei` | `aktion` · `ereignis` |
 
-The choices inside the options — view, create, modify, delete; completion, reopen — appear in your language too.
+The choices inside the options — task list, list of lists; view, create, modify, delete; completion, reopen — appear in your language too.
 
 The two commands in the menu of a message are translated too:
 

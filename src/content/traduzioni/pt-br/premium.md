@@ -1,7 +1,7 @@
 ---
 title: "O que o Premium desbloqueia"
 description: "O que o plano pago acrescenta ao Free e o que cada limite muda no dia a dia."
-fonte: 99b154c841ca
+fonte: 106eac15063b
 ---
 
 O TTM está **totalmente desbloqueado durante a beta**, então nada desta página vale ainda. Ela descreve o plano Free e o que o Premium vai liberar quando a beta terminar. O que acontece com o seu servidor quando a beta termina está em [Como a beta funciona](/docs/beta/).
@@ -29,6 +29,8 @@ Acima de um limite do Free você não pode adicionar mais, mas nada do que já e
 **Webhooks — nenhum novo → até 25 \*.** Um webhook permite que uma tarefa concluída envie uma chamada HTTP para qualquer coisa que você mantenha: um deploy, uma planilha, um sistema de tickets. É a principal novidade que o Premium traz. Veja [Webhooks](/docs/webhooks/).
 
 No plano Free você não pode criar webhooks novos, mas os criados durante a beta continuam: veja [O que uma lista da beta mantém](/docs/beta/#what-a-beta-list-keeps).
+
+**Listas de listas — nenhuma → ilimitadas.** Uma lista de listas é uma mensagem que reúne as listas do servidor, até de outros canais, com quanto está feito em cada uma. No plano Free você não pode criar nem editar nenhuma, mas as que você tem continuam: você pode ver, atualizar e excluir. Veja [Lista de listas](/docs/lists-of-lists/#premium).
 
 ## Como funcionam as três vagas
 

@@ -1,7 +1,7 @@
 ---
 title: "Limites conhecidos"
 description: "Os tetos de listas, tarefas, lembretes e mais: a maioria vem do próprio Discord, e como trabalhar dentro deles."
-fonte: '06e843108981'
+fonte: e45d0596458e
 ---
 
 O Team Tasks Manager funciona inteiramente dentro do Discord, então a maioria dos limites abaixo não é escolha do TTM. Eles vêm do próprio Discord. Por exemplo: o tamanho máximo de uma mensagem, quantos menus cabem em uma mensagem. Quando um limite é do Discord, nós dizemos.
@@ -23,6 +23,19 @@ O Team Tasks Manager funciona inteiramente dentro do Discord, então a maioria d
 Ele envia um arquivo `.txt` só para você, em uma mensagem que só você vê. É o mesmo arquivo que o `/criar-lista` pode importar de volta.
 
 **Excluir a mensagem não é o mesmo que excluir a lista.** A lista mantém a vaga dela, e os lembretes continuam chegando: veja [O que acontece com a quarta lista](/docs/premium/#what-happens-to-a-fourth-list).
+
+## Listas de listas
+
+| Limite | Valor | Por quê |
+| :--- | :--- | :--- |
+| Listas numa lista de listas | **40** | Uma mensagem do Discord comporta 6000 caracteres. Cada linha gasta uns 120 deles antes do título: o ícone e o link para a mensagem da lista. |
+| Títulos numa lista de listas | Encurtados com «…» quando preciso | Para que 40 listas sempre caibam na mensagem. |
+
+**Títulos longos são encurtados, os curtos ficam inteiros.** O TTM procura o maior comprimento que cabe e encurta só os títulos mais longos que ele, terminando com «…». A própria lista mantém o título inteiro.
+
+O TTM recusa uma lista de listas só se ela não coubesse nem com cada título reduzido a 6 caracteres, o que exige muitos nomes de grupo longos. A mensagem diz quantos caracteres passam do limite.
+
+**Ela não se atualiza sozinha.** No canal, uma lista de listas mostra as listas como estavam quando ela foi desenhada, até alguém apertar **Atualizar**: veja [Ela não se atualiza sozinha](/docs/lists-of-lists/#it-doesnt-update-by-itself).
 
 ## Lembretes
 
@@ -95,7 +108,7 @@ A Activity sempre abre a partir de um canal, e o início dela mostra só as list
 - **Cada canal tem a sua Activity.** O Discord inicia uma Activity separada em cada canal e não consegue levar você de uma para outra. **Entrar na Activity** sob uma lista abre sempre a Activity do canal dessa lista.
 - **As permissões valem canal por canal.** Quem está na Activity de um canal pode não ter permissão para ver outro canal. As permissões do TTM e as [permissões sincronizadas](/docs/configuration/#sync-permissions) no `/config app` também mudam de um canal para outro.
 
-Para trabalhar em uma lista de outro canal, vá até esse canal e aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sob a lista. Para ver todas as listas do servidor em um só lugar, use uma lista de listas.
+Para trabalhar em uma lista de outro canal, vá até esse canal e aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sob a lista. Para ver todas as listas do servidor em um só lugar, use uma [lista de listas](/docs/lists-of-lists/).
 
 ## Canais de voz
 

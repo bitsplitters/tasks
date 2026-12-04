@@ -1,7 +1,7 @@
 ---
 title: "Référence des commandes"
 description: "Toutes les commandes slash au même endroit, avec la page qui l'explique : l'essentiel de TTM vit dans les boutons, pas dans les commandes."
-fonte: fd16dde877da
+fonte: 137953fccdb6
 ---
 
 TTM réduit les commandes au minimum : une fois qu'une liste existe, tu fais tout avec des boutons et des menus. Pour exécuter une commande, tape `/` dans la zone de message et choisis-la. Tu peux aussi ouvrir le **Lanceur d'applications** dans la barre de messages et choisir **Team Tasks Manager** sous *Applications sur ce serveur*.
@@ -10,7 +10,7 @@ Si ton Discord est dans une autre langue, certains noms sont traduits : voir [N
 
 | Commande | À quoi elle sert | Où c'est expliqué |
 | :--- | :--- | :--- |
-| `/creer-liste` | Créer une liste, ou en reconstruire une depuis un fichier | [Crée ta première liste](/docs/getting-started/#2-create-your-first-list) ; le fichier [plus bas](#create-list) |
+| `/creer-liste` | Créer une liste ou une liste de listes, ou reconstruire une liste depuis un fichier | [Crée ta première liste](/docs/getting-started/#2-create-your-first-list) ; ses options [plus bas](#create-list) |
 | `/config` | Les trois commandes pour qui s'occupe de TTM sur le serveur | [/config](/docs/config/) |
 | `/config app` | Les réglages du serveur : notifications, historique, astuces, rappels, fuseau horaire, permissions | [/config app](/docs/configuration/) |
 | `/config lists` | Toutes les listes du serveur : en régénérer, sceller ou supprimer plusieurs d'un coup | [/config lists](/docs/config-lists/) |
@@ -25,9 +25,11 @@ Si ton Discord est dans une autre langue, certains noms sont traduits : voir [N
 
 ## `/creer-liste`
 
-Pour créer une liste de zéro, voir [Crée ta première liste](/docs/getting-started/#2-create-your-first-list). Cette section parle de l'unique option de la commande, **`fichier`**, que tu peux omettre.
+Pour créer une liste de zéro, voir [Crée ta première liste](/docs/getting-started/#2-create-your-first-list). Cette section parle des deux options de la commande, que tu peux omettre : **`type`** et **`fichier`**.
 
-Joins le fichier `.txt` que te donne **Télécharger** sur une liste. Il porte le nom de la liste, et il peut venir d'un autre serveur. TTM reconstruit alors la liste à partir du fichier au lieu d'ouvrir le formulaire de création.
+**`type`** choisit ce que tu crées : **Liste de tâches**, la liste habituelle, ou **Liste de listes**, un message qui rassemble les listes du serveur. Voir [Liste de listes](/docs/lists-of-lists/). Une liste de listes ne peut pas venir d'un fichier, donc TTM refuse **Liste de listes** avec `fichier`.
+
+Avec **`fichier`**, joins le fichier `.txt` que te donne **Télécharger** sur une liste. Il porte le nom de la liste, et il peut venir d'un autre serveur. TTM reconstruit alors la liste à partir du fichier au lieu d'ouvrir le formulaire de création.
 
 La liste revient avec ses tâches et leur état, ses propriétaires, ses tags, ses rappels et ses webhooks. Comme toute nouvelle liste, elle demande une place libre dans ton offre (voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work)).
 
@@ -89,16 +91,16 @@ Deux commandes ne se tapent pas : elles sont dans le menu d'un message. Fais un 
 
 Discord affiche chaque commande dans la langue de ton app Discord, et en anglais pour une langue dans laquelle TTM n'est pas traduit. `/config app`, `/config lists`, `/config webhook` (avec son option `webhook`), `/my timezone`, `/beta`, `/help`, `/invite` et `/news` gardent le même nom partout.
 
-| Langue | `/create-list` | son option `file` | options de `/config webhook` |
+| Langue | `/create-list` | ses options | options de `/config webhook` |
 | :--- | :--- | :--- | :--- |
-| Anglais, et toute autre langue | `/create-list` | `file` | `action` · `trigger` |
-| Italiano | `/crea-lista` | `file` | `azione` · `evento` |
-| Español | `/crear-lista` | `archivo` | `acción` · `evento` |
-| Português (Brasil) | `/criar-lista` | `arquivo` | `ação` · `evento` |
-| Français | `/creer-liste` | `fichier` | `action` · `événement` |
-| Deutsch | `/liste-erstellen` | `datei` | `aktion` · `ereignis` |
+| Anglais, et toute autre langue | `/create-list` | `type` · `file` | `action` · `trigger` |
+| Italiano | `/crea-lista` | `tipo` · `file` | `azione` · `evento` |
+| Español | `/crear-lista` | `tipo` · `archivo` | `acción` · `evento` |
+| Português (Brasil) | `/criar-lista` | `tipo` · `arquivo` | `ação` · `evento` |
+| Français | `/creer-liste` | `type` · `fichier` | `action` · `événement` |
+| Deutsch | `/liste-erstellen` | `typ` · `datei` | `aktion` · `ereignis` |
 
-Les choix à l'intérieur des options (voir, créer, modifier, supprimer ; achèvement, réouverture) apparaissent aussi dans ta langue.
+Les choix à l'intérieur des options (liste de tâches, liste de listes ; voir, créer, modifier, supprimer ; achèvement, réouverture) apparaissent aussi dans ta langue.
 
 Les deux commandes du menu d'un message sont traduites aussi :
 

@@ -1,7 +1,7 @@
 ---
 title: "Limites connues"
 description: "Les plafonds sur les listes, les tâches, les rappels et le reste : la plupart viennent de Discord lui-même, et comment travailler avec."
-fonte: '06e843108981'
+fonte: e45d0596458e
 ---
 
 Team Tasks Manager travaille entièrement dans Discord, donc la plupart des limites ci-dessous ne sont pas un choix de TTM. Elles viennent de Discord lui-même. Par exemple : la longueur maximale d'un message, le nombre de menus qui tiennent dans un message. Quand une limite est celle de Discord, on le dit.
@@ -23,6 +23,19 @@ Team Tasks Manager travaille entièrement dans Discord, donc la plupart des limi
 Il t'envoie un fichier `.txt`, à toi seul, dans un message que toi seul peux voir. C'est le même fichier que `/creer-liste` peut réimporter.
 
 **Supprimer le message n'est pas supprimer la liste.** La liste garde sa place, et ses rappels continuent d'arriver : voir [Ce qui arrive à une quatrième liste](/docs/premium/#what-happens-to-a-fourth-list).
+
+## Listes de listes
+
+| Limite | Valeur | Pourquoi |
+| :--- | :--- | :--- |
+| Listes dans une liste de listes | **40** | Un message Discord contient 6000 caractères. Chaque ligne en dépense environ 120 avant son titre : l'icône et le lien vers le message de la liste. |
+| Titres dans une liste de listes | Raccourcis avec «…» si besoin | Pour que 40 listes tiennent toujours dans le message. |
+
+**Les titres longs sont raccourcis, les courts restent entiers.** TTM cherche la plus grande longueur qui tient, et ne raccourcit que les titres plus longs, en les terminant par «…». La liste elle-même garde son titre entier.
+
+TTM refuse une liste de listes seulement si elle ne tiendrait pas même avec chaque titre réduit à 6 caractères, ce qui demande beaucoup de noms de groupe longs. Le message dit de combien de caractères elle dépasse.
+
+**Elle ne se met pas à jour toute seule.** Dans le salon, une liste de listes montre les listes telles qu'elles étaient quand elle a été dessinée, jusqu'à ce que quelqu'un appuie sur **Actualiser** : voir [Elle ne se met pas à jour toute seule](/docs/lists-of-lists/#it-doesnt-update-by-itself).
 
 ## Rappels
 
@@ -95,7 +108,7 @@ L'Activity s'ouvre toujours depuis un salon, et son accueil ne montre que les li
 - **Chaque salon a sa propre Activity.** Discord lance une Activity distincte dans chaque salon et ne peut pas te faire passer de l'une à l'autre. **Rejoindre l'Activity** sous une liste ouvre toujours l'Activity du salon de cette liste.
 - **Les permissions se règlent salon par salon.** Quelqu'un dans l'Activity d'un salon peut ne pas avoir le droit de voir un autre salon. Les permissions de TTM et les [permissions synchronisées](/docs/configuration/#sync-permissions) dans `/config app` changent elles aussi d'un salon à l'autre.
 
-Pour travailler sur une liste d'un autre salon, va dans ce salon et appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sous la liste. Pour voir toutes les listes du serveur au même endroit, utilise une liste de listes.
+Pour travailler sur une liste d'un autre salon, va dans ce salon et appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sous la liste. Pour voir toutes les listes du serveur au même endroit, utilise une [liste de listes](/docs/lists-of-lists/).
 
 ## Salons vocaux
 

@@ -1,6 +1,6 @@
 // Os textos da página dos planos em português do Brasil: as mesmas chaves de src/i18n/testi/en/premium.ts. Os valores
 // são textos: em português do Brasil o símbolo do euro vem antes do número, com um espaço.
-export const fonte = '58d30f90f911';
+export const fonte = '454121ce7d14';
 
 export const testi = {
   'pagina.titolo': 'Planos e preços',
@@ -42,6 +42,7 @@ export const testi = {
   'premium.4': 'Lembretes recorrentes, até 50 vezes',
   'premium.5': 'Tarefas para várias pessoas, com um cargo criado para elas',
   'premium.6': 'Até 25 webhooks',
+  'premium.7': 'Listas de listas: todas as listas em uma mensagem',
   'premium.incluso': 'Ativo em todos os servidores agora, durante toda a beta',
   'fine.iva':
     '<strong>Os preços não incluem impostos (VAT).</strong> O VAT depende do país de onde você compra: na UE vai de 17% a 27%. Assim, o preço sem impostos é o mesmo para todos, e o checkout soma a alíquota do seu país, na sua moeda, antes de você pagar. O Discord trata os pagamentos dos apps do mesmo jeito: <a class="h-link" href="https://support-dev.discord.com/hc/en-us/articles/23810643331735-Premium-Apps-Required-Support-for-Monetizing-Apps" target="_blank" rel="noopener noreferrer">todos os impostos são pagos por quem compra<span class="sr-only"> (abre em uma nova aba)</span></a>.',
