@@ -58,7 +58,7 @@ settings:
   - setting: Readable push notifications
     choice: On
     why: "Sam reads the reminders on his phone. The push shows the task, not an empty card."
-  - setting: Completed tasks dimmed
+  - setting: Completed tasks and lists dimmed
     choice: On
     why: "By Friday most of the list is done. The ticked tasks fade, and the premiere stands out."
 week:

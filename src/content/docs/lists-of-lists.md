@@ -84,11 +84,11 @@ The message is also redrawn when it is created, when someone saves **Edit**, and
 - **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — opens the list of lists in the Activity, to arrange it by dragging: see [In the Activity](#in-the-activity).
 - **Edit** <img class="inline-ic" src="/icons/edit.png" alt="" /> — the title and the lists, in the same form as at creation, with the lines it holds now.
 - **Refresh** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — redraws the message with the lists as they are now, titles and progress. It changes nothing, so anyone who sees the message can press it.
-- **More** <img class="inline-ic" src="/icons/other.png" alt="" /> — the Guide and the news, then **Unlock list of lists** and **Delete list of lists** when they apply.
+- **More** <img class="inline-ic" src="/icons/other.png" alt="" /> — the Guide and the news, then **Unlock** and **Delete** when they apply.
 
 ### Edit and the lock
 
-While someone has the form of **Edit** open, **Edit** and **Activity** are off for the others, as under a task list. **Refresh** and **More** stay on. If the form was closed without saving, anyone can turn **Edit** back on with **Unlock list of lists**, in **More**.
+While someone has the form of **Edit** open, **Edit** and **Activity** are off for the others, as under a task list. **Refresh** and **More** stay on. If the form was closed without saving, anyone can turn **Edit** back on with **Unlock**, in **More**.
 
 If the list of lists changed in the meantime, TTM doesn't save your form: the message shows the list of lists as it is now. Open **Edit** again and redo your changes from there.
 
@@ -96,7 +96,7 @@ Whoever can edit a task list in the channel can edit a list of lists, by the ser
 
 ### Delete
 
-**Delete list of lists**, in **More**, asks for a confirmation, then removes the message and the list of lists. It needs *Manage Messages*, as for a task list. The lists it holds stay as they are, in their channels.
+**Delete**, in **More**, asks for a confirmation, then removes the message and the list of lists. It needs *Manage Messages*, as for a task list. The lists it gathers stay untouched in their channels.
 
 Deleting the message by hand is not the same: the list of lists stays in TTM, and [`/config lists`](/docs/config-lists/) can bring it back with **Regenerate**, or delete it.
 
@@ -120,7 +120,7 @@ Meanwhile the message in the channel keeps its lines and links, with only **Join
 
 When the list of lists is free again, **Edit** lights up for everyone looking at it: the first who presses it takes it. The turn ends with **Save** or **Cancel**, after 30 seconds without a touch (a warning comes at 20), or when the connection drops and doesn't come back within 30 seconds. Whoever is done stays on the list of lists, and **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> goes back to the home.
 
-There is no **Unlock list of lists** for this lock: it ends by itself.
+There is no **Unlock** for this lock: it ends by itself.
 
 ### Arrange it
 

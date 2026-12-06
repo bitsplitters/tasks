@@ -115,9 +115,9 @@ To work on a list from another channel, go to that channel and press **Activity*
 
 Lists work in the chat of a voice channel too, with one difference: there they have no [activity timeline](#the-activity-timeline). The timeline is a thread next to the list, and Discord doesn't allow threads in voice channels.
 
-Everything else works as in a text channel: the buttons, notifications, reminders, the [Activity](/docs/activity/), **Clone list**, **Download**, **Seal list** and **Delete list**.
+Everything else works as in a text channel: the buttons, notifications, reminders, the [Activity](/docs/activity/), **Clone**, **Download**, **Seal** and **Delete**.
 
-When the timeline is on in [`/config app`](/docs/configuration/#history-tracking), whoever creates a list in a voice channel gets a short message about it, visible only to them; the Tutorial's practice list skips it. If you need the timeline, create the list in a text channel, or copy it there with **Clone list**.
+When the timeline is on in [`/config app`](/docs/configuration/#history-tracking), whoever creates a list in a voice channel gets a short message about it, visible only to them; the Tutorial's practice list skips it. If you need the timeline, create the list in a text channel, or copy it there with **Clone**.
 
 In a voice channel TTM doesn't need *Create public threads* and *Manage webhooks*, which only serve the timeline. It needs *Connect* instead: without it, TTM can't post in the voice channel's chat.
 

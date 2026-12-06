@@ -105,13 +105,13 @@ On by default, also on servers that added TTM before this option came.
 
 ## List appearance
 
-One dropdown with two options: **Completed tasks dimmed** and **Space around groups**. They decide how tasks look in lists. Tick the ones you want on: both, one, or none. A list already in a channel picks up the change the next time it's updated, for example when someone ticks a task.
+One dropdown with two options: **Completed tasks and lists dimmed** and **Space around groups**. They decide how tasks look in lists. Tick the ones you want on: both, one, or none. A list already in a channel picks up the change the next time it's updated, for example when someone ticks a task.
 
 Both change the list in the channel. In the Activity each person sets their own look with the gear: see [Your settings](/docs/activity/#your-settings).
 
-### Completed tasks dimmed
+### Completed tasks and lists dimmed
 
-Shows every completed task in Discord's smaller, grey text, so what is still to do stands out. On by default; switch it off to show completed tasks like all the others. A list picks up the change the next time it's updated.
+Shows every completed task in Discord's smaller, grey text, so what is still to do stands out. On by default; switch it off to show completed tasks like all the others. A list picks up the change the next time it's updated. In a [list of lists](/docs/lists-of-lists/) it does the same with each complete list, and with a group whose lists are all complete: the battery keeps its size, in the channel and in the Activity.
 
 ### Space around groups
 

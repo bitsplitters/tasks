@@ -58,7 +58,7 @@ The text stops at the last whole line that fits the form's 4000 characters. The 
 ### When the form doesn't open
 
 - **The message has no text.**
-- **The message is a TTM list.** To copy it, use **Clone list** in **More**.
+- **The message is a TTM list.** To copy it, use **Clone** in **More**.
 - **The message is in a thread.** Lists live in text channels and in the chat of voice channels.
 - **You can't use `/create-list` in this channel**, by the server's [permissions](/docs/configuration/#sync-permissions). Whoever manages the server can also limit the two commands in *Server Settings → Integrations*.
 

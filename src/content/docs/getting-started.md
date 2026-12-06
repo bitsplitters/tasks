@@ -55,7 +55,7 @@ Rather learn by doing? Next to **Create your list** there's a **Tutorial** butto
 
 Do the lessons in order: each one names a button with its icon and asks you to do something to itself, from ticking it to opening it in the Activity.
 
-The practice list is a normal list: when you're done, delete it from **More** → **Delete list**.
+The practice list is a normal list: when you're done, delete it from **More** → **Delete**.
 
 Now pick where to work on it. The list is the same in both places, and it is [in one place at a time](/docs/core-concepts/#one-list-two-places).
 
@@ -79,7 +79,7 @@ In the second row:
 
 The task shows the time, and the reminder arrives once. The time zone in the last field is the one of your Discord language, or the server's: change it if yours is different, and set yours with [/my timezone](/docs/my-timezone/) to have it proposed every time.
 
-**Closed the form with ✕?** The list stays locked: open **More** under the list and press **Unlock list**. See [When the list is locked](/docs/the-task-list/#when-the-list-is-locked).
+**Closed the form with ✕?** The list stays locked: open **More** under the list and press **Unlock**. See [When the list is locked](/docs/the-task-list/#when-the-list-is-locked).
 
 Every button under the list: [The list in the channel](/docs/the-task-list/) and [Editing a task in the channel](/docs/channel-tasks/).
 

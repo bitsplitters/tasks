@@ -72,11 +72,11 @@ Discord allows five buttons per row, so the actions you need less often sit in a
 
 **Actions**
 
-- **Unlock list** <img class="inline-ic" src="/icons/unlock.png" alt="" /> — only while the list is locked. It shows who is editing, and turns the list's buttons back on for everyone. See [When the list is locked](#when-the-list-is-locked).
-- **Clone list** <img class="inline-ic" src="/icons/clone.png" alt="" /> — clone the list into another channel, even while the list is locked. See [Clone options](#clone-options).
+- **Unlock** <img class="inline-ic" src="/icons/unlock.png" alt="" /> — only while the list is locked. It shows who is editing, and turns the list's buttons back on for everyone. See [When the list is locked](#when-the-list-is-locked).
+- **Clone** <img class="inline-ic" src="/icons/clone.png" alt="" /> — clone the list into another channel, even while the list is locked. See [Clone options](#clone-options).
 - **Download** <img class="inline-ic" src="/icons/download.png" alt="" /> — a `.txt` file of the list, sent **only to you**. See [Download](/docs/list-actions/#download).
-- **Seal list** <img class="inline-ic" src="/icons/seal.png" alt="" /> — keeps a finished list in the channel as a record, without buttons or menus. See [Seal](/docs/list-actions/#seal).
-- **Delete list** <img class="inline-ic" src="/icons/delete.png" alt="" /> — deletes the list **permanently**. See [Delete](/docs/list-actions/#delete).
+- **Seal** <img class="inline-ic" src="/icons/seal.png" alt="" /> — keeps a finished list in the channel as a record, without buttons or menus. See [Seal](/docs/list-actions/#seal).
+- **Delete** <img class="inline-ic" src="/icons/delete.png" alt="" /> — deletes the list **permanently**. See [Delete](/docs/list-actions/#delete).
 
 The panel's footer doesn't carry the line about unread news: the news is already at the top.
 
@@ -90,7 +90,7 @@ While the list is locked, Seal list and Delete list aren't there. Whoever is edi
 
 ### Clone options
 
-When you press **Clone list** in **More**, the cloning controls replace the first row under the list, and the panel links you to the list:
+When you press **Clone** in **More**, the cloning controls replace the first row under the list, and the panel links you to the list:
 
 - **Create list** — start cloning into the channel you picked in the dropdown.
 - **Selection option** — keep the ticks in the clone, or not.
@@ -111,15 +111,15 @@ TTM locks the list while someone edits it:
 - in the form of a task's text;
 - in a reminder form.
 
-For everyone else, these turn off: the check selector, the Activity button, **Bulk update**, **Clean list**, **Reopen all** and the task buttons. **More** stays on, with **Clone list** inside. **More** shows who is editing, and a locked list can't be sealed or deleted from there.
+For everyone else, these turn off: the check selector, the Activity button, **Bulk update**, **Clean list**, **Reopen all** and the task buttons. **More** stays on, with **Clone** inside. **More** shows who is editing, and a locked list can't be sealed or deleted from there.
 
-The last line of the list says it too: *🔒 @name is editing this list. Stuck? More → Unlock list*. It takes the place of the Tips line, and it shows even when your server hides the Tips.
+The last line of the list says it too: *🔒 @name is editing this list. Stuck? More → Unlock*. It takes the place of the Tips line, and it shows even when your server hides the Tips.
 
 The mention shows the name and doesn't notify anyone. When the list is unlocked, the Tips line comes back, if your server shows it.
 
 Locking the list also turns **Owner**, **Tag** and **Webhook** off if one of them was on: open it again from its button when you need it.
 
-Saving the form unlocks the list. Closing it with **Cancel** or the ✕ doesn't, because Discord doesn't tell the bot: **Bulk update** and the form of a task's text say so in their last line. Then anyone can unlock the list: open **More** and press **Unlock list** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
+Saving the form unlocks the list. Closing it with **Cancel** or the ✕ doesn't, because Discord doesn't tell the bot: **Bulk update** and the form of a task's text say so in their last line. Then anyone can unlock the list: open **More** and press **Unlock** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
 
 An admin can still seal, delete or regenerate a locked list from [`/config lists`](/docs/config-lists/). If that happens while you are editing, your change isn't saved. The bot tells you, and gives you back the text you wrote.
 

@@ -71,13 +71,13 @@ The notification in the channel and the line in the timeline follow your server'
 
 A list whose message no longer exists **can't be sealed**: there is no record left to keep. It shows up in the summary among the ones not done, with the reason, and the rest of the block runs anyway. To remove it, mark it red to **delete** it.
 
-It is the same sealing you get from **Seal list** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list.
+It is the same sealing you get from **Seal** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list.
 
 ## Delete
 
 Removes the list permanently: tasks, owners, tags, reminders and the activity history. A receipt is posted in the list's channel, and the last line of the timeline records the deletion before the thread is left alone.
 
-It is the same deletion you get from **Delete list** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list. Use this command when the list's message is no longer there to click.
+It is the same deletion you get from **Delete** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list. Use this command when the list's message is no longer there to click.
 
 <div class="callout"><div class="callout-t">Why doesn't the bot know which lists are dead?</div>Telling a live list from a deleted one means asking Discord about every list, every time the panel opens. TTM doesn't: it shows you what exists and links each channel, so you can look for yourself. Guessing from silence is exactly how data gets destroyed by accident.</div>
 
