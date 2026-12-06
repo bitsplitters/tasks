@@ -1,7 +1,7 @@
 ---
 title: Liste von Listen
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: 0dea62bd0b8f
+fonte: bf3297562817
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](#in-the-activity) ordnest du sie an, indem du die Zeilen ziehst.
@@ -82,11 +82,11 @@ Die Nachricht wird auch neu gezeichnet, wenn sie entsteht, wenn jemand **Bearbei
 - **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — öffnet die Liste von Listen in der Activity, um sie durch Ziehen anzuordnen: siehe [In der Activity](#in-the-activity).
 - **Bearbeiten** <img class="inline-ic" src="/icons/edit.png" alt="" /> — der Titel und die Listen, im selben Formular wie beim Erstellen, mit den Zeilen, die sie jetzt hat.
 - **Aktualisieren** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — zeichnet die Nachricht mit den Listen neu, wie sie jetzt sind, Titel und Fortschritt. Er ändert nichts, deshalb kann ihn jeder drücken, der die Nachricht sieht.
-- **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> — die Anleitung und die News, dann **Liste von Listen entsperren** und **Liste von Listen löschen**, wenn sie passen.
+- **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> — die Anleitung und die News, dann **Entsperren** und **Löschen**, wenn sie passen.
 
 ### Bearbeiten und die Sperre
 
-Solange jemand das Formular von **Bearbeiten** offen hat, sind **Bearbeiten** und **Activity** für die anderen aus, wie unter einer Aufgabenliste. **Aktualisieren** und **Mehr** bleiben an. Wurde das Formular ohne Speichern geschlossen, kann jeder **Bearbeiten** mit **Liste von Listen entsperren** in **Mehr** wieder einschalten.
+Solange jemand das Formular von **Bearbeiten** offen hat, sind **Bearbeiten** und **Activity** für die anderen aus, wie unter einer Aufgabenliste. **Aktualisieren** und **Mehr** bleiben an. Wurde das Formular ohne Speichern geschlossen, kann jeder **Bearbeiten** mit **Entsperren** in **Mehr** wieder einschalten.
 
 Hat sich die Liste von Listen inzwischen geändert, speichert TTM dein Formular nicht: Die Nachricht zeigt die Liste von Listen so, wie sie jetzt ist. Öffne **Bearbeiten** noch einmal und mach deine Änderungen von dort aus neu.
 
@@ -94,7 +94,7 @@ Wer im Kanal eine Aufgabenliste bearbeiten darf, darf auch eine Liste von Listen
 
 ### Löschen
 
-**Liste von Listen löschen** in **Mehr** fragt nach einer Bestätigung und entfernt dann die Nachricht und die Liste von Listen. Dafür brauchst du *Nachrichten verwalten*, wie bei einer Aufgabenliste. Die Listen darin bleiben, wie sie sind, in ihren Kanälen.
+**Löschen** in **Mehr** fragt nach einer Bestätigung und entfernt dann die Nachricht und die Liste von Listen. Dafür brauchst du *Nachrichten verwalten*, wie bei einer Aufgabenliste. Die gesammelten Listen bleiben unverändert in ihren Kanälen.
 
 Die Nachricht von Hand zu löschen ist nicht dasselbe: Die Liste von Listen bleibt in TTM. [`/config lists`](/docs/config-lists/) kann sie mit **Regenerieren** zurückholen oder sie löschen.
 
@@ -118,7 +118,7 @@ Währenddessen behält die Nachricht im Kanal ihre Zeilen und Links, darunter nu
 
 Wird die Liste von Listen wieder frei, geht **Bearbeiten** bei allen an, die sie ansehen: Wer zuerst drückt, übernimmt sie. Die Bearbeitung endet mit **Speichern** oder **Abbrechen**, nach 30 Sekunden ohne Berührung (bei 20 kommt eine Warnung) oder wenn die Verbindung abreißt und nicht innerhalb von 30 Sekunden zurückkommt. Wer fertig ist, bleibt auf der Liste von Listen, und **Startseite** <img class="inline-ic" src="/icons/home.png" alt="" /> führt zurück zur Startseite.
 
-Für diese Sperre gibt es kein **Liste von Listen entsperren**: Sie endet von selbst.
+Für diese Sperre gibt es kein **Entsperren**: Sie endet von selbst.
 
 ### Anordnen
 

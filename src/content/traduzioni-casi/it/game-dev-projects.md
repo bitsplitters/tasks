@@ -71,7 +71,7 @@ webhooks:
 
       L'evento è solo il completamento: riaprire il task per errore non avvia una seconda build.
 settings:
-  - setting: Task completati in secondo piano
+  - setting: Task e liste completati in secondo piano
     choice: Attivo
     why: "Le parti già fatte di una milestone sbiadiscono e risalta quello che resta."
   - setting: Spazi tra i gruppi
@@ -94,7 +94,7 @@ week:
   - at: 2026-12-12T12:00
     text: "Il promemoria della musica del trailer raggiunge Ava in messaggio diretto, non Sam: un promemoria segue il proprietario del suo task."
     card: { kind: reminder, task: "2.1" }
-fonte: e78bad9b590a
+fonte: 8fe2b78951d1
 ---
 
 ## La prossima volta

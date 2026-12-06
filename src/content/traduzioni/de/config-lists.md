@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Sieh jede Liste des Servers, versiegle oder lösche die, mit denen du fertig bist, oder hole eine zurück, deren Nachricht versehentlich gelöscht wurde."
-fonte: fb9eacc31dc3
+fonte: 628e5c0bdd09
 ---
 
 Führe den Befehl aus:
@@ -70,13 +70,13 @@ Die Benachrichtigung im Kanal und die Zeile im Verlauf folgen den Optionen deine
 
 Eine Liste, deren Nachricht nicht mehr existiert, **lässt sich nicht versiegeln**: Es gibt kein Protokoll mehr, das man behalten könnte. Sie taucht in der Zusammenfassung bei denen auf, die nicht bearbeitet wurden, mit dem Grund, und der Rest des Blocks läuft trotzdem. Um sie zu entfernen, markiere sie rot, um sie zu **löschen**.
 
-Es ist dasselbe Versiegeln wie über **Liste versiegeln** im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste.
+Es ist dasselbe Versiegeln wie über **Versiegeln** im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste.
 
 ## Löschen
 
 Entfernt die Liste dauerhaft: Aufgaben, Besitzer, Tags, Erinnerungen und den Aktivitätsverlauf. Im Kanal der Liste wird eine Quittung gepostet, und die letzte Zeile des Verlaufs hält das Löschen fest, bevor der Thread sich selbst überlassen wird.
 
-Es ist dasselbe Löschen wie über **Liste löschen** im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste. Nutze diesen Befehl, wenn die Nachricht der Liste nicht mehr da ist und du nichts mehr anklicken kannst.
+Es ist dasselbe Löschen wie über **Löschen** im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste. Nutze diesen Befehl, wenn die Nachricht der Liste nicht mehr da ist und du nichts mehr anklicken kannst.
 
 <div class="callout"><div class="callout-t">Warum weiß der Bot nicht, welche Listen tot sind?</div>Eine lebende von einer gelöschten Liste zu unterscheiden hieße, Discord bei jedem Öffnen des Panels nach jeder Liste zu fragen. TTM tut das nicht: Es zeigt dir, was existiert, und verlinkt jeden Kanal, damit du selbst nachsehen kannst. Aus Schweigen zu raten ist genau die Art, wie Daten versehentlich zerstört werden.</div>
 

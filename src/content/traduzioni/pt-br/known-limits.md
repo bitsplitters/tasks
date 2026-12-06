@@ -1,7 +1,7 @@
 ---
 title: "Limites conhecidos"
 description: "Os tetos de listas, tarefas, lembretes e mais: a maioria vem do próprio Discord, e como trabalhar dentro deles."
-fonte: e45d0596458e
+fonte: 7f7c2ffe589c
 ---
 
 O Team Tasks Manager funciona inteiramente dentro do Discord, então a maioria dos limites abaixo não é escolha do TTM. Eles vêm do próprio Discord. Por exemplo: o tamanho máximo de uma mensagem, quantos menus cabem em uma mensagem. Quando um limite é do Discord, nós dizemos.
@@ -114,9 +114,9 @@ Para trabalhar em uma lista de outro canal, vá até esse canal e aperte **Activ
 
 As listas funcionam também no chat de um canal de voz, com uma diferença: lá elas não têm a [timeline de atividades](#the-activity-timeline). A timeline é um tópico ao lado da lista, e o Discord não permite tópicos em canais de voz.
 
-Todo o resto funciona como em um canal de texto: os botões, as notificações, os lembretes, a [Activity](/docs/activity/), **Clonar lista**, **Download**, **Selar lista** e **Excluir lista**.
+Todo o resto funciona como em um canal de texto: os botões, as notificações, os lembretes, a [Activity](/docs/activity/), **Clonar**, **Download**, **Selar** e **Excluir**.
 
-Quando a timeline está ativada em [`/config app`](/docs/configuration/#history-tracking), quem cria uma lista em um canal de voz recebe uma mensagem curta sobre isso, visível só para essa pessoa; a lista de prática do Tutorial não tem essa mensagem. Se você precisa da timeline, crie a lista em um canal de texto, ou copie-a para lá com **Clonar lista**.
+Quando a timeline está ativada em [`/config app`](/docs/configuration/#history-tracking), quem cria uma lista em um canal de voz recebe uma mensagem curta sobre isso, visível só para essa pessoa; a lista de prática do Tutorial não tem essa mensagem. Se você precisa da timeline, crie a lista em um canal de texto, ou copie-a para lá com **Clonar**.
 
 Em um canal de voz o TTM não precisa de *Criar tópicos públicos* nem de *Gerenciar webhooks*, que só servem à timeline. Em vez disso, ele precisa de *Conectar*: sem ela, o TTM não consegue escrever no chat do canal de voz.
 

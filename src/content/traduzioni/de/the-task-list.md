@@ -1,7 +1,7 @@
 ---
 title: "Die Liste im Kanal"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, während jemand sie bearbeitet."
-fonte: 78ab3574fcb8
+fonte: 4b0bfdc71aff
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -70,11 +70,11 @@ Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du sel
 
 **Aktionen**
 
-- **Liste entsperren** <img class="inline-ic" src="/icons/unlock.png" alt="" />: nur solange die Liste gesperrt ist. Es zeigt, wer sie bearbeitet, und schaltet die Buttons der Liste für alle wieder ein. Siehe [Wenn die Liste gesperrt ist](#when-the-list-is-locked).
-- **Liste klonen** <img class="inline-ic" src="/icons/clone.png" alt="" />: klont die Liste in einen anderen Kanal, auch wenn die Liste gesperrt ist. Siehe [Klon-Optionen](#clone-options).
+- **Entsperren** <img class="inline-ic" src="/icons/unlock.png" alt="" />: nur solange die Liste gesperrt ist. Es zeigt, wer sie bearbeitet, und schaltet die Buttons der Liste für alle wieder ein. Siehe [Wenn die Liste gesperrt ist](#when-the-list-is-locked).
+- **Klonen** <img class="inline-ic" src="/icons/clone.png" alt="" />: klont die Liste in einen anderen Kanal, auch wenn die Liste gesperrt ist. Siehe [Klon-Optionen](#clone-options).
 - **Herunterladen** <img class="inline-ic" src="/icons/download.png" alt="" />: eine `.txt`-Datei der Liste, **nur an dich** gesendet. Siehe [Herunterladen](/docs/list-actions/#download).
-- **Liste versiegeln** <img class="inline-ic" src="/icons/seal.png" alt="" />: behält eine fertige Liste als Protokoll im Kanal, ohne Buttons oder Menüs. Siehe [Versiegeln](/docs/list-actions/#seal).
-- **Liste löschen** <img class="inline-ic" src="/icons/delete.png" alt="" />: löscht die Liste **endgültig**. Siehe [Löschen](/docs/list-actions/#delete).
+- **Versiegeln** <img class="inline-ic" src="/icons/seal.png" alt="" />: behält eine fertige Liste als Protokoll im Kanal, ohne Buttons oder Menüs. Siehe [Versiegeln](/docs/list-actions/#seal).
+- **Löschen** <img class="inline-ic" src="/icons/delete.png" alt="" />: löscht die Liste **endgültig**. Siehe [Löschen](/docs/list-actions/#delete).
 
 Die Fußzeile des Panels zeigt die Zeile über ungelesene Neuigkeiten nicht: Die Neuigkeit steht schon ganz oben.
 
@@ -88,7 +88,7 @@ Solange die Liste gesperrt ist, fehlen Liste versiegeln und Liste löschen. Wer 
 
 ### Klon-Optionen
 
-Wenn du in **Mehr** **Liste klonen** drückst, ersetzen die Klon-Steuerelemente die erste Reihe unter der Liste und das Panel verlinkt dich auf die Liste:
+Wenn du in **Mehr** **Klonen** drückst, ersetzen die Klon-Steuerelemente die erste Reihe unter der Liste und das Panel verlinkt dich auf die Liste:
 
 - **Liste erstellen**: startet das Klonen in den Kanal, den du im Dropdown gewählt hast.
 - **Auswahloption**: behält die Haken im Klon oder nicht.
@@ -109,15 +109,15 @@ TTM sperrt die Liste, solange jemand sie bearbeitet:
 - im Formular für den Text einer Aufgabe;
 - in einem Erinnerungsformular.
 
-Für alle anderen gehen dann aus: das Abhak-Menü, der Activity-Button, **Sammelbearbeitung**, **Liste bereinigen**, **Alle wieder öffnen** und die Aufgaben-Buttons. **Mehr** bleibt an, mit **Liste klonen** darin. **Mehr** zeigt, wer bearbeitet, und eine gesperrte Liste lässt sich von dort nicht versiegeln oder löschen.
+Für alle anderen gehen dann aus: das Abhak-Menü, der Activity-Button, **Sammelbearbeitung**, **Liste bereinigen**, **Alle wieder öffnen** und die Aufgaben-Buttons. **Mehr** bleibt an, mit **Klonen** darin. **Mehr** zeigt, wer bearbeitet, und eine gesperrte Liste lässt sich von dort nicht versiegeln oder löschen.
 
-Auch die letzte Zeile der Liste sagt es: *🔒 @name bearbeitet gerade die Liste. Bleibt sie gesperrt? Mehr → Liste entsperren*. Sie tritt an die Stelle der Tipps-Zeile und erscheint auch, wenn dein Server die Tipps ausblendet.
+Auch die letzte Zeile der Liste sagt es: *🔒 @name bearbeitet gerade die Liste. Bleibt sie gesperrt? Mehr → Entsperren*. Sie tritt an die Stelle der Tipps-Zeile und erscheint auch, wenn dein Server die Tipps ausblendet.
 
 Die Erwähnung zeigt den Namen und benachrichtigt niemanden. Wenn die Liste entsperrt wird, kommt die Tipps-Zeile zurück, falls dein Server sie zeigt.
 
 Die Liste zu sperren schaltet auch **Besitzer**, **Tag** und **Webhook** aus, wenn einer davon an war: Öffne ihn über seinen Button neu, wenn du ihn brauchst.
 
-Das Formular zu speichern entsperrt die Liste. Es mit **Abbrechen** oder mit dem ✕ zu schließen entsperrt sie nicht, weil Discord es dem Bot nicht mitteilt: **Sammelbearbeitung** und das Formular für den Text einer Aufgabe sagen es in ihrer letzten Zeile. Dann kann jeder die Liste entsperren: Öffne **Mehr** und drücke **Liste entsperren** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
+Das Formular zu speichern entsperrt die Liste. Es mit **Abbrechen** oder mit dem ✕ zu schließen entsperrt sie nicht, weil Discord es dem Bot nicht mitteilt: **Sammelbearbeitung** und das Formular für den Text einer Aufgabe sagen es in ihrer letzten Zeile. Dann kann jeder die Liste entsperren: Öffne **Mehr** und drücke **Entsperren** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
 
 Ein Admin kann eine gesperrte Liste trotzdem über [`/config lists`](/docs/config-lists/) versiegeln, löschen oder regenerieren. Passiert das, während du bearbeitest, wird deine Änderung nicht gespeichert. Der Bot sagt es dir und gibt dir den Text zurück, den du geschrieben hast.
 

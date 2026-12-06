@@ -1,7 +1,7 @@
 ---
 title: Du message à la tâche
 description: "Transforme un message en tâche d'une liste, ou en nouvelle liste, depuis le menu Applications du message."
-fonte: 65cb0f75e80b
+fonte: f2cb5e48fae4
 ---
 
 Les plans naissent souvent dans le chat : quelqu'un écrit ce qu'il y a à faire et le message disparaît vers le haut. TTM transforme ce message en tâche, ou en liste entière, sans le recopier à la main. Fais un clic droit sur le message, ou appuie longuement dessus sur ton téléphone, puis ouvre **Applications** :
@@ -56,7 +56,7 @@ Le texte s'arrête à la dernière ligne entière qui tient dans les 4000 caract
 ### Quand le formulaire ne s'ouvre pas
 
 - **Le message n'a pas de texte.**
-- **Le message est une liste TTM.** Pour la copier, utilise **Cloner la liste** dans **Autre**.
+- **Le message est une liste TTM.** Pour la copier, utilise **Cloner** dans **Autre**.
 - **Le message est dans un fil.** Les listes vivent dans les salons textuels et dans le chat des salons vocaux.
 - **Tu ne peux pas utiliser `/creer-liste` dans ce salon**, à cause des [permissions](/docs/configuration/#sync-permissions) du serveur. Qui gère le serveur peut aussi limiter les deux commandes dans *Paramètres du serveur → Intégrations*.
 

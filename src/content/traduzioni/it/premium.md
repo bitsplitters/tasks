@@ -1,7 +1,7 @@
 ---
 title: Cosa sblocca Premium
 description: "Cosa aggiunge il piano a pagamento al Free e cosa cambia ogni limite, giorno per giorno."
-fonte: 106eac15063b
+fonte: a57c7c9deadf
 ---
 
 TTM è **completamente sbloccato durante la beta**, quindi per ora niente di questa pagina si applica. Descrive il piano Free e cosa toglierà Premium quando la beta finirà. Cosa succede al tuo server quando la beta finisce è in [Come funziona la beta](/docs/beta/).
@@ -54,11 +54,11 @@ Le liste create durante la beta fanno eccezione: i loro task si possono ancora s
 
 Quando tutti e tre i posti sono occupati, TTM rifiuta di creare, clonare o importare un'altra lista. Rifiuta anche di lavorare su una lista che non è in uso. Il bot ti dice come liberare un posto:
 
-- **Sigilla lista**, nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista con cui hai finito. La lista resta nel canale come resoconto, senza pulsanti.
-- **Elimina lista**, nello stesso pannello. Toglie la lista definitivamente.
+- **Sigilla**, nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista con cui hai finito. La lista resta nel canale come resoconto, senza pulsanti.
+- **Elimina**, nello stesso pannello. Toglie la lista definitivamente.
 - [`/config lists`](/docs/config-lists/), che segna le liste in uso e può sigillarne o eliminarne diverse insieme.
 
-Eliminare a mano il messaggio di una lista non libera niente: la lista resta in TTM con il suo posto e i suoi promemoria continuano ad arrivare. Usa invece **Elimina lista**. Se il messaggio non c'è più, `/config lists` può eliminare gli avanzi oppure rigenerare la lista.
+Eliminare a mano il messaggio di una lista non libera niente: la lista resta in TTM con il suo posto e i suoi promemoria continuano ad arrivare. Usa invece **Elimina**. Se il messaggio non c'è più, `/config lists` può eliminare gli avanzi oppure rigenerare la lista.
 
 ## Domande?
 

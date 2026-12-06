@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personalize notificações, histórico, lembretes, fuso horário e permissões com /config app."
-fonte: b6df924ef1ee
+fonte: 04d407596aa8
 ---
 
 Execute o comando:
@@ -104,13 +104,13 @@ Ativada por padrão, inclusive nos servidores que adicionaram o TTM antes de ess
 
 ## Aparência das listas
 
-Um menu suspenso com duas opções: **Tarefas concluídas atenuadas** e **Espaço entre grupos**. Elas decidem como as tarefas aparecem nas listas. Marque as que você quer ativadas: as duas, uma ou nenhuma. Uma lista que já está em um canal assume a mudança na próxima vez que for atualizada, por exemplo quando alguém marca uma tarefa.
+Um menu suspenso com duas opções: **Tarefas e listas concluídas atenuadas** e **Espaço entre grupos**. Elas decidem como as tarefas aparecem nas listas. Marque as que você quer ativadas: as duas, uma ou nenhuma. Uma lista que já está em um canal assume a mudança na próxima vez que for atualizada, por exemplo quando alguém marca uma tarefa.
 
 As duas mudam a lista no canal. Na Activity, cada pessoa define o próprio visual com a engrenagem: veja [Suas configurações](/docs/activity/#your-settings).
 
-### Tarefas concluídas atenuadas
+### Tarefas e listas concluídas atenuadas
 
-Mostra cada tarefa concluída no texto menor e cinza do Discord, para que o que ainda falta fazer se destaque. Ativada por padrão; desative para mostrar as tarefas concluídas como todas as outras. Uma lista assume a mudança na próxima vez que for atualizada.
+Mostra cada tarefa concluída no texto menor e cinza do Discord, para que o que ainda falta fazer se destaque. Ativada por padrão; desative para mostrar as tarefas concluídas como todas as outras. Uma lista assume a mudança na próxima vez que for atualizada. Em uma [lista de listas](/docs/lists-of-lists/), faz o mesmo com cada lista concluída e com um grupo cujas listas estão todas concluídas: a bateria mantém o tamanho, no canal e na Activity.
 
 ### Espaço entre grupos
 

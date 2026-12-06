@@ -1,7 +1,7 @@
 ---
 title: Del mensaje a la tarea
 description: "Convierte un mensaje en una tarea de una lista, o en una lista nueva, desde el menú Aplicaciones del mensaje."
-fonte: 65cb0f75e80b
+fonte: f2cb5e48fae4
 ---
 
 Los planes suelen empezar en el chat: alguien escribe lo que hay que hacer y el mensaje se pierde hacia arriba. TTM convierte ese mensaje en una tarea, o en una lista entera, sin copiarlo a mano. Haz clic con el botón derecho en el mensaje, o mantenlo pulsado en el celular, y abre **Aplicaciones**:
@@ -56,7 +56,7 @@ El texto se detiene en la última línea completa que cabe en los 4000 caractere
 ### Cuándo no se abre el formulario
 
 - **El mensaje no tiene texto.**
-- **El mensaje es una lista de TTM.** Para copiarla, usa **Clonar lista** en **Más**.
+- **El mensaje es una lista de TTM.** Para copiarla, usa **Clonar** en **Más**.
 - **El mensaje está en un hilo.** Las listas viven en canales de texto y en el chat de los canales de voz.
 - **No puedes usar `/crear-lista` en este canal**, por los [permisos](/docs/configuration/#sync-permissions) del servidor. Quien gestiona el servidor también puede limitar los dos comandos en *Ajustes del servidor → Integraciones*.
 

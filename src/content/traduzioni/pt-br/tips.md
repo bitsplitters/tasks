@@ -1,7 +1,7 @@
 ---
 title: "Dicas e truques"
 description: "Pequenos hábitos que deixam o TTM mais rápido e mais silencioso, no canal e na Activity."
-fonte: 901e2ac519ca
+fonte: 5ac1f953e64f
 ---
 
 A maioria funciona onde quer que a lista esteja. As que existem em um único lugar dizem isso sob o título.
@@ -24,7 +24,7 @@ Se a sua equipe já sabe onde clicar, esconda as **Dicas** em [/config app](/doc
 
 <p class="place-pill"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />No canal</p>
 
-Mantém a mesma lista em vários canais? **Clonar lista** <img class="inline-ic" src="/icons/clone.png" alt="" />, no painel **Mais** da lista, a copia em um passo — e deixa você decidir se leva junto as marcações e os lembretes.
+Mantém a mesma lista em vários canais? **Clonar** <img class="inline-ic" src="/icons/clone.png" alt="" />, no painel **Mais** da lista, a copia em um passo — e deixa você decidir se leva junto as marcações e os lembretes.
 
 ## Aplique uma ação a várias tarefas
 

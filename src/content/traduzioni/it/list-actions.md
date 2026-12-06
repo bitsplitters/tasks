@@ -44,7 +44,7 @@ Riaprire fa partire i **webhook di riapertura** dei task che riapre e ignora i p
 
 ## Clona
 
-**Clona lista** copia la lista in un altro canale, come lista nuova. Scegli:
+**Clona** copia la lista in un altro canale, come lista nuova. Scegli:
 
 - il canale: canali di testo e canali vocali. Una copia in un canale vocale non ha la cronologia delle attività: vedi [Canali vocali](/docs/known-limits/#voice-channels);
 - se la copia mantiene le spunte;
@@ -70,7 +70,7 @@ Solo nel canale.
 
 ## Sigilla
 
-**Sigilla lista** conserva nel canale una lista finita come resoconto, con la scritta *Lista sigillata*, senza pulsanti né menu. I suoi promemoria si fermano e libera un [posto del tuo piano](/docs/premium/#how-the-three-places-work). Cosa resta e cosa se ne va: [Sigillare](/docs/config-lists/#seal).
+**Sigilla** conserva nel canale una lista finita come resoconto, con la scritta *Lista sigillata*, senza pulsanti né menu. I suoi promemoria si fermano e libera un [posto del tuo piano](/docs/premium/#how-the-three-places-work). Cosa resta e cosa se ne va: [Sigillare](/docs/config-lists/#seal).
 
 Sigillare non si può annullare e il bot ti chiede prima di confermare. Se pensi di riusare la lista, scaricala prima di sigillarla.
 
@@ -78,7 +78,7 @@ Nel canale, da **Altro**, sigillare richiede *Gestisci messaggi* sul canale e un
 
 ## Elimina
 
-**Elimina lista** toglie la lista **definitivamente**, con i suoi task, proprietari, tag e promemoria. Il messaggio viene tolto e al suo posto compare nel canale una breve ricevuta.
+**Elimina** toglie la lista **definitivamente**, con i suoi task, proprietari, tag e promemoria. Il messaggio viene tolto e al suo posto compare nel canale una breve ricevuta.
 
 Eliminare non si può annullare e il bot ti chiede prima di confermare. I permessi sono gli stessi di [Sigilla](#seal). Da `/config lists`, eliminare una lista nell'Activity la toglie anche a chi ci sta dentro.
 

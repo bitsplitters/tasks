@@ -1,7 +1,7 @@
 ---
 title: "Was Premium freischaltet"
 description: "Was der kostenpflichtige Tarif zu Free hinzufügt und was jede Grenze im Alltag ändert."
-fonte: 106eac15063b
+fonte: a57c7c9deadf
 ---
 
 TTM ist **während der Beta komplett freigeschaltet**, deshalb gilt von dieser Seite noch nichts. Sie beschreibt den Free-Tarif und was Premium aufhebt, sobald die Beta endet. Was mit deinem Server passiert, wenn die Beta endet, steht in [So funktioniert die Beta](/docs/beta/).
@@ -54,11 +54,11 @@ Listen, die während der Beta erstellt wurden, sind eine Ausnahme: Ihre Aufgaben
 
 Wenn alle drei Plätze belegt sind, lehnt TTM es ab, eine weitere Liste zu erstellen, zu klonen oder zu importieren. Es lehnt auch ab, an einer Liste zu arbeiten, die nicht in Gebrauch ist. Der Bot sagt dir, wie du einen Platz freimachst:
 
-- **Liste versiegeln**, im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste, mit der du fertig bist. Die Liste bleibt als Protokoll im Kanal, ohne Buttons.
-- **Liste löschen**, im selben Panel. Es entfernt die Liste endgültig.
+- **Versiegeln**, im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste, mit der du fertig bist. Die Liste bleibt als Protokoll im Kanal, ohne Buttons.
+- **Löschen**, im selben Panel. Es entfernt die Liste endgültig.
 - [`/config lists`](/docs/config-lists/), das die genutzten Listen markiert und mehrere auf einmal versiegeln oder löschen kann.
 
-Die Nachricht einer Liste von Hand zu löschen gibt nichts frei: Die Liste bleibt mit ihrem Platz in TTM, und ihre Erinnerungen kommen weiter an. Nutze stattdessen **Liste löschen**. Wenn die Nachricht schon weg ist, kann `/config lists` den Rest löschen oder die Liste neu erstellen.
+Die Nachricht einer Liste von Hand zu löschen gibt nichts frei: Die Liste bleibt mit ihrem Platz in TTM, und ihre Erinnerungen kommen weiter an. Nutze stattdessen **Löschen**. Wenn die Nachricht schon weg ist, kann `/config lists` den Rest löschen oder die Liste neu erstellen.
 
 ## Fragen?
 

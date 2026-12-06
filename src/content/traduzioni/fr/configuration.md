@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: b6df924ef1ee
+fonte: 04d407596aa8
 ---
 
 Lance la commande :
@@ -104,13 +104,13 @@ Activée par défaut, y compris sur les serveurs qui ont ajouté TTM avant l'arr
 
 ## Apparence des listes
 
-Un menu déroulant avec deux options : **Tâches terminées estompées** et **Espace autour des groupes**. Elles décident de l'apparence des tâches dans les listes. Coche celles que tu veux activer : les deux, une seule ou aucune. Une liste déjà dans un salon prend en compte le changement à sa prochaine mise à jour, par exemple quand quelqu'un coche une tâche.
+Un menu déroulant avec deux options : **Tâches et listes terminées estompées** et **Espace autour des groupes**. Elles décident de l'apparence des tâches dans les listes. Coche celles que tu veux activer : les deux, une seule ou aucune. Une liste déjà dans un salon prend en compte le changement à sa prochaine mise à jour, par exemple quand quelqu'un coche une tâche.
 
 Les deux changent la liste dans le salon. Dans l'Activity, chacun règle son propre affichage avec l'engrenage : voir [Tes réglages](/docs/activity/#your-settings).
 
-### Tâches terminées estompées
+### Tâches et listes terminées estompées
 
-Affiche chaque tâche terminée dans le texte plus petit et gris de Discord, pour que ce qu'il reste à faire ressorte. Activée par défaut ; désactive-la pour afficher les tâches terminées comme toutes les autres. Une liste prend en compte le changement à sa prochaine mise à jour.
+Affiche chaque tâche terminée dans le texte plus petit et gris de Discord, pour que ce qu'il reste à faire ressorte. Activée par défaut ; désactive-la pour afficher les tâches terminées comme toutes les autres. Une liste prend en compte le changement à sa prochaine mise à jour. Dans une [liste de listes](/docs/lists-of-lists/), elle fait de même avec chaque liste terminée et avec un groupe dont toutes les listes sont terminées : la batterie garde sa taille, dans le salon comme dans l'Activity.
 
 ### Espace autour des groupes
 

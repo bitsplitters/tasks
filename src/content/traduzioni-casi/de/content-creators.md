@@ -58,7 +58,7 @@ settings:
   - setting: Lesbare Push-Benachrichtigungen
     choice: An
     why: "Sam liest die Erinnerungen auf dem Handy. Der Push zeigt die Aufgabe, nicht eine leere Karte."
-  - setting: Erledigte Aufgaben abgedunkelt
+  - setting: Erledigte Aufgaben und Listen abgedunkelt
     choice: An
     why: "Am Freitag ist der größte Teil der Liste erledigt. Die abgehakten Aufgaben verblassen, und die Premiere sticht heraus."
 week:
@@ -82,12 +82,12 @@ week:
   - at: 2026-12-12T18:00
     text: "Die Premiere beginnt. Mia hakt „Das Video veröffentlichen“ ab, und der Webhook postet den Link in #ankündigungen."
     card: { kind: webhook, webhook: Neues Video, task: "9", by: "11869044175621001" }
-fonte: ef4a937f2aeb
+fonte: 39e4a4e8b088
 ---
 
 ## Beim nächsten Mal
 
-Nach diesem Video öffnet Mia **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> und drückt **Liste klonen**: derselbe Kanal, ohne die Haken und ohne die Erinnerungen. Mit der **Sammelbearbeitung** ändert sie den Titel, die Aufgaben und die Links und entfernt das `{{video=…}}` des alten Videos. Dann gibt sie die neuen Daten mit **Erinnerung** ein. Siehe [Klonen](/docs/list-actions/#clone).
+Nach diesem Video öffnet Mia **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> und drückt **Klonen**: derselbe Kanal, ohne die Haken und ohne die Erinnerungen. Mit der **Sammelbearbeitung** ändert sie den Titel, die Aufgaben und die Links und entfernt das `{{video=…}}` des alten Videos. Dann gibt sie die neuen Daten mit **Erinnerung** ein. Siehe [Klonen](/docs/list-actions/#clone).
 
 Der Klon behält TTM1 als Besitzer von „Abschlusskontrolle“, die Rolle bleibt also auch dann bestehen, wenn Mia die alte Liste löscht: TTM löscht sie erst, wenn keine Liste sie mehr nutzt.
 

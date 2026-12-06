@@ -71,7 +71,7 @@ webhooks:
 
       L'événement est seulement l'achèvement : rouvrir la tâche par erreur ne lance pas une deuxième build.
 settings:
-  - setting: Tâches terminées estompées
+  - setting: Tâches et listes terminées estompées
     choice: Activé
     why: "Les parties terminées d'un jalon s'estompent, et ce qui reste ressort."
   - setting: Espace autour des groupes
@@ -94,7 +94,7 @@ week:
   - at: 2026-12-12T12:00
     text: "Le rappel de la musique de la bande-annonce arrive à Ava par message privé, pas à Sam : un rappel suit le propriétaire de sa tâche."
     card: { kind: reminder, task: "2.1" }
-fonte: e78bad9b590a
+fonte: 8fe2b78951d1
 ---
 
 ## La prochaine fois

@@ -1,7 +1,7 @@
 ---
 title: "Límites conocidos"
 description: "Los techos de listas, tareas, recordatorios y más: la mayoría vienen de Discord, y cómo trabajar dentro de ellos."
-fonte: e45d0596458e
+fonte: 7f7c2ffe589c
 ---
 
 Team Tasks Manager funciona por completo dentro de Discord, así que la mayoría de los límites de abajo no son una decisión de TTM. Vienen de Discord. Por ejemplo: cuánto puede durar un mensaje, cuántos menús caben en un mensaje. Cuando un límite es de Discord, lo decimos.
@@ -114,9 +114,9 @@ Para trabajar en una lista de otro canal, ve a ese canal y pulsa **Activity** <i
 
 Las listas también funcionan en el chat de un canal de voz, con una diferencia: allí no tienen [historial de actividad](#the-activity-timeline). El historial es un hilo junto a la lista, y Discord no permite hilos en los canales de voz.
 
-Todo lo demás funciona como en un canal de texto: los botones, las notificaciones, los recordatorios, la [Activity](/docs/activity/), **Clonar lista**, **Descargar**, **Sellar lista** y **Eliminar lista**.
+Todo lo demás funciona como en un canal de texto: los botones, las notificaciones, los recordatorios, la [Activity](/docs/activity/), **Clonar**, **Descargar**, **Sellar** y **Eliminar**.
 
-Cuando el historial está activado en [`/config app`](/docs/configuration/#history-tracking), quien crea una lista en un canal de voz recibe un breve mensaje sobre ello, visible solo para esa persona; la lista de práctica del Tutorial se lo salta. Si necesitas el historial, crea la lista en un canal de texto, o cópiala allí con **Clonar lista**.
+Cuando el historial está activado en [`/config app`](/docs/configuration/#history-tracking), quien crea una lista en un canal de voz recibe un breve mensaje sobre ello, visible solo para esa persona; la lista de práctica del Tutorial se lo salta. Si necesitas el historial, crea la lista en un canal de texto, o cópiala allí con **Clonar**.
 
 En un canal de voz TTM no necesita *Crear hilos públicos* ni *Gestionar webhooks*, que solo sirven para el historial. En cambio necesita *Conectar*: sin él, TTM no puede escribir en el chat del canal de voz.
 

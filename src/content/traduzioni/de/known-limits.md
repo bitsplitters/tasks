@@ -1,7 +1,7 @@
 ---
 title: "Bekannte Grenzen"
 description: "Die Obergrenzen für Listen, Aufgaben, Erinnerungen und mehr: Die meisten kommen von Discord selbst, und so arbeitest du damit."
-fonte: e45d0596458e
+fonte: 7f7c2ffe589c
 ---
 
 Team Tasks Manager arbeitet komplett innerhalb von Discord, deshalb sind die meisten Grenzen unten nicht die Entscheidung von TTM. Sie kommen von Discord selbst. Zum Beispiel: wie lang eine Nachricht sein darf, wie viele Menüs in eine Nachricht passen. Wo eine Grenze von Discord kommt, sagen wir es dazu.
@@ -114,9 +114,9 @@ Um an einer Liste aus einem anderen Kanal zu arbeiten, geh in diesen Kanal und d
 
 Listen funktionieren auch im Chat eines Sprachkanals, mit einem Unterschied: Dort haben sie keinen [Aktivitätsverlauf](#the-activity-timeline). Der Verlauf ist ein Thread neben der Liste, und Discord erlaubt in Sprachkanälen keine Threads.
 
-Alles andere funktioniert wie in einem Textkanal: die Buttons, Benachrichtigungen, Erinnerungen, die [Activity](/docs/activity/), **Liste klonen**, **Herunterladen**, **Liste versiegeln** und **Liste löschen**.
+Alles andere funktioniert wie in einem Textkanal: die Buttons, Benachrichtigungen, Erinnerungen, die [Activity](/docs/activity/), **Klonen**, **Herunterladen**, **Versiegeln** und **Löschen**.
 
-Ist der Verlauf in [`/config app`](/docs/configuration/#history-tracking) eingeschaltet, bekommt jede Person, die eine Liste in einem Sprachkanal erstellt, eine kurze Nachricht dazu, die nur sie sehen kann; die Übungsliste des Tutorials überspringt sie. Wenn du den Verlauf brauchst, erstelle die Liste in einem Textkanal oder kopiere sie mit **Liste klonen** dorthin.
+Ist der Verlauf in [`/config app`](/docs/configuration/#history-tracking) eingeschaltet, bekommt jede Person, die eine Liste in einem Sprachkanal erstellt, eine kurze Nachricht dazu, die nur sie sehen kann; die Übungsliste des Tutorials überspringt sie. Wenn du den Verlauf brauchst, erstelle die Liste in einem Textkanal oder kopiere sie mit **Klonen** dorthin.
 
 In einem Sprachkanal braucht TTM weder *Öffentliche Threads erstellen* noch *Webhooks verwalten*, die nur dem Verlauf dienen. Stattdessen braucht es *Verbinden*: Ohne diese Berechtigung kann TTM nicht im Chat des Sprachkanals schreiben.
 

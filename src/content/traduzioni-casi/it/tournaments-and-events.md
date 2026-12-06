@@ -104,9 +104,9 @@ fonte: b260b9b17faa
 
 ## La prossima volta
 
-Domenica, Mia apre **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> e preme **Clona lista**: stesso canale, senza le spunte e senza i promemoria. Con **Aggiornamento in blocco** cambia il titolo in Saturday Cup #13, il link del tabellone e le partite, poi toglie `{{winner=Team Nova}}`. Poi dà le date del prossimo sabato con **Promemoria**. Il clone menziona @Arbitri e TTM1 nella sua prima notifica. Vedi [Clona lista](/docs/list-actions/#clone).
+Domenica, Mia apre **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> e preme **Clona**: stesso canale, senza le spunte e senza i promemoria. Con **Aggiornamento in blocco** cambia il titolo in Saturday Cup #13, il link del tabellone e le partite, poi toglie `{{winner=Team Nova}}`. Poi dà le date del prossimo sabato con **Promemoria**. Il clone menziona @Arbitri e TTM1 nella sua prima notifica. Vedi [Clona lista](/docs/list-actions/#clone).
 
-La coppa della settimana scorsa resta come resoconto. Per liberarne il posto, Mia può **Sigilla lista**, sempre in **Altro**: il messaggio resta, senza pulsanti.
+La coppa della settimana scorsa resta come resoconto. Per liberarne il posto, Mia può **Sigilla**, sempre in **Altro**: il messaggio resta, senza pulsanti.
 
 ## Cosa TTM non fa qui
 

@@ -1,7 +1,7 @@
 ---
 title: "O que o Premium desbloqueia"
 description: "O que o plano pago acrescenta ao Free e o que cada limite muda no dia a dia."
-fonte: 106eac15063b
+fonte: a57c7c9deadf
 ---
 
 O TTM está **totalmente desbloqueado durante a beta**, então nada desta página vale ainda. Ela descreve o plano Free e o que o Premium vai liberar quando a beta terminar. O que acontece com o seu servidor quando a beta termina está em [Como a beta funciona](/docs/beta/).
@@ -54,11 +54,11 @@ As listas criadas durante a beta são a exceção: as tarefas delas ainda podem 
 
 Quando as três vagas estão ocupadas, o TTM se recusa a criar, clonar ou importar outra lista. Ele também se recusa a trabalhar em uma lista que não está em uso. O bot diz como liberar uma vaga:
 
-- **Selar lista**, no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista que você já concluiu. A lista fica no canal como registro, sem botões.
-- **Excluir lista**, no mesmo painel. Ela remove a lista definitivamente.
+- **Selar**, no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista que você já concluiu. A lista fica no canal como registro, sem botões.
+- **Excluir**, no mesmo painel. Ela remove a lista definitivamente.
 - [`/config lists`](/docs/config-lists/), que marca as listas em uso e pode selar ou excluir várias de uma vez.
 
-Apagar à mão a mensagem de uma lista não libera nada: a lista continua no TTM com a vaga dela, e os lembretes dela continuam chegando. Use **Excluir lista**. Se a mensagem já sumiu, `/config lists` pode excluir o que sobrou ou regenerar a lista.
+Apagar à mão a mensagem de uma lista não libera nada: a lista continua no TTM com a vaga dela, e os lembretes dela continuam chegando. Use **Excluir**. Se a mensagem já sumiu, `/config lists` pode excluir o que sobrou ou regenerar a lista.
 
 ## Dúvidas?
 

@@ -1,7 +1,7 @@
 ---
 title: "La liste dans le salon"
 description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe pendant que quelqu'un la modifie."
-fonte: 78ab3574fcb8
+fonte: 4b0bfdc71aff
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
@@ -70,11 +70,11 @@ Discord autorise cinq boutons par rangée, donc les actions dont tu as moins sou
 
 **Actions**
 
-- **Déverrouiller la liste** <img class="inline-ic" src="/icons/unlock.png" alt="" /> : seulement quand la liste est verrouillée. Il montre qui la modifie et réactive les boutons de la liste pour tout le monde. Voir [Quand la liste est verrouillée](#when-the-list-is-locked).
-- **Cloner la liste** <img class="inline-ic" src="/icons/clone.png" alt="" /> : clone la liste dans un autre salon, même quand elle est verrouillée. Voir [Options de clonage](#clone-options).
+- **Déverrouiller** <img class="inline-ic" src="/icons/unlock.png" alt="" /> : seulement quand la liste est verrouillée. Il montre qui la modifie et réactive les boutons de la liste pour tout le monde. Voir [Quand la liste est verrouillée](#when-the-list-is-locked).
+- **Cloner** <img class="inline-ic" src="/icons/clone.png" alt="" /> : clone la liste dans un autre salon, même quand elle est verrouillée. Voir [Options de clonage](#clone-options).
 - **Télécharger** <img class="inline-ic" src="/icons/download.png" alt="" /> : un fichier `.txt` de la liste, envoyé **à toi seul**. Voir [Télécharger](/docs/list-actions/#download).
-- **Sceller la liste** <img class="inline-ic" src="/icons/seal.png" alt="" /> : garde dans le salon une liste terminée comme compte rendu, sans boutons ni menus. Voir [Sceller](/docs/list-actions/#seal).
-- **Supprimer la liste** <img class="inline-ic" src="/icons/delete.png" alt="" /> : supprime la liste **définitivement**. Voir [Supprimer](/docs/list-actions/#delete).
+- **Sceller** <img class="inline-ic" src="/icons/seal.png" alt="" /> : garde dans le salon une liste terminée comme compte rendu, sans boutons ni menus. Voir [Sceller](/docs/list-actions/#seal).
+- **Supprimer** <img class="inline-ic" src="/icons/delete.png" alt="" /> : supprime la liste **définitivement**. Voir [Supprimer](/docs/list-actions/#delete).
 
 Le pied de page du panneau n'affiche pas la ligne sur les nouveautés non lues : la nouveauté est déjà en haut.
 
@@ -88,7 +88,7 @@ Tant que la liste est verrouillée, Sceller la liste et Supprimer la liste ne so
 
 ### Options de clonage
 
-Quand tu appuies sur **Cloner la liste** dans **Autre**, les commandes de clonage remplacent la première rangée sous la liste, et le panneau te renvoie vers la liste :
+Quand tu appuies sur **Cloner** dans **Autre**, les commandes de clonage remplacent la première rangée sous la liste, et le panneau te renvoie vers la liste :
 
 - **Créer la liste** : lance le clonage dans le salon choisi dans le menu déroulant.
 - **Option de sélection** : garde les cases cochées dans le clone, ou non.
@@ -109,15 +109,15 @@ TTM verrouille la liste pendant que quelqu'un la modifie :
 - dans le formulaire du texte d'une tâche ;
 - dans un formulaire de rappel.
 
-Pour tous les autres, ceci est désactivé : le menu de cochage, le bouton Activity, **Mise à jour groupée**, **Nettoyer la liste**, **Tout rouvrir** et les boutons de tâche. **Autre** reste actif, avec **Cloner la liste** dedans. **Autre** montre qui modifie, et une liste verrouillée ne peut pas être scellée ni supprimée depuis là.
+Pour tous les autres, ceci est désactivé : le menu de cochage, le bouton Activity, **Mise à jour groupée**, **Nettoyer la liste**, **Tout rouvrir** et les boutons de tâche. **Autre** reste actif, avec **Cloner** dedans. **Autre** montre qui modifie, et une liste verrouillée ne peut pas être scellée ni supprimée depuis là.
 
-La dernière ligne de la liste le dit aussi : *🔒 @nom modifie la liste. Elle est restée verrouillée ? Autre → Déverrouiller la liste*. Elle prend la place de la ligne des Astuces, et elle s'affiche même quand ton serveur masque les Astuces.
+La dernière ligne de la liste le dit aussi : *🔒 @nom modifie la liste. Elle est restée verrouillée ? Autre → Déverrouiller*. Elle prend la place de la ligne des Astuces, et elle s'affiche même quand ton serveur masque les Astuces.
 
 La mention montre le nom et ne prévient personne. Quand la liste est déverrouillée, la ligne des Astuces revient, si ton serveur l'affiche.
 
 Verrouiller la liste désactive aussi **Propriétaire**, **Tag** et **Webhook** si l'un d'eux était actif : rouvre-le depuis son bouton quand tu en as besoin.
 
-Enregistrer le formulaire déverrouille la liste. Le fermer avec **Annuler** ou avec la ✕ ne le fait pas, parce que Discord ne le dit pas au bot : **Mise à jour groupée** et le formulaire du texte d'une tâche le disent dans leur dernière ligne. N'importe qui peut alors déverrouiller la liste : ouvre **Autre** et appuie sur **Déverrouiller la liste** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
+Enregistrer le formulaire déverrouille la liste. Le fermer avec **Annuler** ou avec la ✕ ne le fait pas, parce que Discord ne le dit pas au bot : **Mise à jour groupée** et le formulaire du texte d'une tâche le disent dans leur dernière ligne. N'importe qui peut alors déverrouiller la liste : ouvre **Autre** et appuie sur **Déverrouiller** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
 
 Un administrateur peut quand même sceller, supprimer ou régénérer une liste verrouillée depuis [`/config lists`](/docs/config-lists/). Si cela arrive pendant que tu modifies, ta modification n'est pas enregistrée. Le bot te le dit et te rend le texte que tu avais écrit.
 

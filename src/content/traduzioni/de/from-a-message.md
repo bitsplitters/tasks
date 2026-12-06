@@ -1,7 +1,7 @@
 ---
 title: Von der Nachricht zur Aufgabe
 description: "Mach aus einer Nachricht eine Aufgabe einer Liste oder eine neue Liste, über das Apps-Menü der Nachricht."
-fonte: 65cb0f75e80b
+fonte: f2cb5e48fae4
 ---
 
 Pläne beginnen oft im Chat: Jemand schreibt, was zu tun ist, und die Nachricht rutscht nach oben weg. TTM macht aus dieser Nachricht eine Aufgabe oder eine ganze Liste, ohne dass du sie von Hand abtippst. Klicke die Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, und öffne **Apps**:
@@ -56,7 +56,7 @@ Der Text endet bei der letzten ganzen Zeile, die in die 4000 Zeichen des Formula
 ### Wenn sich das Formular nicht öffnet
 
 - **Die Nachricht hat keinen Text.**
-- **Die Nachricht ist eine TTM-Liste.** Um sie zu kopieren, nutze **Liste klonen** unter **Mehr**.
+- **Die Nachricht ist eine TTM-Liste.** Um sie zu kopieren, nutze **Klonen** unter **Mehr**.
 - **Die Nachricht steht in einem Thread.** Listen leben in Textkanälen und im Chat der Sprachkanäle.
 - **Du darfst `/liste-erstellen` in diesem Kanal nicht nutzen**, wegen der [Berechtigungen](/docs/configuration/#sync-permissions) des Servers. Wer den Server verwaltet, kann die beiden Befehle auch unter *Servereinstellungen → Integrationen* einschränken.
 

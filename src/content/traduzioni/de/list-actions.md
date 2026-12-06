@@ -44,7 +44,7 @@ Das Wiedereröffnen löst die **Webhooks für die Wiedereröffnung** der Aufgabe
 
 ## Klonen
 
-**Liste klonen** kopiert die Liste als neue Liste in einen anderen Kanal. Du wählst:
+**Klonen** kopiert die Liste als neue Liste in einen anderen Kanal. Du wählst:
 
 - den Kanal: Textkanäle und Sprachkanäle. Ein Klon in einem Sprachkanal hat keinen Aktivitätsverlauf: siehe [Sprachkanäle](/docs/known-limits/#voice-channels);
 - ob der Klon die Haken behält;
@@ -70,7 +70,7 @@ Nur im Kanal.
 
 ## Versiegeln
 
-**Liste versiegeln** bewahrt eine fertige Liste als Protokoll im Kanal auf, mit der Kennzeichnung *Versiegelte Liste*, ohne Buttons und Menüs. Ihre Erinnerungen hören auf, und sie gibt einen [Platz in deinem Tarif](/docs/premium/#how-the-three-places-work) frei. Was bleibt und was verschwindet: [Versiegeln](/docs/config-lists/#seal).
+**Versiegeln** bewahrt eine fertige Liste als Protokoll im Kanal auf, mit der Kennzeichnung *Versiegelte Liste*, ohne Buttons und Menüs. Ihre Erinnerungen hören auf, und sie gibt einen [Platz in deinem Tarif](/docs/premium/#how-the-three-places-work) frei. Was bleibt und was verschwindet: [Versiegeln](/docs/config-lists/#seal).
 
 Das Versiegeln lässt sich nicht rückgängig machen, und der Bot bittet dich vorher um Bestätigung. Wenn du die Liste vielleicht wiederverwenden willst, lade sie vor dem Versiegeln herunter.
 
@@ -78,7 +78,7 @@ Im Kanal, über **Mehr**, braucht das Versiegeln die Berechtigung *Nachrichten v
 
 ## Löschen
 
-**Liste löschen** entfernt die Liste **endgültig**, mit ihren Aufgaben, Besitzern, Tags und Erinnerungen. Die Nachricht wird entfernt, und an ihrer Stelle erscheint im Kanal eine kurze Quittung.
+**Löschen** entfernt die Liste **endgültig**, mit ihren Aufgaben, Besitzern, Tags und Erinnerungen. Die Nachricht wird entfernt, und an ihrer Stelle erscheint im Kanal eine kurze Quittung.
 
 Das Löschen lässt sich nicht rückgängig machen, und der Bot bittet dich vorher um Bestätigung. Die Berechtigungen sind dieselben wie bei [Versiegeln](#seal). Wenn du über `/config lists` eine Liste in der Activity löschst, verschwindet sie auch für die Leute, die gerade darin sind.
 

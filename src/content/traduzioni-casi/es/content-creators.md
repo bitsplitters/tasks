@@ -58,7 +58,7 @@ settings:
   - setting: Notificaciones push legibles
     choice: Activado
     why: "Sam lee los recordatorios en el móvil. La push muestra la tarea, no una tarjeta vacía."
-  - setting: Tareas completadas atenuadas
+  - setting: Tareas y listas completadas atenuadas
     choice: Activado
     why: "El viernes la mayor parte de la lista está hecha. Las tareas marcadas se desvanecen y el estreno destaca."
 week:
@@ -82,12 +82,12 @@ week:
   - at: 2026-12-12T18:00
     text: "Empieza el estreno. Mia marca «Publicar el vídeo» y el webhook publica el enlace en #anuncios."
     card: { kind: webhook, webhook: Vídeo nuevo, task: "9", by: "11869044175621001" }
-fonte: ef4a937f2aeb
+fonte: 39e4a4e8b088
 ---
 
 ## La próxima vez
 
-Después de este vídeo, Mia abre **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> y pulsa **Clonar lista**: el mismo canal, sin las marcas y sin los recordatorios. Con **Actualización en bloque** cambia el título, las tareas y los enlaces, y quita el `{{video=…}}` del vídeo anterior. Luego da las fechas nuevas con **Recordatorio**. Consulta [Clonar](/docs/list-actions/#clone).
+Después de este vídeo, Mia abre **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> y pulsa **Clonar**: el mismo canal, sin las marcas y sin los recordatorios. Con **Actualización en bloque** cambia el título, las tareas y los enlaces, y quita el `{{video=…}}` del vídeo anterior. Luego da las fechas nuevas con **Recordatorio**. Consulta [Clonar](/docs/list-actions/#clone).
 
 El clon mantiene a TTM1 como propietario de «Revisión final», así que el rol se queda aunque Mia elimine la lista antigua: TTM lo elimina solo cuando ya ninguna lista lo usa.
 

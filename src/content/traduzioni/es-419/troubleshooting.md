@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Preguntas frecuentes: respuestas rápidas a los problemas más comunes, cada una con un enlace a la página que lo explica por completo."
-fonte: fb056be1f36c
+fonte: f17b733b50c9
 ---
 
 Busca abajo el problema que tienes. Cada respuesta es breve y te lleva a la página que lo explica por completo. Los problemas de la lista están divididos por lugar: [en el canal](#in-the-channel) y [en la Activity](#in-the-activity).
@@ -28,7 +28,7 @@ Revisa estos puntos, por orden:
 
 ### Presioné Cancelar y la lista sigue bloqueada
 
-TTM bloquea una lista mientras alguien la edita, y cerrar el formulario con **Cancelar** o con la ✕ no la desbloquea, porque Discord no se lo comunica al bot. Cualquiera puede desbloquearla: abre **Más** bajo la lista y presiona **Desbloquear lista** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+TTM bloquea una lista mientras alguien la edita, y cerrar el formulario con **Cancelar** o con la ✕ no la desbloquea, porque Discord no se lo comunica al bot. Cualquiera puede desbloquearla: abre **Más** bajo la lista y presiona **Desbloquear** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
 
 ### Mis etiquetas o mi propietario no se guardaron
 
@@ -137,7 +137,7 @@ Durante la beta no hay ningún límite de listas. Después, el plan Free te perm
 
 ### ¿Quién puede sellar o eliminar una lista?
 
-En el panel **Más** de una lista, **Sellar lista** y **Eliminar lista** solo los ven los miembros con *Gestionar mensajes* en el canal. En `/config lists` se aplica la regla de `/config`: por defecto, los miembros con *Administrar servidor*. Consulta [Qué hay dentro de Más](/docs/the-task-list/#whats-inside-more) y [Quién puede abrir /config](/docs/config/#who-can-open-config).
+En el panel **Más** de una lista, **Sellar** y **Eliminar** solo los ven los miembros con *Gestionar mensajes* en el canal. En `/config lists` se aplica la regla de `/config`: por defecto, los miembros con *Administrar servidor*. Consulta [Qué hay dentro de Más](/docs/the-task-list/#whats-inside-more) y [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 ### No encuentro el comando `/config`
 

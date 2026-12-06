@@ -1,7 +1,7 @@
 ---
 title: "Primeiros passos"
 description: "Convide o bot, crie uma lista, depois marque uma tarefa e defina um lembrete — no canal ou na Activity."
-fonte: e987ca1578ba
+fonte: 542ca14e1b93
 ---
 
 O Team Tasks Manager (TTM) permite que sua equipe compartilhe e gerencie tarefas **sem sair do Discord**. Esta página leva você do zero a uma lista funcionando: criá-la, marcar uma tarefa, definir um lembrete.
@@ -54,7 +54,7 @@ Prefere aprender fazendo? Ao lado de **Crie sua lista** há um botão **Tutorial
 
 Faça as lições em ordem: cada uma nomeia um botão com o ícone dele e pede que você faça algo com ele mesmo, desde marcá-lo até abri-lo na Activity.
 
-A lista de prática é uma lista normal: quando terminar, exclua-a em **Mais** → **Excluir lista**.
+A lista de prática é uma lista normal: quando terminar, exclua-a em **Mais** → **Excluir**.
 
 Agora escolha onde trabalhar nela. A lista é a mesma nos dois lugares, e ela fica [em um lugar de cada vez](/docs/core-concepts/#one-list-two-places).
 
@@ -78,7 +78,7 @@ Na segunda linha:
 
 A tarefa mostra o horário, e o lembrete chega uma vez. O fuso horário do último campo é o do seu idioma do Discord, ou o do servidor: mude-o se o seu for diferente, e defina-o com [/my timezone](/docs/my-timezone/) para vê-lo sempre proposto.
 
-**Fechou o formulário com ✕?** A lista continua bloqueada: abra **Mais** sob a lista e aperte **Desbloquear lista**. Veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+**Fechou o formulário com ✕?** A lista continua bloqueada: abra **Mais** sob a lista e aperte **Desbloquear**. Veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
 
 Todos os botões sob a lista: [A lista no canal](/docs/the-task-list/) e [Editando uma tarefa no canal](/docs/channel-tasks/).
 

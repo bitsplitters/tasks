@@ -1,7 +1,7 @@
 ---
 title: "Tipps & Tricks"
 description: "Kleine Gewohnheiten, die TTM schneller und leiser machen, im Kanal und in der Activity."
-fonte: 901e2ac519ca
+fonte: 5ac1f953e64f
 ---
 
 Das meiste funktioniert überall, wo die Liste ist. Was es nur an einem Ort gibt, sagt das unter seinem Titel.
@@ -24,7 +24,7 @@ Wenn dein Team schon weiß, wo man drückt, blende die **Tipps** in [/config app
 
 <p class="place-pill"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Im Kanal</p>
 
-Du führst dieselbe Liste in mehreren Kanälen? **Liste klonen** <img class="inline-ic" src="/icons/clone.png" alt="" />, im Panel **Mehr** der Liste, kopiert sie in einem Schritt — und du entscheidest, ob Haken und Erinnerungen mitkommen.
+Du führst dieselbe Liste in mehreren Kanälen? **Klonen** <img class="inline-ic" src="/icons/clone.png" alt="" />, im Panel **Mehr** der Liste, kopiert sie in einem Schritt — und du entscheidest, ob Haken und Erinnerungen mitkommen.
 
 ## Eine Aktion auf viele Aufgaben anwenden
 

@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: b6df924ef1ee
+fonte: 04d407596aa8
 ---
 
 Esegui il comando:
@@ -104,13 +104,13 @@ Attiva di default, anche sui server che hanno aggiunto TTM prima che arrivasse q
 
 ## Aspetto delle liste
 
-Un menu a tendina con due opzioni: **Task completati in secondo piano** e **Spazi tra i gruppi**. Decidono come si vedono i task nelle liste. Spunta quelle che vuoi attive: entrambe, una o nessuna. Una lista già in un canale recepisce la modifica al suo prossimo aggiornamento, per esempio quando qualcuno spunta un task.
+Un menu a tendina con due opzioni: **Task e liste completati in secondo piano** e **Spazi tra i gruppi**. Decidono come si vedono i task nelle liste. Spunta quelle che vuoi attive: entrambe, una o nessuna. Una lista già in un canale recepisce la modifica al suo prossimo aggiornamento, per esempio quando qualcuno spunta un task.
 
 Entrambe cambiano la lista nel canale. Nell'Activity ognuno imposta il proprio aspetto con l'ingranaggio: vedi [Le tue impostazioni](/docs/activity/#your-settings).
 
-### Task completati in secondo piano
+### Task e liste completati in secondo piano
 
-Mostra ogni task completato nel testo più piccolo e grigio di Discord, così quello che resta da fare risalta. Attiva di default; spegnila per mostrare i task completati come tutti gli altri. Una lista recepisce la modifica al suo prossimo aggiornamento.
+Mostra ogni task completato nel testo più piccolo e grigio di Discord, così quello che resta da fare risalta. Attiva di default; spegnila per mostrare i task completati come tutti gli altri. Una lista recepisce la modifica al suo prossimo aggiornamento. In una [lista di liste](/docs/lists-of-lists/) fa lo stesso con ogni lista completata e con un gruppo che ha tutte le liste completate: la batteria resta grande, nel canale e nell'Activity.
 
 ### Spazi tra i gruppi
 

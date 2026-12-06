@@ -1,7 +1,7 @@
 ---
 title: "Ce que Premium débloque"
 description: "Ce que l'offre payante ajoute au Free, et ce que chaque limite change au quotidien."
-fonte: 106eac15063b
+fonte: a57c7c9deadf
 ---
 
 TTM est **entièrement débloqué pendant la bêta**, donc rien de cette page ne s'applique encore. Elle décrit l'offre Free, et ce que Premium lèvera quand la bêta se terminera. Ce qui arrive à ton serveur à la fin de la bêta est dans [Comment fonctionne la bêta](/docs/beta/).
@@ -54,11 +54,11 @@ Les listes créées pendant la bêta font exception : leurs tâches peuvent enc
 
 Quand les trois places sont prises, TTM refuse de créer, cloner ou importer une autre liste. Il refuse aussi de travailler sur une liste qui n'est pas utilisée. Le bot te dit comment libérer une place :
 
-- **Sceller la liste**, dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste que tu as terminée. La liste reste dans le salon comme compte rendu, sans boutons.
-- **Supprimer la liste**, dans le même panneau. Elle retire la liste définitivement.
+- **Sceller**, dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste que tu as terminée. La liste reste dans le salon comme compte rendu, sans boutons.
+- **Supprimer**, dans le même panneau. Elle retire la liste définitivement.
 - [`/config lists`](/docs/config-lists/), qui marque les listes utilisées et peut en sceller ou en supprimer plusieurs à la fois.
 
-Supprimer à la main le message d'une liste ne libère rien : la liste reste dans TTM avec sa place, et ses rappels continuent d'arriver. Utilise plutôt **Supprimer la liste**. Si le message n'existe déjà plus, `/config lists` peut supprimer ce qui reste, ou régénérer la liste.
+Supprimer à la main le message d'une liste ne libère rien : la liste reste dans TTM avec sa place, et ses rappels continuent d'arriver. Utilise plutôt **Supprimer**. Si le message n'existe déjà plus, `/config lists` peut supprimer ce qui reste, ou régénérer la liste.
 
 ## Des questions ?
 

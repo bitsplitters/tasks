@@ -1,7 +1,7 @@
 ---
 title: FAQ
 description: Domande frequenti — risposte rapide ai problemi più comuni, ognuna con il link alla pagina che la spiega per intero.
-fonte: fb056be1f36c
+fonte: f17b733b50c9
 ---
 
 Trova qui sotto il problema che hai. Ogni risposta è breve e rimanda alla pagina che la spiega per intero. I problemi della lista sono divisi per luogo: [nel canale](#in-the-channel) e [nell'Activity](#in-the-activity).
@@ -28,7 +28,7 @@ Controlla questi punti, in quest'ordine:
 
 ### Ho premuto Annulla e la lista resta bloccata
 
-TTM blocca una lista mentre qualcuno la modifica e chiudere la finestra con **Annulla** o con la ✕ non la sblocca, perché Discord non lo dice al bot. Chiunque può sbloccarla: apri **Altro** sotto la lista e premi **Sblocca lista** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
+TTM blocca una lista mentre qualcuno la modifica e chiudere la finestra con **Annulla** o con la ✕ non la sblocca, perché Discord non lo dice al bot. Chiunque può sbloccarla: apri **Altro** sotto la lista e premi **Sblocca** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
 
 ### I miei tag o il mio proprietario non si sono salvati
 
@@ -137,7 +137,7 @@ Durante la beta non c'è nessun limite alle liste. Dopo, il piano Free ti lascia
 
 ### Chi può sigillare o eliminare una lista?
 
-Nel pannello **Altro** di una lista, **Sigilla lista** ed **Elimina lista** li vedono solo i membri con *Gestisci messaggi* sul canale. In `/config lists` vale la regola di `/config`: di default, i membri con *Gestisci server*. Vedi [Cosa c'è dentro Altro](/docs/the-task-list/#whats-inside-more) e [Chi può aprire /config](/docs/config/#who-can-open-config).
+Nel pannello **Altro** di una lista, **Sigilla** ed **Elimina** li vedono solo i membri con *Gestisci messaggi* sul canale. In `/config lists` vale la regola di `/config`: di default, i membri con *Gestisci server*. Vedi [Cosa c'è dentro Altro](/docs/the-task-list/#whats-inside-more) e [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 ### Non trovo il comando `/config`
 

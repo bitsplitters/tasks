@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Veja todas as listas do servidor, sele ou exclua as que você já terminou, ou traga de volta uma cuja mensagem foi excluída por engano."
-fonte: fb9eacc31dc3
+fonte: 628e5c0bdd09
 ---
 
 Execute o comando:
@@ -70,13 +70,13 @@ A notificação no canal e a linha na timeline seguem as opções do seu servido
 
 Uma lista cuja mensagem não existe mais **não pode ser selada**: não sobrou registro para guardar. Ela aparece no resumo entre as não realizadas, com o motivo, e o resto do bloco roda de qualquer forma. Para removê-la, marque-a em vermelho para **excluí-la**.
 
-É a mesma selagem que você obtém com **Selar lista** no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista.
+É a mesma selagem que você obtém com **Selar** no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista.
 
 ## Excluir
 
 Remove a lista de forma permanente: tarefas, proprietários, tags, lembretes e o histórico de atividades. Um recibo é publicado no canal da lista, e a última linha da timeline registra a exclusão antes de o tópico ser deixado em paz.
 
-É a mesma exclusão que você obtém com **Excluir lista** no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista. Use este comando quando a mensagem da lista não está mais lá para clicar.
+É a mesma exclusão que você obtém com **Excluir** no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista. Use este comando quando a mensagem da lista não está mais lá para clicar.
 
 <div class="callout"><div class="callout-t">Por que o bot não sabe quais listas estão mortas?</div>Distinguir uma lista viva de uma excluída significa perguntar ao Discord sobre cada lista, toda vez que o painel abre. O TTM não faz isso: ele mostra o que existe e dá um link para cada canal, para você olhar por conta própria. Adivinhar a partir do silêncio é exatamente como dados são destruídos por acidente.</div>
 

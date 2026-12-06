@@ -1,7 +1,7 @@
 ---
 title: "Astuces et conseils"
 description: "De petites habitudes qui rendent TTM plus rapide et plus discret, dans le salon et dans l'Activity."
-fonte: 901e2ac519ca
+fonte: 5ac1f953e64f
 ---
 
 La plupart fonctionnent partout où se trouve la liste. Celles qui n'existent qu'à un seul endroit le disent sous leur titre.
@@ -24,7 +24,7 @@ Si ton équipe sait déjà où appuyer, masque les **Astuces** dans [/config app
 
 <p class="place-pill"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Dans le salon</p>
 
-Tu gères la même liste dans plusieurs salons ? **Cloner la liste** <img class="inline-ic" src="/icons/clone.png" alt="" />, dans le panneau **Autre** de la liste, la copie en une seule étape — et te laisse décider si tu emportes les cases cochées et les rappels.
+Tu gères la même liste dans plusieurs salons ? **Cloner** <img class="inline-ic" src="/icons/clone.png" alt="" />, dans le panneau **Autre** de la liste, la copie en une seule étape — et te laisse décider si tu emportes les cases cochées et les rappels.
 
 ## Appliquer une action à plusieurs tâches
 

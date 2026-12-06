@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Perguntas frequentes: respostas rápidas para os problemas mais comuns, cada uma com um link para a página que a explica por completo."
-fonte: fb056be1f36c
+fonte: f17b733b50c9
 ---
 
 Encontre abaixo o problema que você está tendo. Cada resposta é curta e leva à página que a explica por completo. Os problemas da lista estão separados por lugar: [no canal](#in-the-channel) e [na Activity](#in-the-activity).
@@ -28,7 +28,7 @@ Confira estes pontos, nesta ordem:
 
 ### Pressionei Cancelar e a lista continua bloqueada
 
-O TTM bloqueia uma lista enquanto alguém a edita, e fechar o formulário com **Cancelar** ou com o ✕ não a desbloqueia, porque o Discord não avisa o bot. Qualquer pessoa pode desbloqueá-la: abra **Mais** embaixo da lista e pressione **Desbloquear lista** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+O TTM bloqueia uma lista enquanto alguém a edita, e fechar o formulário com **Cancelar** ou com o ✕ não a desbloqueia, porque o Discord não avisa o bot. Qualquer pessoa pode desbloqueá-la: abra **Mais** embaixo da lista e pressione **Desbloquear** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
 
 ### Minhas tags ou meu proprietário não foram salvos
 
@@ -137,7 +137,7 @@ Durante a beta não há limite de listas. Depois dela, o plano Free permite trab
 
 ### Quem pode selar ou excluir uma lista?
 
-No painel **Mais** de uma lista, só os membros com *Gerenciar mensagens* no canal veem **Selar lista** e **Excluir lista**. Em `/config lists` vale a regra do `/config`: por padrão, os membros com *Gerenciar servidor*. Veja [O que há dentro de Mais](/docs/the-task-list/#whats-inside-more) e [Quem pode abrir o /config](/docs/config/#who-can-open-config).
+No painel **Mais** de uma lista, só os membros com *Gerenciar mensagens* no canal veem **Selar** e **Excluir**. Em `/config lists` vale a regra do `/config`: por padrão, os membros com *Gerenciar servidor*. Veja [O que há dentro de Mais](/docs/the-task-list/#whats-inside-more) e [Quem pode abrir o /config](/docs/config/#who-can-open-config).
 
 ### Não encontro o comando `/config`
 

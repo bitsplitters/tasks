@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Vois toutes les listes du serveur, scelle ou supprime celles dont tu as fini, ou ramène celle dont le message a été supprimé par erreur."
-fonte: fb9eacc31dc3
+fonte: 628e5c0bdd09
 ---
 
 Lance la commande :
@@ -70,13 +70,13 @@ La notification dans le salon et la ligne dans la timeline suivent les options d
 
 Une liste dont le message n'existe plus **ne peut pas être scellée** : il ne reste aucun compte rendu à garder. Elle apparaît dans le récapitulatif parmi celles qui n'ont pas été traitées, avec la raison, et le reste du lot s'exécute quand même. Pour la retirer, marque-la en rouge pour la **supprimer**.
 
-C'est le même scellement que celui de **Sceller la liste** dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste.
+C'est le même scellement que celui de **Sceller** dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste.
 
 ## Supprimer
 
 Retire la liste définitivement : tâches, propriétaires, tags, rappels et historique d'activité. Un reçu est publié dans le salon de la liste, et la dernière ligne de la timeline enregistre la suppression avant que le fil ne soit laissé tranquille.
 
-C'est la même suppression que celle de **Supprimer la liste** dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste. Utilise cette commande quand le message de la liste n'est plus là pour cliquer dessus.
+C'est la même suppression que celle de **Supprimer** dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste. Utilise cette commande quand le message de la liste n'est plus là pour cliquer dessus.
 
 <div class="callout"><div class="callout-t">Pourquoi le bot ne sait-il pas quelles listes sont mortes ?</div>Distinguer une liste vivante d'une liste supprimée demande d'interroger Discord sur chaque liste, à chaque ouverture du panneau. TTM ne le fait pas : il te montre ce qui existe et met un lien vers chaque salon, pour que tu puisses regarder toi-même. Deviner à partir d'un silence, c'est exactement comme ça que des données sont détruites par accident.</div>
 

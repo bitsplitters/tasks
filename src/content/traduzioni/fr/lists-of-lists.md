@@ -1,7 +1,7 @@
 ---
 title: Liste de listes
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: 0dea62bd0b8f
+fonte: bf3297562817
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](#in-the-activity), tu l'organises en faisant glisser les lignes.
@@ -82,11 +82,11 @@ Le message est aussi redessiné à sa création, quand quelqu'un enregistre **Mo
 - **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — ouvre la liste de listes dans l'Activity, pour l'organiser en faisant glisser les lignes : voir [Dans l'Activity](#in-the-activity).
 - **Modifier** <img class="inline-ic" src="/icons/edit.png" alt="" /> — le titre et les listes, dans le même formulaire qu'à la création, avec les lignes qu'elle contient maintenant.
 - **Actualiser** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — redessine le message avec les listes telles qu'elles sont maintenant, titres et avancement. Il ne change rien, donc toute personne qui voit le message peut appuyer dessus.
-- **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> — le Guide et les nouveautés, puis **Déverrouiller la liste de listes** et **Supprimer la liste de listes** quand ils s'appliquent.
+- **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> — le Guide et les nouveautés, puis **Déverrouiller** et **Supprimer** quand ils s'appliquent.
 
 ### Modifier et le verrou
 
-Tant que quelqu'un a le formulaire de **Modifier** ouvert, **Modifier** et **Activity** sont éteints pour les autres, comme sous une liste de tâches. **Actualiser** et **Autre** restent allumés. Si le formulaire a été fermé sans enregistrer, n'importe qui peut rallumer **Modifier** avec **Déverrouiller la liste de listes**, dans **Autre**.
+Tant que quelqu'un a le formulaire de **Modifier** ouvert, **Modifier** et **Activity** sont éteints pour les autres, comme sous une liste de tâches. **Actualiser** et **Autre** restent allumés. Si le formulaire a été fermé sans enregistrer, n'importe qui peut rallumer **Modifier** avec **Déverrouiller**, dans **Autre**.
 
 Si la liste de listes a changé entre-temps, TTM n'enregistre pas ton formulaire : le message montre la liste de listes telle qu'elle est maintenant. Rouvre **Modifier** et refais tes changements à partir de là.
 
@@ -94,7 +94,7 @@ Qui peut modifier une liste de tâches dans le salon peut aussi modifier une lis
 
 ### Supprimer
 
-**Supprimer la liste de listes**, dans **Autre**, demande une confirmation, puis retire le message et la liste de listes. Il faut *Gérer les messages*, comme pour une liste de tâches. Les listes qu'elle contient restent telles quelles, dans leurs salons.
+**Supprimer**, dans **Autre**, demande une confirmation, puis retire le message et la liste de listes. Il faut *Gérer les messages*, comme pour une liste de tâches. Les listes rassemblées restent intactes dans leurs salons.
 
 Supprimer le message à la main, ce n'est pas pareil : la liste de listes reste dans TTM. [`/config lists`](/docs/config-lists/) peut la faire revenir avec **Régénérer**, ou la supprimer.
 
@@ -118,7 +118,7 @@ Pendant ce temps, le message du salon garde ses lignes et ses liens, avec seulem
 
 Quand la liste de listes est de nouveau libre, **Modifier** s'allume pour tous ceux qui la regardent : le premier qui appuie dessus la prend. Le tour se termine avec **Enregistrer** ou **Annuler**, après 30 secondes sans toucher à rien (un avertissement arrive à 20), ou quand la connexion tombe et ne revient pas dans les 30 secondes. Qui a fini reste sur la liste de listes, et **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" /> ramène à l'accueil.
 
-Ce verrou n'a pas de **Déverrouiller la liste de listes** : il se lève tout seul.
+Ce verrou n'a pas de **Déverrouiller** : il se lève tout seul.
 
 ### L'organiser
 

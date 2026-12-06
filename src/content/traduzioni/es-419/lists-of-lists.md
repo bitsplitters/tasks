@@ -1,7 +1,7 @@
 ---
 title: Lista de listas
 description: "Un mensaje que reúne listas de tareas del servidor, también de otros canales, con cuánto está hecho en cada una."
-fonte: 0dea62bd0b8f
+fonte: bf3297562817
 ---
 
 Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** es un mensaje que las reúne, sueltas o en grupos, con cuánto está hecho en cada una. Cada línea te lleva a su lista con un clic. En la [Activity](#in-the-activity) la ordenas arrastrando las líneas.
@@ -82,11 +82,11 @@ El mensaje también se redibuja cuando se crea, cuando alguien guarda **Editar**
 - **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — abre la lista de listas en la Activity, para ordenarla arrastrando: consulta [En la Activity](#in-the-activity).
 - **Editar** <img class="inline-ic" src="/icons/edit.png" alt="" /> — el título y las listas, en el mismo formulario que al crearla, con las líneas que tiene ahora.
 - **Actualizar** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — redibuja el mensaje con las listas como están ahora, títulos y progreso. No cambia nada, así que puede presionarlo cualquiera que vea el mensaje.
-- **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> — la Guía y las novedades, y luego **Desbloquear lista de listas** y **Eliminar lista de listas** cuando corresponden.
+- **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> — la Guía y las novedades, y luego **Desbloquear** y **Eliminar** cuando corresponden.
 
 ### Editar y el bloqueo
 
-Mientras alguien tiene abierto el formulario de **Editar**, **Editar** y **Activity** están apagados para los demás, como bajo una lista de tareas. **Actualizar** y **Más** siguen encendidos. Si el formulario se cerró sin guardar, cualquiera puede volver a encender **Editar** con **Desbloquear lista de listas**, en **Más**.
+Mientras alguien tiene abierto el formulario de **Editar**, **Editar** y **Activity** están apagados para los demás, como bajo una lista de tareas. **Actualizar** y **Más** siguen encendidos. Si el formulario se cerró sin guardar, cualquiera puede volver a encender **Editar** con **Desbloquear**, en **Más**.
 
 Si mientras tanto la lista de listas cambió, TTM no guarda tu formulario: el mensaje muestra la lista de listas como está ahora. Abre **Editar** otra vez y rehaz tus cambios desde ahí.
 
@@ -94,7 +94,7 @@ Quien puede editar una lista de tareas en el canal puede editar también una lis
 
 ### Eliminar
 
-**Eliminar lista de listas**, en **Más**, pide una confirmación y luego quita el mensaje y la lista de listas. Necesita *Gestionar mensajes*, como en una lista de tareas. Las listas que contiene se quedan como están, en sus canales.
+**Eliminar**, en **Más**, pide una confirmación y luego quita el mensaje y la lista de listas. Necesita *Gestionar mensajes*, como en una lista de tareas. Las listas reunidas quedan intactas en sus canales.
 
 Eliminar el mensaje a mano no es lo mismo: la lista de listas se queda en TTM. [`/config lists`](/docs/config-lists/) puede recuperarla con **Regenerar**, o eliminarla.
 
@@ -118,7 +118,7 @@ Mientras tanto, el mensaje del canal mantiene sus líneas y enlaces, con solo **
 
 Cuando la lista de listas vuelve a estar libre, **Editar** se enciende para todos los que la miran: el primero que lo presiona se la queda. El turno termina con **Guardar** o **Cancelar**, tras 30 segundos sin tocar nada (a los 20 llega un aviso), o cuando la conexión se cae y no vuelve en 30 segundos. Quien termina se queda en la lista de listas, e **Inicio** <img class="inline-ic" src="/icons/home.png" alt="" /> vuelve al inicio.
 
-Este bloqueo no tiene **Desbloquear lista de listas**: termina solo.
+Este bloqueo no tiene **Desbloquear**: termina solo.
 
 ### Ordenarla
 

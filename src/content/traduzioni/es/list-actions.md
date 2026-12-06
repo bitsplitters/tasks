@@ -44,7 +44,7 @@ Al reabrir se activan los **webhooks de reapertura** de las tareas que reabre, y
 
 ## Clonar
 
-**Clonar lista** copia la lista en otro canal, como una lista nueva. Tú eliges:
+**Clonar** copia la lista en otro canal, como una lista nueva. Tú eliges:
 
 - el canal: canales de texto y canales de voz. Un clon en un canal de voz no tiene historial de actividad: consulta [Canales de voz](/docs/known-limits/#voice-channels);
 - si el clon conserva las marcas;
@@ -70,7 +70,7 @@ Solo en el canal.
 
 ## Sellar
 
-**Sellar lista** conserva en el canal una lista terminada como registro, con la marca *Lista sellada*, sin botones ni menús. Sus recordatorios se detienen y libera una [plaza de tu plan](/docs/premium/#how-the-three-places-work). Qué se queda y qué se va: [Sellar](/docs/config-lists/#seal).
+**Sellar** conserva en el canal una lista terminada como registro, con la marca *Lista sellada*, sin botones ni menús. Sus recordatorios se detienen y libera una [plaza de tu plan](/docs/premium/#how-the-three-places-work). Qué se queda y qué se va: [Sellar](/docs/config-lists/#seal).
 
 Sellar no se puede deshacer, y el bot te pide confirmación antes. Si es posible que quieras reutilizar la lista, descárgala antes de sellarla.
 
@@ -78,7 +78,7 @@ En el canal, desde **Más**, sellar requiere *Gestionar mensajes* en el canal, y
 
 ## Eliminar
 
-**Eliminar lista** quita la lista **de forma permanente**, con sus tareas, propietarios, etiquetas y recordatorios. El mensaje se quita y, en su lugar, aparece en el canal un breve recibo.
+**Eliminar** quita la lista **de forma permanente**, con sus tareas, propietarios, etiquetas y recordatorios. El mensaje se quita y, en su lugar, aparece en el canal un breve recibo.
 
 Eliminar no se puede deshacer, y el bot te pide confirmación antes. Los permisos son los mismos que para [Sellar](#seal). Desde `/config lists`, eliminar una lista que está en la Activity se la quita también a quienes están dentro.
 

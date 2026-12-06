@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Häufige Fragen: schnelle Antworten auf die häufigsten Probleme, jeweils mit einem Link zur Seite, die sie ausführlich erklärt."
-fonte: fb056be1f36c
+fonte: f17b733b50c9
 ---
 
 Such dir unten das Problem heraus, das du hast. Jede Antwort ist kurz und verweist auf die Seite, die sie ausführlich erklärt. Die Probleme sind nach Ort aufgeteilt: [im Kanal](#in-the-channel) und [in der Activity](#in-the-activity).
@@ -28,7 +28,7 @@ Prüfe diese Punkte, in dieser Reihenfolge:
 
 ### Ich habe Abbrechen gedrückt und die Liste bleibt gesperrt
 
-TTM sperrt eine Liste, solange jemand sie bearbeitet. Das Schließen des Formulars mit **Abbrechen** oder mit dem ✕ entsperrt sie nicht, weil Discord es dem Bot nicht mitteilt. Jeder kann sie entsperren: Öffne **Mehr** unter der Liste und drücke **Liste entsperren** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked).
+TTM sperrt eine Liste, solange jemand sie bearbeitet. Das Schließen des Formulars mit **Abbrechen** oder mit dem ✕ entsperrt sie nicht, weil Discord es dem Bot nicht mitteilt. Jeder kann sie entsperren: Öffne **Mehr** unter der Liste und drücke **Entsperren** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked).
 
 ### Meine Tags oder mein Besitzer wurden nicht gespeichert
 
@@ -137,7 +137,7 @@ Während der Beta gibt es keine Grenze für Listen. Danach lässt dich der Free-
 
 ### Wer darf eine Liste versiegeln oder löschen?
 
-Im Panel **Mehr** einer Liste sehen nur Mitglieder mit *Nachrichten verwalten* im Kanal **Liste versiegeln** und **Liste löschen**. In `/config lists` gilt die Regel von `/config`: standardmäßig Mitglieder mit *Server verwalten*. Siehe [Was in Mehr steckt](/docs/the-task-list/#whats-inside-more) und [Wer /config öffnen kann](/docs/config/#who-can-open-config).
+Im Panel **Mehr** einer Liste sehen nur Mitglieder mit *Nachrichten verwalten* im Kanal **Versiegeln** und **Löschen**. In `/config lists` gilt die Regel von `/config`: standardmäßig Mitglieder mit *Server verwalten*. Siehe [Was in Mehr steckt](/docs/the-task-list/#whats-inside-more) und [Wer /config öffnen kann](/docs/config/#who-can-open-config).
 
 ### Ich finde den Befehl `/config` nicht
 

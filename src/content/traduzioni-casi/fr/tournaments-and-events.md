@@ -104,7 +104,7 @@ fonte: b260b9b17faa
 
 ## La prochaine fois
 
-Dimanche, Mia ouvre **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> et appuie sur **Cloner la liste** : le même salon, sans les cases cochées et sans les rappels. Avec **Mise à jour groupée**, elle change le titre en Saturday Cup #13, le lien du tableau et les matchs, et retire `{{winner=Team Nova}}`. Puis elle donne les dates du nouveau samedi avec **Rappel**. Le clone mentionne @Arbitres et TTM1 dans sa première notification. Voir [Cloner](/docs/list-actions/#clone).
+Dimanche, Mia ouvre **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> et appuie sur **Cloner** : le même salon, sans les cases cochées et sans les rappels. Avec **Mise à jour groupée**, elle change le titre en Saturday Cup #13, le lien du tableau et les matchs, et retire `{{winner=Team Nova}}`. Puis elle donne les dates du nouveau samedi avec **Rappel**. Le clone mentionne @Arbitres et TTM1 dans sa première notification. Voir [Cloner](/docs/list-actions/#clone).
 
 La coupe de la semaine dernière reste comme compte rendu. Pour libérer sa place, Mia peut la **Sceller**, aussi dans **Autre** : le message reste, sans boutons.
 

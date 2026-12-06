@@ -1,7 +1,7 @@
 ---
 title: Per iniziare
 description: Invita il bot, crea una lista, poi spunta un task e imposta un promemoria, nel canale o nell'Activity.
-fonte: e987ca1578ba
+fonte: 542ca14e1b93
 ---
 
 Team Tasks Manager (TTM) permette al tuo team di condividere e gestire i task **senza uscire da Discord**. Questa pagina ti porta da zero a una lista funzionante: la crei, spunti un task, imposti un promemoria.
@@ -54,7 +54,7 @@ Preferisci imparare facendo? Accanto a **Crea la tua lista** c'è un pulsante **
 
 Fai le lezioni in ordine: ognuna nomina un pulsante con la sua icona e ti chiede di fare qualcosa a se stessa, dalla spunta all'Activity.
 
-La lista di prova è una lista normale: quando hai finito, eliminala da **Altro** → **Elimina lista**.
+La lista di prova è una lista normale: quando hai finito, eliminala da **Altro** → **Elimina**.
 
 Ora scegli dove lavorarci. La lista è la stessa nei due posti e sta [in un posto alla volta](/docs/core-concepts/#one-list-two-places).
 
@@ -78,7 +78,7 @@ Nella seconda riga:
 
 Il task mostra l'ora e il promemoria arriva una volta sola. Il fuso orario nell'ultimo campo è quello della lingua del tuo Discord, oppure quello del server: cambialo se il tuo è diverso e impostalo con [/my timezone](/docs/my-timezone/) per vederlo sempre proposto.
 
-**Hai chiuso la form con ✕?** La lista resta bloccata: apri **Altro** sotto la lista e premi **Sblocca lista**. Vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
+**Hai chiuso la form con ✕?** La lista resta bloccata: apri **Altro** sotto la lista e premi **Sblocca**. Vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
 
 Ogni pulsante sotto la lista: [La lista nel canale](/docs/the-task-list/) e [Modificare un task nel canale](/docs/channel-tasks/).
 

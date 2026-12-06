@@ -1,7 +1,7 @@
 ---
 title: Lista di liste
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: 0dea62bd0b8f
+fonte: bf3297562817
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](#in-the-activity) la disponi trascinando le righe.
@@ -82,11 +82,11 @@ Il messaggio si ridisegna anche quando nasce, quando qualcuno salva **Modifica**
 - **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — apre la lista di liste nell'Activity, per disporla trascinando: vedi [Nell'Activity](#in-the-activity).
 - **Modifica** <img class="inline-ic" src="/icons/edit.png" alt="" /> — il titolo e le liste, nella stessa form della creazione, con le righe che contiene adesso.
 - **Aggiorna** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — ridisegna il messaggio con le liste come sono adesso, titoli e avanzamento. Non cambia niente, quindi lo può premere chiunque veda il messaggio.
-- **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> — la Guida e le novità, poi **Sblocca lista di liste** ed **Elimina lista di liste** quando servono.
+- **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> — la Guida e le novità, poi **Sblocca** ed **Elimina** quando servono.
 
 ### Modifica e il blocco
 
-Mentre qualcuno ha aperta la form di **Modifica**, **Modifica** e **Activity** sono spenti per gli altri, come sotto una lista di task. **Aggiorna** e **Altro** restano accesi. Se la form si è chiusa senza salvare, chiunque può riaccendere **Modifica** con **Sblocca lista di liste**, in **Altro**.
+Mentre qualcuno ha aperta la form di **Modifica**, **Modifica** e **Activity** sono spenti per gli altri, come sotto una lista di task. **Aggiorna** e **Altro** restano accesi. Se la form si è chiusa senza salvare, chiunque può riaccendere **Modifica** con **Sblocca**, in **Altro**.
 
 Se nel frattempo la lista di liste è cambiata, TTM non salva la tua form: il messaggio mostra la lista di liste com'è adesso. Riapri **Modifica** e rifai le tue modifiche da lì.
 
@@ -94,7 +94,7 @@ Chi può modificare una lista di task nel canale può modificare anche una lista
 
 ### Elimina
 
-**Elimina lista di liste**, in **Altro**, chiede una conferma, poi toglie il messaggio e la lista di liste. Serve *Gestisci messaggi*, come per una lista di task. Le liste che contiene restano come sono, nei loro canali.
+**Elimina**, in **Altro**, chiede una conferma, poi toglie il messaggio e la lista di liste. Serve *Gestisci messaggi*, come per una lista di task. Le liste raccolte restano intatte nei loro canali.
 
 Eliminare il messaggio a mano non è la stessa cosa: la lista di liste resta in TTM. [`/config lists`](/docs/config-lists/) può riportarla con **Rigenera**, oppure eliminarla.
 
@@ -118,7 +118,7 @@ Intanto il messaggio nel canale tiene le sue righe e i link, con sotto solo **En
 
 Quando la lista di liste torna libera, **Modifica** si accende per tutti quelli che la guardano: il primo che lo preme la prende. Il turno finisce con **Salva** o **Annulla**, dopo 30 secondi senza tocchi (un avviso arriva a 20), oppure quando la connessione cade e non torna entro 30 secondi. Chi ha finito resta sulla lista di liste; **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> riporta alla home.
 
-Per questo blocco non c'è **Sblocca lista di liste**: finisce da solo.
+Per questo blocco non c'è **Sblocca**: finisce da solo.
 
 ### Disporla
 

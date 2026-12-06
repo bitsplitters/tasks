@@ -1,7 +1,7 @@
 ---
 title: "A lista no canal"
 description: "A mensagem da lista em um canal do Discord: o seletor de marcação, a primeira linha de botões, Mais e o que acontece enquanto alguém a edita."
-fonte: 78ab3574fcb8
+fonte: 4b0bfdc71aff
 ---
 
 Quando uma lista existe, o TTM mostra um **seletor de marcação** e **duas linhas de botões** embaixo dela. Quase nada aqui precisa de um comando: basta clicar. A primeira linha age sobre a lista inteira e é explicada aqui. A segunda age sobre uma única tarefa: veja [Editando uma tarefa no canal](/docs/channel-tasks/).
@@ -70,11 +70,11 @@ O Discord permite cinco botões por linha, então as ações de que você precis
 
 **Ações**
 
-- **Desbloquear lista** <img class="inline-ic" src="/icons/unlock.png" alt="" />: só enquanto a lista está bloqueada. Mostra quem está editando e liga de novo os botões da lista para todos. Veja [Quando a lista está bloqueada](#when-the-list-is-locked).
-- **Clonar lista** <img class="inline-ic" src="/icons/clone.png" alt="" />: clona a lista para outro canal, mesmo com a lista bloqueada. Veja [Opções de clonagem](#clone-options).
+- **Desbloquear** <img class="inline-ic" src="/icons/unlock.png" alt="" />: só enquanto a lista está bloqueada. Mostra quem está editando e liga de novo os botões da lista para todos. Veja [Quando a lista está bloqueada](#when-the-list-is-locked).
+- **Clonar** <img class="inline-ic" src="/icons/clone.png" alt="" />: clona a lista para outro canal, mesmo com a lista bloqueada. Veja [Opções de clonagem](#clone-options).
 - **Download** <img class="inline-ic" src="/icons/download.png" alt="" />: um arquivo `.txt` da lista, enviado **só para você**. Veja [Download](/docs/list-actions/#download).
-- **Selar lista** <img class="inline-ic" src="/icons/seal.png" alt="" />: mantém uma lista terminada no canal como registro, sem botões nem menus. Veja [Selar](/docs/list-actions/#seal).
-- **Excluir lista** <img class="inline-ic" src="/icons/delete.png" alt="" />: exclui a lista **permanentemente**. Veja [Excluir](/docs/list-actions/#delete).
+- **Selar** <img class="inline-ic" src="/icons/seal.png" alt="" />: mantém uma lista terminada no canal como registro, sem botões nem menus. Veja [Selar](/docs/list-actions/#seal).
+- **Excluir** <img class="inline-ic" src="/icons/delete.png" alt="" />: exclui a lista **permanentemente**. Veja [Excluir](/docs/list-actions/#delete).
 
 O rodapé do painel não traz a linha das novidades não lidas: a novidade já está no topo.
 
@@ -88,7 +88,7 @@ Enquanto a lista está bloqueada, Selar lista e Excluir lista não aparecem. Que
 
 ### Opções de clonagem
 
-Quando você pressiona **Clonar lista** em **Mais**, os controles de clonagem substituem a primeira linha embaixo da lista, e o painel leva você até a lista:
+Quando você pressiona **Clonar** em **Mais**, os controles de clonagem substituem a primeira linha embaixo da lista, e o painel leva você até a lista:
 
 - **Criar lista**: inicia a clonagem no canal que você escolheu no menu suspenso.
 - **Opção de seleção**: mantém as marcações na cópia, ou não.
@@ -109,15 +109,15 @@ O TTM bloqueia a lista enquanto alguém a edita:
 - no formulário do texto de uma tarefa;
 - em um formulário de lembrete.
 
-Para todos os outros, estes ficam desligados: o seletor de marcação, o botão Activity, **Atualização em bloco**, **Limpar lista**, **Reabrir tudo** e os botões das tarefas. **Mais** continua ligado, com **Clonar lista** dentro. **Mais** mostra quem está editando, e uma lista bloqueada não pode ser selada nem excluída por lá.
+Para todos os outros, estes ficam desligados: o seletor de marcação, o botão Activity, **Atualização em bloco**, **Limpar lista**, **Reabrir tudo** e os botões das tarefas. **Mais** continua ligado, com **Clonar** dentro. **Mais** mostra quem está editando, e uma lista bloqueada não pode ser selada nem excluída por lá.
 
-A última linha da lista também avisa: *🔒 @nome está editando a lista. Ficou bloqueada? Mais → Desbloquear lista*. Ela toma o lugar da linha das Dicas e aparece mesmo quando o seu servidor oculta as Dicas.
+A última linha da lista também avisa: *🔒 @nome está editando a lista. Ficou bloqueada? Mais → Desbloquear*. Ela toma o lugar da linha das Dicas e aparece mesmo quando o seu servidor oculta as Dicas.
 
 A menção mostra o nome e não avisa ninguém. Quando a lista é desbloqueada, a linha das Dicas volta, se o seu servidor a mostra.
 
 Bloquear a lista também desliga **Proprietário**, **Tag** e **Webhook** se algum deles estava ligado: abra-o de novo pelo botão dele quando precisar.
 
-Salvar o formulário desbloqueia a lista. Fechá-lo com **Cancelar** ou com o ✕ não desbloqueia, porque o Discord não avisa o bot: a **Atualização em bloco** e o formulário do texto de uma tarefa avisam isso na última linha. Então qualquer pessoa pode desbloquear a lista: abra **Mais** e pressione **Desbloquear lista** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
+Salvar o formulário desbloqueia a lista. Fechá-lo com **Cancelar** ou com o ✕ não desbloqueia, porque o Discord não avisa o bot: a **Atualização em bloco** e o formulário do texto de uma tarefa avisam isso na última linha. Então qualquer pessoa pode desbloquear a lista: abra **Mais** e pressione **Desbloquear** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
 
 Um administrador ainda pode selar, excluir ou regenerar uma lista bloqueada em [`/config lists`](/docs/config-lists/). Se isso acontecer enquanto você edita, a sua alteração não é salva. O bot avisa você e devolve o texto que você escreveu.
 

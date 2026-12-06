@@ -1,7 +1,7 @@
 ---
 title: /config lists
 description: Guarda tutte le liste del server, sigilla o elimina quelle che hai finito, oppure recupera una lista il cui messaggio è stato eliminato per errore.
-fonte: fb9eacc31dc3
+fonte: 628e5c0bdd09
 ---
 
 Esegui il comando:
@@ -70,13 +70,13 @@ La notifica nel canale e la riga nella cronologia seguono le opzioni del tuo ser
 
 Una lista il cui messaggio non esiste più **non si può sigillare**: non è rimasto nessun resoconto da conservare. Compare nel riepilogo tra quelle non riuscite, con il motivo e il resto del blocco viene eseguito comunque. Per rimuoverla, segnala in rosso per **eliminarla**.
 
-È la stessa sigillatura che ottieni con **Sigilla lista** nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista.
+È la stessa sigillatura che ottieni con **Sigilla** nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista.
 
 ## Elimina
 
 Rimuove la lista in modo definitivo: task, proprietari, tag, promemoria e cronologia delle attività. Nel canale della lista viene pubblicata una ricevuta e l'ultima riga della cronologia registra l'eliminazione prima che il thread venga lasciato stare.
 
-È la stessa eliminazione che ottieni con **Elimina lista** nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista. Usa questo comando quando il messaggio della lista non c'è più e non si può cliccare.
+È la stessa eliminazione che ottieni con **Elimina** nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista. Usa questo comando quando il messaggio della lista non c'è più e non si può cliccare.
 
 <div class="callout"><div class="callout-t">Perché il bot non sa quali liste sono morte?</div>Distinguere una lista viva da una eliminata vorrebbe dire chiedere a Discord di ogni lista, a ogni apertura del pannello. TTM non lo fa: ti mostra ciò che esiste e linka ogni canale, così puoi controllare tu. Indovinare dal silenzio è proprio il modo in cui i dati vengono distrutti per sbaglio.</div>
 

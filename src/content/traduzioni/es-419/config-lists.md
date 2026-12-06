@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Consulta todas las listas del servidor, sella o elimina las que ya terminaste, o recupera una cuyo mensaje se borró por error."
-fonte: fb9eacc31dc3
+fonte: 628e5c0bdd09
 ---
 
 Ejecuta el comando:
@@ -70,13 +70,13 @@ La notificación en el canal y la línea del historial siguen las opciones de tu
 
 Una lista cuyo mensaje ya no existe **no se puede sellar**: no queda ningún registro que conservar. Aparece en el resumen entre las que no se procesaron, con el motivo, y el resto del bloque se ejecuta igualmente. Para quitarla, márcala en rojo para **eliminarla**.
 
-Es el mismo sellado que obtienes con **Sellar lista** en el panel **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> de una lista.
+Es el mismo sellado que obtienes con **Sellar** en el panel **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> de una lista.
 
 ## Eliminar
 
 Quita la lista de forma permanente: tareas, propietarios, etiquetas, recordatorios y el historial de actividad. Se publica un recibo en el canal de la lista, y la última línea del historial registra la eliminación antes de dejar el hilo en paz.
 
-Es la misma eliminación que obtienes con **Eliminar lista** en el panel **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> de una lista. Usa este comando cuando el mensaje de la lista ya no está para hacer clic en él.
+Es la misma eliminación que obtienes con **Eliminar** en el panel **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> de una lista. Usa este comando cuando el mensaje de la lista ya no está para hacer clic en él.
 
 <div class="callout"><div class="callout-t">¿Por qué el bot no sabe qué listas están muertas?</div>Distinguir una lista viva de una eliminada significa preguntarle a Discord por cada lista, cada vez que se abre el panel. TTM no lo hace: te muestra lo que existe y enlaza cada canal, para que mires tú. Adivinar a partir del silencio es justo como se destruyen datos por accidente.</div>
 

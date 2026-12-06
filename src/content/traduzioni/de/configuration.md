@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Passe Benachrichtigungen, Verlauf, Erinnerungen, Zeitzone und Berechtigungen mit /config app an."
-fonte: b6df924ef1ee
+fonte: 04d407596aa8
 ---
 
 Führe den Befehl aus:
@@ -104,13 +104,13 @@ Standardmäßig an, auch auf Servern, die TTM hinzugefügt haben, bevor es diese
 
 ## Darstellung der Listen
 
-Ein Dropdown mit zwei Optionen: **Erledigte Aufgaben abgedunkelt** und **Abstand um Gruppen**. Sie bestimmen, wie Aufgaben in Listen aussehen. Hake an, was an sein soll: beide, eine oder keine. Eine Liste, die schon in einem Kanal ist, übernimmt die Änderung bei ihrer nächsten Aktualisierung, zum Beispiel wenn jemand eine Aufgabe abhakt.
+Ein Dropdown mit zwei Optionen: **Erledigte Aufgaben und Listen abgedunkelt** und **Abstand um Gruppen**. Sie bestimmen, wie Aufgaben in Listen aussehen. Hake an, was an sein soll: beide, eine oder keine. Eine Liste, die schon in einem Kanal ist, übernimmt die Änderung bei ihrer nächsten Aktualisierung, zum Beispiel wenn jemand eine Aufgabe abhakt.
 
 Beide ändern die Liste im Kanal. In der Activity stellt jede Person ihr eigenes Aussehen mit dem Zahnrad ein: Siehe [Deine Einstellungen](/docs/activity/#your-settings).
 
-### Erledigte Aufgaben abgedunkelt
+### Erledigte Aufgaben und Listen abgedunkelt
 
-Zeigt jede erledigte Aufgabe in dem kleineren, grauen Text von Discord, damit hervorsticht, was noch zu tun ist. Standardmäßig an; schalte es aus, um erledigte Aufgaben wie alle anderen zu zeigen. Eine Liste übernimmt die Änderung bei ihrer nächsten Aktualisierung.
+Zeigt jede erledigte Aufgabe in dem kleineren, grauen Text von Discord, damit hervorsticht, was noch zu tun ist. Standardmäßig an; schalte es aus, um erledigte Aufgaben wie alle anderen zu zeigen. Eine Liste übernimmt die Änderung bei ihrer nächsten Aktualisierung. In einer [Liste von Listen](/docs/lists-of-lists/) gilt das auch für jede vollständig erledigte Liste und für eine Gruppe, deren Listen alle erledigt sind: Die Batterie behält ihre Größe, im Kanal und in der Activity.
 
 ### Abstand um Gruppen
 

@@ -1,7 +1,7 @@
 ---
 title: La lista nel canale
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede mentre qualcuno la modifica."
-fonte: 78ab3574fcb8
+fonte: 4b0bfdc71aff
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -70,11 +70,11 @@ Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno 
 
 **Azioni**
 
-- **Sblocca lista** <img class="inline-ic" src="/icons/unlock.png" alt="" />: solo mentre la lista è bloccata. Mostra chi la sta modificando e riaccende i pulsanti della lista per tutti. Vedi [Quando la lista è bloccata](#when-the-list-is-locked).
-- **Clona lista** <img class="inline-ic" src="/icons/clone.png" alt="" />: clona la lista in un altro canale, anche mentre la lista è bloccata. Vedi [Opzioni di clonazione](#clone-options).
+- **Sblocca** <img class="inline-ic" src="/icons/unlock.png" alt="" />: solo mentre la lista è bloccata. Mostra chi la sta modificando e riaccende i pulsanti della lista per tutti. Vedi [Quando la lista è bloccata](#when-the-list-is-locked).
+- **Clona** <img class="inline-ic" src="/icons/clone.png" alt="" />: clona la lista in un altro canale, anche mentre la lista è bloccata. Vedi [Opzioni di clonazione](#clone-options).
 - **Download** <img class="inline-ic" src="/icons/download.png" alt="" />: un file `.txt` della lista, inviato **solo a te**. Vedi [Download](/docs/list-actions/#download).
-- **Sigilla lista** <img class="inline-ic" src="/icons/seal.png" alt="" />: conserva nel canale una lista finita come resoconto, senza pulsanti né menu. Vedi [Sigilla](/docs/list-actions/#seal).
-- **Elimina lista** <img class="inline-ic" src="/icons/delete.png" alt="" />: elimina la lista **in modo definitivo**. Vedi [Elimina](/docs/list-actions/#delete).
+- **Sigilla** <img class="inline-ic" src="/icons/seal.png" alt="" />: conserva nel canale una lista finita come resoconto, senza pulsanti né menu. Vedi [Sigilla](/docs/list-actions/#seal).
+- **Elimina** <img class="inline-ic" src="/icons/delete.png" alt="" />: elimina la lista **in modo definitivo**. Vedi [Elimina](/docs/list-actions/#delete).
 
 Il piè di pagina del pannello non porta la riga sulle novità non lette: la novità è già in cima.
 
@@ -88,7 +88,7 @@ Mentre la lista è bloccata, Sigilla lista ed Elimina lista non ci sono. Chi la 
 
 ### Opzioni di clonazione
 
-Quando premi **Clona lista** in **Altro**, i controlli della clonazione prendono il posto della prima riga sotto la lista e il pannello ti rimanda alla lista:
+Quando premi **Clona** in **Altro**, i controlli della clonazione prendono il posto della prima riga sotto la lista e il pannello ti rimanda alla lista:
 
 - **Crea lista**: avvia la clonazione nel canale scelto nel menu a tendina.
 - **Opzione selezione**: mantieni le spunte nella copia, oppure no.
@@ -109,15 +109,15 @@ TTM blocca la lista mentre qualcuno la modifica:
 - nel modulo del testo di un task;
 - in un modulo di promemoria.
 
-Per tutti gli altri si spengono: il menu di spunta, il pulsante Activity, **Aggiornamento in blocco**, **Pulisci lista**, **Riapri tutti** e i pulsanti dei task. **Altro** resta acceso, con **Clona lista** dentro. **Altro** mostra chi sta modificando e una lista bloccata non si può sigillare né eliminare da lì.
+Per tutti gli altri si spengono: il menu di spunta, il pulsante Activity, **Aggiornamento in blocco**, **Pulisci lista**, **Riapri tutti** e i pulsanti dei task. **Altro** resta acceso, con **Clona** dentro. **Altro** mostra chi sta modificando e una lista bloccata non si può sigillare né eliminare da lì.
 
-Lo dice anche l'ultima riga della lista: *🔒 @nome sta modificando la lista. Se è rimasta bloccata: Altro → Sblocca lista*. Prende il posto della riga dei Suggerimenti e compare anche quando il tuo server nasconde i Suggerimenti.
+Lo dice anche l'ultima riga della lista: *🔒 @nome sta modificando la lista. Se è rimasta bloccata: Altro → Sblocca*. Prende il posto della riga dei Suggerimenti e compare anche quando il tuo server nasconde i Suggerimenti.
 
 La menzione mostra il nome e non avvisa nessuno. Quando la lista viene sbloccata, la riga dei Suggerimenti torna, se il tuo server la mostra.
 
 Bloccare la lista spegne anche **Proprietario**, **Tag** e **Webhook** se uno di loro era acceso: riaprilo dal suo pulsante quando ti serve.
 
-Salvare il modulo sblocca la lista. Chiuderlo con **Annulla** o con la ✕ no, perché Discord non lo comunica al bot: **Aggiornamento in blocco** e il modulo del testo di un task lo dicono nell'ultima riga. Allora chiunque può sbloccare la lista: apri **Altro** e premi **Sblocca lista** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
+Salvare il modulo sblocca la lista. Chiuderlo con **Annulla** o con la ✕ no, perché Discord non lo comunica al bot: **Aggiornamento in blocco** e il modulo del testo di un task lo dicono nell'ultima riga. Allora chiunque può sbloccare la lista: apri **Altro** e premi **Sblocca** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
 
 Un amministratore può comunque sigillare, eliminare o rigenerare una lista bloccata da [`/config lists`](/docs/config-lists/). Se succede mentre la stai modificando, la tua modifica non viene salvata. Il bot te lo dice e ti restituisce il testo che avevi scritto.
 

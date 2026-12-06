@@ -44,7 +44,7 @@ Rouvrir déclenche les **webhooks de réouverture** des tâches qu'il rouvre, et
 
 ## Cloner
 
-**Cloner la liste** copie la liste dans un autre salon, comme une nouvelle liste. Tu choisis :
+**Cloner** copie la liste dans un autre salon, comme une nouvelle liste. Tu choisis :
 
 - le salon : salons textuels et salons vocaux. Un clone dans un salon vocal n'a pas de timeline de l'activité : voir [Salons vocaux](/docs/known-limits/#voice-channels) ;
 - si le clone garde les cases cochées ;
@@ -70,7 +70,7 @@ Seulement dans le salon.
 
 ## Sceller
 
-**Sceller la liste** garde dans le salon une liste terminée comme compte rendu, marquée *Liste scellée*, sans boutons ni menus. Ses rappels s'arrêtent, et elle libère une [place de ton offre](/docs/premium/#how-the-three-places-work). Ce qui reste et ce qui part : [Sceller](/docs/config-lists/#seal).
+**Sceller** garde dans le salon une liste terminée comme compte rendu, marquée *Liste scellée*, sans boutons ni menus. Ses rappels s'arrêtent, et elle libère une [place de ton offre](/docs/premium/#how-the-three-places-work). Ce qui reste et ce qui part : [Sceller](/docs/config-lists/#seal).
 
 Sceller ne s'annule pas, et le bot te demande d'abord de confirmer. Si tu penses réutiliser la liste, télécharge-la avant de la sceller.
 
@@ -78,7 +78,7 @@ Dans le salon, depuis **Autre**, sceller demande *Gérer les messages* sur le sa
 
 ## Supprimer
 
-**Supprimer la liste** retire la liste **définitivement**, avec ses tâches, propriétaires, tags et rappels. Le message est retiré, et un bref reçu prend sa place dans le salon.
+**Supprimer** retire la liste **définitivement**, avec ses tâches, propriétaires, tags et rappels. Le message est retiré, et un bref reçu prend sa place dans le salon.
 
 Supprimer ne s'annule pas, et le bot te demande d'abord de confirmer. Les permissions sont les mêmes que pour [Sceller](#seal). Depuis `/config lists`, supprimer une liste dans l'Activity la retire aussi pour les personnes qui y sont.
 

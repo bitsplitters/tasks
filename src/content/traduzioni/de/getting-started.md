@@ -1,7 +1,7 @@
 ---
 title: "Loslegen"
 description: "Lade den Bot ein, erstelle eine Liste, hake dann eine Aufgabe ab und stelle eine Erinnerung ein, im Kanal oder in der Activity."
-fonte: e987ca1578ba
+fonte: 542ca14e1b93
 ---
 
 Team Tasks Manager (TTM) lässt dein Team Aufgaben teilen und verwalten, **ohne Discord zu verlassen**. Diese Seite führt dich von null zu einer funktionierenden Liste: erstellen, eine Aufgabe abhaken, eine Erinnerung einstellen.
@@ -54,7 +54,7 @@ Lieber durch Ausprobieren lernen? Neben **Erstelle deine Liste** gibt es einen B
 
 Mach die Lektionen der Reihe nach: Jede nennt einen Button mit seinem Icon und bittet dich, etwas damit zu tun, vom Abhaken bis zum Öffnen in der Activity.
 
-Die Übungsliste ist eine normale Liste: Wenn du fertig bist, lösche sie über **Mehr** → **Liste löschen**.
+Die Übungsliste ist eine normale Liste: Wenn du fertig bist, lösche sie über **Mehr** → **Löschen**.
 
 Jetzt wähle, wo du damit arbeitest. Die Liste ist an beiden Orten dieselbe, und sie ist [immer nur an einem Ort](/docs/core-concepts/#one-list-two-places).
 
@@ -78,7 +78,7 @@ In der zweiten Reihe:
 
 Die Aufgabe zeigt die Uhrzeit, und die Erinnerung kommt einmal an. Die Zeitzone im letzten Feld ist die deiner Discord-Sprache oder die des Servers: Ändere sie, wenn deine eine andere ist, und lege deine mit [/my timezone](/docs/my-timezone/) fest, damit sie dir immer vorgeschlagen wird.
 
-**Das Formular mit ✕ geschlossen?** Die Liste bleibt gesperrt: Öffne **Mehr** unter der Liste und drücke **Liste entsperren**. Siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked).
+**Das Formular mit ✕ geschlossen?** Die Liste bleibt gesperrt: Öffne **Mehr** unter der Liste und drücke **Entsperren**. Siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked).
 
 Jeder Button unter der Liste: [Die Liste im Kanal](/docs/the-task-list/) und [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
 

@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Questions fréquentes : des réponses rapides aux problèmes les plus courants, chacune avec un lien vers la page qui l'explique en entier."
-fonte: fb056be1f36c
+fonte: f17b733b50c9
 ---
 
 Trouve ci-dessous le problème que tu rencontres. Chaque réponse est courte et renvoie à la page qui l'explique en entier. Les problèmes de la liste sont répartis par endroit : [dans le salon](#in-the-channel) et [dans l'Activity](#in-the-activity).
@@ -28,7 +28,7 @@ Vérifie ces points, dans cet ordre :
 
 ### J'ai appuyé sur Annuler et la liste reste verrouillée
 
-TTM verrouille une liste pendant que quelqu'un la modifie, et fermer le formulaire avec **Annuler** ou avec la ✕ ne la déverrouille pas, parce que Discord ne le dit pas au bot. N'importe qui peut la déverrouiller : ouvre **Autre** sous la liste et appuie sur **Déverrouiller la liste** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked).
+TTM verrouille une liste pendant que quelqu'un la modifie, et fermer le formulaire avec **Annuler** ou avec la ✕ ne la déverrouille pas, parce que Discord ne le dit pas au bot. N'importe qui peut la déverrouiller : ouvre **Autre** sous la liste et appuie sur **Déverrouiller** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked).
 
 ### Mes tags ou mon propriétaire n'ont pas été enregistrés
 
@@ -137,7 +137,7 @@ Pendant la bêta, il n'y a aucune limite de listes. Ensuite, l'offre Free te lai
 
 ### Qui peut sceller ou supprimer une liste ?
 
-Dans le panneau **Autre** d'une liste, seuls les membres qui ont *Gérer les messages* sur le salon voient **Sceller la liste** et **Supprimer la liste**. Dans `/config lists`, la règle de `/config` s'applique : par défaut, les membres qui ont *Gérer le serveur*. Voir [Ce qu'il y a dans Autre](/docs/the-task-list/#whats-inside-more) et [Qui peut ouvrir /config](/docs/config/#who-can-open-config).
+Dans le panneau **Autre** d'une liste, seuls les membres qui ont *Gérer les messages* sur le salon voient **Sceller** et **Supprimer**. Dans `/config lists`, la règle de `/config` s'applique : par défaut, les membres qui ont *Gérer le serveur*. Voir [Ce qu'il y a dans Autre](/docs/the-task-list/#whats-inside-more) et [Qui peut ouvrir /config](/docs/config/#who-can-open-config).
 
 ### Je ne trouve pas la commande `/config`
 

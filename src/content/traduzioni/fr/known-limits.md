@@ -1,7 +1,7 @@
 ---
 title: "Limites connues"
 description: "Les plafonds sur les listes, les tâches, les rappels et le reste : la plupart viennent de Discord lui-même, et comment travailler avec."
-fonte: e45d0596458e
+fonte: 7f7c2ffe589c
 ---
 
 Team Tasks Manager travaille entièrement dans Discord, donc la plupart des limites ci-dessous ne sont pas un choix de TTM. Elles viennent de Discord lui-même. Par exemple : la longueur maximale d'un message, le nombre de menus qui tiennent dans un message. Quand une limite est celle de Discord, on le dit.
@@ -114,9 +114,9 @@ Pour travailler sur une liste d'un autre salon, va dans ce salon et appuie sur *
 
 Les listes fonctionnent aussi dans le chat d'un salon vocal, avec une différence : là, elles n'ont pas de [timeline de l'activité](#the-activity-timeline). La timeline est un fil à côté de la liste, et Discord n'autorise pas les fils dans les salons vocaux.
 
-Tout le reste fonctionne comme dans un salon textuel : les boutons, les notifications, les rappels, l'[Activity](/docs/activity/), **Cloner la liste**, **Télécharger**, **Sceller la liste** et **Supprimer la liste**.
+Tout le reste fonctionne comme dans un salon textuel : les boutons, les notifications, les rappels, l'[Activity](/docs/activity/), **Cloner**, **Télécharger**, **Sceller** et **Supprimer**.
 
-Quand la timeline est activée dans [`/config app`](/docs/configuration/#history-tracking), la personne qui crée une liste dans un salon vocal reçoit un court message à ce sujet, visible d'elle seule ; la liste d'essai du Tutoriel l'ignore. Si tu as besoin de la timeline, crée la liste dans un salon textuel, ou copie-la là avec **Cloner la liste**.
+Quand la timeline est activée dans [`/config app`](/docs/configuration/#history-tracking), la personne qui crée une liste dans un salon vocal reçoit un court message à ce sujet, visible d'elle seule ; la liste d'essai du Tutoriel l'ignore. Si tu as besoin de la timeline, crée la liste dans un salon textuel, ou copie-la là avec **Cloner**.
 
 Dans un salon vocal, TTM n'a pas besoin de *Créer des fils publics* ni de *Gérer les webhooks*, qui ne servent qu'à la timeline. Il lui faut *Se connecter* à la place : sans elle, TTM ne peut pas écrire dans le chat du salon vocal.
 
