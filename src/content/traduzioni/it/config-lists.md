@@ -1,7 +1,7 @@
 ---
 title: /config lists
 description: Guarda tutte le liste del server, sigilla o elimina quelle che hai finito, oppure recupera una lista il cui messaggio è stato eliminato per errore.
-fonte: fcb557b4936f
+fonte: 4a2206d80c11
 ---
 
 Esegui il comando:
