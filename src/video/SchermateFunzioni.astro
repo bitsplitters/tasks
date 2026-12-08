@@ -21,7 +21,8 @@ import { modaleDelPromemoria, modaleDellaDomanda } from '../components/home/demo
 import { usaLingua } from '../components/home/demo/lingua.ts';
 import { escape, markdown, type Contesto } from '../components/home/demo/markdown.ts';
 import {
-  htmlDellaConfermaDelleListe, htmlDellaHomeDiHelp, htmlDellaLegenda, htmlDellaRicevuta, htmlDelPannello,
+  htmlDellAvvisoDelWebhook, htmlDellaConfermaDelleListe, htmlDellaHomeDiHelp, htmlDellaLegenda, htmlDellaRicevuta,
+  htmlDelPannello,
   htmlDelPannelloDelleListe, htmlDelPannelloDelleNews, htmlDelPannelloDiConfig, htmlDelPonte, type RigaDelleListe,
 } from '../components/home/demo/messaggi.ts';
 import {
@@ -89,6 +90,8 @@ interface Bolla { html: string; su: string }
 type Scena =
   | ({
     tipo: 'canale'; lista: Lista; nellActivity?: true; spazi?: true; pieni?: true; soloLista?: true; contesto?: Contesto;
+    /** La lista bloccata da questa persona, come la vedono gli altri (ChannelScene). */
+    bloccataDa?: string;
   } & Puntata)
   | ({ tipo: 'activity'; lista: Lista; taglio?: Taglio; bolla?: Bolla } & Puntata)
   | ({ tipo: 'html'; html: string; classe: string } & Omit<Puntata, 'prepara'>);
@@ -428,7 +431,8 @@ interface Composizione {
   /** Il nome dei file: <nome>-desktop.png e <nome>-mobile.png. */
   nome: string;
   a: Scena;
-  b: Scena;
+  /** La seconda scena: senza, l'immagine è la prima da sola, come la lista bloccata. */
+  b?: Scena;
   /**
    * Sul telefono la seconda scena copre gli ultimi 44 px della prima. Con `puntatore` la copre fin sotto il puntatore:
    * quando sotto non c'è niente che serva, e la prima è alta, come l'Activity intera, o quando il pulsante da
@@ -770,6 +774,11 @@ const COMPOSIZIONI: Composizione[] = [
     a: azioneDelPannello('delete'),
     b: { tipo: 'html', classe: 'sf-effimero sf-trillo', html: htmlDellaRicevuta(statoIniziale(lista)) },
   },
+  {
+    // The list in the channel › When the list is locked: la lista mentre Sam la modifica, come la vedono gli altri.
+    nome: 'list-locked',
+    a: { tipo: 'canale', lista, bloccataDa: SAM },
+  },
 ];
 
 /**
@@ -840,6 +849,15 @@ const QUADRI: Quadro[] = [
     nome: 'command-news',
     classe: 'sf-effimero sf-largo',
     html: htmlDellEffimero(htmlDelPannelloDelleNews(statoIniziale(lista))),
+  },
+  {
+    // Webhooks › When a webhook fails: l'avviso nel canale dopo la spunta del task col webhook, per un indirizzo che il
+    // server non conosce (HTTP 404).
+    nome: 'webhook-failed',
+    classe: 'sf-effimero sf-trillo sf-largo',
+    html: htmlDellAvvisoDelWebhook(statoIniziale(lista), webhook,
+      conIlWebhook.tasks.find((t) => t.webhook !== undefined)!,
+      testo('tasklist.webhook.failed.detail.http.notfound', '404')),
   },
 ];
 const MISURE = ['desktop', 'mobile'] as const;
@@ -1072,7 +1090,7 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
   <body>
     {COMPOSIZIONI.map((c) => MISURE.map((m) => (
       <div class="sf-comp" data-composto={`${c.nome}-${m}`} data-misura={m} data-copre={c.copre}>
-        {([['a', c.a], ['b', c.b]] as const).map(([ruolo, s]) => s.tipo === 'canale' ? (
+        {([['a', c.a], ...(c.b ? [['b', c.b]] : [])] as ['a' | 'b', Scena][]).map(([ruolo, s]) => s.tipo === 'canale' ? (
           <div
             class={`sf-canale${s.soloLista ? ' sf-solo-lista' : ''}`} data-ruolo={ruolo} data-prepara={s.prepara}
             data-punta={s.punta} data-modo={s.modo} data-lista={JSON.stringify(s.lista)}
@@ -1080,7 +1098,7 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
             <div class="scene">
               <ChannelScene
                 lista={s.lista} lingua={lingua} newsLetta inActivity={s.nellActivity ?? false} spazi={s.spazi ?? false}
-                attenuati={!s.pieni} contesto={s.contesto}
+                attenuati={!s.pieni} contesto={s.contesto} bloccataDa={s.bloccataDa}
               />
             </div>
           </div>

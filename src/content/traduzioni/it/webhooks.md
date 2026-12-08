@@ -1,7 +1,7 @@
 ---
 title: Webhook
 description: "Fai partire una chiamata HTTP quando un task viene completato o riaperto: collega TTM a qualsiasi cosa."
-fonte: 6667889824c6
+fonte: ad4c602d630a
 ---
 
 I webhook permettono a un task di parlare con il mondo esterno. Collegane uno a un task: quando quel task viene **completato** o **riaperto**, TTM invia una richiesta HTTP. Può andare a un sistema di CI, a una chat, a un'automazione di fogli di calcolo o a qualsiasi altra cosa che accetti una chiamata.
@@ -35,6 +35,10 @@ Un webhook parte quando il suo task viene **completato o riaperto**, con una spu
 Una lista creata durante la beta fa eccezione: i suoi task si possono comunque spuntare senza contare nel limite delle tre liste. Finché la lista non diventa una delle tre in uso, i loro webhook restano muti: TTM te lo dice in privato.
 
 ## Quando un webhook fallisce
+
+<picture class="screen-steps" data-schermata="webhook-failed">
+  <img alt="L'avviso che TTM scrive nel canale della lista, con la barra gialla: il webhook Risultati scrim non è stato eseguito per il task 4, Trasmettere la finale. Sotto Errore riscontrato c'è la causa in una frase: l'indirizzo non esiste sul server (HTTP 404), controlla l'URL. Poi l'avviso dice che la lista è aggiornata ma il sistema esterno non è stato avvisato. In fondo invita a controllare la configurazione con /config webhook." />
+</picture>
 
 Se la chiamata non raggiunge la destinazione, TTM scrive un avviso nel canale della lista. Nomina il webhook e il task, poi spiega l'errore in una frase. Dice anche che cosa controllare: l'indirizzo, gli header, il metodo o il server che stai chiamando.
 

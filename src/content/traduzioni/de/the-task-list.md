@@ -1,7 +1,7 @@
 ---
 title: "Die Liste im Kanal"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, während jemand sie bearbeitet."
-fonte: 6068c433c074
+fonte: 67f3021ec3e9
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -119,6 +119,10 @@ Das Dropdown bietet Textkanäle und Sprachkanäle an. Was ein Klon behält und d
 Die zweite Reihe hat fünf Buttons (Anstupser, Besitzer, Tag, Erinnerung und Webhook). Besitzer, Tag, Erinnerung und Webhook sind Schalter mit drei Zuständen: aus, bearbeiten oder löschen; der Anstupser hat nur aus und an. Schalte einen ein und wähle dann die Aufgabe. Um den Text einer Aufgabe zu ändern oder zu löschen, nimm **Sammelbearbeitung** (erste Reihe). Jeder Button, seine Formulare und seine Menüs: [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
 
 ## Wenn die Liste gesperrt ist
+
+<picture class="screen-steps" data-schermata="list-locked">
+  <img alt="Die Liste Samstagsturnier, während Sam sie bearbeitet, so wie alle anderen sie sehen. Ihre letzte Zeile steht an der Stelle der Tipps-Zeile: 🔒 @Sam bearbeitet gerade die Liste. Bleibt sie gesperrt? Mehr → Entsperren. Unter der Liste sind das Abhak-Menü und alle Buttons außer Mehr abgeblendet." />
+</picture>
 
 TTM sperrt die Liste, solange jemand sie bearbeitet:
 

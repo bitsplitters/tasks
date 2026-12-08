@@ -1,7 +1,7 @@
 ---
 title: La lista nel canale
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede mentre qualcuno la modifica."
-fonte: 6068c433c074
+fonte: 67f3021ec3e9
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -119,6 +119,10 @@ Il menu a tendina offre i canali di testo e i canali vocali. Che cosa conserva u
 La seconda riga ha cinque pulsanti (Trillo, Proprietario, Tag, Promemoria e Webhook). Proprietario, Tag, Promemoria e Webhook sono interruttori a tre stati: spento, modifica o elimina; il Trillo ha solo spento e acceso. Accendine uno e poi scegli il task. Per cambiare o eliminare il testo di un task usa **Aggiornamento in blocco** (prima riga). Ogni pulsante, i suoi moduli e i suoi menu: [Modificare un task nel canale](/docs/channel-tasks/).
 
 ## Quando la lista è bloccata
+
+<picture class="screen-steps" data-schermata="list-locked">
+  <img alt="La lista Torneo del sabato mentre Sam la modifica, come la vedono tutti gli altri. L'ultima riga, al posto di quella dei Suggerimenti, dice: 🔒 @Sam sta modificando la lista. Se è rimasta bloccata: Altro → Sblocca. Sotto la lista sono spenti il menu di spunta e tutti i pulsanti tranne Altro." />
+</picture>
 
 TTM blocca la lista mentre qualcuno la modifica:
 

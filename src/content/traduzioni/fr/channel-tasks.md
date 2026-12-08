@@ -41,7 +41,7 @@ Après avoir utilisé **Wizz**, **Propriétaire**, **Tag** ou **Rappel**, le bou
 ## Wizz
 
 <picture class="screen-steps" data-schermata="channel-nudge">
-  <img alt="Wizz, le premier bouton de la deuxième rangée, est bleu. Le menu de cochage ouvert au-dessus indique Envoyer un Wizz au propriétaire et ne propose que les deux tâches qui ont un propriétaire : la 3 de Leo et la 4 de Mia. Le pointeur est sur 3 Publier le règlement. Puis le message de TTM dans le salon, qui mentionne @Leo et montre la tâche." />
+  <img alt="Wizz, le premier bouton de la deuxième rangée, est bleu. Le menu de cochage ouvert au-dessus indique Envoyer un Wizz au propriétaire et ne propose que les deux tâches qui ont un propriétaire : la 3 de Leo et la 4 de Mia. Le pointeur est sur 3 Publier le règlement. Puis le message de TTM dans le salon, qui mentionne @Leo et montre la tâche." />
 </picture>
 
 Le **bleu** rappelle tout de suite sa tâche à son propriétaire. Clique sur **Wizz** jusqu'à ce qu'il devienne bleu, puis choisis la tâche dans le menu de cochage, qui ne liste que les tâches avec un propriétaire et pas encore terminées. TTM envoie dans le salon un message qui mentionne le propriétaire, avec le texte de la tâche.
@@ -61,7 +61,7 @@ C'est la voie rapide quand un rappel arriverait trop tard et qu'une mention écr
 ## Propriétaire
 
 <picture class="screen-steps" data-schermata="channel-owner">
-  <img alt="Propriétaire, le deuxième bouton de la deuxième rangée, est bleu, et Leo est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Prends ou attribue une tâche : le pointeur est sur 3 Publier le règlement. Puis la liste, où Publier le règlement commence par @Leo, son propriétaire." />
+  <img alt="Propriétaire, le deuxième bouton de la deuxième rangée, est bleu, et Leo est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Prends ou attribue une tâche : le pointeur est sur 3 Publier le règlement. Puis la liste, où Publier le règlement commence par @Leo, son propriétaire." />
 </picture>
 
 **Bleu** affiche un menu sous les boutons, intitulé *Choisis une tâche dans le menu au-dessus pour la prendre, ou choisis à qui la donner*.
@@ -95,7 +95,7 @@ Pour revenir à la prise de tâches, clique sur **Propriétaire** jusqu'à ce qu
 ## Tag
 
 <picture class="screen-steps" data-schermata="channel-tag">
-  <img alt="Tag, le troisième bouton de la deuxième rangée, est bleu, et Mia et le rôle Coachs sont choisis dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Ajoute-toi ou choisis les tags : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale se termine par @Coachs et @Mia." />
+  <img alt="Tag, le troisième bouton de la deuxième rangée, est bleu, et Mia et le rôle Coachs sont choisis dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Ajoute-toi ou choisis les tags : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale se termine par @Coachs et @Mia." />
 </picture>
 
 **Bleu** affiche un menu sous les boutons, intitulé *Choisis une tâche dans le menu au-dessus pour t'ajouter à ses tags, ou choisis les tags*.
@@ -181,7 +181,7 @@ Avec les rappels récurrents désactivés, ou sur l'offre Free, la carte n'appar
 ## Webhook
 
 <picture class="screen-steps" data-schermata="channel-webhook">
-  <img alt="Webhook, le dernier bouton de la deuxième rangée, est bleu, et le webhook Résultats des scrims est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Associer un webhook : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale a le webhook Résultats des scrims sur la ligne au-dessus." />
+  <img alt="Webhook, le dernier bouton de la deuxième rangée, est bleu, et le webhook Résultats des scrims est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Associer un webhook : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale a le webhook Résultats des scrims sur la ligne au-dessus." />
 </picture>
 
 Les webhooks sont une fonctionnalité [Premium](/docs/premium/).

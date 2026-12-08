@@ -1,7 +1,7 @@
 ---
 title: "Webhooks"
 description: "Déclenche un appel HTTP quand une tâche est terminée ou rouverte : connecte TTM à n'importe quoi."
-fonte: 6667889824c6
+fonte: ad4c602d630a
 ---
 
 Les webhooks permettent à une tâche de parler avec le monde extérieur. Associes-en un à une tâche : quand cette tâche est **terminée** ou **rouverte**, TTM envoie une requête HTTP. Elle peut aller vers un système de CI, un chat, une automatisation de tableur, ou tout ce qui accepte un appel.
@@ -15,7 +15,7 @@ Les webhooks sont une fonctionnalité [Premium](/docs/premium/).
 ## Associer un webhook à une tâche
 
 <picture class="screen-steps" data-schermata="channel-webhook">
-  <img alt="Webhook, le dernier bouton de la deuxième rangée, est bleu, et le webhook Résultats des scrims est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Associer un webhook : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale a le webhook Résultats des scrims sur la ligne au-dessus." />
+  <img alt="Webhook, le dernier bouton de la deuxième rangée, est bleu, et le webhook Résultats des scrims est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Associer un webhook : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale a le webhook Résultats des scrims sur la ligne au-dessus." />
 </picture>
 
 Un nouveau webhook n'est encore associé à rien. Tu l'associes à une tâche avec **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> : en bleu pour l'associer, en rouge pour le détacher.
@@ -35,6 +35,10 @@ Un webhook se déclenche quand sa tâche est **terminée ou rouverte**, par un c
 Une liste créée pendant la bêta fait exception : ses tâches peuvent encore être cochées sans compter dans la limite des trois listes. Tant que la liste ne devient pas l'une des trois utilisées, leurs webhooks restent muets, et TTM te le dit en privé.
 
 ## Quand un webhook échoue
+
+<picture class="screen-steps" data-schermata="webhook-failed">
+  <img alt="L'avertissement que TTM écrit dans le salon de la liste, avec une barre jaune : le webhook Résultats des scrims n'a pas été exécuté pour la tâche 4, Diffuser la finale. Sous Erreur rencontrée, la cause en une phrase : l'adresse n'existe pas sur le serveur (HTTP 404), vérifie l'URL. Puis l'avertissement dit que la liste est à jour, mais que le système externe n'a pas été prévenu. Enfin, il invite à vérifier la configuration avec /config webhook." />
+</picture>
 
 Si l'appel n'atteint pas sa destination, TTM écrit un avertissement dans le salon de la liste. Il nomme le webhook et la tâche, puis explique l'erreur en une phrase. Il dit aussi quoi vérifier : l'adresse, les headers, la méthode, ou le serveur que tu appelles.
 

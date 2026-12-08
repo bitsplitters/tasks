@@ -38,6 +38,10 @@ A list created during the beta is the exception: its tasks can still be ticked w
 
 ## When a webhook fails
 
+<picture class="screen-steps" data-schermata="webhook-failed">
+  <img alt="The warning TTM writes in the list's channel, with a yellow bar: the webhook Scrim results was not executed for task 4, Stream the final. Under Error, the cause in one sentence: the address doesn't exist on the server (HTTP 404), check the URL. Then the warning says the list is up to date, but the external system was not notified. Last, it asks you to check the configuration with /config webhook." />
+</picture>
+
 If the call doesn't reach its destination, TTM writes a warning in the list's channel. It names the webhook and the task, then explains the error in one sentence. It also says what to check: the address, the headers, the method, or the server you are calling.
 
 When the same webhook is on several tasks that change together, you get one warning, not one per task.

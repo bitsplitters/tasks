@@ -440,4 +440,9 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'news.btn.notes': 'Release notes',
   'news.btn.prev': 'Previous',
   'news.btn.next': 'Next',
+  // La lista bloccata e il webhook fallito (le immagini del sito): la riga del blocco, che prende il posto dei Tips, e
+  // l'avviso nel canale con la frase di una delle sue cause
+  'tasklist.lock.line': '-# 🔒 {0} is editing this list. Stuck? {1} More → Unlock',
+  'tasklist.webhook.failed.error': 'The webhook **{0}** was not executed for task **{1}**:\n{2}\n\n**Error:**\n{3}\nThe list is up to date, but the external system was **not** notified.\nCheck the configuration with `/config webhook` → **edit**.',
+  'tasklist.webhook.failed.detail.http.notfound': "The address doesn't exist on the server (HTTP {0}): check the URL.",
 });

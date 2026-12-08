@@ -1,7 +1,7 @@
 ---
 title: "Webhooks"
 description: "Löse einen HTTP-Aufruf aus, wenn eine Aufgabe erledigt oder wieder geöffnet wird — verbinde TTM mit allem."
-fonte: 6667889824c6
+fonte: ad4c602d630a
 ---
 
 Mit Webhooks kann eine Aufgabe mit der Außenwelt sprechen. Verknüpfe einen mit einer Aufgabe: Wenn diese Aufgabe **erledigt** oder **wieder geöffnet** wird, sendet TTM eine HTTP-Anfrage. Sie kann an ein CI-System gehen, an einen Chat, an eine Tabellenautomatisierung oder an alles andere, was einen Aufruf annimmt.
@@ -35,6 +35,10 @@ Ein Webhook löst aus, wenn seine Aufgabe **erledigt oder wieder geöffnet** wir
 Eine Liste, die während der Beta erstellt wurde, ist eine Ausnahme: Ihre Aufgaben lassen sich weiter abhaken, ohne für die Grenze von drei Listen zu zählen. Solange die Liste nicht eine der drei genutzten wird, bleiben ihre Webhooks stumm, und TTM sagt es dir in einer privaten Nachricht.
 
 ## Wenn ein Webhook fehlschlägt
+
+<picture class="screen-steps" data-schermata="webhook-failed">
+  <img alt="Die Warnung, die TTM in den Kanal der Liste schreibt, mit gelbem Balken: Der Webhook Scrim-Ergebnisse wurde für die Aufgabe 4, Das Finale streamen, nicht ausgeführt. Unter Aufgetretener Fehler steht die Ursache in einem Satz: Die Adresse existiert auf dem Server nicht (HTTP 404), prüfe die URL. Dann sagt die Warnung, dass die Liste aktuell ist, das externe System aber nicht benachrichtigt wurde. Zuletzt bittet sie, die Konfiguration mit /config webhook zu prüfen." />
+</picture>
 
 Wenn der Aufruf sein Ziel nicht erreicht, schreibt TTM eine Warnung in den Kanal der Liste. Sie nennt den Webhook und die Aufgabe und erklärt dann den Fehler in einem Satz. Sie sagt auch, was du prüfen sollst: die Adresse, die Header, die Methode oder den Server, den du aufrufst.
 

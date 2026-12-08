@@ -1,7 +1,7 @@
 ---
 title: "La liste dans le salon"
 description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe pendant que quelqu'un la modifie."
-fonte: 6068c433c074
+fonte: 67f3021ec3e9
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
@@ -119,6 +119,10 @@ Le menu déroulant propose les salons textuels et les salons vocaux. Ce que gard
 La deuxième rangée a cinq boutons (Wizz, Propriétaire, Tag, Rappel et Webhook). Propriétaire, Tag, Rappel et Webhook sont des interrupteurs à trois états : éteint, modifier ou supprimer ; le Wizz n'a que éteint et allumé. Allume-en un, puis choisis la tâche. Pour changer ou supprimer le texte d'une tâche, utilise **Mise à jour groupée** (première rangée). Chaque bouton, ses formulaires et ses menus : [Modifier une tâche dans le salon](/docs/channel-tasks/).
 
 ## Quand la liste est verrouillée
+
+<picture class="screen-steps" data-schermata="list-locked">
+  <img alt="La liste Tournoi du samedi pendant que Sam la modifie, telle que tous les autres la voient. Sa dernière ligne, à la place de celle des Astuces, dit : 🔒 @Sam modifie la liste. Elle est restée verrouillée ? Autre → Déverrouiller. Sous la liste, le menu de cochage et tous les boutons sauf Autre sont atténués." />
+</picture>
 
 TTM verrouille la liste pendant que quelqu'un la modifie :
 

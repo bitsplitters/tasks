@@ -7,9 +7,10 @@
 import { CHEV, avvisoIllustrativo } from '../scene-data.ts';
 import { escape, markdown } from './markdown.ts';
 import { linguaDellaDemo } from './lingua.ts';
-import { CANALE, SAM } from './modello.ts';
+import { CANALE, SAM, posizione } from './modello.ts';
 import { delSito } from './sito.ts';
-import type { Stato } from './modello.ts';
+import type { Stato, Task } from './modello.ts';
+import { conOwner } from './regole.ts';
 import type { Domanda, Esito } from './regole.ts';
 import { contestoDelCanale } from './righe.ts';
 import { avviso, emoji, testo, testoDellaDomanda, testoDi } from './testi.ts';
@@ -53,6 +54,10 @@ function htmlDelTasto(t: Tasto): string {
 }
 
 /** Un TextDisplay, o il testo di un embed: il Markdown del bot in HTML. */
+/** La testata di un messaggio di TTM nel canale: l'avatar, il nome e il distintivo APP. */
+const TESTA_DI_TTM = '<img class="sc-avatar" src="/icons/ttm-avatar.png" alt="">' +
+  '<p class="sc-mhead"><span class="sc-name">Team Tasks Manager</span><span class="sc-app">APP</span></p>';
+
 function td(md: string, stato: Stato, classe = 'ui-td'): string {
   return `<div class="${classe}">${markdown(md, contestoDelCanale(stato))}</div>`;
 }
@@ -114,10 +119,21 @@ export function htmlDellaRicevuta(stato: Stato): string {
   const nome = contestoDelCanale(stato).persona(SAM) ?? 'Sam';
   const iniziale = [...nome][0]?.toUpperCase() ?? '?';
   const riga = testo('tasklist.delete.receipt', emoji('delete_blue'), stato.lista.titolo.trim());
-  return '<div class="sc-msg ui-trillo"><img class="sc-avatar" src="/icons/ttm-avatar.png" alt="">' +
-    '<p class="sc-mhead"><span class="sc-name">Team Tasks Manager</span><span class="sc-app">APP</span></p>' +
+  return `<div class="sc-msg ui-trillo">${TESTA_DI_TTM}` +
     `<div class="sc-embed ui-emb"><p class="ui-autore"><span class="ui-av" aria-hidden="true">${escape(iniziale)}</span>` +
     `<span>${escape(nome)}</span></p>${td(riga, stato)}</div></div>`;
+}
+
+/**
+ * L'avviso di un webhook fallito nel canale (AvvisoWebhookFallito.testo, mandato da InnescoWebhookDiscord con
+ * NotificationManager.publishStandaloneWarning): un messaggio di TTM col solo embed giallo dell'avviso
+ * (TTMEmbed.avviso), senza autore. Nomina il webhook e il task, col numero e il testo che ha nella lista, poi dà la
+ * frase della causa. Il bot accorcia i testi lunghi (adaptContentLength), che qui non ci sono. La demo non lo mostra:
+ * lo usano le immagini del sito.
+ */
+export function htmlDellAvvisoDelWebhook(stato: Stato, webhook: string, task: Task, causa: string): string {
+  const riga = avviso(testo('tasklist.webhook.failed.error', webhook, posizione(task.pos), conOwner(task), causa));
+  return `<div class="sc-msg ui-trillo">${TESTA_DI_TTM}${embed(riga, stato, 'gialla')}</div>`;
 }
 
 /** Il ponte chiuso da Cancel (TaskListBtnReopenCancel). */

@@ -131,9 +131,10 @@
 .sc-text { padding-left: .25em; overflow-wrap: anywhere; }
 .sc-emoji { width: 1.375em; height: 1.375em; object-fit: contain; }
 /* Un'emoji scritta nel testo (markdown.ts) sta sulla riga, come in Discord: nei task, nel testo di una modale, di un
-   messaggio effimero o di un dialogo dell'Activity. */
+   messaggio effimero, di un embed del bot anche nel canale (l'avviso del webhook fallito) o di un dialogo
+   dell'Activity. */
 .sc-text .sc-emoji, .sc-atext .sc-emoji, .ui-mtesto .sc-emoji, .ui-effcorpo .sc-emoji, .ui-dlgtesto .sc-emoji,
-.sc-tips .sc-emoji {
+.sc-tips .sc-emoji, .ui-td .sc-emoji {
   display: inline-block; vertical-align: -.35em;
 }
 .sc-cb { position: relative; display: inline-block; flex: none; width: 1.375em; height: 1.375em; }

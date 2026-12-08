@@ -122,6 +122,10 @@ The second row has five buttons — Nudge, Owner, Tag, Reminder and Webhook. Own
 
 ## When the list is locked
 
+<picture class="screen-steps" data-schermata="list-locked">
+  <img alt="The list Saturday tournament while Sam is editing it, as everyone else sees it. Its last line, in place of the Tips line, reads: 🔒 @Sam is editing this list. Stuck? More → Unlock. Under the list, the check selector and all the buttons except More are dimmed." />
+</picture>
+
 TTM locks the list while someone edits it:
 
 - in **Bulk update**;

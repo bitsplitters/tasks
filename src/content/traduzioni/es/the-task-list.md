@@ -1,7 +1,7 @@
 ---
 title: "La lista en el canal"
 description: "El mensaje de la lista en un canal de Discord: el menú de marcado, la primera fila de botones, Más y qué pasa mientras alguien la edita."
-fonte: 6068c433c074
+fonte: 67f3021ec3e9
 ---
 
 Cuando una lista existe, TTM muestra un **menú de marcado** y **dos filas de botones** debajo. Casi nada aquí necesita un comando: basta con hacer clic. La primera fila actúa sobre toda la lista y se explica aquí. La segunda actúa sobre una sola tarea: consulta [Editar una tarea en el canal](/docs/channel-tasks/).
@@ -119,6 +119,10 @@ El menú desplegable ofrece los canales de texto y los canales de voz. Qué cons
 La segunda fila tiene cinco botones (Zumbido, Propietario, Etiqueta, Recordatorio y Webhook). Propietario, Etiqueta, Recordatorio y Webhook son interruptores de tres estados: apagado, editar o eliminar; el Zumbido tiene solo apagado y encendido. Enciende uno y después elige la tarea. Para cambiar o eliminar el texto de una tarea, usa **Actualización en bloque** (primera fila). Cada botón, sus formularios y sus menús: [Editar una tarea en el canal](/docs/channel-tasks/).
 
 ## Cuando la lista está bloqueada
+
+<picture class="screen-steps" data-schermata="list-locked">
+  <img alt="La lista Torneo del sábado mientras Sam la edita, tal como la ven todos los demás. Su última línea, en lugar de la de los Consejos, dice: 🔒 @Sam está editando la lista. ¿Se ha quedado bloqueada? Más → Desbloquear. Bajo la lista, el menú de marcado y todos los botones menos Más están atenuados." />
+</picture>
 
 TTM bloquea la lista mientras alguien la edita:
 

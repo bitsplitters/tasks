@@ -44,17 +44,28 @@ interface Props {
    * schermate delle funzionalità; senza, quelli della demo.
    */
   contesto?: Contesto;
+  /**
+   * La lista bloccata da chi la sta modificando, con l'id della persona, come la vedono gli altri: acceso solo More
+   * (pulsantiAccesi) e in fondo la riga del blocco. La demo non la mostra: la usano le immagini del sito.
+   */
+  bloccataDa?: string;
 }
 const {
   lista, lingua, inActivity = false, tips: conTips = true, newsLetta = false, spazi = false, attenuati = true, contesto,
+  bloccataDa,
 } = Astro.props;
 usaLingua(lingua);
-const stato = { ...statoIniziale(lista), inActivity };
+const stato = { ...statoIniziale(lista), inActivity, bloccata: bloccataDa !== undefined };
 const accesi = pulsantiAccesi(stato);
 const spento = (nome: string) => String(!accesi.has(nome));
 const pct = avanzamento(lista);
-// La riga dei Tips (tasklist.tips.line), coi Tips accesi: nell'Activity la sostituisce la riga dell'Activity.
-const tips = markdown(testo('tasklist.tips.line', emoji('other'), emoji('doc')), contestoDelCanale(stato));
+// L'ultima riga dell'embed, come EmbedDellaLista.rigaInFondo: con la lista bloccata quella del blocco
+// (tasklist.lock.line), anche coi Tips spenti; altrimenti quella dei Tips (tasklist.tips.line), se accesi. Nell'Activity
+// la sostituisce la riga dell'Activity.
+const rigaInFondo = bloccataDa !== undefined
+  ? testo('tasklist.lock.line', `<@${bloccataDa}>`, emoji('other_blue'))
+  : conTips ? testo('tasklist.tips.line', emoji('other'), emoji('doc')) : undefined;
+const tips = rigaInFondo === undefined ? undefined : markdown(rigaInFondo, contestoDelCanale(stato));
 const icona = (n: string) => `/icons/${n}.png`;
 const si = (v: boolean) => (v ? '' : undefined);
 // tasklist.activity.line senza «-# {0}»: l'icona la mette la scena.
@@ -72,7 +83,7 @@ const rigaActivity = testo('tasklist.activity.line', '').replace(/^-#\s*/, '').t
       <div class="sc-embed" data-pieni={si(!attenuati)}>
         <p class="sc-title">{lista.titolo}</p>
         <div class="sc-rows" set:html={righeDelCanale(lista, nomiDi(stato), { spazi, contesto })}></div>
-        {conTips && <div class="sc-tips" set:html={tips}></div>}
+        {tips && <div class="sc-tips" set:html={tips}></div>}
         {/* tasklist.activity.line, al posto della riga dei Tips */}
         <p class="sc-actline"><img src={icona('activity_blue')} alt="" /> {rigaActivity}</p>
         <div class="sc-bar" data-bar data-empty={si(pct === 0)} style={`--pct: ${pct}%`}>

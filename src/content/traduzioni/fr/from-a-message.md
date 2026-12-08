@@ -11,7 +11,7 @@ Les deux fonctionnent avec n'importe quel message contenant du texte, le tien ou
 ## Ajouter à une liste
 
 <picture class="screen-steps" data-schermata="from-message-add">
-  <img alt="Le message de Mia dans Discord avec son menu ouvert : Applications est en surbrillance et, dans le menu à côté, le pointeur est sur Ajouter à une liste. Puis la confirmation que toi seul vois : Ajouté à Tournoi du samedi, avec un bouton qui ouvre la liste." />
+  <img alt="Le message de Mia dans Discord avec son menu ouvert : Applications est en surbrillance et, dans le menu à côté, le pointeur est sur Ajouter à une liste. Puis la confirmation que toi seul vois : Ajouté à Tournoi du samedi, avec un bouton qui ouvre la liste." />
 </picture>
 
 Le message devient une tâche au bas d'une liste du salon, avec un lien de retour vers le message.
@@ -47,7 +47,7 @@ TTM te dit pourquoi, dans un message que toi seul vois :
 ## Créer une liste du message
 
 <picture class="screen-steps" data-schermata="from-message-new">
-  <img alt="Le message de Leo dans Discord, un titre et une liste avec une sous-tâche, avec son menu ouvert : Applications est en surbrillance et le pointeur est sur Créer une liste du message. Puis le formulaire Crée ta liste d'activités, rempli avec le message : le titre Tournoi du samedi et une tâche par ligne, la sous-tâche en retrait et le lien de retour vers le message sur la première tâche." />
+  <img alt="Le message de Leo dans Discord, un titre et une liste avec une sous-tâche, avec son menu ouvert : Applications est en surbrillance et le pointeur est sur Créer une liste du message. Puis le formulaire Crée ta liste d'activités, rempli avec le message : le titre Tournoi du samedi et une tâche par ligne, la sous-tâche en retrait et le lien de retour vers le message sur la première tâche." />
 </picture>
 
 Le message devient une nouvelle liste, une tâche par ligne.

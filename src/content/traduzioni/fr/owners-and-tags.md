@@ -13,7 +13,7 @@ Tu définis les deux avec les boutons **Propriétaire** <img class="inline-ic" s
 ## Propriétaire : une personne, un rôle ou plusieurs personnes
 
 <picture class="screen-steps" data-schermata="channel-owner">
-  <img alt="Propriétaire, le deuxième bouton de la deuxième rangée, est bleu, et Leo est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Prends ou attribue une tâche : le pointeur est sur 3 Publier le règlement. Puis la liste, où Publier le règlement commence par @Leo, son propriétaire." />
+  <img alt="Propriétaire, le deuxième bouton de la deuxième rangée, est bleu, et Leo est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Prends ou attribue une tâche : le pointeur est sur 3 Publier le règlement. Puis la liste, où Publier le règlement commence par @Leo, son propriétaire." />
 </picture>
 
 Le propriétaire est celui ou celle à qui une tâche appartient : la personne qui peut la cocher et qui reçoit son rappel. Ce peut être :
@@ -39,7 +39,7 @@ Comment le rappel atteint une personne ou un rôle : voir [Comment le rappel ar
 ## Tags
 
 <picture class="screen-steps" data-schermata="channel-tag">
-  <img alt="Tag, le troisième bouton de la deuxième rangée, est bleu, et Mia et le rôle Coachs sont choisis dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Ajoute-toi ou choisis les tags : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale se termine par @Coachs et @Mia." />
+  <img alt="Tag, le troisième bouton de la deuxième rangée, est bleu, et Mia et le rôle Coachs sont choisis dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Ajoute-toi ou choisis les tags : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale se termine par @Coachs et @Mia." />
 </picture>
 
 Un tag est un utilisateur ou un rôle mentionné sur la tâche. Une tâche peut porter **jusqu'à 25 tags**, personnes et rôles confondus. Les tags ne changent pas qui peut cocher la tâche : ils disent qui doit être au courant.

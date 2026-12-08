@@ -304,4 +304,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'news.btn.notes': 'Notas de la versión',
   'news.btn.prev': 'Anterior',
   'news.btn.next': 'Siguiente',
+  'tasklist.lock.line': '-# 🔒 {0} está editando la lista. ¿Se quedó bloqueada? {1} Más → Desbloquear',
+  'tasklist.webhook.failed.error': 'El webhook **{0}** no se ejecutó para la tarea **{1}**:\n{2}\n\n**Error detectado:**\n{3}\nLa lista está actualizada, pero el sistema externo **no** fue avisado.\nRevisa la configuración con `/config webhook` → **editar**.',
+  'tasklist.webhook.failed.detail.http.notfound': 'La dirección no existe en el servidor (HTTP {0}): revisa la URL.',
 });
