@@ -56,7 +56,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     'Someone new: add them using the **Owner** and **Tag** buttons. [How to write the list]' +
     '(https://tasks.bitsplitters.app/docs/writing-a-list/#people-roles-and-channels-by-name)',
   'tasklist.slct.task.last.error':
-    'It is not possible to delete the last remaining task. To delete the list, use **Delete list** in **More**.',
+    'It is not possible to delete the last remaining task. To delete the list, use **Delete** in **More**.',
   // Il promemoria
   'tasklist.modal.alert.title': 'Set reminder for task {0}',
   'tasklist.modal.alert.timezone': 'Time zone at: timezones.bitsplitters.app',
@@ -89,7 +89,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.edit.txt.list.label': 'List of activities',
   'tasklist.btn.clean.noselection': 'No tasks selected.',
   'tasklist.btn.clean.emptylist':
-    'Unable to proceed! Please deselect at least one task, or delete the list with **Delete list**.',
+    'Unable to proceed! Please deselect at least one task, or delete the list with **Delete**.',
   'tasklist.modal.clean.title': 'Clean the list',
   'tasklist.modal.clean.question':
     '{0} {1, plural, one {Remove the only completed task of **{2}**?} other {Remove the # completed tasks of ' +
@@ -141,7 +141,8 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   // More
   'tasklist.btn.other.section.info': 'Info',
   'tasklist.btn.other.section.actions': 'Actions',
-  'tasklist.btn.other.listunlock': 'Unlock list',
+  'tasklist.btn.other.section.actions.of': 'on the list **{0}**',
+  'tasklist.btn.other.listunlock': 'Unlock',
   'tasklist.btn.listunlock.desc.who':
     '{0} is editing the list: its buttons are off. If they closed without saving, turn it back on for everyone here.',
   'tasklist.btn.listunlock.done': 'List unlocked: its buttons work again.',
@@ -149,16 +150,16 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     '-# Not sure what the buttons do? {0} More → {1} Guide · [Full docs](https://tasks.bitsplitters.app/docs/the-task-list/)',
   'tasklist.btn.other.guide': 'Guide',
   'tasklist.btn.other.guide.desc': 'How every button of the list works, in short.',
-  'tasklist.btn.other.clone': 'Clone list',
+  'tasklist.btn.other.clone': 'Clone',
   'tasklist.btn.clone.desc':
     'Copies the list into another channel: you pick the channel from the menu that appears under the list.',
   'tasklist.btn.other.download': 'Download',
   'tasklist.btn.download.desc': 'Downloads the list as a .txt file, which you can import again with /create-list.',
-  'tasklist.btn.other.seal': 'Seal list',
+  'tasklist.btn.other.seal': 'Seal',
   'tasklist.btn.seal.desc':
     'The list stays in the channel as a record, without buttons; it leaves the database and frees its slot.',
-  'tasklist.btn.other.delete': 'Delete list',
-  'tasklist.btn.delete.desc': 'Deletes the list and its reminders.',
+  'tasklist.btn.other.delete': 'Delete',
+  'tasklist.btn.delete.desc': 'Deletes the list **{0}** and its reminders.',
   'embed.footer.text': 'Team Tasks Manager is in beta. What does it mean? /beta',
   // I nomi dei pulsanti della lista (la Guida, tasklist.guide.card.*): le scene e i tooltip
   'tasklist.guide.card.activity': 'Activity',

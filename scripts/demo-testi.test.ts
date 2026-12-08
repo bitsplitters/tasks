@@ -85,7 +85,7 @@ test('testo mette gli argomenti al loro posto e sceglie la forma del plurale', (
   assert.equal(testo('tasklist.modal.alert.title', 3), 'Set reminder for task 3');
   assert.equal(testo('tasklist.modal.alert.timezone'), 'Time zone at: timezones.bitsplitters.app');
   assert.equal(testo('tasklist.btn.clean.emptylist'),
-    'Unable to proceed! Please deselect at least one task, or delete the list with **Delete list**.');
+    'Unable to proceed! Please deselect at least one task, or delete the list with **Delete**.');
 });
 
 test("un argomento che manca resta com'è; quelli che ci sono non si rileggono", () => {

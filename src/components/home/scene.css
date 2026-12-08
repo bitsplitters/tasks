@@ -409,7 +409,7 @@ textarea.ui-minput {
 .sc-btn.ui-rosso:not([aria-disabled="true"]):is(:hover, .is-hover) { background: var(--dc-red-hover); }
 /* Il pannello More (OtherUI.panel): un contenitore di Components V2 con la barra verde del bot. Ogni voce ha il nome
    in grassetto e la descrizione a sinistra, il pulsante a destra; una linea fra due voci, uno spazio prima della
-   chiusura. I due spazi fra l'emoji e l'esito di Unlock list restano, come in Discord. */
+   chiusura. I due spazi fra l'emoji e l'esito di Unlock restano, come in Discord. */
 .ui-cont {
   max-width: calc(520 * var(--u)); margin-top: calc(2 * var(--u)); padding: calc(16 * var(--u));
   border: 1px solid #2c2c31; border-left: calc(4 * var(--u)) solid var(--dc-embed-bot); border-radius: calc(8 * var(--u));

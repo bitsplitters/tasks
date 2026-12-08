@@ -864,7 +864,7 @@ export function pulsantiAccesi(stato: Stato): ReadonlySet<string> {
 
 /**
  * La lista che entra nell'Activity, da 🚀, da Join the Activity o dal tab della demo. I tab sono la navigazione della
- * demo e funzionano sempre: con la lista bloccata la sbloccano prima, come Unlock list.
+ * demo e funzionano sempre: con la lista bloccata la sbloccano prima, come Unlock.
  */
 export function nellActivity(stato: Stato): Stato {
   return { ...stato, bloccata: false, inActivity: true };

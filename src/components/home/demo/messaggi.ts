@@ -123,19 +123,28 @@ export function htmlDellaNews(stato: Stato): string {
 ${delSito('news.corpo')}`, stato);
 }
 
+/**
+ * L'intestazione di Azioni (OtherUI.intestazioneAzioni, 2.10.0): «Azioni» e, sotto, a grandezza normale, «sulla lista
+ * **titolo**», perché con più liste nel canale il pannello dice su quale si agisce.
+ */
+function intestazioneAzioni(stato: Stato): string {
+  return `${testo('tasklist.btn.other.section.actions')}\n` +
+    testo('tasklist.btn.other.section.actions.of', stato.lista.titolo.trim());
+}
+
 /** Una sezione (OtherUI.sezione): il titolo grande `# `, poi le voci con una linea piccola fra l'una e l'altra. */
 function sezione(titolo: string, voci: string[], stato: Stato): string {
   return td(`# ${titolo}`, stato, 'ui-td ui-sezione') + voci.join(LINEA);
 }
 
 /**
- * Il pannello More (OtherUI.panel), dove si apre l'Activity: Clone list sta qui, perché nella prima riga c'è il 🚀.
+ * Il pannello More (OtherUI.panel), dove si apre l'Activity: Clone sta qui, perché nella prima riga c'è il 🚀.
  * In cima l'avviso della demo, che dice perché i pulsanti delle voci sono spenti. Poi due sezioni con i titoli grandi,
  * Info prima di Azioni (decisione dell'utente, 2026-11-30): `# Info` con la News e la Guida, un divisore grande, `#
- * Azioni` con Unlock list (se serve), Clone list, Download, Seal list e Delete list, che Sam vede tutte perché gestisce
- * i messaggi. Con la lista bloccata le azioni sono Unlock list, accesa, e Download, senza Seal e Delete: a bloccarla
- * può essere solo chi guarda, che ha aperto una modale. Dopo Unlock list il pannello si ridisegna con l'esito in cima e
- * il suo divisore. In fondo uno spazio e la chiusura dei pannelli V2 (TTMEmbed.chiusuraV2): le tre emoji dei
+ * Azioni` con sotto la riga del titolo della lista (OtherUI.intestazioneAzioni, 2.10.0), poi Unlock (se serve), Clone,
+ * Download, Seal e Delete, che Sam vede tutte perché gestisce i messaggi; Delete nomina la lista. Con la lista bloccata
+ * le azioni sono Unlock, accesa, e Download, senza Seal e Delete: a bloccarla può essere solo chi guarda, che ha aperto
+ * una modale. Dopo Unlock il pannello si ridisegna con l'esito in cima e il suo divisore. In fondo uno spazio e la chiusura dei pannelli V2 (TTMEmbed.chiusuraV2): le tre emoji dei
  * separatori, il footer in grigio.
  */
 export function htmlDelPannello(stato: Stato, dopoLoSblocco = false): string {
@@ -157,7 +166,8 @@ export function htmlDelPannello(stato: Stato, dopoLoSblocco = false): string {
   if (!stato.bloccata) {
     azioni.push(
       voce(spento('seal', 'tasklist.btn.other.seal', 'seal', 'verde'), testo('tasklist.btn.seal.desc'), stato),
-      voce(spento('delete', 'tasklist.btn.other.delete', 'delete', 'rosso'), testo('tasklist.btn.delete.desc'), stato),
+      voce(spento('delete', 'tasklist.btn.other.delete', 'delete', 'rosso'),
+        testo('tasklist.btn.delete.desc', stato.lista.titolo.trim()), stato),
     );
   }
   const esito = dopoLoSblocco
@@ -167,6 +177,6 @@ export function htmlDelPannello(stato: Stato, dopoLoSblocco = false): string {
 -# ${testo('embed.footer.text')}`;
   return `<div class="ui-cont">${riquadroAvviso(avvisoIllustrativo())}${esito}` +
     `${sezione(testo('tasklist.btn.other.section.info'), info, stato)}${LINEA_GRANDE}` +
-    `${sezione(testo('tasklist.btn.other.section.actions'), azioni, stato)}` +
+    `${sezione(intestazioneAzioni(stato), azioni, stato)}` +
     `<div class="ui-spazio"></div>${td(chiusura, stato)}</div>`;
 }

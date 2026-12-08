@@ -70,7 +70,9 @@ const CHIUSURA = '<div class="ui-spazio"></div><div class="ui-td">' +
 
 /** I titoli grandi delle due sezioni (`# Info`, `# Azioni`): Info prima di Azioni (D1, 2026-11-30). */
 const INFO = '<div class="ui-td ui-sezione"><span class="sc-h1">Info</span></div>';
-const AZIONI = '<div class="ui-td ui-sezione"><span class="sc-h1">Actions</span></div>';
+// Sotto «Actions» la riga col titolo della lista (OtherUI.intestazioneAzioni, 2.10.0).
+const AZIONI = '<div class="ui-td ui-sezione"><span class="sc-h1">Actions</span>on the list ' +
+  '<strong>Roster &amp; scrims — week 12</strong></div>';
 const GRANDE = '<div class="ui-linea ui-grande"></div>';
 const LINEA_PICCOLA = '<div class="ui-linea"></div>';
 
@@ -96,27 +98,28 @@ test("More: l'avviso, # Info con News e Guida, il divisore grande, # Azioni con 
   assert.equal(quante(html, LINEA_PICCOLA), 4);
   assert.equal(quante(html, GRANDE), 1);
   assert.ok(html.indexOf(INFO) < html.indexOf(GRANDE) && html.indexOf(GRANDE) < html.indexOf(AZIONI));
-  assert.match(html, /<strong>Clone list<\/strong><br>Copies the list into another channel/);
+  assert.match(html, /<strong>Clone<\/strong><br>Copies the list into another channel/);
   assert.match(html, /<strong>Download<\/strong><br>Downloads the list as a \.txt file/);
-  assert.ok(html.includes('class="sc-btn ui-verde" data-k="e-seal" aria-label="Seal list" aria-disabled="true">' +
+  assert.ok(html.includes('class="sc-btn ui-verde" data-k="e-seal" aria-label="Seal" aria-disabled="true">' +
     '<img src="/icons/seal.png" alt="">'));
-  assert.ok(html.includes('class="sc-btn ui-rosso" data-k="e-delete" aria-label="Delete list" ' +
+  assert.match(html, /<strong>Delete<\/strong><br>Deletes the list <strong>Roster &amp; scrims — week 12<\/strong> and/);
+  assert.ok(html.includes('class="sc-btn ui-rosso" data-k="e-delete" aria-label="Delete" ' +
     'aria-disabled="true"><img src="/icons/delete.png" alt="">'));
 });
 
-test('More con la lista bloccata: in Azioni Unlock list, accesa, e Download; niente Seal e Delete', () => {
+test('More con la lista bloccata: in Azioni Unlock, accesa, e Download; niente Seal e Delete', () => {
   const html = htmlDelPannello({ ...statoIniziale(), bloccata: true });
   assert.deepEqual(tasti(html), ['news', 'guide', 'unlock', 'clone', 'download']);
-  assert.ok(html.includes(`${AZIONI}<div class="ui-voce"><div class="ui-td"><strong>Unlock ` +
-    'list</strong><br><span class="sc-mention">@Sam</span> is editing the list: its buttons are off. If they closed ' +
+  assert.ok(html.includes(`${AZIONI}<div class="ui-voce"><div class="ui-td"><strong>Unlock</strong><br>` +
+    '<span class="sc-mention">@Sam</span> is editing the list: its buttons are off. If they closed ' +
     'without saving, turn it back on for everyone here.</div><button type="button" class="sc-btn sc-blue" ' +
-    'data-k="e-unlock" aria-label="Unlock list"><img src="/icons/unlock.png" alt=""></button></div>'), html);
+    'data-k="e-unlock" aria-label="Unlock"><img src="/icons/unlock.png" alt=""></button></div>'), html);
   assert.equal(quante(html, 'aria-disabled="true"'), 3);
   assert.equal(quante(html, LINEA_PICCOLA), 3);
   assert.ok(html.endsWith(CHIUSURA));
 });
 
-test("More dopo Unlock list: l'esito in cima con la sua linea, poi le sezioni, di nuovo Seal e Delete", () => {
+test("More dopo Unlock: l'esito in cima con la sua linea, poi le sezioni, di nuovo Seal e Delete", () => {
   const html = htmlDelPannello(statoIniziale(), true);
   assert.ok(html.includes(`${avvisoIllustrativo()}</div><div class="ui-td ui-esito"><img class="sc-emoji" ` +
     `src="/icons/unlock_blue.png" alt="">  List unlocked: its buttons work again.</div>${LINEA_PICCOLA}${INFO}`), html);
