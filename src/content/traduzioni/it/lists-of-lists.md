@@ -1,7 +1,7 @@
 ---
 title: Lista di liste
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: a63c2055a399
+fonte: 7800f3fa0109
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](#in-the-activity) la disponi trascinando le righe.
@@ -124,8 +124,8 @@ Per questo blocco non c'è **Sblocca**: finisce da solo.
 
 - **Il titolo** è il campo in alto, fino a 90 caratteri.
 - **Trascina** una riga dalla sua maniglia, a sinistra, col mouse o col dito. Da tastiera, porta il fuoco sulla maniglia e usa ↑ e ↓. Una linea mostra dove cade, rientrata quando la lista entra in un gruppo. Un gruppo si porta dietro le sue liste. Una lista lasciata sotto il nome di un gruppo entra nel gruppo; in fondo a un gruppo, spostala verso sinistra per farla uscire.
-- **Aggiungi** una lista da **Liste non usate**: a fianco delle righe su una finestra larga, oppure in un foglio aperto da **+ Lista** sul telefono. Cerca per titolo o canale, poi trascina la lista al suo posto, oppure premi **+** per metterla in fondo.
-- **+ Gruppo** aggiunge un gruppo e ne apre il nome.
+- **Aggiungi** una lista da **Liste non usate**: a fianco delle righe su una finestra larga, oppure sul telefono in un foglio aperto dal pulsante con un foglio e un più, in basso accanto ad **Annulla**. Cerca per titolo o canale, poi trascina la lista al suo posto, oppure premi **+** per metterla in fondo.
+- Il pulsante con una **cartella e un più**, accanto, aggiunge un gruppo e ne apre il nome. I due restano in vista in basso con **Annulla** e **Salva** mentre le righe scorrono.
 - **×** toglie una riga. Una lista torna fra quelle non usate; un gruppo lascia le sue liste fuori dai gruppi.
 
 Qui una riga non va mai a capo: su uno schermo stretto un titolo lungo finisce con «…», e la ↗ dopo resta in vista. Come nel canale, la ↗ ti porta al messaggio della lista, anche in un altro canale: Discord chiede conferma prima di uscire dall'Activity.

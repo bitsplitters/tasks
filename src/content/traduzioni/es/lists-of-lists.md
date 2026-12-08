@@ -1,7 +1,7 @@
 ---
 title: Lista de listas
 description: "Un mensaje que reúne listas de tareas del servidor, también de otros canales, con cuánto está hecho en cada una."
-fonte: a63c2055a399
+fonte: 7800f3fa0109
 ---
 
 Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** es un mensaje que las reúne, sueltas o en grupos, con cuánto está hecho en cada una. Cada línea te lleva a su lista con un clic. En la [Activity](#in-the-activity) la ordenas arrastrando las líneas.
@@ -124,8 +124,8 @@ Este bloqueo no tiene **Desbloquear**: termina solo.
 
 - **El título** es el campo de arriba, de hasta 90 caracteres.
 - **Arrastra** una línea por su asa, a la izquierda, con el ratón o con el dedo. Con el teclado, pon el foco en el asa y usa ↑ y ↓. Una línea muestra dónde cae, con sangría cuando la lista entra en un grupo. Un grupo se lleva sus listas consigo. Una lista que sueltas bajo el nombre de un grupo entra en el grupo; al final de un grupo, muévela a la izquierda para sacarla.
-- **Añade** una lista desde **Listas sin usar**: al lado de las líneas en una ventana ancha, o en una hoja que abre **+ Lista** en el móvil. Busca por título o canal y arrastra la lista a su sitio, o pulsa **+** para ponerla al final.
-- **+ Grupo** añade un grupo y abre su nombre.
+- **Añade** una lista desde **Listas sin usar**: al lado de las líneas en una ventana ancha, o en el móvil en una hoja que abre el botón con una hoja y un más, abajo junto a **Cancelar**. Busca por título o canal y arrastra la lista a su sitio, o pulsa **+** para ponerla al final.
+- El botón con una **carpeta y un más**, a su lado, añade un grupo y abre su nombre. Los dos siguen a la vista abajo con **Cancelar** y **Guardar** mientras las líneas se desplazan.
 - **×** quita una línea. Una lista vuelve a las sin usar; un grupo deja sus listas fuera de los grupos.
 
 Aquí una línea nunca se parte en dos: en una pantalla estrecha, un título largo termina en «…», y la ↗ que lo sigue sigue a la vista. Como en el canal, la ↗ te lleva al mensaje de la lista, también en otro canal: Discord pregunta antes de salir de la Activity.

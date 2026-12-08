@@ -1,7 +1,7 @@
 ---
 title: Liste de listes
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: a63c2055a399
+fonte: 7800f3fa0109
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](#in-the-activity), tu l'organises en faisant glisser les lignes.
@@ -124,8 +124,8 @@ Ce verrou n'a pas de **Déverrouiller** : il se lève tout seul.
 
 - **Le titre** est le champ en haut, jusqu'à 90 caractères.
 - **Fais glisser** une ligne par sa poignée, à gauche, avec la souris ou le doigt. Au clavier, mets le focus sur la poignée et utilise ↑ et ↓. Un trait montre où elle arrive, en retrait quand la liste entre dans un groupe. Un groupe emmène ses listes avec lui. Une liste lâchée sous le nom d'un groupe entre dans le groupe ; à la fin d'un groupe, déplace-la vers la gauche pour l'en sortir.
-- **Ajoute** une liste depuis **Listes inutilisées** : à côté des lignes dans une fenêtre large, ou dans un panneau ouvert par **+ Liste** sur téléphone. Cherche par titre ou par salon, puis fais glisser la liste à sa place, ou appuie sur **+** pour la mettre à la fin.
-- **+ Groupe** ajoute un groupe et ouvre son nom.
+- **Ajoute** une liste depuis **Listes inutilisées** : à côté des lignes dans une fenêtre large, ou sur téléphone dans un panneau ouvert par le bouton avec une feuille et un plus, en bas à côté d'**Annuler**. Cherche par titre ou par salon, puis fais glisser la liste à sa place, ou appuie sur **+** pour la mettre à la fin.
+- Le bouton avec un **dossier et un plus**, à côté, ajoute un groupe et ouvre son nom. Les deux restent visibles en bas avec **Annuler** et **Enregistrer** pendant que les lignes défilent.
 - **×** retire une ligne. Une liste retourne parmi les inutilisées ; un groupe laisse ses listes hors des groupes.
 
 Ici, une ligne ne se coupe jamais en deux : sur un écran étroit, un titre long se termine par «…», et la ↗ qui le suit reste visible. Comme dans le salon, la ↗ t'amène au message de la liste, même dans un autre salon : Discord demande confirmation avant de quitter l'Activity.

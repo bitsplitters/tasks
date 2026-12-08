@@ -1,7 +1,7 @@
 ---
 title: Liste von Listen
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: a63c2055a399
+fonte: 7800f3fa0109
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](#in-the-activity) ordnest du sie an, indem du die Zeilen ziehst.
@@ -124,8 +124,8 @@ Für diese Sperre gibt es kein **Entsperren**: Sie endet von selbst.
 
 - **Der Titel** ist das Feld oben, bis zu 90 Zeichen.
 - **Ziehe** eine Zeile an ihrem Griff links, mit der Maus oder dem Finger. Mit der Tastatur setzt du den Fokus auf den Griff und nimmst ↑ und ↓. Eine Linie zeigt, wo sie landet, eingerückt, wenn die Liste in eine Gruppe kommt. Eine Gruppe nimmt ihre Listen mit. Eine Liste, die du unter dem Namen einer Gruppe loslässt, kommt in die Gruppe; am Ende einer Gruppe ziehst du sie nach links, um sie herauszunehmen.
-- **Füge** eine Liste aus **Nicht verwendete Listen** hinzu: neben den Zeilen in einem breiten Fenster, oder auf dem Handy in einem Blatt, das **+ Liste** öffnet. Suche nach Titel oder Kanal, dann ziehe die Liste an ihren Platz oder drücke **+**, um sie ans Ende zu setzen.
-- **+ Gruppe** fügt eine Gruppe hinzu und öffnet ihren Namen.
+- **Füge** eine Liste aus **Nicht verwendete Listen** hinzu: neben den Zeilen in einem breiten Fenster, oder auf dem Handy in einem Blatt, das der Button mit einem Blatt und einem Plus öffnet, unten neben **Abbrechen**. Suche nach Titel oder Kanal, dann ziehe die Liste an ihren Platz oder drücke **+**, um sie ans Ende zu setzen.
+- Der Button mit einem **Ordner und einem Plus** daneben fügt eine Gruppe hinzu und öffnet ihren Namen. Die beiden bleiben unten mit **Abbrechen** und **Speichern** sichtbar, während die Zeilen scrollen.
 - **×** entfernt eine Zeile. Eine Liste kommt zurück zu den nicht verwendeten; eine Gruppe lässt ihre Listen außerhalb der Gruppen.
 
 Hier bricht eine Zeile nie um: Auf einem schmalen Bildschirm endet ein langer Titel mit «…», und der ↗ dahinter bleibt sichtbar. Wie im Kanal bringt dich der ↗ zur Nachricht der Liste, auch in einem anderen Kanal: Discord fragt nach, bevor du die Activity verlässt.
