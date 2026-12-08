@@ -1,7 +1,7 @@
 ---
 title: Liste von Listen
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: bf3297562817
+fonte: c4c85f3a54d6
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](#in-the-activity) ordnest du sie an, indem du die Zeilen ziehst.
@@ -104,15 +104,15 @@ In der [Activity](/docs/activity/) ordnest du eine Liste von Listen an, ohne zu 
 
 ### Wege hinein
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, unter der Liste von Listen — die Activity öffnet sich direkt darauf.
-- **Die Startseite des Kanals** — die Listen von Listen stehen in **Im Kanal** ganz oben, nach Titel, mit ihrem Symbol und der Zahl ihrer Listen. Tippe auf eine, um sie zu öffnen. Eine, die gerade im Kanal bearbeitet wird, ist zu sehen, öffnet sich aber nicht.
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, unter der Liste von Listen — die Activity öffnet sich direkt darauf, im Editor, wenn sie frei ist.
+- **Die Startseite des Kanals** — die Listen von Listen stehen in **Im Kanal** ganz oben, nach Titel, mit ihrem Symbol und der Zahl ihrer Listen. Tippe auf eine, um sie anzusehen, mit **Bearbeiten** darunter, um sie anzuordnen. Eine, die gerade im Kanal bearbeitet wird, ist zu sehen, öffnet sich aber nicht.
 - **Activity beitreten** <img class="inline-ic" src="/icons/activity.png" alt="" />, unter einer Liste von Listen, die jemand gerade anordnet — du kommst hinein und siehst sie gesperrt, bis die Person fertig ist.
 
 Die Activity gehört zu dem Kanal, aus dem sie geöffnet wird, und ihre Startseite zeigt nur die Listen dieses Kanals: Mit einer Liste von Listen siehst du die Listen des ganzen Servers aus einem einzigen Kanal. Siehe [Bekannte Grenzen](/docs/known-limits/#the-activity).
 
 ### Eine Person nach der anderen
 
-Wer eine freie Liste von Listen öffnet, übernimmt sie, und die Seite wird zum Editor. Die anderen sehen ihre Zeilen schreibgeschützt und immer aktuell, darunter *Marco bearbeitet sie gerade*.
+Wer eine freie Liste von Listen über **Activity** unter ihrer Nachricht öffnet oder **Bearbeiten** drückt, übernimmt sie, und die Seite wird zum Editor. Die anderen sehen ihre Zeilen schreibgeschützt und immer aktuell, darunter *Marco bearbeitet sie gerade*.
 
 Währenddessen behält die Nachricht im Kanal ihre Zeilen und Links, darunter nur **Activity beitreten**, und ihre letzte Zeile sagt *In der Activity in Bearbeitung: Marco*.
 

@@ -1,7 +1,7 @@
 ---
 title: Liste de listes
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: bf3297562817
+fonte: c4c85f3a54d6
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](#in-the-activity), tu l'organises en faisant glisser les lignes.
@@ -104,15 +104,15 @@ L'[Activity](/docs/activity/) est l'endroit où tu organises une liste de listes
 
 ### Comment entrer
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sous la liste de listes — l'Activity s'ouvre directement dessus.
-- **L'accueil du salon** — les listes de listes viennent en premier dans **Dans le salon**, par titre, avec leur icône et le nombre de listes qu'elles contiennent. Touches-en une pour l'ouvrir. Une liste de listes en cours de modification dans le salon s'affiche, mais ne s'ouvre pas.
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sous la liste de listes — l'Activity s'ouvre directement dessus, dans l'éditeur si elle est libre.
+- **L'accueil du salon** — les listes de listes viennent en premier dans **Dans le salon**, par titre, avec leur icône et le nombre de listes qu'elles contiennent. Touches-en une pour la voir, avec **Modifier** dessous pour commencer à l'organiser. Une liste de listes en cours de modification dans le salon s'affiche, mais ne s'ouvre pas.
 - **Rejoindre l'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sous une liste de listes que quelqu'un est en train d'organiser — tu entres et tu la vois verrouillée jusqu'à ce que cette personne ait fini.
 
 L'Activity appartient au salon depuis lequel elle s'ouvre, et son accueil ne montre que les listes de ce salon : la liste de listes est le moyen de voir les listes de tout le serveur depuis un seul salon. Voir [Limites connues](/docs/known-limits/#the-activity).
 
 ### Une personne à la fois
 
-Qui ouvre une liste de listes libre la prend, et la page devient l'éditeur. Les autres voient ses lignes en lecture seule, toujours à jour, avec *En cours de modification par Marco* dessous.
+Qui ouvre une liste de listes libre depuis **Activity** sous son message, ou appuie sur **Modifier**, la prend, et la page devient l'éditeur. Les autres voient ses lignes en lecture seule, toujours à jour, avec *En cours de modification par Marco* dessous.
 
 Pendant ce temps, le message du salon garde ses lignes et ses liens, avec seulement **Rejoindre l'Activity** dessous, et sa dernière ligne dit *En cours de modification dans l'Activity : Marco*.
 

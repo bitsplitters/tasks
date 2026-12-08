@@ -1,7 +1,7 @@
 ---
 title: Lista de listas
 description: "Un mensaje que reúne listas de tareas del servidor, también de otros canales, con cuánto está hecho en cada una."
-fonte: bf3297562817
+fonte: c4c85f3a54d6
 ---
 
 Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** es un mensaje que las reúne, sueltas o en grupos, con cuánto está hecho en cada una. Cada línea te lleva a su lista con un clic. En la [Activity](#in-the-activity) la ordenas arrastrando las líneas.
@@ -104,15 +104,15 @@ La [Activity](/docs/activity/) es donde ordenas una lista de listas sin escribir
 
 ### Cómo entrar
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo la lista de listas — la Activity se abre directamente en ella.
-- **El inicio del canal** — las listas de listas van primero en **En el canal**, por título, con su icono y cuántas listas contienen. Toca una para abrirla. Una que se está editando en el canal se ve, pero no se abre.
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo la lista de listas — la Activity se abre directamente en ella, en el editor si está libre.
+- **El inicio del canal** — las listas de listas van primero en **En el canal**, por título, con su icono y cuántas listas contienen. Toca una para verla, con **Editar** debajo para empezar a organizarla. Una que se está editando en el canal se ve, pero no se abre.
 - **Entrar en la Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo una lista de listas que alguien está ordenando — entras y la ves bloqueada hasta que termine.
 
 La Activity pertenece al canal desde el que se abre, y su inicio solo muestra las listas de ese canal: una lista de listas es la forma de ver las listas de todo el servidor desde un solo canal. Consulta [Límites conocidos](/docs/known-limits/#the-activity).
 
 ### Una persona cada vez
 
-Quien abre una lista de listas libre se la queda, y la página pasa a ser el editor. Los demás ven sus líneas en solo lectura, siempre al día, con *Marco la está editando* debajo.
+Quien abre una lista de listas libre desde **Activity** bajo su mensaje, o pulsa **Editar**, se la queda, y la página pasa a ser el editor. Los demás ven sus líneas en solo lectura, siempre al día, con *Marco la está editando* debajo.
 
 Mientras tanto, el mensaje del canal mantiene sus líneas y enlaces, con solo **Entrar en la Activity** debajo, y su última línea dice *En edición en la Activity: Marco*.
 

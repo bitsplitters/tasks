@@ -1,7 +1,7 @@
 ---
 title: Lista di liste
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: bf3297562817
+fonte: c4c85f3a54d6
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](#in-the-activity) la disponi trascinando le righe.
@@ -104,15 +104,15 @@ L'[Activity](/docs/activity/) è dove disponi una lista di liste senza scrivere:
 
 ### Gli ingressi
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sotto la lista di liste — l'Activity si apre direttamente sulla lista di liste.
-- **La home del canale** — le liste di liste vengono per prime in **Nel canale**, per titolo, con la loro icona e quante liste contengono. Toccane una per aprirla. Una in modifica nel canale si vede, ma non si apre.
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sotto la lista di liste — l'Activity si apre direttamente sulla lista di liste, nell'editor se è libera.
+- **La home del canale** — le liste di liste vengono per prime in **Nel canale**, per titolo, con la loro icona e quante liste contengono. Toccane una per vederla, con sotto **Modifica** per cominciare a disporla. Una in modifica nel canale si vede, ma non si apre.
 - **Entra nell'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sotto una lista di liste che qualcuno sta disponendo — entri e la vedi bloccata finché non ha finito.
 
 L'Activity appartiene al canale da cui si apre: la sua home mostra solo le liste di quel canale. La lista di liste è il modo di vedere le liste di tutto il server da un canale solo. Vedi [Limiti noti](/docs/known-limits/#the-activity).
 
 ### Una persona alla volta
 
-Chi apre una lista di liste libera la prende: la pagina diventa l'editor. Gli altri vedono le sue righe in sola lettura, sempre aggiornate, con *In modifica: Marco* sotto.
+Chi apre una lista di liste libera da **Activity** sotto il suo messaggio, o preme **Modifica**, la prende: la pagina diventa l'editor. Gli altri vedono le sue righe in sola lettura, sempre aggiornate, con *In modifica: Marco* sotto.
 
 Intanto il messaggio nel canale tiene le sue righe e i link, con sotto solo **Entra nell'Activity**; l'ultima riga dice *In modifica nell'Activity: Marco*.
 
