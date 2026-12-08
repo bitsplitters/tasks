@@ -1,7 +1,7 @@
 ---
 title: L'Activity
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: 141a5443b3b9
+fonte: 7e7cda1003cd
 ---
 
 Prova la modalità Activity: più fluida e libera dai limiti dei canali testuali, ideale per sessioni di lavoro più lunghe o collaborative.
@@ -40,6 +40,10 @@ Il pulsante segue le regole del resto della lista, come i [permessi sincronizzat
 
 ## Unirti agli altri
 
+<picture class="screen-steps" data-schermata="activity-join">
+  <img alt="La lista nel canale mentre è nell'Activity: l'ultima riga dice La lista è in lavorazione nell'Activity e sotto la lista c'è solo Entra nell'Activity, col puntatore sopra. Poi la finestra dell'Activity con la stessa lista: in alto 2 persone in questa lista, Sam (tu) e Mia, che era già dentro." />
+</picture>
+
 Finché una lista è nell'Activity, il suo messaggio tiene un solo pulsante, **Entra nell'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> e l'ultima riga dice <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *La lista è in lavorazione nell'Activity*. Funziona anche **Unisciti** di Discord, sul profilo di chi è dentro. Nel frattempo niente cambia la lista dal canale.
 
 Per portare dentro qualcuno, premi **Invita** <img class="inline-ic" src="/icons/invite.png" alt="" />, in alto a destra nella home e in ogni lista. Discord apre la sua finestra, dove scegli gli amici o un canale a cui mandare l'invito.
@@ -53,6 +57,10 @@ Mentre sei nell'Activity, il tuo profilo Discord mostra Team Tasks Manager con *
 Discord te lo chiede prima, nella finestra in cui fai sapere a TTM chi sei. Se rifiuti, l'Activity si apre lo stesso, senza quella riga.
 
 ## La home del canale
+
+<picture class="screen-steps" data-schermata="activity-home">
+  <img alt="La lista nell'Activity, col puntatore su Home, in alto a sinistra. Poi la home del canale, col titolo #scrims: in alto a destra News, Invita e l'ingranaggio, sotto il titolo Nuova lista. In Ora nell'Activity c'è Torneo del sabato con 0/6; in Nel canale ci sono Lega mensile con 3/8 e Premi e sponsor con la casella spuntata e 5/5." />
+</picture>
 
 Quando parti dall'**Avvio app** o da una **chiamata vocale** (vedi [Quattro modi per entrare](#four-ways-in)), TTM apre la home del canale, con il nome del canale come titolo. Thread, post dei forum, canali annunci e stage restano fuori. La home ha tre parti:
 
@@ -69,6 +77,10 @@ La home mostra solo le liste di questo canale, mai quelle degli altri: vedi [Lim
 In alto a destra, qui e in ogni lista, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> apre l'ultima news di TTM. Finché non l'hai letta, una cometa gira intorno al pulsante. Con «riduci animazioni» attivo sul dispositivo, il bordo resta acceso e fermo.
 
 ## Tornare nel canale
+
+<picture class="screen-steps" data-schermata="activity-exit">
+  <img alt="La lista nell'Activity, con 2 persone in questa lista in alto e il puntatore su Esci, l'ultimo pulsante della prima riga. Poi la finestra Esci dall'Activity: Sulla lista sta lavorando anche un'altra persona. Puoi uscire solo tu, lasciando lavorare gli altri, o riportare la lista nel canale per tutti. Sotto c'è quello che resta nel canale: Clona, Download, Sigilla, Elimina, Sblocca e l'import da file. In fondo ci sono Riporta nel canale per tutti ed Esci solo tu, in blu." />
+</picture>
 
 **Esci** riporta la lista quando sei solo. Con altre persone scegli tu:
 
@@ -90,6 +102,10 @@ Un amministratore può comunque **Eliminare**, **Sigillare** o **Rigenerare** un
 Nessuna lista entra nell'Activity e la home nasconde **Nuova lista**. Una lista già dentro diventa di sola lettura finché il database non torna e una striscia offre di riportarla nel canale.
 
 ## Le tue impostazioni
+
+<picture class="screen-steps" data-schermata="activity-settings">
+  <img alt="La lista nell'Activity, col puntatore sull'ingranaggio, in alto a destra. Poi la finestra Impostazioni. Sotto Per te, ovunque c'è Fuso orario sul fuso di Roma, UTC+1, con Scelto da te: vale anche nel canale e in ogni server. Accanto c'è Togli il mio fuso. Sotto Su questo dispositivo ci sono Dimensione del testo e Tema su Come Discord, Righe distanziate con l'interruttore spento, poi Valgono solo per te, su questo dispositivo. In fondo c'è Chiudi." />
+</picture>
 
 L'ingranaggio in alto a destra ha due gruppi. Sotto **Per te, ovunque**, **Fuso orario** è il tuo fuso orario, lo stesso di [/my timezone](/docs/my-timezone/): TTM te lo propone nel canale e in ogni server e **Togli il mio fuso** lo dimentica.
 

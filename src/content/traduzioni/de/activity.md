@@ -1,7 +1,7 @@
 ---
 title: "Die Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: 141a5443b3b9
+fonte: 7e7cda1003cd
 ---
 
 Probiere den Activity-Modus: flüssiger und frei von den Grenzen der Textkanäle, ideal für längere oder gemeinsame Arbeitssitzungen.
@@ -40,6 +40,10 @@ Der Button folgt den Regeln der restlichen Liste, etwa den [synchronisierten Ber
 
 ## Den anderen beitreten
 
+<picture class="screen-steps" data-schermata="activity-join">
+  <img alt="Die Liste im Kanal, während sie in der Activity ist: Die letzte Zeile sagt An dieser Liste wird gerade in der Activity gearbeitet, und unter der Liste gibt es nur Activity beitreten, mit dem Zeiger darauf. Dann das Fenster der Activity mit derselben Liste: oben 2 Personen in dieser Liste, Sam (du) und Mia, die schon drin war." />
+</picture>
+
 Solange eine Liste in der Activity ist, behält ihre Nachricht einen einzigen Button, **Activity beitreten** <img class="inline-ic" src="/icons/activity.png" alt="" />, und die letzte Zeile sagt <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *An dieser Liste wird gerade in der Activity gearbeitet*. Auch das **Beitreten** von Discord im Profil einer Person, die drin ist, funktioniert. In der Zwischenzeit ändert nichts die Liste vom Kanal aus.
 
 Um jemanden dazuzuholen, drücke **Einladen** <img class="inline-ic" src="/icons/invite.png" alt="" />, oben rechts auf der Startseite und in jeder Liste. Discord öffnet sein eigenes Fenster, in dem du Freunde oder einen Kanal wählst, an die die Einladung geht.
@@ -53,6 +57,10 @@ Während du in der Activity bist, zeigt dein Discord-Profil Team Tasks Manager m
 Discord fragt dich vorher, in dem Fenster, in dem du TTM mitteilst, wer du bist. Sagst du nein, öffnet sich die Activity trotzdem, ohne diese Zeile.
 
 ## Die Startseite des Kanals
+
+<picture class="screen-steps" data-schermata="activity-home">
+  <img alt="Die Liste in der Activity, mit dem Zeiger auf Startseite, oben links. Dann die Startseite des Kanals mit dem Titel #scrims, oben rechts News, Einladen und das Zahnrad, unter dem Titel Neue Liste. Unter Jetzt in der Activity steht Samstagsturnier mit 0/6, unter Im Kanal Monatsliga mit 3/8 und Preise und Sponsoren mit abgehaktem Kästchen und 5/5." />
+</picture>
 
 Wenn du vom **App-Launcher** oder aus einem **Sprachanruf** startest (siehe [Vier Wege hinein](#four-ways-in)), öffnet TTM die Startseite des Kanals mit dem Namen des Kanals als Titel. Threads, Forenbeiträge, Ankündigungskanäle und Stages bleiben außen vor. Die Startseite hat drei Teile:
 
@@ -69,6 +77,10 @@ Die Startseite zeigt nur die Listen dieses Kanals, nie die anderer Kanäle: Sieh
 Oben rechts, hier und in jeder Liste, öffnet **News** <img class="inline-ic" src="/icons/news.png" alt="" /> die letzte Neuigkeit von TTM. Solange du sie nicht gelesen hast, läuft ein Komet um den Button. Ist auf dem Gerät «Bewegung reduzieren» aktiv, bleibt der Rand erleuchtet und steht still.
 
 ## Zurück in den Kanal
+
+<picture class="screen-steps" data-schermata="activity-exit">
+  <img alt="Die Liste in der Activity, oben 2 Personen in dieser Liste, mit dem Zeiger auf Verlassen, dem letzten Button der ersten Reihe. Dann das Fenster Activity verlassen: Noch eine Person arbeitet mit dir an der Liste. Du kannst allein gehen, während die anderen weitermachen, oder die Liste für alle in den Kanal zurückbringen. Darunter, was im Kanal bleibt: Klonen, Herunterladen, Versiegeln, Löschen, Entsperren und der Import aus einer Datei. Unten Für alle in den Kanal zurückbringen und, in Blau, Ohne die anderen gehen." />
+</picture>
 
 **Verlassen** bringt die Liste zurück, wenn du allein bist. Mit anderen entscheidest du:
 
@@ -90,6 +102,10 @@ Ein Admin kann eine Liste in der Activity trotzdem über [`/config lists`](/docs
 Keine Liste kommt in die Activity, und die Startseite blendet **Neue Liste** aus. Eine Liste, die schon drin ist, wird schreibgeschützt, bis die Datenbank wieder da ist, und ein Streifen bietet an, sie in den Kanal zurückzubringen.
 
 ## Deine Einstellungen
+
+<picture class="screen-steps" data-schermata="activity-settings">
+  <img alt="Die Liste in der Activity, mit dem Zeiger auf dem Zahnrad, oben rechts. Dann das Fenster Einstellungen. Unter Für dich, überall steht Zeitzone auf der Zeitzone von Rom, UTC+1, mit Von dir gewählt: Sie gilt auch im Kanal und auf jedem Server, daneben Meine Zeitzone entfernen. Unter Auf diesem Gerät stehen Textgröße und Design auf Wie Discord, Zeilen mit Abstand ist aus, dann Nur für dich, auf diesem Gerät. Unten Schließen." />
+</picture>
 
 Das Zahnrad oben rechts hat zwei Gruppen. Unter **Für dich, überall** ist **Zeitzone** deine Zeitzone, dieselbe wie bei [/my timezone](/docs/my-timezone/): TTM schlägt sie dir im Kanal und auch auf jedem Server vor, und **Meine Zeitzone entfernen** vergisst sie.
 

@@ -1,7 +1,7 @@
 ---
 title: "L'Activity"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 141a5443b3b9
+fonte: 7e7cda1003cd
 ---
 
 Essaie le mode Activity : plus fluide et libéré des limites des salons textuels, idéal pour les sessions de travail longues ou collaboratives.
@@ -40,6 +40,10 @@ Le bouton suit les règles du reste de la liste, comme les [permissions synchron
 
 ## Rejoindre les autres
 
+<picture class="screen-steps" data-schermata="activity-join">
+  <img alt="La liste dans le salon pendant qu'elle est dans l'Activity : la dernière ligne dit On travaille sur cette liste dans l'Activity, et sous la liste il n'y a que Rejoindre l'Activity, avec le pointeur dessus. Puis la fenêtre de l'Activity avec la même liste : en haut, 2 personnes dans cette liste, Sam (toi) et Mia, qui était déjà dedans." />
+</picture>
+
 Tant qu'une liste est dans l'Activity, son message garde un seul bouton, **Rejoindre l'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, et la dernière ligne dit <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *On travaille sur cette liste dans l'Activity.* Le **Rejoindre** de Discord, dans le profil d'une personne qui est dedans, marche aussi. Rien ne change la liste depuis le salon pendant ce temps.
 
 Pour faire entrer quelqu'un, appuie sur **Inviter** <img class="inline-ic" src="/icons/invite.png" alt="" />, en haut à droite de l'accueil et de chaque liste. Discord ouvre sa propre fenêtre, où tu choisis des amis ou un salon à qui envoyer l'invitation.
@@ -53,6 +57,10 @@ Pendant que tu es dans l'Activity, ton profil Discord affiche Team Tasks Manager
 Discord te le demande d'abord, dans la fenêtre où tu fais savoir à TTM qui tu es. Si tu refuses, l'Activity s'ouvre quand même, sans cette ligne.
 
 ## L'accueil du salon
+
+<picture class="screen-steps" data-schermata="activity-home">
+  <img alt="La liste dans l'Activity, avec le pointeur sur Accueil, en haut à gauche. Puis l'accueil du salon, avec #scrims pour titre, News, Inviter et l'engrenage en haut à droite, et Nouvelle liste sous le titre. Sous En ce moment dans l'Activity, Tournoi du samedi avec 0/6 ; sous Dans le salon, Ligue mensuelle avec 3/8 et Lots et sponsors avec sa case cochée et 5/5." />
+</picture>
 
 Quand tu pars du **Lanceur d'applications** ou d'un **appel vocal** (voir [Quatre façons d'entrer](#four-ways-in)), TTM ouvre l'accueil du salon, avec le nom du salon pour titre. Les fils, les posts de forum, les salons d'annonces et les salons Stage sont exclus. L'accueil a trois parties :
 
@@ -69,6 +77,10 @@ L'accueil ne montre que les listes de ce salon, jamais celles des autres : voir 
 En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM. Tant que tu ne l'as pas lue, une comète tourne autour du bouton. Avec le réglage « réduire les animations » de l'appareil, la bordure reste allumée et immobile.
 
 ## Retour dans le salon
+
+<picture class="screen-steps" data-schermata="activity-exit">
+  <img alt="La liste dans l'Activity, avec 2 personnes dans cette liste en haut et le pointeur sur Quitter, le dernier bouton de la première rangée. Puis la fenêtre Quitter l'Activity : Une autre personne travaille sur la liste avec toi. Tu peux sortir de ton côté et laisser les autres continuer, ou ramener la liste dans le salon pour tout le monde. Dessous, ce qui reste dans le salon : Cloner, Télécharger, Sceller, Supprimer, Déverrouiller et l'import depuis un fichier. En bas, Ramener dans le salon pour tous et, en bleu, Partir sans les autres." />
+</picture>
 
 **Quitter** ramène la liste quand tu es seul. Avec d'autres personnes, tu choisis :
 
@@ -90,6 +102,10 @@ Un administrateur peut quand même **Supprimer**, **Sceller** ou **Régénérer*
 Aucune liste n'entre dans l'Activity, et l'accueil masque **Nouvelle liste**. Une liste qui y est déjà passe en lecture seule jusqu'au retour de la base de données, et un bandeau propose de la ramener dans le salon.
 
 ## Tes réglages
+
+<picture class="screen-steps" data-schermata="activity-settings">
+  <img alt="La liste dans l'Activity, avec le pointeur sur l'engrenage, en haut à droite. Puis la fenêtre Paramètres. Sous Pour toi, partout, Fuseau horaire est sur le fuseau de Rome, UTC+1, avec Choisi par toi : il vaut aussi dans le salon et sur tous les serveurs, et Retirer mon fuseau à côté. Sous Sur cet appareil, Taille du texte et Thème sont sur Comme Discord, Lignes espacées est désactivé, puis Seulement pour toi, sur cet appareil. En bas, Fermer." />
+</picture>
 
 L'engrenage en haut à droite a deux groupes. Sous **Pour toi, partout**, **Fuseau horaire** est ton fuseau horaire, le même que [/my timezone](/docs/my-timezone/) : TTM le propose dans le salon et sur tous les serveurs aussi, et **Retirer mon fuseau** l'oublie.
 

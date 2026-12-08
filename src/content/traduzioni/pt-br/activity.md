@@ -1,7 +1,7 @@
 ---
 title: "A Activity"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: 141a5443b3b9
+fonte: 7e7cda1003cd
 ---
 
 Experimente o modo Activity: mais fluido e livre dos limites dos canais de texto, ideal para sessões de trabalho mais longas ou colaborativas.
@@ -40,6 +40,10 @@ O botão segue as regras do resto da lista, como as [permissões sincronizadas](
 
 ## Entrar com os outros
 
+<picture class="screen-steps" data-schermata="activity-join">
+  <img alt="A lista no canal enquanto está na Activity: a última linha diz Estão trabalhando nesta lista na Activity, e abaixo da lista só resta Entrar na Activity, com o ponteiro em cima. Depois a janela da Activity com a mesma lista: no alto, 2 pessoas nesta lista, Sam (você) e Mia, que já estava dentro." />
+</picture>
+
 Enquanto uma lista está na Activity, a mensagem dela mantém um único botão, **Entrar na Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, e a última linha diz <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Estão trabalhando nesta lista na Activity*. O **Participar** do Discord, no perfil de quem está dentro, também funciona. Enquanto isso, nada muda a lista a partir do canal.
 
 Para trazer alguém, aperte **Convidar** <img class="inline-ic" src="/icons/invite.png" alt="" />, no canto superior direito do início e de cada lista. O Discord abre a própria janela, onde você escolhe amigos ou um canal para enviar o convite.
@@ -53,6 +57,10 @@ Enquanto você está na Activity, o seu perfil do Discord mostra o Team Tasks Ma
 O Discord pergunta antes, na janela em que você deixa o TTM saber quem você é. Se você disser não, a Activity abre do mesmo jeito, sem essa linha.
 
 ## O início do canal
+
+<picture class="screen-steps" data-schermata="activity-home">
+  <img alt="A lista na Activity, com o ponteiro em Início, no canto superior esquerdo. Depois o início do canal, com #scrims como título, News, Convidar e a engrenagem no canto superior direito, e Nova lista sob o título. Em Agora na Activity está Torneio de sábado com 0/6; em No canal, Liga mensal com 3/8 e Prêmios e patrocinadores com a caixa marcada e 5/5." />
+</picture>
 
 Quando você começa pelo **Iniciador de apps** ou por uma **chamada de voz** (veja [Quatro jeitos de entrar](#four-ways-in)), o TTM abre o início do canal, com o nome do canal como título. Tópicos, posts de fórum, canais de avisos e palcos ficam de fora. O início tem três partes:
 
@@ -69,6 +77,10 @@ O início mostra só as listas deste canal, nunca as de outros: veja [Limites co
 No canto superior direito, aqui e em cada lista, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre a última novidade do TTM. Enquanto você não leu, um cometa gira em volta do botão. Com «reduzir movimento» ativado no dispositivo, a borda fica acesa e parada.
 
 ## De volta ao canal
+
+<picture class="screen-steps" data-schermata="activity-exit">
+  <img alt="A lista na Activity, com 2 pessoas nesta lista no alto e o ponteiro em Sair, o último botão da primeira linha. Depois a janela Sair da Activity: Outra pessoa está trabalhando na lista com você. Você pode sair por conta própria e deixar os outros continuarem, ou levar a lista de volta para o canal para todos. Embaixo, o que fica no canal: Clonar, Download, Selar, Excluir, Desbloquear e a importação de um arquivo. No fim, Levar de volta ao canal para todos e, em azul, Sair sem os outros." />
+</picture>
 
 **Sair** traz a lista de volta quando você está sozinho. Com outras pessoas, você escolhe:
 
@@ -90,6 +102,10 @@ Um administrador ainda pode **Excluir**, **Selar** ou **Regenerar** uma lista na
 Nenhuma lista entra na Activity, e o início esconde **Nova lista**. Uma lista que já está nela fica somente leitura até o banco de dados voltar, e uma faixa oferece levá-la de volta ao canal.
 
 ## Suas configurações
+
+<picture class="screen-steps" data-schermata="activity-settings">
+  <img alt="A lista na Activity, com o ponteiro na engrenagem, no canto superior direito. Depois a janela Configurações. Em Para você, em todo lugar, Fuso horário está no fuso de Roma, UTC+1, com Escolhido por você: vale também no canal e em todos os servidores, e ao lado Remover meu fuso. Em Neste dispositivo, Tamanho do texto e Tema estão em Igual ao Discord, Linhas espaçadas está desligado, e depois Só para você, neste dispositivo. No fim, Fechar." />
+</picture>
 
 A engrenagem no canto superior direito tem dois grupos. Em **Para você, em todo lugar**, **Fuso horário** é o seu fuso horário, o mesmo do [/my timezone](/docs/my-timezone/): o TTM o propõe no canal e também em todos os servidores, e **Remover meu fuso** o esquece.
 

@@ -19,16 +19,16 @@ import ActivityScene from '../components/home/ActivityScene.astro';
 import ChannelScene from '../components/home/ChannelScene.astro';
 import { modaleDelPromemoria, modaleDellaDomanda } from '../components/home/demo/componenti.ts';
 import { usaLingua } from '../components/home/demo/lingua.ts';
-import { markdown } from '../components/home/demo/markdown.ts';
+import { escape, markdown } from '../components/home/demo/markdown.ts';
 import {
   htmlDellaLegenda, htmlDellaRicevuta, htmlDelPannello, htmlDelPonte,
 } from '../components/home/demo/messaggi.ts';
 import {
-  COACHES, LEO, MIA, PROPOSTO, SAM, ZONA, statoIniziale, webhookDellaDemo, type Lista,
+  ADESSO, COACHES, LEO, MIA, NOME_DEL_CANALE, PROPOSTO, SAM, ZONA, statoIniziale, webhookDellaDemo, type Lista,
 } from '../components/home/demo/modello.ts';
 import { legendaDeiNomi } from '../components/home/demo/nomi.ts';
 import {
-  corpoDellaModifica, corpoDellaPulizia, corpoDellaRiapertura, primaDelDialogo,
+  corpoDellaModifica, corpoDellaPulizia, corpoDellaRiapertura, dialogoDellUscita, primaDelDialogo,
 } from '../components/home/demo/primariga.ts';
 import {
   applicaOwner, applicaPromemoria, applicaTag, applicaWebhook, campiDelPromemoria, pulisci, riapri, type Domanda,
@@ -41,6 +41,7 @@ import { riquadroAvviso } from '../components/home/demo/ui/comune.ts';
 import { htmlDelDialogo, type Dialogo } from '../components/home/demo/ui/dialogo.ts';
 import { htmlDelMessaggioDelBot, htmlDellEffimero } from '../components/home/demo/ui/effimero.ts';
 import { htmlDellaModale, type Modale } from '../components/home/demo/ui/modale.ts';
+import { zona } from '../components/home/demo/zone.ts';
 import { avvisoIllustrativo } from '../components/home/scene-data.ts';
 import { LINGUE_PUBBLICATE, type Lingua } from '../i18n/lingue.ts';
 import { esempioDi, listaDEsempio } from './lista-d-esempio.ts';
@@ -63,7 +64,8 @@ const conFatti = (...pos: string[]): Lista => ({
 });
 
 /**
- * Una scena. Il canale: la lista nel messaggio del bot, senza l'intestazione del messaggio; `prepara` dice gli stati da
+ * Una scena. Il canale: la lista nel messaggio del bot, senza l'intestazione del messaggio, o con `nellActivity` com'è
+ * mentre la lista è nell'Activity (Join the Activity e la riga blu); `prepara` dice gli stati da
  * mettere col DOM (`menu`, il selettore aperto; `<tasto>:<colore>`, un pulsante della seconda riga acceso), `punta`
  * l'elemento sotto il puntatore e `modo` dove sta la punta: poco dopo la scritta (`testo`) o sull'icona (`icona`).
  * L'Activity: la finestra di Discord con la pagina, senza il canale sotto; `prepara` dice `pannello:<task>`, il
@@ -81,7 +83,7 @@ interface Taglio { sopra?: true; sotto?: string }
 /** Il fumetto della pagina dell'Activity (Bubble.tsx) sopra l'elemento `su`, col testo già in HTML. */
 interface Bolla { html: string; su: string }
 type Scena =
-  | ({ tipo: 'canale'; lista: Lista } & Puntata)
+  | ({ tipo: 'canale'; lista: Lista; nellActivity?: true } & Puntata)
   | ({ tipo: 'activity'; lista: Lista; taglio?: Taglio; bolla?: Bolla } & Puntata)
   | ({ tipo: 'html'; html: string; classe: string } & Omit<Puntata, 'prepara'>);
 
@@ -199,6 +201,94 @@ const azioneDelPannello = (azione: string): Scena => ({
   modo: 'icona',
 });
 
+/*
+ * The Activity. La home del canale: la lista d'esempio resta nell'Activity con Mia, nel canale ci sono altre due liste,
+ * inventate e intonate a lei, la più usata di recente prima. Le impostazioni: il fuso scelto da chi guarda, il resto
+ * com'è di partenza.
+ */
+const ALTRE_LISTE: Record<Lingua, readonly { titolo: string; fatti: number; totale: number }[]> = Object.fromEntries(
+  ([
+    ['en', 'Monthly league', 'Prizes and sponsors'],
+    ['it', 'Lega mensile', 'Premi e sponsor'],
+    ['de', 'Monatsliga', 'Preise und Sponsoren'],
+    ['fr', 'Ligue mensuelle', 'Lots et sponsors'],
+    ['es-ES', 'Liga mensual', 'Premios y patrocinadores'],
+    ['es-419', 'Liga mensual', 'Premios y patrocinadores'],
+    ['pt-BR', 'Liga mensal', 'Prêmios e patrocinadores'],
+  ] as const).map(([l, prima, seconda]) => [l, [
+    { titolo: prima, fatti: 3, totale: 8 },
+    { titolo: seconda, fatti: 5, totale: 5 },
+  ]]),
+) as Record<Lingua, readonly { titolo: string; fatti: number; totale: number }[]>;
+
+/**
+ * L'icona all'inizio di una riga della home (activity, lol/battery.ts): il gradino arrotonda in giù, almeno 1 con un
+ * task fatto; 0 è la casella vuota, 10 quella spuntata, in mezzo le nove batterie.
+ */
+function batteria(fatti: number, totale: number): string {
+  const gradino = fatti <= 0 ? 0 : fatti >= totale ? 10 : Math.max(1, Math.floor((fatti * 10) / totale));
+  return gradino === 0 ? 'checkbox_empty' : gradino === 10 ? 'checkbox_marked' : `battery_${gradino * 10}`;
+}
+
+/** La rotella (GearIcon.tsx), come in ActivityScene.astro. */
+const ROTELLA = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6" fill="none" ' +
+  'stroke="currentColor" stroke-width="3.2" stroke-dasharray="2.98 2.99" transform="rotate(-11.25 10 10)" />' +
+  '<circle cx="10" cy="10" r="4.6" fill="none" stroke="currentColor" stroke-width="3.6" /></svg>';
+
+/**
+ * La home del canale nella finestra di Discord (Home.tsx, ListsSection.tsx): il canale per titolo, col simbolo come lo
+ * manda il bot, e News, Invita e la rotella; New list; i gruppi, ogni riga con la batteria, il titolo e i task fatti su
+ * tutti. Un task e un subtask contano una casella ciascuno (QuadroDellaHome.Avanzamento).
+ */
+function htmlDellaHome(): string {
+  const nellActivity = {
+    titolo: lista.titolo, fatti: lista.tasks.filter((t) => t.fatto).length, totale: lista.tasks.length,
+  };
+  const riga = (r: { titolo: string; fatti: number; totale: number }) =>
+    `<li><button type="button" class="sf-hriga"><img class="sf-hbatt" src="/icons/${batteria(r.fatti, r.totale)}.png" ` +
+    `alt=""><span class="sf-hmain"><span class="sf-htit">${escape(r.titolo)}</span></span>` +
+    `<span class="sf-hfine">${r.fatti}/${r.totale}</span></button></li>`;
+  const gruppo = (chiave: string, righe: readonly { titolo: string; fatti: number; totale: number }[]) =>
+    `<section class="sf-hsez"><p class="sf-hgruppo">${escape(testo(chiave))}</p>` +
+    `<ul class="sf-hrighe">${righe.map(riga).join('')}</ul></section>`;
+  return '<div class="sc-win" data-open><div class="sc-winbar" aria-hidden="true"><img src="/icons/ttm-avatar.png" ' +
+    'alt=""><span>Team Tasks Manager</span><span class="sc-winx">&times;</span></div>' +
+    '<div class="sc-apage"><div class="sc-apage-in"><div class="sf-hcorpo">' +
+    `<div class="sf-htesta"><p class="sf-htitolo">#${escape(NOME_DEL_CANALE)}</p><div class="sf-hstrum">` +
+    '<div class="sc-atbtns"><button type="button" class="sc-abtn sc-newsbtn"><img src="/icons/news.png" alt=""></button>' +
+    '<button type="button" class="sc-abtn"><img src="/icons/invite.png" alt=""></button>' +
+    `<button type="button" class="sc-abtn sc-gear">${ROTELLA}</button></div></div></div>` +
+    `<div class="sf-hazioni"><button type="button" class="sc-abtn sc-blue">${escape(testo('activity.home.new'))}</button>` +
+    '</div>' + gruppo('activity.home.sessions', [nellActivity]) + gruppo('activity.home.lists', ALTRE_LISTE[lingua]) +
+    '</div></div></div></div>';
+}
+
+/**
+ * Le impostazioni della rotella (SettingsDialog.tsx): Per te, ovunque, col fuso scelto da chi guarda (ZoneSetting: il
+ * campo, da dove viene, Remove my time zone); Su questo dispositivo coi valori di partenza, la dimensione e il tema di
+ * Discord e le righe non distanziate; la nota. I menu sono quelli del dispositivo: chiusi, un campo con la freccia.
+ */
+function corpoDelleImpostazioni(): string {
+  const z = zona(ZONA, ADESSO);
+  const campo = (etichetta: string, controllo: string) =>
+    `<div class="sc-field"><span class="sc-flabel">${escape(testo(etichetta))}</span>${controllo}</div>`;
+  const menu = (scelta: string) => `<div class="sf-menu"><span class="sc-pin">${escape(testo(scelta))}</span></div>`;
+  const paese = z.paese ? `<span class="sc-zcountry">${escape(z.paese)}</span>` : '';
+  return `<p class="sf-gruppo">${escape(testo('activity.settings.group.everywhere'))}</p><div class="sf-fuso">` +
+    campo('activity.settings.zone', '<button type="button" class="sc-pin sc-zfield"><img src="/icons/timeZone.png" ' +
+      `alt="" draggable="false"><span class="sc-zplace"><span class="sc-zcity">${escape(z.citta)}</span>${paese}</span>` +
+      `<span class="sc-zoff">${escape(z.scarto)}</span></button>`) +
+    `<div class="sf-origine"><span class="sc-fdesc">${escape(testo('activity.settings.zone.origin.chosen'))}</span>` +
+    `<button type="button" class="sc-abtn sc-raised">${escape(testo('activity.settings.zone.remove'))}</button></div>` +
+    `</div><p class="sf-gruppo">${escape(testo('activity.settings.group.device'))}</p>` +
+    campo('activity.settings.size', menu('activity.settings.size.discord')) +
+    campo('activity.settings.theme', menu('activity.settings.theme.discord')) +
+    `<div class="sf-interruttore"><span class="sf-intesto"><span class="sc-flabel">${escape(testo('activity.settings.spaced'))}` +
+    `</span><span class="sc-fdesc">${escape(testo('activity.settings.spaced.description'))}</span></span>` +
+    '<span class="sf-switch" aria-hidden="true"></span></div>' +
+    `<div class="ui-dlgtesto">${markdown(testo('activity.settings.note'), contestoDellActivity(statoIniziale(lista)))}</div>`;
+}
+
 interface Composizione {
   /** Il nome dei file: <nome>-desktop.png e <nome>-mobile.png. */
   nome: string;
@@ -228,8 +318,11 @@ const pulsanteDelPannello = (nome: string, l: Lista, pos: string, tasto: string,
   copre: 'puntatore',
 });
 
-/** L'Activity fino alla prima riga, col puntatore su un suo pulsante: la nota di Exit, sotto, resta fuori. */
-const primaRiga = (l: Lista, k: string): Scena => ({
+/**
+ * L'Activity fino a un pulsante della pagina, col puntatore sopra, e 56 px sotto: per quelli della prima riga la nota di
+ * Exit resta fuori; per quelli in cima si vede l'inizio della lista.
+ */
+const pulsanteDellaPagina = (l: Lista, k: string): Scena => ({
   tipo: 'activity', lista: l, punta: `[data-k="a-${k}"]`, modo: 'icona', taglio: { sotto: `[data-k="a-${k}"]` },
 });
 
@@ -301,7 +394,7 @@ const COMPOSIZIONI: Composizione[] = [
   // Edit the list, Clean the list, Reopen all: il pulsante della prima riga → il dialogo, da solo.
   {
     nome: 'activity-edit',
-    a: primaRiga(daModificare, 'edit'),
+    a: pulsanteDellaPagina(daModificare, 'edit'),
     b: dialogo({
       titolo: testo('tasklist.modal.edit.title'),
       corpo: corpoDellaModificaVera(),
@@ -315,7 +408,7 @@ const COMPOSIZIONI: Composizione[] = [
   },
   {
     nome: 'activity-clean',
-    a: primaRiga(daPulire, 'clean'),
+    a: pulsanteDellaPagina(daPulire, 'clean'),
     b: dialogo({
       titolo: testo('tasklist.modal.clean.title'),
       corpo: corpoDellaPulizia(statoIniziale(daPulire), pulizia.completati),
@@ -328,7 +421,7 @@ const COMPOSIZIONI: Composizione[] = [
   },
   {
     nome: 'activity-reopen',
-    a: primaRiga(daRiaprire, 'reopen'),
+    a: pulsanteDellaPagina(daRiaprire, 'reopen'),
     b: dialogo({
       titolo: testo('activity.btn.reopen'),
       corpo: corpoDellaRiapertura(statoIniziale(daRiaprire), riapertura.spuntati, true),
@@ -352,6 +445,40 @@ const COMPOSIZIONI: Composizione[] = [
       tipo: 'activity', lista, prepara: 'tenuto:4', bolla: { html: bollaDelBlocco, su: '[data-k="a-cb-4"]' },
       taglio: { sotto: '[data-k="a-cb-4"]' },
     },
+    copre: 'puntatore',
+  },
+  // The Activity: Back to the channel, Join the others, The home of the channel, Your settings.
+  {
+    // Exit con Mia nella lista → la domanda: uscire da soli o riportare la lista nel canale per tutti.
+    nome: 'activity-exit',
+    a: pulsanteDellaPagina(lista, 'exit'),
+    b: dialogo(dialogoDellUscita(statoIniziale(lista))),
+    copre: 'puntatore',
+  },
+  {
+    // La lista nell'Activity vista dal canale: un pulsante solo, Join the Activity → l'Activity, con Mia già dentro.
+    // Il pulsante è l'ultima cosa della prima scena.
+    nome: 'activity-join',
+    a: { tipo: 'canale', lista, nellActivity: true, punta: '[data-k="b-join"]', modo: 'icona' },
+    b: { tipo: 'activity', lista },
+    copre: 'puntatore',
+  },
+  {
+    // Home in cima alla lista → la home del canale, con la lista che resta nell'Activity con Mia.
+    nome: 'activity-home',
+    a: pulsanteDellaPagina(lista, 'home'),
+    b: { tipo: 'html', classe: 'sf-home', html: htmlDellaHome() },
+    copre: 'puntatore',
+  },
+  {
+    // La rotella in cima alla lista → le impostazioni.
+    nome: 'activity-settings',
+    a: pulsanteDellaPagina(lista, 'settings'),
+    b: dialogo({
+      titolo: testo('activity.settings.title'),
+      corpo: corpoDelleImpostazioni(),
+      piede: [{ id: 'close', testo: testo('activity.dialog.close'), stile: 'grigio' }],
+    }),
     copre: 'puntatore',
   },
   {
@@ -608,6 +735,61 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       .sf-comp .sf-dialogo { border: 0; background: transparent; }
       .sf-dialogo .ui-dlg { width: 440px; box-shadow: none; }
       .sf-dialogo .ui-dlg[data-wide] { width: 446px; }
+      /* La home del canale (Home.css, ListsSection.css) nella finestra di Discord, come l'Activity: il titolo sulla riga
+         dei pulsanti, 20 px fra le parti, i gruppi coi titoli in maiuscolo, una riga per lista. */
+      .sf-comp .sf-home { border: 0; background: transparent; }
+      .sf-home .sc-win { position: relative; inset: auto; width: 480px; box-shadow: none; }
+      .sf-hcorpo { display: flex; flex-direction: column; gap: 20px; }
+      .sf-htesta {
+        display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px 16px;
+      }
+      .sf-htitolo {
+        display: flex; align-items: center; min-height: 30px; min-width: 0; margin: 0; color: var(--dc-text-title);
+        font-size: 20px; font-weight: 600; line-height: 1.3; overflow-wrap: anywhere;
+      }
+      .sf-hstrum {
+        display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 8px 12px; flex: 1 1 0;
+        min-width: min-content;
+      }
+      .sf-hazioni { display: flex; flex-wrap: wrap; gap: 8px; }
+      .sf-hsez { display: flex; flex-direction: column; gap: 8px; }
+      .sf-hgruppo, .sf-gruppo {
+        margin: 0; color: var(--dc-text-muted); font-size: 12px; font-weight: 600; letter-spacing: .02em;
+        text-transform: uppercase;
+      }
+      .sf-hrighe { display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 0; list-style: none; }
+      .sf-hriga {
+        display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 10px 12px; border: 0;
+        border-radius: 8px; background: var(--dc-bg-embed); color: var(--dc-text-strong); font: inherit; text-align: left;
+      }
+      .sf-hbatt { flex: none; align-self: flex-start; width: 1.375em; height: 1.375em; margin-top: 1px; }
+      .sf-hmain { display: flex; flex: 1; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-width: 0; }
+      .sf-htit { min-width: 0; color: var(--dc-text-title); font-weight: 600; overflow-wrap: anywhere; }
+      .sf-hfine {
+        flex: none; min-width: 40px; color: var(--dc-text-muted); font-size: 13px; font-variant-numeric: tabular-nums;
+        text-align: right;
+      }
+      /* Le impostazioni (SettingsDialog.css, ZoneSetting, Field.css .select, Switch.css): i gruppi come i titoli della
+         home, il fuso con da dove viene, i menu del dispositivo chiusi, l'interruttore spento. */
+      .sf-gruppo { margin-top: 4px; }
+      .sf-fuso { display: flex; flex-direction: column; gap: 8px; }
+      .sf-origine { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+      .sf-origine .sc-fdesc { flex: 1 1 200px; }
+      .sf-menu { position: relative; }
+      .sf-menu .sc-pin { display: block; padding-right: 28px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .sf-menu::after {
+        content: ''; position: absolute; top: 50%; right: 11px; width: 7px; height: 7px; margin-top: -5px;
+        border-right: 2px solid var(--dc-text-muted); border-bottom: 2px solid var(--dc-text-muted); transform: rotate(45deg);
+      }
+      .sf-interruttore { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+      .sf-intesto { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+      .sf-switch {
+        position: relative; flex: none; width: 40px; height: 24px; border-radius: 12px; background: var(--dc-text-faint);
+      }
+      .sf-switch::after {
+        content: ''; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%;
+        background: var(--dc-white);
+      }
       .sf-cursore {
         position: absolute; left: 0; top: 0; z-index: 10; width: 24px; height: 24px;
         filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5));
@@ -635,7 +817,9 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
             class="sf-canale" data-ruolo={ruolo} data-prepara={s.prepara} data-punta={s.punta}
             data-modo={s.modo} data-lista={JSON.stringify(s.lista)}
           >
-            <div class="scene"><ChannelScene lista={s.lista} lingua={lingua} newsLetta /></div>
+            <div class="scene">
+              <ChannelScene lista={s.lista} lingua={lingua} newsLetta inActivity={s.nellActivity ?? false} />
+            </div>
           </div>
         ) : s.tipo === 'activity' ? (
           <div

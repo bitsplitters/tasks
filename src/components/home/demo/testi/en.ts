@@ -288,6 +288,23 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   // Il fumetto sulla casella di un task che un altro sta cambiando: l'immagine di Who is editing what
   // (src/video/SchermateFunzioni.astro).
   'activity.lock.task': '{0} {1} is editing this task now: try again when they are done.',
+  // La home del canale e le impostazioni della rotella: le immagini di The Activity (src/video/SchermateFunzioni.astro).
+  'activity.home.new': 'New list',
+  'activity.home.sessions': 'Now in the Activity',
+  'activity.home.lists': 'In the channel',
+  'activity.settings.title': 'Settings',
+  'activity.settings.group.everywhere': 'For you, everywhere',
+  'activity.settings.zone': 'Time zone',
+  'activity.settings.zone.origin.chosen': 'Chosen by you: it applies in the channel and in every server too.',
+  'activity.settings.zone.remove': 'Remove my time zone',
+  'activity.settings.group.device': 'On this device',
+  'activity.settings.size': 'Text size',
+  'activity.settings.size.discord': 'Match Discord',
+  'activity.settings.theme': 'Theme',
+  'activity.settings.theme.discord': 'Match Discord',
+  'activity.settings.spaced': 'Spaced rows',
+  'activity.settings.spaced.description': 'More room around each task, easier to tap on a phone.',
+  'activity.settings.note': '-# Only for you, on this device.',
   'news.voce.stato.daleggere': '● Unread',
   'news.voce.stato.letta': '✓ Read',
   // Dal messaggio al task (2.9.0): le schermate di From a message (src/video/SchermateMessaggio.astro)
