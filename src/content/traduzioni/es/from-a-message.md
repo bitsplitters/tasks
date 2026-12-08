@@ -17,7 +17,7 @@ Ambos funcionan con cualquier mensaje con texto, tuyo o de otra persona. El mens
 
 El mensaje se convierte en una tarea al final de una lista del canal, con un enlace de vuelta al mensaje.
 
-Con **una sola lista** en el canal, la tarea entra directamente en ella. Con **varias listas**, TTM pregunta en cuál: el menú las muestra desde la modificada más recientemente, cada una con cuántas tareas están hechas. Un mensaje que solo ves tú lo confirma, con un botón que lleva a la lista.
+Con **una sola lista** en el canal, la tarea entra directamente en ella. Con **varias listas**, TTM pregunta en cuál: el menú las muestra desde la modificada más recientemente, cada una con cuántas tareas están hechas. Lo dice la notificación en el canal, como para las demás acciones sobre una lista.
 
 **Solo las listas de este canal.** Las listas de otros canales no aparecen. La tarea se queda junto a la conversación de la que nace: quien lee la lista encuentra el mensaje en el mismo canal. Otro canal también puede tener sus propios permisos, con listas que no puedes ver o usar.
 
@@ -27,7 +27,7 @@ La tarea es el texto del mensaje:
 - **Con un enlace de vuelta.** La tarea termina con *(link)*: haz clic para abrir el mensaje. En **Actualización en bloque** se lee `[link](🔗1)`, como cualquier otro [enlace](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Tal como se escribió.** Un `@nombre` escrito a mano, un `#` o una fecha siguen siendo texto: la tarea no tiene propietario ni recordatorio. Las menciones reales de personas y roles se convierten en [etiquetas](/docs/owners-and-tags/#tags) y no se avisa a nadie.
 - **Fechas de Discord escritas.** Una fecha de Discord en el mensaje, como `<t:1765213200:F>`, se convierte en una fecha escrita en tu zona horaria, para que no desaparezca.
-- **Hasta 1000 caracteres**, el máximo de una tarea, enlace incluido. Un mensaje más largo se acorta con «…» y la confirmación te lo dice.
+- **Hasta 1000 caracteres**, el máximo de una tarea, enlace incluido. Un mensaje más largo se acorta con «…» y un mensaje que solo ves tú te lo dice.
 
 La tarea no tiene propietario ni recordatorio: añádelos con la [segunda fila](/docs/channel-tasks/#the-second-row) bajo la lista. La [notificación](/docs/configuration/#notification-mode) sale como con cualquier cambio en la lista. Con el historial activado, una línea en el hilo de la lista dice quién añadió una tarea desde un mensaje.
 

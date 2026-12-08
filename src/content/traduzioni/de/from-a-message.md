@@ -17,7 +17,7 @@ Beide funktionieren mit jeder Nachricht mit Text, deiner oder der einer anderen 
 
 Die Nachricht wird eine Aufgabe am Ende einer Liste des Kanals, mit einem Link zurück zur Nachricht.
 
-Mit **einer einzigen Liste** im Kanal geht die Aufgabe direkt dorthin. Bei **mehreren Listen** fragt TTM, in welche: Das Menü zeigt sie von der zuletzt geänderten an, jede mit der Zahl der erledigten Aufgaben. Eine Nachricht, die nur du siehst, bestätigt es, mit einem Button, der zur Liste führt.
+Mit **einer einzigen Liste** im Kanal geht die Aufgabe direkt dorthin. Bei **mehreren Listen** fragt TTM, in welche: Das Menü zeigt sie von der zuletzt geänderten an, jede mit der Zahl der erledigten Aufgaben. Die Benachrichtigung im Kanal sagt es, wie bei den anderen Aktionen auf einer Liste.
 
 **Nur die Listen dieses Kanals.** Listen anderer Kanäle erscheinen nicht. Die Aufgabe bleibt bei dem Gespräch, aus dem sie kommt: Wer die Liste liest, findet die Nachricht im selben Kanal. Ein anderer Kanal kann außerdem eigene Berechtigungen haben, mit Listen, die du nicht sehen oder nutzen darfst.
 
@@ -27,7 +27,7 @@ Die Aufgabe ist der Text der Nachricht:
 - **Mit einem Link zurück.** Die Aufgabe endet mit *(link)*: Klicke darauf, um die Nachricht zu öffnen. In der **Sammelbearbeitung** steht `[link](🔗1)`, wie bei jedem anderen [Link](/docs/writing-a-list/#links-and-emoji-by-name).
 - **So, wie sie geschrieben wurde.** Ein von Hand getipptes `@Name`, ein `#` oder ein Datum bleiben Text: Die Aufgabe hat weder Besitzer noch Erinnerung. Echte Erwähnungen von Personen und Rollen werden zu [Tags](/docs/owners-and-tags/#tags), und niemand wird benachrichtigt.
 - **Discord-Daten ausgeschrieben.** Ein Discord-Datum in der Nachricht, wie `<t:1765213200:F>`, wird zu einem geschriebenen Datum in deiner Zeitzone, damit es nicht verschwindet.
-- **Bis zu 1000 Zeichen**, das Maximum einer Aufgabe, Link eingeschlossen. Eine längere Nachricht wird mit «…» gekürzt, und die Bestätigung sagt es dir.
+- **Bis zu 1000 Zeichen**, das Maximum einer Aufgabe, Link eingeschlossen. Eine längere Nachricht wird mit «…» gekürzt, und eine Nachricht, die nur du siehst, sagt es dir.
 
 Die Aufgabe hat weder Besitzer noch Erinnerung: Füge sie mit der [zweiten Reihe](/docs/channel-tasks/#the-second-row) unter der Liste hinzu. Die [Benachrichtigung](/docs/configuration/#notification-mode) geht raus wie bei jeder Änderung der Liste. Bei eingeschaltetem Verlauf sagt eine Zeile im Thread der Liste, wer eine Aufgabe aus einer Nachricht hinzugefügt hat.
 

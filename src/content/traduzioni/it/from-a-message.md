@@ -17,7 +17,7 @@ Funzionano con qualsiasi messaggio di testo, tuo o di altri. Il messaggio resta 
 
 Il messaggio diventa un task in fondo a una lista del canale, con un link per tornare al messaggio.
 
-Con **una sola lista** nel canale, il task ci va direttamente. Con **più liste**, TTM chiede quale: il menu le mostra dalla più recente modificata, ciascuna con quanti task sono fatti. Un messaggio che vedi solo tu lo conferma, con un pulsante che porta alla lista.
+Con **una sola lista** nel canale, il task ci va direttamente. Con **più liste**, TTM chiede quale: il menu le mostra dalla più recente modificata, ciascuna con quanti task sono fatti. Lo dice la notifica nel canale, come per le altre azioni su una lista.
 
 **Solo le liste di questo canale.** Le liste degli altri canali non compaiono. Il task resta vicino alla conversazione da cui nasce: chi legge la lista ritrova il messaggio nello stesso canale. Un altro canale può avere anche permessi suoi, con liste che non puoi vedere o usare.
 
@@ -27,7 +27,7 @@ Il task è il testo del messaggio:
 - **Con un link per tornare.** Il task finisce con *(link)*: cliccalo per aprire il messaggio. In **Aggiornamento in blocco** si legge `[link](🔗1)`, come ogni altro [link](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Com'è stato scritto.** Un `@nome` digitato a mano, un `#` o una data restano testo: il task non ha proprietario né promemoria. Le menzioni vere di persone e ruoli diventano [tag](/docs/owners-and-tags/#tags) e nessuno viene avvisato.
 - **Le date di Discord scritte per esteso.** Una data di Discord nel messaggio, come `<t:1765213200:F>`, diventa una data scritta nel tuo fuso orario, così non sparisce.
-- **Fino a 1000 caratteri**, il massimo di un task, link compreso. Un messaggio più lungo viene accorciato con «…» e la conferma te lo dice.
+- **Fino a 1000 caratteri**, il massimo di un task, link compreso. Un messaggio più lungo viene accorciato con «…» e un messaggio che vedi solo tu te lo dice.
 
 Il task non ha proprietario né promemoria: aggiungili con la [seconda riga](/docs/channel-tasks/#the-second-row) sotto la lista. La [notifica](/docs/configuration/#notification-mode) parte come per ogni modifica alla lista. Con la cronologia accesa, una riga nel thread della lista dice chi ha aggiunto un task da un messaggio.
 

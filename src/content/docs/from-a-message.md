@@ -19,7 +19,7 @@ Both work on any message with text, yours or someone else's. The message stays a
 
 The message becomes a task at the bottom of a list in the channel, with a link back to the message.
 
-With **one list** in the channel, the task goes straight into it. With **more lists**, TTM asks which one: the menu shows them from the most recently changed, each with how many tasks are done. A message only you can see confirms it, with a button that takes you to the list.
+With **one list** in the channel, the task goes straight into it. With **more lists**, TTM asks which one: the menu shows them from the most recently changed, each with how many tasks are done. The notification in the channel says so, as for the other actions on a list.
 
 **Only the lists of this channel.** Lists of other channels don't show up. The task stays next to the conversation it comes from: whoever reads the list finds the message in the same channel. Another channel can also have its own permissions, with lists you can't see or use.
 
@@ -29,7 +29,7 @@ The task is the text of the message:
 - **With a link back.** The task ends with *(link)*: click it to open the message. In **Bulk update** it reads `[link](🔗1)`, like any other [link](/docs/writing-a-list/#links-and-emoji-by-name).
 - **As it was written.** An `@name` typed by hand, a `#` or a date stay text: the task gets no owner and no reminder. Real mentions of people and roles become [tags](/docs/owners-and-tags/#tags), and nobody is notified.
 - **Discord dates written out.** A Discord date in the message, such as `<t:1765213200:F>`, becomes a written date in your time zone, so it doesn't vanish.
-- **Up to 1000 characters**, the most a task holds, link included. A longer message is shortened with «…», and the confirmation tells you.
+- **Up to 1000 characters**, the most a task holds, link included. A longer message is shortened with «…», and a message only you can see tells you.
 
 The task has no owner and no reminder: add them with the [second row](/docs/channel-tasks/#the-second-row) under the list. The [notification](/docs/configuration/#notification-mode) goes out as for any change to the list, and with the timeline on, a line in the list's thread says who added a task from a message.
 
