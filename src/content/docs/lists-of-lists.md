@@ -126,8 +126,8 @@ There is no **Unlock** for this lock: it ends by itself.
 
 - **The title** is the field at the top, up to 90 characters.
 - **Drag** a line by its handle, at its left, with the mouse or a finger. On the keyboard, focus the handle and use ↑ and ↓. A line shows where it lands, indented when the list goes into a group. A group brings its lists along. A list dropped under a group's name goes into the group; at the end of a group, move it to the left to take it out.
-- **Add** a list from **Unused lists**: beside the lines on a wide window, or in a sheet opened by **+ List** on a phone. Search by title or channel, then drag the list into place, or press **+** to put it at the bottom.
-- **+ Group** adds a group and opens its name.
+- **Add** a list from **Unused lists**: beside the lines on a wide window, or on a phone in a sheet opened by the button with a sheet and a plus, at the bottom next to **Cancel**. Search by title or channel, then drag the list into place, or press **+** to put it at the bottom.
+- The button with a **folder and a plus**, beside it, adds a group and opens its name. The two stay in sight at the bottom with **Cancel** and **Save** while the lines scroll.
 - **×** takes a line away. A list goes back among the unused ones; a group leaves its lists out of the groups.
 
 A line never wraps here: on a narrow screen, a long title ends with «…», and the ↗ after it stays in sight. As in the channel, the ↗ takes you to the list's message, even in another channel: Discord asks before leaving the Activity.
