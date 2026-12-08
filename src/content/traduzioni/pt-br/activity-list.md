@@ -1,7 +1,7 @@
 ---
 title: "Trabalhando em uma lista na Activity"
 description: "As caixas, a primeira linha, o painel de uma tarefa (Chamar a atenção, Conteúdo, Proprietário, Tag, Lembrete e Webhook) e quem está editando o quê."
-fonte: 3f41a0591808
+fonte: 401373d8f31e
 ---
 
 Dentro da Activity, a lista é uma página própria: uma caixa na frente de cada tarefa, uma linha de botões no alto e um painel para cada tarefa. As regras são as do canal: proprietários, configurações do servidor, limites do plano. O que cada recurso faz: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/), [Ações da lista](/docs/list-actions/).
@@ -29,6 +29,10 @@ Acima da linha, **Início** leva você ao [início do canal](/docs/activity/#the
 Quando uma marcação é recusada, um balão na caixa diz por quê: uma tarefa com proprietário só pode ser marcada por ele e por quem tem *Gerenciar mensagens* no canal (veja [Quem pode marcar uma tarefa](/docs/core-concepts/#who-can-tick-a-task)). Em uma tarefa que outra pessoa está editando, o balão diz quem.
 
 ## O painel de uma tarefa
+
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="A lista na Activity, com o ponteiro no texto da tarefa 4, Transmitir a final. Depois o painel dessa tarefa com Lembrete em azul: um aviso de que ao salvar você vira o proprietário, já que a tarefa não tem um, a data e a hora daqui a dez minutos, o fuso horário de Roma e Salvar." />
+</picture>
 
 **Toque no texto de uma tarefa** para abrir o painel dela, com o título *Escolha o que alterar na tarefa …*. Ele tem os botões da segunda linha do canal, **Chamar a atenção**, **Proprietário**, **Tag**, **Lembrete** e **Webhook**, e **Conteúdo**, que só existe aqui: no canal, o texto de uma tarefa se muda ou se exclui em **Atualização em bloco**. **Chamar a atenção** é um toque, explicado abaixo; cada um dos outros alterna entre três cores:
 

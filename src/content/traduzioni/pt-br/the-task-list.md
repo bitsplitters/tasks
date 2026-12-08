@@ -1,10 +1,19 @@
 ---
 title: "A lista no canal"
 description: "A mensagem da lista em um canal do Discord: o seletor de marcação, a primeira linha de botões, Mais e o que acontece enquanto alguém a edita."
-fonte: 4b0bfdc71aff
+fonte: 6068c433c074
 ---
 
 Quando uma lista existe, o TTM mostra um **seletor de marcação** e **duas linhas de botões** embaixo dela. Quase nada aqui precisa de um comando: basta clicar. A primeira linha age sobre a lista inteira e é explicada aqui. A segunda age sobre uma única tarefa: veja [Editando uma tarefa no canal](/docs/channel-tasks/).
+
+<picture class="screen-steps" data-schermata="list-map">
+  <img alt="A lista Torneio de sábado no Discord, com quatro marcas numeradas à esquerda. O 1 agrupa a linha de ajuda sob as tarefas e a barra de progresso, o 2 aponta para o seletor de marcação, Marcar tarefa, o 3 para a primeira linha de botões, de Activity a Mais, e o 4 para a segunda linha, de Chamar a atenção a Webhook." />
+</picture>
+
+1. [Embaixo da lista](#under-the-list) — a linha de ajuda e a barra de progresso.
+2. [O seletor de marcação](#the-check-selector) — marque uma tarefa ou escolha aquela em que um botão age.
+3. [Linha 1](#row-1--acts-on-the-whole-list) — age sobre a lista inteira, incluindo [Mais](#whats-inside-more).
+4. [Linha 2](#row-2--acts-on-a-single-task) — age sobre uma única tarefa.
 
 ## Embaixo da lista
 
@@ -18,7 +27,11 @@ Enquanto a lista está na [Activity](/docs/activity/), a linha avisa, e **Entrar
 
 ## O seletor de marcação
 
-Acima dos botões fica o **seletor de marcação**: o menu suspenso que mostra o título da lista. Uma lista com mais de 25 tarefas tem dois menus, cada um com o nome da posição da última tarefa dele. Use-o para:
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="O seletor de marcação sob a lista, Marcar tarefa, está aberto: o ponteiro está em 1 Reservar os canais de voz. Depois a lista com essa tarefa marcada e acinzentada, e a barra verde que começa a encher." />
+</picture>
+
+Acima dos botões fica o **seletor de marcação**: o menu suspenso que diz *Marcar tarefa*. Uma lista com mais de 25 tarefas tem dois menus: cada um mostra também a posição da última tarefa dele, por exemplo *Marcar tarefa · ...25*. Use-o para:
 
 1. **Marcar tarefas como concluídas ou pendentes**: marque uma tarefa para concluí-la e desmarque para reabri-la. A caixa dela mostra <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> ou <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />.
 2. **Escolher a tarefa sobre a qual um botão ativo age** (veja [a segunda linha](/docs/channel-tasks/#the-second-row)).
@@ -60,6 +73,10 @@ O bot pergunta em uma mensagem que só você vê: **Reabrir**, **Nova data** ou 
 Se alguém bloquear ou selar a lista antes de você confirmar, nada muda: veja [Quando a lista está bloqueada](#when-the-list-is-locked).
 
 ### O que há dentro de Mais
+
+<picture class="screen-steps" data-schermata="channel-more">
+  <img alt="O ponteiro em Mais, o último botão da primeira linha. Depois o painel que só você vê: Info, com a última novidade, já lida, e o Guia; Ações na lista Torneio de sábado, com Clonar, Download, Selar e Excluir, cada uma com o que faz e o seu botão." />
+</picture>
 
 O Discord permite cinco botões por linha, então as ações de que você precisa menos ficam em um painel que só você vê. Ele tem duas seções, primeiro **Info** e depois **Ações**, e mostra só as opções que você pode usar:
 

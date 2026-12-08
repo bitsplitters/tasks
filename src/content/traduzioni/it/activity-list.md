@@ -1,7 +1,7 @@
 ---
 title: Lavorare su una lista nell'Activity
 description: Le caselle, la prima riga, il pannello di un task (Trillo, Contenuto, Proprietario, Tag, Promemoria e Webhook) e chi sta modificando che cosa.
-fonte: 3f41a0591808
+fonte: 401373d8f31e
 ---
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
@@ -29,6 +29,10 @@ Sopra la riga, **Home** ti porta alla [home del canale](/docs/activity/#the-home
 Quando una spunta viene rifiutata, un fumetto sulla casella ti dice perché: un task con un proprietario può essere spuntato solo dal suo proprietario e da chi ha *Gestisci messaggi* sul canale (vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task)). Su un task che qualcun altro sta modificando, il fumetto dice chi.
 
 ## Il pannello di un task
+
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="La lista nell'Activity, col puntatore sul testo del task 4, Trasmettere la finale. Poi il pannello di quel task con Promemoria blu: un avviso dice che salvando diventerai il proprietario, perché il task non ne ha uno. Sotto ci sono la data e l'ora a dieci minuti da adesso, il fuso orario di Roma e Salva." />
+</picture>
 
 **Tocca il testo di un task** per aprire il suo pannello, intitolato *Scegli che cosa cambiare nel task …*. Ha i pulsanti della seconda riga del canale, **Trillo**, **Proprietario**, **Tag**, **Promemoria** e **Webhook**, più **Contenuto**, che c'è solo qui: nel canale il testo di un task si cambia o si toglie da **Aggiornamento in blocco**. Il **Trillo** è un tocco, spiegato sotto; ognuno degli altri passa per tre colori:
 

@@ -1,7 +1,7 @@
 ---
 title: "Lembretes"
 description: "Associe um horário a uma tarefa para o TTM avisar o proprietário na hora certa: quem recebe, fusos horários, repetições."
-fonte: afba6bd3c989
+fonte: c5c643c7e32c
 ---
 
 Um lembrete faz da tarefa algo que lembra *você*, em vez do contrário. Você o define uma vez, e o TTM cuida dos avisos. Você adiciona um com **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" />: no canal, na segunda linha embaixo da lista; na Activity, no painel de uma tarefa.
@@ -32,6 +32,10 @@ O TTM precisa de um nome oficial de fuso horário, como `Europe/Rome`. Procure o
 ## Como o lembrete chega
 
 Quando chega a hora, o TTM lembra o proprietário da tarefa. O lembrete mostra a tarefa, a data para a qual estava marcado e um botão que leva direto à lista.
+
+<picture class="screen-steps" data-schermata="reminder-dm">
+  <img alt="Uma mensagem direta do TTM: o texto da tarefa, Transmitir a final, depois um cartão com o servidor Game Night, a lista Torneio de sábado, a tarefa 4 em negrito e quando vencia, há 2 minutos. Abaixo estão Feito, um botão com o nome da lista que a abre e o menu Adiar…, aberto, com o ponteiro em 1 hora. Depois a mesma mensagem após a escolha: Eu te lembro de novo em 1 hora, e só o botão para a lista." />
+</picture>
 
 - Se o proprietário é uma **pessoa**, o lembrete é uma **mensagem direta**.
 - Se o proprietário é um **cargo**, é uma **mensagem no canal da lista** que menciona o cargo, como resposta à lista. O Discord avisa todos que têm esse cargo e podem ver o canal.

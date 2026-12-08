@@ -1,7 +1,7 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
 description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: bff3b02c8532
+fonte: 77c007878b68
 ---
 
 Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -120,6 +120,10 @@ Die Menüs **Tag** und **Besitzer** lassen dich mehrere auf einmal wählen. Dies
 Das zählt am meisten bei der Live-Bearbeitung von Tags oder Besitzer: Am Desktop speichert jeder Klick außerhalb des Menüs eine Änderung.
 
 ## Erinnerung
+
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Erinnerung, der vierte Button der zweiten Reihe, ist blau, und das geöffnete Abhak-Menü darüber zeigt Erinnerung bearbeiten: Der Zeiger steht auf 4 Das Finale streamen. Dann das Formular Erinnerung für Aufgabe 4, ausgefüllt mit einer Zeit in zehn Minuten: Tag, Monat, Jahr, Uhrzeit und die Zeitzone Europe/Rome." />
+</picture>
 
 Klicke **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" />, bis er **blau** wird. Wähle dann im Abhak-Menü die Aufgabe: eine, die noch nicht abgehakt ist. TTM öffnet das Formular **Wann**, mit dem Titel *Erinnerung für Aufgabe …*:
 

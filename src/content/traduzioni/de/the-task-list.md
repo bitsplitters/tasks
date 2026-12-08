@@ -1,10 +1,19 @@
 ---
 title: "Die Liste im Kanal"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, während jemand sie bearbeitet."
-fonte: 4b0bfdc71aff
+fonte: 6068c433c074
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
+
+<picture class="screen-steps" data-schermata="list-map">
+  <img alt="Die Liste Samstagsturnier in Discord, mit vier nummerierten Markierungen links. 1 fasst die Hilfezeile unter den Aufgaben und den Fortschrittsbalken zusammen, 2 zeigt auf das Abhak-Menü, Aufgabe abhaken, 3 auf die erste Reihe Buttons, von Activity bis Mehr, und 4 auf die zweite Reihe, von Anstupser bis Webhook." />
+</picture>
+
+1. [Unter der Liste](#under-the-list) — die Hilfezeile und der Fortschrittsbalken.
+2. [Das Abhak-Menü](#the-check-selector) — hake eine Aufgabe ab oder wähle die, auf die ein Button wirkt.
+3. [Reihe 1](#row-1--acts-on-the-whole-list) — wirkt auf die ganze Liste, [Mehr](#whats-inside-more) inklusive.
+4. [Reihe 2](#row-2--acts-on-a-single-task) — wirkt auf eine einzelne Aufgabe.
 
 ## Unter der Liste
 
@@ -18,7 +27,11 @@ Solange die Liste in der [Activity](/docs/activity/) ist, sagt die Zeile es, und
 
 ## Das Abhak-Menü
 
-Über den Buttons sitzt das **Abhak-Menü**: das Dropdown-Menü, das den Titel der Liste zeigt. Eine Liste mit mehr als 25 Aufgaben hat zwei Menüs, jedes beschriftet mit der Position seiner letzten Aufgabe. Damit kannst du:
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="Das Abhak-Menü unter der Liste, Aufgabe abhaken, ist geöffnet: Der Zeiger steht auf 1 Die Sprachkanäle buchen. Dann die Liste mit dieser Aufgabe abgehakt und ausgegraut, und der grüne Balken, der sich zu füllen beginnt." />
+</picture>
+
+Über den Buttons sitzt das **Abhak-Menü**: das Dropdown-Menü mit der Aufschrift *Aufgabe abhaken*. Eine Liste mit mehr als 25 Aufgaben hat zwei Menüs: Jedes zeigt auch die Position seiner letzten Aufgabe, zum Beispiel *Aufgabe abhaken · ...25*. Damit kannst du:
 
 1. **Aufgaben als erledigt oder offen markieren**: Hake eine Aufgabe ab, um sie abzuschließen, nimm den Haken weg, um sie wieder zu öffnen. Ihr Kästchen zeigt <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> oder <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />.
 2. **Die Aufgabe wählen, auf die ein aktiver Button wirkt** (siehe [die zweite Reihe](/docs/channel-tasks/#the-second-row)).
@@ -60,6 +73,10 @@ Der Bot fragt dich in einer Nachricht, die nur du sehen kannst: **Wieder öffnen
 Sperrt oder versiegelt jemand die Liste, bevor du bestätigst, ändert sich nichts: Siehe [Wenn die Liste gesperrt ist](#when-the-list-is-locked).
 
 ### Was in Mehr steckt
+
+<picture class="screen-steps" data-schermata="channel-more">
+  <img alt="Der Zeiger auf Mehr, dem letzten Button der ersten Reihe. Dann das Panel, das nur du siehst: Infos, mit der neuesten Neuigkeit, schon gelesen, und der Anleitung; Aktionen für die Liste Samstagsturnier, mit Klonen, Herunterladen, Versiegeln und Löschen, jeweils mit einer Erklärung und ihrem Button." />
+</picture>
 
 Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du seltener brauchst, in einem Panel, das nur du sehen kannst. Es hat zwei Bereiche, zuerst **Infos**, dann **Aktionen**, und zeigt nur die Einträge, die du nutzen kannst:
 

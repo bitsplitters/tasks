@@ -1,7 +1,7 @@
 ---
 title: "Recordatorios"
 description: "Asocia un horario a una tarea para que TTM avise a su propietario a tiempo: quién lo recibe, zonas horarias, repeticiones."
-fonte: afba6bd3c989
+fonte: c5c643c7e32c
 ---
 
 Un recordatorio convierte una tarea en algo que te recuerda *a ti*, en lugar de al revés. Lo configuras una vez; TTM se encarga de los avisos. Se agrega con **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" />: en el canal, en la segunda fila bajo la lista; en la Activity, en el panel de una tarea.
@@ -32,6 +32,10 @@ TTM necesita un nombre oficial de zona horaria como `Europe/Rome`. Busca el tuyo
 ## Cómo llega el recordatorio
 
 Cuando llega la hora, TTM avisa al propietario de la tarea. El recordatorio muestra la tarea, la fecha para la que estaba fijado y un botón que salta directamente a la lista.
+
+<picture class="screen-steps" data-schermata="reminder-dm">
+  <img alt="Un mensaje directo de TTM: el texto de la tarea, Transmitir la final, y luego una tarjeta con el servidor Game Night, la lista Torneo del sábado, la tarea 4 en negrita y cuándo vencía, hace 2 minutos. Debajo están Hecho, un botón con el nombre de la lista que la abre y el menú Posponer…, abierto, con el puntero sobre 1 hora. Luego el mismo mensaje después de elegir: Te lo recuerdo de nuevo dentro de 1 hora, y solo el botón de la lista." />
+</picture>
 
 - Si el propietario es una **persona**, el recordatorio es un **mensaje directo**.
 - Si el propietario es un **rol**, es un **mensaje en el canal de la lista** que menciona al rol, como respuesta a la lista. Discord avisa a todos los que tienen ese rol y pueden ver el canal.

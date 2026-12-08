@@ -1,7 +1,7 @@
 ---
 title: "Primeros pasos"
 description: "Invita al bot, crea una lista, marca una tarea y pon un recordatorio, en el canal o en la Activity."
-fonte: 542ca14e1b93
+fonte: 657f3c65a98a
 ---
 
 Team Tasks Manager (TTM) permite que tu equipo comparta y administre tareas **sin salir de Discord**. Esta página te lleva de cero a una lista funcionando: crearla, marcar una tarea, poner un recordatorio.
@@ -16,6 +16,10 @@ Ese botón invita a Team Tasks Manager a tu servidor. Conserva los permisos que 
 
 ## 2. Crea tu primera lista
 
+<picture class="screen-steps" data-schermata="create-list-command">
+  <img alt="El menú de comandos de Discord, abierto al escribir / en el cuadro de mensajes: debajo de Team Tasks Manager, el puntero está sobre /crear-lista, Crea y gestiona una nueva lista de tareas. Luego la respuesta de TTM: Cómo escribir tu lista, con una lista de ejemplo, una invitación a probar la Activity y una referencia al Tutorial y a Más → Guía, y dos botones, Crea tu lista y Tutorial." />
+</picture>
+
 Escribe `/` en el cuadro de mensajes y elige el comando, o empieza a escribir su nombre:
 
 ```
@@ -24,7 +28,13 @@ Escribe `/` en el cuadro de mensajes y elige el comando, o empieza a escribir su
 
 Si tu Discord está en otro idioma, el comando tiene un nombre traducido: en inglés es `/create-list`. Todos los nombres están en [Referencia de comandos](/docs/commands/#command-names-in-your-language).
 
-TTM responde con una breve explicación de cómo escribir una lista y un botón **Crea tu lista**. Haz clic en él: se abre un formulario con dos campos, el **título de la lista** y la **lista de actividades**. Escribe una actividad por línea, cada una empezando con un guion `-`. Por ejemplo, con el título *Torneo del sábado*:
+TTM responde con una breve explicación de cómo escribir una lista y un botón **Crea tu lista**.
+
+<picture class="screen-steps" data-schermata="create-list-form">
+  <img alt="La parte de abajo de la respuesta de TTM, con el puntero sobre Crea tu lista. Luego el formulario Crea tu lista de actividades, completado con el ejemplo de abajo: el título Torneo del sábado y una actividad por línea, cada una empezando con un guion, con Reunir las inscripciones y Sortear los equipos más adentro, como subtareas de Preparar las llaves." />
+</picture>
+
+Haz clic en él: se abre un formulario con dos campos, el **título de la lista** y la **lista de actividades**. Escribe una actividad por línea, cada una empezando con un guion `-`. Por ejemplo, con el título *Torneo del sábado*:
 
 ```
 - Reservar los canales de voz
@@ -62,13 +72,21 @@ Ahora elige dónde trabajar en ella. La lista es la misma en los dos lugares, y 
 
 ### Marcar una tarea
 
-Debajo de la lista está el **selector de marcado**, un menú desplegable que muestra el título de la lista, y dos filas de botones. Abre el menú y elige una tarea: su casilla pasa de <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> a <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />, y la lista se actualiza para todos. Elígela otra vez para reabrirla.
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="El selector de marcado debajo de la lista, Marcar tarea, está abierto: el puntero está sobre 1 Reservar los canales de voz. Luego la lista con esa tarea marcada y en gris, y la barra verde que empieza a llenarse." />
+</picture>
+
+Debajo de la lista está el **selector de marcado**, un menú desplegable que dice *Marcar tarea*, y dos filas de botones. Abre el menú y elige una tarea: su casilla pasa de <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> a <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />, y la lista se actualiza para todos. Elígela otra vez para reabrirla.
 
 Marcar un grupo marca también sus subtareas. Según tu [configuración](/docs/configuration/), TTM también puede publicar un breve aviso debajo de la lista y registrar el cambio en un hilo del historial.
 
 <div class="callout"><div class="callout-t">¿No puedes marcar una tarea?</div>Todos los botones de la segunda fila deben estar <strong>apagados</strong>: si uno está azul o rojo, elegir una tarea aplica la acción de ese botón. Y una tarea con propietario solo puede marcarla su propietario, y quien tenga <em>Gestionar mensajes</em> en el canal.</div>
 
 ### Poner un recordatorio
+
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Recordatorio, el cuarto botón de la segunda fila, está azul, y el selector de marcado abierto arriba dice Editar recordatorio: el puntero está sobre 4 Transmitir la final. Luego el formulario Recordatorio para la tarea 4, completado para dentro de diez minutos: día, mes, año, hora y la zona horaria Europe/Rome." />
+</picture>
 
 En la segunda fila:
 
@@ -84,6 +102,10 @@ Cada botón debajo de la lista: [La lista en el canal](/docs/the-task-list/) y [
 
 ## <img class="place-ic is-activity" src="/icons/activity.png" alt="" />4. En la Activity
 
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="La lista en el canal, con el puntero sobre Activity, el primer botón debajo de ella. Luego la ventana de la Activity con la misma lista: una casilla para tocar en cada tarea, arriba las dos personas que están en la lista y, debajo de la lista, sus botones y el aviso de salir con Salir." />
+</picture>
+
 En la Activity trabajas en la lista en una ventana dentro de Discord, con casillas y paneles en lugar de menús. Presiona **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, el primer botón debajo de la lista. Los demás del canal pueden unirse a ti allí. También puedes empezar desde el Lanzador de aplicaciones de Discord o desde una llamada de voz: consulta [Cuatro formas de entrar](/docs/activity/#four-ways-in).
 
 ### Marcar una tarea
@@ -91,6 +113,10 @@ En la Activity trabajas en la lista en una ventana dentro de Discord, con casill
 Toca la casilla de una tarea. La lista se actualiza para todos en la ventana, y un grupo marca también sus subtareas.
 
 ### Poner un recordatorio
+
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="La lista en la Activity, con el puntero sobre el texto de la tarea 4, Transmitir la final. Luego el panel de esa tarea con Recordatorio en azul: un aviso de que al guardar pasas a ser su propietario, porque la tarea no tiene, la fecha y la hora dentro de diez minutos, la zona horaria de Roma y Guardar." />
+</picture>
 
 Toca el texto de una tarea que todavía no esté marcada: se abre su panel. Toca **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" /> una vez: se pone **azul**, y aparecen la fecha, la hora y la zona horaria, fijadas a diez minutos a partir de ahora en la zona horaria de tu dispositivo. Toca **Guardar**.
 

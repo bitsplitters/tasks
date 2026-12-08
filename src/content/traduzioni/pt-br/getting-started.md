@@ -1,7 +1,7 @@
 ---
 title: "Primeiros passos"
 description: "Convide o bot, crie uma lista, depois marque uma tarefa e defina um lembrete — no canal ou na Activity."
-fonte: 542ca14e1b93
+fonte: 657f3c65a98a
 ---
 
 O Team Tasks Manager (TTM) permite que sua equipe compartilhe e gerencie tarefas **sem sair do Discord**. Esta página leva você do zero a uma lista funcionando: criá-la, marcar uma tarefa, definir um lembrete.
@@ -16,6 +16,10 @@ Esse botão convida o Team Tasks Manager para o seu servidor. Mantenha as permis
 
 ## 2. Crie sua primeira lista
 
+<picture class="screen-steps" data-schermata="create-list-command">
+  <img alt="O menu de comandos do Discord, aberto ao digitar / na caixa de mensagem: sob Team Tasks Manager, o ponteiro está em /criar-lista, Crie e gerencie uma nova lista de tarefas. Depois a resposta do TTM: Como escrever sua lista, com uma lista de exemplo, um convite para experimentar a Activity e uma indicação do Tutorial e de Mais → Guia, e dois botões, Crie sua lista e Tutorial." />
+</picture>
+
 Digite `/` na caixa de mensagem e escolha o comando, ou comece a digitar o nome dele:
 
 ```
@@ -24,7 +28,13 @@ Digite `/` na caixa de mensagem e escolha o comando, ou comece a digitar o nome 
 
 Se o seu Discord está em outro idioma, o comando tem um nome traduzido: em italiano é `/crea-lista`. Todos os nomes estão na [Referência de comandos](/docs/commands/#command-names-in-your-language).
 
-O TTM responde com uma explicação curta de como escrever uma lista e um botão **Crie sua lista**. Clique nele: abre um formulário com dois campos, o **título da lista** e a **lista de atividades**. Escreva uma atividade por linha, cada uma começando com um traço `-`. Por exemplo, com o título *Torneio de sábado*:
+O TTM responde com uma explicação curta de como escrever uma lista e um botão **Crie sua lista**.
+
+<picture class="screen-steps" data-schermata="create-list-form">
+  <img alt="A parte de baixo da resposta do TTM, com o ponteiro em Crie sua lista. Depois o formulário Crie sua lista de atividades, preenchido com o exemplo abaixo: o título Torneio de sábado e uma atividade por linha, cada uma começando com um traço, com Coletar as inscrições e Sortear as equipes recuadas como subtarefas de Preparar as chaves." />
+</picture>
+
+Clique nele: abre um formulário com dois campos, o **título da lista** e a **lista de atividades**. Escreva uma atividade por linha, cada uma começando com um traço `-`. Por exemplo, com o título *Torneio de sábado*:
 
 ```
 - Reservar os canais de voz
@@ -62,13 +72,21 @@ Agora escolha onde trabalhar nela. A lista é a mesma nos dois lugares, e ela fi
 
 ### Marque uma tarefa
 
-Sob a lista há o **seletor de marcação**, um menu suspenso que mostra o título da lista, e duas linhas de botões. Abra o menu e escolha uma tarefa: a caixa dela passa de <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> para <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> e a lista se atualiza para todos. Escolha-a de novo para reabri-la.
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="O seletor de marcação sob a lista, Marcar tarefa, está aberto: o ponteiro está em 1 Reservar os canais de voz. Depois a lista com essa tarefa marcada e acinzentada, e a barra verde que começa a encher." />
+</picture>
+
+Sob a lista há o **seletor de marcação**, um menu suspenso que diz *Marcar tarefa*, e duas linhas de botões. Abra o menu e escolha uma tarefa: a caixa dela passa de <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> para <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> e a lista se atualiza para todos. Escolha-a de novo para reabri-la.
 
 Marcar um grupo marca também as subtarefas dele. Conforme as suas [configurações](/docs/configuration/), o TTM também pode publicar um aviso curto sob a lista e registrar a mudança em um tópico de timeline.
 
 <div class="callout"><div class="callout-t">Não consegue marcar uma tarefa?</div>Todos os botões da segunda linha precisam estar <strong>desligados</strong>: se um estiver azul ou vermelho, escolher uma tarefa aplica a ação desse botão. E uma tarefa com proprietário só pode ser marcada pelo proprietário e por quem tem <em>Gerenciar mensagens</em> no canal.</div>
 
 ### Defina um lembrete
+
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Lembrete, o quarto botão da segunda linha, está azul, e o seletor de marcação aberto acima dele diz Editar lembrete: o ponteiro está em 4 Transmitir a final. Depois o formulário Lembrete para a tarefa 4, preenchido para daqui a dez minutos: dia, mês, ano, hora e o fuso horário Europe/Rome." />
+</picture>
 
 Na segunda linha:
 
@@ -84,6 +102,10 @@ Todos os botões sob a lista: [A lista no canal](/docs/the-task-list/) e [Editan
 
 ## <img class="place-ic is-activity" src="/icons/activity.png" alt="" />4. Na Activity
 
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="A lista no canal, com o ponteiro em Activity, o primeiro botão abaixo dela. Depois a janela da Activity com a mesma lista: uma caixa para tocar em cada tarefa, no alto as duas pessoas na lista e, abaixo da lista, os botões dela e o aviso para sair com Sair." />
+</picture>
+
 Na Activity você trabalha na lista em uma janela dentro do Discord, com caixas e painéis no lugar de menus. Aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, o primeiro botão sob a lista. Os outros no canal podem entrar com você. Você também pode começar pelo Iniciador de apps do Discord ou por uma chamada de voz: veja [Quatro jeitos de entrar](/docs/activity/#four-ways-in).
 
 ### Marque uma tarefa
@@ -91,6 +113,10 @@ Na Activity você trabalha na lista em uma janela dentro do Discord, com caixas 
 Toque na caixa de uma tarefa. A lista se atualiza para todos na janela, e um grupo marca as subtarefas dele também.
 
 ### Defina um lembrete
+
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="A lista na Activity, com o ponteiro no texto da tarefa 4, Transmitir a final. Depois o painel dessa tarefa com Lembrete em azul: um aviso de que ao salvar você vira o proprietário, já que a tarefa não tem um, a data e a hora daqui a dez minutos, o fuso horário de Roma e Salvar." />
+</picture>
 
 Toque no texto de uma tarefa que ainda não esteja marcada: o painel dela abre. Toque em **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" /> uma vez: ele fica **azul**, e a data, a hora e o fuso horário aparecem, definidos para dez minutos a partir de agora no fuso do seu dispositivo. Toque em **Salvar**.
 

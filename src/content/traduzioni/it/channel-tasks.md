@@ -1,7 +1,7 @@
 ---
 title: Modificare un task nel canale
 description: La seconda riga di pulsanti sotto la lista — Trillo, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
-fonte: bff3b02c8532
+fonte: 77c007878b68
 ---
 
 La seconda riga sotto la lista agisce su **un task alla volta**: un trillo al suo proprietario, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
@@ -120,6 +120,10 @@ I menu **Tag** e **Proprietario** permettono di sceglierne più d'uno insieme. Q
 Conta soprattutto nella modifica in diretta di tag o proprietario: da desktop, ogni click fuori dal menu salva una modifica.
 
 ## Promemoria
+
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Promemoria, il quarto pulsante della seconda riga, è blu. Il menu di spunta aperto sopra dice Modifica promemoria: il puntatore è su 4 Trasmettere la finale. Poi la finestra Imposta il promemoria per il task 4, compilata a dieci minuti da adesso: giorno, mese, anno, ora e il fuso orario Europe/Rome." />
+</picture>
 
 Clicca **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" /> finché diventa **blu**. Poi scegli il task dal menu di spunta: uno non ancora spuntato. TTM apre la finestra **Quando**, intitolata *Imposta il promemoria per il task …*:
 

@@ -1,10 +1,19 @@
 ---
 title: "La lista en el canal"
 description: "El mensaje de la lista en un canal de Discord: el menú de marcado, la primera fila de botones, Más y qué pasa mientras alguien la edita."
-fonte: 4b0bfdc71aff
+fonte: 6068c433c074
 ---
 
 Cuando una lista existe, TTM muestra un **menú de marcado** y **dos filas de botones** debajo. Casi nada aquí necesita un comando: basta con hacer clic. La primera fila actúa sobre toda la lista y se explica aquí. La segunda actúa sobre una sola tarea: consulta [Editar una tarea en el canal](/docs/channel-tasks/).
+
+<picture class="screen-steps" data-schermata="list-map">
+  <img alt="La lista Torneo del sábado en Discord, con cuatro marcas numeradas a la izquierda. El 1 agrupa la línea de ayuda bajo las tareas y la barra de progreso, el 2 señala el menú de marcado, Marcar tarea, el 3 la primera fila de botones, de Activity a Más, y el 4 la segunda fila, de Zumbido a Webhook." />
+</picture>
+
+1. [Bajo la lista](#under-the-list) — la línea de ayuda y la barra de progreso.
+2. [El menú de marcado](#the-check-selector) — marca una tarea o elige aquella sobre la que actúa un botón.
+3. [Fila 1](#row-1--acts-on-the-whole-list) — actúa sobre toda la lista, [Más](#whats-inside-more) incluido.
+4. [Fila 2](#row-2--acts-on-a-single-task) — actúa sobre una sola tarea.
 
 ## Bajo la lista
 
@@ -18,7 +27,11 @@ Mientras la lista está en la [Activity](/docs/activity/), la línea lo dice y *
 
 ## El menú de marcado
 
-Sobre los botones está el **menú de marcado**: el menú desplegable que muestra el título de la lista. Una lista con más de 25 tareas tiene dos menús, cada uno con la etiqueta de la posición de su última tarea. Sirve para:
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="El menú de marcado bajo la lista, Marcar tarea, está abierto: el puntero está sobre 1 Reservar los canales de voz. Luego la lista con esa tarea marcada y en gris, y la barra verde que empieza a llenarse." />
+</picture>
+
+Sobre los botones está el **menú de marcado**: el menú desplegable que dice *Marcar tarea*. Una lista con más de 25 tareas tiene dos menús: cada uno muestra también la posición de su última tarea, por ejemplo *Marcar tarea · ...25*. Sirve para:
 
 1. **Marcar tareas como hechas o pendientes**: marca una tarea para completarla, desmárcala para reabrirla. Su casilla muestra <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> o <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />.
 2. **Elegir la tarea sobre la que actúa un botón activo** (consulta [la segunda fila](/docs/channel-tasks/#the-second-row)).
@@ -60,6 +73,10 @@ El bot te pregunta en un mensaje que solo tú puedes ver: **Reabrir**, **Nueva f
 Si alguien bloquea o sella la lista antes de que confirmes, no cambia nada: consulta [Cuando la lista está bloqueada](#when-the-list-is-locked).
 
 ### Qué hay dentro de Más
+
+<picture class="screen-steps" data-schermata="channel-more">
+  <img alt="El puntero sobre Más, el último botón de la primera fila. Luego el panel que solo ves tú: Info, con la última novedad, ya leída, y la Guía; Acciones sobre la lista Torneo del sábado, con Clonar, Descargar, Sellar y Eliminar, cada una con lo que hace y su botón." />
+</picture>
 
 Discord permite cinco botones por fila, así que las acciones que necesitas menos a menudo están en un panel que solo tú puedes ver. Tiene dos secciones, primero **Info** y después **Acciones**, y solo muestra las entradas que puedes usar:
 

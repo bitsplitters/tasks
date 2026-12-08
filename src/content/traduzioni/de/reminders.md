@@ -1,7 +1,7 @@
 ---
 title: "Erinnerungen"
 description: "Hänge einer Aufgabe einen Zeitplan an, damit TTM ihren Besitzer rechtzeitig erinnert: wer sie bekommt, Zeitzonen, Wiederholungen."
-fonte: afba6bd3c989
+fonte: c5c643c7e32c
 ---
 
 Eine Erinnerung macht aus einer Aufgabe etwas, das *dich* erinnert, statt umgekehrt. Du setzt sie einmal, und TTM kümmert sich um die Pings. Du fügst eine mit **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> hinzu: im Kanal in der zweiten Reihe unter der Liste, in der Activity im Panel einer Aufgabe.
@@ -32,6 +32,10 @@ TTM braucht den offiziellen Namen einer Zeitzone wie `Europe/Rome`. Den Namen de
 ## Wie die Erinnerung ankommt
 
 Wenn es so weit ist, erinnert TTM den Besitzer der Aufgabe. Die Erinnerung zeigt die Aufgabe, das Datum, für das sie fällig war, und einen Button, der direkt zur Liste springt.
+
+<picture class="screen-steps" data-schermata="reminder-dm">
+  <img alt="Eine Direktnachricht von TTM: der Text der Aufgabe, Das Finale streamen, dann eine Karte mit dem Server Game Night, der Liste Samstagsturnier, Aufgabe 4 in Fett und wann sie fällig war, vor 2 Minuten. Darunter Erledigt, ein Button mit dem Namen der Liste, der sie öffnet, und das geöffnete Menü Verschieben um…, mit dem Zeiger auf 1 Stunde. Dann dieselbe Nachricht nach der Wahl: Ich erinnere dich noch einmal in 1 Stunde, und nur noch der Button zur Liste." />
+</picture>
 
 - Ist der Besitzer eine **Person**, ist die Erinnerung eine **Direktnachricht**.
 - Ist der Besitzer eine **Rolle**, ist sie eine **Nachricht im Kanal der Liste**, die die Rolle erwähnt, als Antwort auf die Liste. Discord benachrichtigt alle, die diese Rolle haben und den Kanal sehen können.

@@ -1,7 +1,7 @@
 ---
 title: Per iniziare
 description: Invita il bot, crea una lista, poi spunta un task e imposta un promemoria, nel canale o nell'Activity.
-fonte: 542ca14e1b93
+fonte: 657f3c65a98a
 ---
 
 Team Tasks Manager (TTM) permette al tuo team di condividere e gestire i task **senza uscire da Discord**. Questa pagina ti porta da zero a una lista funzionante: la crei, spunti un task, imposti un promemoria.
@@ -16,6 +16,10 @@ Quel pulsante invita Team Tasks Manager nel tuo server. Mantieni i permessi che 
 
 ## 2. Crea la tua prima lista
 
+<picture class="screen-steps" data-schermata="create-list-command">
+  <img alt="Il menu dei comandi di Discord, aperto scrivendo / nella casella dei messaggi: sotto Team Tasks Manager il puntatore è su /crea-lista, Crea e gestisci una nuova lista attività. Poi la risposta di TTM: Come scrivere la tua lista, con una lista d'esempio, l'invito a provare l'Activity e i rimandi al Tutorial e ad Altro → Guida. Sotto ci sono due pulsanti, Crea la tua lista e Tutorial." />
+</picture>
+
 Scrivi `/` nella casella dei messaggi e scegli il comando, oppure inizia a scriverne il nome:
 
 ```
@@ -24,7 +28,13 @@ Scrivi `/` nella casella dei messaggi e scegli il comando, oppure inizia a scriv
 
 Se il tuo Discord è in un'altra lingua, il comando ha un nome tradotto: in inglese è `/create-list`. Tutti i nomi sono in [Riferimento dei comandi](/docs/commands/#command-names-in-your-language).
 
-TTM risponde con una breve spiegazione di come si scrive una lista e un pulsante **Crea la tua lista**. Cliccalo: si apre una form con due campi, il **titolo della lista** e la **lista delle attività**. Scrivi un'attività per riga, ognuna che inizia con un trattino `-`. Per esempio, con il titolo *Torneo del sabato*:
+TTM risponde con una breve spiegazione di come si scrive una lista e un pulsante **Crea la tua lista**.
+
+<picture class="screen-steps" data-schermata="create-list-form">
+  <img alt="La parte bassa della risposta di TTM, col puntatore su Crea la tua lista. Poi la form Crea la tua lista attività, compilata con l'esempio qui sotto: il titolo Torneo del sabato e un task per riga, ognuno con un trattino davanti. Raccogliere le iscrizioni e Distribuire le squadre sono rientrati: sono i subtask di Preparare i tabelloni." />
+</picture>
+
+Cliccalo: si apre una form con due campi, il **titolo della lista** e la **lista delle attività**. Scrivi un'attività per riga, ognuna che inizia con un trattino `-`. Per esempio, con il titolo *Torneo del sabato*:
 
 ```
 - Prenotare i canali vocali
@@ -62,13 +72,21 @@ Ora scegli dove lavorarci. La lista è la stessa nei due posti e sta [in un post
 
 ### Spunta un task
 
-Sotto la lista c'è il **menu di spunta**, un menu a tendina che mostra il titolo della lista e due righe di pulsanti. Apri il menu e scegli un task: la sua casella passa da <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> a <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> e la lista si aggiorna per tutti. Sceglilo di nuovo per riaprirlo.
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="Il menu di spunta sotto la lista, Spunta task, è aperto: il puntatore è su 1 Prenotare i canali vocali. Poi la lista con quel task spuntato e in grigio, con la barra verde che comincia a riempirsi." />
+</picture>
+
+Sotto la lista c'è il **menu di spunta**, un menu a tendina che dice *Spunta task*. Sotto il menu ci sono due righe di pulsanti. Apri il menu e scegli un task: la sua casella passa da <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> a <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> e la lista si aggiorna per tutti. Sceglilo di nuovo per riaprirlo.
 
 Spuntare un gruppo spunta anche i suoi subtask. In base alle tue [impostazioni](/docs/configuration/), TTM può anche pubblicare una breve notifica sotto la lista e registrare la modifica in un thread della cronologia.
 
 <div class="callout"><div class="callout-t">Non riesci a spuntare un task?</div>Ogni pulsante della seconda riga deve essere <strong>spento</strong>: se uno è blu o rosso, scegliere un task applica l'azione di quel pulsante. E un task con un proprietario può essere spuntato solo dal proprietario e da chi ha <em>Gestisci messaggi</em> sul canale.</div>
 
 ### Imposta un promemoria
+
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Promemoria, il quarto pulsante della seconda riga, è blu. Il menu di spunta aperto sopra dice Modifica promemoria: il puntatore è su 4 Trasmettere la finale. Poi la finestra Imposta il promemoria per il task 4, compilata a dieci minuti da adesso: giorno, mese, anno, ora e il fuso orario Europe/Rome." />
+</picture>
 
 Nella seconda riga:
 
@@ -84,6 +102,10 @@ Ogni pulsante sotto la lista: [La lista nel canale](/docs/the-task-list/) e [Mod
 
 ## <img class="place-ic is-activity" src="/icons/activity.png" alt="" />4. Nell'Activity
 
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="La lista nel canale, col puntatore su Activity, il primo pulsante sotto la lista. Poi la finestra dell'Activity con la stessa lista: una casella da toccare per ogni task, in alto le due persone nella lista. Sotto la lista ci sono i suoi pulsanti e l'avviso di uscire con Esci." />
+</picture>
+
 Nell'Activity lavori sulla lista in una finestra dentro Discord, con caselle e pannelli al posto dei menu. Premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, il primo pulsante sotto la lista. Gli altri nel canale possono unirsi a te. Puoi partire anche dall'Avvio app di Discord o da una chiamata vocale: vedi [Quattro modi per entrare](/docs/activity/#four-ways-in).
 
 ### Spunta un task
@@ -91,6 +113,10 @@ Nell'Activity lavori sulla lista in una finestra dentro Discord, con caselle e p
 Tocca la casella di un task. La lista si aggiorna per tutti nella finestra e un gruppo spunta anche i suoi subtask.
 
 ### Imposta un promemoria
+
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="La lista nell'Activity, col puntatore sul testo del task 4, Trasmettere la finale. Poi il pannello di quel task con Promemoria blu: un avviso dice che salvando diventerai il proprietario, perché il task non ne ha uno. Sotto ci sono la data e l'ora a dieci minuti da adesso, il fuso orario di Roma e Salva." />
+</picture>
 
 Tocca il testo di un task non ancora spuntato: si apre il suo pannello. Tocca una volta **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" />: diventa **blu** e compaiono la data, l'ora e il fuso orario, impostati a dieci minuti da adesso nel fuso orario del tuo dispositivo. Tocca **Salva**.
 

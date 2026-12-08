@@ -1,7 +1,7 @@
 ---
 title: "Editar una tarea en el canal"
 description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: bff3b02c8532
+fonte: 77c007878b68
 ---
 
 La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -120,6 +120,10 @@ Los menús de **Etiqueta** y **Propietario** permiten elegir varios a la vez. Es
 Esto importa sobre todo en la edición en vivo de etiquetas o del propietario: en la computadora, cada clic fuera del menú guarda un cambio.
 
 ## Recordatorio
+
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Recordatorio, el cuarto botón de la segunda fila, está azul, y el selector de marcado abierto arriba dice Editar recordatorio: el puntero está sobre 4 Transmitir la final. Luego el formulario Recordatorio para la tarea 4, completado para dentro de diez minutos: día, mes, año, hora y la zona horaria Europe/Rome." />
+</picture>
 
 Haz clic en **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" /> hasta que se ponga **azul**. Luego elige la tarea en el selector de marcado: una que aún no esté marcada. TTM abre el formulario **Cuándo**, titulado *Recordatorio para la tarea …*:
 

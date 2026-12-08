@@ -1,7 +1,7 @@
 ---
 title: "Modifier une tâche dans le salon"
 description: "La deuxième rangée de boutons sous la liste — Wizz, Propriétaire, Tag, Rappel et Webhook — avec leurs formulaires et leurs menus."
-fonte: bff3b02c8532
+fonte: 77c007878b68
 ---
 
 La deuxième rangée sous la liste agit sur **une seule tâche à la fois** : un Wizz à son propriétaire, son propriétaire, ses tags, son rappel et son webhook. Cette page montre où cliquer. Ce que fait chaque fonctionnalité, et ses règles : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -120,6 +120,10 @@ Les menus **Tag** et **Propriétaire** te laissent en choisir plusieurs à la fo
 Cela compte surtout dans l'édition en direct des tags ou du propriétaire : sur ordinateur, chaque clic en dehors du menu enregistre un changement.
 
 ## Rappel
+
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Rappel, le quatrième bouton de la deuxième rangée, est bleu, et le menu de cochage ouvert au-dessus indique Modifier le rappel : le pointeur est sur 4 Diffuser la finale. Puis le formulaire Rappel pour la tâche 4, rempli pour dans dix minutes : jour, mois, année, heure et le fuseau horaire Europe/Rome." />
+</picture>
 
 Clique sur **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> jusqu'à ce qu'il soit **bleu**. Choisis ensuite la tâche dans le menu de cochage : une qui n'est pas encore cochée. TTM ouvre le formulaire **Quand**, intitulé *Rappel pour la tâche …* :
 

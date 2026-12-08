@@ -1,7 +1,7 @@
 ---
 title: "Loslegen"
 description: "Lade den Bot ein, erstelle eine Liste, hake dann eine Aufgabe ab und stelle eine Erinnerung ein, im Kanal oder in der Activity."
-fonte: 542ca14e1b93
+fonte: 657f3c65a98a
 ---
 
 Team Tasks Manager (TTM) lässt dein Team Aufgaben teilen und verwalten, **ohne Discord zu verlassen**. Diese Seite führt dich von null zu einer funktionierenden Liste: erstellen, eine Aufgabe abhaken, eine Erinnerung einstellen.
@@ -16,6 +16,10 @@ Dieser Button lädt Team Tasks Manager auf deinen Server ein. Behalte die Berech
 
 ## 2. Erstelle deine erste Liste
 
+<picture class="screen-steps" data-schermata="create-list-command">
+  <img alt="Das Befehlsmenü von Discord, geöffnet mit / im Nachrichtenfeld: Unter Team Tasks Manager steht der Zeiger auf /liste-erstellen, Erstelle und verwalte eine neue Aufgabenliste. Dann die Antwort von TTM: So schreibst du deine Liste, mit einer Beispielliste, einer Einladung, die Activity auszuprobieren, und einem Hinweis auf das Tutorial und auf Mehr → Anleitung, dazu zwei Buttons, Erstelle deine Liste und Tutorial." />
+</picture>
+
 Tippe `/` in das Nachrichtenfeld und wähle den Befehl, oder fang an, seinen Namen zu tippen:
 
 ```
@@ -24,7 +28,13 @@ Tippe `/` in das Nachrichtenfeld und wähle den Befehl, oder fang an, seinen Nam
 
 Ist dein Discord in einer anderen Sprache, hat der Befehl einen übersetzten Namen: Auf Deutsch heißt er `/liste-erstellen`. Alle Namen stehen in der [Befehlsreferenz](/docs/commands/#command-names-in-your-language).
 
-TTM antwortet mit einer kurzen Erklärung, wie man eine Liste schreibt, und einem Button **Erstelle deine Liste**. Klicke darauf: Ein Formular mit zwei Feldern öffnet sich, dem **Titel der Liste** und der **Aufgabenliste**. Schreibe eine Aufgabe pro Zeile, jede beginnt mit einem Strich `-`. Zum Beispiel mit dem Titel *Samstagsturnier*:
+TTM antwortet mit einer kurzen Erklärung, wie man eine Liste schreibt, und einem Button **Erstelle deine Liste**.
+
+<picture class="screen-steps" data-schermata="create-list-form">
+  <img alt="Der untere Teil der Antwort von TTM, mit dem Zeiger auf Erstelle deine Liste. Dann das Formular Erstelle deine Aufgabenliste, ausgefüllt mit dem Beispiel unten: der Titel Samstagsturnier und eine Aufgabe pro Zeile, jede mit einem Strich am Anfang. Die Anmeldungen sammeln und Die Teams setzen sind eingerückt, als Unteraufgaben von Die Turnierbäume vorbereiten." />
+</picture>
+
+Klicke darauf: Ein Formular mit zwei Feldern öffnet sich, dem **Titel der Liste** und der **Aufgabenliste**. Schreibe eine Aufgabe pro Zeile, jede beginnt mit einem Strich `-`. Zum Beispiel mit dem Titel *Samstagsturnier*:
 
 ```
 - Die Sprachkanäle buchen
@@ -62,13 +72,21 @@ Jetzt wähle, wo du damit arbeitest. Die Liste ist an beiden Orten dieselbe, und
 
 ### Eine Aufgabe abhaken
 
-Unter der Liste findest du das **Abhak-Menü**, ein Dropdown-Menü, das den Titel der Liste zeigt, und zwei Reihen Buttons. Öffne das Menü und wähle eine Aufgabe: Ihr Kästchen wechselt von <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> zu <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />, und die Liste aktualisiert sich für alle. Wähle sie noch einmal, um sie wieder zu öffnen.
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="Das Abhak-Menü unter der Liste, Aufgabe abhaken, ist geöffnet: Der Zeiger steht auf 1 Die Sprachkanäle buchen. Dann die Liste mit dieser Aufgabe abgehakt und ausgegraut, und der grüne Balken, der sich zu füllen beginnt." />
+</picture>
+
+Unter der Liste findest du das **Abhak-Menü**, ein Dropdown-Menü mit der Aufschrift *Aufgabe abhaken*, und zwei Reihen Buttons. Öffne das Menü und wähle eine Aufgabe: Ihr Kästchen wechselt von <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> zu <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />, und die Liste aktualisiert sich für alle. Wähle sie noch einmal, um sie wieder zu öffnen.
 
 Wer eine Gruppe abhakt, hakt auch ihre Unteraufgaben ab. Je nach deinen [Einstellungen](/docs/configuration/) postet TTM außerdem eine kurze Benachrichtigung unter der Liste und hält die Änderung in einem Verlaufs-Thread fest.
 
 <div class="callout"><div class="callout-t">Du kannst eine Aufgabe nicht abhaken?</div>Jeder Button in der zweiten Reihe muss <strong>aus</strong> sein: Ist einer blau oder rot, führt die Wahl einer Aufgabe stattdessen die Aktion dieses Buttons aus. Und eine Aufgabe mit Besitzer können nur ihr Besitzer und alle mit <em>Nachrichten verwalten</em> im Kanal abhaken.</div>
 
 ### Eine Erinnerung einstellen
+
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Erinnerung, der vierte Button der zweiten Reihe, ist blau, und das geöffnete Abhak-Menü darüber zeigt Erinnerung bearbeiten: Der Zeiger steht auf 4 Das Finale streamen. Dann das Formular Erinnerung für Aufgabe 4, ausgefüllt mit einer Zeit in zehn Minuten: Tag, Monat, Jahr, Uhrzeit und die Zeitzone Europe/Rome." />
+</picture>
 
 In der zweiten Reihe:
 
@@ -84,6 +102,10 @@ Jeder Button unter der Liste: [Die Liste im Kanal](/docs/the-task-list/) und [Ei
 
 ## <img class="place-ic is-activity" src="/icons/activity.png" alt="" />4. In der Activity
 
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="Die Liste im Kanal, mit dem Zeiger auf Activity, dem ersten Button darunter. Dann das Fenster der Activity mit derselben Liste: ein Kästchen zum Antippen für jede Aufgabe, oben die zwei Personen in der Liste und unter der Liste ihre Buttons und der Hinweis, die Activity mit Verlassen zu beenden." />
+</picture>
+
 In der Activity arbeitest du an der Liste in einem Fenster innerhalb von Discord, mit Kästchen und Panels statt Menüs. Drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, den ersten Button unter der Liste. Die anderen im Kanal können dir dort beitreten. Du kannst auch über den App-Launcher von Discord oder aus einem Sprachanruf starten: siehe [Vier Wege hinein](/docs/activity/#four-ways-in).
 
 ### Eine Aufgabe abhaken
@@ -91,6 +113,10 @@ In der Activity arbeitest du an der Liste in einem Fenster innerhalb von Discord
 Tippe auf das Kästchen einer Aufgabe. Die Liste aktualisiert sich für alle im Fenster, und eine Gruppe hakt auch ihre Unteraufgaben ab.
 
 ### Eine Erinnerung einstellen
+
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="Die Liste in der Activity, mit dem Zeiger auf dem Text von Aufgabe 4, Das Finale streamen. Dann das Panel dieser Aufgabe mit Erinnerung in Blau: ein Hinweis, dass du beim Speichern zum Besitzer wirst, weil die Aufgabe keinen hat, Datum und Uhrzeit in zehn Minuten, die Zeitzone von Rom und Speichern." />
+</picture>
 
 Tippe auf den Text einer Aufgabe, die noch nicht abgehakt ist: Ihr Panel öffnet sich. Tippe einmal auf **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" />: Der Button wird **blau**, und Datum, Uhrzeit und Zeitzone erscheinen, eingestellt auf zehn Minuten ab jetzt in der Zeitzone deines Geräts. Tippe auf **Speichern**.
 

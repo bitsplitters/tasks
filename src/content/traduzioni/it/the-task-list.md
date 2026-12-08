@@ -1,10 +1,19 @@
 ---
 title: La lista nel canale
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede mentre qualcuno la modifica."
-fonte: 4b0bfdc71aff
+fonte: 6068c433c074
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
+
+<picture class="screen-steps" data-schermata="list-map">
+  <img alt="La lista Torneo del sabato in Discord, con quattro segni numerati a sinistra. L'1 raggruppa la riga d'aiuto sotto i task e la barra di avanzamento. Il 2 indica il menu di spunta, Spunta task. Il 3 indica la prima riga di pulsanti, da Activity ad Altro. Il 4 indica la seconda riga, da Trillo a Webhook." />
+</picture>
+
+1. [Sotto la lista](#under-the-list) — la riga d'aiuto e la barra di avanzamento.
+2. [Il menu di spunta](#the-check-selector) — spunta un task o scegli quello su cui agisce un pulsante.
+3. [Riga 1](#row-1--acts-on-the-whole-list) — agisce sull'intera lista, [Altro](#whats-inside-more) compreso.
+4. [Riga 2](#row-2--acts-on-a-single-task) — agisce su un singolo task.
 
 ## Sotto la lista
 
@@ -18,7 +27,11 @@ Mentre la lista è nell'[Activity](/docs/activity/), la riga lo dice e **Entra n
 
 ## Il menu di spunta
 
-Sopra i pulsanti c'è il **menu di spunta**: il menu a tendina che mostra il titolo della lista. Una lista con più di 25 task ha due menu, ciascuno con l'etichetta della posizione del suo ultimo task. Serve a:
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="Il menu di spunta sotto la lista, Spunta task, è aperto: il puntatore è su 1 Prenotare i canali vocali. Poi la lista con quel task spuntato e in grigio, con la barra verde che comincia a riempirsi." />
+</picture>
+
+Sopra i pulsanti c'è il **menu di spunta**: il menu a tendina che dice *Spunta task*. Una lista con più di 25 task ha due menu: ognuno mostra anche la posizione del suo ultimo task, per esempio *Spunta task · ...25*. Serve a:
 
 1. **Segnare i task come fatti o aperti**: spunta un task per completarlo, toglici la spunta per riaprirlo. La sua casella mostra <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> oppure <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />.
 2. **Scegliere il task su cui agisce un pulsante attivo** (vedi [la seconda riga](/docs/channel-tasks/#the-second-row)).
@@ -60,6 +73,10 @@ Il bot ti chiede in un messaggio che solo tu puoi vedere: **Riapri**, **Nuova da
 Se qualcuno blocca o sigilla la lista prima che tu confermi, non cambia niente: vedi [Quando la lista è bloccata](#when-the-list-is-locked).
 
 ### Che cosa c'è in Altro
+
+<picture class="screen-steps" data-schermata="channel-more">
+  <img alt="Il puntatore su Altro, l'ultimo pulsante della prima riga. Poi il pannello che vedi solo tu: Info, con l'ultima news già letta e la Guida; Azioni sulla lista Torneo del sabato, con Clona, Download, Sigilla ed Elimina. Ogni voce dice che cosa fa e ha il suo pulsante." />
+</picture>
 
 Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno spesso stanno in un pannello che solo tu puoi vedere. Ha due sezioni, prima **Info** e poi **Azioni**. Mostra solo le voci che puoi usare:
 

@@ -1,7 +1,7 @@
 ---
 title: Promemoria
 description: "Associa un orario a un task e TTM avvisa il proprietario in tempo: chi lo riceve, i fusi orari, le ripetizioni."
-fonte: afba6bd3c989
+fonte: c5c643c7e32c
 ---
 
 Un promemoria trasforma un task in qualcosa che ricorda *a te* e non il contrario. Lo imposti una volta e TTM si occupa degli avvisi. Lo aggiungi con **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" />: nel canale, nella seconda riga sotto la lista; nell'Activity, nel pannello di un task.
@@ -32,6 +32,10 @@ TTM vuole il nome ufficiale di un fuso orario, come `Europe/Rome`. Cerca il tuo 
 ## Come arriva il promemoria
 
 Quando arriva l'ora, TTM avvisa il proprietario del task. Il promemoria mostra il task, la data per cui era previsto e un pulsante che porta dritto alla lista.
+
+<picture class="screen-steps" data-schermata="reminder-dm">
+  <img alt="Un messaggio diretto di TTM: il testo del task, Trasmettere la finale, poi una scheda col server Game Night, la lista Torneo del sabato, il task 4 in grassetto e quando scadeva, 2 minuti fa. Sotto ci sono Fatto, un pulsante col nome della lista che la apre e il menu Rimanda di…, aperto, col puntatore su 1 ora. Poi lo stesso messaggio dopo la scelta: Te lo ricordo di nuovo tra 1 ora. Resta solo il pulsante della lista." />
+</picture>
 
 - Se il proprietario è una **persona**, il promemoria è un **messaggio diretto**.
 - Se il proprietario è un **ruolo**, è un **messaggio nel canale della lista** che menziona il ruolo, in risposta alla lista. Discord avvisa tutti quelli che hanno quel ruolo e possono vedere il canale.

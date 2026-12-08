@@ -1,7 +1,7 @@
 ---
 title: "Travailler sur une liste dans l'Activity"
 description: "Les cases, la première rangée, le panneau d'une tâche (Wizz, Contenu, Propriétaire, Tag, Rappel et Webhook) et qui modifie quoi."
-fonte: 3f41a0591808
+fonte: 401373d8f31e
 ---
 
 Dans l'Activity, la liste est une page à part : une case devant chaque tâche, une rangée de boutons en haut et un panneau pour chaque tâche. Les règles sont celles du salon : propriétaires, réglages du serveur, limites de l'offre. Ce que fait chaque fonctionnalité : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/), [Actions sur la liste](/docs/list-actions/).
@@ -29,6 +29,10 @@ Au-dessus de la rangée, **Accueil** t'emmène à l'[accueil du salon](/docs/act
 Quand un cochage est refusé, une bulle sur la case t'en donne la raison : une tâche qui a un propriétaire ne peut être cochée que par son propriétaire, et par ceux qui ont *Gérer les messages* sur le salon (voir [Qui peut cocher une tâche](/docs/core-concepts/#who-can-tick-a-task)). Sur une tâche que quelqu'un d'autre modifie, la bulle dit qui.
 
 ## Le panneau d'une tâche
+
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="La liste dans l'Activity, avec le pointeur sur le texte de la tâche 4, Diffuser la finale. Puis le panneau de cette tâche avec Rappel en bleu : une note indique qu'en enregistrant tu en deviens le propriétaire, puisque la tâche n'en a pas, puis la date et l'heure dans dix minutes, le fuseau horaire de Rome et Enregistrer." />
+</picture>
 
 **Touche le texte d'une tâche** pour ouvrir son panneau, intitulé *Choisis ce que tu veux modifier dans la tâche …*. Il a les boutons de la deuxième rangée du salon, **Wizz**, **Propriétaire**, **Tag**, **Rappel** et **Webhook**, et **Contenu**, qui n'existe qu'ici : dans le salon, le texte d'une tâche se change ou se supprime dans **Mise à jour groupée**. Le **Wizz** est un simple toucher, expliqué plus bas ; chacun des autres passe par trois couleurs :
 

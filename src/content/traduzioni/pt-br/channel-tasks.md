@@ -1,7 +1,7 @@
 ---
 title: "Editando uma tarefa no canal"
 description: "A segunda linha de botões sob a lista — Chamar a atenção, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
-fonte: bff3b02c8532
+fonte: 77c007878b68
 ---
 
 A segunda linha sob a lista age sobre **uma tarefa por vez**: uma chamada de atenção ao proprietário, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -120,6 +120,10 @@ Os menus de **Tag** e **Proprietário** deixam você escolher vários de uma vez
 Isso importa mais na edição ao vivo de tags ou do proprietário: no computador, cada clique fora do menu salva uma mudança.
 
 ## Lembrete
+
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Lembrete, o quarto botão da segunda linha, está azul, e o seletor de marcação aberto acima dele diz Editar lembrete: o ponteiro está em 4 Transmitir a final. Depois o formulário Lembrete para a tarefa 4, preenchido para daqui a dez minutos: dia, mês, ano, hora e o fuso horário Europe/Rome." />
+</picture>
 
 Clique em **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" /> até ficar **azul**. Depois escolha a tarefa no seletor de marcação: uma que ainda não esteja marcada. O TTM abre o formulário **Quando**, com o título *Lembrete para a tarefa …*:
 

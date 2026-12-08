@@ -1,7 +1,7 @@
 ---
 title: "An einer Liste in der Activity arbeiten"
 description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser, Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
-fonte: 3f41a0591808
+fonte: 401373d8f31e
 ---
 
 In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
@@ -29,6 +29,10 @@ Diese Buttons wirken auf die ganze Liste.
 Wird ein Haken abgelehnt, sagt dir eine Sprechblase am Kästchen, warum: Eine Aufgabe mit Besitzer können nur ihr Besitzer und alle mit *Nachrichten verwalten* im Kanal abhaken (siehe [Wer eine Aufgabe abhaken darf](/docs/core-concepts/#who-can-tick-a-task)). Bei einer Aufgabe, die jemand anderes bearbeitet, sagt die Sprechblase, wer.
 
 ## Das Panel einer Aufgabe
+
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="Die Liste in der Activity, mit dem Zeiger auf dem Text von Aufgabe 4, Das Finale streamen. Dann das Panel dieser Aufgabe mit Erinnerung in Blau: ein Hinweis, dass du beim Speichern zum Besitzer wirst, weil die Aufgabe keinen hat, Datum und Uhrzeit in zehn Minuten, die Zeitzone von Rom und Speichern." />
+</picture>
 
 **Tippe auf den Text einer Aufgabe**, um ihr Panel zu öffnen, mit dem Titel *Wähle, was du an Aufgabe … ändern möchtest*. Es hat die Buttons der zweiten Reihe des Kanals, **Anstupser**, **Besitzer**, **Tag**, **Erinnerung** und **Webhook**, und dazu **Inhalt**, den es nur hier gibt: Im Kanal änderst oder löschst du den Text einer Aufgabe in der **Sammelbearbeitung**. Der **Anstupser** ist ein Tippen, unten erklärt; jeder der anderen wechselt durch drei Farben:
 

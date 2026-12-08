@@ -1,7 +1,7 @@
 ---
 title: "Rappels"
 description: "Associe un horaire à une tâche pour que TTM prévienne son propriétaire à temps : qui le reçoit, les fuseaux horaires, les répétitions."
-fonte: afba6bd3c989
+fonte: c5c643c7e32c
 ---
 
 Un rappel fait d'une tâche quelque chose qui te rappelle *à toi*, et non l'inverse. Tu le définis une fois, et TTM s'occupe des alertes. Tu en ajoutes un avec **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> : dans le salon, dans la deuxième rangée sous la liste ; dans l'Activity, dans le panneau d'une tâche.
@@ -32,6 +32,10 @@ TTM a besoin d'un nom de fuseau horaire officiel comme `Europe/Paris`. Cherche l
 ## Comment arrive le rappel
 
 Quand l'heure arrive, TTM prévient le propriétaire de la tâche. Le rappel montre la tâche, la date pour laquelle il était prévu et un bouton qui renvoie directement à la liste.
+
+<picture class="screen-steps" data-schermata="reminder-dm">
+  <img alt="Un message privé de TTM : le texte de la tâche, Diffuser la finale, puis une carte avec le serveur Game Night, la liste Tournoi du samedi, la tâche 4 en gras et son échéance, il y a 2 minutes. En dessous, Fait, un bouton au nom de la liste qui l'ouvre et le menu Reporter…, ouvert, avec le pointeur sur 1 heure. Puis le même message après le choix : Je te le rappelle de nouveau dans 1 heure, et seulement le bouton vers la liste." />
+</picture>
 
 - Si le propriétaire est une **personne**, le rappel est un **message privé**.
 - Si le propriétaire est un **rôle**, c'est un **message dans le salon de la liste** qui mentionne le rôle, en réponse à la liste. Discord prévient tous ceux qui ont ce rôle et peuvent voir le salon.

@@ -1,7 +1,7 @@
 ---
 title: "La Activity"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 1c56c1bf0c59
+fonte: 141a5443b3b9
 ---
 
 Prueba el modo Activity: más fluido y libre de los límites de los canales de texto, ideal para sesiones de trabajo largas o colaborativas.
@@ -20,6 +20,10 @@ Esta página trata de cómo entrar y salir. Cómo trabajas en la lista una vez d
 El Lanzador de aplicaciones y la llamada de voz abren el inicio del canal, con todas sus listas: allí eliges una, o creas una nueva.
 
 ## Abrir una lista en la Activity
+
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="La lista en el canal, con el puntero sobre Activity, el primer botón debajo de ella. Luego la ventana de la Activity con la misma lista: una casilla para tocar en cada tarea, arriba las dos personas que están en la lista y, debajo de la lista, sus botones y el aviso de salir con Salir." />
+</picture>
 
 Presiona **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, el primer botón de la [primera fila](/docs/the-task-list/#row-1--acts-on-the-whole-list), en un canal de texto o en el chat de un canal de voz. Una lista más antigua recibe el botón la primera vez que cambia.
 

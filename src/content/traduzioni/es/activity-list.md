@@ -1,7 +1,7 @@
 ---
 title: "Trabajar con una lista en la Activity"
 description: "Las casillas, la primera fila, el panel de una tarea (Zumbido, Contenido, Propietario, Etiqueta, Recordatorio y Webhook) y quién está editando qué."
-fonte: 3f41a0591808
+fonte: 401373d8f31e
 ---
 
 Dentro de la Activity la lista es una página propia: una casilla delante de cada tarea, una fila de botones arriba y un panel para cada tarea. Las reglas son las del canal: propietarios, ajustes del servidor, límites del plan. Qué hace cada función: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/), [Acciones sobre la lista](/docs/list-actions/).
@@ -29,6 +29,10 @@ Sobre la fila, **Inicio** te lleva al [inicio del canal](/docs/activity/#the-hom
 Cuando se rechaza un marcado, un globo sobre la casilla te dice por qué: una tarea con propietario solo puede marcarla su propietario y quien tenga *Gestionar mensajes* en el canal (consulta [Quién puede marcar una tarea](/docs/core-concepts/#who-can-tick-a-task)). En una tarea que otra persona está editando, el globo dice quién.
 
 ## El panel de una tarea
+
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="La lista en la Activity, con el puntero sobre el texto de la tarea 4, Retransmitir la final. Luego el panel de esa tarea con Recordatorio en azul: un aviso de que al guardar pasas a ser su propietario, porque la tarea no tiene, la fecha y la hora dentro de diez minutos, la zona horaria de Roma y Guardar." />
+</picture>
 
 **Toca el texto de una tarea** para abrir su panel, titulado *Elige qué cambiar en la tarea …*. Tiene los botones de la segunda fila del canal, **Zumbido**, **Propietario**, **Etiqueta**, **Recordatorio** y **Webhook**, y **Contenido**, que solo existe aquí: en el canal, el texto de una tarea se cambia o se quita en **Actualización en bloque**. El **Zumbido** es un toque, explicado abajo; cada uno de los demás pasa por tres colores:
 

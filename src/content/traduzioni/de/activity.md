@@ -1,7 +1,7 @@
 ---
 title: "Die Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: 1c56c1bf0c59
+fonte: 141a5443b3b9
 ---
 
 Probiere den Activity-Modus: flüssiger und frei von den Grenzen der Textkanäle, ideal für längere oder gemeinsame Arbeitssitzungen.
@@ -20,6 +20,10 @@ Diese Seite handelt vom Hinein- und Hinausgehen. Wie du in der Liste arbeitest, 
 Der App-Launcher und der Sprachanruf öffnen die Startseite des Kanals mit allen seinen Listen: Dort wählst du eine aus oder erstellst eine neue.
 
 ## Eine Liste in der Activity öffnen
+
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="Die Liste im Kanal, mit dem Zeiger auf Activity, dem ersten Button darunter. Dann das Fenster der Activity mit derselben Liste: ein Kästchen zum Antippen für jede Aufgabe, oben die zwei Personen in der Liste und unter der Liste ihre Buttons und der Hinweis, die Activity mit Verlassen zu beenden." />
+</picture>
 
 Drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, den ersten Button der [ersten Reihe](/docs/the-task-list/#row-1--acts-on-the-whole-list), in einem Textkanal oder im Chat eines Sprachkanals. Eine ältere Liste bekommt den Button, sobald sie sich zum ersten Mal ändert.
 

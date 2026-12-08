@@ -1,10 +1,19 @@
 ---
 title: "La liste dans le salon"
 description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe pendant que quelqu'un la modifie."
-fonte: 4b0bfdc71aff
+fonte: 6068c433c074
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
+
+<picture class="screen-steps" data-schermata="list-map">
+  <img alt="La liste Tournoi du samedi dans Discord, avec quatre repères numérotés à gauche. 1 regroupe la ligne d'aide sous les tâches et la barre de progression, 2 pointe vers le menu de cochage, Cocher une tâche, 3 vers la première rangée de boutons, d'Activity à Autre, et 4 vers la deuxième rangée, de Wizz à Webhook." />
+</picture>
+
+1. [Sous la liste](#under-the-list) — la ligne d'aide et la barre de progression.
+2. [Le menu de cochage](#the-check-selector) — coche une tâche ou choisis celle sur laquelle agit un bouton.
+3. [Rangée 1](#row-1--acts-on-the-whole-list) — agit sur toute la liste, [Autre](#whats-inside-more) compris.
+4. [Rangée 2](#row-2--acts-on-a-single-task) — agit sur une seule tâche.
 
 ## Sous la liste
 
@@ -18,7 +27,11 @@ Tant que la liste est dans l'[Activity](/docs/activity/), la ligne le dit, et **
 
 ## Le menu de cochage
 
-Au-dessus des boutons se trouve le **menu de cochage** : le menu déroulant qui affiche le titre de la liste. Une liste de plus de 25 tâches a deux menus, chacun étiqueté avec la position de sa dernière tâche. Utilise-le pour :
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="Le menu de cochage sous la liste, Cocher une tâche, est ouvert : le pointeur est sur 1 Réserver les salons vocaux. Puis la liste avec cette tâche cochée et grisée, et la barre verte qui commence à se remplir." />
+</picture>
+
+Au-dessus des boutons se trouve le **menu de cochage** : le menu déroulant qui indique *Cocher une tâche*. Une liste de plus de 25 tâches a deux menus : chacun affiche aussi la position de sa dernière tâche, par exemple *Cocher une tâche · ...25*. Utilise-le pour :
 
 1. **Marquer des tâches comme terminées ou à faire** : coche une tâche pour la terminer, décoche-la pour la rouvrir. Sa case affiche <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> ou <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />.
 2. **Choisir la tâche sur laquelle agit un bouton actif** (voir [la deuxième rangée](/docs/channel-tasks/#the-second-row)).
@@ -60,6 +73,10 @@ Le bot te pose la question dans un message que toi seul peux voir : **Rouvrir**
 Si quelqu'un verrouille ou scelle la liste avant que tu confirmes, rien ne change : voir [Quand la liste est verrouillée](#when-the-list-is-locked).
 
 ### Ce qu'il y a dans Autre
+
+<picture class="screen-steps" data-schermata="channel-more">
+  <img alt="Le pointeur sur Autre, le dernier bouton de la première rangée. Puis le panneau que toi seul peux voir : Infos, avec la dernière nouveauté, déjà lue, et le Guide ; Actions sur la liste Tournoi du samedi, avec Cloner, Télécharger, Sceller et Supprimer, chacune avec ce qu'elle fait et son bouton." />
+</picture>
 
 Discord autorise cinq boutons par rangée, donc les actions dont tu as moins souvent besoin se trouvent dans un panneau que toi seul peux voir. Il a deux sections, **Infos** d'abord, puis **Actions**, et n'affiche que les entrées que tu peux utiliser :
 
