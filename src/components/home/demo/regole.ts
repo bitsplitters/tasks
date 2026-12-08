@@ -107,12 +107,28 @@ export function invertiSpunta(stato: Stato, pos: string): Stato {
  * Un task spuntato non dà mai 0, una lista non finita non dà mai 100.
  */
 export function avanzamento(lista: Lista): number {
-  const totale = lista.tasks.length;
-  if (totale === 0) return 0;
-  const fatti = lista.tasks.filter((t) => t.fatto).length;
-  if (fatti === totale) return 100;
+  return statoDellaBarra(lista.tasks.filter((t) => t.fatto).length, lista.tasks.length);
+}
+
+/**
+ * Lo stato della barra dai task fatti su tutti (BarraDellaLista.stato): quella di una lista, o quella di una lista di
+ * liste, che somma i task delle sue liste.
+ */
+export function statoDellaBarra(fatti: number, totale: number): number {
+  if (totale <= 0) return 0;
+  if (fatti >= totale) return 100;
   const perDifetto = Math.floor(Math.floor((fatti * 100) / totale) / 5) * 5;
   return Math.min(95, Math.max(fatti > 0 ? 5 : 0, perDifetto));
+}
+
+/**
+ * L'icona di una lista dai suoi task fatti su tutti (Batteria nel bot, lol/battery.ts nell'Activity): il gradino
+ * arrotonda in giù, almeno 1 con un task fatto; 0 è la casella vuota, 10 quella spuntata, in mezzo le nove batterie. È
+ * il nome dell'emoji e dell'immagine in /icons/.
+ */
+export function batteria(fatti: number, totale: number): string {
+  const gradino = fatti <= 0 ? 0 : fatti >= totale ? 10 : Math.max(1, Math.floor((fatti * 10) / totale));
+  return gradino === 0 ? 'checkbox_empty' : gradino === 10 ? 'checkbox_marked' : `battery_${gradino * 10}`;
 }
 
 /**

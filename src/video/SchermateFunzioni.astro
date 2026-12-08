@@ -21,8 +21,8 @@ import { modaleDelPromemoria, modaleDellaDomanda } from '../components/home/demo
 import { usaLingua } from '../components/home/demo/lingua.ts';
 import { escape, markdown, type Contesto } from '../components/home/demo/markdown.ts';
 import {
-  htmlDellAvvisoDelWebhook, htmlDellaConfermaDelleListe, htmlDellaHomeDiHelp, htmlDellaLegenda, htmlDellaRicevuta,
-  htmlDelPannello,
+  htmlDellAvvisoDelWebhook, htmlDellaConfermaDelleListe, htmlDellaHomeDiHelp, htmlDellaLegenda, htmlDellaListaDiListe,
+  htmlDellaRicevuta, htmlDelPannello,
   htmlDelPannelloDelleListe, htmlDelPannelloDelleNews, htmlDelPannelloDiConfig, htmlDelPonte, type RigaDelleListe,
 } from '../components/home/demo/messaggi.ts';
 import {
@@ -34,8 +34,8 @@ import {
   corpoDellaModifica, corpoDellaPulizia, corpoDellaRiapertura, dialogoDellUscita, primaDelDialogo,
 } from '../components/home/demo/primariga.ts';
 import {
-  applicaOwner, applicaPromemoria, applicaTag, applicaWebhook, campiDelPromemoria, pulisci, riapri, type Domanda,
-  type Esito,
+  applicaOwner, applicaPromemoria, applicaTag, applicaWebhook, batteria, campiDelPromemoria, pulisci, riapri,
+  type Domanda, type Esito,
 } from '../components/home/demo/regole.ts';
 import { contestoDelCanale, contestoDellActivity } from '../components/home/demo/righe.ts';
 import { emoji, testo } from '../components/home/demo/testi.ts';
@@ -253,15 +253,6 @@ const ALTRE_LISTE: Record<Lingua, readonly { titolo: string; fatti: number; tota
   ]]),
 ) as Record<Lingua, readonly { titolo: string; fatti: number; totale: number }[]>;
 
-/**
- * L'icona all'inizio di una riga della home (activity, lol/battery.ts): il gradino arrotonda in giù, almeno 1 con un
- * task fatto; 0 è la casella vuota, 10 quella spuntata, in mezzo le nove batterie.
- */
-function batteria(fatti: number, totale: number): string {
-  const gradino = fatti <= 0 ? 0 : fatti >= totale ? 10 : Math.max(1, Math.floor((fatti * 10) / totale));
-  return gradino === 0 ? 'checkbox_empty' : gradino === 10 ? 'checkbox_marked' : `battery_${gradino * 10}`;
-}
-
 /** La rotella (GearIcon.tsx), come in ActivityScene.astro. */
 const ROTELLA = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.6" fill="none" ' +
   'stroke="currentColor" stroke-width="3.2" stroke-dasharray="2.98 2.99" transform="rotate(-11.25 10 10)" />' +
@@ -381,6 +372,64 @@ const listeDelServer: RigaDelleListe[] = [
   { id: '1182004', titolo: LISTE_DI_PROVA[lingua][0], azione: 'elimina', canale: 'staff' },
   { id: '1182005', titolo: LISTE_DI_PROVA[lingua][1], azione: 'elimina', canale: 'staff' },
 ];
+
+/**
+ * List of lists › Create one: la modale della creazione (ModaleDellaListaDiListe.costruisci) com'è appena aperta, il
+ * titolo e la lista di liste vuoti coi loro segnaposto, le regole fra i due. Nel campo delle non usate
+ * (TestoDellaModale.nonUsate) le liste del server di /config lists: prima le tre del canale, dalla più cambiata di
+ * recente, poi le due di #staff, col nome del canale dopo il titolo. Il numero dopo 📋 è quello della lista nel server,
+ * che cresce con le liste create: la prima è stata quella dei premi, l'ultima la lista d'esempio.
+ */
+function modaleDellaListaDiListe(): Scena {
+  const numeri = [5, 2, 1, 4, 3];
+  const nonUsate = listeDelServer
+    .map((r, i) => `- [${r.titolo}${r.canale === undefined ? '' : ` · #${r.canale}`}](📋${numeri[i]})`).join('\n');
+  return modale({
+    titolo: testo('listoflists.modal.create.title'),
+    campi: [
+      {
+        tipo: 'testo', id: 'title', etichetta: testo('listoflists.modal.title.label'),
+        segnaposto: testo('listoflists.modal.title.placeholder'), obbligatorio: true, max: 90,
+      },
+      { tipo: 'testoFisso', html: markdown(testo('listoflists.modal.rules'), contestoDelCanale(statoIniziale(lista))) },
+      {
+        tipo: 'testo', id: 'lists', etichetta: testo('listoflists.modal.lists.label'),
+        segnaposto: testo('listoflists.modal.lists.placeholder'), obbligatorio: true, paragrafo: true,
+      },
+      {
+        tipo: 'testo', id: 'unused', etichetta: testo('listoflists.modal.unused.label'), valore: nonUsate,
+        paragrafo: true,
+      },
+    ],
+  });
+}
+
+/*
+ * List of lists › What the message shows: la lista di liste Events, col gruppo Tournaments (la lista d'esempio, senza
+ * task fatti, e la lega) e i premi, finiti, da soli. Le liste e i loro messaggi sono quelli di /config lists. Quattro
+ * icone diverse: il gruppo rosso (3 task su 14), la casella vuota, l'arancio della lega (3 su 8) e la casella spuntata
+ * dei premi, in secondo piano; la barra al 40% (8 su 19).
+ */
+const LISTA_DI_LISTE: Record<Lingua, [titolo: string, gruppo: string]> = {
+  en: ['Events', 'Tournaments'],
+  it: ['Eventi', 'Tornei'],
+  de: ['Events', 'Turniere'],
+  fr: ['Événements', 'Tournois'],
+  'es-ES': ['Eventos', 'Torneos'],
+  'es-419': ['Eventos', 'Torneos'],
+  'pt-BR': ['Eventos', 'Torneios'],
+};
+const messaggioDellaListaDiListe = htmlDellaListaDiListe(statoIniziale(lista), LISTA_DI_LISTE[lingua][0], [
+  {
+    gruppo: LISTA_DI_LISTE[lingua][1],
+    liste: [
+      { titolo: lista.titolo, fatti: lista.tasks.filter((t) => t.fatto).length, totale: lista.tasks.length,
+        id: listeDelServer[0].id },
+      { ...ALTRE_LISTE[lingua][0], id: listeDelServer[1].id },
+    ],
+  },
+  { ...ALTRE_LISTE[lingua][1], id: listeDelServer[2].id },
+], ADESSO - 5 * 60);
 
 /*
  * Editing a list by hand › Putting it together: la riga della pagina nella modale di Bulk update, poi il task che ne
@@ -779,6 +828,19 @@ const COMPOSIZIONI: Composizione[] = [
     nome: 'list-locked',
     a: { tipo: 'canale', lista, bloccataDa: SAM },
   },
+  {
+    // List of lists › Create one: le scelte di type sopra il campo del messaggio, col puntatore su List of lists → la
+    // modale della creazione. Fra le due chi prova manda il comando: lo dice l'alt.
+    nome: 'lists-create',
+    a: {
+      tipo: 'html', classe: 'sf-comandi', punta: '[data-k="opz-lists"] .mc-nome', modo: 'testo',
+      html: htmlDelleScelte(testo('tasklist.name'),
+        { nome: testo('tasklist.opt.type.name'), descrizione: testo('tasklist.opt.type.description') },
+        ['tasks', 'lists'].map((k) => ({ k, nome: testo(`tasklist.opt.type.${k}`) })), 'lists'),
+    },
+    b: modaleDellaListaDiListe(),
+    copre: 10,
+  },
 ];
 
 /**
@@ -858,6 +920,13 @@ const QUADRI: Quadro[] = [
     html: htmlDellAvvisoDelWebhook(statoIniziale(lista), webhook,
       conIlWebhook.tasks.find((t) => t.webhook !== undefined)!,
       testo('tasklist.webhook.failed.detail.http.notfound', '404')),
+  },
+  {
+    // List of lists › What the message shows: il messaggio della lista di liste, senza la sua intestazione, come le
+    // liste di task nel canale.
+    nome: 'lists-message',
+    classe: 'sf-canale',
+    html: messaggioDellaListaDiListe,
   },
 ];
 const MISURE = ['desktop', 'mobile'] as const;

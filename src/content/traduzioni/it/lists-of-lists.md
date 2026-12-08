@@ -1,7 +1,7 @@
 ---
 title: Lista di liste
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: 7800f3fa0109
+fonte: 263c739706cd
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](#in-the-activity) la disponi trascinando le righe.
@@ -9,6 +9,10 @@ Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e ness
 È una funzione Premium: vedi [Premium](#premium) in fondo.
 
 ## Creane una
+
+<picture class="screen-steps" data-schermata="lists-create">
+  <img alt="Il campo del messaggio di Discord con /crea-lista e l'opzione tipo da riempire. Sopra, la descrizione dell'opzione, Cosa creare: una lista di task, quella di sempre, o una lista di liste, poi i suoi due valori, Lista di task e Lista di liste. Il puntatore è su Lista di liste. Poi, col comando inviato, la form Nuova lista di liste com'è appena aperta: Titolo vuoto, col suggerimento Per esempio: Progetto Alfa; le regole delle righe; il campo La lista di liste, vuoto; Liste non usate, che non si salva, con le liste del server. Prima le tre del canale, Torneo del sabato, Lega mensile e Premi e sponsor, poi Lista di prova e Bozza, con · #staff dopo il titolo. Ogni riga è una lista col suo numero dopo 📋, come - [Lega mensile](📋2)." />
+</picture>
 
 Lancia `/crea-lista` e imposta la sua opzione **`tipo`** su **Lista di liste**. La form si apre subito, con tre campi:
 
@@ -51,6 +55,10 @@ TTM non salva niente ed elenca ogni problema con la sua riga. Il messaggio ti re
 - un messaggio troppo lungo anche coi titoli accorciati: vedi [Limiti noti](/docs/known-limits/#lists-of-lists).
 
 ## Cosa mostra il messaggio
+
+<picture class="screen-steps" data-schermata="lists-message">
+  <img alt="La lista di liste Eventi nel canale. Sotto il titolo, il gruppo Tornei in grassetto, con una batteria rossa. Le sue due liste sono rientrate sotto di lui: Torneo del sabato con la casella vuota e Lega mensile con una batteria arancio. Poi Premi e sponsor da sola, piccola e grigia, con la casella spuntata perché è completa. Ogni lista finisce con una piccola ↗. L'ultima riga dice Aggiornata 5 minuti fa. Sotto, la barra piena al 40% e quattro pulsanti blu: Activity, Modifica, Aggiorna e Altro." />
+</picture>
 
 Ogni riga è una lista: un'icona, il titolo, poi una piccola ↗ che ti porta al suo messaggio, anche in un altro canale. Un gruppo è il suo nome in grassetto, con le sue liste rientrate sotto. I titoli vengono sempre dalle liste: rinomina una lista e la lista di liste la segue, al disegno successivo.
 

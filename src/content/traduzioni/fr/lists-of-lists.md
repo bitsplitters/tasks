@@ -1,7 +1,7 @@
 ---
 title: Liste de listes
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: 7800f3fa0109
+fonte: 263c739706cd
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](#in-the-activity), tu l'organises en faisant glisser les lignes.
@@ -9,6 +9,10 @@ Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit 
 C'est une fonction Premium : voir [Premium](#premium) en bas de page.
 
 ## En créer une
+
+<picture class="screen-steps" data-schermata="lists-create">
+  <img alt="Le champ de message de Discord avec /creer-liste et l'option type à remplir. Au-dessus, la description de l'option, Quoi créer : une liste de tâches, celle de toujours, ou une liste de listes, puis ses deux valeurs, Liste de tâches et Liste de listes. Le pointeur est sur Liste de listes. Puis, avec la commande envoyée, le formulaire Nouvelle liste de listes tel qu'il s'ouvre : Titre, vide, avec l'indication Par exemple : Projet Alpha ; les règles des lignes ; La liste de listes, vide ; Listes inutilisées, qui n'est pas enregistré, avec les listes du serveur. D'abord les trois du salon, Tournoi du samedi, Ligue mensuelle et Lots et sponsors, puis Liste de test et Brouillon, avec · #staff après le titre. Chaque ligne est une liste avec son numéro après 📋, comme - [Ligue mensuelle](📋2)." />
+</picture>
 
 Lance `/creer-liste` et mets son option **`type`** sur **Liste de listes**. Le formulaire s'ouvre tout de suite, avec trois champs :
 
@@ -51,6 +55,10 @@ TTM n'enregistre rien et indique chaque problème avec sa ligne. Le message te r
 - un message trop long même avec les titres raccourcis : voir [Limites connues](/docs/known-limits/#lists-of-lists).
 
 ## Ce que montre le message
+
+<picture class="screen-steps" data-schermata="lists-message">
+  <img alt="La liste de listes Événements dans le salon. Sous le titre, le groupe Tournois en gras, avec une batterie rouge. Ses deux listes sont en retrait en dessous : Tournoi du samedi avec une case vide et Ligue mensuelle avec une batterie orange. Puis Lots et sponsors seule, petite et grise, avec une case cochée, parce qu'elle est terminée. Chaque liste finit par une petite ↗. La dernière ligne dit Mise à jour il y a 5 minutes. En dessous, la barre remplie à 40 % et quatre boutons bleus : Activity, Modifier, Actualiser et Autre." />
+</picture>
 
 Chaque ligne est une liste : une icône, son titre, puis une petite ↗ qui t'amène à son message, même dans un autre salon. Un groupe est son nom en gras, avec ses listes en retrait en dessous. Les titres viennent toujours des listes elles-mêmes : renomme une liste, et la liste de listes suit au prochain dessin.
 

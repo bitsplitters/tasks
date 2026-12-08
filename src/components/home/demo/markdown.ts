@@ -21,11 +21,15 @@ export interface Contesto {
   data(at: number, stile: string): string;
 }
 
-/** Le emoji del bot con l'immagine in /icons/: le altre si scrivono col nome, `:nome:`. */
+/**
+ * Le emoji del bot con l'immagine in /icons/: le altre si scrivono col nome, `:nome:`. Le caselle e le batterie sono
+ * quelle delle righe della lista di liste (Batteria nel bot).
+ */
 export const EMOJI: ReadonlySet<string> = new Set([
   'tip', 'owner_blue', 'task_blue', 'clean_blue', 'reopen_blue', 'unlock_blue', 'separator', 'other', 'doc',
   'alert_blue', 'other_blue', 'activity_blue', 'doc_blue', 'nudge_blue', 'alert', 'blank', 'delete_blue',
-  'premium_blue', 'start_blue', 'config_blue', 'abouts_blue',
+  'premium_blue', 'start_blue', 'config_blue', 'abouts_blue', 'checkbox_empty', 'checkbox_marked',
+  ...[10, 20, 30, 40, 50, 60, 70, 80, 90].map((p) => `battery_${p}`),
 ]);
 
 const ENTITA: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };

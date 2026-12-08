@@ -445,4 +445,18 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.lock.line': '-# 🔒 {0} is editing this list. Stuck? {1} More → Unlock',
   'tasklist.webhook.failed.error': 'The webhook **{0}** was not executed for task **{1}**:\n{2}\n\n**Error:**\n{3}\nThe list is up to date, but the external system was **not** notified.\nCheck the configuration with `/config webhook` → **edit**.',
   'tasklist.webhook.failed.detail.http.notfound': "The address doesn't exist on the server (HTTP {0}): check the URL.",
+  // La lista di liste (le immagini del sito): l'opzione type di /create-list con le sue scelte, la modale della
+  // creazione e la riga in fondo al messaggio
+  'tasklist.opt.type.name': 'type',
+  'tasklist.opt.type.description': 'What to create: a task list, the usual one, or a list of lists',
+  'tasklist.opt.type.tasks': 'Task list',
+  'tasklist.opt.type.lists': 'List of lists',
+  'listoflists.modal.create.title': 'New list of lists',
+  'listoflists.modal.title.label': 'Title',
+  'listoflists.modal.title.placeholder': 'For example: Project Alpha',
+  'listoflists.modal.rules': 'Move the lines to order the lists. A line without a link is a group: the lists indented under it belong to it.\nTo add a list, take its line from **Unused lists**, or paste the link of its message (right-click the message → *Copy Message Link*).',
+  'listoflists.modal.lists.label': 'The list of lists',
+  'listoflists.modal.lists.placeholder': 'Move the lines of the lists here, from the field below',
+  'listoflists.modal.unused.label': "Unused lists (this field isn't saved)",
+  'listoflists.updated.line': '-# Updated {0}.',
 });

@@ -1,7 +1,7 @@
 ---
 title: Liste von Listen
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: 7800f3fa0109
+fonte: 263c739706cd
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](#in-the-activity) ordnest du sie an, indem du die Zeilen ziehst.
@@ -9,6 +9,10 @@ Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigene
 Sie ist eine Premium-Funktion: siehe [Premium](#premium) ganz unten.
 
 ## Eine erstellen
+
+<picture class="screen-steps" data-schermata="lists-create">
+  <img alt="Das Nachrichtenfeld von Discord mit /liste-erstellen und der Option typ, die noch auszufüllen ist. Darüber die Beschreibung der Option, Was erstellt wird: eine Aufgabenliste wie bisher oder eine Liste von Listen, dann ihre zwei Werte, Aufgabenliste und Liste von Listen. Der Zeiger ist auf Liste von Listen. Dann, mit dem gesendeten Befehl, das Formular Neue Liste von Listen, so wie es sich öffnet: Titel, leer, mit dem Hinweis Zum Beispiel: Projekt Alpha; die Regeln für die Zeilen; Die Liste von Listen, leer; Nicht verwendete Listen, das nicht gespeichert wird, mit den Listen des Servers. Zuerst die drei des Kanals, Samstagsturnier, Monatsliga und Preise und Sponsoren, dann Testliste und Entwurf, mit · #staff nach dem Titel. Jede Zeile ist eine Liste mit ihrer Nummer nach 📋, etwa - [Monatsliga](📋2)." />
+</picture>
 
 Führe `/liste-erstellen` aus und setze die Option **`typ`** auf **Liste von Listen**. Das Formular öffnet sich sofort, mit drei Feldern:
 
@@ -51,6 +55,10 @@ TTM speichert nichts und nennt jedes Problem mit seiner Zeile. Die Nachricht gib
 - eine Nachricht, die selbst mit gekürzten Titeln zu lang wäre: siehe [Bekannte Grenzen](/docs/known-limits/#lists-of-lists).
 
 ## Was die Nachricht zeigt
+
+<picture class="screen-steps" data-schermata="lists-message">
+  <img alt="Die Liste von Listen Events im Kanal. Unter dem Titel die Gruppe Turniere in Fett, mit einer roten Batterie. Ihre zwei Listen sind darunter eingerückt: Samstagsturnier mit einem leeren Kästchen und Monatsliga mit einer orangen Batterie. Dann Preise und Sponsoren allein, klein und grau, mit einem abgehakten Kästchen, weil sie fertig ist. Jede Liste endet mit einem kleinen ↗. Die letzte Zeile sagt Aktualisiert vor 5 Minuten. Darunter der Balken, zu 40 % gefüllt, und vier blaue Buttons: Activity, Bearbeiten, Aktualisieren und Mehr." />
+</picture>
 
 Jede Zeile ist eine Liste: ein Symbol, ihr Titel, dann ein kleiner ↗, der dich zu ihrer Nachricht bringt, auch in einem anderen Kanal. Eine Gruppe ist ihr Name in Fett, mit ihren Listen darunter eingerückt. Die Titel kommen immer von den Listen selbst: Benennst du eine Liste um, folgt die Liste von Listen beim nächsten Neuzeichnen.
 

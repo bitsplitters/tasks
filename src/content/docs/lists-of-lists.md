@@ -12,6 +12,10 @@ It is a Premium feature: see [Premium](#premium) at the bottom.
 
 ## Create one
 
+<picture class="screen-steps" data-schermata="lists-create">
+  <img alt="Discord's message field with /create-list and the type option to fill in. Above it, the option's description, What to create: a task list, the usual one, or a list of lists, then its two values, Task list and List of lists. The pointer is on List of lists. Then, with the command sent, the New list of lists form as it opens: Title, empty, with the hint For example: Project Alpha; the rules for the lines; The list of lists, empty; Unused lists, which isn't saved, with the server's lists. First the three of the channel, Saturday tournament, Monthly league and Prizes and sponsors, then Test list and Draft, with · #staff after the title. Each line is a list with its number after 📋, like - [Monthly league](📋2)." />
+</picture>
+
 Run `/create-list` and set its **`type`** option to **List of lists**. The form opens straight away, with three fields:
 
 - **Title** — up to 90 characters, as for a task list.
@@ -53,6 +57,10 @@ TTM saves nothing and lists every problem with its line. The message gives you b
 - a message too long even with the titles shortened: see [Known limits](/docs/known-limits/#lists-of-lists).
 
 ## What the message shows
+
+<picture class="screen-steps" data-schermata="lists-message">
+  <img alt="The list of lists Events in the channel. Under the title, the group Tournaments in bold, with a red battery. Its two lists are indented under it: Saturday tournament, with an empty box, and Monthly league, with an orange battery. Then Prizes and sponsors on its own, small and grey, with a ticked box, because it's complete. Each list ends with a small ↗. The last line reads Updated 5 minutes ago. Below, the bar, filled to 40%, and four blue buttons: Activity, Edit, Refresh and More." />
+</picture>
 
 Each line is a list: an icon, its title, then a small ↗ that takes you to its message, even in another channel. A group is its name in bold, with its lists indented under it. Titles always come from the lists themselves: rename a list and the list of lists follows, at the next redraw.
 

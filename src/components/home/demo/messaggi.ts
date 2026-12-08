@@ -10,7 +10,7 @@ import { linguaDellaDemo } from './lingua.ts';
 import { CANALE, SAM, posizione } from './modello.ts';
 import { delSito } from './sito.ts';
 import type { Stato, Task } from './modello.ts';
-import { conOwner } from './regole.ts';
+import { batteria, conOwner, statoDellaBarra } from './regole.ts';
 import type { Domanda, Esito } from './regole.ts';
 import { contestoDelCanale } from './righe.ts';
 import { avviso, emoji, testo, testoDellaDomanda, testoDi } from './testi.ts';
@@ -134,6 +134,56 @@ export function htmlDellaRicevuta(stato: Stato): string {
 export function htmlDellAvvisoDelWebhook(stato: Stato, webhook: string, task: Task, causa: string): string {
   const riga = avviso(testo('tasklist.webhook.failed.error', webhook, posizione(task.pos), conOwner(task), causa));
   return `<div class="sc-msg ui-trillo">${TESTA_DI_TTM}${embed(riga, stato, 'gialla')}</div>`;
+}
+
+/** Una lista nel messaggio della lista di liste: il titolo, i suoi task fatti su tutti e l'id del suo messaggio. */
+export interface ListaContenuta {
+  titolo: string;
+  fatti: number;
+  totale: number;
+  id: string;
+}
+
+/** Una riga del messaggio della lista di liste: una lista da sola, o un gruppo col nome e le sue liste. */
+export type VoceDellaListaDiListe = ListaContenuta | { gruppo: string; liste: ListaContenuta[] };
+
+/** Il rientro delle liste in un gruppo (MessaggioDellaListaDiListe.RIENTRO): gli apici inversi stretti dei task. */
+const RIENTRO = '`  `';
+
+/**
+ * Il messaggio della lista di liste nel canale (MessaggioDellaListaDiListeUI, MessaggioDellaListaDiListe.descrizioni):
+ * l'embed verde con l'intestazione, una riga per gruppo e per lista, una riga vuota, quella dell'aggiornamento
+ * all'istante `aggiornata`, poi la barra dei task fatti di tutte le liste; sotto, i pulsanti blu a sola icona: il 🚀
+ * dell'Activity, Edit, Refresh e More. Una lista è la batteria, il titolo e ↗ col link al suo messaggio; un gruppo è la
+ * batteria delle sue liste e il nome in grassetto, con le liste rientrate. Coi completati in secondo piano, accesi di
+ * default, una riga completa prende il subtext, prima del rientro. I pulsanti non hanno scritta, come nel bot
+ * (listoflists.btn.* vuoti): il loro nome è quello dell'emoji. Il bot protegge le parentesi quadre dei titoli e
+ * accorcia i titoli lunghi: quelli delle immagini non ne hanno bisogno. La demo non lo mostra: lo usano le immagini del
+ * sito.
+ */
+export function htmlDellaListaDiListe(
+  stato: Stato, titolo: string, voci: VoceDellaListaDiListe[], aggiornata: number,
+): string {
+  const riga = (fatti: number, totale: number, corpo: string, rientrata: boolean) => {
+    const icona = batteria(fatti, totale);
+    return `${icona === 'checkbox_marked' ? '-# ' : ''}${rientrata ? RIENTRO : ''}${emoji(icona)} ${corpo}`;
+  };
+  const lista = (l: ListaContenuta, rientrata: boolean) => riga(l.fatti, l.totale,
+    `${l.titolo} [↗](https://discord.com/channels/${SERVER}/${CANALE}/${l.id})`, rientrata);
+  const somma = (liste: ListaContenuta[], campo: 'fatti' | 'totale') => liste.reduce((s, l) => s + l[campo], 0);
+  const righe = voci.flatMap((v) => ('gruppo' in v
+    ? [riga(somma(v.liste, 'fatti'), somma(v.liste, 'totale'), `**${v.gruppo}**`, false),
+      ...v.liste.map((l) => lista(l, true))]
+    : [lista(v, false)]));
+  const tutte = voci.flatMap((v) => ('gruppo' in v ? v.liste : [v]));
+  const pct = statoDellaBarra(somma(tutte, 'fatti'), somma(tutte, 'totale'));
+  const md = `${righe.join('\n')}\n\n${testo('listoflists.updated.line', `<t:${aggiornata}:R>`)}`;
+  const tasti: Tasto[] = ['activity', 'edit', 'refresh', 'other']
+    .map((icona) => ({ id: `lol-${icona}`, stile: 'primario', nome: icona, icona }));
+  return `<div class="sc-msg">${TESTA_DI_TTM}<div class="sc-embed ui-emb"><p class="sc-title">${escape(titolo)}</p>` +
+    `${td(md, stato)}<div class="sc-bar"${pct === 0 ? ' data-empty' : ''} style="--pct: ${pct}%">` +
+    '<div class="sc-bar-fill"></div></div></div>' +
+    `<div class="ui-tasti">${tasti.map(htmlDelTasto).join('')}</div></div>`;
 }
 
 /** Il ponte chiuso da Cancel (TaskListBtnReopenCancel). */

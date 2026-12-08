@@ -1,7 +1,7 @@
 ---
 title: Lista de listas
 description: "Uma mensagem que reúne listas de tarefas do servidor, até de outros canais, com quanto está feito em cada uma."
-fonte: 7800f3fa0109
+fonte: 263c739706cd
 ---
 
 Uma equipe com muitas listas acaba perdendo elas de vista: cada uma vive no seu canal, e ninguém vê o quadro inteiro. Uma **lista de listas** é uma mensagem que reúne elas, sozinhas ou em grupos, com quanto está feito em cada uma. Cada linha leva você à lista dela com um clique. Na [Activity](#in-the-activity) você organiza ela arrastando as linhas.
@@ -9,6 +9,10 @@ Uma equipe com muitas listas acaba perdendo elas de vista: cada uma vive no seu 
 É uma função Premium: veja [Premium](#premium) no fim da página.
 
 ## Criar uma
+
+<picture class="screen-steps" data-schermata="lists-create">
+  <img alt="O campo de mensagem do Discord com /criar-lista e a opção tipo a preencher. Acima, a descrição da opção, O que criar: uma lista de tarefas, a de sempre, ou uma lista de listas, e depois os dois valores dela, Lista de tarefas e Lista de listas. O ponteiro está em Lista de listas. Depois, com o comando enviado, o formulário Nova lista de listas como ele abre: Título, vazio, com a dica Por exemplo: Projeto Alfa; as regras das linhas; A lista de listas, vazio; Listas não usadas, que não é salvo, com as listas do servidor. Primeiro as três do canal, Torneio de sábado, Liga mensal e Prêmios e patrocinadores, depois Lista de teste e Rascunho, com · #staff depois do título. Cada linha é uma lista com o número dela depois de 📋, como - [Liga mensal](📋2)." />
+</picture>
 
 Use `/criar-lista` e coloque a opção **`tipo`** em **Lista de listas**. O formulário abre na hora, com três campos:
 
@@ -51,6 +55,10 @@ O TTM não salva nada e aponta cada problema com a linha dele. A mensagem devolv
 - uma mensagem longa demais mesmo com os títulos encurtados: veja [Limites conhecidos](/docs/known-limits/#lists-of-lists).
 
 ## O que a mensagem mostra
+
+<picture class="screen-steps" data-schermata="lists-message">
+  <img alt="A lista de listas Eventos no canal. Sob o título, o grupo Torneios em negrito, com uma bateria vermelha. As duas listas dele estão recuadas embaixo: Torneio de sábado com uma caixa vazia e Liga mensal com uma bateria laranja. Depois Prêmios e patrocinadores sozinha, pequena e cinza, com uma caixa marcada, porque está completa. Cada lista termina com uma pequena ↗. A última linha diz Atualizada há 5 minutos. Embaixo, a barra cheia em 40% e quatro botões azuis: Activity, Editar, Atualizar e Mais." />
+</picture>
 
 Cada linha é uma lista: um ícone, o título e depois uma pequena ↗ que leva você à mensagem dela, mesmo em outro canal. Um grupo é o nome dele em negrito, com as listas recuadas embaixo. Os títulos sempre vêm das próprias listas: renomeie uma lista e a lista de listas acompanha no próximo desenho.
 
