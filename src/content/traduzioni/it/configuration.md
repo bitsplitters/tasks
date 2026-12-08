@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: d3e6d3dc0ae0
+fonte: bd48e5727f5b
 ---
 
 Esegui il comando:
@@ -110,7 +110,7 @@ Entrambe cambiano la lista nel canale. Nell'Activity ognuno imposta il proprio a
 
 ### Task e liste completati in secondo piano
 
-Mostra ogni task completato nel testo più piccolo e grigio di Discord, così quello che resta da fare risalta. Attiva di default; spegnila per mostrare i task completati come tutti gli altri. Una lista recepisce la modifica al suo prossimo aggiornamento. In una [lista di liste](/docs/lists-of-lists/) fa lo stesso con ogni lista completata e con un gruppo che ha tutte le liste completate: la batteria resta grande, nel canale e nell'Activity. Nel canale anche il titolo diventa grigio, e il suo link passa a una piccola ↗ in fondo.
+Mostra ogni task completato nel testo più piccolo e grigio di Discord, così quello che resta da fare risalta. Attiva di default; spegnila per mostrare i task completati come tutti gli altri. Una lista recepisce la modifica al suo prossimo aggiornamento. In una [lista di liste](/docs/lists-of-lists/) fa lo stesso con ogni lista completata e con un gruppo che ha tutte le liste completate: la batteria resta grande, nel canale e nell'Activity. Nel canale anche il titolo diventa grigio.
 
 ### Spazi tra i gruppi
 

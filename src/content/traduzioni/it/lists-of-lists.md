@@ -1,7 +1,7 @@
 ---
 title: Lista di liste
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: c4c85f3a54d6
+fonte: 04419419d46a
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](#in-the-activity) la disponi trascinando le righe.
@@ -52,7 +52,7 @@ TTM non salva niente ed elenca ogni problema con la sua riga. Il messaggio ti re
 
 ## Cosa mostra il messaggio
 
-Ogni riga è una lista: un'icona, poi il titolo, che ti porta al suo messaggio, anche in un altro canale. Un gruppo è il suo nome in grassetto, con le sue liste rientrate sotto. I titoli vengono sempre dalle liste: rinomina una lista e la lista di liste la segue, al disegno successivo.
+Ogni riga è una lista: un'icona, il titolo, poi una piccola ↗ che ti porta al suo messaggio, anche in un altro canale. Un gruppo è il suo nome in grassetto, con le sue liste rientrate sotto. I titoli vengono sempre dalle liste: rinomina una lista e la lista di liste la segue, al disegno successivo.
 
 L'icona dice quanto è fatto della lista:
 

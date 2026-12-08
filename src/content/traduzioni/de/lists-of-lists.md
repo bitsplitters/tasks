@@ -1,7 +1,7 @@
 ---
 title: Liste von Listen
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: c4c85f3a54d6
+fonte: 04419419d46a
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](#in-the-activity) ordnest du sie an, indem du die Zeilen ziehst.
@@ -52,7 +52,7 @@ TTM speichert nichts und nennt jedes Problem mit seiner Zeile. Die Nachricht gib
 
 ## Was die Nachricht zeigt
 
-Jede Zeile ist eine Liste: ein Symbol, dann ihr Titel, der dich zu ihrer Nachricht bringt, auch in einem anderen Kanal. Eine Gruppe ist ihr Name in Fett, mit ihren Listen darunter eingerückt. Die Titel kommen immer von den Listen selbst: Benennst du eine Liste um, folgt die Liste von Listen beim nächsten Neuzeichnen.
+Jede Zeile ist eine Liste: ein Symbol, ihr Titel, dann ein kleiner ↗, der dich zu ihrer Nachricht bringt, auch in einem anderen Kanal. Eine Gruppe ist ihr Name in Fett, mit ihren Listen darunter eingerückt. Die Titel kommen immer von den Listen selbst: Benennst du eine Liste um, folgt die Liste von Listen beim nächsten Neuzeichnen.
 
 Das Symbol zeigt, wie viel von der Liste erledigt ist:
 

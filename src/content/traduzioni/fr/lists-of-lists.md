@@ -1,7 +1,7 @@
 ---
 title: Liste de listes
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: c4c85f3a54d6
+fonte: 04419419d46a
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](#in-the-activity), tu l'organises en faisant glisser les lignes.
@@ -52,7 +52,7 @@ TTM n'enregistre rien et indique chaque problème avec sa ligne. Le message te r
 
 ## Ce que montre le message
 
-Chaque ligne est une liste : une icône, puis son titre, qui t'amène à son message, même dans un autre salon. Un groupe est son nom en gras, avec ses listes en retrait en dessous. Les titres viennent toujours des listes elles-mêmes : renomme une liste, et la liste de listes suit au prochain dessin.
+Chaque ligne est une liste : une icône, son titre, puis une petite ↗ qui t'amène à son message, même dans un autre salon. Un groupe est son nom en gras, avec ses listes en retrait en dessous. Les titres viennent toujours des listes elles-mêmes : renomme une liste, et la liste de listes suit au prochain dessin.
 
 L'icône montre ce qui est fait dans la liste :
 

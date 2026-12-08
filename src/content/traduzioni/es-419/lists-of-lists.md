@@ -1,7 +1,7 @@
 ---
 title: Lista de listas
 description: "Un mensaje que reúne listas de tareas del servidor, también de otros canales, con cuánto está hecho en cada una."
-fonte: c4c85f3a54d6
+fonte: 04419419d46a
 ---
 
 Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** es un mensaje que las reúne, sueltas o en grupos, con cuánto está hecho en cada una. Cada línea te lleva a su lista con un clic. En la [Activity](#in-the-activity) la ordenas arrastrando las líneas.
@@ -52,7 +52,7 @@ TTM no guarda nada e indica cada problema con su línea. El mensaje te devuelve 
 
 ## Qué muestra el mensaje
 
-Cada línea es una lista: un icono y luego su título, que te lleva a su mensaje, aunque esté en otro canal. Un grupo es su nombre en negrita, con sus listas con sangría debajo. Los títulos vienen siempre de las propias listas: si cambias el nombre de una lista, la lista de listas lo sigue en el siguiente redibujado.
+Cada línea es una lista: un icono, su título y luego una pequeña ↗ que te lleva a su mensaje, aunque esté en otro canal. Un grupo es su nombre en negrita, con sus listas con sangría debajo. Los títulos vienen siempre de las propias listas: si cambias el nombre de una lista, la lista de listas lo sigue en el siguiente redibujado.
 
 El icono muestra cuánto está hecho de la lista:
 

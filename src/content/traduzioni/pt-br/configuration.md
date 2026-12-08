@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personalize notificações, histórico, lembretes, fuso horário e permissões com /config app."
-fonte: d3e6d3dc0ae0
+fonte: bd48e5727f5b
 ---
 
 Execute o comando:
@@ -110,7 +110,7 @@ As duas mudam a lista no canal. Na Activity, cada pessoa define o próprio visua
 
 ### Tarefas e listas concluídas atenuadas
 
-Mostra cada tarefa concluída no texto menor e cinza do Discord, para que o que ainda falta fazer se destaque. Ativada por padrão; desative para mostrar as tarefas concluídas como todas as outras. Uma lista assume a mudança na próxima vez que for atualizada. Em uma [lista de listas](/docs/lists-of-lists/), faz o mesmo com cada lista concluída e com um grupo cujas listas estão todas concluídas: a bateria mantém o tamanho, no canal e na Activity. No canal o título também fica cinza, e o link passa para uma pequena ↗ no final.
+Mostra cada tarefa concluída no texto menor e cinza do Discord, para que o que ainda falta fazer se destaque. Ativada por padrão; desative para mostrar as tarefas concluídas como todas as outras. Uma lista assume a mudança na próxima vez que for atualizada. Em uma [lista de listas](/docs/lists-of-lists/), faz o mesmo com cada lista concluída e com um grupo cujas listas estão todas concluídas: a bateria mantém o tamanho, no canal e na Activity. No canal o título também fica cinza.
 
 ### Espaço entre grupos
 
