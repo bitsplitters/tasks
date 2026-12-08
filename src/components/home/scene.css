@@ -613,6 +613,8 @@ textarea.ui-minput {
 }
 .ui-dlgtesto a { color: #00a8fc; text-decoration: none; }
 .ui-dlgtesto a:hover { text-decoration: underline; }
+/* Il link nel testo di una modale, come la legenda di From a message (src/video/SchermateMessaggio.astro). */
+.ui-mtesto a { color: #00a8fc; text-decoration: none; }
 /* La guida (GuideDialog): le pagine una sull'altra, alta quanto la più lunga, così le frecce restano ferme. */
 .ui-guida { display: grid; grid-template-columns: minmax(0, 1fr); }
 .ui-foglio { grid-area: 1 / 1; }
