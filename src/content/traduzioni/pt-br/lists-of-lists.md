@@ -1,7 +1,7 @@
 ---
 title: Lista de listas
 description: "Uma mensagem que reúne listas de tarefas do servidor, até de outros canais, com quanto está feito em cada uma."
-fonte: 06f97b73b1e6
+fonte: a63c2055a399
 ---
 
 Uma equipe com muitas listas acaba perdendo elas de vista: cada uma vive no seu canal, e ninguém vê o quadro inteiro. Uma **lista de listas** é uma mensagem que reúne elas, sozinhas ou em grupos, com quanto está feito em cada uma. Cada linha leva você à lista dela com um clique. Na [Activity](#in-the-activity) você organiza ela arrastando as linhas.

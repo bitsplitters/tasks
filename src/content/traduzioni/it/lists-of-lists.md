@@ -1,7 +1,7 @@
 ---
 title: Lista di liste
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: 06f97b73b1e6
+fonte: a63c2055a399
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](#in-the-activity) la disponi trascinando le righe.
@@ -105,7 +105,7 @@ L'[Activity](/docs/activity/) è dove disponi una lista di liste senza scrivere:
 ### Gli ingressi
 
 - **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sotto la lista di liste — l'Activity si apre direttamente sulla lista di liste, nell'editor se è libera.
-- **La home del canale** — le liste di liste vengono per prime in **Nel canale**, per titolo, con la loro icona e quante liste contengono. Toccane una per vederla, con sotto **Modifica** per cominciare a disporla. Una in modifica nel canale si vede, ma non si apre.
+- **La home del canale** — le liste di liste hanno una parte loro, **Liste di liste**, sopra le liste di task, per titolo, con la loro icona e i task fatti di tutte le loro liste. Toccane una per vederla, con sotto **Modifica** per cominciare a disporla. Una in modifica nel canale si vede, ma non si apre.
 - **Entra nell'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sotto una lista di liste che qualcuno sta disponendo — entri e la vedi bloccata finché non ha finito.
 
 L'Activity appartiene al canale da cui si apre: la sua home mostra solo le liste di quel canale. La lista di liste è il modo di vedere le liste di tutto il server da un canale solo. Vedi [Limiti noti](/docs/known-limits/#the-activity).

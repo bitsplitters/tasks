@@ -1,7 +1,7 @@
 ---
 title: L'Activity
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: b728a8193d71
+fonte: 1c56c1bf0c59
 ---
 
 Prova la modalità Activity: più fluida e libera dai limiti dei canali testuali, ideale per sessioni di lavoro più lunghe o collaborative.
@@ -56,7 +56,7 @@ Quando parti dall'**Avvio app** o da una **chiamata vocale** (vedi [Quattro modi
 
   Il riepilogo che la riporta nel canale comincia con la sua creazione e può menzionare i proprietari dei suoi task: vedi [Quando una lista viene creata](/docs/configuration/#when-a-list-is-created). I file si importano con `/crea-lista`, nel canale.
 - **Ora nell'Activity** — le liste già aperte e chi le sta modificando. Tocca una lista per unirti.
-- **Nel canale** — prima le liste di liste, per titolo, poi le altre liste, dalla più recente. Tocca una lista per leggerla, poi **Porta nell'Activity**, che resta in attesa finché qualcuno la modifica nel canale. Una lista di liste si apre per disporla: vedi [Lista di liste](/docs/lists-of-lists/#in-the-activity).
+- **Nel canale** — le liste, dalla più recente. Quando nel canale ci sono liste di liste, questa parte si divide in due: prima **Liste di liste**, per titolo, poi **Liste di task**. Ogni riga dice quanto è fatto, con l'icona all'inizio e i task fatti in fondo. Tocca una lista per leggerla, poi **Porta nell'Activity**, che resta in attesa finché qualcuno la modifica nel canale. Una lista di liste si apre in sola lettura, con **Modifica** per disporla: vedi [Lista di liste](/docs/lists-of-lists/#in-the-activity).
 
 Il pulsante **Home** <img class="inline-ic" src="/icons/home.png" alt="" />, in alto a sinistra in ogni lista, ti riporta lì.
 
