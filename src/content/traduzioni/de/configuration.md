@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Passe Benachrichtigungen, Verlauf, Erinnerungen, Zeitzone und Berechtigungen mit /config app an."
-fonte: 04d407596aa8
+fonte: d3e6d3dc0ae0
 ---
 
 Führe den Befehl aus:
@@ -110,7 +110,7 @@ Beide ändern die Liste im Kanal. In der Activity stellt jede Person ihr eigenes
 
 ### Erledigte Aufgaben und Listen abgedunkelt
 
-Zeigt jede erledigte Aufgabe in dem kleineren, grauen Text von Discord, damit hervorsticht, was noch zu tun ist. Standardmäßig an; schalte es aus, um erledigte Aufgaben wie alle anderen zu zeigen. Eine Liste übernimmt die Änderung bei ihrer nächsten Aktualisierung. In einer [Liste von Listen](/docs/lists-of-lists/) gilt das auch für jede vollständig erledigte Liste und für eine Gruppe, deren Listen alle erledigt sind: Die Batterie behält ihre Größe, im Kanal und in der Activity.
+Zeigt jede erledigte Aufgabe in dem kleineren, grauen Text von Discord, damit hervorsticht, was noch zu tun ist. Standardmäßig an; schalte es aus, um erledigte Aufgaben wie alle anderen zu zeigen. Eine Liste übernimmt die Änderung bei ihrer nächsten Aktualisierung. In einer [Liste von Listen](/docs/lists-of-lists/) gilt das auch für jede vollständig erledigte Liste und für eine Gruppe, deren Listen alle erledigt sind: Die Batterie behält ihre Größe, im Kanal und in der Activity. Im Kanal wird auch der Titel grau, und sein Link wandert auf einen kleinen ↗ am Ende.
 
 ### Abstand um Gruppen
 

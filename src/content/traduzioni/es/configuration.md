@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personaliza notificaciones, historial, recordatorios, zona horaria y permisos con /config app."
-fonte: 04d407596aa8
+fonte: d3e6d3dc0ae0
 ---
 
 Ejecuta el comando:
@@ -110,7 +110,7 @@ Las dos cambian la lista del canal. En la Activity, cada persona fija su propio 
 
 ### Tareas y listas completadas atenuadas
 
-Muestra cada tarea completada con el texto más pequeño y gris de Discord, para que lo que queda por hacer destaque. Activada por defecto; desactívala para mostrar las tareas completadas como todas las demás. Una lista recoge el cambio la próxima vez que se actualiza. En una [lista de listas](/docs/lists-of-lists/) hace lo mismo con cada lista completada y con un grupo cuyas listas están todas completadas: la batería conserva su tamaño, en el canal y en la Activity.
+Muestra cada tarea completada con el texto más pequeño y gris de Discord, para que lo que queda por hacer destaque. Activada por defecto; desactívala para mostrar las tareas completadas como todas las demás. Una lista recoge el cambio la próxima vez que se actualiza. En una [lista de listas](/docs/lists-of-lists/) hace lo mismo con cada lista completada y con un grupo cuyas listas están todas completadas: la batería conserva su tamaño, en el canal y en la Activity. En el canal el título también se vuelve gris, y su enlace pasa a una pequeña ↗ al final.
 
 ### Espacio entre grupos
 

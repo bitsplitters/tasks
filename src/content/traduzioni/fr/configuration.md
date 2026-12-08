@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: 04d407596aa8
+fonte: d3e6d3dc0ae0
 ---
 
 Lance la commande :
@@ -110,7 +110,7 @@ Les deux changent la liste dans le salon. Dans l'Activity, chacun règle son pro
 
 ### Tâches et listes terminées estompées
 
-Affiche chaque tâche terminée dans le texte plus petit et gris de Discord, pour que ce qu'il reste à faire ressorte. Activée par défaut ; désactive-la pour afficher les tâches terminées comme toutes les autres. Une liste prend en compte le changement à sa prochaine mise à jour. Dans une [liste de listes](/docs/lists-of-lists/), elle fait de même avec chaque liste terminée et avec un groupe dont toutes les listes sont terminées : la batterie garde sa taille, dans le salon comme dans l'Activity.
+Affiche chaque tâche terminée dans le texte plus petit et gris de Discord, pour que ce qu'il reste à faire ressorte. Activée par défaut ; désactive-la pour afficher les tâches terminées comme toutes les autres. Une liste prend en compte le changement à sa prochaine mise à jour. Dans une [liste de listes](/docs/lists-of-lists/), elle fait de même avec chaque liste terminée et avec un groupe dont toutes les listes sont terminées : la batterie garde sa taille, dans le salon comme dans l'Activity. Dans le salon, le titre devient gris lui aussi, et son lien passe sur une petite ↗ à la fin.
 
 ### Espace autour des groupes
 
