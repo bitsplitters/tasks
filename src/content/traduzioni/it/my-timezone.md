@@ -1,7 +1,7 @@
 ---
 title: /my timezone
 description: "Il tuo fuso orario, scelto una volta sola: TTM te lo propone ogni volta che scegli una data, in ogni server, nel canale e nell'Activity."
-fonte: 8d55c466992e
+fonte: 03f477a1bed5
 ---
 
 Ogni volta che scegli una data per un promemoria, TTM ti propone un fuso orario. Con `/my timezone` scegli il **tuo** una volta sola e TTM te lo propone in ogni server, nel canale e nell'Activity.
@@ -9,6 +9,10 @@ Ogni volta che scegli una data per un promemoria, TTM ti propone un fuso orario.
 Così ognuno nel team ragiona nel proprio orario locale. Il comando funziona solo nei server, non richiede permessi e il suo pannello lo vedi solo tu.
 
 ## Il pannello
+
+<picture class="screen-steps" data-schermata="my-timezone">
+  <img alt="Il pannello di /my timezone, visibile solo a te: Il tuo fuso orario, Attuale: Europe/Rome · ore 18:04 e Dalla tua lingua di Discord. Sceglilo tu: TTM te lo propone sempre, in ogni server e nell'Activity. Sotto c'è Cercalo sul Time Zone Picker, poi premi Scegli e incollalo, poi il pulsante Scegli, col puntatore sopra. Poi la form Il tuo fuso orario, col campo Fuso orario: timezones.bitsplitters.app che contiene già Europe/Rome, con Annulla e Invia." />
+</picture>
 
 `/my timezone` mostra il tuo fuso attuale e da dove viene:
 

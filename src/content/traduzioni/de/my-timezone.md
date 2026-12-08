@@ -1,7 +1,7 @@
 ---
 title: "/my timezone"
 description: "Deine Zeitzone, einmal gewählt — TTM schlägt sie dir bei jeder Datumswahl vor, auf jedem Server, im Kanal und in der Activity."
-fonte: 8d55c466992e
+fonte: 03f477a1bed5
 ---
 
 Jedes Mal, wenn du ein Datum für eine Erinnerung wählst, schlägt TTM eine Zeitzone vor. Mit `/my timezone` wählst du **deine** einmal, und TTM schlägt sie dir auf jedem Server vor, im Kanal und in der Activity.
@@ -9,6 +9,10 @@ Jedes Mal, wenn du ein Datum für eine Erinnerung wählst, schlägt TTM eine Zei
 So denkt jede Person im Team in ihrer eigenen Ortszeit. Der Befehl funktioniert nur auf Servern, braucht keine Berechtigung, und sein Panel siehst nur du.
 
 ## Das Panel
+
+<picture class="screen-steps" data-schermata="my-timezone">
+  <img alt="Das Panel von /my timezone, nur für dich sichtbar: Deine Zeitzone, Aktuell: Europe/Berlin · 18:04 Uhr und Aus deiner Discord-Sprache. Wähle sie selbst: Dann schlägt TTM sie dir immer vor, auf jedem Server und in der Activity. Darunter Such sie im Time Zone Picker, drück dann Wählen und füge sie ein, dann der Button Wählen, mit dem Zeiger darauf. Dann das Formular Deine Zeitzone: Im Feld Zeitzone: timezones.bitsplitters.app steht schon Europe/Berlin, darunter Abbrechen und Senden." />
+</picture>
 
 `/my timezone` zeigt deine aktuelle Zone und woher sie kommt:
 

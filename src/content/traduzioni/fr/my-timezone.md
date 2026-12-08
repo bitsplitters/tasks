@@ -1,7 +1,7 @@
 ---
 title: "/my timezone"
 description: "Ton fuseau horaire, choisi une fois : TTM te le propose chaque fois que tu choisis une date, sur tous les serveurs, dans le salon et dans l'Activity."
-fonte: 8d55c466992e
+fonte: 03f477a1bed5
 ---
 
 Chaque fois que tu choisis une date pour un rappel, TTM te propose un fuseau horaire. Avec `/my timezone`, tu choisis **le tien** une seule fois, et TTM te le propose sur tous les serveurs, dans le salon et dans l'Activity.
@@ -9,6 +9,10 @@ Chaque fois que tu choisis une date pour un rappel, TTM te propose un fuseau hor
 Ainsi, chacun dans l'équipe raisonne dans son heure locale. La commande fonctionne seulement sur les serveurs, ne demande aucune permission, et son panneau n'est visible que par toi.
 
 ## Le panneau
+
+<picture class="screen-steps" data-schermata="my-timezone">
+  <img alt="Le panneau de /my timezone, visible seulement par toi : Ton fuseau horaire, Actuel : Europe/Paris · 18:04 et D'après ta langue Discord. Choisis-le toi-même : TTM te le proposera toujours, sur tous les serveurs et dans l'Activity. Dessous, Cherche-le sur le Time Zone Picker, puis appuie sur Choisir et colle-le, puis le bouton Choisir, avec le pointeur dessus. Puis le formulaire Ton fuseau horaire : le champ Fuseau horaire : timezones.bitsplitters.app contient déjà Europe/Paris, avec Annuler et Envoyer." />
+</picture>
 
 `/my timezone` affiche ton fuseau actuel et d'où il vient :
 

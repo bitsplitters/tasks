@@ -15,9 +15,12 @@ function delBot(html: string, ora = ADESSO): string {
     `<span class="sc-time">${dataDelCanale(ora, 't')}</span></p><div class="ui-effcorpo">${html}</div>`;
 }
 
-/** Il messaggio in HTML: l'intestazione del bot con l'ora, il contenuto com'è, il piede di Discord. */
-export function htmlDellEffimero(html: string): string {
-  return `<div class="sc-msg ui-eff">${delBot(html)}` +
+/**
+ * Il messaggio in HTML: l'intestazione del bot con l'ora, il contenuto com'è, il piede di Discord. `ora` è quella del
+ * messaggio, adesso se non si dice.
+ */
+export function htmlDellEffimero(html: string, ora = ADESSO): string {
+  return `<div class="sc-msg ui-eff">${delBot(html, ora)}` +
     `<p class="ui-effpiede">${OCCHIO}<span>${discord().soloTu}</span><span aria-hidden="true">•</span>` +
     `<button type="button" class="ui-effvia" data-k="eph-dismiss">${discord().dismiss}</button></p></div>`;
 }

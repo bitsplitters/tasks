@@ -289,6 +289,43 @@ function corpoDelleImpostazioni(): string {
     `<div class="ui-dlgtesto">${markdown(testo('activity.settings.note'), contestoDellActivity(statoIniziale(lista)))}</div>`;
 }
 
+/*
+ * /my timezone (MyTimezoneUI): chi guarda non ha ancora un fuso suo, quindi TTM propone quello della sua lingua di
+ * Discord (LocaleTimezoneDefaults) o, con una lingua parlata in più fusi (l'inglese degli Stati Uniti, lo spagnolo
+ * dell'America Latina), quello del server della demo. Senza un fuso suo il pannello non ha Remove my time zone: negli
+ * effimeri un'azione che non serve non si mostra.
+ */
+const FUSO_DELLA_LINGUA: Record<Lingua, string | undefined> = {
+  en: undefined, it: 'Europe/Rome', de: 'Europe/Berlin', fr: 'Europe/Paris', 'es-ES': 'Europe/Madrid',
+  'es-419': undefined, 'pt-BR': 'America/Sao_Paulo',
+};
+const fusoPersonale = FUSO_DELLA_LINGUA[lingua] ?? ZONA;
+
+/** Lo scarto da UTC di un fuso, adesso, in secondi. */
+function scartoDi(id: string): number {
+  const nome = new Intl.DateTimeFormat('en-US', { timeZone: id, timeZoneName: 'longOffset' })
+    .formatToParts(new Date(ADESSO * 1000)).find((p) => p.type === 'timeZoneName')?.value ?? 'GMT';
+  const m = /GMT([+-])(\d{2}):(\d{2})/.exec(nome);
+  return m ? (m[1] === '-' ? -1 : 1) * (Number(m[2]) * 3600 + Number(m[3]) * 60) : 0;
+}
+
+/**
+ * Il pannello (MyTimezoneUI.componenti): un contenitore con la barra del bot, il fuso attuale con l'ora che vi segna
+ * adesso, calcolata dal bot, da dove viene, la riga del Time Zone Picker; sotto, Choose. L'ora del messaggio Discord la
+ * scrive nel fuso del dispositivo, che qui è quello della lingua: il portoghese del Brasile, a São Paulo, non vede le
+ * 18:04 di Roma sopra le 14:04 del pannello.
+ */
+function htmlDelFusoPersonale(): string {
+  const ora = new Intl.DateTimeFormat('en-GB', { timeZone: fusoPersonale, hour: '2-digit', minute: '2-digit',
+    hourCycle: 'h23' }).format(new Date(ADESSO * 1000));
+  const origine = FUSO_DELLA_LINGUA[lingua] ? 'my.timezone.origin.language' : 'my.timezone.origin.server';
+  const md = [testo('my.timezone.title'), testo('my.timezone.current', fusoPersonale, ora), testo(origine),
+    testo('my.timezone.picker')].join('\n');
+  return htmlDellEffimero(`<div class="ui-cont"><div class="ui-td">${markdown(md, contestoDelCanale(statoIniziale(lista)))}` +
+    '</div><div class="ui-tasti"><button type="button" class="sc-btn sc-blue ui-scritta" data-k="e-zone">' +
+    `${escape(testo('my.btn.zone'))}</button></div></div>`, ADESSO + scartoDi(fusoPersonale) - scartoDi(ZONA));
+}
+
 interface Composizione {
   /** Il nome dei file: <nome>-desktop.png e <nome>-mobile.png. */
   nome: string;
@@ -478,6 +515,20 @@ const COMPOSIZIONI: Composizione[] = [
       titolo: testo('activity.settings.title'),
       corpo: corpoDelleImpostazioni(),
       piede: [{ id: 'close', testo: testo('activity.dialog.close'), stile: 'grigio' }],
+    }),
+    copre: 'puntatore',
+  },
+  {
+    // /my timezone: il pannello col puntatore su Choose, l'ultima cosa della scena → la modale (MyBtnZone), col campo
+    // già compilato col fuso del pannello.
+    nome: 'my-timezone',
+    a: { tipo: 'html', classe: 'sf-effimero', html: htmlDelFusoPersonale(), punta: '[data-k="e-zone"]', modo: 'icona' },
+    b: modale({
+      titolo: testo('my.modal.zone.title'),
+      campi: [{
+        tipo: 'testo', id: 'zoneid', etichetta: testo('tasklist.modal.alert.timezone'), valore: fusoPersonale,
+        obbligatorio: true,
+      }],
     }),
     copre: 'puntatore',
   },

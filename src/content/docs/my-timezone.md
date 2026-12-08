@@ -11,6 +11,10 @@ So everyone on the team thinks in their own local time. The command works in ser
 
 ## The panel
 
+<picture class="screen-steps" data-schermata="my-timezone">
+  <img alt="The panel of /my timezone, only for you: Your time zone, Current: Europe/Rome · 18:04, and It's the server's time zone. Choose yours: TTM will always propose it, in every server and in the Activity. Under it, Find it on the Time Zone Picker, then press Choose and paste it, and the Choose button, with the pointer on it. Then the form Your time zone, with the field Time zone at: timezones.bitsplitters.app already holding Europe/Rome, and Cancel and Submit." />
+</picture>
+
 `/my timezone` shows your current zone and where it comes from:
 
 - **chosen by you**, with **Choose**;

@@ -340,6 +340,17 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'my.timezone.description': 'Your time zone, the same in every server',
   'news.name': 'news',
   'news.description': 'Read the latest Team Tasks Manager news',
+  // Il pannello di /my timezone e la sua modale (le immagini del sito)
+  'my.timezone.title': '### 🕐 Your time zone',
+  'my.timezone.current': 'Current: **{0}** · {1}',
+  'my.timezone.origin.language':
+    'From your Discord language. Choose it yourself: TTM will always propose it, in every server and in the Activity.',
+  'my.timezone.origin.server':
+    'It\'s the server\'s time zone. Choose yours: TTM will always propose it, in every server and in the Activity.',
+  'my.timezone.picker':
+    'Find it on the [Time Zone Picker](https://timezones.bitsplitters.app), then press **Choose** and paste it.',
+  'my.btn.zone': 'Choose',
+  'my.modal.zone.title': 'Your time zone',
   // Il messaggio diretto del promemoria, con Done e Snooze (le immagini del sito)
   'reminder.dm.btn.done': 'Done',
   'reminder.dm.slct.snooze': 'Snooze for…',

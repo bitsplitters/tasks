@@ -1,7 +1,7 @@
 ---
 title: "/my timezone"
 description: "Seu fuso horário, escolhido uma vez: o TTM o propõe sempre que você escolhe uma data, em todos os servidores, no canal e na Activity."
-fonte: 8d55c466992e
+fonte: 03f477a1bed5
 ---
 
 Toda vez que você escolhe uma data para um lembrete, o TTM propõe um fuso horário. Com `/my timezone` você escolhe o **seu** uma vez só, e o TTM o propõe em todos os servidores, no canal e na Activity.
@@ -9,6 +9,10 @@ Toda vez que você escolhe uma data para um lembrete, o TTM propõe um fuso hor�
 Assim, cada pessoa da equipe pensa no próprio horário local. O comando funciona só em servidores, não exige permissão e o painel dele só você vê.
 
 ## O painel
+
+<picture class="screen-steps" data-schermata="my-timezone">
+  <img alt="O painel de /my timezone, que só você vê: Seu fuso horário, Atual: America/Sao_Paulo · 14:04 e Pelo seu idioma do Discord. Escolha você mesmo: o TTM vai propô-lo sempre, em todos os servidores e na Activity. Embaixo, Procure-o no Time Zone Picker, depois clique em Escolher e cole-o, e o botão Escolher, com o ponteiro em cima. Depois o formulário Seu fuso horário: o campo Fuso horário: timezones.bitsplitters.app já tem America/Sao_Paulo, com Cancelar e Enviar." />
+</picture>
 
 `/my timezone` mostra o seu fuso atual e de onde ele vem:
 

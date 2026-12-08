@@ -1,7 +1,7 @@
 ---
 title: "/my timezone"
 description: "Tu zona horaria, elegida una sola vez: TTM te la propone cada vez que eliges una fecha, en cada servidor, en el canal y en la Activity."
-fonte: 8d55c466992e
+fonte: 03f477a1bed5
 ---
 
 Cada vez que eliges una fecha para un recordatorio, TTM te propone una zona horaria. Con `/my timezone` eliges **la tuya** una sola vez, y TTM te la propone en todos los servidores, en el canal y en la Activity.
@@ -9,6 +9,10 @@ Cada vez que eliges una fecha para un recordatorio, TTM te propone una zona hora
 Así cada persona del equipo piensa en su propia hora local. El comando funciona solo en servidores, no requiere permisos y su panel solo lo ves tú.
 
 ## El panel
+
+<picture class="screen-steps" data-schermata="my-timezone">
+  <img alt="El panel de /my timezone, que solo ves tú: Tu zona horaria, Actual: Europe/Madrid · 18:04 y Según tu idioma de Discord. Elígela tú: TTM te la propondrá siempre, en todos los servidores y en la Activity. Debajo, Búscala en el Time Zone Picker, luego pulsa Elegir y pégala, y el botón Elegir, con el puntero encima. Luego el formulario Tu zona horaria: el campo Zona horaria: timezones.bitsplitters.app ya tiene Europe/Madrid, con Cancelar y Enviar." />
+</picture>
 
 `/my timezone` muestra tu zona actual y de dónde viene:
 
