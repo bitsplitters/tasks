@@ -1,17 +1,21 @@
 ---
 title: Da mensagem à tarefa
 description: "Transforme uma mensagem em uma tarefa de uma lista, ou em uma lista nova, pelo menu Apps da mensagem."
-fonte: 65cb0f75e80b
+fonte: 0203889f0a1c
 ---
 
-Os planos costumam começar no chat: alguém escreve o que precisa ser feito e a mensagem some para cima. O TTM transforma essa mensagem em uma tarefa, ou em uma lista inteira, sem copiar à mão. Clique com o botão direito na mensagem, ou mantenha-a pressionada no celular, e abra **Apps**:
-
-- **Adicionar a uma lista** — a mensagem vira uma tarefa no fim de uma lista do canal, com um link de volta para a mensagem.
-- **Criar lista da mensagem** — a mensagem vira uma lista nova, uma tarefa por linha, no formulário de criação do `/criar-lista`: você corrige e depois salva.
+Os planos costumam começar no chat: alguém escreve o que precisa ser feito e a mensagem some para cima. O TTM transforma essa mensagem em uma tarefa, ou em uma lista inteira, sem copiar à mão. Clique com o botão direito na mensagem, ou mantenha-a pressionada no celular, e abra **Apps**: lá você encontra **Adicionar a uma lista** e **Criar lista da mensagem**.
 
 Os dois funcionam com qualquer mensagem de texto, sua ou de outra pessoa. A mensagem fica como está: o TTM não reage nem responde a ela.
 
 ## Adicionar a uma lista
+
+<picture class="screen-steps">
+  <source media="(max-width: 640px)" srcset="/screens/pt-br/from-message-add-mobile.png" width="454" height="589" />
+  <img src="/screens/pt-br/from-message-add-desktop.png" width="877" height="458" loading="lazy" alt="A mensagem da Mia no Discord com o menu aberto: Apps está destacado e, no menu ao lado, o ponteiro está em Adicionar a uma lista. Depois, a confirmação que só você vê: Adicionado a Torneio de sábado, com um botão que abre a lista." />
+</picture>
+
+A mensagem vira uma tarefa no fim de uma lista do canal, com um link de volta para a mensagem.
 
 Com **uma só lista** no canal, a tarefa entra direto nela. Com **mais listas**, o TTM pergunta em qual: o menu as mostra da mais recentemente alterada para a mais antiga, cada uma com quantas tarefas estão feitas. Uma mensagem que só você vê confirma, com um botão que leva à lista.
 
@@ -39,6 +43,13 @@ O TTM diz por quê, em uma mensagem que só você vê:
 - **Você não pode usar o TTM neste canal**, pelas [permissões](/docs/configuration/#sync-permissions) do servidor.
 
 ## Criar lista da mensagem
+
+<picture class="screen-steps">
+  <source media="(max-width: 640px)" srcset="/screens/pt-br/from-message-new-mobile.png" width="454" height="939" />
+  <img src="/screens/pt-br/from-message-new-desktop.png" width="877" height="546" loading="lazy" alt="A mensagem do Leo no Discord, um título e uma lista com uma subtarefa, com o menu aberto: Apps está destacado e o ponteiro está em Criar lista da mensagem. Depois, o formulário Crie sua lista de atividades, preenchido com a mensagem: o título Torneio de sábado e uma tarefa por linha, a subtarefa recuada e o link de volta para a mensagem na primeira tarefa." />
+</picture>
+
+A mensagem vira uma lista nova, uma tarefa por linha.
 
 O formulário de criação do `/criar-lista` abre, preenchido com a mensagem. Corrija o que precisar e envie: a lista aparece no canal, como com o `/criar-lista`. O formulário abre na hora, mesmo que o seu servidor mostre antes a explicação: o texto já está lá.
 
