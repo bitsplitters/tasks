@@ -1,12 +1,16 @@
 ---
 title: "Grundbegriffe"
 description: "Eine Liste an zwei Orten, das Vokabular von TTM (Aufgaben, Gruppen, Besitzer, Tags, Erinnerungen) und die Berechtigungen, die es anfragt."
-fonte: 193335652dfb
+fonte: 43bc713d5e14
 ---
 
 Ein paar Begriffe tauchen in der ganzen App auf. Lerne sie einmal, und alles andere fügt sich zusammen.
 
 ## Eine Liste, zwei Orte
+
+<picture class="screen-steps" data-schermata="concepts-two-places">
+  <img alt="Dieselbe Liste an zwei Orten. Zuerst die Liste Samstagsturnier in ihrer Nachricht im Kanal, mit dem Menü Aufgabe abhaken und zwei Reihen Buttons darunter. Dann das Fenster der Activity mit derselben Liste und denselben Aufgaben: ein Kästchen zum Antippen für jede, oben die zwei Personen in der Liste und unter der Liste ihre Buttons." />
+</picture>
 
 Eine Liste lebt in einer Nachricht in einem Discord-Kanal, wo alle sie finden. Die **Activity** öffnet dieselbe Liste in einem Fenster innerhalb von Discord, wo mehrere Personen gemeinsam daran arbeiten und jede Änderung live sehen. Es ist dieselbe Liste, keine Kopie.
 
@@ -23,6 +27,10 @@ Im Kanal nutzt du die Menüs und Buttons unter der Nachricht. In der Activity ti
 Ein paar Aktionen gibt es nur im Kanal: Klonen, Herunterladen, Versiegeln, Löschen, Entsperren und den Import aus einer Datei. Siehe [Was im Kanal bleibt](/docs/activity/#what-stays-in-the-channel).
 
 ## Aufgaben, Unteraufgaben und Gruppen
+
+<picture class="screen-steps" data-schermata="concepts-text-to-list">
+  <img alt="Das Formular Erstelle deine Aufgabenliste, ausgefüllt mit einer Aufgabe pro Zeile. Jede Zeile beginnt mit einem Strich. Vor dem Strich von Die Anmeldungen sammeln und Die Teams setzen stehen Leerzeichen. Der Zeiger ist auf Senden. Dann die Liste, die daraus entsteht, Samstagsturnier: Die Sprachkanäle buchen ist die Aufgabe 1, Die Turnierbäume vorbereiten die Gruppe 2, mit ihren Unteraufgaben 2.1 Die Anmeldungen sammeln und 2.2 Die Teams setzen. Die Regeln posten und Das Finale streamen sind die Aufgaben 3 und 4." />
+</picture>
 
 | Begriff | Was es ist |
 | :--- | :--- |

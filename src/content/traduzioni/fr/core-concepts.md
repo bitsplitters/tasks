@@ -1,12 +1,16 @@
 ---
 title: "Concepts de base"
 description: "Une liste à deux endroits, le vocabulaire de TTM (tâches, groupes, propriétaires, tags, rappels) et les permissions qu'il demande."
-fonte: 193335652dfb
+fonte: 43bc713d5e14
 ---
 
 Quelques termes reviennent dans toute l'app. Apprends-les une fois et le reste devient clair.
 
 ## Une liste, deux endroits
+
+<picture class="screen-steps" data-schermata="concepts-two-places">
+  <img alt="La même liste dans les deux endroits. D'abord Tournoi du samedi dans son message du salon, avec le menu Cocher une tâche et deux rangées de boutons en dessous. Puis la fenêtre de l'Activity avec la même liste et les mêmes tâches : une case à toucher pour chacune, les deux personnes dans la liste en haut et, sous la liste, ses boutons." />
+</picture>
 
 Une liste vit dans un message d'un salon Discord, où tout le monde la trouve. L'**Activity** ouvre la même liste dans une fenêtre à l'intérieur de Discord, où plusieurs personnes travaillent dessus ensemble et voient chaque changement en direct. C'est la même liste, pas une copie.
 
@@ -23,6 +27,10 @@ Dans le salon, tu utilises les menus et les boutons sous le message. Dans l'Acti
 Quelques actions n'existent que dans le salon : Cloner, Télécharger, Sceller, Supprimer, Déverrouiller et l'import depuis un fichier. Voir [Ce qui reste dans le salon](/docs/activity/#what-stays-in-the-channel).
 
 ## Tâches, sous-tâches et groupes
+
+<picture class="screen-steps" data-schermata="concepts-text-to-list">
+  <img alt="Le formulaire Crée ta liste d'activités, rempli avec une tâche par ligne. Chaque ligne commence par un tiret. Recueillir les inscriptions et Répartir les équipes ont des espaces avant le tiret. Le pointeur est sur Envoyer. Puis la liste qui en sort, Tournoi du samedi : Réserver les salons vocaux est la tâche 1, Préparer les tableaux le groupe 2, avec ses sous-tâches 2.1 Recueillir les inscriptions et 2.2 Répartir les équipes. Publier le règlement et Diffuser la finale sont les tâches 3 et 4." />
+</picture>
 
 | Terme | Ce que c'est |
 | :--- | :--- |

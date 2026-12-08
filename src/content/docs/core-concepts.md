@@ -9,6 +9,10 @@ A few terms come up throughout the app. Learn them once and everything else clic
 
 ## One list, two places
 
+<picture class="screen-steps" data-schermata="concepts-two-places">
+  <img alt="The same list in two places. First Saturday tournament in its message in the channel, with the Tick a task menu and two rows of buttons under it. Then the Activity window with the same list and the same tasks: a box to tap for each one, the two people in the list at the top and its buttons under the list." />
+</picture>
+
 A list lives in a message in a Discord channel, where everyone finds it. The **Activity** opens the same list in a window inside Discord, where several people work on it together and see every change live. It is the same list, not a copy.
 
 A list is in one place at a time. While it is in the Activity, its message in the channel keeps only **Join the Activity**. When everyone leaves, the list goes back to the channel with a summary of what changed.
@@ -24,6 +28,10 @@ In the channel you use the menus and buttons under the message. In the Activity 
 A few actions exist only in the channel: Clone, Download, Seal, Delete, Unlock and the import from a file. See [What stays in the channel](/docs/activity/#what-stays-in-the-channel).
 
 ## Tasks, subtasks and groups
+
+<picture class="screen-steps" data-schermata="concepts-text-to-list">
+  <img alt="The Create your activities list form, filled in with one task per line. Each line starts with a dash. Collect the sign-ups and Seed the teams have spaces before the dash. The pointer is on Submit. Then the list that comes out, Saturday tournament: Book the voice channels is task 1, Prepare the brackets is group 2, with its subtasks 2.1 Collect the sign-ups and 2.2 Seed the teams. Post the rules and Stream the final are tasks 3 and 4." />
+</picture>
 
 | Term | What it is |
 | :--- | :--- |

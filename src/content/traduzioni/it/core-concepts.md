@@ -1,12 +1,16 @@
 ---
 title: Concetti di base
 description: Una lista in due posti, il vocabolario di TTM (task, gruppi, proprietari, tag, promemoria) e i permessi che chiede.
-fonte: 193335652dfb
+fonte: 43bc713d5e14
 ---
 
 Alcuni termini ricorrono in tutta l'app. Imparali una volta e il resto va a posto da solo.
 
 ## Una lista, due posti
+
+<picture class="screen-steps" data-schermata="concepts-two-places">
+  <img alt="La stessa lista nei due posti. Prima Torneo del sabato nel suo messaggio nel canale, col menu Spunta task e due righe di pulsanti sotto. Poi la finestra dell'Activity con la stessa lista e gli stessi task: una casella da toccare per ognuno, in alto le due persone nella lista, sotto la lista i suoi pulsanti." />
+</picture>
 
 Una lista vive in un messaggio in un canale di Discord, dove tutti la trovano. L'**Activity** apre la stessa lista in una finestra dentro Discord, dove più persone ci lavorano insieme e vedono ogni modifica in tempo reale. È la stessa lista, non una copia.
 
@@ -23,6 +27,10 @@ Nel canale usi i menu e i pulsanti sotto il messaggio. Nell'Activity tocchi la c
 Alcune azioni esistono solo nel canale: Clona, Download, Sigilla, Elimina, Sblocca e l'importazione da file. Vedi [Cosa resta nel canale](/docs/activity/#what-stays-in-the-channel).
 
 ## Task, subtask e gruppi
+
+<picture class="screen-steps" data-schermata="concepts-text-to-list">
+  <img alt="La form Crea la tua lista attività, compilata con un task per riga. Ogni riga inizia con un trattino. Raccogliere le iscrizioni e Distribuire le squadre hanno degli spazi prima del trattino. Il puntatore è su Invia. Poi la lista che ne esce, Torneo del sabato: Prenotare i canali vocali è il task 1, Preparare i tabelloni è il gruppo 2, coi subtask 2.1 Raccogliere le iscrizioni e 2.2 Distribuire le squadre. Pubblicare il regolamento e Trasmettere la finale sono i task 3 e 4." />
+</picture>
 
 | Termine | Che cos'è |
 | :--- | :--- |

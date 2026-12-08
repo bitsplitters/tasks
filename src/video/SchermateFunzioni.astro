@@ -581,6 +581,22 @@ const COMPOSIZIONI: Composizione[] = [
     copre: 'puntatore',
   },
   {
+    // Core concepts › One list, two places: la stessa lista nel canale e nell'Activity, affiancate. Non è un clic. Sul
+    // telefono la seconda copre solo il margine della prima: i comandi sotto la lista sono il modo di usarla nel canale.
+    nome: 'concepts-two-places',
+    a: { tipo: 'canale', lista },
+    b: { tipo: 'activity', lista },
+    copre: 10,
+  },
+  {
+    // Core concepts › Tasks, subtasks and groups: il testo coi trattini nella modale di Create your list, col puntatore
+    // su Submit → la lista che ne esce. Solo l'embed: conta come le righe diventano task, subtask e gruppi.
+    nome: 'concepts-text-to-list',
+    a: { ...modaleDellaCreazione(), punta: '[data-k="m-submit"]', modo: 'icona' },
+    b: { tipo: 'canale', lista, soloLista: true },
+    copre: 'puntatore',
+  },
+  {
     // Nudge blu: il selettore offre solo i task con un owner, il puntatore su quello di Leo → il messaggio nel canale.
     nome: 'channel-nudge',
     a: { tipo: 'canale', lista: daTrillare, prepara: 'nudge:blue menu', punta: '[data-k="opt-3"]', modo: 'testo' },
@@ -1211,6 +1227,12 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
 
       async function prepara() {
         await document.fonts.ready;
+        // I campi lunghi delle modali alti quanto il loro testo, senza la barra. Prima del puntatore: in una modale che
+        // ce l'ha (concepts-text-to-list, su Submit) il campo che cresce sposta in basso i pulsanti.
+        for (const t of document.querySelectorAll<HTMLTextAreaElement>('.sf-modale textarea')) {
+          t.style.height = 'auto';
+          t.style.height = `${t.scrollHeight + 2}px`;
+        }
         for (const s of document.querySelectorAll<HTMLElement>('[data-segni]')) segna(s);
         tagliaLeAzioni();
         const modello = document.getElementById('sf-cursore')!;
@@ -1267,11 +1289,6 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
           const a = c.querySelector<HTMLElement>('[data-ruolo="a"] .scene')!.getBoundingClientRect();
           const cursore = c.querySelector<SVGElement>('[data-ruolo="a"] .sf-cursore')!.getBoundingClientRect();
           b.style.marginTop = `${-Math.max(0, a.bottom - cursore.bottom - 4)}px`;
-        }
-        // I campi lunghi delle modali alti quanto il loro testo, senza la barra.
-        for (const t of document.querySelectorAll<HTMLTextAreaElement>('.sf-modale textarea')) {
-          t.style.height = 'auto';
-          t.style.height = `${t.scrollHeight + 2}px`;
         }
         await Promise.all([...document.images].map((i) => i.decode().catch(() => undefined)));
         document.documentElement.dataset.pronto = '';

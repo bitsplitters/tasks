@@ -1,12 +1,16 @@
 ---
 title: "Conceitos básicos"
 description: "Uma lista em dois lugares, o vocabulário do TTM — tarefas, grupos, proprietários, tags, lembretes — e as permissões que ele pede."
-fonte: 193335652dfb
+fonte: 43bc713d5e14
 ---
 
 Alguns termos aparecem em todo o app. Aprenda-os uma vez e o resto se encaixa.
 
 ## Uma lista, dois lugares
+
+<picture class="screen-steps" data-schermata="concepts-two-places">
+  <img alt="A mesma lista nos dois lugares. Primeiro a lista Torneio de sábado na mensagem dela no canal, com o menu Marcar tarefa e duas fileiras de botões embaixo. Depois a janela da Activity com a mesma lista e as mesmas tarefas: uma caixa para tocar em cada uma, no alto as duas pessoas na lista e, abaixo da lista, os botões dela." />
+</picture>
 
 Uma lista vive em uma mensagem em um canal do Discord, onde todos a encontram. A **Activity** abre a mesma lista em uma janela dentro do Discord, onde várias pessoas trabalham nela juntas e veem cada mudança ao vivo. É a mesma lista, não uma cópia.
 
@@ -23,6 +27,10 @@ No canal você usa os menus e botões sob a mensagem. Na Activity você toca na 
 Algumas ações existem só no canal: Clonar, Download, Selar, Excluir, Desbloquear e a importação de um arquivo. Veja [O que fica no canal](/docs/activity/#what-stays-in-the-channel).
 
 ## Tarefas, subtarefas e grupos
+
+<picture class="screen-steps" data-schermata="concepts-text-to-list">
+  <img alt="O formulário Crie sua lista de atividades, preenchido com uma atividade por linha. Cada linha começa com um traço. Coletar as inscrições e Sortear as equipes têm espaços antes do traço. O ponteiro está em Enviar. Depois a lista que sai, Torneio de sábado: Reservar os canais de voz é a tarefa 1, Preparar as chaves o grupo 2, com suas subtarefas 2.1 Coletar as inscrições e 2.2 Sortear as equipes. Publicar as regras e Transmitir a final são as tarefas 3 e 4." />
+</picture>
 
 | Termo | O que é |
 | :--- | :--- |
