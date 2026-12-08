@@ -47,7 +47,7 @@ A mensagem direta permite que o proprietário aja sobre a tarefa sem abrir a lis
 - **Feito** conclui a tarefa, como quando você a marca no canal: as subtarefas também são concluídas e o lembrete para. A lista é redesenhada. A notificação, o webhook e a linha da timeline saem como para uma marcação, com o seu nome.
 - **Adiar…** move o lembrete para 15 minutos, 1 hora, 3 horas ou 1 dia a partir do momento em que você escolhe. A nova data aparece na lista e o novo lembrete chega com o seu próprio Feito e Adiar.
 
-Depois, a mensagem mantém o link para a lista e diz o que aconteceu.
+Depois, a mensagem mantém o link para a lista. Depois de **Adiar…** ela diz quando o lembrete volta; depois de **Feito** o TTM confirma em uma mensagem à parte, com um link para a lista.
 
 Quais lembretes os têm:
 

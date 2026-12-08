@@ -47,7 +47,7 @@ Le message privé permet au propriétaire d'agir sur la tâche sans ouvrir la li
 - **Fait** termine la tâche, comme quand tu la coches dans le salon : ses sous-tâches sont terminées aussi et le rappel s'arrête. La liste est redessinée. La notification, le webhook et la ligne de la timeline partent comme pour une coche, avec ton nom.
 - **Reporter…** déplace le rappel à 15 minutes, 1 heure, 3 heures ou 1 jour à partir du moment où tu choisis. La nouvelle date s'affiche dans la liste et le nouveau rappel arrive avec ses propres Fait et Reporter.
 
-Ensuite, le message garde son lien vers la liste et dit ce qui s'est passé.
+Ensuite, le message garde son lien vers la liste. Après **Reporter…** il dit quand le rappel revient ; après **Fait** TTM confirme dans un message à part, avec un lien vers la liste.
 
 Quels rappels les ont :
 

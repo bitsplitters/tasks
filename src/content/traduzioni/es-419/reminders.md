@@ -47,7 +47,7 @@ El mensaje directo permite al propietario actuar sobre la tarea sin abrir la lis
 - **Hecho** completa la tarea, como cuando la marcas en el canal: sus subtareas también se completan y el recordatorio se detiene. La lista se vuelve a dibujar. La notificación, el webhook y la línea del historial salen como con una marca, con tu nombre.
 - **Posponer…** mueve el recordatorio a 15 minutos, 1 hora, 3 horas o 1 día desde el momento en que eliges. La fecha nueva aparece en la lista y el recordatorio nuevo llega con su propio Hecho y Posponer.
 
-Después, el mensaje conserva su enlace a la lista y dice lo que ha pasado.
+Después, el mensaje conserva su enlace a la lista. Tras **Posponer…** dice cuándo vuelve el recordatorio; tras **Hecho** TTM lo confirma en un mensaje aparte, con un enlace a la lista.
 
 Qué recordatorios los tienen:
 

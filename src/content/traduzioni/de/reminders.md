@@ -47,7 +47,7 @@ Die Direktnachricht lässt den Besitzer an der Aufgabe handeln, ohne die Liste z
 - **Erledigt** schließt die Aufgabe ab, wie beim Abhaken im Kanal: Ihre Unteraufgaben werden ebenfalls abgeschlossen, und die Erinnerung endet. Die Liste wird neu gezeichnet. Die Benachrichtigung, der Webhook und die Zeile im Verlauf gehen raus wie bei einem Haken, mit deinem Namen.
 - **Verschieben um…** setzt die Erinnerung auf 15 Minuten, 1 Stunde, 3 Stunden oder 1 Tag ab dem Moment, in dem du wählst. Das neue Datum erscheint in der Liste, und die neue Erinnerung kommt mit ihrem eigenen Erledigt und Verschieben.
 
-Danach behält die Nachricht ihren Link zur Liste und sagt, was passiert ist.
+Danach behält die Nachricht ihren Link zur Liste. Nach **Verschieben um…** sagt sie, wann die Erinnerung wiederkommt; nach **Erledigt** bestätigt TTM in einer eigenen Nachricht, mit einem Link zur Liste.
 
 Welche Erinnerungen sie haben:
 

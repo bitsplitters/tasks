@@ -47,7 +47,7 @@ Il messaggio diretto permette al proprietario di agire sul task senza aprire la 
 - **Fatto** completa il task, come quando lo spunti nel canale: anche i suoi subtask vengono completati e il promemoria si ferma. La lista viene ridisegnata. La notifica, il webhook e la riga nella cronologia partono come per una spunta, con il tuo nome.
 - **Rimanda di…** sposta il promemoria a 15 minuti, 1 ora, 3 ore o 1 giorno dal momento in cui scegli. La nuova data compare nella lista e il nuovo promemoria arriva con i suoi Fatto e Rimanda.
 
-Dopo, il messaggio mantiene il link alla lista e dice cos'è successo.
+Dopo, il messaggio mantiene il link alla lista. Dopo **Rimanda di…** dice quando torna il promemoria; dopo **Fatto** TTM conferma con un messaggio a parte, che porta alla lista.
 
 Quali promemoria li hanno:
 
