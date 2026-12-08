@@ -186,6 +186,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.clean.none': '{0} Nessun task è completato: non c\'è niente da pulire.',
   'activity.clean.all': '{0} Tutti i task sono completati: pulendo, la lista resterebbe vuota. Se vuoi eliminare la lista, fallo dal canale.',
   'activity.lock.mine': '{0} Stai modificando il task {1}: Modifica, Pulisci e Riapri tutti aspettano che tu salvi o chiuda il suo pannello.',
+  'activity.lock.task': '{0} Ora {1} sta modificando questo task: riprova quando avrà finito.',
   'news.voce.stato.daleggere': '● Da leggere',
   'news.voce.stato.letta': '✓ Letta',
   'addtolist.name': 'Aggiungi a una lista',

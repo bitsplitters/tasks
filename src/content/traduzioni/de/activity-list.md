@@ -1,7 +1,7 @@
 ---
 title: "An einer Liste in der Activity arbeiten"
 description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser, Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
-fonte: 401373d8f31e
+fonte: 611701ace593
 ---
 
 In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
@@ -52,11 +52,19 @@ Er braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist: Ohne sagt das
 
 ## Inhalt
 
+<picture class="screen-steps" data-schermata="activity-content">
+  <img alt="Das Panel von Aufgabe 4, Das Finale streamen, mit dem Titel Wähle, was du an Aufgabe 4 ändern möchtest, und dem Zeiger auf Inhalt, dem zweiten Button. Dann ist Inhalt blau: Text der Aufgabe enthält Das Finale streamen, bereit zum Ändern. Darunter eine Zeile dazu, wie man Kanäle und Rollen erwähnt, dann Schließen und Speichern, noch deaktiviert." />
+</picture>
+
 **Blau** zeigt den Text der Aufgabe, um ihn zu ändern, mit Kanälen als Namen, etwa `#general`. Dort getippte Besitzer, Tags, Erinnerungen und Webhooks werden entfernt: Sie haben ihre eigenen Buttons. Ein Besitzer, den TTM nicht kennt, wird nicht gespeichert: Die Meldung schickt dich zu **Besitzer**.
 
 **Rot** löscht die Aufgabe. Eine Gruppe mit Unteraufgaben zu löschen, fragt dich vorher, wie im Kanal. Die letzte Aufgabe einer Liste lässt sich nicht löschen: Eine Liste kann nicht leer bleiben. Um die ganze Liste zu löschen, nutze den Kanal.
 
 ## Besitzer
+
+<picture class="screen-steps" data-schermata="activity-owner">
+  <img alt="Das Panel von Aufgabe 4, Das Finale streamen, mit dem Zeiger auf Besitzer, dem dritten Button. Dann ist Besitzer blau: Die Aufgabe hat keinen Besitzer, also ist Sam (du) schon gewählt. Darunter die Suche nach Personen und Rollen, dann Mia unter Jetzt in der Activity, zum Hinzufügen. Speichern ist schon aktiv." />
+</picture>
 
 **Blau** zeigt eine Suche über die Personen und Rollen des Servers, mit denen zuerst, die in der Activity sind. Tippe auf einen Namen, um ihn hinzuzufügen, tippe noch einmal, um ihn zu entfernen, dann **Speichern**. Entferne alle Namen, und **Speichern** entfernt den Besitzer, wie es **Rot** tut.
 
@@ -71,6 +79,10 @@ Um sie stattdessen jemand anderem zu geben, tippe auf dessen Namen: Er tritt an 
 
 ## Tag
 
+<picture class="screen-steps" data-schermata="activity-tag">
+  <img alt="Aufgabe 4, Das Finale streamen, hat die Tags @Coaches und @Mia; der Zeiger steht auf Tag, dem vierten Button ihres Panels. Dann ist Tag blau: @Coaches und Mia sind schon gewählt, Sam (du) ist hinter ihnen hinzugefügt. Speichern, schon aktiv, fügt dich also hinzu." />
+</picture>
+
 **Blau** zeigt die Tags, die die Aufgabe jetzt hat, schon ausgewählt. Füge Personen oder Rollen aus der Suche hinzu und entferne sie, bis zu 25, dann **Speichern**: Die Aufgabe bekommt genau die Menge, die du siehst. Es gibt keinen Überschreibmodus und keine Live-Bearbeitung: Du startest immer von den aktuellen Tags.
 
 **Um dich zu den Tags hinzuzufügen**, drücke **Tag**, bis er blau wird: Bist du nicht unter den Tags, ist dein Name schon hinter ihnen hinzugefügt, **Speichern** fügt dich also hinzu. Um stattdessen jemand anderen zu taggen, tippe auf dessen Namen: Er tritt an die Stelle deines. Ändert jemand die Tags, während du schaust, fügt dich **Speichern** trotzdem zu den neuen hinzu.
@@ -80,6 +92,10 @@ Entferne sie alle, und **Speichern** entfernt alle Tags, wie es **Rot** tut.
 **Rot** entfernt alle Tags. In beiden Fällen behält eine Aufgabe, die nur aus Tags besteht, sie, denn ohne sie hätte sie keinen Text.
 
 ## Erinnerung
+
+<picture class="screen-steps" data-schermata="activity-reminder">
+  <img alt="Das Panel von Aufgabe 4 mit Erinnerung in Blau: der Hinweis, dass du beim Speichern zum Besitzer wirst, Datum, Uhrzeit und das Feld Zeitzone mit der Zeitzone von Rom, darauf der Zeiger. Dann die Zeitzonen: die Suche, Stadt, Land, Europe/Berlin oder +5:30, und unter Deine Zeitzonen Rom, die Zeitzone dieses Geräts und des Servers." />
+</picture>
 
 **Blau** zeigt **Datum**, **Uhrzeit** und **Zeitzone** zusammen und die Wiederholungen, wenn sie zutreffen.
 
@@ -101,6 +117,10 @@ Eine abgehakte Aufgabe kann keine Erinnerung bekommen. Bei einer Aufgabe ohne Be
 
 ## Webhook
 
+<picture class="screen-steps" data-schermata="activity-webhook">
+  <img alt="Das Panel von Aufgabe 4, Das Finale streamen, mit dem Zeiger auf Webhook, dem letzten Button. Dann ist Webhook blau: die Webhooks des Servers mit Namen, jeder mit dem Zeitpunkt, an dem er auslöst: Scrim-Ergebnisse beim Abschluss, Staff-Hinweise immer. Noch ist keiner gewählt, also ist Speichern deaktiviert." />
+</picture>
+
 Webhooks sind eine [Premium](/docs/premium/)-Funktion.
 
 **Blau** listet die Webhooks des Servers mit Namen auf, jeden mit dem Zeitpunkt, an dem er auslöst: *beim Abschluss*, *bei Wiedereröffnung* oder *immer*. Die Adresse erscheint nie. Wähle einen, dann **Speichern**.
@@ -111,6 +131,10 @@ Ein Webhook, den es nicht mehr gibt, erscheint oben, markiert mit *gibt es nicht
 
 ## Liste bearbeiten
 
+<picture class="screen-steps" data-schermata="activity-edit">
+  <img alt="Die Liste, in der Leo der Besitzer von Aufgabe 3 ist und Sam der von Aufgabe 4, die eine Erinnerung hat. Der Zeiger steht auf Liste bearbeiten, dem zweiten Button der ersten Reihe. Dann das Fenster Bearbeite deine Aufgabenliste: In Titel der Liste steht Samstagsturnier, in Aufgabenliste die ganze Liste als Text, mit @Leo, @Sam und dem Datum der Erinnerung. Unter dem Text die Zeile für jemand Neues mit So schreibst du die Liste, dann Die Liste ist für die anderen gesperrt, bis du speicherst oder abbrichst. Unten Abbrechen und Speichern." />
+</picture>
+
 **Liste bearbeiten** zeigt den Titel und jede Aufgabe als Text, im Format, das unter [Eine Liste von Hand bearbeiten](/docs/writing-a-list/) erklärt wird: derselbe Text wie bei der **Sammelbearbeitung** des Kanals, nach denselben Regeln gelesen: Personen, Rollen und Kanäle mit Namen, Erinnerungsdaten in deiner Zeitzone.
 
 Eine Zeile unter dem Text sagt, wie man jemand Neuen hinzufügt, und verlinkt auf [Eine Liste von Hand bearbeiten](/docs/writing-a-list/#people-roles-and-channels-by-name). Ändere, was du brauchst, und speichere.
@@ -119,11 +143,23 @@ Die Liste ist für die anderen gesperrt, ab dem Moment, in dem sie sich öffnet,
 
 ## Liste bereinigen und Alle wieder öffnen
 
+<picture class="screen-steps" data-schermata="activity-clean">
+  <img alt="Die Liste mit zwei abgehakten Aufgaben, 1 Die Sprachkanäle buchen und 2.1 Die Anmeldungen sammeln. Der Zeiger steht auf Liste bereinigen, dem dritten Button der ersten Reihe. Dann das Fenster Liste bereinigen: Soll ich die 2 erledigten Aufgaben aus Samstagsturnier entfernen? Darunter: In der Zusammenfassung am Ende der Sitzung steht, wie viele Aufgaben du entfernt hast. Unten Abbrechen und Bereinigen, in Rot." />
+</picture>
+
 **Liste bereinigen** bittet dich vorher um Bestätigung. Die Zusammenfassung am Ende der Sitzung hält fest, wie viele Aufgaben du entfernt hast. Ist keine Aufgabe erledigt oder sind es alle, sagt sie es und ändert nichts.
+
+<picture class="screen-steps" data-schermata="activity-reopen">
+  <img alt="Alle Aufgaben der Liste sind abgehakt und der grüne Balken ist voll; Das Finale streamen hat außerdem eine Erinnerung. Der Zeiger steht auf Alle wieder öffnen, dem vierten Button der ersten Reihe. Dann das Fenster Alle wieder öffnen: Die 6 erledigten Aufgaben von Samstagsturnier wieder öffnen? Alle Aufgaben sind wieder offen: Die mit einem Webhook rufen ihn auf. Ein Hinweis erklärt Neues Datum, das auch die Erinnerungen verschiebt. Unten Abbrechen, Neues Datum und Wieder öffnen." />
+</picture>
 
 **Alle wieder öffnen** bittet dich jedes Mal um Bestätigung. **Neues Datum** im selben Fenster verschiebt die Erinnerungen der Aufgaben, die du wieder öffnest. Das Wiedereröffnen löst die Webhooks zur Wiedereröffnung der Aufgaben aus, die du wieder öffnest. Was beide Aktionen ändern: [Aktionen auf der Liste](/docs/list-actions/).
 
 ## Wer bearbeitet was
+
+<picture class="screen-steps" data-schermata="activity-lock">
+  <img alt="Was die anderen sehen, während Sam Aufgabe 4, Das Finale streamen, bearbeitet: Ihr Kästchen ist blass, und der Zeiger steht darauf. Dann die weiße Sprechblase am Kästchen: @Sam bearbeitet gerade diese Aufgabe: Versuche es erneut, wenn die Person fertig ist." />
+</picture>
 
 Zwei Personen ändern nie dasselbe gleichzeitig:
 

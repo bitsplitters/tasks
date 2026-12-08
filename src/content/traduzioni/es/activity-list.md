@@ -1,7 +1,7 @@
 ---
 title: "Trabajar con una lista en la Activity"
 description: "Las casillas, la primera fila, el panel de una tarea (Zumbido, Contenido, Propietario, Etiqueta, Recordatorio y Webhook) y quién está editando qué."
-fonte: 401373d8f31e
+fonte: 611701ace593
 ---
 
 Dentro de la Activity la lista es una página propia: una casilla delante de cada tarea, una fila de botones arriba y un panel para cada tarea. Las reglas son las del canal: propietarios, ajustes del servidor, límites del plan. Qué hace cada función: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/), [Acciones sobre la lista](/docs/list-actions/).
@@ -52,11 +52,19 @@ Hace falta una tarea con propietario que aún no esté terminada: si no la hay, 
 
 ## Contenido
 
+<picture class="screen-steps" data-schermata="activity-content">
+  <img alt="El panel de la tarea 4, Retransmitir la final, con el título Elige qué cambiar en la tarea 4 y el puntero sobre Contenido, el segundo botón. Luego Contenido está en azul: Texto de la tarea contiene Retransmitir la final, listo para cambiarlo. Debajo, una línea sobre cómo mencionar canales y roles, luego Cerrar y Guardar, todavía apagado." />
+</picture>
+
 **Azul** muestra el texto de la tarea, para cambiarlo, con los canales por su nombre, como `#general`. Los propietarios, las etiquetas, los recordatorios y los webhooks escritos ahí se quitan: tienen sus propios botones. Un propietario que TTM no conoce no se guarda: el mensaje te lleva a **Propietario**.
 
 **Rojo** elimina la tarea. Eliminar un grupo con subtareas te pide confirmación antes, como en el canal. La última tarea de una lista no se puede eliminar: una lista no puede quedarse vacía. Para eliminar toda la lista, usa el canal.
 
 ## Propietario
+
+<picture class="screen-steps" data-schermata="activity-owner">
+  <img alt="El panel de la tarea 4, Retransmitir la final, con el puntero sobre Propietario, el tercer botón. Luego Propietario está en azul: la tarea no tiene propietario, así que Sam (tú) ya está elegido. Debajo, la búsqueda de personas y roles, luego Mia bajo Ahora en la Activity, para añadirla. Guardar ya está encendido." />
+</picture>
 
 **Azul** muestra una búsqueda entre las personas y los roles del servidor, con quienes están en la Activity primero. Toca un nombre para añadirlo, tócalo otra vez para quitarlo y después **Guardar**. Quita todos los nombres y **Guardar** elimina el propietario, igual que **Rojo**.
 
@@ -71,6 +79,10 @@ Para dársela a otra persona, toca su nombre: ocupa el lugar del tuyo. Una tarea
 
 ## Etiqueta
 
+<picture class="screen-steps" data-schermata="activity-tag">
+  <img alt="La tarea 4, Retransmitir la final, tiene las etiquetas @Entrenadores y @Mia; el puntero está sobre Etiqueta, el cuarto botón de su panel. Luego Etiqueta está en azul: @Entrenadores y Mia ya están elegidos, Sam (tú) está añadido después de ellos. Así Guardar, ya encendido, te añade." />
+</picture>
+
 **Azul** muestra las etiquetas que la tarea tiene ahora, ya elegidas. Añade y quita personas o roles desde la búsqueda, hasta 25, y después **Guardar**: la tarea recibe exactamente el conjunto que ves. No hay modo de sobrescritura ni edición en directo: siempre partes de las etiquetas actuales.
 
 **Para añadirte**, pulsa **Etiqueta** hasta que se ponga azul: si no estás entre las etiquetas, tu nombre ya está añadido después de ellas, así que **Guardar** te añade. Para etiquetar a otra persona, toca su nombre: ocupa el lugar del tuyo. Si alguien cambia las etiquetas mientras miras, **Guardar** te añade igualmente a las nuevas.
@@ -80,6 +92,10 @@ Quítalas todas y **Guardar** elimina todas las etiquetas, igual que **Rojo**.
 **Rojo** quita todas las etiquetas. En ambos casos, una tarea formada solo por etiquetas las conserva, porque sin ellas se quedaría sin texto.
 
 ## Recordatorio
+
+<picture class="screen-steps" data-schermata="activity-reminder">
+  <img alt="El panel de la tarea 4 con Recordatorio en azul: el aviso de que al guardar pasas a ser el propietario, Fecha, Hora y el campo Zona horaria con la zona de Roma, con el puntero encima. Luego las zonas horarias: la búsqueda, Ciudad, país, Europe/Madrid o +5:30, y bajo Tus zonas horarias Roma, la zona de este dispositivo y del servidor." />
+</picture>
 
 **Azul** muestra juntas la **Fecha**, la **Hora** y la **Zona horaria**, y las repeticiones cuando corresponden.
 
@@ -101,6 +117,10 @@ Una tarea marcada no puede tener recordatorio. En una tarea sin propietario, el 
 
 ## Webhook
 
+<picture class="screen-steps" data-schermata="activity-webhook">
+  <img alt="El panel de la tarea 4, Retransmitir la final, con el puntero sobre Webhook, el último botón. Luego Webhook está en azul: los webhooks del servidor por nombre, cada uno con el momento en que se dispara: Resultados de scrims al completarse, Alertas del staff siempre. Todavía no hay ninguno elegido, así que Guardar está apagado." />
+</picture>
+
 Los webhooks son una función [Premium](/docs/premium/).
 
 **Azul** enumera los webhooks del servidor por nombre, cada uno con el momento en que se dispara: *al completarse*, *al reabrirse* o *siempre*. La dirección nunca se muestra. Elige uno y después **Guardar**.
@@ -111,6 +131,10 @@ Un webhook que ya no existe aparece arriba, marcado como *ya no existe*, para qu
 
 ## Editar la lista
 
+<picture class="screen-steps" data-schermata="activity-edit">
+  <img alt="La lista en la que Leo es el propietario de la tarea 3 y Sam el de la tarea 4, que tiene un recordatorio. El puntero está sobre Editar la lista, el segundo botón de la primera fila. Luego la ventana Edita tu lista de tareas: en Título de la lista está Torneo del sábado, en Lista de tareas toda la lista como texto, con @Leo, @Sam y la fecha del recordatorio. Bajo el texto, la línea para alguien nuevo con Cómo escribir la lista, luego La lista está bloqueada para los demás hasta que guardes o canceles. Abajo, Cancelar y Guardar." />
+</picture>
+
 **Editar la lista** muestra el título y cada tarea como texto, en el formato explicado en [Editar una lista a mano](/docs/writing-a-list/): el mismo texto que la **Actualización en bloque** del canal, leído con las mismas reglas: personas, roles y canales por su nombre, fechas de los recordatorios en tu zona horaria.
 
 Una línea bajo el texto explica cómo añadir a alguien nuevo y enlaza a [Editar una lista a mano](/docs/writing-a-list/#people-roles-and-channels-by-name). Cambia lo que necesites y guarda.
@@ -119,11 +143,23 @@ La lista está bloqueada para los demás desde el momento en que se abre hasta q
 
 ## Limpiar la lista y Reabrir todo
 
+<picture class="screen-steps" data-schermata="activity-clean">
+  <img alt="La lista con dos tareas marcadas, 1 Reservar los canales de voz y 2.1 Recoger las inscripciones. El puntero está sobre Limpiar la lista, el tercer botón de la primera fila. Luego la ventana Limpiar la lista: ¿Quito las 2 tareas completadas de Torneo del sábado? Debajo: El resumen al final de la sesión dice cuántas tareas has quitado. Abajo, Cancelar y Limpiar, en rojo." />
+</picture>
+
 **Limpiar la lista** te pide confirmación antes. El resumen del final de la sesión registra cuántas tareas has quitado. Si no hay ninguna tarea completada, o si lo están todas, lo dice y no cambia nada.
+
+<picture class="screen-steps" data-schermata="activity-reopen">
+  <img alt="Todas las tareas de la lista están marcadas y la barra verde está llena; Retransmitir la final además tiene un recordatorio. El puntero está sobre Reabrir todo, el cuarto botón de la primera fila. Luego la ventana Reabrir todo: ¿Reabro las 6 tareas completadas de Torneo del sábado? Todas las tareas vuelven a estar pendientes: las que tienen un webhook lo llaman. Una nota explica Nueva fecha, que también mueve los recordatorios. Abajo, Cancelar, Nueva fecha y Reabrir." />
+</picture>
 
 **Reabrir todo** te pide confirmación cada vez. **Nueva fecha**, en la misma ventana, mueve los recordatorios de las tareas que reabres. Reabrir dispara los webhooks de reapertura de las tareas que reabres. Qué cambian las dos acciones: [Acciones sobre la lista](/docs/list-actions/).
 
 ## Quién está editando qué
+
+<picture class="screen-steps" data-schermata="activity-lock">
+  <img alt="Lo que ven los demás mientras Sam edita la tarea 4, Retransmitir la final: su casilla está atenuada y el puntero está encima. Luego el globo blanco sobre la casilla: @Sam está editando esta tarea ahora: inténtalo de nuevo cuando termine." />
+</picture>
 
 Dos personas nunca cambian lo mismo a la vez:
 

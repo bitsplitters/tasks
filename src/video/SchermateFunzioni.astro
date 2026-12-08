@@ -24,17 +24,24 @@ import {
   htmlDellaLegenda, htmlDellaRicevuta, htmlDelPannello, htmlDelPonte,
 } from '../components/home/demo/messaggi.ts';
 import {
-  COACHES, LEO, MIA, PROPOSTO, ZONA, statoIniziale, webhookDellaDemo, type Lista,
+  COACHES, LEO, MIA, PROPOSTO, SAM, ZONA, statoIniziale, webhookDellaDemo, type Lista,
 } from '../components/home/demo/modello.ts';
+import { legendaDeiNomi } from '../components/home/demo/nomi.ts';
+import {
+  corpoDellaModifica, corpoDellaPulizia, corpoDellaRiapertura, primaDelDialogo,
+} from '../components/home/demo/primariga.ts';
 import {
   applicaOwner, applicaPromemoria, applicaTag, applicaWebhook, campiDelPromemoria, pulisci, riapri, type Domanda,
   type Esito,
 } from '../components/home/demo/regole.ts';
-import { contestoDelCanale } from '../components/home/demo/righe.ts';
-import { testo } from '../components/home/demo/testi.ts';
+import { contestoDelCanale, contestoDellActivity } from '../components/home/demo/righe.ts';
+import { emoji, testo } from '../components/home/demo/testi.ts';
 import { htmlDeiTrilli, trilla } from '../components/home/demo/trillo.ts';
+import { riquadroAvviso } from '../components/home/demo/ui/comune.ts';
+import { htmlDelDialogo, type Dialogo } from '../components/home/demo/ui/dialogo.ts';
 import { htmlDelMessaggioDelBot, htmlDellEffimero } from '../components/home/demo/ui/effimero.ts';
 import { htmlDellaModale, type Modale } from '../components/home/demo/ui/modale.ts';
+import { avvisoIllustrativo } from '../components/home/scene-data.ts';
 import { LINGUE_PUBBLICATE, type Lingua } from '../i18n/lingue.ts';
 import { esempioDi, listaDEsempio } from './lista-d-esempio.ts';
 import { htmlDelMenuDeiComandi } from './menu-dei-comandi.ts';
@@ -60,17 +67,29 @@ const conFatti = (...pos: string[]): Lista => ({
  * mettere col DOM (`menu`, il selettore aperto; `<tasto>:<colore>`, un pulsante della seconda riga acceso), `punta`
  * l'elemento sotto il puntatore e `modo` dove sta la punta: poco dopo la scritta (`testo`) o sull'icona (`icona`).
  * L'Activity: la finestra di Discord con la pagina, senza il canale sotto; `prepara` dice `pannello:<task>`, il
- * pannello aperto, e `<tasto>:<colore>`, un suo pulsante acceso con la sua azione nell'area. L'HTML: un pezzo già
- * composto, come il messaggio del bot, una modale o il menu dei comandi, anche lui col suo puntatore.
+ * pannello aperto, e `<tasto>:<colore>`, un suo pulsante acceso con la sua azione nell'area; dopo Owner o Tag blu,
+ * `proposta`, quello che il pannello propone; dopo Reminder blu, `fusi`, la vista dei fusi aperta; `tenuto:<task>`, un
+ * task che un altro sta cambiando. L'HTML: un pezzo già composto, come il messaggio del bot, una modale o il menu dei
+ * comandi, anche lui col suo puntatore.
  */
 interface Puntata { prepara?: string; punta?: string; modo?: 'testo' | 'icona' }
+/**
+ * Il taglio dell'Activity, che altrimenti è la finestra intera: `sopra` la taglia poco sopra il task del pannello, che
+ * resta in vista; `sotto` la taglia 56 px sotto l'elemento dato. I lati tagliati sfumano, come la coda di una risposta.
+ */
+interface Taglio { sopra?: true; sotto?: string }
+/** Il fumetto della pagina dell'Activity (Bubble.tsx) sopra l'elemento `su`, col testo già in HTML. */
+interface Bolla { html: string; su: string }
 type Scena =
   | ({ tipo: 'canale'; lista: Lista } & Puntata)
-  | ({ tipo: 'activity'; lista: Lista } & Puntata)
+  | ({ tipo: 'activity'; lista: Lista; taglio?: Taglio; bolla?: Bolla } & Puntata)
   | ({ tipo: 'html'; html: string; classe: string } & Omit<Puntata, 'prepara'>);
 
 /** La modale da sola, senza il velo: la scena è la modale. */
 const modale = (m: Modale): Scena => ({ tipo: 'html', classe: 'sf-modale', html: htmlDellaModale(m, 1) });
+
+/** Un dialogo dell'Activity da solo, senza il velo né la pagina sotto: la scena è il dialogo, come una modale. */
+const dialogo = (d: Dialogo): Scena => ({ tipo: 'html', classe: 'sf-dialogo', html: htmlDelDialogo(d, 1) });
 
 /** La risposta di /create-list con la legenda, che è accesa di default: un messaggio di TTM che vedono tutti. */
 const risposta = htmlDelMessaggioDelBot(htmlDellaLegenda(statoIniziale(lista)));
@@ -139,6 +158,37 @@ const conIlPromemoria = riuscito(applicaPromemoria(statoIniziale(lista), '4', PR
 const finita = (l: Lista): Lista => ({ ...l, tasks: l.tasks.map((t) => ({ ...t, fatto: true })) });
 const daRiaprire = finita(conIlPromemoria);
 
+/*
+ * Il lavoro sulla lista nell'Activity (Working on a list in the Activity). Owner e Tag mostrano la proposta della
+ * pagina: Stream the final non ha owner, e nella lista coi tag ha quelli di Mia e dei Coaches. Edit the list mostra i
+ * nomi e le date: Post the rules è di Leo, Stream the final ha un promemoria. Clean e Reopen all hanno le liste delle
+ * azioni del canale.
+ */
+const daModificare = riuscito(applicaPromemoria(statoIniziale(conLOwner), '4', PROPOSTO, ZONA), 'promemoria').lista;
+
+/**
+ * Il dialogo di Edit the list com'è nella pagina (EditDialog.tsx): senza l'avviso della demo in cima, e con la riga del
+ * lucchetto sotto la legenda, che la demo toglie perché lì la lista non si blocca.
+ */
+function corpoDellaModificaVera(): string {
+  const stato = statoIniziale(daModificare);
+  const contesto = contestoDellActivity(stato);
+  const avviso = riquadroAvviso(avvisoIllustrativo());
+  const legenda = markdown(legendaDeiNomi(), contesto);
+  const corpo = corpoDellaModifica(stato, 1);
+  if (!corpo.startsWith(avviso) || !corpo.endsWith(legenda)) throw new Error('Edit the list: il corpo della demo è cambiato');
+  return `${corpo.slice(avviso.length, -legenda.length)}<div class="ui-dlgtesto">${legenda}` +
+    `${markdown(testo('activity.edit.locked'), contesto)}</div>`;
+}
+
+const pulizia = domandaDi(primaDelDialogo(statoIniziale(daPulire), 'clean'), 'pulisci');
+const riapertura = domandaDi(primaDelDialogo(statoIniziale(daRiaprire), 'reopen'), 'riapri');
+if (!riapertura.nuovaData) throw new Error('Reopen all: la domanda non offre New date');
+
+/** Il fumetto sulla casella di Stream the final, per chi la tocca mentre Sam cambia il task (activity.lock.task). */
+const bollaDelBlocco = markdown(testo('activity.lock.task', emoji('tip'), `<@${SAM}>`),
+  contestoDellActivity(statoIniziale(lista)));
+
 /**
  * Il pannello More dalle Azioni in giù, col puntatore sul pulsante dell'azione (spec §10.6): le Azioni le dice la
  * pagina. Quanto della coda si vede lo decide lo script, dal titolo della sezione, che cambia altezza con la lingua.
@@ -162,6 +212,26 @@ interface Composizione {
    */
   copre?: 'puntatore' | number;
 }
+
+/**
+ * Un pulsante del pannello dell'Activity: il pannello aperto sul task `pos`, coi pulsanti grigi e il puntatore su
+ * `tasto`, tagliato poco sotto la loro riga → lo stesso pannello con quel pulsante blu, com'è appena premuto. `dopo`
+ * aggiunge gli stati che vengono col tocco (`proposta`).
+ */
+const pulsanteDelPannello = (nome: string, l: Lista, pos: string, tasto: string, dopo = ''): Composizione => ({
+  nome,
+  a: {
+    tipo: 'activity', lista: l, prepara: `pannello:${pos}`, punta: `[data-k="p-${tasto}"]`, modo: 'icona',
+    taglio: { sopra: true, sotto: `[data-k="p-${tasto}"]` },
+  },
+  b: { tipo: 'activity', lista: l, prepara: `pannello:${pos} ${tasto}:blue ${dopo}`.trim(), taglio: { sopra: true } },
+  copre: 'puntatore',
+});
+
+/** L'Activity fino alla prima riga, col puntatore su un suo pulsante: la nota di Exit, sotto, resta fuori. */
+const primaRiga = (l: Lista, k: string): Scena => ({
+  tipo: 'activity', lista: l, punta: `[data-k="a-${k}"]`, modo: 'icona', taglio: { sotto: `[data-k="a-${k}"]` },
+});
 
 const COMPOSIZIONI: Composizione[] = [
   {
@@ -211,6 +281,77 @@ const COMPOSIZIONI: Composizione[] = [
     nome: 'activity-task-reminder',
     a: { tipo: 'activity', lista, punta: '[data-k="a-txt-4"]', modo: 'testo' },
     b: { tipo: 'activity', lista, prepara: 'pannello:4 reminder:blue' },
+    copre: 'puntatore',
+  },
+  // Working on a list in the Activity: Content, Owner e Tag, Reminder (il fuso), Webhook.
+  pulsanteDelPannello('activity-content', lista, '4', 'content'),
+  pulsanteDelPannello('activity-owner', lista, '4', 'owner', 'proposta'),
+  pulsanteDelPannello('activity-tag', conITag, '4', 'tag', 'proposta'),
+  {
+    // Il pannello di activity-task-reminder, col puntatore sul fuso → la sua vista, coi fusi di chi guarda.
+    nome: 'activity-reminder',
+    a: {
+      tipo: 'activity', lista, prepara: 'pannello:4 reminder:blue', punta: '[data-k="p-zone"] .sc-zplace', modo: 'testo',
+      taglio: { sopra: true, sotto: '[data-k="p-zone"]' },
+    },
+    b: { tipo: 'activity', lista, prepara: 'pannello:4 reminder:blue fusi', taglio: { sopra: true } },
+    copre: 'puntatore',
+  },
+  pulsanteDelPannello('activity-webhook', lista, '4', 'webhook'),
+  // Edit the list, Clean the list, Reopen all: il pulsante della prima riga → il dialogo, da solo.
+  {
+    nome: 'activity-edit',
+    a: primaRiga(daModificare, 'edit'),
+    b: dialogo({
+      titolo: testo('tasklist.modal.edit.title'),
+      corpo: corpoDellaModificaVera(),
+      piede: [
+        { id: 'cancel', testo: testo('activity.dialog.cancel'), stile: 'grigio' },
+        { id: 'save', testo: testo('activity.panel.save'), stile: 'blu', spento: true },
+      ],
+      largo: true,
+    }),
+    copre: 'puntatore',
+  },
+  {
+    nome: 'activity-clean',
+    a: primaRiga(daPulire, 'clean'),
+    b: dialogo({
+      titolo: testo('tasklist.modal.clean.title'),
+      corpo: corpoDellaPulizia(statoIniziale(daPulire), pulizia.completati),
+      piede: [
+        { id: 'cancel', testo: testo('activity.dialog.cancel'), stile: 'grigio' },
+        { id: 'clean', testo: testo('activity.clean.confirm'), stile: 'rosso' },
+      ],
+    }),
+    copre: 'puntatore',
+  },
+  {
+    nome: 'activity-reopen',
+    a: primaRiga(daRiaprire, 'reopen'),
+    b: dialogo({
+      titolo: testo('activity.btn.reopen'),
+      corpo: corpoDellaRiapertura(statoIniziale(daRiaprire), riapertura.spuntati, true),
+      piede: [
+        { id: 'cancel', testo: testo('tasklist.btn.reopen.cancel'), stile: 'grigio' },
+        { id: 'newdate', testo: testo('tasklist.btn.reopen.newdate'), stile: 'grigio', premuto: false },
+        { id: 'reopen', testo: testo('tasklist.btn.reopen.confirm'), stile: 'blu' },
+      ],
+    }),
+    copre: 'puntatore',
+  },
+  {
+    // Who is editing what: Mia tocca la casella di Stream the final, sbiadita, mentre Sam cambia il task → il fumetto
+    // che dice chi lo sta modificando.
+    nome: 'activity-lock',
+    a: {
+      tipo: 'activity', lista, prepara: 'tenuto:4', punta: '[data-k="a-cb-4"]', modo: 'icona',
+      taglio: { sotto: '[data-k="a-cb-4"]' },
+    },
+    b: {
+      tipo: 'activity', lista, prepara: 'tenuto:4', bolla: { html: bollaDelBlocco, su: '[data-k="a-cb-4"]' },
+      taglio: { sotto: '[data-k="a-cb-4"]' },
+    },
     copre: 'puntatore',
   },
   {
@@ -435,8 +576,40 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       .sf-comp .sf-attivita .scene { border: 0; background: transparent; }
       .sf-attivita .sc-under, .sf-attivita .sc-shade { display: none; }
       .sf-attivita .sc-win { position: relative; inset: auto; width: 480px; box-shadow: none; }
+      /* L'Activity tagliata (Taglio): la scena ha la cornice della finestra e la tiene dentro, alta quanto serve; i lati
+         tagliati sfumano nello sfondo della finestra. La finestra tiene il suo bordo, trasparente: larga dentro quanto
+         quella intera, va a capo negli stessi punti (in portoghese le persone in cima, che con 2 px in più stavano su
+         una riga sola e lasciavano il pannello lontano dal suo task). */
+      .sf-comp .sf-attivita .scene.sf-tagliata {
+        overflow: hidden; border: 1px solid var(--dc-border); background: var(--dc-bg-chat);
+      }
+      .sf-attivita .sf-tagliata .sc-win { border-color: transparent; border-radius: 0; }
+      .sf-tagliata[data-sopra]::before, .sf-tagliata[data-sotto]::after {
+        content: ''; position: absolute; left: 0; right: 0; z-index: 9; height: 48px; pointer-events: none;
+      }
+      .sf-tagliata[data-sopra]::before { top: 0; background: linear-gradient(var(--dc-bg-chat), transparent); }
+      .sf-tagliata[data-sotto]::after { bottom: 0; background: linear-gradient(transparent, var(--dc-bg-chat)); }
+      /* Un task che un altro sta cambiando (TaskList.css, .row[data-held]): la casella sbiadita. */
+      .sf-attivita .sc-arow[data-held] .sc-acb { opacity: .45; }
+      /* Il fumetto della pagina (Bubble.css, Notice.css): bianco, coi colori del tema chiaro di Discord dentro, a 10 px
+         dall'elemento, con la punta verso di lui. Senza la testa della mascotte, che è della demo della home. */
+      .sf-bolla {
+        position: absolute; z-index: 9; width: max-content; max-width: 320px; padding: 10px 12px; border-radius: 8px;
+        background: #fff; color: #313338; font-size: 14px; line-height: 1.375; overflow-wrap: anywhere;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, .45);
+      }
+      .sf-bolla::after {
+        content: ''; position: absolute; bottom: -6px; left: calc(var(--punta) - 6px); width: 12px; height: 12px;
+        background: #fff; transform: rotate(45deg);
+      }
+      .sf-bolla .sc-emoji { display: inline-block; vertical-align: -.35em; }
+      .sf-bolla .sc-mention { color: #4e5ad0; background: rgba(88, 101, 242, .15); }
+      /* Il dialogo dell'Activity da solo, largo quanto nella finestra di 480 px, senza il velo e senza ombra. */
+      .sf-comp .sf-dialogo { border: 0; background: transparent; }
+      .sf-dialogo .ui-dlg { width: 440px; box-shadow: none; }
+      .sf-dialogo .ui-dlg[data-wide] { width: 446px; }
       .sf-cursore {
-        position: absolute; left: 0; top: 0; z-index: 9; width: 24px; height: 24px;
+        position: absolute; left: 0; top: 0; z-index: 10; width: 24px; height: 24px;
         filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5));
       }
       /* La mappa: i cerchi nella colonna dell'avatar, a sinistra delle parti, nell'ambra del sito (--accent): non
@@ -468,6 +641,8 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
           <div
             class="sf-attivita" data-ruolo={ruolo} data-prepara={s.prepara} data-punta={s.punta}
             data-modo={s.modo} data-lista={JSON.stringify(s.lista)}
+            data-taglio-sopra={s.taglio?.sopra ? '' : undefined} data-taglio-sotto={s.taglio?.sotto}
+            data-bolla={s.bolla ? JSON.stringify(s.bolla) : undefined}
           >
             <div class="scene"><ActivityScene lista={s.lista} lingua={lingua} /></div>
           </div>
@@ -501,10 +676,12 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       import { opzioniDeiWebhook, vociDelMenu } from '../components/home/demo/componenti';
       import { linguaDellaPagina, usaLingua } from '../components/home/demo/lingua';
       import { escape } from '../components/home/demo/markdown';
-      import { statoIniziale, type Lista } from '../components/home/demo/modello';
+      import { SAM, statoIniziale, type Lista } from '../components/home/demo/modello';
       import { montaAzione } from '../components/home/demo/pannello';
+      import { tagDelTesto, type Menzione } from '../components/home/demo/regole';
       import { testo } from '../components/home/demo/testi';
       import { montaMenzioni } from '../components/home/demo/ui/menzioni';
+      import { montaPersone } from '../components/home/demo/ui/persone';
       import { montaScelta } from '../components/home/demo/ui/scelta';
       import {
         accendiNelCanale, apriPannello, apriSelettore, bloccaLaPrimaRiga, posizionaPannello, salva, tastoDelPannello,
@@ -565,24 +742,108 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
        * con la sua azione nell'area e Save acceso se si può mandare. La cometa di News ferma: la news è letta, come
        * nella demo del canale.
        */
-      function preparaLActivity(s: HTMLElement, passi: string[]) {
+      async function preparaLActivity(s: HTMLElement, passi: string[]) {
         const win = s.querySelector<HTMLElement>('[data-k="win"]')!;
         win.querySelector('[data-k="a-news"]')?.classList.remove('news-nuova');
         const stato = statoIniziale(JSON.parse(s.dataset.lista!) as Lista);
+        const area = () => win.querySelector<HTMLElement>('[data-k="p-form"]')!;
+        let acceso: Tasto | null = null;
         for (const p of passi) {
           const [primo, secondo] = p.split(':');
           if (primo === 'pannello') apriPannello(win, secondo);
-          else if (secondo && win.dataset.panel !== undefined) {
-            const acceso = { tasto: primo as Tasto, colore: secondo as Colore };
-            tastoDelPannello(win, acceso.tasto, acceso.colore);
-            const area = win.querySelector<HTMLElement>('[data-k="p-form"]')!;
-            const azione = montaAzione(area, stato, win.dataset.panel, acceso, () => undefined);
+          else if (primo === 'tenuto') {
+            // Un task che un altro sta cambiando (TaskList.tsx, data-held): la sua casella sbiadita.
+            win.querySelectorAll(`.sc-arow[data-task="${secondo}"]`).forEach((r) => r.setAttribute('data-held', ''));
+          } else if (p === 'proposta') proponi(win, stato, acceso);
+          else if (p === 'fusi') {
+            // Il tocco sul fuso apre la sua vista; il campo di ricerca senza il focus, che farebbe lampeggiare il cursore.
+            area().querySelector<HTMLElement>('[data-k="p-zone"]')!.click();
+            (document.activeElement as HTMLElement | null)?.blur();
+          } else if (secondo && win.dataset.panel !== undefined) {
+            acceso = primo as Tasto;
+            tastoDelPannello(win, acceso, secondo as Colore);
+            const azione = montaAzione(area(), stato, win.dataset.panel, { tasto: acceso, colore: secondo as Colore },
+              () => undefined);
+            // Le webhook arrivano dopo il caricamento (CARICAMENTO_MS in pannello.ts): l'immagine mostra l'elenco.
+            if (acceso === 'webhook') await new Promise((fatto) => setTimeout(fatto, 600));
             salva(win, azione.pronto() ? 'on' : 'off');
             bloccaLaPrimaRiga(win, azione.pronto());
           } else throw new Error(`stato sconosciuto: ${p}`);
         }
         // L'area piena allunga il pannello: la colonna si rifà alta abbastanza da contenerlo.
         posizionaPannello(win);
+      }
+
+      /**
+       * Quello che Owner e Tag propongono appena diventano blu (activity, features/panel/claim.ts): Owner, su un task
+       * senza owner, propone chi guarda; Tag propone i tag di adesso più chi guarda. Save è acceso: prendere il task, o
+       * taggarsi, è un tocco su Save. La demo della home non lo fa ancora: qui il selettore si rimonta con la proposta.
+       */
+      function proponi(win: HTMLElement, stato: ReturnType<typeof statoIniziale>, acceso: Tasto | null) {
+        const pos = win.dataset.panel;
+        const task = stato.lista.tasks.find((t) => (t.pos.sub ? `${t.pos.main}.${t.pos.sub}` : String(t.pos.main)) === pos);
+        if (!task || (acceso !== 'owner' && acceso !== 'tag')) throw new Error('proposta: serve Owner o Tag blu');
+        const io: Menzione = { ruolo: false, id: SAM };
+        const tag = tagDelTesto(task.testo);
+        if (acceso === 'owner' && task.owner) throw new Error('proposta: il task ha già un owner');
+        if (acceso === 'tag' && tag.some((m) => !m.ruolo && m.id === SAM)) throw new Error('proposta: Sam è già fra i tag');
+        const contenuto = win.querySelector<HTMLElement>('[data-k="p-form"] .sc-pcontent')!;
+        montaPersone(contenuto, stato, acceso, acceso === 'owner' ? [io] : [...tag, io], () => undefined);
+        salva(win, 'on');
+        bloccaLaPrimaRiga(win, true);
+      }
+
+      /**
+       * Il taglio dell'Activity (Taglio): la finestra sale dentro la scena, che resta alta solo quanto serve. Sopra,
+       * 44 px prima della prima riga del task del pannello: la riga di prima si intravede, sfumata; sotto, 56 px dopo
+       * l'elemento dato, abbastanza per il puntatore.
+       */
+      function taglia(s: HTMLElement) {
+        const sopra = s.dataset.taglioSopra !== undefined;
+        const sotto = s.dataset.taglioSotto;
+        if (!sopra && !sotto) return;
+        const scena = s.querySelector<HTMLElement>('.scene')!;
+        const win = s.querySelector<HTMLElement>('[data-k="win"]')!;
+        // Prima la cornice, poi le misure: se la cornice cambiasse la finestra, il pannello torna sotto il suo task.
+        scena.classList.add('sf-tagliata');
+        scena.toggleAttribute('data-sopra', sopra);
+        scena.toggleAttribute('data-sotto', Boolean(sotto));
+        if (win.dataset.panel !== undefined) posizionaPannello(win);
+        const w = win.getBoundingClientRect();
+        let da = 0;
+        if (sopra) {
+          const righe = [...win.querySelectorAll<HTMLElement>('.sc-arow[data-selected]')];
+          if (righe.length === 0) throw new Error('taglio sopra senza il pannello aperto');
+          da = Math.min(...righe.map((r) => r.getBoundingClientRect().top)) - w.top - 44;
+        }
+        let a = w.height;
+        if (sotto) {
+          const el = win.querySelector<HTMLElement>(sotto);
+          if (!el) throw new Error(`manca ${sotto}`);
+          a = el.getBoundingClientRect().bottom - w.top + 56;
+        }
+        scena.style.height = `${a - da}px`;
+        win.style.marginTop = `${-da}px`;
+      }
+
+      /** Il fumetto (Bolla) sopra il suo elemento, centrato su di lui e dentro la scena, con la punta verso di lui. */
+      function bolla(s: HTMLElement) {
+        if (!s.dataset.bolla) return;
+        const { html, su } = JSON.parse(s.dataset.bolla) as { html: string; su: string };
+        const scena = s.querySelector<HTMLElement>('.scene')!;
+        const accanto = scena.querySelector<HTMLElement>(su);
+        if (!accanto) throw new Error(`manca ${su}`);
+        const f = document.createElement('div');
+        f.className = 'sf-bolla';
+        f.innerHTML = html;
+        scena.append(f);
+        const r = accanto.getBoundingClientRect();
+        const box = scena.getBoundingClientRect();
+        const centro = r.left + r.width / 2 - box.left - scena.clientLeft;
+        const left = Math.max(8, Math.min(centro - f.offsetWidth / 2, scena.clientWidth - f.offsetWidth - 8));
+        f.style.left = `${left}px`;
+        f.style.top = `${r.top - box.top - scena.clientTop - f.offsetHeight - 10}px`;
+        f.style.setProperty('--punta', `${centro - left}px`);
       }
 
       /** Dove va la punta del puntatore (5, 2.5 nel disegno): poco dopo la scritta, o sull'icona, verso il basso. */
@@ -638,7 +899,11 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
         const modello = document.getElementById('sf-cursore')!;
         for (const s of document.querySelectorAll<HTMLElement>('[data-ruolo]')) {
           const passi = (s.dataset.prepara ?? '').split(' ').filter(Boolean);
-          if (s.classList.contains('sf-attivita')) preparaLActivity(s, passi);
+          if (s.classList.contains('sf-attivita')) {
+            await preparaLActivity(s, passi);
+            taglia(s);
+            bolla(s);
+          }
           const chan = s.classList.contains('sf-canale') ? s.querySelector<HTMLElement>('[data-k="chan"]') : null;
           let acceso: Tasto | null = null;
           for (const p of chan ? passi : []) {

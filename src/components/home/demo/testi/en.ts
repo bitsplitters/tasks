@@ -285,6 +285,9 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     '{0} All the tasks are completed: cleaning would leave the list empty. To delete a list, use the channel.',
   'activity.lock.mine':
     '{0} You are changing task {1}: Edit, Clean and Reopen all wait until you save or close its panel.',
+  // Il fumetto sulla casella di un task che un altro sta cambiando: l'immagine di Who is editing what
+  // (src/video/SchermateFunzioni.astro).
+  'activity.lock.task': '{0} {1} is editing this task now: try again when they are done.',
   'news.voce.stato.daleggere': '● Unread',
   'news.voce.stato.letta': '✓ Read',
   // Dal messaggio al task (2.9.0): le schermate di From a message (src/video/SchermateMessaggio.astro)

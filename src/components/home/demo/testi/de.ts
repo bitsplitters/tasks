@@ -186,6 +186,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.clean.none': '{0} Keine Aufgabe ist erledigt: Es gibt nichts zu bereinigen.',
   'activity.clean.all': '{0} Alle Aufgaben sind erledigt: Beim Bereinigen bliebe die Liste leer. Eine Liste löschst du im Kanal.',
   'activity.lock.mine': '{0} Du änderst gerade die Aufgabe {1}: Bearbeiten, Bereinigen und Alle wieder öffnen warten, bis du speicherst oder ihr Panel schließt.',
+  'activity.lock.task': '{0} {1} bearbeitet gerade diese Aufgabe: Versuche es erneut, wenn die Person fertig ist.',
   'news.voce.stato.daleggere': '● Ungelesen',
   'news.voce.stato.letta': '✓ Gelesen',
   'addtolist.name': 'Zu einer Liste hinzufügen',

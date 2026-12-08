@@ -1,7 +1,7 @@
 ---
 title: "Trabalhando em uma lista na Activity"
 description: "As caixas, a primeira linha, o painel de uma tarefa (Chamar a atenção, Conteúdo, Proprietário, Tag, Lembrete e Webhook) e quem está editando o quê."
-fonte: 401373d8f31e
+fonte: 611701ace593
 ---
 
 Dentro da Activity, a lista é uma página própria: uma caixa na frente de cada tarefa, uma linha de botões no alto e um painel para cada tarefa. As regras são as do canal: proprietários, configurações do servidor, limites do plano. O que cada recurso faz: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/), [Ações da lista](/docs/list-actions/).
@@ -52,11 +52,19 @@ Ela precisa de uma tarefa com proprietário que ainda não esteja concluída: se
 
 ## Conteúdo
 
+<picture class="screen-steps" data-schermata="activity-content">
+  <img alt="O painel da tarefa 4, Transmitir a final, com o título Escolha o que alterar na tarefa 4 e o ponteiro em Conteúdo, o segundo botão. Depois Conteúdo fica azul: Texto da tarefa contém Transmitir a final, pronto para alterar. Embaixo, uma linha sobre como mencionar canais e cargos, depois Fechar e Salvar, ainda desligado." />
+</picture>
+
 **Azul** mostra o texto da tarefa, para alterá-lo, com os canais pelo nome, como `#general`. Proprietários, tags, lembretes e webhooks digitados ali são removidos: eles têm botões próprios. Um proprietário que o TTM não conhece não é salvo: a mensagem leva você até **Proprietário**.
 
 **Vermelho** exclui a tarefa. Excluir um grupo com subtarefas pergunta antes, como no canal. A última tarefa de uma lista não pode ser excluída: uma lista não pode ficar vazia. Para excluir a lista inteira, use o canal.
 
 ## Proprietário
+
+<picture class="screen-steps" data-schermata="activity-owner">
+  <img alt="O painel da tarefa 4, Transmitir a final, com o ponteiro em Proprietário, o terceiro botão. Depois Proprietário fica azul: a tarefa não tem proprietário, então Sam (você) já está escolhido. Embaixo, a busca de pessoas e cargos, depois Mia em Agora na Activity, para adicionar. Salvar já está ligado." />
+</picture>
 
 **Azul** mostra uma busca entre as pessoas e os cargos do servidor, com quem está na Activity em primeiro lugar. Toque em um nome para adicioná-lo, toque de novo para removê-lo e depois em **Salvar**. Remova todos os nomes e **Salvar** remove o proprietário, como faz o **Vermelho**.
 
@@ -71,6 +79,10 @@ Para dá-la a outra pessoa, toque no nome dela: ele toma o lugar do seu. Uma tar
 
 ## Tag
 
+<picture class="screen-steps" data-schermata="activity-tag">
+  <img alt="A tarefa 4, Transmitir a final, tem as tags @Treinadores e @Mia; o ponteiro está em Tag, o quarto botão do painel dela. Depois Tag fica azul: @Treinadores e Mia já estão escolhidos, Sam (você) está adicionado depois deles. Então Salvar, já ligado, adiciona você." />
+</picture>
+
 **Azul** mostra as tags que a tarefa tem agora, já escolhidas. Adicione e remova pessoas ou cargos pela busca, até 25, e depois **Salvar**: a tarefa fica exatamente com o conjunto que você vê. Não há modo de sobrescrita nem edição ao vivo: você sempre parte das tags atuais.
 
 **Para se adicionar às tags**, pressione **Tag** até ficar azul: se você não está entre as tags, o seu nome já está adicionado depois delas, então **Salvar** adiciona você. Para pôr a tag de outra pessoa, toque no nome dela: ele toma o lugar do seu. Se alguém mudar as tags enquanto você olha, **Salvar** adiciona você às tags novas mesmo assim.
@@ -80,6 +92,10 @@ Remova todas e **Salvar** remove todas as tags, como faz o **Vermelho**.
 **Vermelho** remove todas as tags. De qualquer modo, uma tarefa feita só de tags as mantém, porque sem elas ficaria sem texto.
 
 ## Lembrete
+
+<picture class="screen-steps" data-schermata="activity-reminder">
+  <img alt="O painel da tarefa 4 com Lembrete em azul: o aviso de que ao salvar você vira o proprietário, Data, Hora e o campo Fuso horário com o fuso de Roma, com o ponteiro em cima. Depois os fusos: a busca, Cidade, país, America/Sao_Paulo ou +5:30, e em Seus fusos horários Roma, o fuso deste dispositivo e do servidor." />
+</picture>
 
 **Azul** mostra **Data**, **Hora** e **Fuso horário** juntos, e as repetições quando se aplicam.
 
@@ -101,6 +117,10 @@ Uma tarefa marcada não pode ter lembrete. Em uma tarefa sem proprietário, o pa
 
 ## Webhook
 
+<picture class="screen-steps" data-schermata="activity-webhook">
+  <img alt="O painel da tarefa 4, Transmitir a final, com o ponteiro em Webhook, o último botão. Depois Webhook fica azul: os webhooks do servidor pelo nome, cada um com o momento em que dispara: Resultados dos treinos na conclusão, Alertas da equipe técnica sempre. Nenhum está escolhido ainda, então Salvar está desligado." />
+</picture>
+
 Os webhooks são um recurso [Premium](/docs/premium/).
 
 **Azul** lista os webhooks do servidor pelo nome, cada um com o momento em que dispara: *na conclusão*, *na reabertura* ou *sempre*. O endereço nunca aparece. Escolha um e depois **Salvar**.
@@ -111,6 +131,10 @@ Um webhook que não existe mais aparece no alto, marcado como *não existe mais*
 
 ## Editar a lista
 
+<picture class="screen-steps" data-schermata="activity-edit">
+  <img alt="A lista em que Leo é o proprietário da tarefa 3 e Sam o da tarefa 4, que tem um lembrete. O ponteiro está em Editar a lista, o segundo botão da primeira linha. Depois a janela Edite sua lista de atividades: em Título da lista está Torneio de sábado, em Lista de atividades a lista inteira como texto, com @Leo, @Sam e a data do lembrete. Embaixo do texto, a linha para alguém novo com Como escrever a lista, depois A lista fica bloqueada para os outros até você salvar ou cancelar. No fim, Cancelar e Salvar." />
+</picture>
+
 **Editar a lista** mostra o título e cada tarefa como texto, no formato explicado em [Editando uma lista à mão](/docs/writing-a-list/): o mesmo texto da **Atualização em bloco** do canal, lido pelas mesmas regras: pessoas, cargos e canais pelo nome, datas dos lembretes no seu fuso horário.
 
 Uma linha embaixo do texto diz como adicionar alguém novo e leva a [Editando uma lista à mão](/docs/writing-a-list/#people-roles-and-channels-by-name). Altere o que precisar e salve.
@@ -119,11 +143,23 @@ A lista fica bloqueada para os outros desde o momento em que abre até você sal
 
 ## Limpar a lista e Reabrir tudo
 
+<picture class="screen-steps" data-schermata="activity-clean">
+  <img alt="A lista com duas tarefas marcadas, 1 Reservar os canais de voz e 2.1 Coletar as inscrições. O ponteiro está em Limpar a lista, o terceiro botão da primeira linha. Depois a janela Limpar a lista: Removo as 2 tarefas concluídas de Torneio de sábado? Embaixo: O resumo do fim da sessão mostra quantas tarefas você removeu. No fim, Cancelar e Limpar, em vermelho." />
+</picture>
+
 **Limpar a lista** pede que você confirme antes. O resumo no fim da sessão registra quantas tarefas você removeu. Sem nenhuma tarefa concluída, ou com todas concluídas, ela avisa e não muda nada.
+
+<picture class="screen-steps" data-schermata="activity-reopen">
+  <img alt="Todas as tarefas da lista estão marcadas e a barra verde está cheia; Transmitir a final também tem um lembrete. O ponteiro está em Reabrir tudo, o quarto botão da primeira linha. Depois a janela Reabrir tudo: Reabro as 6 tarefas concluídas de Torneio de sábado? Todas as tarefas voltam a ficar pendentes: as que têm um webhook o chamam. Uma nota explica Nova data, que também move os lembretes. No fim, Cancelar, Nova data e Reabrir." />
+</picture>
 
 **Reabrir tudo** pede confirmação toda vez. **Nova data**, na mesma janela, move os lembretes das tarefas que você reabre. Reabrir dispara os webhooks de reabertura das tarefas que você reabre. O que as duas ações alteram: [Ações da lista](/docs/list-actions/).
 
 ## Quem está editando o quê
+
+<picture class="screen-steps" data-schermata="activity-lock">
+  <img alt="O que os outros veem enquanto Sam edita a tarefa 4, Transmitir a final: a caixa dela está esmaecida, e o ponteiro está em cima. Depois o balão branco na caixa: @Sam está editando esta tarefa agora: tente de novo quando terminar." />
+</picture>
 
 Duas pessoas nunca alteram a mesma coisa ao mesmo tempo:
 

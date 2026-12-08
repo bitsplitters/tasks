@@ -1,7 +1,7 @@
 ---
 title: Lavorare su una lista nell'Activity
 description: Le caselle, la prima riga, il pannello di un task (Trillo, Contenuto, Proprietario, Tag, Promemoria e Webhook) e chi sta modificando che cosa.
-fonte: 401373d8f31e
+fonte: 611701ace593
 ---
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
@@ -52,11 +52,19 @@ Serve un task con un proprietario, non ancora completato: senza, il pannello lo 
 
 ## Contenuto
 
+<picture class="screen-steps" data-schermata="activity-content">
+  <img alt="Il pannello del task 4, Trasmettere la finale, intitolato Scegli che cosa cambiare nel task 4, col puntatore su Contenuto, il secondo pulsante. Poi Contenuto è blu: Testo del task contiene Trasmettere la finale, pronto da cambiare. Sotto c'è una riga su come menzionare canali e ruoli, poi Chiudi e Salva, ancora spento." />
+</picture>
+
 **Blu** mostra il testo del task, per cambiarlo, con i canali per nome, come `#general`. Proprietari, tag, promemoria e webhook scritti lì vengono rimossi: hanno i loro pulsanti. Un proprietario che TTM non conosce non viene salvato: il messaggio ti rimanda a **Proprietario**.
 
 **Rosso** elimina il task. Eliminare un gruppo con dei subtask ti chiede prima conferma, come nel canale. L'ultimo task di una lista non si può eliminare: una lista non può restare vuota. Per eliminare l'intera lista usa il canale.
 
 ## Proprietario
+
+<picture class="screen-steps" data-schermata="activity-owner">
+  <img alt="Il pannello del task 4, Trasmettere la finale, col puntatore su Proprietario, il terzo pulsante. Poi Proprietario è blu: il task non ha un proprietario, quindi Sam (tu) è già scelto. Sotto ci sono la ricerca fra persone e ruoli, poi Mia da aggiungere, in Ora nell'Activity. Salva è già acceso." />
+</picture>
 
 **Blu** mostra una ricerca tra le persone e i ruoli del server, con chi è nell'Activity per primo. Tocca un nome per aggiungerlo, toccalo di nuovo per toglierlo, poi **Salva**. Togli ogni nome e **Salva** rimuove il proprietario, come fa **Rosso**.
 
@@ -71,6 +79,10 @@ Per darlo invece a qualcun altro, tocca il suo nome: prende il posto del tuo. Un
 
 ## Tag
 
+<picture class="screen-steps" data-schermata="activity-tag">
+  <img alt="Il task 4, Trasmettere la finale, ha i tag @Coach e @Mia; il puntatore è su Tag, il quarto pulsante del suo pannello. Poi Tag è blu: @Coach e Mia sono già scelti, Sam (tu) è aggiunto dopo di loro. Così Salva, già acceso, ti tagga." />
+</picture>
+
 **Blu** mostra i tag che il task ha adesso, già scelti. Aggiungi e togli persone o ruoli dalla ricerca, fino a 25, poi **Salva**: il task riceve esattamente l'insieme che vedi. Non c'è una modalità di sovrascrittura né la modifica in tempo reale: parti sempre dai tag attuali.
 
 **Per taggarti**, premi **Tag** finché diventa blu: se il tuo tag non c'è, il tuo nome è già aggiunto dopo gli altri, quindi **Salva** ti tagga. Per taggare invece qualcun altro, tocca il suo nome: prende il posto del tuo. Se intanto qualcuno cambia i tag, **Salva** aggiunge il tuo ai tag nuovi.
@@ -80,6 +92,10 @@ Toglili tutti e **Salva** rimuove ogni tag, come fa **Rosso**.
 **Rosso** rimuove ogni tag. In entrambi i casi un task composto solo da tag li mantiene, perché senza di loro non avrebbe testo.
 
 ## Promemoria
+
+<picture class="screen-steps" data-schermata="activity-reminder">
+  <img alt="Il pannello del task 4 con Promemoria blu: l'avviso che salvando diventi il proprietario, Data, Ora e il campo Fuso orario sul fuso di Roma, col puntatore sopra. Poi i fusi: la ricerca, Città, paese, Europe/Rome o +5:30. Sotto I tuoi fusi c'è Roma, il fuso di questo dispositivo e del server." />
+</picture>
 
 **Blu** mostra insieme **Data**, **Ora** e **Fuso orario** e le ripetizioni quando valgono.
 
@@ -101,6 +117,10 @@ Un task spuntato non può avere un promemoria. Su un task senza proprietario, il
 
 ## Webhook
 
+<picture class="screen-steps" data-schermata="activity-webhook">
+  <img alt="Il pannello del task 4, Trasmettere la finale, col puntatore su Webhook, l'ultimo pulsante. Poi Webhook è blu: i webhook del server per nome, ciascuno col momento in cui scatta: Risultati scrim al completamento, Avvisi staff sempre. Nessuno è ancora scelto, quindi Salva è spento." />
+</picture>
+
 I webhook sono una funzione [Premium](/docs/premium/).
 
 **Blu** elenca i webhook del server per nome, ciascuno con il momento in cui scatta: *al completamento*, *alla riapertura* o *sempre*. L'indirizzo non compare mai. Scegline uno, poi **Salva**.
@@ -111,6 +131,10 @@ Un webhook che non esiste più compare in cima, segnato come *non esiste più*, 
 
 ## Modifica la lista
 
+<picture class="screen-steps" data-schermata="activity-edit">
+  <img alt="La lista in cui Leo è il proprietario del task 3 e Sam del task 4, che ha un promemoria. Il puntatore è su Modifica la lista, il secondo pulsante della prima riga. Poi la finestra Modifica la tua lista attività. In Titolo della lista c'è Torneo del sabato; in Lista delle attività c'è tutta la lista come testo, con @Leo, @Sam e la data del promemoria. Sotto il testo c'è la riga per le persone nuove con Come si scrive la lista, poi La lista è bloccata per gli altri finché non salvi o annulli. In fondo ci sono Annulla e Salva." />
+</picture>
+
 **Modifica la lista** mostra il titolo e ogni task come testo, nel formato spiegato in [Modificare una lista a mano](/docs/writing-a-list/): lo stesso testo dell'**Aggiornamento in blocco** del canale, letto con le stesse regole: persone, ruoli e canali per nome, date dei promemoria nel tuo fuso orario.
 
 Una riga sotto il testo spiega come aggiungere qualcuno di nuovo e rimanda a [Modificare una lista a mano](/docs/writing-a-list/#people-roles-and-channels-by-name). Cambia ciò che ti serve e salva.
@@ -119,11 +143,23 @@ La lista è bloccata per gli altri dal momento in cui si apre finché non salvi 
 
 ## Pulisci la lista e Riapri tutti
 
+<picture class="screen-steps" data-schermata="activity-clean">
+  <img alt="La lista con due task spuntati, 1 Prenotare i canali vocali e 2.1 Raccogliere le iscrizioni. Il puntatore è su Pulisci la lista, il terzo pulsante della prima riga. Poi la finestra Pulisci la lista: Tolgo i 2 task completati di Torneo del sabato? Sotto: Nel riepilogo di fine sessione resta quanti task hai tolto. In fondo ci sono Annulla e Pulisci, in rosso." />
+</picture>
+
 **Pulisci la lista** ti chiede prima di confermare. Il riepilogo di fine sessione registra quanti task hai tolto. Se nessun task è completato, o se lo sono tutti, lo dice e non cambia niente.
+
+<picture class="screen-steps" data-schermata="activity-reopen">
+  <img alt="Tutti i task della lista sono spuntati e la barra verde è piena; Trasmettere la finale ha anche un promemoria. Il puntatore è su Riapri tutti, il quarto pulsante della prima riga. Poi la finestra Riapri tutti: Riapro i 6 task completati di Torneo del sabato? Tutti i task tornano da fare: quelli con un webhook lo chiamano. Una nota spiega Nuova data, che sposta anche i promemoria. In fondo ci sono Annulla, Nuova data e Riapri." />
+</picture>
 
 **Riapri tutti** ti chiede conferma ogni volta. **Nuova data**, nella stessa finestra, sposta i promemoria dei task che riapri. Riaprire fa scattare i webhook di riapertura dei task che riapri. Che cosa cambiano entrambe le azioni: [Azioni sulla lista](/docs/list-actions/).
 
 ## Chi sta modificando che cosa
+
+<picture class="screen-steps" data-schermata="activity-lock">
+  <img alt="Quello che vedono gli altri mentre Sam modifica il task 4, Trasmettere la finale: la sua casella è sbiadita e il puntatore è sopra. Poi il fumetto bianco sulla casella: Ora @Sam sta modificando questo task: riprova quando avrà finito." />
+</picture>
 
 Due persone non cambiano mai la stessa cosa nello stesso momento:
 

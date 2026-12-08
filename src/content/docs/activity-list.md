@@ -54,11 +54,19 @@ It needs a task with an owner, not done yet: with none, the panel says so and se
 
 ## Content
 
+<picture class="screen-steps" data-schermata="activity-content">
+  <img alt="The panel of task 4, Stream the final, titled Choose what to change in task 4, with the pointer on Content, the second button. Then Content is blue: Text of the task holds Stream the final, ready to change. Under it, a line on how to mention channels and roles, then Close and Save, still off." />
+</picture>
+
 **Blue** shows the text of the task, to change it, with channels by name, such as `#general`. Owners, tags, reminders and webhooks typed there are removed: they have their own buttons. An owner TTM doesn't know isn't saved: the message sends you to **Owner**.
 
 **Red** deletes the task. Deleting a group with subtasks asks you first, as in the channel. The last task of a list can't be deleted: a list can't be left empty. To delete the whole list, use the channel.
 
 ## Owner
+
+<picture class="screen-steps" data-schermata="activity-owner">
+  <img alt="The panel of task 4, Stream the final, with the pointer on Owner, the third button. Then Owner is blue: the task has no owner, so Sam (you) is already chosen. Below, the search over people and roles, then Mia under Now in the Activity, ready to add. Save is already on." />
+</picture>
 
 **Blue** shows a search over the people and roles of the server, with whoever is in the Activity first. Tap a name to add it, tap it again to remove it, then **Save**. Remove every name and **Save** removes the owner, as **Red** does.
 
@@ -73,6 +81,10 @@ To give it to someone else instead, tap their name: it takes the place of yours.
 
 ## Tag
 
+<picture class="screen-steps" data-schermata="activity-tag">
+  <img alt="Task 4, Stream the final, has the tags @Coaches and @Mia; the pointer is on Tag, the fourth button of its panel. Then Tag is blue: @Coaches and Mia are already chosen, and Sam (you) is added after them. So Save, already on, tags you." />
+</picture>
+
 **Blue** shows the tags the task has now, already chosen. Add and remove people or roles from the search, up to 25, then **Save**: the task gets exactly the set you see. There is no overwrite mode or live editing: you always start from the current tags.
 
 **To tag yourself**, press **Tag** until it turns blue: if you aren't among the tags, your name is already added after them, so **Save** tags you. To tag someone else instead, tap their name: it takes the place of yours. If someone changes the tags while you look, **Save** still adds you to theirs.
@@ -82,6 +94,10 @@ Remove them all and **Save** removes every tag, as **Red** does.
 **Red** removes every tag. Either way, a task made only of tags keeps them, because without them it would have no text.
 
 ## Reminder
+
+<picture class="screen-steps" data-schermata="activity-reminder">
+  <img alt="The panel of task 4 with Reminder blue: the note that saving makes you the owner, Date, Time and the Time zone field, set to Rome, with the pointer on it. Then the time zones: the search, City, country, Europe/Rome or +5:30, and under Your time zones Rome, the zone of this device and of the server." />
+</picture>
 
 **Blue** shows **Date**, **Time** and **Time zone** together, and the repetitions when they apply.
 
@@ -103,6 +119,10 @@ A ticked task can't get a reminder. On a task without an owner, the panel says t
 
 ## Webhook
 
+<picture class="screen-steps" data-schermata="activity-webhook">
+  <img alt="The panel of task 4, Stream the final, with the pointer on Webhook, the last button. Then Webhook is blue: the server's webhooks by name, each with when it fires: Scrim results on completion, Staff alerts always. None is chosen yet, so Save is off." />
+</picture>
+
 Webhooks are a [Premium](/docs/premium/) feature.
 
 **Blue** lists the server's webhooks by name, each with when it fires: *on completion*, *on reopening* or *always*. The address never shows. Choose one, then **Save**.
@@ -113,6 +133,10 @@ A webhook that no longer exists shows on top, marked *no longer exists*, so you 
 
 ## Edit the list
 
+<picture class="screen-steps" data-schermata="activity-edit">
+  <img alt="The list where Leo owns task 3 and Sam owns task 4, which has a reminder. The pointer is on Edit the list, the second button of the first row. Then the window Edit your activities list: List title holds Saturday tournament, List of activities the whole list as text, with @Leo, @Sam and the date of the reminder. Under the text, the line for someone new with How to write the list, then The list is locked for the others until you save or cancel. At the bottom, Cancel and Save." />
+</picture>
+
 **Edit the list** shows the title and every task as text, in the format explained in [Editing a list by hand](/docs/writing-a-list/): the same text as the channel's **Bulk update**, read by the same rules: people, roles and channels by name, reminder dates in your time zone.
 
 A line under the text says how to add someone new, and links to [Editing a list by hand](/docs/writing-a-list/#people-roles-and-channels-by-name). Change what you need and save.
@@ -121,11 +145,23 @@ The list is locked for the others from the moment it opens until you save or can
 
 ## Clean the list and Reopen all
 
+<picture class="screen-steps" data-schermata="activity-clean">
+  <img alt="The list with two tasks ticked, 1 Book the voice channels and 2.1 Collect the sign-ups. The pointer is on Clean the list, the third button of the first row. Then the window Clean the list: Remove the 2 completed tasks of Saturday tournament? Under it: The summary at the end of the session records how many tasks you removed. At the bottom, Cancel and Clean, in red." />
+</picture>
+
 **Clean the list** asks you to confirm first. The summary at the end of the session records how many tasks you removed. With no task completed, or with every task completed, it says so and changes nothing.
+
+<picture class="screen-steps" data-schermata="activity-reopen">
+  <img alt="Every task of the list is ticked and the green bar is full; Stream the final also has a reminder. The pointer is on Reopen all, the fourth button of the first row. Then the window Reopen all: Reopen the 6 completed tasks of Saturday tournament? Every task goes back to to-do: those with a webhook call it. A note explains New date, which also moves the reminders. At the bottom, Cancel, New date and Reopen." />
+</picture>
 
 **Reopen all** asks you to confirm every time. **New date**, in the same window, moves the reminders of the tasks you reopen. Reopening fires the reopening webhooks of the tasks you reopen. What both actions change: [List actions](/docs/list-actions/).
 
 ## Who is editing what
+
+<picture class="screen-steps" data-schermata="activity-lock">
+  <img alt="What the others see while Sam is editing task 4, Stream the final: its box is faded, and the pointer is on it. Then the white bubble on the box: @Sam is editing this task now: try again when they are done." />
+</picture>
 
 Two people never change the same thing at once:
 
