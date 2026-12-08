@@ -1,7 +1,7 @@
 ---
 title: "/config webhook"
 description: "Crée les webhooks de ton serveur : l'appel HTTP, les jetons qu'il peut porter et les adresses que TTM accepte."
-fonte: d05440cda658
+fonte: eec4f9dea6c3
 ---
 
 `/config webhook` crée les webhooks de ton serveur : l'appel HTTP qu'une tâche envoie quand elle est terminée ou rouverte. Ce que fait un webhook et comment l'associer à une tâche : voir [Webhooks](/docs/webhooks/).
@@ -11,6 +11,10 @@ Par défaut, seuls les membres ayant la permission *Gérer le serveur* peuvent u
 Les webhooks sont **Premium**, débloqués pour chaque serveur pendant la bêta. Après la bêta, avec l'offre Free, les webhooks que tu as déjà restent, et tu peux encore les modifier ou les supprimer, mais tu ne peux pas en créer de nouveaux : voir [Ce que garde une liste de la bêta](/docs/beta/#what-a-beta-list-keeps).
 
 ## Créer un webhook
+
+<picture class="screen-steps" data-schermata="config-webhook">
+  <img alt="Le champ de message de Discord avec /config webhook et l'option action à remplir. Au-dessus, ses valeurs : voir, créer, modifier et supprimer. Le pointeur est sur créer. Puis, avec un nom dans webhook et la commande envoyée, le formulaire Configurer l'action du webhook à quatre champs, rempli comme l'exemple plus bas : Méthode HTTP POST, URL https://example.com/hooks/ttm, Headers Content-Type: application/json et un Body en JSON." />
+</picture>
 
 ```
 /config webhook

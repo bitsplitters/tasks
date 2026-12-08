@@ -419,4 +419,18 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.slct.clone': 'In which channel do you want to recreate this list?',
   'tasklist.seal.mark': 'Sealed list',
   'tasklist.delete.receipt': '> {0}  *I deleted the list **{1}***',
+  // /config webhook (le immagini del sito): il comando con l'opzione action e le sue scelte, poi la modale di create
+  'config.name': 'config',
+  'webhook.name': 'webhook',
+  'webhook.opt.type.name': 'action',
+  'webhook.opt.type.description': 'manage webhooks by selecting the desired action',
+  'webhook.opt.type.view.name': 'view',
+  'webhook.opt.type.add.name': 'create',
+  'webhook.opt.type.edit.name': 'modify',
+  'webhook.opt.type.delete.name': 'delete',
+  'webhook.modal.title': 'Configure Webhook Action',
+  'webhook.modal.method': 'HTTP Method',
+  'webhook.modal.url': 'URL',
+  'webhook.modal.headers': 'Headers (one "Key: value" per line)',
+  'webhook.modal.body': 'Body (JSON)',
 });

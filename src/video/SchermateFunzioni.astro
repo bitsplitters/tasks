@@ -48,7 +48,8 @@ import { avvisoIllustrativo } from '../components/home/scene-data.ts';
 import { LINGUE_PUBBLICATE, type Lingua } from '../i18n/lingue.ts';
 import { esempioDi, listaDEsempio } from './lista-d-esempio.ts';
 import { rigaInsiemeDi } from './riga-insieme.ts';
-import { htmlDelMenuDeiComandi } from './menu-dei-comandi.ts';
+import { esempioDelWebhookDi } from './esempio-del-webhook.ts';
+import { htmlDelMenuDeiComandi, htmlDelleScelte } from './menu-dei-comandi.ts';
 import { htmlDelMessaggioDiretto } from './messaggio-diretto.ts';
 
 export function getStaticPaths() {
@@ -100,6 +101,29 @@ const dialogo = (d: Dialogo): Scena => ({ tipo: 'html', classe: 'sf-dialogo', ht
 
 /** La risposta di /create-list con la legenda, che è accesa di default: un messaggio di TTM che vedono tutti. */
 const risposta = htmlDelMessaggioDelBot(htmlDellaLegenda(statoIniziale(lista)));
+
+/**
+ * La modale di create di /config webhook (WebhookMdl), compilata con l'esempio della pagina: il metodo nel menu, l'URL
+ * obbligatorio, gli header e il body facoltativi. Gli header hanno il segnaposto del bot, che non si traduce.
+ */
+function modaleDelWebhook(): Scena {
+  const e = esempioDelWebhookDi(lingua);
+  return modale({
+    titolo: testo('webhook.modal.title'),
+    campi: [
+      {
+        tipo: 'scelta', id: 'method', etichetta: testo('webhook.modal.method'), obbligatorio: true, scelto: e.metodo,
+        opzioni: ['GET', 'POST', 'PUT', 'DELETE'].map((m) => ({ valore: m, testo: m })),
+      },
+      { tipo: 'testo', id: 'url', etichetta: testo('webhook.modal.url'), valore: e.url, obbligatorio: true },
+      {
+        tipo: 'testo', id: 'headers', etichetta: testo('webhook.modal.headers'), valore: e.headers,
+        segnaposto: 'Key: value', paragrafo: true,
+      },
+      { tipo: 'testo', id: 'body', etichetta: testo('webhook.modal.body'), valore: e.body, paragrafo: true },
+    ],
+  });
+}
 
 /** La modale di Create your list, compilata col titolo e il testo della lista d'esempio (TaskListMdlCreate). */
 function modaleDellaCreazione(): Scena {
@@ -654,6 +678,20 @@ const COMPOSIZIONI: Composizione[] = [
     copre: 'puntatore',
   },
   {
+    // /config webhook › Creating a webhook: le scelte di action sopra il campo del messaggio, col puntatore su create →
+    // la modale coi quattro campi, compilata con l'esempio della pagina. Fra le due chi prova scrive il nome del webhook
+    // e manda il comando: lo dice l'alt. Sul telefono la modale copre solo il bordo del campo, come per /create-list.
+    nome: 'config-webhook',
+    a: {
+      tipo: 'html', classe: 'sf-comandi', punta: '[data-k="opz-add"] .mc-nome', modo: 'testo',
+      html: htmlDelleScelte(`${testo('config.name')} ${testo('webhook.name')}`,
+        { nome: testo('webhook.opt.type.name'), descrizione: testo('webhook.opt.type.description') },
+        ['view', 'add', 'edit', 'delete'].map((k) => ({ k, nome: testo(`webhook.opt.type.${k}.name`) })), 'add'),
+    },
+    b: modaleDelWebhook(),
+    copre: 10,
+  },
+  {
     // Nudge blu: il selettore offre solo i task con un owner, il puntatore su quello di Leo → il messaggio nel canale.
     nome: 'channel-nudge',
     a: { tipo: 'canale', lista: daTrillare, prepara: 'nudge:blue menu', punta: '[data-k="opt-3"]', modo: 'testo' },
@@ -873,6 +911,18 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
         font-weight: 700; line-height: 1; color: var(--dc-bg-embed); background: var(--dc-text-secondary);
       }
       .mc-caret { width: 1px; height: 20px; margin-left: -11px; background: var(--dc-text-strong); }
+      /* Le scelte di un'opzione (htmlDelleScelte): senza la colonna delle app, in testa l'opzione con la descrizione,
+         che va a capo invece di tagliarsi; nel campo l'opzione da riempire, nel riquadro che Discord le dà. */
+      .mc-scelte { grid-template-columns: minmax(0, 1fr); }
+      .mc-opzione { display: flex; align-items: baseline; gap: 8px; margin: 2px 8px 6px; }
+      .mc-opzione .mc-nome { font-size: 14px; }
+      .mc-scelta { font-weight: 500; }
+      .mc-chip {
+        display: inline-flex; align-items: center; height: 28px; margin-left: -4px; padding: 0 8px; border-radius: 4px;
+        background: var(--dc-bg-hover);
+      }
+      .mc-chip-nome { font-size: 14px; font-weight: 600; color: var(--dc-text-secondary); }
+      .mc-chip .mc-caret { margin-left: 6px; }
       /* Il messaggio diretto (messaggio-diretto.ts): il server in testa all'embed, il link alla lista, il menu Snooze
          largo come il selettore delle liste. Aperto, il menu sta sotto il campo e allunga la scena. */
       .sf-autore {

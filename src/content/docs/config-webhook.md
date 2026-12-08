@@ -14,6 +14,10 @@ Webhooks are **Premium**, unlocked for every server during the beta. After the b
 
 ## Creating a webhook
 
+<picture class="screen-steps" data-schermata="config-webhook">
+  <img alt="Discord's message field with /config webhook and the action option to fill in. Above it, the option's values: view, create, modify and delete. The pointer is on create. Then, with a name in webhook and the command sent, the Configure Webhook Action form with four fields, filled in like the example further down: HTTP Method POST, URL https://example.com/hooks/ttm, Headers Content-Type: application/json and a Body in JSON." />
+</picture>
+
 ```
 /config webhook
 ```
