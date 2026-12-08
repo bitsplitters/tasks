@@ -58,7 +58,7 @@ When you start from the **App Launcher** or from a **voice call** (see [Four way
 
   The summary that follows it back to the channel starts with its creation, and can mention the owners of its tasks: see [When a list is created](/docs/configuration/#when-a-list-is-created). Files are imported with `/create-list`, in the channel.
 - **Now in the Activity** — the lists already open, and who is editing them. Tap one to join.
-- **In the channel** — the lists of lists first, by title, then the other lists, newest first. Tap a list to read it, then **Bring into the Activity**, which waits while someone edits it in the channel. A list of lists opens to arrange it: see [List of lists](/docs/lists-of-lists/#in-the-activity).
+- **In the channel** — the lists, newest first. When the channel has lists of lists, this part splits in two: **Lists of lists** first, by title, then **Task lists**. Every line shows how much is done, with the icon at the start and the tasks done at the end. Tap a list to read it, then **Bring into the Activity**, which waits while someone edits it in the channel. A list of lists opens read-only, with **Edit** to arrange it: see [List of lists](/docs/lists-of-lists/#in-the-activity).
 
 The **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> button, at the top left of every list, takes you back there.
 

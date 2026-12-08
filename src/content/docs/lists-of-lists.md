@@ -107,7 +107,7 @@ The [Activity](/docs/activity/) is where you arrange a list of lists without wri
 ### Ways in
 
 - **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, under the list of lists — the Activity opens straight on it, in the editor if it is free.
-- **The home of the channel** — the lists of lists come first in **In the channel**, by title, with their icon and how many lists they hold. Tap one to see it, with **Edit** under it to start arranging it. One being edited in the channel shows, but doesn't open.
+- **The home of the channel** — the lists of lists have their own part, **Lists of lists**, above the task lists, by title, with their icon and the tasks done of all their lists. Tap one to see it, with **Edit** under it to start arranging it. One being edited in the channel shows, but doesn't open.
 - **Join the Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, under a list of lists someone is arranging — you get in and see it locked until they are done.
 
 The Activity belongs to the channel it opens from, and its home shows only that channel's lists: a list of lists is how you see the lists of the whole server from one channel. See [Known limits](/docs/known-limits/#the-activity).
