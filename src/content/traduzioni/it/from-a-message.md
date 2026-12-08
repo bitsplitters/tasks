@@ -1,7 +1,7 @@
 ---
 title: Dal messaggio al task
 description: "Trasforma un messaggio in un task di una lista, o in una lista nuova, dal menu App del messaggio."
-fonte: 0203889f0a1c
+fonte: 7e4b1d2b3e76
 ---
 
 I piani spesso nascono nella chat: qualcuno scrive cosa c'è da fare e il messaggio scorre via. TTM trasforma quel messaggio in un task, o in un'intera lista, senza ricopiarlo a mano. Fai click destro sul messaggio, o tienilo premuto sul telefono, poi apri **App**: lì trovi **Aggiungi a una lista** e **Crea nuova lista da messaggio**.
@@ -18,6 +18,8 @@ Funzionano con qualsiasi messaggio di testo, tuo o di altri. Il messaggio resta 
 Il messaggio diventa un task in fondo a una lista del canale, con un link per tornare al messaggio.
 
 Con **una sola lista** nel canale, il task ci va direttamente. Con **più liste**, TTM chiede quale: il menu le mostra dalla più recente modificata, ciascuna con quanti task sono fatti. Un messaggio che vedi solo tu lo conferma, con un pulsante che porta alla lista.
+
+**Solo le liste di questo canale.** Le liste degli altri canali non compaiono. Il task resta vicino alla conversazione da cui nasce: chi legge la lista ritrova il messaggio nello stesso canale. Un altro canale può avere anche permessi suoi, con liste che non puoi vedere o usare.
 
 Il task è il testo del messaggio:
 
@@ -40,6 +42,7 @@ TTM ti dice perché, in un messaggio che vedi solo tu:
 - **Qualcun altro sta modificando la lista.** Riprova quando ha finito.
 - **La lista è aperta nell'Activity.** Aggiungi il task lì, oppure riprova più tardi.
 - **La lista non c'è più**: è stata eliminata o sigillata dopo che il menu l'ha mostrata.
+- **Il menu è scaduto.** Vale 15 minuti: usa di nuovo **Aggiungi a una lista** sul messaggio.
 - **Non puoi usare TTM in questo canale**, per i [permessi](/docs/configuration/#sync-permissions) del server.
 
 ## Nuova lista da messaggio

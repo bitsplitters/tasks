@@ -21,6 +21,8 @@ The message becomes a task at the bottom of a list in the channel, with a link b
 
 With **one list** in the channel, the task goes straight into it. With **more lists**, TTM asks which one: the menu shows them from the most recently changed, each with how many tasks are done. A message only you can see confirms it, with a button that takes you to the list.
 
+**Only the lists of this channel.** Lists of other channels don't show up. The task stays next to the conversation it comes from: whoever reads the list finds the message in the same channel. Another channel can also have its own permissions, with lists you can't see or use.
+
 The task is the text of the message:
 
 - **On one line.** Line breaks become spaces.
@@ -42,6 +44,7 @@ TTM tells you why, in a message only you can see:
 - **Someone else is editing the list.** Try again when they're done.
 - **The list is open in the Activity.** Add the task there, or try again later.
 - **The list isn't there any more**: it was deleted or sealed after the menu showed it.
+- **The menu has expired.** It lasts 15 minutes: use **Add to a list** on the message again.
 - **You can't use TTM in this channel**, by the server's [permissions](/docs/configuration/#sync-permissions).
 
 ## New list from message
