@@ -2,7 +2,7 @@
 /*
  * Le schermate di From a message (public/screens/[<prefisso>/]from-message-<funzione>-<misura>.png). Per ognuna
  * delle due funzioni del menu App del messaggio ci sono due scene: il menu aperto sul messaggio, col puntatore sulla
- * voce del comando, e quello che si apre dopo. Per «Add to a list» è la conferma che vede solo chi ha agito, per «New
+ * voce del comando, e quello che appare dopo. Per «Add to a list» è la notifica che TTM scrive nel canale, per «New
  * list from message» la modale di /create-list precompilata. Come Schermate.astro esiste solo con `astro dev`; le
  * schermate le fa scripts/schermate.cjs (--pagina schermate-messaggio), col nome del file in data-composto.
  *
@@ -27,7 +27,7 @@ import { markdown, escape } from '../components/home/demo/markdown.ts';
 import { ADESSO, CANALE, LEO, MIA, NOME_DEL_CANALE, PERSONE, dataDelCanale } from '../components/home/demo/modello.ts';
 import { delSito } from '../components/home/demo/sito.ts';
 import { testo } from '../components/home/demo/testi.ts';
-import { htmlDellEffimero } from '../components/home/demo/ui/effimero.ts';
+import { righeDelCanale } from '../components/home/demo/righe.ts';
 import { htmlDellaModale } from '../components/home/demo/ui/modale.ts';
 import { CHEV } from '../components/home/scene-data.ts';
 import { LINGUE_PUBBLICATE, datiDi, type Lingua } from '../i18n/lingue.ts';
@@ -142,13 +142,36 @@ const sceneDelMenu = (messaggio: string, scelto: string) =>
   `<svg class="fm-cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="${CURSORE}" fill="#fff" stroke="#111" ` +
   'stroke-width="1.3" stroke-linejoin="round"/></svg></div>';
 
-// La conferma di Add to a list: l'embed informativo del bot (TTMEmbed.informativo, la barra blu) e il pulsante link
-// col titolo della lista, nel messaggio effimero col piede di Discord.
-const LINK_ESTERNO = '<svg class="fm-ext" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15 2a1 1 0 1 0 0 2h3.6l-7.3 7.3a1 1 0 0 0 1.4 1.4L20 5.4V9a1 1 0 1 0 2 0V3a1 1 0 0 0-1-1h-6Z"/><path fill="currentColor" d="M5 4a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-5a1 1 0 1 0-2 0v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5a1 1 0 1 0 0-2H5Z"/></svg>';
-const conferma = htmlDellEffimero(
-  `<div class="sc-embed ui-emb fm-info"><div class="ui-td">${markdown(testo('addtolist.done', titolo), contesto)}</div></div>` +
-  `<div class="ui-tasti"><span class="sc-btn ui-scritta fm-link">${escape(titolo)}${LINK_ESTERNO}</span></div>`);
-const sceneDellaConferma = `<div class="fm-card fm-b scene">${conferma}</div>`;
+// La notifica di Add to a list. Dall'8/12 il bot non conferma più a chi ha agito (AggiuntaDalMessaggio): lo dice la
+// notifica nel canale, che vede anche lui (SalvataggioModifica.notifica, con la frase di ScritturaDelTaskDaMessaggio).
+// Ha la forma di quella del Trillo (demo/trillo.ts): il testo push, acceso come di default, poi l'embed con Mia come
+// autore, l'azione citata e, dopo una riga vuota, il task nuovo com'è nella lista. È il quinto della lista d'esempio,
+// col link al messaggio di Mia in coda.
+const LINK_DI_MIA = `https://discord.com/channels/1181730456203947100/${CANALE}/1181730456203947811`;
+const RIGA = '@@riga@@';
+// In francese lo spazio prima dei segni doppi è indivisibile, come nella pagina: il bundle del bot ha lo spazio
+// normale, e i due punti della citazione andrebbero a capo da soli. Dalla 2.10.0 lo fa testo() (tipografia in
+// demo/testi.ts).
+const insecabile = (s: string) => (lingua === 'fr' ? s.replace(/ ([?!:;»])/g, '\u00a0$1') : s);
+const mia = persona(MIA);
+const nuovo = {
+  titolo,
+  tasks: [{
+    pos: { main: principali.length + 1, sub: 0 },
+    testo: `${delSito('messaggio.aggiungi')} ([link](${LINK_DI_MIA}))`,
+    fatto: false,
+  }],
+};
+const descrizione = markdown(`${insecabile(testo('addtolist.log'))}\n\n${RIGA}`, contesto)
+  .replace(RIGA, righeDelCanale(nuovo, contesto));
+const push = insecabile(testo('addtolist.log.push', mia.nome)) + testo('config.slct.push.msg');
+const notifica = '<div class="sc-msg ui-trillo fm-notifica"><img class="sc-avatar" src="/icons/ttm-avatar.png" alt="">' +
+  '<p class="sc-mhead"><span class="sc-name">Team Tasks Manager</span><span class="sc-app">APP</span>' +
+  `<span class="sc-time">${dataDelCanale(ADESSO, 't')}</span></p>` +
+  `<div class="ui-trtesto">${markdown(push, contesto)}</div>` +
+  `<div class="sc-embed ui-emb"><p class="ui-autore"><span class="ui-av" style="--av: ${mia.colore}" aria-hidden="true">` +
+  `${escape(mia.nome[0])}</span><span>${escape(mia.nome)}</span></p><div class="ui-td">${descrizione}</div></div></div>`;
+const sceneDellaNotifica = `<div class="fm-card fm-b scene">${notifica}</div>`;
 
 // La modale di /create-list precompilata (ModaleDellaListaDaMessaggio): il titolo, la lista, poi la legenda.
 const modale = htmlDellaModale({
@@ -162,7 +185,7 @@ const modale = htmlDellaModale({
 const sceneDellaModale = `<div class="fm-b fm-modale scene">${modale}</div>`;
 
 const COMPOSIZIONI = [
-  { k: 'add', a: sceneDelMenu(messaggioDiMia, 'add'), b: sceneDellaConferma },
+  { k: 'add', a: sceneDelMenu(messaggioDiMia, 'add'), b: sceneDellaNotifica },
   { k: 'new', a: sceneDelMenu(messaggioDiLeo, 'new'), b: sceneDellaModale },
 ];
 ---
@@ -224,12 +247,11 @@ const COMPOSIZIONI = [
       .fm-ico { flex: none; width: 16px; height: 16px; border-radius: 4px; background: currentColor; opacity: .6; }
       .fm-chev { flex: none; width: 16px; height: 16px; transform: rotate(-90deg); }
       .fm-cursor { position: absolute; left: 0; top: 0; z-index: 3; width: 24px; height: 24px; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5)); }
-      /* La conferma */
+      /* La notifica nel canale: l'avatar di Mia col suo colore, come nel suo messaggio; i link col blu di Discord. */
       .fm-b.fm-card { width: 440px; }
-      .fm-b .ui-eff { padding-bottom: 14px; }
-      .fm-info { border-left-color: #5d6aff; }
-      .fm-link { gap: 8px; }
-      .fm-ext { width: 16px; height: 16px; }
+      .fm-notifica { padding-bottom: 16px; }
+      .fm-notifica .ui-av { background: var(--av); color: var(--dc-white); text-shadow: 0 1px 1px rgba(0, 0, 0, .35); }
+      .fm-notifica a { color: #00a8fc; text-decoration: none; }
       /* La modale, da sola: senza il velo, che la scena non ha. */
       .fm-modale { width: max-content; border: 0 !important; background: transparent; }
       /* Senza ombra, come le altre schede: l'immagine la taglierebbe sul bordo, e sul tema chiaro si vedrebbe. */

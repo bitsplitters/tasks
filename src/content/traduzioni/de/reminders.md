@@ -1,7 +1,7 @@
 ---
 title: "Erinnerungen"
 description: "Hänge einer Aufgabe einen Zeitplan an, damit TTM ihren Besitzer rechtzeitig erinnert: wer sie bekommt, Zeitzonen, Wiederholungen."
-fonte: c5c643c7e32c
+fonte: fa4dfa9e540b
 ---
 
 Eine Erinnerung macht aus einer Aufgabe etwas, das *dich* erinnert, statt umgekehrt. Du setzt sie einmal, und TTM kümmert sich um die Pings. Du fügst eine mit **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> hinzu: im Kanal in der zweiten Reihe unter der Liste, in der Activity im Panel einer Aufgabe.
@@ -51,7 +51,7 @@ Die Direktnachricht lässt den Besitzer an der Aufgabe handeln, ohne die Liste z
 - **Erledigt** schließt die Aufgabe ab, wie beim Abhaken im Kanal: Ihre Unteraufgaben werden ebenfalls abgeschlossen, und die Erinnerung endet. Die Liste wird neu gezeichnet. Die Benachrichtigung, der Webhook und die Zeile im Verlauf gehen raus wie bei einem Haken, mit deinem Namen.
 - **Verschieben um…** setzt die Erinnerung auf 15 Minuten, 1 Stunde, 3 Stunden oder 1 Tag ab dem Moment, in dem du wählst. Das neue Datum erscheint in der Liste, und die neue Erinnerung kommt mit ihrem eigenen Erledigt und Verschieben.
 
-Danach behält die Nachricht ihren Link zur Liste und sagt, was passiert ist.
+Danach behält die Nachricht ihren Link zur Liste. Nach **Verschieben um…** sagt sie, wann die Erinnerung wiederkommt; nach **Erledigt** bestätigt TTM in einer eigenen Nachricht, mit einem Link zur Liste.
 
 Welche Erinnerungen sie haben:
 

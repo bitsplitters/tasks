@@ -1,7 +1,7 @@
 ---
 title: Du message à la tâche
 description: "Transforme un message en tâche d'une liste, ou en nouvelle liste, depuis le menu Applications du message."
-fonte: 2a294d88943c
+fonte: 1159402dccf8
 ---
 
 Les plans naissent souvent dans le chat : quelqu'un écrit ce qu'il y a à faire et le message disparaît vers le haut. TTM transforme ce message en tâche, ou en liste entière, sans le recopier à la main. Fais un clic droit sur le message, ou appuie longuement dessus sur ton téléphone, puis ouvre **Applications** : tu y trouves **Ajouter à une liste** et **Créer une liste du message**.
@@ -11,12 +11,12 @@ Les deux fonctionnent avec n'importe quel message contenant du texte, le tien ou
 ## Ajouter à une liste
 
 <picture class="screen-steps" data-schermata="from-message-add">
-  <img alt="Le message de Mia dans Discord avec son menu ouvert : Applications est en surbrillance et, dans le menu à côté, le pointeur est sur Ajouter à une liste. Puis la confirmation que toi seul vois : Ajouté à Tournoi du samedi, avec un bouton qui ouvre la liste." />
+  <img alt="Le message de Mia dans Discord avec son menu ouvert : Applications est en surbrillance et, dans le menu à côté, le pointeur est sur Ajouter à une liste. Puis la notification de TTM dans le salon, Mia : j'ai ajouté une tâche à partir d'un message. En dessous, avec Mia comme autrice, la nouvelle tâche : 5 N'oubliez pas de commander les pizzas pour la finale (link)." />
 </picture>
 
 Le message devient une tâche au bas d'une liste du salon, avec un lien de retour vers le message.
 
-Avec **une seule liste** dans le salon, la tâche y va directement. Avec **plusieurs listes**, TTM demande laquelle : le menu les montre de la plus récemment modifiée à la plus ancienne, chacune avec le nombre de tâches terminées. Un message que toi seul vois le confirme, avec un bouton qui mène à la liste.
+Avec **une seule liste** dans le salon, la tâche y va directement. Avec **plusieurs listes**, TTM demande laquelle : le menu les montre de la plus récemment modifiée à la plus ancienne, chacune avec le nombre de tâches terminées. La notification dans le salon le dit, comme pour les autres actions sur une liste.
 
 **Seulement les listes de ce salon.** Les listes des autres salons n'apparaissent pas. La tâche reste à côté de la conversation d'où elle vient : qui lit la liste retrouve le message dans le même salon. Un autre salon peut aussi avoir ses propres permissions, avec des listes que tu ne peux pas voir ou utiliser.
 
@@ -26,7 +26,7 @@ La tâche est le texte du message :
 - **Avec un lien de retour.** La tâche se termine par *(link)* : clique dessus pour ouvrir le message. Dans **Mise à jour groupée**, on lit `[link](🔗1)`, comme tout autre [lien](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Comme elle a été écrite.** Un `@nom` tapé à la main, un `#` ou une date restent du texte : la tâche n'a ni propriétaire ni rappel. Les vraies mentions de personnes et de rôles deviennent des [tags](/docs/owners-and-tags/#tags) et personne n'est prévenu.
 - **Les dates Discord écrites en clair.** Une date Discord dans le message, comme `<t:1765213200:F>`, devient une date écrite dans ton fuseau horaire, pour ne pas disparaître.
-- **Jusqu'à 1000 caractères**, le maximum d'une tâche, lien compris. Un message plus long est raccourci avec «…» et la confirmation te le dit.
+- **Jusqu'à 1000 caractères**, le maximum d'une tâche, lien compris. Un message plus long est raccourci avec «…» et un message que toi seul vois te le dit.
 
 La tâche n'a ni propriétaire ni rappel : ajoute-les avec la [deuxième rangée](/docs/channel-tasks/#the-second-row) sous la liste. La [notification](/docs/configuration/#notification-mode) part comme pour toute modification de la liste. Avec la timeline allumée, une ligne dans le fil de la liste dit qui a ajouté une tâche depuis un message.
 

@@ -1,7 +1,7 @@
 ---
 title: "Lembretes"
 description: "Associe um horário a uma tarefa para o TTM avisar o proprietário na hora certa: quem recebe, fusos horários, repetições."
-fonte: c5c643c7e32c
+fonte: fa4dfa9e540b
 ---
 
 Um lembrete faz da tarefa algo que lembra *você*, em vez do contrário. Você o define uma vez, e o TTM cuida dos avisos. Você adiciona um com **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" />: no canal, na segunda linha embaixo da lista; na Activity, no painel de uma tarefa.
@@ -51,7 +51,7 @@ A mensagem direta permite que o proprietário aja sobre a tarefa sem abrir a lis
 - **Feito** conclui a tarefa, como quando você a marca no canal: as subtarefas também são concluídas e o lembrete para. A lista é redesenhada. A notificação, o webhook e a linha da timeline saem como para uma marcação, com o seu nome.
 - **Adiar…** move o lembrete para 15 minutos, 1 hora, 3 horas ou 1 dia a partir do momento em que você escolhe. A nova data aparece na lista e o novo lembrete chega com o seu próprio Feito e Adiar.
 
-Depois, a mensagem mantém o link para a lista e diz o que aconteceu.
+Depois, a mensagem mantém o link para a lista. Depois de **Adiar…** ela diz quando o lembrete volta; depois de **Feito** o TTM confirma em uma mensagem à parte, com um link para a lista.
 
 Quais lembretes os têm:
 

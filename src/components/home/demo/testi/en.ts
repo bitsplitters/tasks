@@ -311,7 +311,9 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'news.voce.stato.letta': '✓ Read',
   // Dal messaggio al task (2.9.0): le schermate di From a message (src/video/SchermateMessaggio.astro)
   'addtolist.name': 'Add to a list',
-  'addtolist.done': 'Added to **{0}**. Owner, tags and reminder can be set with the buttons under the list.',
+  // L'aggiunta la dice la notifica nel canale (dall'8/12 niente conferma a chi agisce): la frase e il testo push
+  'addtolist.log': '> *I added the following task from a message:*',
+  'addtolist.log.push': '{0}: I added a task from a message..',
   'listfrommessage.name': 'New list from message',
   'tasklist.modal.create.title': 'Create your activities list',
   'tasklist.modal.create.txt.title.label': 'List Title',

@@ -52,7 +52,7 @@ The direct message lets the owner act on the task without opening the list. Unde
 - **Done** completes the task, as ticking it in the channel does: its subtasks are completed too, and the reminder stops. The list is redrawn. The notification, the webhook and the line in the timeline go out as for a tick, with your name.
 - **Snooze for…** moves the reminder to 15 minutes, 1 hour, 3 hours or 1 day from the moment you choose. The new date shows in the list, and the new reminder arrives with its own Done and Snooze.
 
-Afterwards the message keeps its link to the list and says what happened.
+Afterwards the message keeps its link to the list. After **Snooze for…** it says when the reminder comes back; after **Done** TTM confirms in a message of its own, with a link to the list.
 
 Which reminders have them:
 

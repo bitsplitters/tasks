@@ -1,7 +1,7 @@
 ---
 title: Da mensagem à tarefa
 description: "Transforme uma mensagem em uma tarefa de uma lista, ou em uma lista nova, pelo menu Apps da mensagem."
-fonte: 2a294d88943c
+fonte: 1159402dccf8
 ---
 
 Os planos costumam começar no chat: alguém escreve o que precisa ser feito e a mensagem some para cima. O TTM transforma essa mensagem em uma tarefa, ou em uma lista inteira, sem copiar à mão. Clique com o botão direito na mensagem, ou mantenha-a pressionada no celular, e abra **Apps**: lá você encontra **Adicionar a uma lista** e **Criar lista da mensagem**.
@@ -11,12 +11,12 @@ Os dois funcionam com qualquer mensagem de texto, sua ou de outra pessoa. A mens
 ## Adicionar a uma lista
 
 <picture class="screen-steps" data-schermata="from-message-add">
-  <img alt="A mensagem da Mia no Discord com o menu aberto: Apps está destacado e, no menu ao lado, o ponteiro está em Adicionar a uma lista. Depois, a confirmação que só você vê: Adicionado a Torneio de sábado, com um botão que abre a lista." />
+  <img alt="A mensagem da Mia no Discord com o menu aberto: Apps está destacado e, no menu ao lado, o ponteiro está em Adicionar a uma lista. Depois, a notificação do TTM no canal, Mia: adicionei uma tarefa a partir de uma mensagem. Embaixo, com a Mia como autora, a tarefa nova: 5 Não esqueçam de pedir pizza para a final (link)." />
 </picture>
 
 A mensagem vira uma tarefa no fim de uma lista do canal, com um link de volta para a mensagem.
 
-Com **uma só lista** no canal, a tarefa entra direto nela. Com **mais listas**, o TTM pergunta em qual: o menu as mostra da mais recentemente alterada para a mais antiga, cada uma com quantas tarefas estão feitas. Uma mensagem que só você vê confirma, com um botão que leva à lista.
+Com **uma só lista** no canal, a tarefa entra direto nela. Com **mais listas**, o TTM pergunta em qual: o menu as mostra da mais recentemente alterada para a mais antiga, cada uma com quantas tarefas estão feitas. A notificação no canal avisa, como nas outras ações em uma lista.
 
 **Só as listas deste canal.** As listas de outros canais não aparecem. A tarefa fica perto da conversa de onde nasce: quem lê a lista encontra a mensagem no mesmo canal. Outro canal também pode ter permissões próprias, com listas que você não pode ver ou usar.
 
@@ -26,7 +26,7 @@ A tarefa é o texto da mensagem:
 - **Com um link de volta.** A tarefa termina com *(link)*: clique para abrir a mensagem. Em **Atualização em bloco** aparece `[link](🔗1)`, como qualquer outro [link](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Como foi escrita.** Um `@nome` digitado à mão, um `#` ou uma data continuam sendo texto: a tarefa fica sem proprietário e sem lembrete. As menções reais de pessoas e cargos viram [tags](/docs/owners-and-tags/#tags) e ninguém é avisado.
 - **Datas do Discord por extenso.** Uma data do Discord na mensagem, como `<t:1765213200:F>`, vira uma data escrita no seu fuso horário, para não desaparecer.
-- **Até 1000 caracteres**, o máximo de uma tarefa, link incluído. Uma mensagem mais longa é encurtada com «…» e a confirmação avisa.
+- **Até 1000 caracteres**, o máximo de uma tarefa, link incluído. Uma mensagem mais longa é encurtada com «…» e uma mensagem que só você vê avisa.
 
 A tarefa não tem proprietário nem lembrete: adicione-os pela [segunda linha](/docs/channel-tasks/#the-second-row) sob a lista. A [notificação](/docs/configuration/#notification-mode) sai como em qualquer alteração da lista. Com a timeline ligada, uma linha no tópico da lista diz quem adicionou uma tarefa a partir de uma mensagem.
 

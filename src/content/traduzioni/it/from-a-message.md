@@ -1,7 +1,7 @@
 ---
 title: Dal messaggio al task
 description: "Trasforma un messaggio in un task di una lista, o in una lista nuova, dal menu App del messaggio."
-fonte: 2a294d88943c
+fonte: 1159402dccf8
 ---
 
 I piani spesso nascono nella chat: qualcuno scrive cosa c'è da fare e il messaggio scorre via. TTM trasforma quel messaggio in un task, o in un'intera lista, senza ricopiarlo a mano. Fai click destro sul messaggio, o tienilo premuto sul telefono, poi apri **App**: lì trovi **Aggiungi a una lista** e **Crea nuova lista da messaggio**.
@@ -11,12 +11,12 @@ Funzionano con qualsiasi messaggio di testo, tuo o di altri. Il messaggio resta 
 ## Aggiungere a una lista
 
 <picture class="screen-steps" data-schermata="from-message-add">
-  <img alt="Il messaggio di Mia in Discord col suo menu aperto: App è evidenziata e, nel menu accanto, il puntatore è su Aggiungi a una lista. Poi la conferma che vedi solo tu: Aggiunto a Torneo del sabato, con un pulsante che apre la lista." />
+  <img alt="Il messaggio di Mia in Discord col suo menu aperto: App è evidenziata e, nel menu accanto, il puntatore è su Aggiungi a una lista. Poi la notifica di TTM nel canale, Mia: ho aggiunto un task da un messaggio. Sotto, con Mia come autrice, il task nuovo: 5 Non dimentichiamo di ordinare la pizza per la finale (link)." />
 </picture>
 
 Il messaggio diventa un task in fondo a una lista del canale, con un link per tornare al messaggio.
 
-Con **una sola lista** nel canale, il task ci va direttamente. Con **più liste**, TTM chiede quale: il menu le mostra dalla più recente modificata, ciascuna con quanti task sono fatti. Un messaggio che vedi solo tu lo conferma, con un pulsante che porta alla lista.
+Con **una sola lista** nel canale, il task ci va direttamente. Con **più liste**, TTM chiede quale: il menu le mostra dalla più recente modificata, ciascuna con quanti task sono fatti. Lo dice la notifica nel canale, come per le altre azioni su una lista.
 
 **Solo le liste di questo canale.** Le liste degli altri canali non compaiono. Il task resta vicino alla conversazione da cui nasce: chi legge la lista ritrova il messaggio nello stesso canale. Un altro canale può avere anche permessi suoi, con liste che non puoi vedere o usare.
 
@@ -26,7 +26,7 @@ Il task è il testo del messaggio:
 - **Con un link per tornare.** Il task finisce con *(link)*: cliccalo per aprire il messaggio. In **Aggiornamento in blocco** si legge `[link](🔗1)`, come ogni altro [link](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Com'è stato scritto.** Un `@nome` digitato a mano, un `#` o una data restano testo: il task non ha proprietario né promemoria. Le menzioni vere di persone e ruoli diventano [tag](/docs/owners-and-tags/#tags) e nessuno viene avvisato.
 - **Le date di Discord scritte per esteso.** Una data di Discord nel messaggio, come `<t:1765213200:F>`, diventa una data scritta nel tuo fuso orario, così non sparisce.
-- **Fino a 1000 caratteri**, il massimo di un task, link compreso. Un messaggio più lungo viene accorciato con «…» e la conferma te lo dice.
+- **Fino a 1000 caratteri**, il massimo di un task, link compreso. Un messaggio più lungo viene accorciato con «…» e un messaggio che vedi solo tu te lo dice.
 
 Il task non ha proprietario né promemoria: aggiungili con la [seconda riga](/docs/channel-tasks/#the-second-row) sotto la lista. La [notifica](/docs/configuration/#notification-mode) parte come per ogni modifica alla lista. Con la cronologia accesa, una riga nel thread della lista dice chi ha aggiunto un task da un messaggio.
 

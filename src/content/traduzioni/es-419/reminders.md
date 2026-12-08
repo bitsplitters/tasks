@@ -1,7 +1,7 @@
 ---
 title: "Recordatorios"
 description: "Asocia un horario a una tarea para que TTM avise a su propietario a tiempo: quién lo recibe, zonas horarias, repeticiones."
-fonte: c5c643c7e32c
+fonte: fa4dfa9e540b
 ---
 
 Un recordatorio convierte una tarea en algo que te recuerda *a ti*, en lugar de al revés. Lo configuras una vez; TTM se encarga de los avisos. Se agrega con **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" />: en el canal, en la segunda fila bajo la lista; en la Activity, en el panel de una tarea.
@@ -51,7 +51,7 @@ El mensaje directo permite al propietario actuar sobre la tarea sin abrir la lis
 - **Hecho** completa la tarea, como cuando la marcas en el canal: sus subtareas también se completan y el recordatorio se detiene. La lista se vuelve a dibujar. La notificación, el webhook y la línea del historial salen como con una marca, con tu nombre.
 - **Posponer…** mueve el recordatorio a 15 minutos, 1 hora, 3 horas o 1 día desde el momento en que eliges. La fecha nueva aparece en la lista y el recordatorio nuevo llega con su propio Hecho y Posponer.
 
-Después, el mensaje conserva su enlace a la lista y dice lo que ha pasado.
+Después, el mensaje conserva su enlace a la lista. Tras **Posponer…** dice cuándo vuelve el recordatorio; tras **Hecho** TTM lo confirma en un mensaje aparte, con un enlace a la lista.
 
 Qué recordatorios los tienen:
 
