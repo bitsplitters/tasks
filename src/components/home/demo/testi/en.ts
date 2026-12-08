@@ -351,6 +351,48 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     'Find it on the [Time Zone Picker](https://timezones.bitsplitters.app), then press **Choose** and paste it.',
   'my.btn.zone': 'Choose',
   'my.modal.zone.title': 'Your time zone',
+  // Il pannello di /config app (ConfigUI), coi valori di un server appena arrivato (le immagini del sito)
+  'config.header.title': '# Configuration',
+  'config.header.intro': 'Customize your experience by adjusting the following options:',
+  'config.group.tips.title': '### 💡 Tips',
+  'config.group.tips.desc':
+    'For newcomers: how to write a list before creating it and where to find the guide. In new lists, the first ' +
+    'notification explains what TTM does automatically.',
+  'config.btn.tips.on': 'On',
+  'config.group.notification.title': '### 🔔 Notification mode',
+  'config.group.notification.desc':
+    'Choose how many notifications the bot leaves in the channel when the lists are used.',
+  'config.slct.notification.0': 'Delete all notifications except the last one',
+  'config.group.history.title': '### 📜 History tracking',
+  'config.group.history.desc':
+    'Track all list actions in a dedicated thread. Not for lists in voice channels: Discord doesn\'t allow threads there.',
+  'config.slct.log.1': 'Notification tracking enabled',
+  'config.group.behavior.title': '### 🎯 Behavior',
+  'config.group.behavior.desc': 'What TTM does when someone acts on a list.',
+  'config.slct.behavior.push': 'Readable push notifications',
+  'config.slct.behavior.mentions': 'Mention owners in new lists',
+  'config.slct.behavior.news': 'News notification',
+  'config.group.appearance.title': '### 🎨 List appearance',
+  'config.group.appearance.desc':
+    'How tasks look in lists. Lists already in a channel change at their next update, for example when someone ticks ' +
+    'a task.',
+  'config.slct.appearance.dimdone': 'Completed tasks and lists dimmed',
+  'config.group.recurring.title': '### 🔁 Recurring reminders {0}',
+  'config.group.recurring.desc':
+    'Let members set repetitions and interval on reminders. When off, every reminder is a single event (simpler to ' +
+    'create and edit).',
+  'config.slct.recurring.0': 'Recurring off',
+  'config.group.timezone.title': '### 🕐 Time zone',
+  'config.group.timezone.current': 'Current: **{0}**',
+  'config.group.timezone.default': 'This is the bot\'s default zone: pick your team\'s if it differs.',
+  'config.group.timezone.desc':
+    'Pick your team\'s zone on the [Time Zone Picker](https://timezones.bitsplitters.app), then click the button and ' +
+    'paste it.',
+  'config.btn.zone': 'Time zone',
+  'config.group.permissions.title': '### 🛡 Sync permissions',
+  'config.group.permissions.desc':
+    'Extend command permissions to the generated buttons/lists (read-only for non-enabled users).',
+  'config.btn.perms': 'Load Permissions',
   // Il messaggio diretto del promemoria, con Done e Snooze (le immagini del sito)
   'reminder.dm.btn.done': 'Done',
   'reminder.dm.slct.snooze': 'Snooze for…',

@@ -107,6 +107,9 @@
    disallineamento che il sito non copia (l'utente il 2026-11-21: «sul sito questo disallineamento non farlo risultare»). */
 .sc-row[data-done] { color: var(--dc-text-muted); }
 .sc-row[data-done] .sc-text { font-size: calc(13 * var(--u)); }
+/* «Completed tasks and lists dimmed» spento (/config app; ChannelScene, `attenuati`): i completati come gli altri. */
+.sc-embed[data-pieni] .sc-row[data-done] { color: inherit; }
+.sc-embed[data-pieni] .sc-row[data-done] .sc-text { font-size: inherit; }
 /* Il numero com'è nel bot, con gli spazi che pareggiano le larghezze («2 », «2 .1 »): restano tutti. */
 .sc-num code {
   font-size: .85em; padding: 0 .2em; color: inherit; white-space: pre;
@@ -441,6 +444,11 @@ textarea.ui-minput {
 /* Il divisore grande fra Info e Azioni (Separator.Spacing.LARGE) e il titolo di ogni sezione. */
 .ui-linea.ui-grande { margin: calc(16 * var(--u)) 0; }
 .ui-sezione { margin-bottom: calc(4 * var(--u)); }
+/* Il pannello di /config app (demo/messaggi.ts, htmlDelPannelloDiConfig): il menu sotto il testo del suo gruppo, con
+   la scelta nel colore del testo; lo spazio invisibile grande prima della chiusura (Separator.createInvisible). */
+.ui-cfgmenu { margin-top: calc(8 * var(--u)); }
+.ui-cfgsel { color: var(--dc-text); }
+.ui-linea.ui-invisibile { background: transparent; }
 /* Il Trillo (2.8.0): i messaggi che il bot scrive nel canale, uno sotto l'altro; il testo con la menzione e, sotto, un
    embed con chi manda come autore e la citazione sopra la riga del task (demo/trillo.ts). */
 .sc-trilli { flex: none; }

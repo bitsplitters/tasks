@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personaliza notificaciones, historial, recordatorios, zona horaria y permisos con /config app."
-fonte: bd48e5727f5b
+fonte: 147e4694322f
 ---
 
 Ejecuta el comando:
@@ -11,6 +11,10 @@ Ejecuta el comando:
 ```
 
 TTM abre un panel privado con un resumen de tus ajustes actuales: primero el botón **Consejos**, después cinco menús desplegables y otros dos botones. Nada aquí es definitivo: cámbialo cuando cambien las necesidades de tu equipo.
+
+<picture class="screen-steps" data-schermata="config-app">
+  <img alt="El panel privado de /config app, como en un servidor que acaba de añadir TTM: Configuración, luego Consejos con Activados en verde. Debajo, Modo de notificación en Eliminar todas las notificaciones excepto la última, Seguimiento del historial en Seguimiento de notificaciones activado, Comportamiento con Notificaciones push legibles, Mencionar a los propietarios en listas nuevas y Aviso de novedades, Aspecto de las listas con Tareas y listas completadas atenuadas, Recordatorios recurrentes, con el emoji Premium, en Recurrentes desactivados. Abajo, Zona horaria, Actual: Europe/Rome +01:00, con el botón Zona horaria, y Sincronizar permisos con Cargar permisos." />
+</picture>
 
 Por defecto, solo los miembros con el permiso *Gestionar servidor* pueden usar `/config app`, igual que el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
@@ -103,6 +107,10 @@ Cuando sale una novedad en TTM, el botón **Más** bajo las listas se ilumina co
 Activada por defecto, también en los servidores que añadieron TTM antes de que llegara esta opción.
 
 ## Aspecto de las listas
+
+<picture class="screen-steps" data-schermata="config-appearance">
+  <img alt="La misma lista dos veces. A la izquierda, sin las dos opciones: las tareas completadas, Reservar los canales de voz y Recoger las inscripciones, se ven como las demás, y las tareas van una tras otra sin líneas en blanco. A la derecha, con las dos: las dos tareas completadas son más pequeñas y grises, y una línea en blanco arriba y otra abajo separan Preparar los emparejamientos y sus subtareas." />
+</picture>
 
 Un menú desplegable con dos opciones: **Tareas y listas completadas atenuadas** y **Espacio entre grupos**. Deciden cómo se ven las tareas en las listas. Marca las que quieras activar: las dos, una o ninguna. Una lista que ya está en un canal recoge el cambio la próxima vez que se actualiza, por ejemplo cuando alguien marca una tarea.
 

@@ -22,6 +22,7 @@ export interface Contesto {
 export const EMOJI: ReadonlySet<string> = new Set([
   'tip', 'owner_blue', 'task_blue', 'clean_blue', 'reopen_blue', 'unlock_blue', 'separator', 'other', 'doc',
   'alert_blue', 'other_blue', 'activity_blue', 'doc_blue', 'nudge_blue', 'alert', 'blank', 'delete_blue',
+  'premium_blue',
 ]);
 
 const ENTITA: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
@@ -48,6 +49,9 @@ export function markdown(testo: string, contesto: Contesto, inLinea = false): st
   // I segnaposto dei blocchi di codice: su una riga da soli sono un blocco (righe).
   const blocchi = new Set<string>();
   const t = testo.replace(/\u0000/g, '').replace(/\r\n?/g, '\n')
+    // Lo scudo di /config app (U+1F6E1) nel bundle non ha il selettore di variante: Discord lo mostra comunque come
+    // emoji, il font del sistema come un segno di testo. Gli altri pittogrammi dei testi sono emoji di loro.
+    .replace(/\u{1F6E1}(?!\uFE0F)/gu, '\u{1F6E1}\uFE0F')
     // Il blocco di codice (```), prima del codice in linea, come il codeBlock di Discord: la lingua facoltativa sulla
     // prima riga, gli a capo attorno al codice tolti. Nel testo di un task (inLinea) resta com'era.
     .replace(/```(?:[a-z0-9_+\-.#]+?\n)?\n*([^\n][\s\S]*?)\n*```/gi, (tutto: string, codice: string) => {

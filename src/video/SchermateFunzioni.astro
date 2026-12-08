@@ -21,7 +21,7 @@ import { modaleDelPromemoria, modaleDellaDomanda } from '../components/home/demo
 import { usaLingua } from '../components/home/demo/lingua.ts';
 import { escape, markdown } from '../components/home/demo/markdown.ts';
 import {
-  htmlDellaLegenda, htmlDellaRicevuta, htmlDelPannello, htmlDelPonte,
+  htmlDellaLegenda, htmlDellaRicevuta, htmlDelPannello, htmlDelPannelloDiConfig, htmlDelPonte,
 } from '../components/home/demo/messaggi.ts';
 import {
   ADESSO, COACHES, LEO, MIA, NOME_DEL_CANALE, PROPOSTO, SAM, ZONA, statoIniziale, webhookDellaDemo, type Lista,
@@ -83,7 +83,7 @@ interface Taglio { sopra?: true; sotto?: string }
 /** Il fumetto della pagina dell'Activity (Bubble.tsx) sopra l'elemento `su`, col testo già in HTML. */
 interface Bolla { html: string; su: string }
 type Scena =
-  | ({ tipo: 'canale'; lista: Lista; nellActivity?: true } & Puntata)
+  | ({ tipo: 'canale'; lista: Lista; nellActivity?: true; spazi?: true; pieni?: true; soloLista?: true } & Puntata)
   | ({ tipo: 'activity'; lista: Lista; taglio?: Taglio; bolla?: Bolla } & Puntata)
   | ({ tipo: 'html'; html: string; classe: string } & Omit<Puntata, 'prepara'>);
 
@@ -533,6 +533,14 @@ const COMPOSIZIONI: Composizione[] = [
     copre: 'puntatore',
   },
   {
+    // /config app › List appearance: la stessa lista senza le due opzioni dell'aspetto → con tutte e due. Due task
+    // fatti, uno dei quali in un gruppo. Solo l'embed: le opzioni non cambiano i comandi sotto la lista. Non è un clic:
+    // sul telefono la seconda copre la coda della prima, la barra, come nelle altre.
+    nome: 'config-appearance',
+    a: { tipo: 'canale', lista: conFatti('1', '2.1'), pieni: true, soloLista: true },
+    b: { tipo: 'canale', lista: conFatti('1', '2.1'), spazi: true, soloLista: true },
+  },
+  {
     // Nudge blu: il selettore offre solo i task con un owner, il puntatore su quello di Leo → il messaggio nel canale.
     nome: 'channel-nudge',
     a: { tipo: 'canale', lista: daTrillare, prepara: 'nudge:blue menu', punta: '[data-k="opt-3"]', modo: 'testo' },
@@ -648,6 +656,27 @@ const SERIE: Serie[] = [
     // suo blu non apre niente sotto i pulsanti: Owner, Tag e Webhook aprono un menu.
     nome: 'second-row-colors',
     scene: [{ lista }, { lista, prepara: 'reminder:blue' }, { lista, prepara: 'reminder:red' }],
+  },
+];
+/**
+ * Lo scarto come lo scrive ZoneOffset.getId, che usa ConfigUI.etichettaDelFuso: «+01:00», «-03:00», «Z» per lo zero.
+ */
+function scrittaDelloScarto(id: string): string {
+  const s = scartoDi(id);
+  if (s === 0) return 'Z';
+  const minuti = Math.abs(s) / 60;
+  return `${s < 0 ? '-' : '+'}${String(Math.floor(minuti / 60)).padStart(2, '0')}:${String(minuti % 60).padStart(2, '0')}`;
+}
+
+/** Un quadro: una scena sola, senza clic né segni, come il pannello intero di /config app in cima alla sua pagina. */
+interface Quadro { nome: string; classe: string; html: string }
+
+const QUADRI: Quadro[] = [
+  {
+    // /config app: il pannello di un server appena arrivato, col fuso della demo e il suo scarto di adesso.
+    nome: 'config-app',
+    classe: 'sf-effimero sf-config',
+    html: htmlDellEffimero(htmlDelPannelloDiConfig(statoIniziale(lista), `${ZONA} ${scrittaDelloScarto(ZONA)}`)),
   },
 ];
 const MISURE = ['desktop', 'mobile'] as const;
@@ -857,6 +886,11 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       /* Una serie: le scene una sotto l'altra anche sul computer, coi soli comandi sotto la lista. */
       .sf-comp.sf-serie { flex-direction: column; align-items: flex-start; gap: 12px; }
       .sf-solo-comandi .sc-embed { display: none; }
+      /* Il confronto dell'aspetto (config-appearance): solo l'embed, senza i comandi sotto la lista. */
+      .sf-solo-lista .sc-comps { display: none; }
+      /* Il pannello intero di /config app: sul computer più largo, così va meno a capo; sul telefono come gli altri
+         effimeri. */
+      .sf-comp[data-misura="desktop"] .sf-config { width: 600px; }
       .sf-solo-comandi .sc-comps { margin-top: 0; }
     </style>
   </head>
@@ -865,11 +899,14 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       <div class="sf-comp" data-composto={`${c.nome}-${m}`} data-misura={m} data-copre={c.copre}>
         {([['a', c.a], ['b', c.b]] as const).map(([ruolo, s]) => s.tipo === 'canale' ? (
           <div
-            class="sf-canale" data-ruolo={ruolo} data-prepara={s.prepara} data-punta={s.punta}
-            data-modo={s.modo} data-lista={JSON.stringify(s.lista)}
+            class={`sf-canale${s.soloLista ? ' sf-solo-lista' : ''}`} data-ruolo={ruolo} data-prepara={s.prepara}
+            data-punta={s.punta} data-modo={s.modo} data-lista={JSON.stringify(s.lista)}
           >
             <div class="scene">
-              <ChannelScene lista={s.lista} lingua={lingua} newsLetta inActivity={s.nellActivity ?? false} />
+              <ChannelScene
+                lista={s.lista} lingua={lingua} newsLetta inActivity={s.nellActivity ?? false} spazi={s.spazi ?? false}
+                attenuati={!s.pieni}
+              />
             </div>
           </div>
         ) : s.tipo === 'activity' ? (
@@ -895,6 +932,11 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
             <div class="scene"><ChannelScene lista={s.lista} lingua={lingua} newsLetta /></div>
           </div>
         ))}
+      </div>
+    )))}
+    {QUADRI.map((q) => MISURE.map((m) => (
+      <div class="sf-comp" data-composto={`${q.nome}-${m}`} data-misura={m}>
+        <div data-ruolo="a"><div class={`scene ${q.classe}`} set:html={q.html} /></div>
       </div>
     )))}
     {MAPPE.map((p) => MISURE.map((m) => (

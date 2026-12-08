@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: bd48e5727f5b
+fonte: 147e4694322f
 ---
 
 Esegui il comando:
@@ -11,6 +11,10 @@ Esegui il comando:
 ```
 
 TTM apre un pannello privato con un riepilogo delle tue impostazioni attuali: prima il pulsante **Suggerimenti**, poi cinque menu a tendina e altri due pulsanti. Niente qui è definitivo — cambialo ogni volta che le esigenze del tuo team cambiano.
+
+<picture class="screen-steps" data-schermata="config-app">
+  <img alt="Il pannello privato di /config app, come su un server che ha appena aggiunto TTM: Configurazione, poi Suggerimenti con Attivi in verde. Sotto, Modalità notifica su Elimina tutte le notifiche tranne l'ultima, Tracciamento cronologia su Tracciamento notifiche attivato, Comportamento con Notifiche push leggibili, Menziona i proprietari nelle liste nuove e Notifica news, Aspetto delle liste con Task e liste completati in secondo piano, Promemoria ricorrenti, con l'emoji Premium, su Ricorrenti disattivati. In fondo Fuso orario, Attuale: Europe/Rome +01:00, col pulsante Fuso orario; poi Sincronizza permessi con Carica permessi." />
+</picture>
 
 Di default, solo i membri con il permesso *Gestisci server* possono usare `/config app`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
 
@@ -103,6 +107,10 @@ Quando esce una news su TTM, il pulsante **Altro** sotto le liste si evidenzia c
 Attiva di default, anche sui server che hanno aggiunto TTM prima che arrivasse questa opzione.
 
 ## Aspetto delle liste
+
+<picture class="screen-steps" data-schermata="config-appearance">
+  <img alt="La stessa lista due volte. A sinistra senza le due opzioni: i task completati, Prenotare i canali vocali e Raccogliere le iscrizioni, sono come gli altri e i task si susseguono senza righe vuote. A destra con tutte e due: i due task completati sono più piccoli e in grigio; una riga vuota sopra e una sotto staccano Preparare i tabelloni e i suoi subtask." />
+</picture>
 
 Un menu a tendina con due opzioni: **Task e liste completati in secondo piano** e **Spazi tra i gruppi**. Decidono come si vedono i task nelle liste. Spunta quelle che vuoi attive: entrambe, una o nessuna. Una lista già in un canale recepisce la modifica al suo prossimo aggiornamento, per esempio quando qualcuno spunta un task.
 

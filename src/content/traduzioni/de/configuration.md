@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Passe Benachrichtigungen, Verlauf, Erinnerungen, Zeitzone und Berechtigungen mit /config app an."
-fonte: bd48e5727f5b
+fonte: 147e4694322f
 ---
 
 Führe den Befehl aus:
@@ -11,6 +11,10 @@ Führe den Befehl aus:
 ```
 
 TTM öffnet ein privates Panel mit einer Übersicht deiner aktuellen Einstellungen: zuerst den Button **Tipps**, dann fünf Dropdowns und zwei weitere Buttons. Nichts hier ist endgültig: Ändere es, sooft sich die Bedürfnisse deines Teams ändern.
+
+<picture class="screen-steps" data-schermata="config-app">
+  <img alt="Das private Panel von /config app, wie auf einem Server, der TTM gerade hinzugefügt hat: Konfiguration, dann Tipps mit An in Grün. Darunter Benachrichtigungsmodus auf Alle Benachrichtigungen außer der letzten löschen, Verlaufsverfolgung auf Verlaufsverfolgung aktiviert, Verhalten mit Lesbare Push-Benachrichtigungen, Besitzer in neuen Listen erwähnen und Hinweis auf Neuigkeiten, Darstellung der Listen mit Erledigte Aufgaben und Listen abgedunkelt, Wiederkehrende Erinnerungen, mit dem Premium-Emoji, auf Wiederkehrend aus. Unten Zeitzone, Aktuell: Europe/Rome +01:00, mit dem Button Zeitzone, und Berechtigungen synchronisieren mit Berechtigungen laden." />
+</picture>
 
 Standardmäßig können nur Mitglieder mit der Berechtigung *Server verwalten* `/config app` benutzen, wie den Rest von `/config`. Siehe [Wer /config öffnen kann](/docs/config/#who-can-open-config).
 
@@ -103,6 +107,10 @@ Wenn eine Neuigkeit zu TTM erscheint, leuchtet der Button **Mehr** unter den Lis
 Standardmäßig an, auch auf Servern, die TTM hinzugefügt haben, bevor es diese Option gab.
 
 ## Darstellung der Listen
+
+<picture class="screen-steps" data-schermata="config-appearance">
+  <img alt="Dieselbe Liste zweimal. Links ohne die beiden Optionen: Die erledigten Aufgaben, Die Sprachkanäle buchen und Die Anmeldungen sammeln, sehen aus wie alle anderen, und die Aufgaben folgen ohne Leerzeilen aufeinander. Rechts mit beiden: Die zwei erledigten Aufgaben sind kleiner und grau, und je eine Leerzeile darüber und darunter hebt Die Turnierbäume vorbereiten mit ihren Unteraufgaben ab." />
+</picture>
 
 Ein Dropdown mit zwei Optionen: **Erledigte Aufgaben und Listen abgedunkelt** und **Abstand um Gruppen**. Sie bestimmen, wie Aufgaben in Listen aussehen. Hake an, was an sein soll: beide, eine oder keine. Eine Liste, die schon in einem Kanal ist, übernimmt die Änderung bei ihrer nächsten Aktualisierung, zum Beispiel wenn jemand eine Aufgabe abhakt.
 

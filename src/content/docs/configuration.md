@@ -13,6 +13,10 @@ Run the command:
 
 TTM opens a private panel with a summary of your current settings: the **Tips** button first, then five dropdowns and two more buttons. Nothing here is permanent — change it whenever your team's needs change.
 
+<picture class="screen-steps" data-schermata="config-app">
+  <img alt="TTM's private panel for /config app, as on a server that has just added TTM: Configuration, then Tips with On in green. Under it, Notification mode on Delete all notifications except the last one, History tracking on Notification tracking enabled, Behavior with Readable push notifications, Mention owners in new lists and News notification, List appearance with Completed tasks and lists dimmed, Recurring reminders, with the Premium emoji, on Recurring off. At the bottom, Time zone, Current: Europe/Rome +01:00, with the Time zone button, and Sync permissions with Load Permissions." />
+</picture>
+
 By default, only members with the *Manage Server* permission can use `/config app`, like the rest of `/config`. See [Who can open /config](/docs/config/#who-can-open-config).
 
 The settings apply to the lists in the channel and in the [Activity](/docs/activity/) alike. Where one counts in a single place, or works differently in the two, its section says so.
@@ -104,6 +108,10 @@ When TTM publishes a news item, the **More** button under the lists lights up wi
 On by default, also on servers that added TTM before this option came.
 
 ## List appearance
+
+<picture class="screen-steps" data-schermata="config-appearance">
+  <img alt="The same list twice. On the left, without the two options: the completed tasks, Book the voice channels and Collect the sign-ups, look like all the others, and the tasks follow one another without blank lines. On the right, with both: the two completed tasks are smaller and in grey, and a blank line above and one below set Prepare the brackets and its subtasks apart." />
+</picture>
 
 One dropdown with two options: **Completed tasks and lists dimmed** and **Space around groups**. They decide how tasks look in lists. Tick the ones you want on: both, one, or none. A list already in a channel picks up the change the next time it's updated, for example when someone ticks a task.
 

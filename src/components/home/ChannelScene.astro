@@ -34,8 +34,14 @@ interface Props {
   /** La news già letta: More fermo. Le schermate statiche la vogliono, perché di una GIF prenderebbero un fotogramma
    *  qualunque; la demo della home parte invece con la news da leggere (scene-news.ts). */
   newsLetta?: boolean;
+  /** «Space around groups» di /config app, spento di default: una riga vuota attorno a ogni gruppo con subtask. */
+  spazi?: boolean;
+  /** «Completed tasks and lists dimmed» di /config app, acceso di default: i completati piccoli e grigi. */
+  attenuati?: boolean;
 }
-const { lista, lingua, inActivity = false, tips: conTips = true, newsLetta = false } = Astro.props;
+const {
+  lista, lingua, inActivity = false, tips: conTips = true, newsLetta = false, spazi = false, attenuati = true,
+} = Astro.props;
 usaLingua(lingua);
 const stato = { ...statoIniziale(lista), inActivity };
 const accesi = pulsantiAccesi(stato);
@@ -57,9 +63,9 @@ const rigaActivity = testo('tasklist.activity.line', '').replace(/^-#\s*/, '').t
         <span class="sc-name">Team Tasks Manager</span><span class="sc-app">APP</span>
         <span class="sc-time">{dataDelCanale(ADESSO, 't')}</span>
       </p>
-      <div class="sc-embed">
+      <div class="sc-embed" data-pieni={si(!attenuati)}>
         <p class="sc-title">{lista.titolo}</p>
-        <div class="sc-rows" set:html={righeDelCanale(lista, nomiDi(stato))}></div>
+        <div class="sc-rows" set:html={righeDelCanale(lista, nomiDi(stato), { spazi })}></div>
         {conTips && <div class="sc-tips" set:html={tips}></div>}
         {/* tasklist.activity.line, al posto della riga dei Tips */}
         <p class="sc-actline"><img src={icona('activity_blue')} alt="" /> {rigaActivity}</p>

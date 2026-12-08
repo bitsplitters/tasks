@@ -4,7 +4,7 @@
  * e il pannello More, in HTML, come li compone il bot. ui/effimero.ts mette loro intorno il messaggio di TTM; i
  * pulsanti (`e-<id>`) li ascolta canale.ts.
  */
-import { avvisoIllustrativo } from '../scene-data.ts';
+import { CHEV, avvisoIllustrativo } from '../scene-data.ts';
 import { escape, markdown } from './markdown.ts';
 import { SAM } from './modello.ts';
 import { delSito } from './sito.ts';
@@ -163,6 +163,52 @@ ${delSito('news.corpo')}`, stato);
 function intestazioneAzioni(stato: Stato): string {
   return `${testo('tasklist.btn.other.section.actions')}\n` +
     testo('tasklist.btn.other.section.actions.of', stato.lista.titolo.trim());
+}
+
+/**
+ * Un menu a tendina chiuso (StringSelectMenu) in un pannello: le voci scelte, in ordine, separate da una virgola,
+ * troncate coi puntini se non ci stanno, come in Discord.
+ */
+function menuChiuso(voci: string[]): string {
+  return `<div class="ui-cfgmenu"><span class="sc-sel ui-cfgsel"><span>${escape(voci.join(', '))}</span>` +
+    `<svg class="sc-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="${CHEV}" fill="currentColor" /></svg></span></div>`;
+}
+
+/** Il fuso predefinito del bot (DEFAULT_TIMEZONE in compose.yaml): finché il server lo usa, /config app lo dice. */
+const FUSO_PREDEFINITO = 'Europe/Rome';
+
+/**
+ * Il pannello di /config app (ConfigUI.assembleContainer) di un server appena arrivato, coi valori predefiniti del
+ * bot: i Tips accesi, verdi; le notifiche che tengono solo l'ultima; lo storico acceso; nel comportamento le notifiche
+ * push leggibili, le menzioni degli owner nelle liste nuove e la notifica delle news; nell'aspetto i completati
+ * attenuati; i ricorrenti spenti ma nel piano, perché i limiti dei piani sono spenti (ttm.monetization.gates-enabled).
+ * `fuso` è quello del server con lo scarto di adesso, «Europe/Rome +01:00» (ConfigUI.etichettaDelFuso): se è il
+ * predefinito del bot, sotto «Current» c'è la sua nota. La demo non lo mostra: lo usano le immagini del sito
+ * (src/video/SchermateFunzioni.astro).
+ */
+export function htmlDelPannelloDiConfig(stato: Stato, fuso: string): string {
+  const gruppo = (chiave: string, voci: string[], titolo = testo(`config.group.${chiave}.title`)) =>
+    td(`${titolo}\n${testo(`config.group.${chiave}.desc`)}`, stato) + menuChiuso(voci);
+  const conPulsante = (md: string, t: Tasto) => `<div class="ui-voce">${td(md, stato)}${htmlDelTasto(t)}</div>`;
+  const delFuso = [testo('config.group.timezone.title'), testo('config.group.timezone.current', fuso),
+    ...(fuso.split(' ')[0] === FUSO_PREDEFINITO ? [testo('config.group.timezone.default')] : []),
+    testo('config.group.timezone.desc')].join('\n');
+  const chiusura = `${emoji('separator').repeat(3)}
+-# ${testo('embed.footer.text')}`;
+  return '<div class="ui-cont">' +
+    td(`${testo('config.header.title')}\n${testo('config.header.intro')}`, stato) + LINEA +
+    conPulsante(`${testo('config.group.tips.title')}\n${testo('config.group.tips.desc')}`,
+      { id: 'tips', stile: 'verde', nome: testo('config.btn.tips.on') }) + LINEA +
+    gruppo('notification', [testo('config.slct.notification.0')]) + LINEA +
+    gruppo('history', [testo('config.slct.log.1')]) + LINEA +
+    gruppo('behavior', ['push', 'mentions', 'news'].map((v) => testo(`config.slct.behavior.${v}`))) + LINEA +
+    gruppo('appearance', [testo('config.slct.appearance.dimdone')]) + LINEA +
+    gruppo('recurring', [testo('config.slct.recurring.0')],
+      testo('config.group.recurring.title', emoji('premium_blue'))) + LINEA_GRANDE +
+    conPulsante(delFuso, { id: 'zone', stile: 'primario', nome: testo('config.btn.zone') }) + LINEA +
+    conPulsante(`${testo('config.group.permissions.title')}\n${testo('config.group.permissions.desc')}`,
+      { id: 'perms', stile: 'primario', nome: testo('config.btn.perms') }) +
+    `<div class="ui-linea ui-grande ui-invisibile"></div>${td(chiusura, stato)}</div>`;
 }
 
 /** Una sezione (OtherUI.sezione): il titolo grande `# `, poi le voci con una linea piccola fra l'una e l'altra. */

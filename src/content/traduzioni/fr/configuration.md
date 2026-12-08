@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: bd48e5727f5b
+fonte: 147e4694322f
 ---
 
 Lance la commande :
@@ -11,6 +11,10 @@ Lance la commande :
 ```
 
 TTM ouvre un panneau privé avec un résumé de tes réglages actuels : d'abord le bouton **Astuces**, puis cinq menus déroulants et deux autres boutons. Rien ici n'est définitif : modifie les réglages quand les besoins de ton équipe changent.
+
+<picture class="screen-steps" data-schermata="config-app">
+  <img alt="Le panneau privé de /config app, comme sur un serveur qui vient d'ajouter TTM : Configuration, puis Astuces avec Activées en vert. Dessous, Mode de notification sur Supprimer toutes les notifications sauf la dernière, Suivi de l'historique sur Suivi des notifications activé, Comportement avec Notifications push lisibles, Mentionner les propriétaires dans les nouvelles listes et Notification des nouveautés, Apparence des listes avec Tâches et listes terminées estompées, Rappels récurrents, avec l'emoji Premium, sur Récurrents désactivés. En bas, Fuseau horaire, Actuel : Europe/Rome +01:00, avec le bouton Fuseau horaire, et Synchroniser les permissions avec Charger les permissions." />
+</picture>
 
 Par défaut, seuls les membres qui ont la permission *Gérer le serveur* peuvent utiliser `/config app`, comme le reste de `/config`. Voir [Qui peut ouvrir /config](/docs/config/#who-can-open-config).
 
@@ -103,6 +107,10 @@ Quand une nouveauté sort sur TTM, le bouton **Autre** sous les listes s'illumin
 Activée par défaut, y compris sur les serveurs qui ont ajouté TTM avant l'arrivée de cette option.
 
 ## Apparence des listes
+
+<picture class="screen-steps" data-schermata="config-appearance">
+  <img alt="La même liste deux fois. À gauche, sans les deux options : les tâches terminées, Réserver les salons vocaux et Recueillir les inscriptions, ressemblent à toutes les autres, et les tâches se suivent sans lignes vides. À droite, avec les deux : les deux tâches terminées sont plus petites et en gris, et une ligne vide au-dessus et une au-dessous détachent Préparer les tableaux et ses sous-tâches." />
+</picture>
 
 Un menu déroulant avec deux options : **Tâches et listes terminées estompées** et **Espace autour des groupes**. Elles décident de l'apparence des tâches dans les listes. Coche celles que tu veux activer : les deux, une seule ou aucune. Une liste déjà dans un salon prend en compte le changement à sa prochaine mise à jour, par exemple quand quelqu'un coche une tâche.
 

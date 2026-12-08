@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personalize notificações, histórico, lembretes, fuso horário e permissões com /config app."
-fonte: bd48e5727f5b
+fonte: 147e4694322f
 ---
 
 Execute o comando:
@@ -11,6 +11,10 @@ Execute o comando:
 ```
 
 O TTM abre um painel privado com um resumo das suas configurações atuais: primeiro o botão **Dicas**, depois cinco menus suspensos e mais dois botões. Nada aqui é definitivo: mude quando as necessidades da sua equipe mudarem.
+
+<picture class="screen-steps" data-schermata="config-app">
+  <img alt="O painel privado do /config app, como em um servidor que acabou de adicionar o TTM: Configuração, depois Dicas com Ativadas em verde. Embaixo, Modo de notificação em Excluir todas as notificações exceto a última, Rastreamento do histórico em Rastreamento de notificações ativado, Comportamento com Notificações push legíveis, Mencionar os proprietários nas listas novas e Aviso de novidades, Aparência das listas com Tarefas e listas concluídas atenuadas, Lembretes recorrentes, com o emoji Premium, em Recorrentes desativados. No fim, Fuso horário, Atual: Europe/Rome +01:00, com o botão Fuso horário, e Sincronizar permissões com Carregar permissões." />
+</picture>
 
 Por padrão, só os membros com a permissão *Gerenciar servidor* podem usar `/config app`, como no resto do `/config`. Veja [Quem pode abrir o /config](/docs/config/#who-can-open-config).
 
@@ -103,6 +107,10 @@ Quando sai uma novidade no TTM, o botão **Mais** sob as listas se acende com um
 Ativada por padrão, inclusive nos servidores que adicionaram o TTM antes de essa opção existir.
 
 ## Aparência das listas
+
+<picture class="screen-steps" data-schermata="config-appearance">
+  <img alt="A mesma lista duas vezes. À esquerda, sem as duas opções: as tarefas concluídas, Reservar os canais de voz e Coletar as inscrições, aparecem como as outras, e as tarefas seguem uma após a outra sem linhas em branco. À direita, com as duas: as duas tarefas concluídas ficam menores e em cinza, e uma linha em branco acima e outra abaixo destacam Preparar as chaves e suas subtarefas." />
+</picture>
 
 Um menu suspenso com duas opções: **Tarefas e listas concluídas atenuadas** e **Espaço entre grupos**. Elas decidem como as tarefas aparecem nas listas. Marque as que você quer ativadas: as duas, uma ou nenhuma. Uma lista que já está em um canal assume a mudança na próxima vez que for atualizada, por exemplo quando alguém marca uma tarefa.
 
