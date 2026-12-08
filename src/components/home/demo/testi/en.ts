@@ -403,7 +403,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'config.lists.btn.cancel': 'Cancel',
   'config.lists.btn.apply': 'Apply',
   'config.lists.modal.apply.title': 'Apply the changes',
-  'config.lists.modal.apply.question': 'Delete **{0}** list(s), seal **{2}** and regenerate **{1}**?\n\nDeletion is permanent and takes tasks, owners, tags and reminders with it. Sealing leaves the message as a record without buttons and removes everything else. Regeneration publishes a new message with the same contents and keeps the activity timeline.',
+  'config.lists.modal.apply.question': 'Delete **{0}** {0, plural, one {list} other {lists}}, seal **{2}** and regenerate **{1}**?\n\nDeletion is permanent and takes tasks, owners, tags and reminders with it. Sealing leaves the message as a record without buttons and removes everything else. Regeneration publishes a new message with the same contents and keeps the activity timeline.',
   'config.lists.modal.apply.group.delete': '**To delete ({0})**',
   'config.lists.modal.apply.group.seal': '**To seal ({0})**',
   'config.lists.modal.apply.group.regenerate': '**To regenerate ({0})**',
@@ -445,7 +445,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   // La lista bloccata e il webhook fallito (le immagini del sito): la riga del blocco, che prende il posto dei Tips, e
   // l'avviso nel canale con la frase di una delle sue cause
   'tasklist.lock.line': '-# 🔒 {0} is editing this list. Stuck? {1} More → Unlock',
-  'tasklist.webhook.failed.error': 'The webhook **{0}** was not executed for task **{1}**:\n{2}\n\n**Error:**\n{3}\nThe list is up to date, but the external system was **not** notified.\nCheck the configuration with `/config webhook` → **edit**.',
+  'tasklist.webhook.failed.error': 'The webhook **{0}** was not executed for task **{1}**:\n{2}\n\n**Error:**\n{3}\nThe list is up to date, but the external system was **not** notified.\nCheck the configuration with `/config webhook` → **modify**.',
   'tasklist.webhook.failed.detail.http.notfound': "The address doesn't exist on the server (HTTP {0}): check the URL.",
   // La lista di liste (le immagini del sito): l'opzione type di /create-list con le sue scelte, la modale della
   // creazione e la riga in fondo al messaggio

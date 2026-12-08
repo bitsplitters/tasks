@@ -272,7 +272,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'config.lists.btn.cancel': 'Abbrechen',
   'config.lists.btn.apply': 'Anwenden',
   'config.lists.modal.apply.title': 'Änderungen anwenden',
-  'config.lists.modal.apply.question': '**{0}** Listen löschen, **{2}** versiegeln und **{1}** regenerieren?\n\nDas Löschen ist endgültig und nimmt Aufgaben, Besitzer, Tags und Erinnerungen mit. Das Versiegeln lässt die Nachricht ohne Buttons als Protokoll stehen und entfernt alles andere. Das Regenerieren veröffentlicht eine neue Nachricht mit demselben Inhalt und behält den Aktivitätsverlauf.',
+  'config.lists.modal.apply.question': '**{0}** {0, plural, one {Liste} other {Listen}} löschen, **{2}** versiegeln und **{1}** regenerieren?\n\nDas Löschen ist endgültig und nimmt Aufgaben, Besitzer, Tags und Erinnerungen mit. Das Versiegeln lässt die Nachricht ohne Buttons als Protokoll stehen und entfernt alles andere. Das Regenerieren veröffentlicht eine neue Nachricht mit demselben Inhalt und behält den Aktivitätsverlauf.',
   'config.lists.modal.apply.group.delete': '**Zu löschen ({0})**',
   'config.lists.modal.apply.group.seal': '**Zu versiegeln ({0})**',
   'config.lists.modal.apply.group.regenerate': '**Zu regenerieren ({0})**',

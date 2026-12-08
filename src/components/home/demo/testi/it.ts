@@ -272,7 +272,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'config.lists.btn.cancel': 'Annulla',
   'config.lists.btn.apply': 'Applica',
   'config.lists.modal.apply.title': 'Applica le modifiche',
-  'config.lists.modal.apply.question': 'Eliminare **{0}** liste, sigillarne **{2}** e rigenerarne **{1}**?\n\nL\'eliminazione è definitiva e porta via task, proprietari, tag e promemoria. La sigillatura lascia il messaggio come resoconto senza pulsanti e toglie tutto il resto. La rigenerazione pubblica un messaggio nuovo con gli stessi contenuti e mantiene la cronologia delle attività.',
+  'config.lists.modal.apply.question': 'Eliminare **{0}** {0, plural, one {lista} other {liste}}, sigillarne **{2}** e rigenerarne **{1}**?\n\nL\'eliminazione è definitiva e porta via task, proprietari, tag e promemoria. La sigillatura lascia il messaggio come resoconto senza pulsanti e toglie tutto il resto. La rigenerazione pubblica un messaggio nuovo con gli stessi contenuti e mantiene la cronologia delle attività.',
   'config.lists.modal.apply.group.delete': '**Da eliminare ({0})**',
   'config.lists.modal.apply.group.seal': '**Da sigillare ({0})**',
   'config.lists.modal.apply.group.regenerate': '**Da rigenerare ({0})**',

@@ -51,17 +51,7 @@ export function emoji(nome: string): string {
 export function testo(chiave: string, ...argomenti: Argomento[]): string {
   const t = tabella();
   if (!Object.hasOwn(t, chiave)) throw new Error(`La demo non ha il testo «${chiave}»`);
-  return tipografia(componi(t[chiave], 0, argomenti, NaN, false)[0]);
-}
-
-/**
- * In francese lo spazio prima di «?», «!», «:», «;» e «»», e quello dopo «««, diventa indivisibile, come nelle pagine
- * del sito. Il bundle del bot ha lo spazio normale: Discord può andare a capo lì e lasciare il segno da solo a inizio
- * riga, ma sul sito i difetti di Discord non si copiano.
- */
-function tipografia(s: string): string {
-  if (linguaDellaDemo() !== 'fr') return s;
-  return s.replace(/ ([?!:;»])/g, ' $1').replace(/« /g, '« ');
+  return componi(t[chiave], 0, argomenti, NaN, false)[0];
 }
 
 /** Un numero come lo scrive ICU nella lingua della demo: 1,500 in inglese. */

@@ -272,7 +272,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'config.lists.btn.cancel': 'Cancelar',
   'config.lists.btn.apply': 'Aplicar',
   'config.lists.modal.apply.title': 'Aplicar as alterações',
-  'config.lists.modal.apply.question': 'Excluir **{0}** listas, selar **{2}** e regenerar **{1}**?\n\nA exclusão é definitiva e leva tarefas, proprietários, tags e lembretes. A selagem deixa a mensagem como registro sem botões e remove todo o resto. A regeneração publica uma mensagem nova com o mesmo conteúdo e mantém o histórico de atividades.',
+  'config.lists.modal.apply.question': 'Excluir **{0}** {0, plural, =0 {listas} one {lista} other {listas}}, selar **{2}** e regenerar **{1}**?\n\nA exclusão é definitiva e leva tarefas, proprietários, tags e lembretes. A selagem deixa a mensagem como registro sem botões e remove todo o resto. A regeneração publica uma mensagem nova com o mesmo conteúdo e mantém o histórico de atividades.',
   'config.lists.modal.apply.group.delete': '**Para excluir ({0})**',
   'config.lists.modal.apply.group.seal': '**Para selar ({0})**',
   'config.lists.modal.apply.group.regenerate': '**Para regenerar ({0})**',
