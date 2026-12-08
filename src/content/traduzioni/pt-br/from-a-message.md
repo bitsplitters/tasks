@@ -1,7 +1,7 @@
 ---
 title: Da mensagem à tarefa
 description: "Transforme uma mensagem em uma tarefa de uma lista, ou em uma lista nova, pelo menu Apps da mensagem."
-fonte: 8338b0b3e80c
+fonte: 4c9c68b3e94c
 ---
 
 Os planos costumam começar no chat: alguém escreve o que precisa ser feito e a mensagem some para cima. O TTM transforma essa mensagem em uma tarefa, ou em uma lista inteira, sem copiar à mão. Clique com o botão direito na mensagem, ou mantenha-a pressionada no celular, e abra **Apps**: lá você encontra **Adicionar a uma lista** e **Criar lista da mensagem**.
@@ -18,6 +18,8 @@ Os dois funcionam com qualquer mensagem de texto, sua ou de outra pessoa. A mens
 A mensagem vira uma tarefa no fim de uma lista do canal, com um link de volta para a mensagem.
 
 Com **uma só lista** no canal, a tarefa entra direto nela. Com **mais listas**, o TTM pergunta em qual: o menu as mostra da mais recentemente alterada para a mais antiga, cada uma com quantas tarefas estão feitas. Uma mensagem que só você vê confirma, com um botão que leva à lista.
+
+**Só as listas deste canal.** As listas de outros canais não aparecem. A tarefa fica perto da conversa de onde nasce: quem lê a lista encontra a mensagem no mesmo canal. Outro canal também pode ter permissões próprias, com listas que você não pode ver ou usar.
 
 A tarefa é o texto da mensagem:
 
@@ -40,6 +42,7 @@ O TTM diz por quê, em uma mensagem que só você vê:
 - **Outra pessoa está editando a lista.** Tente de novo quando ela terminar.
 - **A lista está aberta na Activity.** Adicione a tarefa lá, ou tente mais tarde.
 - **A lista não existe mais**: foi excluída ou selada depois que o menu a mostrou.
+- **O menu expirou.** Ele vale 15 minutos: use **Adicionar a uma lista** de novo na mensagem.
 - **Você não pode usar o TTM neste canal**, pelas [permissões](/docs/configuration/#sync-permissions) do servidor.
 
 ## Criar lista da mensagem

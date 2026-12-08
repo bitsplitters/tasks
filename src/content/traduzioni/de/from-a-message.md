@@ -1,7 +1,7 @@
 ---
 title: Von der Nachricht zur Aufgabe
 description: "Mach aus einer Nachricht eine Aufgabe einer Liste oder eine neue Liste, über das Apps-Menü der Nachricht."
-fonte: 8338b0b3e80c
+fonte: 4c9c68b3e94c
 ---
 
 Pläne beginnen oft im Chat: Jemand schreibt, was zu tun ist, und die Nachricht rutscht nach oben weg. TTM macht aus dieser Nachricht eine Aufgabe oder eine ganze Liste, ohne dass du sie von Hand abtippst. Klicke die Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, und öffne **Apps**: Dort findest du **Zu einer Liste hinzufügen** und **Neue Liste aus Nachricht**.
@@ -18,6 +18,8 @@ Beide funktionieren mit jeder Nachricht mit Text, deiner oder der einer anderen 
 Die Nachricht wird eine Aufgabe am Ende einer Liste des Kanals, mit einem Link zurück zur Nachricht.
 
 Mit **einer einzigen Liste** im Kanal geht die Aufgabe direkt dorthin. Bei **mehreren Listen** fragt TTM, in welche: Das Menü zeigt sie von der zuletzt geänderten an, jede mit der Zahl der erledigten Aufgaben. Eine Nachricht, die nur du siehst, bestätigt es, mit einem Button, der zur Liste führt.
+
+**Nur die Listen dieses Kanals.** Listen anderer Kanäle erscheinen nicht. Die Aufgabe bleibt bei dem Gespräch, aus dem sie kommt: Wer die Liste liest, findet die Nachricht im selben Kanal. Ein anderer Kanal kann außerdem eigene Berechtigungen haben, mit Listen, die du nicht sehen oder nutzen darfst.
 
 Die Aufgabe ist der Text der Nachricht:
 
@@ -40,6 +42,7 @@ TTM sagt dir warum, in einer Nachricht, die nur du siehst:
 - **Jemand anderes bearbeitet die Liste.** Versuche es erneut, wenn die Person fertig ist.
 - **Die Liste ist in der Activity geöffnet.** Füge die Aufgabe dort hinzu oder versuche es später.
 - **Die Liste gibt es nicht mehr**: Sie wurde gelöscht oder versiegelt, nachdem das Menü sie gezeigt hatte.
+- **Das Menü ist abgelaufen.** Es gilt 15 Minuten: Nutze **Zu einer Liste hinzufügen** erneut auf der Nachricht.
 - **Du darfst TTM in diesem Kanal nicht nutzen**, wegen der [Berechtigungen](/docs/configuration/#sync-permissions) des Servers.
 
 ## Neue Liste aus Nachricht

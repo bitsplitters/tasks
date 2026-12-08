@@ -1,7 +1,7 @@
 ---
 title: Del mensaje a la tarea
 description: "Convierte un mensaje en una tarea de una lista, o en una lista nueva, desde el menú Aplicaciones del mensaje."
-fonte: 8338b0b3e80c
+fonte: 4c9c68b3e94c
 ---
 
 Los planes suelen empezar en el chat: alguien escribe lo que hay que hacer y el mensaje se pierde hacia arriba. TTM convierte ese mensaje en una tarea, o en una lista entera, sin copiarlo a mano. Haz clic con el botón derecho en el mensaje, o mantenlo pulsado en el celular, y abre **Aplicaciones**: ahí encuentras **Añadir a una lista** y **Crear lista desde mensaje**.
@@ -18,6 +18,8 @@ Ambos funcionan con cualquier mensaje con texto, tuyo o de otra persona. El mens
 El mensaje se convierte en una tarea al final de una lista del canal, con un enlace de vuelta al mensaje.
 
 Con **una sola lista** en el canal, la tarea entra directamente en ella. Con **varias listas**, TTM pregunta en cuál: el menú las muestra desde la modificada más recientemente, cada una con cuántas tareas están hechas. Un mensaje que solo ves tú lo confirma, con un botón que lleva a la lista.
+
+**Solo las listas de este canal.** Las listas de otros canales no aparecen. La tarea se queda junto a la conversación de la que nace: quien lee la lista encuentra el mensaje en el mismo canal. Otro canal también puede tener sus propios permisos, con listas que no puedes ver o usar.
 
 La tarea es el texto del mensaje:
 
@@ -40,6 +42,7 @@ TTM te dice por qué, en un mensaje que solo ves tú:
 - **Otra persona está editando la lista.** Inténtalo de nuevo cuando termine.
 - **La lista está abierta en la Activity.** Agrega la tarea allí, o inténtalo más tarde.
 - **La lista ya no existe**: se eliminó o se selló después de que el menú la mostrara.
+- **El menú ya expiró.** Dura 15 minutos: vuelve a usar **Añadir a una lista** en el mensaje.
 - **No puedes usar TTM en este canal**, por los [permisos](/docs/configuration/#sync-permissions) del servidor.
 
 ## Crear lista desde mensaje

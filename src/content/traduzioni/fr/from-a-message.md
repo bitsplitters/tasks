@@ -1,7 +1,7 @@
 ---
 title: Du message à la tâche
 description: "Transforme un message en tâche d'une liste, ou en nouvelle liste, depuis le menu Applications du message."
-fonte: 8338b0b3e80c
+fonte: 4c9c68b3e94c
 ---
 
 Les plans naissent souvent dans le chat : quelqu'un écrit ce qu'il y a à faire et le message disparaît vers le haut. TTM transforme ce message en tâche, ou en liste entière, sans le recopier à la main. Fais un clic droit sur le message, ou appuie longuement dessus sur ton téléphone, puis ouvre **Applications** : tu y trouves **Ajouter à une liste** et **Créer une liste du message**.
@@ -18,6 +18,8 @@ Les deux fonctionnent avec n'importe quel message contenant du texte, le tien ou
 Le message devient une tâche au bas d'une liste du salon, avec un lien de retour vers le message.
 
 Avec **une seule liste** dans le salon, la tâche y va directement. Avec **plusieurs listes**, TTM demande laquelle : le menu les montre de la plus récemment modifiée à la plus ancienne, chacune avec le nombre de tâches terminées. Un message que toi seul vois le confirme, avec un bouton qui mène à la liste.
+
+**Seulement les listes de ce salon.** Les listes des autres salons n'apparaissent pas. La tâche reste à côté de la conversation d'où elle vient : qui lit la liste retrouve le message dans le même salon. Un autre salon peut aussi avoir ses propres permissions, avec des listes que tu ne peux pas voir ou utiliser.
 
 La tâche est le texte du message :
 
@@ -40,6 +42,7 @@ TTM te dit pourquoi, dans un message que toi seul vois :
 - **Quelqu'un d'autre modifie la liste.** Réessaie quand il a fini.
 - **La liste est ouverte dans l'Activity.** Ajoute la tâche là-bas, ou réessaie plus tard.
 - **La liste n'existe plus** : elle a été supprimée ou scellée après que le menu l'a montrée.
+- **Le menu a expiré.** Il dure 15 minutes : utilise de nouveau **Ajouter à une liste** sur le message.
 - **Tu ne peux pas utiliser TTM dans ce salon**, à cause des [permissions](/docs/configuration/#sync-permissions) du serveur.
 
 ## Créer une liste du message
