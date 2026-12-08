@@ -149,10 +149,6 @@ const sceneDelMenu = (messaggio: string, scelto: string) =>
 // col link al messaggio di Mia in coda.
 const LINK_DI_MIA = `https://discord.com/channels/1181730456203947100/${CANALE}/1181730456203947811`;
 const RIGA = '@@riga@@';
-// In francese lo spazio prima dei segni doppi è indivisibile, come nella pagina: il bundle del bot ha lo spazio
-// normale, e i due punti della citazione andrebbero a capo da soli. Dalla 2.10.0 lo fa testo() (tipografia in
-// demo/testi.ts).
-const insecabile = (s: string) => (lingua === 'fr' ? s.replace(/ ([?!:;»])/g, '\u00a0$1') : s);
 const mia = persona(MIA);
 const nuovo = {
   titolo,
@@ -162,9 +158,9 @@ const nuovo = {
     fatto: false,
   }],
 };
-const descrizione = markdown(`${insecabile(testo('addtolist.log'))}\n\n${RIGA}`, contesto)
+const descrizione = markdown(`${testo('addtolist.log')}\n\n${RIGA}`, contesto)
   .replace(RIGA, righeDelCanale(nuovo, contesto));
-const push = insecabile(testo('addtolist.log.push', mia.nome)) + testo('config.slct.push.msg');
+const push = testo('addtolist.log.push', mia.nome) + testo('config.slct.push.msg');
 const notifica = '<div class="sc-msg ui-trillo fm-notifica"><img class="sc-avatar" src="/icons/ttm-avatar.png" alt="">' +
   '<p class="sc-mhead"><span class="sc-name">Team Tasks Manager</span><span class="sc-app">APP</span>' +
   `<span class="sc-time">${dataDelCanale(ADESSO, 't')}</span></p>` +
