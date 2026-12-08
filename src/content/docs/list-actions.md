@@ -20,6 +20,10 @@ These actions work on the **whole list**, never on a single task. Two of them ex
 
 ## Clean
 
+<picture class="screen-steps" data-schermata="action-clean">
+  <img alt="The list with two tasks ticked, 1 Book the voice channels and 2.1 Collect the sign-ups. The pointer is on Clean list, the third button under the list. Then the window to confirm, Clean the list: Remove the 2 completed tasks of Saturday tournament?" />
+</picture>
+
 **Clean** removes every completed task, subtasks included, and renumbers the tasks that stay. A group that isn't completed stays, even when some of its subtasks go.
 
 First, a confirmation tells you how many tasks will go, and what goes with them. They go **for good**, with their reminders and tags, if they have any.
@@ -30,6 +34,10 @@ In the channel, if your server's configuration allows it, the notification in th
 - **Every task completed**: Clean refuses, because a list can't be empty. Untick at least one task, or remove the whole list with [Delete](#delete), in the channel.
 
 ## Reopen all
+
+<picture class="screen-steps" data-schermata="action-reopen">
+  <img alt="Every task of the list is ticked and the green bar is full; Stream the final also has a reminder. The pointer is on Reopen all, the fourth button under the list. Then the question only you can see: Reopen the 6 completed tasks of Saturday tournament? Under it, three buttons: Reopen; New date, which also moves the reminders; Cancel." />
+</picture>
 
 **Reopen all** brings every completed task back to to-do. Text, owners, tags and reminders stay as they are. If no task is completed, the bot says there is nothing to reopen.
 
@@ -44,6 +52,10 @@ First, the bot asks you to choose:
 Reopening fires the **reopening webhooks** of the tasks it reopens, and it ignores owners: anyone who can edit the list can reopen it.
 
 ## Clone
+
+<picture class="screen-steps" data-schermata="action-clone">
+  <img alt="The pointer on Clone, the first of the Actions in the panel that More opens. Then, under the list, the controls of the copy. The menu asks In which channel do you want to recreate this list? Below it: the button that clones, off until you pick a channel; the box for the ticks, empty; the bell for the reminders, on; then Back. So the clone starts with every task to do and keeps the reminders." />
+</picture>
 
 **Clone** copies the list into another channel, as a new list. You choose:
 
@@ -71,6 +83,10 @@ Only in the channel.
 
 ## Seal
 
+<picture class="screen-steps" data-schermata="action-seal">
+  <img alt="The pointer on Seal, the green button among the Actions. Then the finished list, with every task ticked, without buttons or menus, marked Sealed list at the bottom." />
+</picture>
+
 **Seal** keeps a finished list in the channel as a record, marked *Sealed list*, without buttons or menus. Its reminders stop, and it frees a [place on your plan](/docs/premium/#how-the-three-places-work). What stays and what goes: [Seal](/docs/config-lists/#seal).
 
 Sealing can't be undone, and the bot asks you to confirm first. If you may want to reuse the list, download it before you seal it.
@@ -78,6 +94,10 @@ Sealing can't be undone, and the bot asks you to confirm first. If you may want 
 In the channel, from **More**, sealing needs *Manage messages* on the channel, and a list that someone is editing can't be sealed. From [`/config lists`](/docs/config-lists/) the `/config` permissions apply, and an admin can seal even a list in the Activity: it goes back to the channel first.
 
 ## Delete
+
+<picture class="screen-steps" data-schermata="action-delete">
+  <img alt="The pointer on Delete, the red button, the last of the Actions. Then the short receipt that takes the list's place in the channel, with Sam's name: I deleted the list Saturday tournament." />
+</picture>
 
 **Delete** removes the list **permanently**, with its tasks, owners, tags and reminders. The message is removed, and a short receipt takes its place in the channel.
 

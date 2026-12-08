@@ -17,13 +17,18 @@
 import '../components/home/scene.css';
 import ActivityScene from '../components/home/ActivityScene.astro';
 import ChannelScene from '../components/home/ChannelScene.astro';
-import { modaleDelPromemoria } from '../components/home/demo/componenti.ts';
+import { modaleDelPromemoria, modaleDellaDomanda } from '../components/home/demo/componenti.ts';
 import { usaLingua } from '../components/home/demo/lingua.ts';
 import { markdown } from '../components/home/demo/markdown.ts';
-import { htmlDellaLegenda, htmlDelPannello } from '../components/home/demo/messaggi.ts';
-import { COACHES, LEO, MIA, statoIniziale, webhookDellaDemo, type Lista } from '../components/home/demo/modello.ts';
 import {
-  applicaOwner, applicaTag, applicaWebhook, campiDelPromemoria, type Esito,
+  htmlDellaLegenda, htmlDellaRicevuta, htmlDelPannello, htmlDelPonte,
+} from '../components/home/demo/messaggi.ts';
+import {
+  COACHES, LEO, MIA, PROPOSTO, ZONA, statoIniziale, webhookDellaDemo, type Lista,
+} from '../components/home/demo/modello.ts';
+import {
+  applicaOwner, applicaPromemoria, applicaTag, applicaWebhook, campiDelPromemoria, pulisci, riapri, type Domanda,
+  type Esito,
 } from '../components/home/demo/regole.ts';
 import { contestoDelCanale } from '../components/home/demo/righe.ts';
 import { testo } from '../components/home/demo/testi.ts';
@@ -117,6 +122,32 @@ const webhook = webhookDellaDemo()[0].nome;
 const conIlWebhook = riuscito(applicaWebhook(statoIniziale(lista), '4', webhook), 'webhook').lista;
 const daTrillare = riuscito(applicaOwner(statoIniziale(conLOwner), '4', [MIA], []), 'owner').lista;
 const trillato = riuscito(trilla(statoIniziale(daTrillare), '3'), 'trillo');
+
+/** La domanda che la regola deve fare: le immagini mostrano la conferma del bot. */
+function domandaDi<T extends Domanda['tipo']>(esito: Esito, tipo: T): Extract<Domanda, { tipo: T }> {
+  if (esito.tipo !== 'domanda' || esito.domanda.tipo !== tipo) throw new Error(`${tipo}: la regola dice ${esito.tipo}`);
+  return esito.domanda as Extract<Domanda, { tipo: T }>;
+}
+
+/*
+ * Le azioni sulla lista (List actions). Clean: due task completati, che la conferma conta. Reopen all: la lista finita,
+ * con Stream the final che ha un promemoria, così la domanda offre anche New date; lo stesso promemoria accende il
+ * pulsante dei promemoria di Clone. Seal: la lista finita, che resta come archivio.
+ */
+const daPulire = conFatti('1', '2.1');
+const conIlPromemoria = riuscito(applicaPromemoria(statoIniziale(lista), '4', PROPOSTO, ZONA), 'promemoria').lista;
+const finita = (l: Lista): Lista => ({ ...l, tasks: l.tasks.map((t) => ({ ...t, fatto: true })) });
+const daRiaprire = finita(conIlPromemoria);
+
+/**
+ * Il pannello More dalle Azioni in giù, col puntatore sul pulsante dell'azione (spec §10.6): le Azioni le dice la
+ * pagina. Quanto della coda si vede lo decide lo script, dal titolo della sezione, che cambia altezza con la lingua.
+ */
+const pannelloDelleAzioni = htmlDellEffimero(htmlDelPannello({ ...statoIniziale(lista), newsLetta: true }, false, true));
+const azioneDelPannello = (azione: string): Scena => ({
+  tipo: 'html', classe: 'sf-effimero sf-coda sf-azioni', html: pannelloDelleAzioni, punta: `[data-k="e-${azione}"]`,
+  modo: 'icona',
+});
 
 interface Composizione {
   /** Il nome dei file: <nome>-desktop.png e <nome>-mobile.png. */
@@ -227,6 +258,40 @@ const COMPOSIZIONI: Composizione[] = [
     b: { tipo: 'html', classe: 'sf-effimero sf-dm', html: htmlDelMessaggioDiretto(lista, '4', { rimandato: '1h' }) },
     copre: 'puntatore',
   },
+  {
+    // Clean: il puntatore sul pulsante → la conferma, che conta i task completati.
+    nome: 'action-clean',
+    a: { tipo: 'canale', lista: daPulire, punta: '[data-k="b-clean"]', modo: 'icona' },
+    b: modale(modaleDellaDomanda(domandaDi(pulisci(statoIniziale(daPulire)), 'pulisci'), statoIniziale(daPulire))),
+  },
+  {
+    // Reopen all sulla lista finita → la domanda sotto la lista, con New date.
+    nome: 'action-reopen',
+    a: { tipo: 'canale', lista: daRiaprire, punta: '[data-k="b-reopen"]', modo: 'icona' },
+    b: {
+      tipo: 'html', classe: 'sf-effimero',
+      html: htmlDellEffimero(htmlDelPonte(domandaDi(riapri(statoIniziale(daRiaprire)), 'riapri'),
+        statoIniziale(daRiaprire))),
+    },
+  },
+  {
+    // Clone nel pannello More → i controlli della copia sotto la lista.
+    nome: 'action-clone',
+    a: azioneDelPannello('clone'),
+    b: { tipo: 'canale', lista: conIlPromemoria, prepara: 'clone' },
+  },
+  {
+    // Seal nel pannello More → la lista sigillata (la conferma in mezzo la dice il testo).
+    nome: 'action-seal',
+    a: azioneDelPannello('seal'),
+    b: { tipo: 'canale', lista: finita(lista), prepara: 'sigillata' },
+  },
+  {
+    // Delete nel pannello More → la ricevuta nel canale, al posto della lista.
+    nome: 'action-delete',
+    a: azioneDelPannello('delete'),
+    b: { tipo: 'html', classe: 'sf-effimero sf-trillo', html: htmlDellaRicevuta(statoIniziale(lista)) },
+  },
 ];
 
 /**
@@ -305,6 +370,8 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       /* La coda di una risposta, come in una chat scorsa: il pulsante e quello che ha sopra, sfumato in cima. */
       .sf-comp .sf-coda { height: 236px; display: flex; flex-direction: column; justify-content: flex-end; }
       .sf-coda > .sc-msg { flex: none; }
+      /* Il pannello More dalle Azioni: l'altezza la mette lo script, dal titolo della sezione. */
+      .sf-comp .sf-azioni { height: auto; }
       .sf-coda::before {
         content: ''; position: absolute; inset: 0 0 auto; z-index: 1; height: 64px; pointer-events: none;
         background: linear-gradient(var(--dc-bg-chat), transparent);
@@ -433,6 +500,7 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
     <script>
       import { opzioniDeiWebhook, vociDelMenu } from '../components/home/demo/componenti';
       import { linguaDellaPagina, usaLingua } from '../components/home/demo/lingua';
+      import { escape } from '../components/home/demo/markdown';
       import { statoIniziale, type Lista } from '../components/home/demo/modello';
       import { montaAzione } from '../components/home/demo/pannello';
       import { testo } from '../components/home/demo/testi';
@@ -441,9 +509,56 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       import {
         accendiNelCanale, apriPannello, apriSelettore, bloccaLaPrimaRiga, posizionaPannello, salva, tastoDelPannello,
       } from '../components/home/scene-dom';
-      import type { Colore, Tasto } from '../components/home/scene-data';
+      import { CHEV, type Colore, type Tasto } from '../components/home/scene-data';
 
       usaLingua(linguaDellaPagina());
+
+      /**
+       * Clone dal pannello More (CloneUI.righe): il menu dei task spento, col titolo della lista al posto della frase
+       * (SuggerimentoNelMenu.conIlTitolo); sotto, il menu dei canali col suo suggerimento, poi Aggiungi, spento finché
+       * non si sceglie il canale, le spunte da copiare, i promemoria da copiare, accesi perché la lista ne ha, e
+       * Indietro, grigio.
+       */
+      function preparaIlClone(chan: HTMLElement, titolo: string) {
+        chan.querySelector('[data-k="sel"]')!.setAttribute('aria-disabled', 'true');
+        chan.querySelector('[data-k="sel-text"]')!.textContent = titolo;
+        const [prima, seconda] = chan.querySelectorAll<HTMLElement>('.sc-comps > .sc-btns');
+        prima.outerHTML = '<div class="sc-selwrap"><button type="button" class="sc-sel">' +
+          `<span>${escape(testo('tasklist.slct.clone'))}</span>` +
+          `<svg class="sc-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="${CHEV}" fill="currentColor" /></svg>` +
+          '</button></div>';
+        const tasto = (icona: string, blu: boolean, spento = false) =>
+          `<button type="button" class="sc-btn${blu ? ' sc-blue' : ''}"${spento ? ' aria-disabled="true"' : ''}>` +
+          `<img src="/icons/${icona}.png" alt="" /></button>`;
+        seconda.outerHTML = `<div class="sc-btns">${tasto('clone', true, true)}${tasto('ce_white', true)}` +
+          `${tasto('alertW', true)}${tasto('back', false)}</div>`;
+      }
+
+      /**
+       * La lista sigillata (FineDellaListaSuDiscord.sigillati): senza pulsanti né menu, senza la riga dei Tips, con la
+       * barra e la marcatura come piè dell'embed.
+       */
+      function sigilla(chan: HTMLElement) {
+        chan.querySelector('.sc-comps')!.remove();
+        chan.querySelector('.sc-tips')?.remove();
+        const piede = document.createElement('p');
+        piede.className = 'ui-embpiede';
+        piede.textContent = testo('tasklist.seal.mark');
+        chan.querySelector('.sc-embed')!.append(piede);
+      }
+
+      /**
+       * La coda del pannello More dalle Azioni: il titolo della sezione con un po' di quello che ha sopra, sotto la
+       * sfumatura. Prima dei puntatori, che dipendono da dove finisce il messaggio.
+       */
+      function tagliaLeAzioni() {
+        for (const coda of document.querySelectorAll<HTMLElement>('.sf-azioni')) {
+          const sezioni = coda.querySelectorAll('.ui-sezione');
+          const titolo = sezioni[sezioni.length - 1].getBoundingClientRect();
+          const fondo = coda.querySelector('.sc-msg')!.getBoundingClientRect().bottom;
+          coda.style.height = `${Math.ceil(fondo - titolo.top + 72)}px`;
+        }
+      }
 
       /**
        * Gli stati dell'Activity, come li mette demo/activity.ts: il pannello aperto sul task, poi il pulsante acceso
@@ -519,6 +634,7 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       async function prepara() {
         await document.fonts.ready;
         for (const s of document.querySelectorAll<HTMLElement>('[data-segni]')) segna(s);
+        tagliaLeAzioni();
         const modello = document.getElementById('sf-cursore')!;
         for (const s of document.querySelectorAll<HTMLElement>('[data-ruolo]')) {
           const passi = (s.dataset.prepara ?? '').split(' ').filter(Boolean);
@@ -529,6 +645,8 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
             const [primo, secondo] = p.split(':');
             const posto = (k: string) => chan!.querySelector<HTMLElement>(`[data-k="${k}"]`)!;
             if (p === 'menu') apriSelettore(chan!, true);
+            else if (p === 'clone') preparaIlClone(chan!, (JSON.parse(s.dataset.lista!) as Lista).titolo);
+            else if (p === 'sigillata') sigilla(chan!);
             else if (primo === 'persone') {
               // Il menu di menzioni di Owner o Tag sotto i pulsanti, chiuso con la scelta fatta, come in demo/canale.ts.
               const stato = statoIniziale(JSON.parse(s.dataset.lista!) as Lista);

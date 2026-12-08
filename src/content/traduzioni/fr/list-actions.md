@@ -1,7 +1,7 @@
 ---
 title: "Actions sur la liste"
 description: "Nettoyer, Tout rouvrir, Cloner, Télécharger, Sceller et Supprimer : ce que chacune fait à la liste entière, et où la trouver."
-fonte: de0e1b484452
+fonte: 8d7687bfa6ba
 ---
 
 Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deux existent aux deux endroits ; les autres seulement dans le salon.
@@ -19,6 +19,10 @@ Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deu
 
 ## Nettoyer
 
+<picture class="screen-steps" data-schermata="action-clean">
+  <img alt="La liste avec deux tâches cochées, 1 Réserver les salons vocaux et 2.1 Recueillir les inscriptions. Le pointeur est sur Nettoyer la liste, le troisième bouton sous la liste. Puis la fenêtre de confirmation, Nettoyer la liste : Enlever les 2 tâches terminées de Tournoi du samedi ?" />
+</picture>
+
 **Nettoyer la liste** enlève toutes les tâches terminées, sous-tâches comprises, et renumérote les tâches qui restent. Un groupe non terminé reste, même quand certaines de ses sous-tâches partent.
 
 D'abord, une confirmation te dit combien de tâches vont partir, et ce qui part avec elles. Elles partent **pour de bon**, avec leurs rappels et leurs tags, si elles en ont.
@@ -29,6 +33,10 @@ Dans le salon, si la configuration de ton serveur le permet, la notification dan
 - **Toutes les tâches terminées** : Nettoyer refuse, car une liste ne peut pas être vide. Décoche au moins une tâche, ou supprime la liste entière avec [Supprimer](#delete), dans le salon.
 
 ## Tout rouvrir
+
+<picture class="screen-steps" data-schermata="action-reopen">
+  <img alt="Toutes les tâches de la liste sont cochées et la barre verte est pleine ; Diffuser la finale a aussi un rappel. Le pointeur est sur Tout rouvrir, le quatrième bouton sous la liste. Puis la question que toi seul peux voir : Rouvrir les 6 tâches terminées de Tournoi du samedi ? Dessous, trois boutons : Rouvrir ; Nouvelle date, qui déplace aussi les rappels ; Annuler." />
+</picture>
 
 **Tout rouvrir** remet à faire toutes les tâches terminées. Le texte, les propriétaires, les tags et les rappels restent comme ils sont. Si aucune tâche n'est terminée, le bot dit qu'il n'y a rien à rouvrir.
 
@@ -43,6 +51,10 @@ D'abord, le bot te demande de choisir :
 Rouvrir déclenche les **webhooks de réouverture** des tâches qu'il rouvre, et ignore les propriétaires : toute personne qui peut modifier la liste peut la rouvrir.
 
 ## Cloner
+
+<picture class="screen-steps" data-schermata="action-clone">
+  <img alt="Le pointeur sur Cloner, la première des Actions dans le panneau qu'ouvre Autre. Puis, sous la liste, les commandes de la copie. Le menu demande Dans quel salon veux-tu recréer cette liste ? Dessous : le bouton qui clone, éteint tant que tu n'as pas choisi de salon ; la case des coches, vide ; la cloche des rappels, allumée ; enfin Retour. Le clone repart donc avec toutes les tâches à faire et garde les rappels." />
+</picture>
 
 **Cloner** copie la liste dans un autre salon, comme une nouvelle liste. Tu choisis :
 
@@ -70,6 +82,10 @@ Seulement dans le salon.
 
 ## Sceller
 
+<picture class="screen-steps" data-schermata="action-seal">
+  <img alt="Le pointeur sur Sceller, le bouton vert parmi les Actions. Puis la liste terminée, toutes ses tâches cochées, sans boutons ni menus, marquée Liste scellée en bas." />
+</picture>
+
 **Sceller** garde dans le salon une liste terminée comme compte rendu, marquée *Liste scellée*, sans boutons ni menus. Ses rappels s'arrêtent, et elle libère une [place de ton offre](/docs/premium/#how-the-three-places-work). Ce qui reste et ce qui part : [Sceller](/docs/config-lists/#seal).
 
 Sceller ne s'annule pas, et le bot te demande d'abord de confirmer. Si tu penses réutiliser la liste, télécharge-la avant de la sceller.
@@ -77,6 +93,10 @@ Sceller ne s'annule pas, et le bot te demande d'abord de confirmer. Si tu penses
 Dans le salon, depuis **Autre**, sceller demande *Gérer les messages* sur le salon, et une liste que quelqu'un est en train de modifier ne peut pas être scellée. Depuis [`/config lists`](/docs/config-lists/), ce sont les permissions de `/config` qui comptent, et un administrateur peut sceller même une liste dans l'Activity : elle revient d'abord dans le salon.
 
 ## Supprimer
+
+<picture class="screen-steps" data-schermata="action-delete">
+  <img alt="Le pointeur sur Supprimer, le bouton rouge, la dernière des Actions. Puis le bref reçu qui prend la place de la liste dans le salon, avec le nom de Sam : j'ai supprimé la liste Tournoi du samedi." />
+</picture>
 
 **Supprimer** retire la liste **définitivement**, avec ses tâches, propriétaires, tags et rappels. Le message est retiré, et un bref reçu prend sa place dans le salon.
 

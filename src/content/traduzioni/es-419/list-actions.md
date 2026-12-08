@@ -1,7 +1,7 @@
 ---
 title: "Acciones sobre la lista"
 description: "Limpiar, Reabrir todo, Clonar, Descargar, Sellar y Eliminar: qué hace cada una con la lista completa y dónde la encuentras."
-fonte: de0e1b484452
+fonte: 8d7687bfa6ba
 ---
 
 Estas acciones trabajan sobre la **lista completa**, nunca sobre una sola tarea. Dos existen en los dos lugares; las demás, solo en el canal.
@@ -19,6 +19,10 @@ Estas acciones trabajan sobre la **lista completa**, nunca sobre una sola tarea.
 
 ## Limpiar
 
+<picture class="screen-steps" data-schermata="action-clean">
+  <img alt="La lista con dos tareas marcadas, 1 Reservar los canales de voz y 2.1 Reunir las inscripciones. El puntero está sobre Limpiar lista, el tercer botón debajo de la lista. Luego la ventana de confirmación, Limpiar la lista: ¿Quito las 2 tareas completadas de Torneo del sábado?" />
+</picture>
+
 **Limpiar lista** quita todas las tareas completadas, subtareas incluidas, y renumera las tareas que se quedan. Un grupo que no está completado se queda, aunque algunas de sus subtareas se vayan.
 
 Primero, una confirmación te dice cuántas tareas se irán y qué se va con ellas. Se van **para siempre**, con sus recordatorios y etiquetas, si los tienen.
@@ -29,6 +33,10 @@ En el canal, si la configuración de tu servidor lo permite, la notificación en
 - **Todas las tareas completadas**: Limpiar se niega, porque una lista no puede quedar vacía. Desmarca al menos una tarea, o elimina la lista completa con [Eliminar](#delete), en el canal.
 
 ## Reabrir todo
+
+<picture class="screen-steps" data-schermata="action-reopen">
+  <img alt="Todas las tareas de la lista están marcadas y la barra verde está llena; Transmitir la final también tiene un recordatorio. El puntero está sobre Reabrir todo, el cuarto botón debajo de la lista. Luego la pregunta que solo ves tú: ¿Reabro las 6 tareas completadas de Torneo del sábado? Debajo, tres botones: Reabrir; Nueva fecha, que también mueve los recordatorios; Cancelar." />
+</picture>
 
 **Reabrir todo** devuelve a pendiente cada tarea completada. El texto, los propietarios, las etiquetas y los recordatorios se quedan como están. Si ninguna tarea está completada, el bot te dice que no hay nada que reabrir.
 
@@ -43,6 +51,10 @@ Primero, el bot te pide que elijas:
 Al reabrir se disparan los **webhooks de reapertura** de las tareas que reabre, y se ignoran los propietarios: cualquiera que pueda editar la lista puede reabrirla.
 
 ## Clonar
+
+<picture class="screen-steps" data-schermata="action-clone">
+  <img alt="El puntero sobre Clonar, la primera de las Acciones del panel que abre Más. Luego, debajo de la lista, los controles de la copia. El menú pregunta ¿En qué canal quieres recrear esta lista? Debajo: el botón que clona, apagado hasta que elijas un canal; la casilla de las marcas, vacía; la campana de los recordatorios, encendida; por último Atrás. Así el clon empieza con todas las tareas pendientes y conserva los recordatorios." />
+</picture>
 
 **Clonar** copia la lista en otro canal, como una lista nueva. Tú eliges:
 
@@ -70,6 +82,10 @@ Solo en el canal.
 
 ## Sellar
 
+<picture class="screen-steps" data-schermata="action-seal">
+  <img alt="El puntero sobre Sellar, el botón verde entre las Acciones. Luego la lista terminada, con todas las tareas marcadas, sin botones ni menús y con la marca Lista sellada abajo." />
+</picture>
+
 **Sellar** conserva en el canal una lista terminada como registro, con la marca *Lista sellada*, sin botones ni menús. Sus recordatorios se detienen y libera un [lugar de tu plan](/docs/premium/#how-the-three-places-work). Qué se queda y qué se va: [Sellar](/docs/config-lists/#seal).
 
 Sellar no se puede deshacer, y el bot te pide confirmación antes. Si es posible que quieras reutilizar la lista, descárgala antes de sellarla.
@@ -77,6 +93,10 @@ Sellar no se puede deshacer, y el bot te pide confirmación antes. Si es posible
 En el canal, desde **Más**, sellar requiere *Gestionar mensajes* en el canal, y una lista que alguien está editando no se puede sellar. Desde [`/config lists`](/docs/config-lists/) se aplican los permisos de `/config`, y un administrador puede sellar incluso una lista que está en la Activity: antes vuelve al canal.
 
 ## Eliminar
+
+<picture class="screen-steps" data-schermata="action-delete">
+  <img alt="El puntero sobre Eliminar, el botón rojo, la última de las Acciones. Luego el breve recibo que ocupa el lugar de la lista en el canal, con el nombre de Sam: eliminé la lista Torneo del sábado." />
+</picture>
 
 **Eliminar** quita la lista **de forma permanente**, con sus tareas, propietarios, etiquetas y recordatorios. El mensaje se quita y, en su lugar, aparece en el canal un breve recibo.
 

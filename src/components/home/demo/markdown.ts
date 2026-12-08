@@ -21,7 +21,7 @@ export interface Contesto {
 /** Le emoji del bot con l'immagine in /icons/: le altre si scrivono col nome, `:nome:`. */
 export const EMOJI: ReadonlySet<string> = new Set([
   'tip', 'owner_blue', 'task_blue', 'clean_blue', 'reopen_blue', 'unlock_blue', 'separator', 'other', 'doc',
-  'alert_blue', 'other_blue', 'activity_blue', 'doc_blue', 'nudge_blue', 'alert', 'blank',
+  'alert_blue', 'other_blue', 'activity_blue', 'doc_blue', 'nudge_blue', 'alert', 'blank', 'delete_blue',
 ]);
 
 const ENTITA: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };

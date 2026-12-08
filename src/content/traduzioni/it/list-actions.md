@@ -1,7 +1,7 @@
 ---
 title: Azioni sulla lista
 description: Pulisci, Riapri tutti, Clona, Download, Sigilla ed Elimina — cosa fa ognuna all'intera lista e dove la trovi.
-fonte: de0e1b484452
+fonte: 8d7687bfa6ba
 ---
 
 Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esistono in entrambi i posti; le altre solo nel canale.
@@ -19,6 +19,10 @@ Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esisto
 
 ## Pulisci
 
+<picture class="screen-steps" data-schermata="action-clean">
+  <img alt="La lista con due task spuntati, 1 Prenotare i canali vocali e 2.1 Raccogliere le iscrizioni. Il puntatore è su Pulisci lista, il terzo pulsante sotto la lista. Poi la finestra di conferma, Pulisci la lista: Tolgo i 2 task completati di Torneo del sabato?" />
+</picture>
+
 **Pulisci lista** toglie ogni task completato, subtask compresi e rinumera i task che restano. Un gruppo non completato resta, anche quando alcuni dei suoi subtask se ne vanno.
 
 Prima, una conferma ti dice quanti task se ne andranno e cosa se ne va con loro. Se ne vanno **per sempre**, con i loro promemoria e tag, se ne hanno.
@@ -29,6 +33,10 @@ Nel canale, se la configurazione del tuo server lo prevede, la notifica nel cana
 - **Ogni task completato**: Pulisci rifiuta, perché una lista non può essere vuota. Togli la spunta ad almeno un task, oppure elimina l'intera lista con [Elimina](#delete), nel canale.
 
 ## Riapri tutti
+
+<picture class="screen-steps" data-schermata="action-reopen">
+  <img alt="Tutti i task della lista sono spuntati e la barra verde è piena; Trasmettere la finale ha anche un promemoria. Il puntatore è su Riapri tutti, il quarto pulsante sotto la lista. Poi la domanda che vedi solo tu: Riapro i 6 task completati di Torneo del sabato? Sotto ci sono tre pulsanti: Riapri; Nuova data, che sposta anche i promemoria; Annulla." />
+</picture>
 
 **Riapri tutti** riporta da fare ogni task completato. Testo, proprietari, tag e promemoria restano come sono. Se nessun task è completato, il bot dice che non c'è niente da riaprire.
 
@@ -43,6 +51,10 @@ Prima, il bot ti chiede di scegliere:
 Riaprire fa partire i **webhook di riapertura** dei task che riapre e ignora i proprietari: chiunque può modificare la lista può riaprirla.
 
 ## Clona
+
+<picture class="screen-steps" data-schermata="action-clone">
+  <img alt="Il puntatore su Clona, la prima delle Azioni nel pannello aperto da Altro. Poi, sotto la lista, i comandi della copia. Il menu chiede In quale canale vuoi ricreare questa lista? Sotto ci sono il pulsante che clona, spento finché non scegli un canale; la casella delle spunte, vuota; la campanella dei promemoria, accesa; infine Indietro. Così la copia riparte con tutti i task da fare e mantiene i promemoria." />
+</picture>
 
 **Clona** copia la lista in un altro canale, come lista nuova. Scegli:
 
@@ -70,6 +82,10 @@ Solo nel canale.
 
 ## Sigilla
 
+<picture class="screen-steps" data-schermata="action-seal">
+  <img alt="Il puntatore su Sigilla, il pulsante verde fra le Azioni. Poi la lista finita, con tutti i task spuntati, senza pulsanti né menu. In fondo c'è la scritta Lista sigillata." />
+</picture>
+
 **Sigilla** conserva nel canale una lista finita come resoconto, con la scritta *Lista sigillata*, senza pulsanti né menu. I suoi promemoria si fermano e libera un [posto del tuo piano](/docs/premium/#how-the-three-places-work). Cosa resta e cosa se ne va: [Sigillare](/docs/config-lists/#seal).
 
 Sigillare non si può annullare e il bot ti chiede prima di confermare. Se pensi di riusare la lista, scaricala prima di sigillarla.
@@ -77,6 +93,10 @@ Sigillare non si può annullare e il bot ti chiede prima di confermare. Se pensi
 Nel canale, da **Altro**, sigillare richiede *Gestisci messaggi* sul canale e una lista che qualcuno sta modificando non si può sigillare. Da [`/config lists`](/docs/config-lists/) valgono i permessi di `/config` e un admin può sigillare anche una lista nell'Activity: prima torna nel canale.
 
 ## Elimina
+
+<picture class="screen-steps" data-schermata="action-delete">
+  <img alt="Il puntatore su Elimina, il pulsante rosso, l'ultima delle Azioni. Poi la breve ricevuta che prende il posto della lista nel canale, col nome di Sam: ho eliminato la lista Torneo del sabato." />
+</picture>
 
 **Elimina** toglie la lista **definitivamente**, con i suoi task, proprietari, tag e promemoria. Il messaggio viene tolto e al suo posto compare nel canale una breve ricevuta.
 

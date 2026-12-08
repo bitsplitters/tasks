@@ -217,4 +217,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'reminder.dm.slct.snooze.3h': '3 horas',
   'reminder.dm.slct.snooze.1d': '1 dia',
   'reminder.dm.snoozed': '⏰ Eu te lembro de novo {0}.',
+  'tasklist.slct.clone': 'Em qual canal você quer recriar esta lista?',
+  'tasklist.seal.mark': 'Lista selada',
+  'tasklist.delete.receipt': '> {0}  *excluí a lista **{1}***',
 });

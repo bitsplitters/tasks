@@ -1,7 +1,7 @@
 ---
 title: "Ações da lista"
 description: "Limpar, Reabrir tudo, Clonar, Download, Selar e Excluir: o que cada uma faz com a lista inteira e onde encontrá-la."
-fonte: de0e1b484452
+fonte: 8d7687bfa6ba
 ---
 
 Estas ações agem sobre a **lista inteira**, nunca sobre uma única tarefa. Duas existem nos dois lugares; as outras, só no canal.
@@ -19,6 +19,10 @@ Estas ações agem sobre a **lista inteira**, nunca sobre uma única tarefa. Dua
 
 ## Limpar
 
+<picture class="screen-steps" data-schermata="action-clean">
+  <img alt="A lista com duas tarefas marcadas, 1 Reservar os canais de voz e 2.1 Coletar as inscrições. O ponteiro está em Limpar lista, o terceiro botão sob a lista. Depois a janela de confirmação, Limpar a lista: Removo as 2 tarefas concluídas de Torneio de sábado?" />
+</picture>
+
 **Limpar lista** remove todas as tarefas concluídas, subtarefas incluídas, e renumera as tarefas que ficam. Um grupo não concluído fica, mesmo quando algumas das subtarefas dele saem.
 
 Primeiro, uma confirmação diz quantas tarefas vão sair e o que sai com elas. Elas saem **para sempre**, com os lembretes e as tags, se tiverem.
@@ -29,6 +33,10 @@ No canal, se a configuração do seu servidor permitir, a notificação no canal
 - **Todas as tarefas concluídas**: Limpar recusa, porque uma lista não pode ficar vazia. Desmarque pelo menos uma tarefa, ou remova a lista inteira com [Excluir](#delete), no canal.
 
 ## Reabrir tudo
+
+<picture class="screen-steps" data-schermata="action-reopen">
+  <img alt="Todas as tarefas da lista estão marcadas e a barra verde está cheia; Transmitir a final também tem um lembrete. O ponteiro está em Reabrir tudo, o quarto botão sob a lista. Depois a pergunta que só você vê: Reabro as 6 tarefas concluídas de Torneio de sábado? Embaixo, três botões: Reabrir; Nova data, que também move os lembretes; Cancelar." />
+</picture>
 
 **Reabrir tudo** devolve para pendente toda tarefa concluída. Texto, proprietários, tags e lembretes continuam como estão. Se nenhuma tarefa estiver concluída, o bot avisa que não há nada a reabrir.
 
@@ -43,6 +51,10 @@ Primeiro, o bot pede que você escolha:
 Reabrir dispara os **webhooks de reabertura** das tarefas que reabre e ignora os proprietários: quem pode editar a lista pode reabri-la.
 
 ## Clonar
+
+<picture class="screen-steps" data-schermata="action-clone">
+  <img alt="O ponteiro em Clonar, a primeira das Ações no painel que Mais abre. Depois, sob a lista, os controles da cópia. O menu pergunta Em qual canal você quer recriar esta lista? Embaixo: o botão que clona, desligado até você escolher um canal; a caixa das marcações, vazia; o sino dos lembretes, ligado; por último Voltar. Assim o clone começa com todas as tarefas a fazer e mantém os lembretes." />
+</picture>
 
 **Clonar** copia a lista em outro canal, como uma lista nova. Você escolhe:
 
@@ -70,6 +82,10 @@ Só no canal.
 
 ## Selar
 
+<picture class="screen-steps" data-schermata="action-seal">
+  <img alt="O ponteiro em Selar, o botão verde entre as Ações. Depois a lista concluída, com todas as tarefas marcadas, sem botões nem menus e marcada como Lista selada embaixo." />
+</picture>
+
 **Selar** mantém no canal uma lista concluída como registro, marcada como *Lista selada*, sem botões nem menus. Os lembretes dela param e ela libera uma [vaga do seu plano](/docs/premium/#how-the-three-places-work). O que fica e o que sai: [Selar](/docs/config-lists/#seal).
 
 Selar não pode ser desfeito, e o bot pede que você confirme antes. Se você pode querer reutilizar a lista, faça o download dela antes de selar.
@@ -77,6 +93,10 @@ Selar não pode ser desfeito, e o bot pede que você confirme antes. Se você po
 No canal, em **Mais**, selar exige *Gerenciar mensagens* no canal, e uma lista que alguém está editando não pode ser selada. Em [`/config lists`](/docs/config-lists/) valem as permissões de `/config`, e um admin pode selar até uma lista que está na Activity: ela volta antes para o canal.
 
 ## Excluir
+
+<picture class="screen-steps" data-schermata="action-delete">
+  <img alt="O ponteiro em Excluir, o botão vermelho, a última das Ações. Depois o recibo curto que toma o lugar da lista no canal, com o nome de Sam: excluí a lista Torneio de sábado." />
+</picture>
 
 **Excluir** remove a lista **definitivamente**, com as tarefas, os proprietários, as tags e os lembretes dela. A mensagem é removida e, no lugar dela, aparece no canal um recibo curto.
 

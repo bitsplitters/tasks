@@ -95,6 +95,21 @@ export function esitoDelPonte(esito: Esito, stato: Stato): string {
   return embed(testo('tasklist.reopen.done', emoji('reopen_blue')), stato);
 }
 
+/**
+ * La ricevuta di Delete nel canale (TaskListMdlDeleteConfirm.dopoLEliminazione): un messaggio di TTM col solo embed,
+ * chi ha eliminato la lista come autore e la riga della ricevuta. Ha la forma della notifica del Trillo, senza il
+ * testo sopra. La demo non la mostra: la usano le immagini del sito (src/video/SchermateFunzioni.astro).
+ */
+export function htmlDellaRicevuta(stato: Stato): string {
+  const nome = contestoDelCanale(stato).persona(SAM) ?? 'Sam';
+  const iniziale = [...nome][0]?.toUpperCase() ?? '?';
+  const riga = testo('tasklist.delete.receipt', emoji('delete_blue'), stato.lista.titolo.trim());
+  return '<div class="sc-msg ui-trillo"><img class="sc-avatar" src="/icons/ttm-avatar.png" alt="">' +
+    '<p class="sc-mhead"><span class="sc-name">Team Tasks Manager</span><span class="sc-app">APP</span></p>' +
+    `<div class="sc-embed ui-emb"><p class="ui-autore"><span class="ui-av" aria-hidden="true">${escape(iniziale)}</span>` +
+    `<span>${escape(nome)}</span></p>${td(riga, stato)}</div></div>`;
+}
+
 /** Il ponte chiuso da Cancel (TaskListBtnReopenCancel). */
 export function htmlDellAnnullamento(stato: Stato): string {
   return embed(testo('tasklist.reopen.cancelled'), stato);

@@ -328,4 +328,9 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'reminder.dm.slct.snooze.3h': '3 hours',
   'reminder.dm.slct.snooze.1d': '1 day',
   'reminder.dm.snoozed': '⏰ I\'ll remind you again {0}.',
+  // Le azioni sulla lista (le immagini del sito): il menu dei canali di Clone, la marcatura della lista sigillata, la
+  // ricevuta di Delete
+  'tasklist.slct.clone': 'In which channel do you want to recreate this list?',
+  'tasklist.seal.mark': 'Sealed list',
+  'tasklist.delete.receipt': '> {0}  *I deleted the list **{1}***',
 });
