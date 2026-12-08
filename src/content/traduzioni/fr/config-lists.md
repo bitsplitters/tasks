@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Vois toutes les listes du serveur, scelle ou supprime celles dont tu as fini, ou ramène celle dont le message a été supprimé par erreur."
-fonte: 628e5c0bdd09
+fonte: fcb557b4936f
 ---
 
 Lance la commande :
@@ -23,6 +23,10 @@ Les [listes de listes](/docs/lists-of-lists/) viennent en premier, par titre, ma
 Par défaut, seuls les membres qui ont la permission *Gérer le serveur* peuvent utiliser `/config lists`, comme le reste de `/config`. Voir [Qui peut ouvrir /config](/docs/config/#who-can-open-config).
 
 ## Un bouton, quatre états
+
+<picture class="screen-steps" data-schermata="config-lists">
+  <img alt="Le panneau privé de /config lists : Listes du serveur, puis cinq listes, chacune avec son bouton. Tournoi du samedi, dans #scrims, avec le bouton bleu pour la régénérer ; Ligue mensuelle, dans #scrims, gris, aucune action ; Lots et sponsors, dans #scrims, vert, pour la sceller ; Liste de test et Brouillon, dans #staff, rouges, pour les supprimer. Dessous, Annuler et Appliquer, avec le pointeur sur Appliquer. Puis la fenêtre Appliquer les changements : Supprimer 2 listes, en sceller 1 et en régénérer 1 ?, puis les listes par action : À supprimer, Brouillon et Liste de test ; À sceller, Lots et sponsors ; À régénérer, Tournoi du samedi. En bas, Annuler et Envoyer." />
+</picture>
 
 Chaque ligne a un seul bouton qui change d'état à chaque appui :
 

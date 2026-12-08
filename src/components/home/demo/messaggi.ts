@@ -6,7 +6,7 @@
  */
 import { CHEV, avvisoIllustrativo } from '../scene-data.ts';
 import { escape, markdown } from './markdown.ts';
-import { SAM } from './modello.ts';
+import { CANALE, SAM } from './modello.ts';
 import { delSito } from './sito.ts';
 import type { Stato } from './modello.ts';
 import type { Domanda, Esito } from './regole.ts';
@@ -212,6 +212,74 @@ export function htmlDelPannelloDiConfig(stato: Stato, fuso: string): string {
 }
 
 /** Una sezione (OtherUI.sezione): il titolo grande `# `, poi le voci con una linea piccola fra l'una e l'altra. */
+/** Lo stato di una riga di /config lists (ConfigListsUI.Azione): vive nello stile del pulsante, con la sua emoji. */
+export type AzioneDellaLista = 'riposo' | 'rigenera' | 'sigilla' | 'elimina';
+
+const AZIONI_DELLE_LISTE: Record<AzioneDellaLista, { stile: Stile; icona: string }> = {
+  riposo: { stile: 'secondario', icona: 'noaction' },
+  rigenera: { stile: 'primario', icona: 'refresh' },
+  sigilla: { stile: 'verde', icona: 'seal' },
+  elimina: { stile: 'rosso', icona: 'delete' },
+};
+
+/**
+ * Una lista nel pannello di /config lists: l'id del suo messaggio, il titolo, la scelta fatta e il nome del canale, se
+ * non sta in quello della demo.
+ */
+export interface RigaDelleListe {
+  id: string;
+  titolo: string;
+  azione: AzioneDellaLista;
+  canale?: string;
+}
+
+/** Il server della demo, per i link ai messaggi delle liste: non si vede, ma il link c'è. */
+const SERVER = '1181730456203940000';
+/** Il canale delle liste che non stanno in quello della demo: dopo il suo, perché il bot ordina per canale. */
+const ALTRO_CANALE = '1181730456203947100';
+
+/**
+ * Il pannello di /config lists su una pagina sola (ConfigListsUI.assembleContainer): l'intestazione con la pagina; una
+ * riga per lista, col titolo in grassetto che porta al messaggio, il canale sotto e il pulsante a quattro stati a
+ * destra; la nota dopo una riga vuota (lo spazio a larghezza zero del bot); Cancel e Apply. Nessun divisore, come nel
+ * bot: fra due componenti c'è lo spazio del contenitore.
+ */
+export function htmlDelPannelloDelleListe(stato: Stato, righe: RigaDelleListe[]): string {
+  const base = contestoDelCanale(stato);
+  const riga = (r: RigaDelleListe) => {
+    const canale = r.canale === undefined ? CANALE : ALTRO_CANALE;
+    const contesto = { ...base, canale: (id: string) => (id === ALTRO_CANALE ? r.canale : base.canale(id)) };
+    const link = `https://discord.com/channels/${SERVER}/${canale}/${r.id}`;
+    return `<div class="ui-voce"><div class="ui-td">${markdown(`**[${r.titolo}](${link})**\n<#${canale}>`, contesto)}` +
+      `</div>${htmlDelTasto({ id: `lists-${r.id}`, nome: r.titolo, ...AZIONI_DELLE_LISTE[r.azione] })}</div>`;
+  };
+  const tasti: Tasto[] = [
+    { id: 'lists-cancel', stile: 'secondario', nome: testo('config.lists.btn.cancel') },
+    { id: 'lists-apply', stile: 'verde', nome: testo('config.lists.btn.apply') },
+  ];
+  return '<div class="ui-cont ui-liste">' +
+    td(`${testo('config.lists.header')}\n${testo('config.lists.page', 1, 1)}`, stato) +
+    righe.map(riga).join('') + td(`\u{200B}\n${testo('config.lists.note')}`, stato) +
+    `<div class="ui-tasti">${tasti.map(htmlDelTasto).join('')}</div></div>`;
+}
+
+/**
+ * Il testo della conferma di Apply (ConfigListsMdlApplyConfirm.build), in HTML: la domanda coi tre numeri, poi i
+ * gruppi coi nomi in ordine alfabetico, prima quelli da eliminare e da sigillare, che non si disfano; in fondo il
+ * suggerimento. Nessuna lista è nell'Activity, quindi niente avviso.
+ */
+export function htmlDellaConfermaDelleListe(stato: Stato, righe: RigaDelleListe[]): string {
+  const nomi = (azione: AzioneDellaLista) => righe.filter((r) => r.azione === azione).map((r) => r.titolo)
+    .sort((x, y) => x.localeCompare(y, undefined, { sensitivity: 'accent' }));
+  const [eliminare, sigillare, rigenerare] = [nomi('elimina'), nomi('sigilla'), nomi('rigenera')];
+  const gruppo = (chiave: string, titoli: string[]) => (titoli.length === 0 ? ''
+    : `\n\n${testo(`config.lists.modal.apply.group.${chiave}`, titoli.length)}${titoli.map((t) => `\n- ${t}`).join('')}`);
+  const md = testo('config.lists.modal.apply.question', eliminare.length, rigenerare.length, sigillare.length) +
+    gruppo('delete', eliminare) + gruppo('seal', sigillare) + gruppo('regenerate', rigenerare) +
+    `\n\n${testo('config.lists.modal.apply.hint')}`;
+  return markdown(md, contestoDelCanale(stato));
+}
+
 function sezione(titolo: string, voci: string[], stato: Stato): string {
   return td(`# ${titolo}`, stato, 'ui-td ui-sezione') + voci.join(LINEA);
 }

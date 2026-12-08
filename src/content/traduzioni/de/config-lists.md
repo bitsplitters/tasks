@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Sieh jede Liste des Servers, versiegle oder lösche die, mit denen du fertig bist, oder hole eine zurück, deren Nachricht versehentlich gelöscht wurde."
-fonte: 628e5c0bdd09
+fonte: fcb557b4936f
 ---
 
 Führe den Befehl aus:
@@ -23,6 +23,10 @@ Die [Listen von Listen](/docs/lists-of-lists/) kommen zuerst, nach Titel, markie
 Standardmäßig können nur Mitglieder mit der Berechtigung *Server verwalten* `/config lists` nutzen, wie den Rest von `/config`. Siehe [Wer /config öffnen kann](/docs/config/#who-can-open-config).
 
 ## Ein Button, vier Zustände
+
+<picture class="screen-steps" data-schermata="config-lists">
+  <img alt="Das private Panel von /config lists: Listen des Servers, dann fünf Listen, jede mit ihrem Button. Samstagsturnier, in #scrims, mit dem blauen Button zum Regenerieren; Monatsliga, in #scrims, grau, keine Aktion; Preise und Sponsoren, in #scrims, grün, zum Versiegeln; Testliste und Entwurf, in #staff, rot, zum Löschen. Darunter Abbrechen und Anwenden, mit dem Zeiger auf Anwenden. Dann das Fenster Änderungen anwenden: 2 Listen löschen, 1 versiegeln und 1 regenerieren?, dann die Listen nach Aktion: Zu löschen, Entwurf und Testliste; Zu versiegeln, Preise und Sponsoren; Zu regenerieren, Samstagsturnier. Unten Abbrechen und Senden." />
+</picture>
 
 Jede Zeile hat einen einzigen Button, der bei jedem Druck weiterschaltet:
 

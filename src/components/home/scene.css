@@ -449,6 +449,9 @@ textarea.ui-minput {
 .ui-cfgmenu { margin-top: calc(8 * var(--u)); }
 .ui-cfgsel { color: var(--dc-text); }
 .ui-linea.ui-invisibile { background: transparent; }
+/* Il pannello di /config lists (demo/messaggi.ts, htmlDelPannelloDelleListe): nessun divisore, fra due componenti lo
+   spazio del contenitore di Components V2. */
+.ui-liste > * + * { margin-top: calc(8 * var(--u)); }
 /* Il Trillo (2.8.0): i messaggi che il bot scrive nel canale, uno sotto l'altro; il testo con la menzione e, sotto, un
    embed con chi manda come autore e la citazione sopra la riga del task (demo/trillo.ts). */
 .sc-trilli { flex: none; }

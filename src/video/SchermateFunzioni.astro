@@ -21,7 +21,8 @@ import { modaleDelPromemoria, modaleDellaDomanda } from '../components/home/demo
 import { usaLingua } from '../components/home/demo/lingua.ts';
 import { escape, markdown } from '../components/home/demo/markdown.ts';
 import {
-  htmlDellaLegenda, htmlDellaRicevuta, htmlDelPannello, htmlDelPannelloDiConfig, htmlDelPonte,
+  htmlDellaConfermaDelleListe, htmlDellaLegenda, htmlDellaRicevuta, htmlDelPannello, htmlDelPannelloDelleListe,
+  htmlDelPannelloDiConfig, htmlDelPonte, type RigaDelleListe,
 } from '../components/home/demo/messaggi.ts';
 import {
   ADESSO, COACHES, LEO, MIA, NOME_DEL_CANALE, PROPOSTO, SAM, ZONA, statoIniziale, webhookDellaDemo, type Lista,
@@ -326,6 +327,30 @@ function htmlDelFusoPersonale(): string {
     `${escape(testo('my.btn.zone'))}</button></div></div>`, ADESSO + scartoDi(fusoPersonale) - scartoDi(ZONA));
 }
 
+/*
+ * /config lists › One button, four states (ConfigListsUI): le liste del server, una per stato. Le tre del canale della
+ * demo sono quelle della home dell'Activity, nel suo ordine: la lista d'esempio va rigenerata, perché il suo messaggio
+ * è stato cancellato per sbaglio; la lega resta com'è; i premi, finiti, si sigillano per tenerli come resoconto. Dopo,
+ * perché il bot ordina per canale, due liste di prova in #staff, da eliminare. Due e non una: col numero 1 la domanda
+ * della conferma, nelle lingue tradotte, ha il plurale («Eliminare 1 liste»), perché il bundle non usa ICU.
+ */
+const LISTE_DI_PROVA: Record<Lingua, [prova: string, bozza: string]> = {
+  en: ['Test list', 'Draft'],
+  it: ['Lista di prova', 'Bozza'],
+  de: ['Testliste', 'Entwurf'],
+  fr: ['Liste de test', 'Brouillon'],
+  'es-ES': ['Lista de prueba', 'Borrador'],
+  'es-419': ['Lista de prueba', 'Borrador'],
+  'pt-BR': ['Lista de teste', 'Rascunho'],
+};
+const listeDelServer: RigaDelleListe[] = [
+  { id: '1182001', titolo: lista.titolo, azione: 'rigenera' },
+  { id: '1182002', titolo: ALTRE_LISTE[lingua][0].titolo, azione: 'riposo' },
+  { id: '1182003', titolo: ALTRE_LISTE[lingua][1].titolo, azione: 'sigilla' },
+  { id: '1182004', titolo: LISTE_DI_PROVA[lingua][0], azione: 'elimina', canale: 'staff' },
+  { id: '1182005', titolo: LISTE_DI_PROVA[lingua][1], azione: 'elimina', canale: 'staff' },
+];
+
 interface Composizione {
   /** Il nome dei file: <nome>-desktop.png e <nome>-mobile.png. */
   nome: string;
@@ -539,6 +564,21 @@ const COMPOSIZIONI: Composizione[] = [
     nome: 'config-appearance',
     a: { tipo: 'canale', lista: conFatti('1', '2.1'), pieni: true, soloLista: true },
     b: { tipo: 'canale', lista: conFatti('1', '2.1'), spazi: true, soloLista: true },
+  },
+  {
+    // /config lists › One button, four states: le liste nei quattro stati, col puntatore su Apply → la conferma,
+    // coi nomi per gruppo nell'ordine del bot.
+    nome: 'config-lists',
+    a: {
+      tipo: 'html', classe: 'sf-effimero',
+      html: htmlDellEffimero(htmlDelPannelloDelleListe(statoIniziale(lista), listeDelServer)),
+      punta: '[data-k="e-lists-apply"]', modo: 'testo',
+    },
+    b: modale({
+      titolo: testo('config.lists.modal.apply.title'),
+      campi: [{ tipo: 'testoFisso', html: htmlDellaConfermaDelleListe(statoIniziale(lista), listeDelServer) }],
+    }),
+    copre: 'puntatore',
   },
   {
     // Nudge blu: il selettore offre solo i task con un owner, il puntatore su quello di Leo → il messaggio nel canale.

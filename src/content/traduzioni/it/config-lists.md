@@ -1,7 +1,7 @@
 ---
 title: /config lists
 description: Guarda tutte le liste del server, sigilla o elimina quelle che hai finito, oppure recupera una lista il cui messaggio è stato eliminato per errore.
-fonte: 628e5c0bdd09
+fonte: fcb557b4936f
 ---
 
 Esegui il comando:
@@ -23,6 +23,10 @@ Le [liste di liste](/docs/lists-of-lists/) vengono prima, per titolo, segnate **
 Di base solo i membri con il permesso *Gestisci server* possono usare `/config lists`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 ## Un pulsante, quattro stati
+
+<picture class="screen-steps" data-schermata="config-lists">
+  <img alt="Il pannello privato di /config lists: Liste del server, poi cinque liste, ognuna col suo pulsante. Torneo del sabato, in #scrims, col pulsante blu per rigenerarla; Lega mensile, in #scrims, grigio, nessuna azione; Premi e sponsor, in #scrims, verde, per sigillarla; Lista di prova e Bozza, in #staff, rossi, per eliminarle. Sotto ci sono Annulla e Applica, col puntatore su Applica. Poi la finestra Applica le modifiche: Eliminare 2 liste, sigillarne 1 e rigenerarne 1?, poi le liste per azione: Da eliminare, Bozza e Lista di prova; Da sigillare, Premi e sponsor; Da rigenerare, Torneo del sabato. In fondo Annulla e Invia." />
+</picture>
 
 Ogni riga ha un solo pulsante che cambia stato a ogni pressione:
 

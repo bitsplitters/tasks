@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Consulta todas las listas del servidor, sella o elimina las que ya has terminado, o recupera una cuyo mensaje se borró por error."
-fonte: 628e5c0bdd09
+fonte: fcb557b4936f
 ---
 
 Ejecuta el comando:
@@ -23,6 +23,10 @@ Las [listas de listas](/docs/lists-of-lists/) van primero, por título, marcadas
 Por defecto, solo los miembros con el permiso *Gestionar servidor* pueden usar `/config lists`, como el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 ## Un botón, cuatro estados
+
+<picture class="screen-steps" data-schermata="config-lists">
+  <img alt="El panel privado de /config lists: Listas del servidor, luego cinco listas, cada una con su botón. Torneo del sábado, en #scrims, con el botón azul para regenerarla; Liga mensual, en #scrims, gris, ninguna acción; Premios y patrocinadores, en #scrims, verde, para sellarla; Lista de prueba y Borrador, en #staff, rojos, para eliminarlas. Debajo, Cancelar y Aplicar, con el puntero sobre Aplicar. Luego la ventana Aplicar los cambios: ¿Eliminar 2 listas, sellar 1 y regenerar 1?, luego las listas por acción: Para eliminar, Borrador y Lista de prueba; Para sellar, Premios y patrocinadores; Para regenerar, Torneo del sábado. Abajo, Cancelar y Enviar." />
+</picture>
 
 Cada fila tiene un único botón que cambia de estado cada vez que lo pulsas:
 

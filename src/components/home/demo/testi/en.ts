@@ -393,6 +393,17 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'config.group.permissions.desc':
     'Extend command permissions to the generated buttons/lists (read-only for non-enabled users).',
   'config.btn.perms': 'Load Permissions',
+  'config.lists.header': '### Server lists\nOne button per list: grey no action, blue regenerates, green seals, red deletes.',
+  'config.lists.page': '-# Page {0} of {1}',
+  'config.lists.note': '-# The listed lists are not verified: being plain messages, they can be deleted without TTM noticing. Your choices are kept when you change page.',
+  'config.lists.btn.cancel': 'Cancel',
+  'config.lists.btn.apply': 'Apply',
+  'config.lists.modal.apply.title': 'Apply the changes',
+  'config.lists.modal.apply.question': 'Delete **{0}** list(s), seal **{2}** and regenerate **{1}**?\n\nDeletion is permanent and takes tasks, owners, tags and reminders with it. Sealing leaves the message as a record without buttons and removes everything else. Regeneration publishes a new message with the same contents and keeps the activity timeline.',
+  'config.lists.modal.apply.group.delete': '**To delete ({0})**',
+  'config.lists.modal.apply.group.seal': '**To seal ({0})**',
+  'config.lists.modal.apply.group.regenerate': '**To regenerate ({0})**',
+  'config.lists.modal.apply.hint': '-# Submit to confirm, close this window to cancel.',
   // Il messaggio diretto del promemoria, con Done e Snooze (le immagini del sito)
   'reminder.dm.btn.done': 'Done',
   'reminder.dm.slct.snooze': 'Snooze for…',

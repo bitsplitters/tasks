@@ -25,6 +25,10 @@ By default, only members with the *Manage Server* permission can use `/config li
 
 ## One button, four states
 
+<picture class="screen-steps" data-schermata="config-lists">
+  <img alt="TTM's private panel for /config lists: Server lists, then five lists, each with its button. Saturday tournament, in #scrims, with the blue button to regenerate it; Monthly league, in #scrims, grey, no action; Prizes and sponsors, in #scrims, green, to seal it; Test list and Draft, in #staff, red, to delete them. Under them, Cancel and Apply, with the pointer on Apply. Then the window Apply the changes: Delete 2 list(s), seal 1 and regenerate 1?, then the lists by action: To delete, Draft and Test list; To seal, Prizes and sponsors; To regenerate, Saturday tournament. At the bottom, Cancel and Submit." />
+</picture>
+
 Each row has a single button that cycles every time you press it:
 
 | State | Meaning |
