@@ -49,6 +49,10 @@ Reminders whose alerts are all in the past are not a problem: they come back on 
 
 ## `/help`
 
+<picture class="screen-steps" data-schermata="command-help">
+  <img alt="The /help panel, which only you can see, on the Home: the TEAM TASKS MANAGER title, an invitation to give your team a boost, then Get started, Configuration, Premium and About us, each with its blue icon and one line. At the bottom the latest news, 2.8.0 — Nudge a teammate in one click: Read above the title, the first sentence under it and the grey News button beside them. Under the panel the five buttons with their icons: Home is dimmed, because it is the screen on view." />
+</picture>
+
 This command is your starting point inside Discord. It opens a panel with five buttons:
 
 - **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> — an overview of the app.
@@ -68,6 +72,10 @@ Shows a card to add Team Tasks Manager to another server: the same presentation 
 The card is visible to everyone in the channel, so you can run it where the people who will set up the other server can see it. It reads nothing from the server and needs no permission.
 
 ## `/news`
+
+<picture class="screen-steps" data-schermata="command-news">
+  <img alt="The /news message, which only you can see, with the 2.8.0 news: the release image, the title 2.8.0 — Nudge a teammate in one click, the date under it, December 1, 2026, then the text in short sections. Under the text the Discord server and Release notes buttons, each with the arrow of a link that leaves Discord. Under the message, Previous and Next." />
+</picture>
 
 The latest news about Team Tasks Manager, in your language: what's new in the bot and how to use it. The news opens in a message only you can see, with its date under the title. You can also open it from **More → News**, under a list, and from the bottom of the Home of `/help`.
 

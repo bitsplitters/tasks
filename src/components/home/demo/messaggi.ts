@@ -6,6 +6,7 @@
  */
 import { CHEV, avvisoIllustrativo } from '../scene-data.ts';
 import { escape, markdown } from './markdown.ts';
+import { linguaDellaDemo } from './lingua.ts';
 import { CANALE, SAM } from './modello.ts';
 import { delSito } from './sito.ts';
 import type { Stato } from './modello.ts';
@@ -15,12 +16,20 @@ import { avviso, emoji, testo, testoDellaDomanda, testoDi } from './testi.ts';
 import { riquadroAvviso } from './ui/comune.ts';
 import { htmlIconaDiNews } from '../scene-news.ts';
 
-/** Gli stili dei pulsanti di Discord in questi messaggi: primario, secondario, verde (Success), rosso (Danger). */
-type Stile = 'primario' | 'secondario' | 'verde' | 'rosso';
+/**
+ * Gli stili dei pulsanti di Discord in questi messaggi: primario, secondario, verde (Success), rosso (Danger) e
+ * collegamento (Link), grigio come il secondario, con la freccia dopo la scritta.
+ */
+type Stile = 'primario' | 'secondario' | 'verde' | 'rosso' | 'collegamento';
 
 const CLASSI: Record<Stile, string> = {
   primario: 'sc-btn sc-blue', secondario: 'sc-btn', verde: 'sc-btn ui-verde', rosso: 'sc-btn ui-rosso',
+  collegamento: 'sc-btn',
 };
+
+/** La freccia che Discord mette dopo la scritta di un pulsante link: dice che si esce da Discord. */
+const ESTERNO = '<svg class="ui-esterno" viewBox="0 0 24 24" aria-hidden="true">' +
+  '<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>';
 
 /** Un pulsante: la sola emoji (l'icona), col nome per chi legge lo schermo, o la sola scritta. */
 interface Tasto {
@@ -39,7 +48,8 @@ function htmlDelTasto(t: Tasto): string {
   const nome = conIcona ? ` aria-label="${escape(t.nome)}"` : '';
   const spento = t.spento ? ' aria-disabled="true"' : '';
   const dentro = t.immagine ?? (t.icona ? `<img src="/icons/${t.icona}.png" alt="">` : escape(t.nome));
-  return `<button type="button" class="${classe}" data-k="e-${t.id}"${nome}${spento}>${dentro}</button>`;
+  const freccia = t.stile === 'collegamento' ? ESTERNO : '';
+  return `<button type="button" class="${classe}" data-k="e-${t.id}"${nome}${spento}>${dentro}${freccia}</button>`;
 }
 
 /** Un TextDisplay, o il testo di un embed: il Markdown del bot in HTML. */
@@ -154,6 +164,51 @@ ${delSito('news.frase')}`;
 export function htmlDellaNews(stato: Stato): string {
   return embed(`# ${delSito('news.titolo')}
 ${delSito('news.corpo')}`, stato);
+}
+
+/** Il giorno della news della 2.8.0 in /news: il 1° dicembre 2026, quando è uscita, a mezzogiorno UTC come in /news. */
+const GIORNO_DELLA_NEWS = Date.UTC(2026, 11, 1, 12) / 1000;
+
+/**
+ * Il pannello di /news (NewsUI.componenti) con la news della 2.8.0: nel contenitore col colore del bot l'immagine della
+ * release nella lingua della demo, il titolo, il giorno sotto il titolo, che Discord scrive nella lingua di chi legge, il
+ * testo e, sotto, i due link con la sola scritta, Discord server e Release notes. Fuori dal contenitore Previous e Next,
+ * grigi: la 2.8.0 ha una news prima e una dopo. La demo apre la news in un embed (htmlDellaNews): questo pannello lo
+ * usano le immagini del sito (src/video/SchermateFunzioni.astro).
+ */
+export function htmlDelPannelloDelleNews(stato: Stato): string {
+  const titolo = delSito('news.titolo');
+  const link: Tasto[] = [
+    { id: 'news-discord', stile: 'collegamento', nome: testo('news.btn.discord') },
+    { id: 'news-notes', stile: 'collegamento', nome: testo('news.btn.notes') },
+  ];
+  const frecce: Tasto[] = [
+    { id: 'news-prev', stile: 'secondario', nome: testo('news.btn.prev') },
+    { id: 'news-next', stile: 'secondario', nome: testo('news.btn.next') },
+  ];
+  const immagine = `<img class="ui-galleria" src="/releases/2.8.0/${linguaDellaDemo()}.webp" alt="${escape(titolo)}">`;
+  const testoDellaNews = `## ${titolo}\n-# <t:${GIORNO_DELLA_NEWS}:D>\n\n${delSito('news.corpo')}`;
+  return `<div class="ui-cont">${immagine}${td(testoDellaNews, stato)}` +
+    `<div class="ui-tasti">${link.map(htmlDelTasto).join('')}</div></div>` +
+    `<div class="ui-tasti">${frecce.map(htmlDelTasto).join('')}</div>`;
+}
+
+/**
+ * La Home di /help con la news (HelpUI.home): il testo della Home con le icone blu delle altre schermate, un divisore,
+ * la voce della news come in More, uno spazio e la chiusura dei pannelli V2, il cui footer qui non annuncia la news.
+ * Fuori dal contenitore la barra di /help (HelpUI.getButtonsRow): cinque pulsanti blu con la sola icona, senza nome come
+ * nel bot, con Home spento perché è la schermata in vista. La demo non la mostra: la usano le immagini del sito
+ * (src/video/SchermateFunzioni.astro).
+ */
+export function htmlDellaHomeDiHelp(stato: Stato): string {
+  const home = testo('help.btn.home.description', emoji('start_blue'), emoji('config_blue'), emoji('premium_blue'),
+    emoji('abouts_blue'));
+  const chiusura = `${emoji('separator').repeat(3)}
+-# ${testo('embed.footer.text')}`;
+  const barra = ['home', 'start', 'config', 'premium', 'aboutus'].map((icona): Tasto =>
+    ({ id: `help-${icona}`, stile: 'primario', nome: '', icona, spento: icona === 'home' }));
+  return `<div class="ui-cont">${td(home, stato)}${LINEA}${voceDelleNews(stato)}<div class="ui-spazio"></div>` +
+    `${td(chiusura, stato)}</div><div class="ui-tasti">${barra.map(htmlDelTasto).join('')}</div>`;
 }
 
 /**

@@ -1,7 +1,7 @@
 ---
 title: "Référence des commandes"
 description: "Toutes les commandes slash au même endroit, avec la page qui l'explique : l'essentiel de TTM vit dans les boutons, pas dans les commandes."
-fonte: 137953fccdb6
+fonte: 5efca9b1397e
 ---
 
 TTM réduit les commandes au minimum : une fois qu'une liste existe, tu fais tout avec des boutons et des menus. Pour exécuter une commande, tape `/` dans la zone de message et choisis-la. Tu peux aussi ouvrir le **Lanceur d'applications** dans la barre de messages et choisir **Team Tasks Manager** sous *Applications sur ce serveur*.
@@ -48,6 +48,10 @@ Les rappels dont toutes les alertes sont dans le passé ne posent pas de problè
 
 ## `/help`
 
+<picture class="screen-steps" data-schermata="command-help">
+  <img alt="Le panneau de /help, que toi seul peux voir, sur l'accueil : le titre TEAM TASKS MANAGER, une invitation à donner un coup de boost à ton équipe, puis Commencer, Configuration, Premium et Qui sommes-nous, chacun avec son icône bleue et une ligne. Tout en bas, la dernière nouveauté, 2.8.0 — Un Wizz en un clic : Lue au-dessus du titre, la première phrase en dessous et, à côté, le bouton News gris. Sous le panneau, les cinq boutons avec leurs icônes : Accueil est atténué, parce que c'est l'écran affiché." />
+</picture>
+
 Cette commande est ton point de départ dans Discord. Elle ouvre un panneau avec cinq boutons :
 
 - **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" /> : un aperçu de l'app.
@@ -67,6 +71,10 @@ Affiche une carte pour ajouter Team Tasks Manager à un autre serveur : la mêm
 La carte est visible de tout le monde dans le salon, donc tu peux exécuter la commande là où les personnes qui vont configurer l'autre serveur peuvent la voir. Elle ne lit rien du serveur et ne demande aucune permission.
 
 ## `/news`
+
+<picture class="screen-steps" data-schermata="command-news">
+  <img alt="Le message de /news, que toi seul peux voir, avec la nouveauté de la 2.8.0 : l'image de la version, le titre 2.8.0 — Un Wizz en un clic, la date en dessous, 1 décembre 2026, puis le texte en courtes sections. Sous le texte, les boutons Serveur Discord et Notes de version, avec la flèche des liens qui sortent de Discord. Sous le message, Précédente et Suivante." />
+</picture>
 
 Les dernières nouveautés de Team Tasks Manager, dans ta langue : ce qu'il y a de nouveau dans le bot et comment l'utiliser. La nouveauté s'ouvre dans un message que toi seul peux voir, avec sa date sous le titre. Tu peux aussi l'ouvrir depuis **Autre → News**, sous une liste, et depuis le bas de l'accueil de `/help`.
 

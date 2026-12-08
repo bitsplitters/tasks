@@ -1,7 +1,7 @@
 ---
 title: "Befehlsreferenz"
 description: "Jeder Slash-Befehl an einem Ort, mit der Seite, die ihn erklärt: Das meiste von TTM steckt in Buttons, nicht in Befehlen."
-fonte: 137953fccdb6
+fonte: 5efca9b1397e
 ---
 
 TTM hält Befehle auf ein Minimum: Sobald eine Liste existiert, machst du alles mit Buttons und Menüs. Um einen Befehl auszuführen, tippe `/` in das Nachrichtenfeld und wähle ihn. Du kannst auch den **App-Launcher** in der Nachrichtenleiste öffnen und unter *Apps auf diesem Server* **Team Tasks Manager** wählen.
@@ -48,6 +48,10 @@ Erinnerungen, deren Termine alle in der Vergangenheit liegen, sind kein Problem:
 
 ## `/help`
 
+<picture class="screen-steps" data-schermata="command-help">
+  <img alt="Das Panel von /help, das nur du siehst, auf der Startseite: der Titel TEAM TASKS MANAGER, eine Einladung, deinem Team einen Schub zu geben, dann Loslegen, Konfiguration, Premium und Über uns, jeweils mit blauem Symbol und einer Zeile. Ganz unten die neueste Neuigkeit, 2.8.0 — Mit einem Klick anstupsen: Gelesen über dem Titel, darunter der erste Satz und daneben der graue Button News. Unter dem Panel die fünf Buttons mit ihren Symbolen: Startseite ist abgeblendet, weil sie gerade angezeigt wird." />
+</picture>
+
 Dieser Befehl ist dein Ausgangspunkt in Discord. Er öffnet ein Panel mit fünf Buttons:
 
 - **Startseite** <img class="inline-ic" src="/icons/home.png" alt="" />: ein Überblick über die App.
@@ -67,6 +71,10 @@ Zeigt eine Karte, um Team Tasks Manager auf einem anderen Server hinzuzufügen: 
 Die Karte ist für alle im Kanal sichtbar, du kannst sie also dort ausführen, wo die Personen sie sehen, die den anderen Server einrichten. Sie liest nichts vom Server und braucht keine Berechtigung.
 
 ## `/news`
+
+<picture class="screen-steps" data-schermata="command-news">
+  <img alt="Die Nachricht von /news, die nur du siehst, mit der Neuigkeit zu 2.8.0: das Bild der Version, der Titel 2.8.0 — Mit einem Klick anstupsen, darunter das Datum, 1. Dezember 2026, dann der Text in kurzen Abschnitten. Unter dem Text die Buttons Discord-Server und Versionshinweise, mit dem Pfeil der Links, die aus Discord hinausführen. Unter der Nachricht Zurück und Weiter." />
+</picture>
 
 Das Neueste zu Team Tasks Manager, in deiner Sprache: was es im Bot Neues gibt und wie du es nutzt. Die Meldung öffnet sich in einer Nachricht, die nur du siehst, mit ihrem Datum unter dem Titel. Du kannst sie auch über **Mehr → News** unter einer Liste öffnen und über das Ende der Startseite von `/help`.
 

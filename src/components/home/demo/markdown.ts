@@ -14,7 +14,10 @@ export interface Contesto {
   persona(id: string): string | undefined;
   ruolo(id: string): string | undefined;
   canale(id: string): string | undefined;
-  /** La data di `<t:N>` (stile ''), di `<t:N:F>` (stile 'F') o l'ora di `<t:N:t>` (stile 't'); gli altri come ''. */
+  /**
+   * La data di `<t:N>` (stile ''), di `<t:N:F>` (stile 'F'), il solo giorno di `<t:N:D>` (stile 'D') o l'ora di
+   * `<t:N:t>` (stile 't'); gli altri come ''.
+   */
   data(at: number, stile: string): string;
 }
 
@@ -22,7 +25,7 @@ export interface Contesto {
 export const EMOJI: ReadonlySet<string> = new Set([
   'tip', 'owner_blue', 'task_blue', 'clean_blue', 'reopen_blue', 'unlock_blue', 'separator', 'other', 'doc',
   'alert_blue', 'other_blue', 'activity_blue', 'doc_blue', 'nudge_blue', 'alert', 'blank', 'delete_blue',
-  'premium_blue',
+  'premium_blue', 'start_blue', 'config_blue', 'abouts_blue',
 ]);
 
 const ENTITA: Record<string, string> = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' };
@@ -122,11 +125,13 @@ function righe(t: string, blocchi: ReadonlySet<string>): string {
 
 /**
  * Il grassetto e il corsivo di una riga, dopo l'escape: `***`, `**`, `*`, col testo che non comincia e non finisce con
- * uno spazio, come in Discord («5 * 3 * 2» resta com'è).
+ * uno spazio, come in Discord («5 * 3 * 2» resta com'è). Il corsivo anche con `_`, come nella Home di /help, ma solo
+ * fuori dalle parole, come in Discord: «snake_case_name» resta com'è.
  */
 function inline(riga: string): string {
   return escape(riga)
     .replace(/\*\*\*(?=\S)([^\n]*?\S)\*\*\*/g, '<em><strong>$1</strong></em>')
     .replace(/\*\*(?=\S)([^\n]*?\S)\*\*/g, '<strong>$1</strong>')
-    .replace(/\*(?=\S)([^\n]*?\S)\*/g, '<em>$1</em>');
+    .replace(/\*(?=\S)([^\n]*?\S)\*/g, '<em>$1</em>')
+    .replace(/(^|[^\w])_(?=\S)([^\n]*?\S)_(?!\w)/g, '$1<em>$2</em>');
 }

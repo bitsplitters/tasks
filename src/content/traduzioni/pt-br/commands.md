@@ -1,7 +1,7 @@
 ---
 title: "Referência de comandos"
 description: "Todos os slash commands em um só lugar, com a página que explica cada um — a maior parte do TTM vive em botões, não em comandos."
-fonte: 137953fccdb6
+fonte: 5efca9b1397e
 ---
 
 O TTM mantém os comandos no mínimo: depois que uma lista existe, você faz tudo com botões e menus. Para executar um comando, digite `/` na caixa de mensagem e escolha-o. Você também pode abrir o **Iniciador de apps** na barra de mensagens e escolher **Team Tasks Manager** em *Apps neste servidor*.
@@ -48,6 +48,10 @@ Lembretes cujos avisos estão todos no passado não são um problema: eles volta
 
 ## `/help`
 
+<picture class="screen-steps" data-schermata="command-help">
+  <img alt="O painel do /help, que só você vê, no início: o título TEAM TASKS MANAGER, um convite para dar um impulso à sua equipe, depois Começar, Configuração, Premium e Quem somos, cada um com seu ícone azul e uma linha. No fim, a última novidade, 2.8.0 — Chame a atenção com um clique: Lida acima do título, a primeira frase embaixo e, ao lado, o botão News cinza. Sob o painel, os cinco botões com seus ícones: Início está esmaecido, porque é a tela em exibição." />
+</picture>
+
 Este comando é o seu ponto de partida dentro do Discord. Ele abre um painel com cinco botões:
 
 - **Início** <img class="inline-ic" src="/icons/home.png" alt="" /> — uma visão geral do app.
@@ -67,6 +71,10 @@ Mostra um cartão para adicionar o Team Tasks Manager a outro servidor: a mesma 
 O cartão é visível para todos no canal, então você pode executá-lo onde as pessoas que vão configurar o outro servidor possam vê-lo. Ele não lê nada do servidor e não precisa de permissão.
 
 ## `/news`
+
+<picture class="screen-steps" data-schermata="command-news">
+  <img alt="A mensagem do /news, que só você vê, com a novidade da 2.8.0: a imagem da versão, o título 2.8.0 — Chame a atenção com um clique, a data embaixo, 1 de dezembro de 2026, depois o texto em seções curtas. Sob o texto, os botões Servidor do Discord e Notas de versão, com a seta dos links que saem do Discord. Sob a mensagem, Anterior e Próxima." />
+</picture>
 
 As últimas novidades do Team Tasks Manager, no seu idioma: o que há de novo no bot e como usá-lo. A novidade abre em uma mensagem que só você vê, com a data sob o título. Você também pode abri-la em **Mais → News**, sob uma lista, e no fim do início do `/help`.
 

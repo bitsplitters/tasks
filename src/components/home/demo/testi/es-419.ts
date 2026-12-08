@@ -299,4 +299,9 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'webhook.modal.url': 'URL',
   'webhook.modal.headers': 'Headers (una línea "Key: value" por línea)',
   'webhook.modal.body': 'Body (JSON)',
+  'help.btn.home.description': '## TEAM TASKS MANAGER\n\n> _**¡Dale un impulso a tu equipo!** Lleva el control de procesos al 100% y regálate algo de tranquilidad gracias a la función de recordatorios. ¡Estas y muchas otras funciones te esperan!_\n\n### {0} Empezar\nLee la guía detallada y aprovecha todas las funciones.\n\n### {1} Configuración\nPersonaliza tu experiencia configurando el bot como prefieras.\n\n### {2} Premium\nAsí va a ser el plan de pago después de la beta. Hoy está todo desbloqueado.\n\n### {3} Quiénes somos\nDescubre [Bitsplitters](https://bitsplitters.app), una software house independiente.',
+  'news.btn.discord': 'Servidor de Discord',
+  'news.btn.notes': 'Notas de la versión',
+  'news.btn.prev': 'Anterior',
+  'news.btn.next': 'Siguiente',
 });

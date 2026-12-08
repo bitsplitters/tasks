@@ -32,6 +32,13 @@ test("grassetto e corsivo; il resto si scrive com'è, con l'escape", () => {
   assert.equal(md('**<@1181730456203947581>**'), `<strong>${menzione('@Mia')}</strong>`);
 });
 
+test('il corsivo con `_` fuori dalle parole, come la citazione della Home di /help', () => {
+  assert.equal(md('> _**Boost!** Bring it_'), '<span class="sc-quote"><em><strong>Boost!</strong> Bring it</em></span>');
+  assert.equal(md('a _b_, c'), 'a <em>b</em>, c');
+  assert.equal(md('snake_case_name'), 'snake_case_name');
+  assert.equal(md('_ a _'), '_ a _');
+});
+
 test("il codice in linea si scrive com'è, senza menzioni né grassetto", () => {
   assert.equal(md('a `<@1181730456203947581>` b'), 'a <code>&lt;@1181730456203947581&gt;</code> b');
   assert.equal(md('`**x**`, `<t:5>`'), '<code>**x**</code>, <code>&lt;t:5&gt;</code>');

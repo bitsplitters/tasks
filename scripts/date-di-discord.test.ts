@@ -14,20 +14,21 @@ const SERA = Date.UTC(2026, 11, 8, 17, 0) / 1000;
 /** Lo stesso giorno, 9:05 a Roma. */
 const MATTINA = Date.UTC(2026, 11, 8, 8, 5) / 1000;
 
-const ATTESE: Record<Lingua, { f: string; F: string; mattina: string }> = {
-  en: { f: 'December 8, 2026 6:00 PM', F: 'Tuesday, December 8, 2026 6:00 PM', mattina: '9:05 AM' },
-  it: { f: '8 dicembre 2026 18:00', F: 'martedì 8 dicembre 2026 18:00', mattina: '09:05' },
-  fr: { f: '8 décembre 2026 18:00', F: 'mardi 8 décembre 2026 18:00', mattina: '09:05' },
-  de: { f: '8. Dezember 2026 18:00', F: 'Dienstag, 8. Dezember 2026 18:00', mattina: '09:05' },
-  'es-ES': { f: '8 de diciembre de 2026 18:00', F: 'martes, 8 de diciembre de 2026 18:00', mattina: '9:05' },
-  'es-419': { f: '8 de diciembre de 2026 18:00', F: 'martes, 8 de diciembre de 2026 18:00', mattina: '9:05' },
-  'pt-BR': { f: '8 de dezembro de 2026 às 18:00', F: 'terça-feira, 8 de dezembro de 2026 às 18:00', mattina: '09:05' },
+const ATTESE: Record<Lingua, { f: string; F: string; D: string; mattina: string }> = {
+  en: { f: 'December 8, 2026 6:00 PM', F: 'Tuesday, December 8, 2026 6:00 PM', D: 'December 8, 2026', mattina: '9:05 AM' },
+  it: { f: '8 dicembre 2026 18:00', F: 'martedì 8 dicembre 2026 18:00', D: '8 dicembre 2026', mattina: '09:05' },
+  fr: { f: '8 décembre 2026 18:00', F: 'mardi 8 décembre 2026 18:00', D: '8 décembre 2026', mattina: '09:05' },
+  de: { f: '8. Dezember 2026 18:00', F: 'Dienstag, 8. Dezember 2026 18:00', D: '8. Dezember 2026', mattina: '09:05' },
+  'es-ES': { f: '8 de diciembre de 2026 18:00', F: 'martes, 8 de diciembre de 2026 18:00', D: '8 de diciembre de 2026', mattina: '9:05' },
+  'es-419': { f: '8 de diciembre de 2026 18:00', F: 'martes, 8 de diciembre de 2026 18:00', D: '8 de diciembre de 2026', mattina: '9:05' },
+  'pt-BR': { f: '8 de dezembro de 2026 às 18:00', F: 'terça-feira, 8 de dezembro de 2026 às 18:00', D: '8 de dezembro de 2026', mattina: '09:05' },
 };
 
 for (const [lingua, attese] of Object.entries(ATTESE) as [Lingua, (typeof ATTESE)[Lingua]][]) {
   test(`le date di Discord in ${lingua}`, () => {
     assert.equal(dataDiDiscord(SERA, 'f', ZONA, lingua), attese.f);
     assert.equal(dataDiDiscord(SERA, 'F', ZONA, lingua), attese.F);
+    assert.equal(dataDiDiscord(SERA, 'D', ZONA, lingua), attese.D);
     assert.equal(oraDiDiscord(MATTINA, ZONA, lingua), attese.mattina);
     assert.equal(dataDiDiscord(MATTINA, 't', ZONA, lingua), attese.mattina);
   });

@@ -21,8 +21,8 @@ import { modaleDelPromemoria, modaleDellaDomanda } from '../components/home/demo
 import { usaLingua } from '../components/home/demo/lingua.ts';
 import { escape, markdown, type Contesto } from '../components/home/demo/markdown.ts';
 import {
-  htmlDellaConfermaDelleListe, htmlDellaLegenda, htmlDellaRicevuta, htmlDelPannello, htmlDelPannelloDelleListe,
-  htmlDelPannelloDiConfig, htmlDelPonte, type RigaDelleListe,
+  htmlDellaConfermaDelleListe, htmlDellaHomeDiHelp, htmlDellaLegenda, htmlDellaRicevuta, htmlDelPannello,
+  htmlDelPannelloDelleListe, htmlDelPannelloDelleNews, htmlDelPannelloDiConfig, htmlDelPonte, type RigaDelleListe,
 } from '../components/home/demo/messaggi.ts';
 import {
   ADESSO, COACHES, LEO, MIA, NOME_DEL_CANALE, PROPOSTO, SAM, ZONA, dataDelCanale, statoIniziale, webhookDellaDemo,
@@ -826,8 +826,20 @@ const QUADRI: Quadro[] = [
   {
     // /config app: il pannello di un server appena arrivato, col fuso della demo e il suo scarto di adesso.
     nome: 'config-app',
-    classe: 'sf-effimero sf-config',
+    classe: 'sf-effimero sf-largo',
     html: htmlDellEffimero(htmlDelPannelloDiConfig(statoIniziale(lista), `${ZONA} ${scrittaDelloScarto(ZONA)}`)),
+  },
+  {
+    // /help: la Home, con la news della 2.8.0 letta, come nelle altre schermate.
+    nome: 'command-help',
+    classe: 'sf-effimero sf-largo',
+    html: htmlDellEffimero(htmlDellaHomeDiHelp({ ...statoIniziale(lista), newsLetta: true })),
+  },
+  {
+    // /news: la news della 2.8.0, con le frecce verso quella prima e quella dopo.
+    nome: 'command-news',
+    classe: 'sf-effimero sf-largo',
+    html: htmlDellEffimero(htmlDelPannelloDelleNews(statoIniziale(lista))),
   },
 ];
 const MISURE = ['desktop', 'mobile'] as const;
@@ -1051,9 +1063,9 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       .sf-solo-comandi .sc-embed { display: none; }
       /* Il confronto dell'aspetto (config-appearance): solo l'embed, senza i comandi sotto la lista. */
       .sf-solo-lista .sc-comps { display: none; }
-      /* Il pannello intero di /config app: sul computer più largo, così va meno a capo; sul telefono come gli altri
-         effimeri. */
-      .sf-comp[data-misura="desktop"] .sf-config { width: 600px; }
+      /* I pannelli interi in un quadro (/config app, la Home di /help, /news): sul computer più larghi, così vanno meno
+         a capo; sul telefono come gli altri effimeri. */
+      .sf-comp[data-misura="desktop"] .sf-largo { width: 600px; }
       .sf-solo-comandi .sc-comps { margin-top: 0; }
     </style>
   </head>

@@ -444,6 +444,13 @@ textarea.ui-minput {
 .ui-linea { height: 1px; margin: calc(8 * var(--u)) 0; background: #3a3a40; }
 .ui-spazio { height: calc(8 * var(--u)); }
 .ui-esito { white-space: pre-wrap; }
+/* Il pannello di /news (demo/messaggi.ts, htmlDelPannelloDelleNews): l'immagine della release in cima al contenitore,
+   larga quanto lui, poi il testo; la freccia dei link dopo la scritta. */
+.ui-galleria { display: block; width: 100%; height: auto; margin-bottom: calc(8 * var(--u)); border-radius: calc(8 * var(--u)); }
+.ui-esterno {
+  width: calc(16 * var(--u)); height: calc(16 * var(--u)); margin-left: calc(2 * var(--u));
+  fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
 /* Il divisore grande fra Info e Azioni (Separator.Spacing.LARGE) e il titolo di ogni sezione. */
 .ui-linea.ui-grande { margin: calc(16 * var(--u)) 0; }
 .ui-sezione { margin-bottom: calc(4 * var(--u)); }

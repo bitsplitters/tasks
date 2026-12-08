@@ -5,13 +5,15 @@
  * di Intl cambia da un motore all'altro. I formattatori si fanno una volta per lingua e fuso.
  *
  * - In inglese americano, a 12 ore: `<t:N>` «November 15, 2026 6:14 PM», `:F` «Sunday, November 15, 2026 6:14 PM», `:t`
- *   «6:14 PM».
+ *   «6:14 PM», `:D`, il solo giorno, «November 15, 2026».
  * - Nelle altre lingue, a 24 ore, con le forme del client (i formati LT, LLL e LLLL della sua lingua):
  *   - italiano e francese: «15 novembre 2026 18:14», «domenica 15 novembre 2026 18:14», «18:14»;
  *   - tedesco: «15. November 2026 18:14», «Sonntag, 15. November 2026 18:14»;
  *   - spagnolo, le due varianti: «15 de noviembre de 2026 18:14», «domingo, 15 de noviembre de 2026 18:14», e l'ora
  *     senza lo zero davanti («9:05»);
  *   - portoghese del Brasile: «15 de novembro de 2026 às 18:14», «domingo, 15 de novembro de 2026 às 18:14».
+ *
+ *   Con `:D` il giorno senza l'ora: «15 novembre 2026», «15. November 2026», «15 de noviembre de 2026».
  *
  * Gli stili che né la demo né i casi usano si scrivono come `<t:N>`.
  */
@@ -58,18 +60,12 @@ export function dataDiDiscord(at: number, stile: string, zona: string, lingua: L
   const p = parti(at, zona, lingua);
   const ora = oraDiDiscord(at, zona, lingua);
   if (stile === 't') return ora;
-  if (lingua === 'en') {
-    const data = `${p.month} ${p.day}, ${p.year} ${ora}`;
-    return stile === 'F' ? `${p.weekday}, ${data}` : data;
-  }
-  if (lingua === 'de') {
-    const data = `${p.day}. ${p.month} ${p.year} ${ora}`;
-    return stile === 'F' ? `${p.weekday}, ${data}` : data;
-  }
-  if (SPAGNOLO(lingua) || lingua === 'pt-BR') {
-    const data = `${p.day} de ${p.month} de ${p.year} ${lingua === 'pt-BR' ? 'às ' : ''}${ora}`;
-    return stile === 'F' ? `${p.weekday}, ${data}` : data;
-  }
-  const data = `${p.day} ${p.month} ${p.year} ${ora}`;
-  return stile === 'F' ? `${p.weekday} ${data}` : data;
+  let giorno = `${p.day} ${p.month} ${p.year}`;
+  if (lingua === 'en') giorno = `${p.month} ${p.day}, ${p.year}`;
+  else if (lingua === 'de') giorno = `${p.day}. ${p.month} ${p.year}`;
+  else if (SPAGNOLO(lingua) || lingua === 'pt-BR') giorno = `${p.day} de ${p.month} de ${p.year}`;
+  if (stile === 'D') return giorno;
+  const data = `${giorno} ${lingua === 'pt-BR' ? 'às ' : ''}${ora}`;
+  if (stile !== 'F') return data;
+  return lingua === 'it' || lingua === 'fr' ? `${p.weekday} ${data}` : `${p.weekday}, ${data}`;
 }
