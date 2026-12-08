@@ -1,12 +1,16 @@
 ---
 title: Modificare un task nel canale
 description: La seconda riga di pulsanti sotto la lista — Trillo, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
-fonte: 77c007878b68
+fonte: 23998c11546d
 ---
 
 La seconda riga sotto la lista agisce su **un task alla volta**: un trillo al suo proprietario, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
 
 ## La seconda riga
+
+<picture class="screen-steps" data-schermata="second-row-colors">
+  <img alt="Il menu di spunta e le due righe di pulsanti sotto la lista, tre volte. Con tutti i pulsanti grigi il menu dice Spunta task. Con Promemoria, il quarto pulsante della seconda riga, blu, dice Modifica promemoria. Con Promemoria rosso dice Elimina promemoria." />
+</picture>
 
 Ogni pulsante della seconda riga è un **interruttore**: il **Trillo** ha due stati, gli altri tre. Cliccalo per passare da un colore all'altro, gli stessi che Discord usa per i suoi pulsanti:
 
@@ -36,6 +40,10 @@ Dopo che usi **Trillo**, **Proprietario**, **Tag** o **Promemoria**, il pulsante
 
 ## Trillo
 
+<picture class="screen-steps" data-schermata="channel-nudge">
+  <img alt="Trillo, il primo pulsante della seconda riga, è blu. Il menu di spunta aperto sopra dice Manda un trillo al proprietario e offre solo i due task che hanno un proprietario: il 3 di Leo e il 4 di Mia. Il puntatore è su 3 Pubblicare il regolamento. Poi il messaggio di TTM nel canale, che menziona @Leo e mostra il task." />
+</picture>
+
 Il **blu** ricorda subito al proprietario di un task che il task lo aspetta. Clicca **Trillo** finché diventa blu, poi scegli il task nel menu di spunta, che elenca solo i task con un proprietario e non ancora completati. TTM manda nel canale un messaggio che menziona il proprietario, con il testo del task.
 
 È la strada veloce quando un promemoria arriverebbe tardi e una menzione scritta a mano non direbbe di quale task parli. Spuntare e rispuntare il task per farlo squillare cambierebbe la lista e la sua cronologia: un trillo non cambia niente nel task.
@@ -51,6 +59,10 @@ Il **blu** ricorda subito al proprietario di un task che il task lo aspetta. Cli
 **Non c'è il rosso**: un trillo mandato non si può ritirare.
 
 ## Proprietario
+
+<picture class="screen-steps" data-schermata="channel-owner">
+  <img alt="Proprietario, il secondo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti è scelto Leo. Il menu di spunta aperto sopra dice Prendi o assegna un task: il puntatore è su 3 Pubblicare il regolamento. Poi la lista, dove Pubblicare il regolamento comincia con @Leo, il suo proprietario." />
+</picture>
 
 Il **blu** mostra un menu sotto i pulsanti, con la scritta *Scegli un task nel menu in alto per prenderlo, o scegli a chi darlo*.
 
@@ -81,6 +93,10 @@ Per tornare a prendere i task, clicca **Proprietario** finché è di nuovo blu.
 Il **rosso** toglie il proprietario e anche il suo promemoria: non resta nessuno a riceverlo. Se il promemoria non è ancora scattato, TTM ti chiede prima di confermare.
 
 ## Tag
+
+<picture class="screen-steps" data-schermata="channel-tag">
+  <img alt="Tag, il terzo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti sono scelti Mia e il ruolo Coach. Il menu di spunta aperto sopra dice Taggati o scegli i tag: il puntatore è su 4 Trasmettere la finale. Poi la lista, dove Trasmettere la finale finisce con @Coach e @Mia." />
+</picture>
 
 Il **blu** mostra un menu sotto i pulsanti, con la scritta *Scegli un task nel menu in alto per taggarti, o scegli i tag*.
 
@@ -163,6 +179,10 @@ Con i promemoria ricorrenti spenti, o sul piano Free, la scheda compare solo qua
 <div class="callout"><div class="callout-t">Chiudere una finestra non è annullare</div>Una finestra chiusa con la ✕ lascia la lista bloccata. Usa <strong>Annulla</strong> sulla <a href="#the-summary-card">scheda riepilogo</a> quando c'è; altrimenti vedi <a href="/docs/the-task-list/#when-the-list-is-locked">Quando la lista è bloccata</a>.</div>
 
 ## Webhook
+
+<picture class="screen-steps" data-schermata="channel-webhook">
+  <img alt="Webhook, l'ultimo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti è scelto il webhook Risultati scrim. Il menu di spunta aperto sopra dice Collega webhook: il puntatore è su 4 Trasmettere la finale. Poi la lista, dove Trasmettere la finale ha il webhook Risultati scrim nella riga sopra." />
+</picture>
 
 I webhook sono una funzione [Premium](/docs/premium/).
 

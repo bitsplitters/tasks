@@ -1,12 +1,16 @@
 ---
 title: "Modifier une tâche dans le salon"
 description: "La deuxième rangée de boutons sous la liste — Wizz, Propriétaire, Tag, Rappel et Webhook — avec leurs formulaires et leurs menus."
-fonte: 77c007878b68
+fonte: 23998c11546d
 ---
 
 La deuxième rangée sous la liste agit sur **une seule tâche à la fois** : un Wizz à son propriétaire, son propriétaire, ses tags, son rappel et son webhook. Cette page montre où cliquer. Ce que fait chaque fonctionnalité, et ses règles : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/).
 
 ## La deuxième rangée
+
+<picture class="screen-steps" data-schermata="second-row-colors">
+  <img alt="Le menu de cochage et les deux rangées de boutons sous la liste, trois fois. Quand tous les boutons sont gris, le menu indique Cocher une tâche. Quand Rappel, le quatrième bouton de la deuxième rangée, est bleu, il indique Modifier le rappel. Quand Rappel est rouge, il indique Retirer le rappel." />
+</picture>
 
 Chaque bouton de la deuxième rangée est un **interrupteur** : le **Wizz** a deux états, les autres trois. Clique dessus pour passer d'une couleur à l'autre, les mêmes que Discord utilise pour ses boutons :
 
@@ -36,6 +40,10 @@ Après avoir utilisé **Wizz**, **Propriétaire**, **Tag** ou **Rappel**, le bou
 
 ## Wizz
 
+<picture class="screen-steps" data-schermata="channel-nudge">
+  <img alt="Wizz, le premier bouton de la deuxième rangée, est bleu. Le menu de cochage ouvert au-dessus indique Envoyer un Wizz au propriétaire et ne propose que les deux tâches qui ont un propriétaire : la 3 de Leo et la 4 de Mia. Le pointeur est sur 3 Publier le règlement. Puis le message de TTM dans le salon, qui mentionne @Leo et montre la tâche." />
+</picture>
+
 Le **bleu** rappelle tout de suite sa tâche à son propriétaire. Clique sur **Wizz** jusqu'à ce qu'il devienne bleu, puis choisis la tâche dans le menu de cochage, qui ne liste que les tâches avec un propriétaire et pas encore terminées. TTM envoie dans le salon un message qui mentionne le propriétaire, avec le texte de la tâche.
 
 C'est la voie rapide quand un rappel arriverait trop tard et qu'une mention écrite à la main ne dirait pas de quelle tâche tu parles. Cocher puis décocher la tâche pour la faire sonner modifierait la liste et sa timeline : un Wizz ne change rien dans la tâche.
@@ -51,6 +59,10 @@ C'est la voie rapide quand un rappel arriverait trop tard et qu'une mention écr
 **Il n'y a pas de rouge** : un Wizz envoyé ne se reprend pas.
 
 ## Propriétaire
+
+<picture class="screen-steps" data-schermata="channel-owner">
+  <img alt="Propriétaire, le deuxième bouton de la deuxième rangée, est bleu, et Leo est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Prends ou attribue une tâche : le pointeur est sur 3 Publier le règlement. Puis la liste, où Publier le règlement commence par @Leo, son propriétaire." />
+</picture>
 
 **Bleu** affiche un menu sous les boutons, intitulé *Choisis une tâche dans le menu au-dessus pour la prendre, ou choisis à qui la donner*.
 
@@ -81,6 +93,10 @@ Pour revenir à la prise de tâches, clique sur **Propriétaire** jusqu'à ce qu
 **Rouge** retire le propriétaire, et son rappel aussi : plus personne ne le recevrait. Si le rappel n'a pas encore été envoyé, TTM te demande d'abord de confirmer.
 
 ## Tag
+
+<picture class="screen-steps" data-schermata="channel-tag">
+  <img alt="Tag, le troisième bouton de la deuxième rangée, est bleu, et Mia et le rôle Coachs sont choisis dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Ajoute-toi ou choisis les tags : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale se termine par @Coachs et @Mia." />
+</picture>
 
 **Bleu** affiche un menu sous les boutons, intitulé *Choisis une tâche dans le menu au-dessus pour t'ajouter à ses tags, ou choisis les tags*.
 
@@ -163,6 +179,10 @@ Avec les rappels récurrents désactivés, ou sur l'offre Free, la carte n'appar
 <div class="callout"><div class="callout-t">Fermer un formulaire, ce n'est pas annuler</div>Un formulaire fermé avec la ✕ laisse la liste verrouillée. Utilise <strong>Annuler</strong> sur la <a href="#the-summary-card">carte récapitulative</a> quand elle est là ; sinon voir <a href="/docs/the-task-list/#when-the-list-is-locked">Quand la liste est verrouillée</a>.</div>
 
 ## Webhook
+
+<picture class="screen-steps" data-schermata="channel-webhook">
+  <img alt="Webhook, le dernier bouton de la deuxième rangée, est bleu, et le webhook Résultats des scrims est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Associer un webhook : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale a le webhook Résultats des scrims sur la ligne au-dessus." />
+</picture>
 
 Les webhooks sont une fonctionnalité [Premium](/docs/premium/).
 

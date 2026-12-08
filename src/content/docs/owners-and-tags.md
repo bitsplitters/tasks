@@ -13,6 +13,10 @@ You set both with the **Owner** <img class="inline-ic" src="/icons/owner.png" al
 
 ## Owner: a person, a role, or several people
 
+<picture class="screen-steps" data-schermata="channel-owner">
+  <img alt="Owner, the second button of the second row, is blue, and Leo is chosen in the menu under the buttons. The check selector open above says Take or assign a task: the pointer is on 3 Post the rules. Then the list, where Post the rules starts with @Leo, its owner." />
+</picture>
+
 The owner is who a task belongs to: who can tick it, and who gets its reminder. It can be:
 
 - **One person** — they own the task, and its reminder reaches them by direct message.
@@ -34,6 +38,10 @@ You can't mix people and roles, and you can pick one role at most: a task has on
 How the reminder reaches a person or a role: see [How the reminder arrives](/docs/reminders/#how-the-reminder-arrives). Who can tick a task with an owner: see [Who can tick a task](/docs/core-concepts/#who-can-tick-a-task).
 
 ## Tags
+
+<picture class="screen-steps" data-schermata="channel-tag">
+  <img alt="Tag, the third button of the second row, is blue, and Mia and the Coaches role are chosen in the menu under the buttons. The check selector open above says Tag yourself or choose the tags: the pointer is on 4 Stream the final. Then the list, where Stream the final ends with @Coaches and @Mia." />
+</picture>
 
 A tag is a user or a role mentioned on the task. A task can carry **up to 25 tags**, people and roles together. Tags don't change who can tick the task: they say who should know about it.
 

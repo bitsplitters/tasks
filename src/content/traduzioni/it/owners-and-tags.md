@@ -1,7 +1,7 @@
 ---
 title: Proprietari e tag
 description: A chi appartiene un task, chi menziona e i ruoli che crea TTM quando un task ha più proprietari.
-fonte: be4b89e1b11a
+fonte: 51c2d2c0fb2f
 ---
 
 Un task può avere un **proprietario** e più **tag**. Il proprietario è la persona a cui il task appartiene: chi può spuntarlo e chi riceve il suo promemoria. I tag sono gli utenti e i ruoli menzionati sul task, per esempio le persone da avvisare quando viene completato.
@@ -11,6 +11,10 @@ Imposti entrambi con i pulsanti **Proprietario** <img class="inline-ic" src="/ic
 <div class="howto" id="how-to-do-it"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/channel-tasks/#owner"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">Proprietario e Tag, nella seconda riga sotto la lista.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#owner"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Proprietario e Tag, nel pannello di un task.</span></a></div></div>
 
 ## Proprietario: una persona, un ruolo o più persone
+
+<picture class="screen-steps" data-schermata="channel-owner">
+  <img alt="Proprietario, il secondo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti è scelto Leo. Il menu di spunta aperto sopra dice Prendi o assegna un task: il puntatore è su 3 Pubblicare il regolamento. Poi la lista, dove Pubblicare il regolamento comincia con @Leo, il suo proprietario." />
+</picture>
 
 Il proprietario è chi possiede un task: chi può spuntarlo e chi riceve il suo promemoria. Può essere:
 
@@ -33,6 +37,10 @@ Non puoi mischiare persone e ruoli e puoi scegliere al massimo un ruolo: un task
 Come il promemoria raggiunge una persona o un ruolo: vedi [Come arriva il promemoria](/docs/reminders/#how-the-reminder-arrives). Chi può spuntare un task con un proprietario: vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
 
 ## Tag
+
+<picture class="screen-steps" data-schermata="channel-tag">
+  <img alt="Tag, il terzo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti sono scelti Mia e il ruolo Coach. Il menu di spunta aperto sopra dice Taggati o scegli i tag: il puntatore è su 4 Trasmettere la finale. Poi la lista, dove Trasmettere la finale finisce con @Coach e @Mia." />
+</picture>
 
 Un tag è un utente o un ruolo menzionato sul task. Un task può avere **fino a 25 tag**, persone e ruoli insieme. I tag non cambiano chi può spuntare il task: dicono chi dovrebbe saperlo.
 

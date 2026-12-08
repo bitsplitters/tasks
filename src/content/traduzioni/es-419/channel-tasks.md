@@ -1,12 +1,16 @@
 ---
 title: "Editar una tarea en el canal"
 description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: 77c007878b68
+fonte: 23998c11546d
 ---
 
 La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
 
 ## La segunda fila
+
+<picture class="screen-steps" data-schermata="second-row-colors">
+  <img alt="El selector de marcado y las dos filas de botones debajo de la lista, tres veces. Con todos los botones en gris, el selector dice Marcar tarea. Con Recordatorio, el cuarto botón de la segunda fila, en azul, dice Editar recordatorio. Con Recordatorio en rojo, dice Quitar recordatorio." />
+</picture>
 
 Cada botón de la segunda fila es un **interruptor**: el **Zumbido** tiene dos estados, los demás tres. Haz clic para pasar por los mismos colores que usa Discord en sus botones:
 
@@ -36,6 +40,10 @@ Después de usar **Zumbido**, **Propietario**, **Etiqueta** o **Recordatorio**, 
 
 ## Zumbido
 
+<picture class="screen-steps" data-schermata="channel-nudge">
+  <img alt="Zumbido, el primer botón de la segunda fila, está azul. El selector de marcado abierto arriba dice Enviar un zumbido al propietario y solo ofrece las dos tareas que tienen propietario: la 3 de Leo y la 4 de Mia. El puntero está sobre 3 Publicar las reglas. Luego el mensaje de TTM en el canal, que menciona a @Leo y muestra la tarea." />
+</picture>
+
 El **azul** le recuerda al instante su tarea al propietario. Haz clic en **Zumbido** hasta que se ponga azul y elige después la tarea en el selector de marcado, que lista solo las tareas con propietario que aún no están terminadas. TTM envía al canal un mensaje que menciona al propietario, con el texto de la tarea.
 
 Es el camino rápido cuando un recordatorio llegaría tarde y una mención escrita a mano no diría de qué tarea hablas. Marcar y desmarcar la tarea para que suene cambiaría la lista y su historial: un zumbido no cambia nada en la tarea.
@@ -51,6 +59,10 @@ Es el camino rápido cuando un recordatorio llegaría tarde y una mención escri
 **No hay rojo**: un zumbido enviado no se puede retirar.
 
 ## Propietario
+
+<picture class="screen-steps" data-schermata="channel-owner">
+  <img alt="Propietario, el segundo botón de la segunda fila, está azul, y Leo está elegido en el menú debajo de los botones. El selector de marcado abierto arriba dice Toma o asigna una tarea: el puntero está sobre 3 Publicar las reglas. Luego la lista, donde Publicar las reglas empieza con @Leo, su propietario." />
+</picture>
 
 **Azul** muestra un menú bajo los botones, con la etiqueta *Elige una tarea en el menú de arriba para tomarla, o elige a quién dársela*.
 
@@ -81,6 +93,10 @@ Para volver a tomar tareas, haz clic en **Propietario** hasta que vuelva a estar
 **Rojo** quita el propietario, y su recordatorio también: ya no queda nadie que lo reciba. Si el recordatorio aún no se envió, TTM te pide confirmación antes.
 
 ## Etiqueta
+
+<picture class="screen-steps" data-schermata="channel-tag">
+  <img alt="Etiqueta, el tercer botón de la segunda fila, está azul, y Mia y el rol Entrenadores están elegidos en el menú debajo de los botones. El selector de marcado abierto arriba dice Agrégate o elige las etiquetas: el puntero está sobre 4 Transmitir la final. Luego la lista, donde Transmitir la final termina con @Entrenadores y @Mia." />
+</picture>
 
 **Azul** muestra un menú bajo los botones, con la etiqueta *Elige una tarea en el menú de arriba para agregarte a sus etiquetas, o elige las etiquetas*.
 
@@ -163,6 +179,10 @@ Con los recordatorios recurrentes desactivados, o en el plan Free, la tarjeta ap
 <div class="callout"><div class="callout-t">Cerrar un formulario no es cancelar</div>Un formulario cerrado con la ✕ deja la lista bloqueada. Usa <strong>Cancelar</strong> en la <a href="#the-summary-card">tarjeta resumen</a> cuando esté; si no, mira <a href="/docs/the-task-list/#when-the-list-is-locked">Cuando la lista está bloqueada</a>.</div>
 
 ## Webhook
+
+<picture class="screen-steps" data-schermata="channel-webhook">
+  <img alt="Webhook, el último botón de la segunda fila, está azul, y el webhook Resultados de scrims está elegido en el menú debajo de los botones. El selector de marcado abierto arriba dice Vincular webhook: el puntero está sobre 4 Transmitir la final. Luego la lista, donde Transmitir la final tiene el webhook Resultados de scrims en la línea de arriba." />
+</picture>
 
 Los webhooks son una función [Premium](/docs/premium/).
 

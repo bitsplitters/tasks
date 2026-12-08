@@ -21,10 +21,13 @@ import { modaleDelPromemoria } from '../components/home/demo/componenti.ts';
 import { usaLingua } from '../components/home/demo/lingua.ts';
 import { markdown } from '../components/home/demo/markdown.ts';
 import { htmlDellaLegenda, htmlDelPannello } from '../components/home/demo/messaggi.ts';
-import { statoIniziale, type Lista } from '../components/home/demo/modello.ts';
-import { campiDelPromemoria } from '../components/home/demo/regole.ts';
+import { COACHES, LEO, MIA, statoIniziale, webhookDellaDemo, type Lista } from '../components/home/demo/modello.ts';
+import {
+  applicaOwner, applicaTag, applicaWebhook, campiDelPromemoria, type Esito,
+} from '../components/home/demo/regole.ts';
 import { contestoDelCanale } from '../components/home/demo/righe.ts';
 import { testo } from '../components/home/demo/testi.ts';
+import { htmlDeiTrilli, trilla } from '../components/home/demo/trillo.ts';
 import { htmlDelMessaggioDelBot, htmlDellEffimero } from '../components/home/demo/ui/effimero.ts';
 import { htmlDellaModale, type Modale } from '../components/home/demo/ui/modale.ts';
 import { LINGUE_PUBBLICATE, type Lingua } from '../i18n/lingue.ts';
@@ -97,6 +100,24 @@ function campiProposti(pos: string) {
   return campi;
 }
 
+/** Lo stato dopo una regola della demo, che deve riuscire: le immagini mostrano quello che fa il bot. */
+function riuscito(esito: Esito, cosa: string) {
+  if (esito.tipo !== 'fatto') throw new Error(`${cosa}: la regola dice ${esito.tipo}`);
+  return esito.stato;
+}
+
+/*
+ * Owner, Tag e Webhook: la scelta nel menu sotto i pulsanti, poi il task nel selettore. Post the rules va a Leo,
+ * Stream the final prende i tag di Mia e dei Coaches e il primo webhook del server. Per il Trillo, Stream the final è
+ * di Mia: il selettore offre i due task con un owner.
+ */
+const conLOwner = riuscito(applicaOwner(statoIniziale(lista), '3', [LEO], []), 'owner').lista;
+const conITag = riuscito(applicaTag(statoIniziale(lista), '4', [MIA], [COACHES]), 'tag').lista;
+const webhook = webhookDellaDemo()[0].nome;
+const conIlWebhook = riuscito(applicaWebhook(statoIniziale(lista), '4', webhook), 'webhook').lista;
+const daTrillare = riuscito(applicaOwner(statoIniziale(conLOwner), '4', [MIA], []), 'owner').lista;
+const trillato = riuscito(trilla(statoIniziale(daTrillare), '3'), 'trillo');
+
 interface Composizione {
   /** Il nome dei file: <nome>-desktop.png e <nome>-mobile.png. */
   nome: string;
@@ -162,6 +183,41 @@ const COMPOSIZIONI: Composizione[] = [
     copre: 'puntatore',
   },
   {
+    // Nudge blu: il selettore offre solo i task con un owner, il puntatore su quello di Leo → il messaggio nel canale.
+    nome: 'channel-nudge',
+    a: { tipo: 'canale', lista: daTrillare, prepara: 'nudge:blue menu', punta: '[data-k="opt-3"]', modo: 'testo' },
+    b: { tipo: 'html', classe: 'sf-effimero sf-trillo', html: htmlDeiTrilli(trillato) },
+    copre: 10,
+  },
+  {
+    // Owner blu con Leo scelto nel menu sotto i pulsanti, il puntatore su Post the rules → il task di Leo. Il menu è
+    // l'ultima cosa della prima scena: la seconda ne copre solo il margine.
+    nome: 'channel-owner',
+    a: {
+      tipo: 'canale', lista, prepara: `owner:blue persone:${LEO} menu`, punta: '[data-k="opt-3"]', modo: 'testo',
+    },
+    b: { tipo: 'canale', lista: conLOwner },
+    copre: 10,
+  },
+  {
+    nome: 'channel-tag',
+    a: {
+      tipo: 'canale', lista, prepara: `tag:blue persone:${MIA},${COACHES} menu`, punta: '[data-k="opt-4"]',
+      modo: 'testo',
+    },
+    b: { tipo: 'canale', lista: conITag },
+    copre: 10,
+  },
+  {
+    nome: 'channel-webhook',
+    a: {
+      tipo: 'canale', lista, prepara: `webhook:blue hook:${encodeURIComponent(webhook)} menu`,
+      punta: '[data-k="opt-4"]', modo: 'testo',
+    },
+    b: { tipo: 'canale', lista: conIlWebhook },
+    copre: 10,
+  },
+  {
     // Il promemoria di Stream the final in DM: Snooze aperto, il puntatore su 1 hour → il messaggio dopo.
     nome: 'reminder-dm',
     a: {
@@ -194,6 +250,20 @@ const MAPPE: Mappa[] = [
       { da: '[data-k="b-activity"]', a: '[data-k="b-more"]' },
       { da: '[data-k="b-nudge"]', a: '[data-k="b-webhook"]' },
     ],
+  },
+];
+/**
+ * Una serie: lo stesso pezzo in stati diversi, senza clic, le scene una sotto l'altra in tutte e due le misure. Le
+ * scene sono del canale e mostrano solo i comandi sotto la lista, il selettore e le due righe: la lista non cambia.
+ */
+interface Serie { nome: string; scene: { lista: Lista; prepara?: string }[] }
+
+const SERIE: Serie[] = [
+  {
+    // The second row: Reminder grigio, blu e rosso, con la frase del selettore che cambia insieme. Reminder perché il
+    // suo blu non apre niente sotto i pulsanti: Owner, Tag e Webhook aprono un menu.
+    nome: 'second-row-colors',
+    scene: [{ lista }, { lista, prepara: 'reminder:blue' }, { lista, prepara: 'reminder:red' }],
   },
 ];
 const MISURE = ['desktop', 'mobile'] as const;
@@ -311,6 +381,10 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       .sf-segni text {
         fill: #1a1a1e; font-size: 14px; font-weight: 700; text-anchor: middle; dominant-baseline: central;
       }
+      /* Una serie: le scene una sotto l'altra anche sul computer, coi soli comandi sotto la lista. */
+      .sf-comp.sf-serie { flex-direction: column; align-items: flex-start; gap: 12px; }
+      .sf-solo-comandi .sc-embed { display: none; }
+      .sf-solo-comandi .sc-comps { margin-top: 0; }
     </style>
   </head>
   <body>
@@ -319,7 +393,7 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
         {([['a', c.a], ['b', c.b]] as const).map(([ruolo, s]) => s.tipo === 'canale' ? (
           <div
             class="sf-canale" data-ruolo={ruolo} data-prepara={s.prepara} data-punta={s.punta}
-            data-modo={s.modo}
+            data-modo={s.modo} data-lista={JSON.stringify(s.lista)}
           >
             <div class="scene"><ChannelScene lista={s.lista} lingua={lingua} newsLetta /></div>
           </div>
@@ -337,6 +411,15 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
         ))}
       </div>
     )))}
+    {SERIE.map((r) => MISURE.map((m) => (
+      <div class="sf-comp sf-serie" data-composto={`${r.nome}-${m}`} data-misura={m}>
+        {r.scene.map((s) => (
+          <div class="sf-canale sf-solo-comandi" data-ruolo="serie" data-prepara={s.prepara}>
+            <div class="scene"><ChannelScene lista={s.lista} lingua={lingua} newsLetta /></div>
+          </div>
+        ))}
+      </div>
+    )))}
     {MAPPE.map((p) => MISURE.map((m) => (
       <div class="sf-comp sf-mappa" data-composto={`${p.nome}-${m}`} data-misura={m}>
         <div class="sf-canale" data-ruolo="a" data-segni={JSON.stringify(p.segni)}>
@@ -348,9 +431,13 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       <path d={CURSORE} fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round" />
     </svg>
     <script>
+      import { opzioniDeiWebhook, vociDelMenu } from '../components/home/demo/componenti';
       import { linguaDellaPagina, usaLingua } from '../components/home/demo/lingua';
       import { statoIniziale, type Lista } from '../components/home/demo/modello';
       import { montaAzione } from '../components/home/demo/pannello';
+      import { testo } from '../components/home/demo/testi';
+      import { montaMenzioni } from '../components/home/demo/ui/menzioni';
+      import { montaScelta } from '../components/home/demo/ui/scelta';
       import {
         accendiNelCanale, apriPannello, apriSelettore, bloccaLaPrimaRiga, posizionaPannello, salva, tastoDelPannello,
       } from '../components/home/scene-dom';
@@ -437,11 +524,22 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
           const passi = (s.dataset.prepara ?? '').split(' ').filter(Boolean);
           if (s.classList.contains('sf-attivita')) preparaLActivity(s, passi);
           const chan = s.classList.contains('sf-canale') ? s.querySelector<HTMLElement>('[data-k="chan"]') : null;
+          let acceso: Tasto | null = null;
           for (const p of chan ? passi : []) {
+            const [primo, secondo] = p.split(':');
+            const posto = (k: string) => chan!.querySelector<HTMLElement>(`[data-k="${k}"]`)!;
             if (p === 'menu') apriSelettore(chan!, true);
-            else if (p.includes(':')) {
-              const [tasto, colore] = p.split(':') as [Tasto, Colore];
-              accendiNelCanale(chan!, tasto, colore);
+            else if (primo === 'persone') {
+              // Il menu di menzioni di Owner o Tag sotto i pulsanti, chiuso con la scelta fatta, come in demo/canale.ts.
+              const stato = statoIniziale(JSON.parse(s.dataset.lista!) as Lista);
+              const scritta = testo(acceso === 'tag' ? 'tasklist.slct.tag.me' : 'tasklist.slct.owner');
+              montaMenzioni(posto('sub'), vociDelMenu(stato), secondo.split(','), scritta, { chiusura: () => undefined });
+            } else if (primo === 'hook') {
+              montaScelta(posto('wb'), opzioniDeiWebhook(), testo('tasklist.slct.webhook'), { scelta: () => undefined },
+                { scelto: decodeURIComponent(secondo) });
+            } else if (secondo) {
+              acceso = primo as Tasto;
+              accendiNelCanale(chan!, acceso, secondo as Colore);
             } else throw new Error(`stato sconosciuto: ${p}`);
           }
           if (!s.dataset.punta) continue;

@@ -10,6 +10,10 @@ The second row under the list acts on **one task at a time**: a nudge to its own
 
 ## The second row
 
+<picture class="screen-steps" data-schermata="second-row-colors">
+  <img alt="The check selector and the two rows of buttons under the list, three times. With every button grey, the selector says Tick a task. With Reminder, the fourth button of the second row, blue, it says Edit reminder. With Reminder red, it says Remove reminder." />
+</picture>
+
 Each button in the second row is a **switch**: **Nudge** has two states, the others three. Click it to cycle through the same colors Discord uses for its buttons:
 
 - <span class="c-grey">Grey</span> — off.
@@ -38,6 +42,10 @@ After you use **Nudge**, **Owner**, **Tag** or **Reminder**, the button goes bac
 
 ## Nudge
 
+<picture class="screen-steps" data-schermata="channel-nudge">
+  <img alt="Nudge, the first button of the second row, is blue. The check selector open above it says Nudge the owner and lists only the two tasks that have an owner: 3, owned by Leo, and 4, owned by Mia. The pointer is on 3 Post the rules. Then TTM's message in the channel, which mentions @Leo and shows the task." />
+</picture>
+
 **Blue** reminds the owner of a task right now. You click **Nudge** until it turns blue, then pick the task in the check selector, which lists only the tasks that have an owner and aren't done yet. TTM posts a message in the channel that mentions the owner, with the task's text.
 
 It is the quick way when a reminder would come too late and a mention typed by hand wouldn't say which task you mean. Ticking and unticking the task to make it ring would change the list and its timeline: a nudge changes nothing in the task.
@@ -53,6 +61,10 @@ It is the quick way when a reminder would come too late and a mention typed by h
 **There is no red**: a nudge, once sent, can't be taken back.
 
 ## Owner
+
+<picture class="screen-steps" data-schermata="channel-owner">
+  <img alt="Owner, the second button of the second row, is blue, and Leo is chosen in the menu under the buttons. The check selector open above says Take or assign a task: the pointer is on 3 Post the rules. Then the list, where Post the rules starts with @Leo, its owner." />
+</picture>
 
 **Blue** shows a menu under the buttons, labelled *Pick a task in the menu above to take it, or choose who gets it*.
 
@@ -83,6 +95,10 @@ To go back to taking tasks, click **Owner** until it's blue again.
 **Red** removes the owner, and its reminder too: nobody is left to receive it. If the reminder hasn't fired yet, TTM asks you to confirm first.
 
 ## Tag
+
+<picture class="screen-steps" data-schermata="channel-tag">
+  <img alt="Tag, the third button of the second row, is blue, and Mia and the Coaches role are chosen in the menu under the buttons. The check selector open above says Tag yourself or choose the tags: the pointer is on 4 Stream the final. Then the list, where Stream the final ends with @Coaches and @Mia." />
+</picture>
 
 **Blue** shows a menu under the buttons, labelled *Pick a task in the menu above to tag yourself, or choose the tags*.
 
@@ -165,6 +181,10 @@ With recurring reminders off, or on the Free plan, the card appears only when yo
 <div class="callout"><div class="callout-t">Closing a form is not cancelling</div>A form closed with the ✕ leaves the list locked. Use <strong>Cancel</strong> on the <a href="#the-summary-card">summary card</a> when it's there; otherwise see <a href="/docs/the-task-list/#when-the-list-is-locked">When the list is locked</a>.</div>
 
 ## Webhook
+
+<picture class="screen-steps" data-schermata="channel-webhook">
+  <img alt="Webhook, the last button of the second row, is blue, and the Scrim results webhook is chosen in the menu under the buttons. The check selector open above says Link webhook: the pointer is on 4 Stream the final. Then the list, where Stream the final has the Scrim results webhook on the line above it." />
+</picture>
 
 Webhooks are a [Premium](/docs/premium/) feature.
 

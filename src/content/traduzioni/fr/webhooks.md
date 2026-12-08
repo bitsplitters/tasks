@@ -1,7 +1,7 @@
 ---
 title: "Webhooks"
 description: "Déclenche un appel HTTP quand une tâche est terminée ou rouverte : connecte TTM à n'importe quoi."
-fonte: 5a732b33ec54
+fonte: 6667889824c6
 ---
 
 Les webhooks permettent à une tâche de parler avec le monde extérieur. Associes-en un à une tâche : quand cette tâche est **terminée** ou **rouverte**, TTM envoie une requête HTTP. Elle peut aller vers un système de CI, un chat, une automatisation de tableur, ou tout ce qui accepte un appel.
@@ -13,6 +13,10 @@ Les webhooks sont une fonctionnalité [Premium](/docs/premium/).
 <div class="howto" id="how-to-do-it"><div class="howto-t">Comment faire</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/channel-tasks/#webhook"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Dans le salon</span><span class="howto-d">Webhook, dans la deuxième rangée sous la liste : choisis le webhook, puis la tâche.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#webhook"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Dans l'Activity</span><span class="howto-d">Webhook, dans le panneau d'une tâche : les webhooks du serveur par nom.</span></a></div></div>
 
 ## Associer un webhook à une tâche
+
+<picture class="screen-steps" data-schermata="channel-webhook">
+  <img alt="Webhook, le dernier bouton de la deuxième rangée, est bleu, et le webhook Résultats des scrims est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Associer un webhook : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale a le webhook Résultats des scrims sur la ligne au-dessus." />
+</picture>
 
 Un nouveau webhook n'est encore associé à rien. Tu l'associes à une tâche avec **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> : en bleu pour l'associer, en rouge pour le détacher.
 

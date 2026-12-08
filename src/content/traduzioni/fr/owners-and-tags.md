@@ -1,7 +1,7 @@
 ---
 title: "Propriétaires et tags"
 description: "À qui appartient une tâche, qui elle mentionne, et les rôles que TTM crée quand plusieurs personnes possèdent une tâche."
-fonte: be4b89e1b11a
+fonte: 51c2d2c0fb2f
 ---
 
 Une tâche peut avoir un **propriétaire** et plusieurs **tags**. Le propriétaire est celui ou celle à qui la tâche appartient : la personne qui peut la cocher et qui reçoit son rappel. Les tags sont les utilisateurs et les rôles mentionnés sur la tâche, par exemple les personnes à prévenir quand elle est terminée.
@@ -11,6 +11,10 @@ Tu définis les deux avec les boutons **Propriétaire** <img class="inline-ic" s
 <div class="howto" id="how-to-do-it"><div class="howto-t">Comment faire</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/channel-tasks/#owner"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Dans le salon</span><span class="howto-d">Propriétaire et Tag, sur la deuxième rangée sous la liste.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#owner"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Dans l'Activity</span><span class="howto-d">Propriétaire et Tag, dans le panneau d'une tâche.</span></a></div></div>
 
 ## Propriétaire : une personne, un rôle ou plusieurs personnes
+
+<picture class="screen-steps" data-schermata="channel-owner">
+  <img alt="Propriétaire, le deuxième bouton de la deuxième rangée, est bleu, et Leo est choisi dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Prends ou attribue une tâche : le pointeur est sur 3 Publier le règlement. Puis la liste, où Publier le règlement commence par @Leo, son propriétaire." />
+</picture>
 
 Le propriétaire est celui ou celle à qui une tâche appartient : la personne qui peut la cocher et qui reçoit son rappel. Ce peut être :
 
@@ -33,6 +37,10 @@ Tu ne peux pas mélanger personnes et rôles, et tu ne peux choisir qu'un seul r
 Comment le rappel atteint une personne ou un rôle : voir [Comment le rappel arrive](/docs/reminders/#how-the-reminder-arrives). Qui peut cocher une tâche qui a un propriétaire : voir [Qui peut cocher une tâche](/docs/core-concepts/#who-can-tick-a-task).
 
 ## Tags
+
+<picture class="screen-steps" data-schermata="channel-tag">
+  <img alt="Tag, le troisième bouton de la deuxième rangée, est bleu, et Mia et le rôle Coachs sont choisis dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Ajoute-toi ou choisis les tags : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale se termine par @Coachs et @Mia." />
+</picture>
 
 Un tag est un utilisateur ou un rôle mentionné sur la tâche. Une tâche peut porter **jusqu'à 25 tags**, personnes et rôles confondus. Les tags ne changent pas qui peut cocher la tâche : ils disent qui doit être au courant.
 

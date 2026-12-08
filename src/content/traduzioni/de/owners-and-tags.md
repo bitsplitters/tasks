@@ -1,7 +1,7 @@
 ---
 title: "Besitzer und Tags"
 description: "Wem eine Aufgabe gehört, wen sie erwähnt und welche Rollen TTM erstellt, wenn mehrere Personen eine Aufgabe besitzen."
-fonte: be4b89e1b11a
+fonte: 51c2d2c0fb2f
 ---
 
 Eine Aufgabe kann einen **Besitzer** und mehrere **Tags** haben. Der Besitzer ist, wem die Aufgabe gehört: wer sie abhaken darf und wer ihre Erinnerung bekommt. Tags sind die Benutzer und Rollen, die an der Aufgabe erwähnt werden, zum Beispiel die Personen, die bei ihrem Abschluss benachrichtigt werden sollen.
@@ -11,6 +11,10 @@ Beides stellst du mit den Buttons **Besitzer** <img class="inline-ic" src="/icon
 <div class="howto" id="how-to-do-it"><div class="howto-t">So geht's</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/channel-tasks/#owner"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Im Kanal</span><span class="howto-d">Besitzer und Tag, in der zweiten Reihe unter der Liste.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#owner"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In der Activity</span><span class="howto-d">Besitzer und Tag, im Panel einer Aufgabe.</span></a></div></div>
 
 ## Besitzer: eine Person, eine Rolle oder mehrere Personen
+
+<picture class="screen-steps" data-schermata="channel-owner">
+  <img alt="Besitzer, der zweite Button der zweiten Reihe, ist blau, und im Menü unter den Buttons ist Leo gewählt. Das geöffnete Abhak-Menü darüber zeigt Aufgabe übernehmen oder zuweisen: Der Zeiger steht auf 3 Die Regeln posten. Dann die Liste, in der Die Regeln posten mit @Leo beginnt, dem Besitzer." />
+</picture>
 
 Der Besitzer ist, wem eine Aufgabe gehört: wer sie abhaken darf und wer ihre Erinnerung bekommt. Das kann sein:
 
@@ -33,6 +37,10 @@ Du kannst Personen und Rollen nicht mischen und höchstens eine Rolle wählen: E
 Wie die Erinnerung eine Person oder eine Rolle erreicht: siehe [Wie die Erinnerung ankommt](/docs/reminders/#how-the-reminder-arrives). Wer eine Aufgabe mit Besitzer abhaken darf: siehe [Wer eine Aufgabe abhaken darf](/docs/core-concepts/#who-can-tick-a-task).
 
 ## Tags
+
+<picture class="screen-steps" data-schermata="channel-tag">
+  <img alt="Tag, der dritte Button der zweiten Reihe, ist blau, und im Menü unter den Buttons sind Mia und die Rolle Coaches gewählt. Das geöffnete Abhak-Menü darüber zeigt Dich hinzufügen oder Tags wählen: Der Zeiger steht auf 4 Das Finale streamen. Dann die Liste, in der Das Finale streamen mit @Coaches und @Mia endet." />
+</picture>
 
 Ein Tag ist ein Benutzer oder eine Rolle, die an der Aufgabe erwähnt wird. Eine Aufgabe kann **bis zu 25 Tags** tragen, Personen und Rollen zusammen. Tags ändern nicht, wer die Aufgabe abhaken darf: Sie sagen, wer davon wissen soll.
 

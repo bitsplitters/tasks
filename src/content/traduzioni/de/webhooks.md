@@ -1,7 +1,7 @@
 ---
 title: "Webhooks"
 description: "Löse einen HTTP-Aufruf aus, wenn eine Aufgabe erledigt oder wieder geöffnet wird — verbinde TTM mit allem."
-fonte: 5a732b33ec54
+fonte: 6667889824c6
 ---
 
 Mit Webhooks kann eine Aufgabe mit der Außenwelt sprechen. Verknüpfe einen mit einer Aufgabe: Wenn diese Aufgabe **erledigt** oder **wieder geöffnet** wird, sendet TTM eine HTTP-Anfrage. Sie kann an ein CI-System gehen, an einen Chat, an eine Tabellenautomatisierung oder an alles andere, was einen Aufruf annimmt.
@@ -13,6 +13,10 @@ Webhooks sind eine [Premium](/docs/premium/)-Funktion.
 <div class="howto" id="how-to-do-it"><div class="howto-t">So geht's</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/channel-tasks/#webhook"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Im Kanal</span><span class="howto-d">Webhook, in der zweiten Reihe unter der Liste: Wähle den Webhook, dann die Aufgabe.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#webhook"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In der Activity</span><span class="howto-d">Webhook, im Panel einer Aufgabe: die Webhooks des Servers nach Namen.</span></a></div></div>
 
 ## Einen Webhook mit einer Aufgabe verknüpfen
+
+<picture class="screen-steps" data-schermata="channel-webhook">
+  <img alt="Webhook, der letzte Button der zweiten Reihe, ist blau, und im Menü unter den Buttons ist der Webhook Scrim-Ergebnisse gewählt. Das geöffnete Abhak-Menü darüber zeigt Webhook verknüpfen: Der Zeiger steht auf 4 Das Finale streamen. Dann die Liste, in der Das Finale streamen den Webhook Scrim-Ergebnisse in der Zeile darüber hat." />
+</picture>
 
 Ein neuer Webhook ist noch mit nichts verknüpft. Du verknüpfst ihn mit einer Aufgabe über **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />: in Blau zum Verknüpfen, in Rot zum Entfernen.
 

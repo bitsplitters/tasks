@@ -1,7 +1,7 @@
 ---
 title: "Webhooks"
 description: "Dispara una llamada HTTP cuando una tarea se completa o se reabre: conecta TTM con lo que quieras."
-fonte: 5a732b33ec54
+fonte: 6667889824c6
 ---
 
 Los webhooks permiten que una tarea hable con el mundo exterior. Vincula uno a una tarea: cuando esa tarea se **completa** o se **reabre**, TTM envía una solicitud HTTP. Puede ir a un sistema de CI, a un chat, a una automatización de hojas de cálculo o a cualquier otra cosa que acepte una llamada.
@@ -13,6 +13,10 @@ Los webhooks son una función [Premium](/docs/premium/).
 <div class="howto" id="how-to-do-it"><div class="howto-t">Cómo se hace</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/channel-tasks/#webhook"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />En el canal</span><span class="howto-d">Webhook, en la segunda fila bajo la lista: elige el webhook y luego la tarea.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#webhook"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />En la Activity</span><span class="howto-d">Webhook, en el panel de una tarea: los webhooks del servidor por nombre.</span></a></div></div>
 
 ## Asociar un webhook a una tarea
+
+<picture class="screen-steps" data-schermata="channel-webhook">
+  <img alt="Webhook, el último botón de la segunda fila, está azul, y el webhook Resultados de scrims está elegido en el menú bajo los botones. El menú de marcado abierto encima dice Vincular webhook: el puntero está sobre 4 Retransmitir la final. Luego la lista, donde Retransmitir la final tiene el webhook Resultados de scrims en la línea de arriba." />
+</picture>
 
 Un webhook nuevo todavía no está vinculado a nada. Lo vinculas a una tarea con **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />: en azul para vincularlo, en rojo para quitarlo.
 

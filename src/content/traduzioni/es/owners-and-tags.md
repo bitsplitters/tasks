@@ -1,7 +1,7 @@
 ---
 title: "Propietarios y etiquetas"
 description: "A quién pertenece una tarea, a quién menciona y los roles que crea TTM cuando varias personas son propietarias de una tarea."
-fonte: be4b89e1b11a
+fonte: 51c2d2c0fb2f
 ---
 
 Una tarea puede tener un **propietario** y varias **etiquetas**. El propietario es a quien pertenece la tarea: quien puede marcarla y quien recibe su recordatorio. Las etiquetas son los usuarios y roles mencionados en la tarea, por ejemplo las personas a las que avisar cuando se completa.
@@ -11,6 +11,10 @@ Configuras ambos con los botones **Propietario** <img class="inline-ic" src="/ic
 <div class="howto" id="how-to-do-it"><div class="howto-t">Cómo se hace</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/channel-tasks/#owner"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />En el canal</span><span class="howto-d">Propietario y Etiqueta, en la segunda fila bajo la lista.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#owner"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />En la Activity</span><span class="howto-d">Propietario y Etiqueta, en el panel de una tarea.</span></a></div></div>
 
 ## Propietario: una persona, un rol o varias personas
+
+<picture class="screen-steps" data-schermata="channel-owner">
+  <img alt="Propietario, el segundo botón de la segunda fila, está azul, y Leo está elegido en el menú bajo los botones. El menú de marcado abierto encima dice Toma o asigna una tarea: el puntero está sobre 3 Publicar las reglas. Luego la lista, donde Publicar las reglas empieza con @Leo, su propietario." />
+</picture>
 
 El propietario es a quien pertenece una tarea: quien puede marcarla y quien recibe su recordatorio. Puede ser:
 
@@ -33,6 +37,10 @@ No puedes mezclar personas y roles, y como máximo puedes elegir un rol: una tar
 Cómo llega el recordatorio a una persona o a un rol: consulta [Cómo llega el recordatorio](/docs/reminders/#how-the-reminder-arrives). Quién puede marcar una tarea con propietario: consulta [Quién puede marcar una tarea](/docs/core-concepts/#who-can-tick-a-task).
 
 ## Etiquetas
+
+<picture class="screen-steps" data-schermata="channel-tag">
+  <img alt="Etiqueta, el tercer botón de la segunda fila, está azul, y Mia y el rol Entrenadores están elegidos en el menú bajo los botones. El menú de marcado abierto encima dice Añádete o elige las etiquetas: el puntero está sobre 4 Retransmitir la final. Luego la lista, donde Retransmitir la final termina con @Entrenadores y @Mia." />
+</picture>
 
 Una etiqueta es un usuario o un rol mencionado en la tarea. Una tarea puede llevar **hasta 25 etiquetas**, personas y roles juntos. Las etiquetas no cambian quién puede marcar la tarea: dicen quién debería enterarse.
 

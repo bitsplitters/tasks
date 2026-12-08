@@ -16,6 +16,10 @@ Webhooks are a [Premium](/docs/premium/) feature.
 
 ## Associating a webhook with a task
 
+<picture class="screen-steps" data-schermata="channel-webhook">
+  <img alt="Webhook, the last button of the second row, is blue, and the Scrim results webhook is chosen in the menu under the buttons. The check selector open above says Link webhook: the pointer is on 4 Stream the final. Then the list, where Stream the final has the Scrim results webhook on the line above it." />
+</picture>
+
 A new webhook isn't linked to anything yet. You link it to a task with **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />: in blue to link it, in red to remove it.
 
 From then on, completing or reopening that task fires the call.

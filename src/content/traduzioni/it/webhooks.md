@@ -1,7 +1,7 @@
 ---
 title: Webhook
 description: "Fai partire una chiamata HTTP quando un task viene completato o riaperto: collega TTM a qualsiasi cosa."
-fonte: 5a732b33ec54
+fonte: 6667889824c6
 ---
 
 I webhook permettono a un task di parlare con il mondo esterno. Collegane uno a un task: quando quel task viene **completato** o **riaperto**, TTM invia una richiesta HTTP. Può andare a un sistema di CI, a una chat, a un'automazione di fogli di calcolo o a qualsiasi altra cosa che accetti una chiamata.
@@ -13,6 +13,10 @@ I webhook sono una funzione [Premium](/docs/premium/).
 <div class="howto" id="how-to-do-it"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/channel-tasks/#webhook"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">Webhook, nella seconda riga sotto la lista: scegli il webhook, poi il task.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#webhook"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Webhook, nel pannello di un task: i webhook del server per nome.</span></a></div></div>
 
 ## Associare un webhook a un task
+
+<picture class="screen-steps" data-schermata="channel-webhook">
+  <img alt="Webhook, l'ultimo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti è scelto il webhook Risultati scrim. Il menu di spunta aperto sopra dice Collega webhook: il puntatore è su 4 Trasmettere la finale. Poi la lista, dove Trasmettere la finale ha il webhook Risultati scrim nella riga sopra." />
+</picture>
 
 Un webhook nuovo non è ancora collegato a niente. Lo colleghi a un task con **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />: in blu per collegarlo, in rosso per rimuoverlo.
 

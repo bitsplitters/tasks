@@ -1,7 +1,7 @@
 ---
 title: "Proprietários e tags"
 description: "A quem uma tarefa pertence, quem ela menciona e os cargos que o TTM cria quando várias pessoas são donas de uma tarefa."
-fonte: be4b89e1b11a
+fonte: 51c2d2c0fb2f
 ---
 
 Uma tarefa pode ter um **proprietário** e várias **tags**. O proprietário é a quem a tarefa pertence: quem pode marcá-la e quem recebe o lembrete dela. As tags são os usuários e cargos mencionados na tarefa, por exemplo as pessoas a avisar quando ela for concluída.
@@ -11,6 +11,10 @@ Você define os dois com os botões **Proprietário** <img class="inline-ic" src
 <div class="howto" id="how-to-do-it"><div class="howto-t">Como fazer</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/channel-tasks/#owner"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />No canal</span><span class="howto-d">Proprietário e Tag, na segunda linha sob a lista.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#owner"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Na Activity</span><span class="howto-d">Proprietário e Tag, no painel de uma tarefa.</span></a></div></div>
 
 ## Proprietário: uma pessoa, um cargo ou várias pessoas
+
+<picture class="screen-steps" data-schermata="channel-owner">
+  <img alt="Proprietário, o segundo botão da segunda linha, está azul, e Leo está escolhido no menu sob os botões. O seletor de marcação aberto acima dele diz Pegue ou atribua uma tarefa: o ponteiro está em 3 Publicar as regras. Depois a lista, onde Publicar as regras começa com @Leo, o proprietário." />
+</picture>
 
 O proprietário é a quem uma tarefa pertence: quem pode marcá-la e quem recebe o lembrete dela. Pode ser:
 
@@ -33,6 +37,10 @@ Você não pode misturar pessoas e cargos, e pode escolher no máximo um cargo: 
 Como o lembrete chega a uma pessoa ou a um cargo: veja [Como o lembrete chega](/docs/reminders/#how-the-reminder-arrives). Quem pode marcar uma tarefa com proprietário: veja [Quem pode marcar uma tarefa](/docs/core-concepts/#who-can-tick-a-task).
 
 ## Tags
+
+<picture class="screen-steps" data-schermata="channel-tag">
+  <img alt="Tag, o terceiro botão da segunda linha, está azul, e Mia e o cargo Treinadores estão escolhidos no menu sob os botões. O seletor de marcação aberto acima dele diz Adicione-se ou escolha as tags: o ponteiro está em 4 Transmitir a final. Depois a lista, onde Transmitir a final termina com @Treinadores e @Mia." />
+</picture>
 
 Uma tag é um usuário ou um cargo mencionado na tarefa. Uma tarefa pode ter **até 25 tags**, pessoas e cargos juntos. As tags não mudam quem pode marcar a tarefa: elas dizem quem deve saber dela.
 
