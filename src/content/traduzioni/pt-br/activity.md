@@ -56,7 +56,7 @@ Quando você começa pelo **Iniciador de apps** ou por uma **chamada de voz** (v
 
   O resumo que a acompanha de volta ao canal começa com a criação dela e pode mencionar os proprietários das tarefas: veja [Quando uma lista é criada](/docs/configuration/#when-a-list-is-created). Os arquivos são importados com `/criar-lista`, no canal.
 - **Agora na Activity** — as listas já abertas e quem está editando. Toque em uma para entrar.
-- **No canal** — primeiro as listas de listas, por título, depois as outras listas, as mais novas primeiro. Toque em uma lista para lê-la e depois em **Levar para a Activity**, que espera enquanto alguém a edita no canal. Uma lista de listas abre para você organizá-la: veja [Lista de listas](/docs/lists-of-lists/#in-the-activity).
+- **No canal** — as listas, as mais novas primeiro. Quando o canal tem listas de listas, essa parte se divide em duas: primeiro **Listas de listas**, por título, depois **Listas de tarefas**. Cada linha mostra quanto está feito, com o ícone no começo e as tarefas feitas no final. Toque em uma lista para lê-la e depois em **Levar para a Activity**, que espera enquanto alguém a edita no canal. Uma lista de listas abre só para leitura, com **Editar** para você organizá-la: veja [Lista de listas](/docs/lists-of-lists/#in-the-activity).
 
 O botão **Início** <img class="inline-ic" src="/icons/home.png" alt="" />, no canto superior esquerdo de cada lista, leva você de volta para lá.
 

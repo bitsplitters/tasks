@@ -105,7 +105,7 @@ A [Activity](/docs/activity/) é onde você organiza uma lista de listas sem esc
 ### Como entrar
 
 - **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, embaixo da lista de listas — a Activity abre direto nela, no editor se estiver livre.
-- **O início do canal** — as listas de listas vêm primeiro em **No canal**, por título, com o ícone e quantas listas elas têm. Toque em uma para ver, com **Editar** embaixo para começar a organizar. Uma que está sendo editada no canal aparece, mas não abre.
+- **O início do canal** — as listas de listas têm uma parte só delas, **Listas de listas**, acima das listas de tarefas, por título, com o ícone e as tarefas feitas de todas as listas delas. Toque em uma para ver, com **Editar** embaixo para começar a organizar. Uma que está sendo editada no canal aparece, mas não abre.
 - **Entrar na Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, embaixo de uma lista de listas que alguém está organizando — você entra e vê ela bloqueada até a pessoa terminar.
 
 A Activity pertence ao canal de onde ela abre, e o início dela mostra só as listas desse canal: a lista de listas é o jeito de ver as listas do servidor inteiro a partir de um canal só. Veja [Limites conhecidos](/docs/known-limits/#the-activity).

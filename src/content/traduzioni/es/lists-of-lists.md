@@ -105,7 +105,7 @@ La [Activity](/docs/activity/) es donde ordenas una lista de listas sin escribir
 ### Cómo entrar
 
 - **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo la lista de listas — la Activity se abre directamente en ella, en el editor si está libre.
-- **El inicio del canal** — las listas de listas van primero en **En el canal**, por título, con su icono y cuántas listas contienen. Toca una para verla, con **Editar** debajo para empezar a organizarla. Una que se está editando en el canal se ve, pero no se abre.
+- **El inicio del canal** — las listas de listas tienen su propia parte, **Listas de listas**, encima de las listas de tareas, por título, con su icono y las tareas hechas de todas sus listas. Toca una para verla, con **Editar** debajo para empezar a organizarla. Una que se está editando en el canal se ve, pero no se abre.
 - **Entrar en la Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo una lista de listas que alguien está ordenando — entras y la ves bloqueada hasta que termine.
 
 La Activity pertenece al canal desde el que se abre, y su inicio solo muestra las listas de ese canal: una lista de listas es la forma de ver las listas de todo el servidor desde un solo canal. Consulta [Límites conocidos](/docs/known-limits/#the-activity).

@@ -105,7 +105,7 @@ L'[Activity](/docs/activity/) est l'endroit où tu organises une liste de listes
 ### Comment entrer
 
 - **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sous la liste de listes — l'Activity s'ouvre directement dessus, dans l'éditeur si elle est libre.
-- **L'accueil du salon** — les listes de listes viennent en premier dans **Dans le salon**, par titre, avec leur icône et le nombre de listes qu'elles contiennent. Touches-en une pour la voir, avec **Modifier** dessous pour commencer à l'organiser. Une liste de listes en cours de modification dans le salon s'affiche, mais ne s'ouvre pas.
+- **L'accueil du salon** — les listes de listes ont leur propre partie, **Listes de listes**, au-dessus des listes de tâches, par titre, avec leur icône et les tâches faites de toutes leurs listes. Touches-en une pour la voir, avec **Modifier** dessous pour commencer à l'organiser. Une liste de listes en cours de modification dans le salon s'affiche, mais ne s'ouvre pas.
 - **Rejoindre l'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sous une liste de listes que quelqu'un est en train d'organiser — tu entres et tu la vois verrouillée jusqu'à ce que cette personne ait fini.
 
 L'Activity appartient au salon depuis lequel elle s'ouvre, et son accueil ne montre que les listes de ce salon : la liste de listes est le moyen de voir les listes de tout le serveur depuis un seul salon. Voir [Limites connues](/docs/known-limits/#the-activity).

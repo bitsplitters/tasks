@@ -56,7 +56,7 @@ Quand tu pars du **Lanceur d'applications** ou d'un **appel vocal** (voir [Quatr
 
   Le récapitulatif qui la suit dans le salon commence par sa création, et peut mentionner les propriétaires de ses tâches : voir [Quand une liste est créée](/docs/configuration/#when-a-list-is-created). Les fichiers s'importent avec `/creer-liste`, dans le salon.
 - **En ce moment dans l'Activity** : les listes déjà ouvertes, et qui est en train de les modifier. Touches-en une pour la rejoindre.
-- **Dans le salon** : d'abord les listes de listes, par titre, puis les autres listes, les plus récentes d'abord. Touche une liste pour la lire, puis **Emmener dans l'Activity**, qui attend tant que quelqu'un la modifie dans le salon. Une liste de listes s'ouvre pour l'organiser : voir [Liste de listes](/docs/lists-of-lists/#in-the-activity).
+- **Dans le salon** : les listes, les plus récentes d'abord. Quand le salon a des listes de listes, cette partie se divise en deux : d'abord **Listes de listes**, par titre, puis **Listes de tâches**. Chaque ligne montre ce qui est fait, avec l'icône au début et les tâches faites à la fin. Touche une liste pour la lire, puis **Emmener dans l'Activity**, qui attend tant que quelqu'un la modifie dans le salon. Une liste de listes s'ouvre en lecture seule, avec **Modifier** pour l'organiser : voir [Liste de listes](/docs/lists-of-lists/#in-the-activity).
 
 Le bouton **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" />, en haut à gauche de chaque liste, te ramène là.
 
