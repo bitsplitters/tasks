@@ -18,6 +18,7 @@ import type { Lista } from './demo/modello.ts';
 import { avanzamento, pulsantiAccesi } from './demo/regole.ts';
 import { contestoDelCanale, nomiDi, opzioniDelSelettore, righeDelCanale } from './demo/righe.ts';
 import { markdown } from './demo/markdown.ts';
+import type { Contesto } from './demo/markdown.ts';
 import { emoji, testo } from './demo/testi.ts';
 import { usaLingua } from './demo/lingua.ts';
 import type { Lingua } from '../../i18n/lingue.ts';
@@ -38,9 +39,14 @@ interface Props {
   spazi?: boolean;
   /** «Completed tasks and lists dimmed» di /config app, acceso di default: i completati piccoli e grigi. */
   attenuati?: boolean;
+  /**
+   * I nomi e i canali delle righe per una lista di un altro server, come la riga di Putting it together nelle
+   * schermate delle funzionalità; senza, quelli della demo.
+   */
+  contesto?: Contesto;
 }
 const {
-  lista, lingua, inActivity = false, tips: conTips = true, newsLetta = false, spazi = false, attenuati = true,
+  lista, lingua, inActivity = false, tips: conTips = true, newsLetta = false, spazi = false, attenuati = true, contesto,
 } = Astro.props;
 usaLingua(lingua);
 const stato = { ...statoIniziale(lista), inActivity };
@@ -65,7 +71,7 @@ const rigaActivity = testo('tasklist.activity.line', '').replace(/^-#\s*/, '').t
       </p>
       <div class="sc-embed" data-pieni={si(!attenuati)}>
         <p class="sc-title">{lista.titolo}</p>
-        <div class="sc-rows" set:html={righeDelCanale(lista, nomiDi(stato), { spazi })}></div>
+        <div class="sc-rows" set:html={righeDelCanale(lista, nomiDi(stato), { spazi, contesto })}></div>
         {conTips && <div class="sc-tips" set:html={tips}></div>}
         {/* tasklist.activity.line, al posto della riga dei Tips */}
         <p class="sc-actline"><img src={icona('activity_blue')} alt="" /> {rigaActivity}</p>

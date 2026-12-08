@@ -1,7 +1,7 @@
 ---
 title: "Editando uma lista à mão"
 description: "Edite uma lista escrevendo o texto dela, para mudar muitas coisas de uma vez ou colar uma lista de outro lugar. Para todo o resto, use os botões, que são mais simples e evitam erros."
-fonte: e6c52dedcf02
+fonte: 9b0be02daccc
 ---
 
 Esta página é para quando você prefere mudar o texto de uma lista por conta própria, em **Atualização em bloco** no canal ou em **Editar a lista** na Activity.
@@ -276,6 +276,10 @@ Um código continua no texto em alguns casos:
 - uma pessoa cujo nome o Discord não enviou a tempo quando o formulário abriu. Deixe o código como está: a menção continua.
 
 ## Juntando tudo
+
+<picture class="screen-steps" data-schermata="writing-together">
+  <img alt="O formulário de Atualização em bloco, Edite sua lista de atividades. O título da lista é Versão 2.0. Na lista há uma linha escrita à mão: @Ava com os dois-pontos, a tarefa, o canal #lancamentos, o cargo @Moderadores e um link para o responsável pela versão. Abaixo do campo, as notas sobre pessoas novas e sobre fechar o formulário. O ponteiro está em Enviar. Depois a lista que sai, Versão 2.0, com a tarefa 1: no início o nome do proprietário @Ava, #lancamentos e @Moderadores como menções, o responsável pela versão como link." />
+</picture>
 
 Uma única tarefa pode combinar tudo isso:
 

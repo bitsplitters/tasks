@@ -166,6 +166,9 @@
 .sc-tips { margin-top: 1.375em; overflow-wrap: anywhere; }
 .sc-tips a { color: #00a8fc; text-decoration: none; }
 .sc-tips a:hover { text-decoration: underline; }
+/* Un link nel testo di un task, col colore dei link di Discord, come la riga di Putting it together nelle schermate. */
+.sc-text a { color: #00a8fc; text-decoration: none; }
+.sc-text a:hover { text-decoration: underline; }
 /* Discord non mette la freccia ai link esterni: quella del sito (global.css) qui non va. */
 .scene a[target="_blank"]::after { content: none; }
 .sc-chan[data-inact] .sc-tips { display: none; }

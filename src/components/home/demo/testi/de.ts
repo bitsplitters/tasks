@@ -51,6 +51,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.edit.title': 'Bearbeite deine Aufgabenliste',
   'tasklist.modal.edit.txt.title.label': 'Titel der Liste',
   'tasklist.modal.edit.txt.list.label': 'Aufgabenliste',
+  'tasklist.modal.lock.hint': '-# Schließt du das Formular mit *Abbrechen* oder ✕, bleibt die Liste gesperrt: entsperre sie über **Mehr → Entsperren**.',
   'tasklist.btn.clean.noselection': 'Keine Aufgabe ausgewählt.',
   'tasklist.btn.clean.emptylist': 'Fortfahren nicht möglich! Entferne bei mindestens einer Aufgabe den Haken, oder lösche die Liste mit **Löschen**.',
   'tasklist.modal.clean.title': 'Liste bereinigen',

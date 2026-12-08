@@ -51,6 +51,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.edit.title': 'Modifica la tua lista attività',
   'tasklist.modal.edit.txt.title.label': 'Titolo della lista',
   'tasklist.modal.edit.txt.list.label': 'Lista delle attività',
+  'tasklist.modal.lock.hint': '-# Se chiudi con *Annulla* o ✕, la lista resta bloccata: sbloccala da **Altro → Sblocca**.',
   'tasklist.btn.clean.noselection': 'Nessun task selezionato.',
   'tasklist.btn.clean.emptylist': 'Impossibile procedere! Deseleziona almeno un task, oppure elimina la lista con **Elimina**.',
   'tasklist.modal.clean.title': 'Pulisci la lista',

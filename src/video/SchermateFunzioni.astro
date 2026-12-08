@@ -19,13 +19,14 @@ import ActivityScene from '../components/home/ActivityScene.astro';
 import ChannelScene from '../components/home/ChannelScene.astro';
 import { modaleDelPromemoria, modaleDellaDomanda } from '../components/home/demo/componenti.ts';
 import { usaLingua } from '../components/home/demo/lingua.ts';
-import { escape, markdown } from '../components/home/demo/markdown.ts';
+import { escape, markdown, type Contesto } from '../components/home/demo/markdown.ts';
 import {
   htmlDellaConfermaDelleListe, htmlDellaLegenda, htmlDellaRicevuta, htmlDelPannello, htmlDelPannelloDelleListe,
   htmlDelPannelloDiConfig, htmlDelPonte, type RigaDelleListe,
 } from '../components/home/demo/messaggi.ts';
 import {
-  ADESSO, COACHES, LEO, MIA, NOME_DEL_CANALE, PROPOSTO, SAM, ZONA, statoIniziale, webhookDellaDemo, type Lista,
+  ADESSO, COACHES, LEO, MIA, NOME_DEL_CANALE, PROPOSTO, SAM, ZONA, dataDelCanale, statoIniziale, webhookDellaDemo,
+  type Lista,
 } from '../components/home/demo/modello.ts';
 import { legendaDeiNomi } from '../components/home/demo/nomi.ts';
 import {
@@ -46,6 +47,7 @@ import { zona } from '../components/home/demo/zone.ts';
 import { avvisoIllustrativo } from '../components/home/scene-data.ts';
 import { LINGUE_PUBBLICATE, type Lingua } from '../i18n/lingue.ts';
 import { esempioDi, listaDEsempio } from './lista-d-esempio.ts';
+import { rigaInsiemeDi } from './riga-insieme.ts';
 import { htmlDelMenuDeiComandi } from './menu-dei-comandi.ts';
 import { htmlDelMessaggioDiretto } from './messaggio-diretto.ts';
 
@@ -84,7 +86,9 @@ interface Taglio { sopra?: true; sotto?: string }
 /** Il fumetto della pagina dell'Activity (Bubble.tsx) sopra l'elemento `su`, col testo già in HTML. */
 interface Bolla { html: string; su: string }
 type Scena =
-  | ({ tipo: 'canale'; lista: Lista; nellActivity?: true; spazi?: true; pieni?: true; soloLista?: true } & Puntata)
+  | ({
+    tipo: 'canale'; lista: Lista; nellActivity?: true; spazi?: true; pieni?: true; soloLista?: true; contesto?: Contesto;
+  } & Puntata)
   | ({ tipo: 'activity'; lista: Lista; taglio?: Taglio; bolla?: Bolla } & Puntata)
   | ({ tipo: 'html'; html: string; classe: string } & Omit<Puntata, 'prepara'>);
 
@@ -351,6 +355,51 @@ const listeDelServer: RigaDelleListe[] = [
   { id: '1182005', titolo: LISTE_DI_PROVA[lingua][1], azione: 'elimina', canale: 'staff' },
 ];
 
+/*
+ * Editing a list by hand › Putting it together: la riga della pagina nella modale di Bulk update, poi il task che ne
+ * esce. Ava, il ruolo e il canale sono quelli della pagina, in un server che non è quello della demo, coi suoi id. Il
+ * titolo della lista lo mette la scena, perché la pagina non ne ha uno: una versione, come le note di rilascio della
+ * riga.
+ */
+const insieme = rigaInsiemeDi(lingua);
+const AVA = '1181730456203948001';
+const RUOLO_INSIEME = '1181730456203948002';
+const CANALE_INSIEME = '1181730456203948003';
+const TITOLI_INSIEME: Record<Lingua, string> = {
+  en: 'Release 2.0', it: 'Rilascio 2.0', de: 'Version 2.0', fr: 'Version 2.0', 'es-ES': 'Versión 2.0',
+  'es-419': 'Versión 2.0', 'pt-BR': 'Versão 2.0',
+};
+const listaInsieme: Lista = {
+  titolo: TITOLI_INSIEME[lingua],
+  tasks: [{
+    pos: { main: 1, sub: 0 }, fatto: false, owner: { tipo: 'persona', id: AVA },
+    testo: insieme.testo.replace(`#${insieme.canale}`, `<#${CANALE_INSIEME}>`)
+      .replace(`@${insieme.ruolo}`, `<@&${RUOLO_INSIEME}>`),
+  }],
+};
+const contestoInsieme: Contesto = {
+  persona: (id) => (id === AVA ? insieme.owner : undefined),
+  ruolo: (id) => (id === RUOLO_INSIEME ? insieme.ruolo : undefined),
+  canale: (id) => (id === CANALE_INSIEME ? insieme.canale : undefined),
+  data: dataDelCanale,
+};
+/** La modale di Bulk update (TaskListMdlEdit) con la riga scritta a mano: sotto il campo la legenda e l'avviso. */
+const modaleInsieme = modale({
+  titolo: testo('tasklist.modal.edit.title'),
+  campi: [
+    {
+      tipo: 'testo', id: 'title', etichetta: testo('tasklist.modal.edit.txt.title.label'), valore: listaInsieme.titolo,
+      obbligatorio: true, max: 90,
+    },
+    {
+      tipo: 'testo', id: 'list', etichetta: testo('tasklist.modal.edit.txt.list.label'), valore: insieme.riga,
+      obbligatorio: true, paragrafo: true,
+    },
+    { tipo: 'testoFisso', html: markdown(legendaDeiNomi(), contestoInsieme) },
+    { tipo: 'testoFisso', html: markdown(testo('tasklist.modal.lock.hint'), contestoInsieme) },
+  ],
+});
+
 interface Composizione {
   /** Il nome dei file: <nome>-desktop.png e <nome>-mobile.png. */
   nome: string;
@@ -594,6 +643,14 @@ const COMPOSIZIONI: Composizione[] = [
     nome: 'concepts-text-to-list',
     a: { ...modaleDellaCreazione(), punta: '[data-k="m-submit"]', modo: 'icona' },
     b: { tipo: 'canale', lista, soloLista: true },
+    copre: 'puntatore',
+  },
+  {
+    // Editing a list by hand › Putting it together: la riga nella modale di Bulk update, col puntatore su Submit → il
+    // task che ne esce, con l'owner, il canale, il ruolo e il link. Solo l'embed, come la lista di Core concepts.
+    nome: 'writing-together',
+    a: { ...modaleInsieme, punta: '[data-k="m-submit"]', modo: 'icona' },
+    b: { tipo: 'canale', lista: listaInsieme, soloLista: true, contesto: contestoInsieme },
     copre: 'puntatore',
   },
   {
@@ -961,7 +1018,7 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
             <div class="scene">
               <ChannelScene
                 lista={s.lista} lingua={lingua} newsLetta inActivity={s.nellActivity ?? false} spazi={s.spazi ?? false}
-                attenuati={!s.pieni}
+                attenuati={!s.pieni} contesto={s.contesto}
               />
             </div>
           </div>

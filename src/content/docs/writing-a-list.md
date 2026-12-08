@@ -278,6 +278,10 @@ A code stays in the text in a few cases:
 
 ## Putting it together
 
+<picture class="screen-steps" data-schermata="writing-together">
+  <img alt="The Bulk update form, Edit your activities list. The list title is Release 2.0. The list holds one line written by hand: @Ava and a colon, the task, the #releases channel, the @Moderators role and a link to the release owner. Under the field, the notes on new people and on closing the form. The pointer is on Submit. Then the list that comes out, Release 2.0, with task 1: the owner's name @Ava at the start, #releases and @Moderators as mentions, the release owner as a link." />
+</picture>
+
 A single task can combine all of these:
 
 ```

@@ -1,7 +1,7 @@
 ---
 title: Modificare una lista a mano
 description: Modifica una lista scrivendo il suo testo, per cambiare molte cose insieme o incollare una lista da un'altra parte. Per tutto il resto usa i pulsanti, che sono più semplici e non fanno sbagliare.
-fonte: e6c52dedcf02
+fonte: 9b0be02daccc
 ---
 
 Questa pagina è per quando preferisci cambiare tu il testo di una lista, in **Aggiornamento in blocco** nel canale o in **Modifica la lista** nell'Activity.
@@ -276,6 +276,10 @@ Un codice resta nel testo in pochi casi:
 - una persona il cui nome Discord non ha inviato in tempo quando la form si è aperta. Lascia il codice com'è: la menzione resta.
 
 ## Mettere tutto insieme
+
+<picture class="screen-steps" data-schermata="writing-together">
+  <img alt="La form di Aggiornamento in blocco, Modifica la tua lista attività. Il titolo della lista è Rilascio 2.0. Nella lista c'è una riga scritta a mano: @Ava coi due punti, il task, il canale #rilasci, il ruolo @Moderatori e un link al responsabile del rilascio. Sotto il campo, le note sulle persone nuove e sulla chiusura della form. Il puntatore è su Invia. Poi la lista che ne esce, Rilascio 2.0, col task 1: all'inizio il nome del proprietario @Ava, #rilasci e @Moderatori come menzioni, il responsabile del rilascio come link." />
+</picture>
 
 Un singolo task può combinare tutto questo:
 

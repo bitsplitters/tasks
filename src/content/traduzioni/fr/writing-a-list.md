@@ -1,7 +1,7 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: e6c52dedcf02
+fonte: 9b0be02daccc
 ---
 
 Cette page est pour quand tu préfères modifier toi-même le texte d'une liste, dans **Mise à jour groupée** dans le salon ou dans **Modifier la liste** dans l'Activity.
@@ -276,6 +276,10 @@ Un code reste dans le texte dans quelques cas :
 - une personne dont Discord n'a pas envoyé le nom à temps à l'ouverture du formulaire. Laisse le code tel quel : la mention reste.
 
 ## Tout assembler
+
+<picture class="screen-steps" data-schermata="writing-together">
+  <img alt="Le formulaire de Mise à jour groupée, Modifie ta liste d'activités. Le titre de la liste est Version 2.0. La liste contient une ligne écrite à la main : @Ava avec les deux-points, la tâche, le salon #versions, le rôle @Modérateurs et un lien vers le responsable de la version. Sous le champ, les notes sur les nouvelles personnes et sur la fermeture du formulaire. Le pointeur est sur Envoyer. Puis la liste qui en sort, Version 2.0, avec la tâche 1 : au début le nom du propriétaire @Ava, #versions et @Modérateurs comme mentions, le responsable de la version comme lien." />
+</picture>
 
 Une seule tâche peut combiner tout cela :
 
