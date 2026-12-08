@@ -1,7 +1,7 @@
 ---
 title: Lista di liste
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: 04419419d46a
+fonte: 06f97b73b1e6
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](#in-the-activity) la disponi trascinando le righe.
@@ -128,7 +128,7 @@ Per questo blocco non c'è **Sblocca**: finisce da solo.
 - **+ Gruppo** aggiunge un gruppo e ne apre il nome.
 - **×** toglie una riga. Una lista torna fra quelle non usate; un gruppo lascia le sue liste fuori dai gruppi.
 
-Qui una riga non va mai a capo: su uno schermo stretto un titolo lungo finisce con «…». Ogni titolo ti porta al messaggio della sua lista, anche in un altro canale: Discord chiede conferma prima di uscire dall'Activity.
+Qui una riga non va mai a capo: su uno schermo stretto un titolo lungo finisce con «…», e la ↗ dopo resta in vista. Come nel canale, la ↗ ti porta al messaggio della lista, anche in un altro canale: Discord chiede conferma prima di uscire dall'Activity.
 
 **Salva** resta spento se niente è cambiato o se una regola non torna. Le regole sono quelle di [Quando non si salva](#when-it-doesnt-save); un gruppo senza liste dice perché sulla sua riga. Quando salvi, TTM ridisegna il messaggio nel canale.
 
