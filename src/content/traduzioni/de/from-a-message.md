@@ -1,7 +1,7 @@
 ---
 title: Von der Nachricht zur Aufgabe
 description: "Mach aus einer Nachricht eine Aufgabe einer Liste oder eine neue Liste, über das Apps-Menü der Nachricht."
-fonte: 7e4b1d2b3e76
+fonte: ce7e75e5ef64
 ---
 
 Pläne beginnen oft im Chat: Jemand schreibt, was zu tun ist, und die Nachricht rutscht nach oben weg. TTM macht aus dieser Nachricht eine Aufgabe oder eine ganze Liste, ohne dass du sie von Hand abtippst. Klicke die Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, und öffne **Apps**: Dort findest du **Zu einer Liste hinzufügen** und **Neue Liste aus Nachricht**.
@@ -11,8 +11,8 @@ Beide funktionieren mit jeder Nachricht mit Text, deiner oder der einer anderen 
 ## Zu einer Liste hinzufügen
 
 <picture class="screen-steps">
-  <source media="(max-width: 640px)" srcset="/screens/de/from-message-add-mobile.png" width="454" height="607" />
-  <img src="/screens/de/from-message-add-desktop.png" width="884" height="458" loading="lazy" alt="Mias Nachricht in Discord mit geöffnetem Menü: Apps ist hervorgehoben, und im Menü daneben steht der Mauszeiger auf Zu einer Liste hinzufügen. Danach die Bestätigung, die nur du siehst: Zu Samstagsturnier hinzugefügt, mit einem Button, der die Liste öffnet." />
+  <source media="(max-width: 640px)" srcset="/screens/de/from-message-add-mobile.png" width="454" height="682" />
+  <img src="/screens/de/from-message-add-desktop.png" width="884" height="458" loading="lazy" alt="Mias Nachricht in Discord mit geöffnetem Menü: Apps ist hervorgehoben, und im Menü daneben steht der Mauszeiger auf Zu einer Liste hinzufügen. Danach die Benachrichtigung von TTM im Kanal, Mia: ich habe eine Aufgabe aus einer Nachricht hinzugefügt. Darunter, mit Mia als Autorin, die neue Aufgabe: 5 Nicht vergessen: Pizza fürs Finale bestellen (link)." />
 </picture>
 
 Die Nachricht wird eine Aufgabe am Ende einer Liste des Kanals, mit einem Link zurück zur Nachricht.

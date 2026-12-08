@@ -13,8 +13,8 @@ Both work on any message with text, yours or someone else's. The message stays a
 ## Add to a list
 
 <picture class="screen-steps">
-  <source media="(max-width: 640px)" srcset="/screens/from-message-add-mobile.png" width="454" height="589" />
-  <img src="/screens/from-message-add-desktop.png" width="868" height="458" loading="lazy" alt="Mia's message in Discord with its menu open: Apps is highlighted, and in the menu beside it the pointer is on Add to a list. Then the confirmation only you can see: Added to Saturday tournament, with a button that opens the list." />
+  <source media="(max-width: 640px)" srcset="/screens/from-message-add-mobile.png" width="454" height="625" />
+  <img src="/screens/from-message-add-desktop.png" width="868" height="458" loading="lazy" alt="Mia's message in Discord with its menu open: Apps is highlighted, and in the menu beside it the pointer is on Add to a list. Then TTM's notification in the channel, Mia: I added a task from a message. Below, with Mia as its author, the new task: 5 Don't forget to order pizza for the final (link)." />
 </picture>
 
 The message becomes a task at the bottom of a list in the channel, with a link back to the message.

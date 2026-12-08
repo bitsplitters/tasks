@@ -1,7 +1,7 @@
 ---
 title: Du message à la tâche
 description: "Transforme un message en tâche d'une liste, ou en nouvelle liste, depuis le menu Applications du message."
-fonte: 7e4b1d2b3e76
+fonte: ce7e75e5ef64
 ---
 
 Les plans naissent souvent dans le chat : quelqu'un écrit ce qu'il y a à faire et le message disparaît vers le haut. TTM transforme ce message en tâche, ou en liste entière, sans le recopier à la main. Fais un clic droit sur le message, ou appuie longuement dessus sur ton téléphone, puis ouvre **Applications** : tu y trouves **Ajouter à une liste** et **Créer une liste du message**.
@@ -11,8 +11,8 @@ Les deux fonctionnent avec n'importe quel message contenant du texte, le tien ou
 ## Ajouter à une liste
 
 <picture class="screen-steps">
-  <source media="(max-width: 640px)" srcset="/screens/fr/from-message-add-mobile.png" width="474" height="607" />
-  <img src="/screens/fr/from-message-add-desktop.png" width="930" height="458" loading="lazy" alt="Le message de Mia dans Discord avec son menu ouvert : Applications est en surbrillance et, dans le menu à côté, le pointeur est sur Ajouter à une liste. Puis la confirmation que toi seul vois : Ajouté à Tournoi du samedi, avec un bouton qui ouvre la liste." />
+  <source media="(max-width: 640px)" srcset="/screens/fr/from-message-add-mobile.png" width="474" height="660" />
+  <img src="/screens/fr/from-message-add-desktop.png" width="930" height="458" loading="lazy" alt="Le message de Mia dans Discord avec son menu ouvert : Applications est en surbrillance et, dans le menu à côté, le pointeur est sur Ajouter à une liste. Puis la notification de TTM dans le salon, Mia : j'ai ajouté une tâche à partir d'un message. En dessous, avec Mia comme autrice, la nouvelle tâche : 5 N'oubliez pas de commander les pizzas pour la finale (link)." />
 </picture>
 
 Le message devient une tâche au bas d'une liste du salon, avec un lien de retour vers le message.
@@ -49,7 +49,7 @@ TTM te dit pourquoi, dans un message que toi seul vois :
 
 <picture class="screen-steps">
   <source media="(max-width: 640px)" srcset="/screens/fr/from-message-new-mobile.png" width="454" height="939" />
-  <img src="/screens/fr/from-message-new-desktop.png" width="894" height="546" loading="lazy" alt="Le message de Leo dans Discord, un titre et une liste avec une sous-tâche, avec son menu ouvert : Applications est en surbrillance et le pointeur est sur Créer une liste du message. Puis le formulaire Crée ta liste d'activités, rempli avec le message : le titre Tournoi du samedi et une tâche par ligne, la sous-tâche en retrait et le lien de retour vers le message sur la première tâche." />
+  <img src="/screens/fr/from-message-new-desktop.png" width="894" height="546" loading="lazy" alt="Le message de Leo dans Discord, un titre et une liste avec une sous-tâche, avec son menu ouvert : Applications est en surbrillance et le pointeur est sur Créer une liste du message. Puis le formulaire Crée ta liste d'activités, rempli avec le message : le titre Tournoi du samedi et une tâche par ligne, la sous-tâche en retrait et le lien de retour vers le message sur la première tâche." />
 </picture>
 
 Le message devient une nouvelle liste, une tâche par ligne.

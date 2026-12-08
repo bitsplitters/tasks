@@ -1,6 +1,6 @@
 /*
  * Le immagini di From a message (public/screens/[<prefisso>/]from-message-<funzione>-<misura>.png): per «Add to a
- * list» e per «New list from message» il menu del messaggio col puntatore sulla voce e quello che si apre dopo, dalla
+ * list» e per «New list from message» il menu del messaggio col puntatore sulla voce e quello che appare dopo, dalla
  * pagina src/video/SchermateMessaggio.astro.
  *
  * Con astro dev acceso (npx astro dev --host 127.0.0.1 --port 4321), dalla cartella tasks:
@@ -13,9 +13,9 @@
  * restano nitide anche così. Poi sharp, che arriva con Astro, le riduce a una tavolozza: un quarto del peso, senza
  * differenze che si vedano (prova dell'8/12: 46-73 KB invece di 166-256). Lo script stampa la misura in px CSS di
  * ognuna: sono width e height del <picture> nella pagina della lingua, da riallineare quando cambiano. Quando
- * rifarle: a ogni cambio dei testi del bot che mostrano (il menu App, la conferma, la modale di /create-list), della
- * lista d'esempio di getting-started.md o del messaggio di Mia (messaggio.aggiungi nei testi del sito). --lingua
- * vuole il codice di src/i18n/lingue.ts (es-ES, pt-BR). Servono playwright-core e Chrome, come per
+ * rifarle: a ogni cambio dei testi del bot che mostrano (il menu App, la notifica dell'aggiunta, la modale di
+ * /create-list), della lista d'esempio di getting-started.md o del messaggio di Mia (messaggio.aggiungi nei testi del
+ * sito). --lingua vuole il codice di src/i18n/lingue.ts (es-ES, pt-BR). Servono playwright-core e Chrome, come per
  * scripts/schermate-lista.cjs (PLAYWRIGHT_CORE, CHROME); URL cambia l'indirizzo della pagina.
  */
 const fs = require('node:fs');

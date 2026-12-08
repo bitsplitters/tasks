@@ -1,7 +1,7 @@
 ---
 title: Da mensagem à tarefa
 description: "Transforme uma mensagem em uma tarefa de uma lista, ou em uma lista nova, pelo menu Apps da mensagem."
-fonte: 7e4b1d2b3e76
+fonte: ce7e75e5ef64
 ---
 
 Os planos costumam começar no chat: alguém escreve o que precisa ser feito e a mensagem some para cima. O TTM transforma essa mensagem em uma tarefa, ou em uma lista inteira, sem copiar à mão. Clique com o botão direito na mensagem, ou mantenha-a pressionada no celular, e abra **Apps**: lá você encontra **Adicionar a uma lista** e **Criar lista da mensagem**.
@@ -11,8 +11,8 @@ Os dois funcionam com qualquer mensagem de texto, sua ou de outra pessoa. A mens
 ## Adicionar a uma lista
 
 <picture class="screen-steps">
-  <source media="(max-width: 640px)" srcset="/screens/pt-br/from-message-add-mobile.png" width="454" height="589" />
-  <img src="/screens/pt-br/from-message-add-desktop.png" width="877" height="458" loading="lazy" alt="A mensagem da Mia no Discord com o menu aberto: Apps está destacado e, no menu ao lado, o ponteiro está em Adicionar a uma lista. Depois, a confirmação que só você vê: Adicionado a Torneio de sábado, com um botão que abre a lista." />
+  <source media="(max-width: 640px)" srcset="/screens/pt-br/from-message-add-mobile.png" width="454" height="682" />
+  <img src="/screens/pt-br/from-message-add-desktop.png" width="877" height="458" loading="lazy" alt="A mensagem da Mia no Discord com o menu aberto: Apps está destacado e, no menu ao lado, o ponteiro está em Adicionar a uma lista. Depois, a notificação do TTM no canal, Mia: adicionei uma tarefa a partir de uma mensagem. Embaixo, com a Mia como autora, a tarefa nova: 5 Não esqueçam de pedir pizza para a final (link)." />
 </picture>
 
 A mensagem vira uma tarefa no fim de uma lista do canal, com um link de volta para a mensagem.
