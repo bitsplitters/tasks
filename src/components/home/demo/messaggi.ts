@@ -48,12 +48,30 @@ function td(md: string, stato: Stato, classe = 'ui-td'): string {
 }
 
 /**
- * Un embed del bot (TTMEmbed.getStandardEmbed), con la sola descrizione: la barra verde del bot, o quella gialla di un
- * avviso (TTMEmbed.avviso).
+ * Un embed del bot (TTMEmbed.getStandardEmbed), con la descrizione: la barra verde del bot, o quella gialla di un
+ * avviso (TTMEmbed.avviso). Col `piede`, il testo sotto (getStandardWithFooter), senza Markdown, come in Discord.
  */
-function embed(md: string, stato: Stato, barra: 'verde' | 'gialla' = 'verde'): string {
+function embed(md: string, stato: Stato, barra: 'verde' | 'gialla' = 'verde', piede?: string): string {
   const gialla = barra === 'gialla' ? ' data-barra="gialla"' : '';
-  return `<div class="sc-embed ui-emb"${gialla}>${td(md, stato)}</div>`;
+  const sotto = piede === undefined ? '' : `<p class="ui-embpiede">${escape(piede)}</p>`;
+  return `<div class="sc-embed ui-emb"${gialla}>${td(md, stato)}${sotto}</div>`;
+}
+
+/**
+ * La risposta di /create-list con la legenda accesa (TaskListCmd.testoDellaLegenda): come si scrive una lista,
+ * l'invito all'Activity dove l'Activity si apre, il Tutorial e la Guida in More; poi i separatori e il piede dell'embed,
+ * e Create your list e Tutorial (CreateListUI.getCreateListButton). La demo non la mostra: la usano le immagini del
+ * sito (src/video/SchermateFunzioni.astro).
+ */
+export function htmlDellaLegenda(stato: Stato): string {
+  const invito = `${testo('tasklist.activity.try', emoji('activity_blue'))}\n\n`;
+  const legenda = testo('tasklist.legend', emoji('doc_blue'), emoji('other_blue'), invito);
+  const tasti: Tasto[] = [
+    { id: 'create', stile: 'primario', nome: testo('tasklist.btn.create') },
+    { id: 'tutorial', stile: 'secondario', nome: testo('tasklist.btn.tutorial') },
+  ];
+  return embed(`${legenda.trimEnd()}\n\n${emoji('separator').repeat(3)}`, stato, 'verde', testo('embed.footer.text')) +
+    `<div class="ui-tasti">${tasti.map(htmlDelTasto).join('')}</div>`;
 }
 
 /**
@@ -146,10 +164,13 @@ function sezione(titolo: string, voci: string[], stato: Stato): string {
  * le azioni sono Unlock, accesa, e Download, senza Seal e Delete: a bloccarla può essere solo chi guarda, che ha aperto
  * una modale. Dopo Unlock il pannello si ridisegna con l'esito in cima e il suo divisore. In fondo uno spazio e la chiusura dei pannelli V2 (TTMEmbed.chiusuraV2): le tre emoji dei
  * separatori, il footer in grigio.
+ *
+ * `comeNelBot` è per le immagini del sito (src/video/SchermateFunzioni.astro): il pannello com'è nel bot, senza
+ * l'avviso della demo e coi pulsanti accesi.
  */
-export function htmlDelPannello(stato: Stato, dopoLoSblocco = false): string {
+export function htmlDelPannello(stato: Stato, dopoLoSblocco = false, comeNelBot = false): string {
   const spento = (id: string, nome: string, icona: string, stile: Stile = 'primario'): Tasto =>
-    ({ id, stile, nome: testo(nome), icona, spento: true });
+    ({ id, stile, nome: testo(nome), icona, spento: !comeNelBot });
   const info = [
     voceDelleNews(stato),
     voce(spento('guide', 'tasklist.btn.other.guide', 'doc'), testo('tasklist.btn.other.guide.desc'), stato),
@@ -175,7 +196,7 @@ export function htmlDelPannello(stato: Stato, dopoLoSblocco = false): string {
     : '';
   const chiusura = `${emoji('separator').repeat(3)}
 -# ${testo('embed.footer.text')}`;
-  return `<div class="ui-cont">${riquadroAvviso(avvisoIllustrativo())}${esito}` +
+  return `<div class="ui-cont">${comeNelBot ? '' : riquadroAvviso(avvisoIllustrativo())}${esito}` +
     `${sezione(testo('tasklist.btn.other.section.info'), info, stato)}${LINEA_GRANDE}` +
     `${sezione(intestazioneAzioni(stato), azioni, stato)}` +
     `<div class="ui-spazio"></div>${td(chiusura, stato)}</div>`;

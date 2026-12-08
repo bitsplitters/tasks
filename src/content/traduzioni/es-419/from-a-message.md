@@ -1,7 +1,7 @@
 ---
 title: Del mensaje a la tarea
 description: "Convierte un mensaje en una tarea de una lista, o en una lista nueva, desde el menú Aplicaciones del mensaje."
-fonte: 4c9c68b3e94c
+fonte: 2a294d88943c
 ---
 
 Los planes suelen empezar en el chat: alguien escribe lo que hay que hacer y el mensaje se pierde hacia arriba. TTM convierte ese mensaje en una tarea, o en una lista entera, sin copiarlo a mano. Haz clic con el botón derecho en el mensaje, o mantenlo pulsado en el celular, y abre **Aplicaciones**: ahí encuentras **Añadir a una lista** y **Crear lista desde mensaje**.
@@ -10,9 +10,8 @@ Ambos funcionan con cualquier mensaje con texto, tuyo o de otra persona. El mens
 
 ## Añadir a una lista
 
-<picture class="screen-steps">
-  <source media="(max-width: 640px)" srcset="/screens/es-419/from-message-add-mobile.png" width="454" height="607" />
-  <img src="/screens/es-419/from-message-add-desktop.png" width="885" height="458" loading="lazy" alt="El mensaje de Mia en Discord con su menú abierto: Aplicaciones está resaltado y, en el menú de al lado, el puntero está sobre Añadir a una lista. Después, la confirmación que solo ves tú: Añadido a Torneo del sábado, con un botón que abre la lista." />
+<picture class="screen-steps" data-schermata="from-message-add">
+  <img alt="El mensaje de Mia en Discord con su menú abierto: Aplicaciones está resaltado y, en el menú de al lado, el puntero está sobre Añadir a una lista. Después, la confirmación que solo ves tú: Añadido a Torneo del sábado, con un botón que abre la lista." />
 </picture>
 
 El mensaje se convierte en una tarea al final de una lista del canal, con un enlace de vuelta al mensaje.
@@ -47,9 +46,8 @@ TTM te dice por qué, en un mensaje que solo ves tú:
 
 ## Crear lista desde mensaje
 
-<picture class="screen-steps">
-  <source media="(max-width: 640px)" srcset="/screens/es-419/from-message-new-mobile.png" width="454" height="939" />
-  <img src="/screens/es-419/from-message-new-desktop.png" width="885" height="546" loading="lazy" alt="El mensaje de Leo en Discord, un título y una lista con una subtarea, con su menú abierto: Aplicaciones está resaltado y el puntero está sobre Crear lista desde mensaje. Después, el formulario Crea tu lista de actividades, rellenado con el mensaje: el título Torneo del sábado y una tarea por línea, la subtarea con sangría y el enlace de vuelta al mensaje en la primera tarea." />
+<picture class="screen-steps" data-schermata="from-message-new">
+  <img alt="El mensaje de Leo en Discord, un título y una lista con una subtarea, con su menú abierto: Aplicaciones está resaltado y el puntero está sobre Crear lista desde mensaje. Después, el formulario Crea tu lista de actividades, rellenado con el mensaje: el título Torneo del sábado y una tarea por línea, la subtarea con sangría y el enlace de vuelta al mensaje en la primera tarea." />
 </picture>
 
 El mensaje se convierte en una lista nueva, una tarea por línea.

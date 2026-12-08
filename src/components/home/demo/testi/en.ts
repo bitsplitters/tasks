@@ -297,4 +297,35 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.names.legend.rules.create':
     'People: add them using the **Owner** and **Tag** buttons once the list exists. [How to write the list]' +
     '(https://tasks.bitsplitters.app/docs/writing-a-list/#people-roles-and-channels-by-name)',
+  // /create-list: la legenda, l'invito all'Activity e i due pulsanti (le immagini del sito)
+  'tasklist.legend':
+    '## How to write your list\nEach line starting with `-` is a task. Add spaces before the `-` to create a ' +
+    'subtask.\n```\n- Do the shopping\n  - Buy milk\n  - Buy bread\n- Book the dentist\n```\n\n{2}Is this your ' +
+    'first list? Follow the **Tutorial** to quickly learn the main features of Team Tasks Manager. All the ' +
+    'information is always at hand in {1} **More** → {0} **Guide**.',
+  'tasklist.activity.try':
+    'Press {0} and try Activity mode: smoother and free from the limits of text channels, ideal for longer or ' +
+    'collaborative work sessions.',
+  'tasklist.btn.create': 'Create your list',
+  'tasklist.btn.tutorial': 'Tutorial',
+  // I comandi di TTM nel menu dei comandi di Discord (le immagini del sito): i nomi nella lingua di Discord
+  'beta.name': 'beta',
+  'beta.description': 'What being in beta means for you',
+  'tasklist.name': 'create-list',
+  'tasklist.description': 'Create and manage a new task list',
+  'help.name': 'help',
+  'help.description': 'Starting point',
+  'my.name': 'my',
+  'my.timezone.name': 'timezone',
+  'my.timezone.description': 'Your time zone, the same in every server',
+  'news.name': 'news',
+  'news.description': 'Read the latest Team Tasks Manager news',
+  // Il messaggio diretto del promemoria, con Done e Snooze (le immagini del sito)
+  'reminder.dm.btn.done': 'Done',
+  'reminder.dm.slct.snooze': 'Snooze for…',
+  'reminder.dm.slct.snooze.15m': '15 minutes',
+  'reminder.dm.slct.snooze.1h': '1 hour',
+  'reminder.dm.slct.snooze.3h': '3 hours',
+  'reminder.dm.slct.snooze.1d': '1 day',
+  'reminder.dm.snoozed': '⏰ I\'ll remind you again {0}.',
 });

@@ -8,6 +8,15 @@ order: 1
 
 Once a list exists, TTM shows a **check selector** and **two rows of buttons** beneath it. Almost nothing here needs a command: you just click. The first row acts on the whole list, and it is explained here. The second row acts on a single task: see [Editing a task in the channel](/docs/channel-tasks/).
 
+<picture class="screen-steps" data-schermata="list-map">
+  <img alt="The Saturday tournament list in Discord, with four numbered marks on the left. 1 groups the help line under the tasks and the progress bar, 2 points to the check selector, Tick a task, 3 to the first row of buttons, from Activity to More, and 4 to the second row, from Nudge to Webhook." />
+</picture>
+
+1. [Under the list](#under-the-list) — the help line and the progress bar.
+2. [The check selector](#the-check-selector) — tick a task, or pick the one a button acts on.
+3. [Row 1](#row-1--acts-on-the-whole-list) — acts on the whole list, [More](#whats-inside-more) included.
+4. [Row 2](#row-2--acts-on-a-single-task) — acts on a single task.
+
 ## Under the list
 
 The list ends with a thin **progress bar**: the share of ticked boxes, tasks and subtasks alike, in steps of 5%. It moves as soon as one box is ticked, and it is full only when every box is. A sealed list keeps it, showing where the list ended.
@@ -20,7 +29,11 @@ While the list is in the [Activity](/docs/activity/), the line says so, and **Jo
 
 ## The check selector
 
-Above the buttons sits the **check selector**: the drop-down menu that shows the list's title. A list with more than 25 tasks has two menus, each labelled with the position of its last task. Use it to:
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="The check selector under the list, Tick a task, is open: the pointer is on 1 Book the voice channels. Then the list with that task ticked and greyed out, and the green bar that starts to fill." />
+</picture>
+
+Above the buttons sits the **check selector**: the drop-down menu that says *Tick a task*. A list with more than 25 tasks has two menus: each also shows the position of its last task, for example *Tick a task · ...25*. Use it to:
 
 1. **Mark tasks done or open** — tick a task to complete it, untick it to reopen it. Its checkbox shows <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> or <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />.
 2. **Pick the task that an active button acts on** (see [the second row](/docs/channel-tasks/#the-second-row)).
@@ -62,6 +75,10 @@ The bot asks you in a message that only you can see: **Reopen**, **New date** or
 If someone locks or seals the list before you confirm, nothing changes: see [When the list is locked](#when-the-list-is-locked).
 
 ### What's inside More
+
+<picture class="screen-steps" data-schermata="channel-more">
+  <img alt="The pointer on More, the last button of the first row. Then the panel only you can see: Info, with the latest news, already read, and the Guide; Actions on the list Saturday tournament, with Clone, Download, Seal and Delete, each with what it does and its button." />
+</picture>
 
 Discord allows five buttons per row, so the actions you need less often sit in a panel that only you can see. It has two sections, **Info** first and **Actions** after, and shows only the entries you can use:
 

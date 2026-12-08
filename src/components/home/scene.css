@@ -112,6 +112,19 @@
   font-size: .85em; padding: 0 .2em; color: inherit; white-space: pre;
   background: #2b2c3a; border: 1px solid #3e3f4e; border-radius: calc(4 * var(--u));
 }
+/* Il codice nei testi del bot (un embed, un TextDisplay), come in Discord: in linea con lo stesso fondo e lo stesso bordo
+   del numero, gli spazi tenuti (il numero del task nel promemoria è «`4 `»); il blocco (```) a capo dove serve, largo
+   al più il 90% del testo che lo contiene. */
+:where(.ui-td) code {
+  font-size: .85em; padding: 0 .2em; white-space: pre-wrap;
+  background: #2b2c3a; border: 1px solid #3e3f4e; border-radius: calc(4 * var(--u));
+}
+:where(.ui-td) .sc-pre code { font-size: inherit; padding: 0; background: none; border: 0; }
+.sc-pre {
+  max-width: 90%; margin: calc(6 * var(--u)) 0 0; padding: calc(7 * var(--u)); white-space: pre-wrap;
+  font-size: calc(14 * var(--u)); line-height: calc(18 * var(--u)); color: var(--dc-text);
+  background: #2b2c3a; border: 1px solid #3e3f4e; border-radius: calc(4 * var(--u));
+}
 .sc-text { padding-left: .25em; overflow-wrap: anywhere; }
 .sc-emoji { width: 1.375em; height: 1.375em; object-fit: contain; }
 /* Un'emoji scritta nel testo (markdown.ts) sta sulla riga, come in Discord: nei task, nel testo di una modale, di un
@@ -401,6 +414,11 @@ textarea.ui-minput {
    quello di un messaggio, come in Discord. */
 .ui-emb[data-barra="gialla"] { border-left-color: #ff0; }
 .ui-emb .ui-td { font-size: calc(14 * var(--u)); line-height: calc(18 * var(--u)); }
+/* Il piede dell'embed (getStandardWithFooter): piccolo e semigrassetto, come embedFooterText di Discord. */
+.ui-embpiede {
+  margin-top: calc(8 * var(--u)); font-size: calc(12 * var(--u)); line-height: calc(16 * var(--u)); font-weight: 500;
+  color: var(--dc-text);
+}
 .ui-tasti { display: flex; flex-wrap: wrap; gap: calc(8 * var(--u)); margin-top: calc(8 * var(--u)); }
 .sc-btn.ui-scritta { width: auto; padding: 0 calc(16 * var(--u)); font-size: calc(14 * var(--u)); font-weight: 500; }
 .sc-btn.ui-verde { background: #248046; }

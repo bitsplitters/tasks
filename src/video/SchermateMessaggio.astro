@@ -4,7 +4,7 @@
  * delle due funzioni del menu App del messaggio ci sono due scene: il menu aperto sul messaggio, col puntatore sulla
  * voce del comando, e quello che si apre dopo. Per «Add to a list» è la conferma che vede solo chi ha agito, per «New
  * list from message» la modale di /create-list precompilata. Come Schermate.astro esiste solo con `astro dev`; le
- * schermate le fa scripts/schermate-messaggio.cjs.
+ * schermate le fa scripts/schermate.cjs (--pagina schermate-messaggio), col nome del file in data-composto.
  *
  *   /schermate-messaggio[/it]
  *
@@ -239,7 +239,7 @@ const COMPOSIZIONI = [
   </head>
   <body>
     {COMPOSIZIONI.map((c) => ['desktop', 'mobile'].map((m) => (
-      <div class="fm-comp" data-composto={`${c.k}-${m}`} data-misura={m} set:html={c.a + c.b} />
+      <div class="fm-comp" data-composto={`from-message-${c.k}-${m}`} data-misura={m} set:html={c.a + c.b} />
     )))}
     <script>
       // Il sottomenu accanto ad App, col primo comando alla sua altezza; il puntatore sul comando scelto; la scena del

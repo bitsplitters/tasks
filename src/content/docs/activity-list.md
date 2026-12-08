@@ -32,6 +32,10 @@ When a tick is refused, a bubble on the box tells you why: a task with an owner 
 
 ## The panel of a task
 
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="The list in the Activity, with the pointer on the text of task 4, Stream the final. Then the panel of that task with Reminder blue: a note that saving makes you the owner, since the task has none, the date and the time ten minutes from now, the time zone Rome, Italy, and Save." />
+</picture>
+
 **Tap the text of a task** to open its panel, titled *Choose what to change in task …*. It has the buttons of the channel's second row, **Nudge**, **Owner**, **Tag**, **Reminder** and **Webhook**, and **Content**, which exists only here: in the channel, a task's text is changed or deleted in **Bulk update**. **Nudge** is a tap, explained below; each of the others cycles through three colors:
 
 - <span class="c-grey">Grey</span> — off.

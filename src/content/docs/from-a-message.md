@@ -12,9 +12,8 @@ Both work on any message with text, yours or someone else's. The message stays a
 
 ## Add to a list
 
-<picture class="screen-steps">
-  <source media="(max-width: 640px)" srcset="/screens/from-message-add-mobile.png" width="454" height="589" />
-  <img src="/screens/from-message-add-desktop.png" width="868" height="458" loading="lazy" alt="Mia's message in Discord with its menu open: Apps is highlighted, and in the menu beside it the pointer is on Add to a list. Then the confirmation only you can see: Added to Saturday tournament, with a button that opens the list." />
+<picture class="screen-steps" data-schermata="from-message-add">
+  <img alt="Mia's message in Discord with its menu open: Apps is highlighted, and in the menu beside it the pointer is on Add to a list. Then the confirmation only you can see: Added to Saturday tournament, with a button that opens the list." />
 </picture>
 
 The message becomes a task at the bottom of a list in the channel, with a link back to the message.
@@ -49,9 +48,8 @@ TTM tells you why, in a message only you can see:
 
 ## New list from message
 
-<picture class="screen-steps">
-  <source media="(max-width: 640px)" srcset="/screens/from-message-new-mobile.png" width="454" height="939" />
-  <img src="/screens/from-message-new-desktop.png" width="868" height="546" loading="lazy" alt="Leo's message in Discord, a title and a list with a subtask, with its menu open: Apps is highlighted, and the pointer is on New list from message. Then the Create your activities list form, filled in with the message: the title Saturday tournament and one task per line, the subtask indented and the link back to the message on the first task." />
+<picture class="screen-steps" data-schermata="from-message-new">
+  <img alt="Leo's message in Discord, a title and a list with a subtask, with its menu open: Apps is highlighted, and the pointer is on New list from message. Then the Create your activities list form, filled in with the message: the title Saturday tournament and one task per line, the subtask indented and the link back to the message on the first task." />
 </picture>
 
 The message becomes a new list, one task per line.

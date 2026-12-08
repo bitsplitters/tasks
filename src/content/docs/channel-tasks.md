@@ -123,6 +123,10 @@ This matters most in live editing of tags or owner: on desktop, each click outsi
 
 ## Reminder
 
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Reminder, the fourth button of the second row, is blue, and the check selector open above it says Edit reminder: the pointer is on 4 Stream the final. Then the Set reminder for task 4 form, filled in with ten minutes from now: day, month, year, time and the time zone Europe/Rome." />
+</picture>
+
 Click **Reminder** <img class="inline-ic" src="/icons/alertW.png" alt="" /> until it turns **blue**. Then pick the task from the check selector: one that isn't ticked yet. TTM opens the **When** form, titled *Set reminder for task …*:
 
 | Field | Format | Notes |

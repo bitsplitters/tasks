@@ -34,6 +34,10 @@ TTM needs an official time-zone name like `Europe/Rome`. Look yours up on the **
 
 When the time comes, TTM reminds the task's owner. The reminder shows the task, the date it was due for and a button that jumps straight to the list.
 
+<picture class="screen-steps" data-schermata="reminder-dm">
+  <img alt="A direct message from TTM: the text of the task, Stream the final, then a card with the server Game Night, the list Saturday tournament, task 4 in bold and when it was due, two minutes ago. Under it are Done, a button with the name of the list that opens it, and the Snooze for… menu, open, with the pointer on 1 hour. Then the same message after the choice: I'll remind you again in 1 hour, and only the button to the list." />
+</picture>
+
 - If the owner is a **person**, the reminder is a **direct message**.
 - If the owner is a **role**, it is a **message in the list's channel** that mentions the role, as a reply to the list. Discord notifies everyone who has that role and can see the channel.
 

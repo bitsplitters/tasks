@@ -8,13 +8,26 @@ import { discord } from '../../scene-data.ts';
 import { ADESSO, dataDelCanale } from '../modello.ts';
 import { OCCHIO } from './comune.ts';
 
+/** L'avatar e l'intestazione del bot con l'ora, poi il contenuto com'è. */
+function delBot(html: string, ora = ADESSO): string {
+  return '<img class="sc-avatar" src="/icons/ttm-avatar.png" alt="">' +
+    '<p class="sc-mhead"><span class="sc-name">Team Tasks Manager</span><span class="sc-app">APP</span>' +
+    `<span class="sc-time">${dataDelCanale(ora, 't')}</span></p><div class="ui-effcorpo">${html}</div>`;
+}
+
 /** Il messaggio in HTML: l'intestazione del bot con l'ora, il contenuto com'è, il piede di Discord. */
 export function htmlDellEffimero(html: string): string {
-  return '<div class="sc-msg ui-eff"><img class="sc-avatar" src="/icons/ttm-avatar.png" alt="">' +
-    '<p class="sc-mhead"><span class="sc-name">Team Tasks Manager</span><span class="sc-app">APP</span>' +
-    `<span class="sc-time">${dataDelCanale(ADESSO, 't')}</span></p><div class="ui-effcorpo">${html}</div>` +
+  return `<div class="sc-msg ui-eff">${delBot(html)}` +
     `<p class="ui-effpiede">${OCCHIO}<span>${discord().soloTu}</span><span aria-hidden="true">•</span>` +
     `<button type="button" class="ui-effvia" data-k="eph-dismiss">${discord().dismiss}</button></p></div>`;
+}
+
+/**
+ * Un messaggio di TTM che vedono tutti, come la risposta di /create-list: lo stesso, senza il piede di Discord. `ora`
+ * è quella del messaggio, adesso se non si dice.
+ */
+export function htmlDelMessaggioDelBot(html: string, ora = ADESSO): string {
+  return `<div class="sc-msg ui-eff">${delBot(html, ora)}</div>`;
 }
 
 /**

@@ -17,6 +17,10 @@ That button invites Team Tasks Manager to your server. Keep the permissions it a
 
 ## 2. Create your first list
 
+<picture class="screen-steps" data-schermata="create-list-command">
+  <img alt="Discord's command menu, opened by typing / in the message box: under Team Tasks Manager, the pointer is on /create-list, Create and manage a new task list. Then TTM's reply: How to write your list, with an example list, an invitation to try the Activity and a pointer to the Tutorial and to More → Guide, and two buttons, Create your list and Tutorial." />
+</picture>
+
 Type `/` in the message box and pick the command, or start typing its name:
 
 ```
@@ -25,7 +29,13 @@ Type `/` in the message box and pick the command, or start typing its name:
 
 If your Discord is in another language, the command has a translated name: in Italian it is `/crea-lista`. Every name is in [Commands reference](/docs/commands/#command-names-in-your-language).
 
-TTM replies with a short explanation of how to write a list and a **Create your list** button. Click it: a form opens with two fields, the **list title** and the **list of activities**. Write one activity per line, each starting with a dash `-`. For example, with the title *Saturday tournament*:
+TTM replies with a short explanation of how to write a list and a **Create your list** button.
+
+<picture class="screen-steps" data-schermata="create-list-form">
+  <img alt="The bottom of TTM's reply, with the pointer on Create your list. Then the Create your activities list form, filled in with the example below: the title Saturday tournament and one task per line, each starting with a dash, Collect the sign-ups and Seed the teams indented as subtasks of Prepare the brackets." />
+</picture>
+
+Click it: a form opens with two fields, the **list title** and the **list of activities**. Write one activity per line, each starting with a dash `-`. For example, with the title *Saturday tournament*:
 
 ```
 - Book the voice channels
@@ -63,13 +73,21 @@ Now pick where to work on it. The list is the same in both places, and it is [in
 
 ### Tick a task
 
-Under the list there is the **check selector**, a drop-down menu that shows the list's title, and two rows of buttons. Open the menu and pick a task: its box changes from <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> to <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />, and the list updates for everyone. Pick it again to reopen it.
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="The check selector under the list, Tick a task, is open: the pointer is on 1 Book the voice channels. Then the list with that task ticked and greyed out, and the green bar that starts to fill." />
+</picture>
+
+Under the list there is the **check selector**, a drop-down menu that says *Tick a task*, and two rows of buttons. Open the menu and pick a task: its box changes from <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> to <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />, and the list updates for everyone. Pick it again to reopen it.
 
 Ticking a group ticks its subtasks too. Depending on your [settings](/docs/configuration/), TTM may also post a short notice under the list and record the change in a timeline thread.
 
 <div class="callout"><div class="callout-t">Can't tick a task?</div>Every button in the second row must be <strong>off</strong>: if one is blue or red, picking a task applies that button's action instead. And a task with an owner can be ticked only by its owner, and by whoever has <em>Manage messages</em> on the channel.</div>
 
 ### Set a reminder
+
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Reminder, the fourth button of the second row, is blue, and the check selector open above it says Edit reminder: the pointer is on 4 Stream the final. Then the Set reminder for task 4 form, filled in with ten minutes from now: day, month, year, time and the time zone Europe/Rome." />
+</picture>
 
 In the second row:
 
@@ -85,6 +103,10 @@ Every button under the list: [The list in the channel](/docs/the-task-list/) and
 
 ## <img class="place-ic is-activity" src="/icons/activity.png" alt="" />4. In the Activity
 
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="The list in the channel, with the pointer on Activity, the first button under it. Then the Activity window with the same list: a box to tap for each task, the two people in the list at the top and, under the list, its buttons and the reminder to leave with Exit." />
+</picture>
+
 In the Activity you work on the list in a window inside Discord, with boxes and panels instead of menus. Press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, the first button under the list. The others in the channel can join you there. You can also start from Discord's App Launcher or from a voice call: see [Four ways in](/docs/activity/#four-ways-in).
 
 ### Tick a task
@@ -92,6 +114,10 @@ In the Activity you work on the list in a window inside Discord, with boxes and 
 Tap a task's box. The list updates for everyone in the window, and a group ticks its subtasks too.
 
 ### Set a reminder
+
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="The list in the Activity, with the pointer on the text of task 4, Stream the final. Then the panel of that task with Reminder blue: a note that saving makes you the owner, since the task has none, the date and the time ten minutes from now, the time zone Rome, Italy, and Save." />
+</picture>
 
 Tap the text of a task that is not ticked yet: its panel opens. Tap **Reminder** <img class="inline-ic" src="/icons/alertW.png" alt="" /> once: it turns **blue**, and the date, the time and the time zone appear, set to ten minutes from now in your device's time zone. Tap **Save**.
 

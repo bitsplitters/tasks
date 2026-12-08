@@ -78,6 +78,16 @@ test('gli a capo, la riga -# e le voci di un elenco', () => {
   assert.equal(md('*Cancel* or ✕'), '<em>Cancel</em> or ✕');
 });
 
+test('il blocco di codice: un blocco, col testo com\'è, senza la lingua e gli a capo attorno (la legenda di /create-list)', () => {
+  const pre = (codice: string) => `<pre class="sc-pre"><code>${codice}</code></pre>`;
+  // Come un blocco della riga -#: la riga prima finisce da sé, la riga vuota dopo resta una riga vuota.
+  assert.equal(md('a\n```\n- x\n  - y\n```\n\nb'), `a${pre('- x\n  - y')}<br>b`);
+  assert.equal(md('```js\nlet x\n```'), pre('let x'));
+  assert.equal(md('```x```'), pre('x'));
+  assert.equal(md('```\n<@1181730456203947581> **b** `c`\n```'), pre('&lt;@1181730456203947581&gt; **b** `c`'));
+  assert.doesNotMatch(markdown('```x```', C, true), /<pre/);
+});
+
 test("in mezzo a una riga, come il testo di un task nell'embed, niente blocchi", () => {
   assert.equal(markdown('- **x**', C, true), '- <strong>x</strong>');
   assert.equal(markdown('-# x', C, true), '-# x');

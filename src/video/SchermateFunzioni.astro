@@ -1,0 +1,487 @@
+---
+/*
+ * Le immagini delle funzionalità (spec 2026-12-08-immagini-delle-funzionalita-design.md, nel repo team-tasks-manager):
+ * per ogni funzione due scene, dove si clicca, col puntatore, e quello che si apre. Come SchermateMessaggio.astro esiste
+ * solo con `astro dev`; le immagini le fa scripts/schermate.cjs, in public/screens/[<prefisso>/]<nome>-<misura>.png.
+ *
+ *   /schermate-funzioni[/it]
+ *
+ * Le scene sono quelle della demo della home, coi testi del bot nella lingua della pagina e la lista d'esempio di
+ * Getting started: ChannelScene e ActivityScene per il canale e l'Activity, i pezzi di demo/ (messaggi, modali) per il
+ * resto. Gli stati che la demo dà col DOM (il selettore aperto, un pulsante blu) li mette lo script in fondo, con le
+ * funzioni della demo (scene-dom.ts); poi il puntatore sull'elemento da cliccare, che prende il passaggio del mouse
+ * (.is-hover). Ogni funzione ha due composizioni: larga, le due scene affiancate; stretta, per il telefono, una sopra
+ * l'altra, con la seconda che copre un poco la coda della prima. Lo sfondo resta trasparente: le scene sono scure come
+ * Discord in tutti e due i temi del sito.
+ */
+import '../components/home/scene.css';
+import ActivityScene from '../components/home/ActivityScene.astro';
+import ChannelScene from '../components/home/ChannelScene.astro';
+import { modaleDelPromemoria } from '../components/home/demo/componenti.ts';
+import { usaLingua } from '../components/home/demo/lingua.ts';
+import { markdown } from '../components/home/demo/markdown.ts';
+import { htmlDellaLegenda, htmlDelPannello } from '../components/home/demo/messaggi.ts';
+import { statoIniziale, type Lista } from '../components/home/demo/modello.ts';
+import { campiDelPromemoria } from '../components/home/demo/regole.ts';
+import { contestoDelCanale } from '../components/home/demo/righe.ts';
+import { testo } from '../components/home/demo/testi.ts';
+import { htmlDelMessaggioDelBot, htmlDellEffimero } from '../components/home/demo/ui/effimero.ts';
+import { htmlDellaModale, type Modale } from '../components/home/demo/ui/modale.ts';
+import { LINGUE_PUBBLICATE, type Lingua } from '../i18n/lingue.ts';
+import { esempioDi, listaDEsempio } from './lista-d-esempio.ts';
+import { htmlDelMenuDeiComandi } from './menu-dei-comandi.ts';
+import { htmlDelMessaggioDiretto } from './messaggio-diretto.ts';
+
+export function getStaticPaths() {
+  return LINGUE_PUBBLICATE.map((l) => ({ params: { lingua: l.prefisso || undefined }, props: { lingua: l.codice } }));
+}
+
+const { lingua } = Astro.props as { lingua: Lingua };
+usaLingua(lingua);
+
+const lista = listaDEsempio(lingua);
+/** La lista coi task fatti alle posizioni date. */
+const conFatti = (...pos: string[]): Lista => ({
+  ...lista,
+  tasks: lista.tasks.map((t) => (pos.includes(t.pos.sub ? `${t.pos.main}.${t.pos.sub}` : String(t.pos.main))
+    ? { ...t, fatto: true } : t)),
+});
+
+/**
+ * Una scena. Il canale: la lista nel messaggio del bot, senza l'intestazione del messaggio; `prepara` dice gli stati da
+ * mettere col DOM (`menu`, il selettore aperto; `<tasto>:<colore>`, un pulsante della seconda riga acceso), `punta`
+ * l'elemento sotto il puntatore e `modo` dove sta la punta: poco dopo la scritta (`testo`) o sull'icona (`icona`).
+ * L'Activity: la finestra di Discord con la pagina, senza il canale sotto; `prepara` dice `pannello:<task>`, il
+ * pannello aperto, e `<tasto>:<colore>`, un suo pulsante acceso con la sua azione nell'area. L'HTML: un pezzo già
+ * composto, come il messaggio del bot, una modale o il menu dei comandi, anche lui col suo puntatore.
+ */
+interface Puntata { prepara?: string; punta?: string; modo?: 'testo' | 'icona' }
+type Scena =
+  | ({ tipo: 'canale'; lista: Lista } & Puntata)
+  | ({ tipo: 'activity'; lista: Lista } & Puntata)
+  | ({ tipo: 'html'; html: string; classe: string } & Omit<Puntata, 'prepara'>);
+
+/** La modale da sola, senza il velo: la scena è la modale. */
+const modale = (m: Modale): Scena => ({ tipo: 'html', classe: 'sf-modale', html: htmlDellaModale(m, 1) });
+
+/** La risposta di /create-list con la legenda, che è accesa di default: un messaggio di TTM che vedono tutti. */
+const risposta = htmlDelMessaggioDelBot(htmlDellaLegenda(statoIniziale(lista)));
+
+/** La modale di Create your list, compilata col titolo e il testo della lista d'esempio (TaskListMdlCreate). */
+function modaleDellaCreazione(): Scena {
+  const { titolo, righe } = esempioDi(lingua);
+  const testoDellaLista = righe.map((r) => `${r.sub ? '  - ' : '- '}${r.testo}`).join('\n');
+  return modale({
+    titolo: testo('tasklist.modal.create.title'),
+    campi: [
+      {
+        tipo: 'testo', id: 'title', etichetta: testo('tasklist.modal.create.txt.title.label'), valore: titolo,
+        obbligatorio: true, max: 90,
+      },
+      {
+        tipo: 'testo', id: 'list', etichetta: testo('tasklist.modal.create.txt.list.label'), valore: testoDellaLista,
+        obbligatorio: true, paragrafo: true,
+      },
+      {
+        tipo: 'testoFisso',
+        html: markdown(`-# ${testo('tasklist.modal.names.legend.rules.create')}`, contestoDelCanale(statoIniziale(lista))),
+      },
+    ],
+  });
+}
+
+/** I campi del promemoria che il bot propone per il task: adesso più dieci minuti, l'ora fissa della demo. */
+function campiProposti(pos: string) {
+  const campi = campiDelPromemoria(statoIniziale(lista), pos);
+  if ('tipo' in campi) throw new Error(`il task ${pos} non prende un promemoria`);
+  return campi;
+}
+
+interface Composizione {
+  /** Il nome dei file: <nome>-desktop.png e <nome>-mobile.png. */
+  nome: string;
+  a: Scena;
+  b: Scena;
+  /**
+   * Sul telefono la seconda scena copre gli ultimi 44 px della prima. Con `puntatore` la copre fin sotto il puntatore:
+   * quando sotto non c'è niente che serva, e la prima è alta, come l'Activity intera, o quando il pulsante da
+   * premere è l'ultima cosa della prima. Con un numero, quei px: meno di 44 quando in fondo alla prima c'è un pezzo del
+   * passaggio, come il pulsante acceso della seconda riga o la «/» nel campo del messaggio.
+   */
+  copre?: 'puntatore' | number;
+}
+
+const COMPOSIZIONI: Composizione[] = [
+  {
+    nome: 'create-list-command',
+    // Il puntatore nella riga, dopo la descrizione: sul nome coprirebbe la descrizione.
+    a: {
+      tipo: 'html', classe: 'sf-comandi', html: htmlDelMenuDeiComandi('create-list'),
+      punta: '[data-k="cmd-create-list"] .mc-desc', modo: 'testo',
+    },
+    b: { tipo: 'html', classe: 'sf-effimero', html: risposta },
+    copre: 10,
+  },
+  {
+    // La coda della stessa risposta, col puntatore su Create your list → la modale compilata.
+    nome: 'create-list-form',
+    a: { tipo: 'html', classe: 'sf-effimero sf-coda', html: risposta, punta: '[data-k="e-create"]', modo: 'icona' },
+    b: modaleDellaCreazione(),
+    copre: 'puntatore',
+  },
+  {
+    nome: 'channel-tick',
+    a: { tipo: 'canale', lista, prepara: 'menu', punta: '[data-k="opt-1"]', modo: 'testo' },
+    b: { tipo: 'canale', lista: conFatti('1') },
+  },
+  {
+    nome: 'channel-more',
+    a: { tipo: 'canale', lista, punta: '[data-k="b-more"]', modo: 'icona' },
+    b: {
+      tipo: 'html', classe: 'sf-effimero',
+      html: htmlDellEffimero(htmlDelPannello({ ...statoIniziale(lista), newsLetta: true }, false, true)),
+    },
+  },
+  {
+    // Stream the final: il task del promemoria nella lista di Getting started.
+    nome: 'channel-reminder',
+    a: { tipo: 'canale', lista, prepara: 'reminder:blue menu', punta: '[data-k="opt-4"]', modo: 'testo' },
+    b: modale(modaleDelPromemoria('4', campiProposti('4'))),
+    // Reminder blu è in fondo alla prima scena: la modale ne copre solo il margine.
+    copre: 10,
+  },
+  {
+    nome: 'activity-open',
+    a: { tipo: 'canale', lista, punta: '[data-k="b-activity"]', modo: 'icona' },
+    b: { tipo: 'activity', lista },
+  },
+  {
+    nome: 'activity-task-reminder',
+    a: { tipo: 'activity', lista, punta: '[data-k="a-txt-4"]', modo: 'testo' },
+    b: { tipo: 'activity', lista, prepara: 'pannello:4 reminder:blue' },
+    copre: 'puntatore',
+  },
+  {
+    // Il promemoria di Stream the final in DM: Snooze aperto, il puntatore su 1 hour → il messaggio dopo.
+    nome: 'reminder-dm',
+    a: {
+      tipo: 'html', classe: 'sf-effimero sf-dm', html: htmlDelMessaggioDiretto(lista, '4', { aperto: true }),
+      punta: '.ui-scvoce:nth-child(2)', modo: 'testo',
+    },
+    b: { tipo: 'html', classe: 'sf-effimero sf-dm', html: htmlDelMessaggioDiretto(lista, '4', { rimandato: '1h' }) },
+    copre: 'puntatore',
+  },
+];
+
+/**
+ * Una mappa (spec §10.2): una scena sola, coi cerchi numerati accanto alle parti che la pagina descrive. La legenda la
+ * scrive il Markdown, un elenco numerato subito sotto, così si traduce con la pagina. Un segno va dall'elemento `da`
+ * all'elemento `a`: su righe diverse, una parentesi li tiene insieme. Il tratto si ferma prima del bordo sinistro di
+ * `bordo`, se c'è: fuori dall'embed, senza attraversarne la barra.
+ */
+interface Segno { da: string; a?: string; bordo?: string }
+interface Mappa { nome: string; lista: Lista; segni: Segno[] }
+
+const MAPPE: Mappa[] = [
+  {
+    // The list in the channel: sotto la lista (i Tips e la barra), il selettore, la prima riga, la seconda. Due task
+    // fatti, perché la barra si veda.
+    nome: 'list-map',
+    lista: conFatti('1', '2.1'),
+    segni: [
+      { da: '.sc-tips', a: '.sc-bar', bordo: '.sc-embed' },
+      { da: '[data-k="sel"]' },
+      { da: '[data-k="b-activity"]', a: '[data-k="b-more"]' },
+      { da: '[data-k="b-nudge"]', a: '[data-k="b-webhook"]' },
+    ],
+  },
+];
+const MISURE = ['desktop', 'mobile'] as const;
+const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
+---
+<!doctype html>
+<html lang={lingua}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Schermate delle funzionalità</title>
+    <style is:global>
+      html, body { margin: 0; background: transparent; }
+      body { padding: 24px; }
+      astro-dev-toolbar { display: none !important; }
+      .sf-comp { display: flex; align-items: center; gap: 16px; width: max-content; margin-bottom: 48px; padding: 1px; }
+      .sf-comp[data-misura="mobile"] { flex-direction: column; align-items: flex-start; gap: 0; }
+      /* Ogni scena è un contesto di sovrapposizione: la finestra dell'Activity (z-index 8) resta dentro la sua. */
+      .sf-comp > [data-ruolo] { position: relative; z-index: 1; }
+      .sf-comp[data-misura="mobile"] > [data-ruolo="b"] { z-index: 2; margin: -44px 0 0 12px; }
+      /* Le scene: i px di Discord, senza la cornice delle scene della home. */
+      .sf-comp .scene {
+        --u: 1px; position: relative; width: max-content; aspect-ratio: auto; height: auto; box-shadow: none;
+        border: 1px solid var(--dc-border); border-radius: 12px;
+      }
+      /* Il canale alto quanto il messaggio: senza l'intestazione del canale e il campo del messaggio. */
+      .sf-canale .sc-chan { position: relative; inset: auto; }
+      .sf-canale .sc-chhead, .sf-canale .sc-input { display: none; }
+      .sf-canale .sc-feed { overflow: visible; }
+      /* Senza l'intestazione del messaggio: la lista basta a riconoscerlo, e l'immagine guadagna spazio. */
+      .sf-canale .sc-avatar, .sf-canale .sc-mhead { display: none; }
+      .sf-canale .sc-msg { padding: 16px; }
+      /* L'embed largo quanto il suo contenuto, come in Discord: almeno la barra, che nel bot è un'immagine di 400 px. */
+      .sf-canale .sc-embed { width: fit-content; }
+      .sf-canale .sc-bar { width: 400px; }
+      .sf-comp .sf-effimero { width: 480px; }
+      .sf-effimero .ui-eff { padding-bottom: 14px; }
+      /* La coda di una risposta, come in una chat scorsa: il pulsante e quello che ha sopra, sfumato in cima. */
+      .sf-comp .sf-coda { height: 236px; display: flex; flex-direction: column; justify-content: flex-end; }
+      .sf-coda > .sc-msg { flex: none; }
+      .sf-coda::before {
+        content: ''; position: absolute; inset: 0 0 auto; z-index: 1; height: 64px; pointer-events: none;
+        background: linear-gradient(var(--dc-bg-chat), transparent);
+      }
+      /* Il menu dei comandi (menu-dei-comandi.ts), attaccato sopra il campo del messaggio. */
+      .sf-comp .sf-comandi { width: 460px; padding: 16px 16px 0; }
+      .mc-menu {
+        display: grid; grid-template-columns: 48px minmax(0, 1fr); overflow: hidden;
+        background: var(--dc-bg-menu); border: 1px solid var(--dc-border); border-bottom: 0;
+        border-radius: 8px 8px 0 0;
+      }
+      .mc-colonna { padding: 8px; background: rgba(0, 0, 0, .14); }
+      .mc-icona { display: block; padding: 4px; border-radius: 8px; background: var(--dc-bg-hover); }
+      .mc-icona img { width: 24px; height: 24px; border-radius: 50%; }
+      .mc-lista { min-width: 0; padding: 8px; }
+      .mc-testa {
+        display: flex; align-items: center; gap: 8px; margin: 2px 8px 6px; font-size: 12px; line-height: 16px;
+        font-weight: 700; letter-spacing: .02em; text-transform: uppercase; color: var(--dc-text-secondary);
+      }
+      .mc-testa img { width: 16px; height: 16px; border-radius: 50%; }
+      .mc-riga {
+        display: flex; align-items: baseline; gap: 8px; padding: 10px 8px; border-radius: 4px; white-space: nowrap;
+      }
+      .mc-riga:not(.mc-sfocata) { background: var(--dc-bg-option-hover); }
+      .mc-nome { flex: none; font-size: 16px; font-weight: 600; color: var(--dc-text-header); }
+      .mc-desc {
+        flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 14px; color: var(--dc-text-secondary);
+      }
+      /* A fuoco solo il comando del passaggio, come le voci del menu di un messaggio in SchermateMessaggio.astro. */
+      .mc-sfocata { filter: blur(3.4px); opacity: .45; }
+      .mc-campo {
+        display: flex; align-items: center; gap: 12px; height: 52px; margin-bottom: 16px; padding: 0 16px;
+        font-size: 16px; color: var(--dc-text-strong); background: var(--dc-bg-embed);
+        border: 1px solid var(--dc-border); border-radius: 0 0 8px 8px;
+      }
+      .mc-piu {
+        display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 20px;
+        font-weight: 700; line-height: 1; color: var(--dc-bg-embed); background: var(--dc-text-secondary);
+      }
+      .mc-caret { width: 1px; height: 20px; margin-left: -11px; background: var(--dc-text-strong); }
+      /* Il messaggio diretto (messaggio-diretto.ts): il server in testa all'embed, il link alla lista, il menu Snooze
+         largo come il selettore delle liste. Aperto, il menu sta sotto il campo e allunga la scena. */
+      .sf-autore {
+        display: flex; align-items: center; gap: 8px; margin: 0 0 8px; font-size: 14px; line-height: 18px;
+        font-weight: 600; color: var(--dc-text-strong);
+      }
+      .sf-sigla {
+        display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 10px;
+        background: var(--dc-bg-hover);
+      }
+      .sf-ext { width: 16px; height: 16px; }
+      .sf-snooze { position: relative; max-width: 400px; margin-top: 8px; }
+      .sf-dm .sf-snooze .ui-scmenu { position: static; margin-top: 9px; }
+      .sf-dm .ui-scvoce.is-hover { background: var(--dc-bg-option-hover); }
+      /* La modale da sola, senza il velo; senza ombra, che l'immagine taglierebbe sul bordo. */
+      .sf-comp .sf-modale { border: 0; background: transparent; }
+      .sf-modale .sc-modal { margin: 0; box-shadow: none; }
+      .sf-modale textarea.ui-minput { overflow: hidden; }
+      /* L'Activity: la finestra di Discord da sola, alta quanto la pagina; la cornice è la sua. Larga 480 px: la
+         colonna della pagina ne ha 478, e due scene affiancate restano sotto i 1000 px. */
+      .sf-comp .sf-attivita .scene { border: 0; background: transparent; }
+      .sf-attivita .sc-under, .sf-attivita .sc-shade { display: none; }
+      .sf-attivita .sc-win { position: relative; inset: auto; width: 480px; box-shadow: none; }
+      .sf-cursore {
+        position: absolute; left: 0; top: 0; z-index: 9; width: 24px; height: 24px;
+        filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5));
+      }
+      /* La mappa: i cerchi nella colonna dell'avatar, a sinistra delle parti, nell'ambra del sito (--accent): non
+         sono di Discord. */
+      .sf-mappa .sc-msg { padding-left: 64px; }
+      .sf-segni { position: absolute; inset: 0; z-index: 9; width: 100%; height: 100%; pointer-events: none; }
+      .sf-segni path { fill: none; stroke: #e9a44c; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .sf-segni circle { fill: #e9a44c; }
+      .sf-segni text {
+        fill: #1a1a1e; font-size: 14px; font-weight: 700; text-anchor: middle; dominant-baseline: central;
+      }
+    </style>
+  </head>
+  <body>
+    {COMPOSIZIONI.map((c) => MISURE.map((m) => (
+      <div class="sf-comp" data-composto={`${c.nome}-${m}`} data-misura={m} data-copre={c.copre}>
+        {([['a', c.a], ['b', c.b]] as const).map(([ruolo, s]) => s.tipo === 'canale' ? (
+          <div
+            class="sf-canale" data-ruolo={ruolo} data-prepara={s.prepara} data-punta={s.punta}
+            data-modo={s.modo}
+          >
+            <div class="scene"><ChannelScene lista={s.lista} lingua={lingua} newsLetta /></div>
+          </div>
+        ) : s.tipo === 'activity' ? (
+          <div
+            class="sf-attivita" data-ruolo={ruolo} data-prepara={s.prepara} data-punta={s.punta}
+            data-modo={s.modo} data-lista={JSON.stringify(s.lista)}
+          >
+            <div class="scene"><ActivityScene lista={s.lista} lingua={lingua} /></div>
+          </div>
+        ) : (
+          <div data-ruolo={ruolo} data-punta={s.punta} data-modo={s.modo}>
+            <div class={`scene ${s.classe}`} set:html={s.html} />
+          </div>
+        ))}
+      </div>
+    )))}
+    {MAPPE.map((p) => MISURE.map((m) => (
+      <div class="sf-comp sf-mappa" data-composto={`${p.nome}-${m}`} data-misura={m}>
+        <div class="sf-canale" data-ruolo="a" data-segni={JSON.stringify(p.segni)}>
+          <div class="scene"><ChannelScene lista={p.lista} lingua={lingua} newsLetta /></div>
+        </div>
+      </div>
+    )))}
+    <svg id="sf-cursore" class="sf-cursore" viewBox="0 0 24 24" aria-hidden="true" hidden>
+      <path d={CURSORE} fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round" />
+    </svg>
+    <script>
+      import { linguaDellaPagina, usaLingua } from '../components/home/demo/lingua';
+      import { statoIniziale, type Lista } from '../components/home/demo/modello';
+      import { montaAzione } from '../components/home/demo/pannello';
+      import {
+        accendiNelCanale, apriPannello, apriSelettore, bloccaLaPrimaRiga, posizionaPannello, salva, tastoDelPannello,
+      } from '../components/home/scene-dom';
+      import type { Colore, Tasto } from '../components/home/scene-data';
+
+      usaLingua(linguaDellaPagina());
+
+      /**
+       * Gli stati dell'Activity, come li mette demo/activity.ts: il pannello aperto sul task, poi il pulsante acceso
+       * con la sua azione nell'area e Save acceso se si può mandare. La cometa di News ferma: la news è letta, come
+       * nella demo del canale.
+       */
+      function preparaLActivity(s: HTMLElement, passi: string[]) {
+        const win = s.querySelector<HTMLElement>('[data-k="win"]')!;
+        win.querySelector('[data-k="a-news"]')?.classList.remove('news-nuova');
+        const stato = statoIniziale(JSON.parse(s.dataset.lista!) as Lista);
+        for (const p of passi) {
+          const [primo, secondo] = p.split(':');
+          if (primo === 'pannello') apriPannello(win, secondo);
+          else if (secondo && win.dataset.panel !== undefined) {
+            const acceso = { tasto: primo as Tasto, colore: secondo as Colore };
+            tastoDelPannello(win, acceso.tasto, acceso.colore);
+            const area = win.querySelector<HTMLElement>('[data-k="p-form"]')!;
+            const azione = montaAzione(area, stato, win.dataset.panel, acceso, () => undefined);
+            salva(win, azione.pronto() ? 'on' : 'off');
+            bloccaLaPrimaRiga(win, azione.pronto());
+          } else throw new Error(`stato sconosciuto: ${p}`);
+        }
+        // L'area piena allunga il pannello: la colonna si rifà alta abbastanza da contenerlo.
+        posizionaPannello(win);
+      }
+
+      /** Dove va la punta del puntatore (5, 2.5 nel disegno): poco dopo la scritta, o sull'icona, verso il basso. */
+      function punta(el: HTMLElement, modo: string): { x: number; y: number } {
+        const r = el.getBoundingClientRect();
+        if (modo === 'testo') {
+          const intervallo = document.createRange();
+          intervallo.selectNodeContents(el);
+          const scritta = intervallo.getBoundingClientRect();
+          return { x: scritta.right + 12, y: r.top + r.height * 0.45 };
+        }
+        return { x: r.left + r.width * 0.62, y: r.top + r.height * 0.62 };
+      }
+
+      /**
+       * I cerchi numerati di una mappa, nella colonna a sinistra della lista, nell'ordine della legenda: ognuno
+       * all'altezza della sua parte, con un tratto fino al suo bordo sinistro; una parentesi se la parte prende più
+       * righe.
+       */
+      function segna(s: HTMLElement) {
+        const NS = 'http://www.w3.org/2000/svg';
+        const scena = s.querySelector<HTMLElement>('.scene')!;
+        const box = scena.getBoundingClientRect();
+        const [x0, y0] = [box.left + scena.clientLeft, box.top + scena.clientTop];
+        const svg = document.createElementNS(NS, 'svg');
+        svg.classList.add('sf-segni');
+        const [cx, raggio] = [26, 13];
+        const segni = JSON.parse(s.dataset.segni!) as { da: string; a?: string; bordo?: string }[];
+        const rettangolo = (sel: string) => {
+          const el = scena.querySelector(sel);
+          if (!el) throw new Error(`manca ${sel}`);
+          return el.getBoundingClientRect();
+        };
+        segni.forEach((g, i) => {
+          const [primo, ultimo] = [g.da, g.a ?? g.da].map(rettangolo);
+          const sinistra = (g.bordo ? rettangolo(g.bordo).left : Math.min(primo.left, ultimo.left)) - x0;
+          const [alto, basso] = [Math.min(primo.top, ultimo.top) - y0, Math.max(primo.bottom, ultimo.bottom) - y0];
+          const cy = (alto + basso) / 2;
+          const piuRighe = ultimo.top >= primo.bottom - 1;
+          const tratto = piuRighe
+            ? `M${cx + raggio + 4} ${cy}H${sinistra - 10}M${sinistra - 4} ${alto}H${sinistra - 10}V${basso}H${sinistra - 4}`
+            : `M${cx + raggio + 4} ${cy}H${sinistra - 6}`;
+          svg.insertAdjacentHTML('beforeend', `<path d="${tratto}"/><circle cx="${cx}" cy="${cy}" r="${raggio}"/>` +
+            `<text x="${cx}" y="${cy}">${i + 1}</text>`);
+        });
+        scena.append(svg);
+      }
+
+      async function prepara() {
+        await document.fonts.ready;
+        for (const s of document.querySelectorAll<HTMLElement>('[data-segni]')) segna(s);
+        const modello = document.getElementById('sf-cursore')!;
+        for (const s of document.querySelectorAll<HTMLElement>('[data-ruolo]')) {
+          const passi = (s.dataset.prepara ?? '').split(' ').filter(Boolean);
+          if (s.classList.contains('sf-attivita')) preparaLActivity(s, passi);
+          const chan = s.classList.contains('sf-canale') ? s.querySelector<HTMLElement>('[data-k="chan"]') : null;
+          for (const p of chan ? passi : []) {
+            if (p === 'menu') apriSelettore(chan!, true);
+            else if (p.includes(':')) {
+              const [tasto, colore] = p.split(':') as [Tasto, Colore];
+              accendiNelCanale(chan!, tasto, colore);
+            } else throw new Error(`stato sconosciuto: ${p}`);
+          }
+          if (!s.dataset.punta) continue;
+          const bersaglio = s.querySelector<HTMLElement>(s.dataset.punta);
+          if (!bersaglio) throw new Error(`manca ${s.dataset.punta}`);
+          bersaglio.classList.add('is-hover');
+          const scena = s.querySelector<HTMLElement>('.scene')!;
+          const cursore = modello.cloneNode(true) as SVGElement;
+          cursore.removeAttribute('id');
+          cursore.removeAttribute('hidden');
+          scena.append(cursore);
+          const { x, y } = punta(bersaglio, s.dataset.modo ?? 'icona');
+          const box = scena.getBoundingClientRect();
+          cursore.style.left = `${x - box.left - scena.clientLeft - 5}px`;
+          cursore.style.top = `${y - box.top - scena.clientTop - 2.5}px`;
+        }
+        // Sul telefono, con `copre`, la seconda scena sale fin sotto il puntatore della prima: la riga dopo sparisce
+        // tutta, senza restare tagliata a metà.
+        for (const c of document.querySelectorAll<HTMLElement>('.sf-comp[data-misura="mobile"][data-copre]')) {
+          const b = c.querySelector<HTMLElement>('[data-ruolo="b"]')!;
+          if (c.dataset.copre !== 'puntatore') {
+            b.style.marginTop = `${-Number(c.dataset.copre)}px`;
+            continue;
+          }
+          const a = c.querySelector<HTMLElement>('[data-ruolo="a"] .scene')!.getBoundingClientRect();
+          const cursore = c.querySelector<SVGElement>('[data-ruolo="a"] .sf-cursore')!.getBoundingClientRect();
+          b.style.marginTop = `${-Math.max(0, a.bottom - cursore.bottom - 4)}px`;
+        }
+        // I campi lunghi delle modali alti quanto il loro testo, senza la barra.
+        for (const t of document.querySelectorAll<HTMLTextAreaElement>('.sf-modale textarea')) {
+          t.style.height = 'auto';
+          t.style.height = `${t.scrollHeight + 2}px`;
+        }
+        await Promise.all([...document.images].map((i) => i.decode().catch(() => undefined)));
+        document.documentElement.dataset.pronto = '';
+      }
+      prepara().catch((e) => {
+        document.title = `ERRORE: ${e.message}`;
+        throw e;
+      });
+    </script>
+  </body>
+</html>

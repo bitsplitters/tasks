@@ -23,6 +23,10 @@ The App Launcher and the voice call open the home of the channel, with all its l
 
 ## Open a list in the Activity
 
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="The list in the channel, with the pointer on Activity, the first button under it. Then the Activity window with the same list: a box to tap for each task, the two people in the list at the top and, under the list, its buttons and the reminder to leave with Exit." />
+</picture>
+
 Press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, the first button of the [first row](/docs/the-task-list/#row-1--acts-on-the-whole-list), in a text channel or in the chat of a voice channel. An older list gets the button the first time it changes.
 
 If the window doesn't connect within 30 seconds, TTM warns you and the list stays in the channel.
