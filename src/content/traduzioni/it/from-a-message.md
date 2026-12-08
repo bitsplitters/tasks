@@ -1,17 +1,21 @@
 ---
 title: Dal messaggio al task
 description: "Trasforma un messaggio in un task di una lista, o in una lista nuova, dal menu App del messaggio."
-fonte: f2cb5e48fae4
+fonte: 8338b0b3e80c
 ---
 
-I piani spesso nascono nella chat: qualcuno scrive cosa c'è da fare e il messaggio scorre via. TTM trasforma quel messaggio in un task, o in un'intera lista, senza ricopiarlo a mano. Fai click destro sul messaggio, o tienilo premuto sul telefono, poi apri **App**:
-
-- **Aggiungi a una lista** — il messaggio diventa un task in fondo a una lista del canale, con un link per tornare al messaggio.
-- **Crea nuova lista da messaggio** — il messaggio diventa una lista nuova, un task per riga, nella form di creazione di `/crea-lista`: la correggi, poi salvi.
+I piani spesso nascono nella chat: qualcuno scrive cosa c'è da fare e il messaggio scorre via. TTM trasforma quel messaggio in un task, o in un'intera lista, senza ricopiarlo a mano. Fai click destro sul messaggio, o tienilo premuto sul telefono, poi apri **App**: lì trovi **Aggiungi a una lista** e **Crea nuova lista da messaggio**.
 
 Funzionano con qualsiasi messaggio di testo, tuo o di altri. Il messaggio resta com'è: TTM non reagisce e non risponde.
 
 ## Aggiungere a una lista
+
+<picture class="screen-steps">
+  <source media="(max-width: 640px)" srcset="/screens/it/from-message-add-mobile.png" width="465" height="589" />
+  <img src="/screens/it/from-message-add-desktop.png" width="921" height="458" loading="lazy" alt="Il messaggio di Mia in Discord col suo menu aperto: App è evidenziata e, nel menu accanto, il puntatore è su Aggiungi a una lista. Poi la conferma che vedi solo tu: Aggiunto a Torneo del sabato, con un pulsante che apre la lista." />
+</picture>
+
+Il messaggio diventa un task in fondo a una lista del canale, con un link per tornare al messaggio.
 
 Con **una sola lista** nel canale, il task ci va direttamente. Con **più liste**, TTM chiede quale: il menu le mostra dalla più recente modificata, ciascuna con quanti task sono fatti. Un messaggio che vedi solo tu lo conferma, con un pulsante che porta alla lista.
 
@@ -39,6 +43,13 @@ TTM ti dice perché, in un messaggio che vedi solo tu:
 - **Non puoi usare TTM in questo canale**, per i [permessi](/docs/configuration/#sync-permissions) del server.
 
 ## Nuova lista da messaggio
+
+<picture class="screen-steps">
+  <source media="(max-width: 640px)" srcset="/screens/it/from-message-new-mobile.png" width="460" height="939" />
+  <img src="/screens/it/from-message-new-desktop.png" width="916" height="546" loading="lazy" alt="Il messaggio di Leo in Discord, un titolo e una lista con un subtask, col suo menu aperto: App è evidenziata e il puntatore è su Crea nuova lista da messaggio. Poi la form Crea la tua lista attività, compilata con il messaggio: il titolo Torneo del sabato e un task per riga, il subtask rientrato e il link per tornare al messaggio sul primo task." />
+</picture>
+
+Il messaggio diventa una lista nuova, un task per riga.
 
 Si apre la form di creazione di `/crea-lista`, compilata con il messaggio. Correggi quello che serve e invia: la lista compare nel canale, come con `/crea-lista`. La form si apre subito, anche se il tuo server mostra prima la spiegazione: il testo è già lì.
 

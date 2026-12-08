@@ -237,6 +237,11 @@
 @media (max-width: 640px) {
   .prose .screen img { max-width: 100%; }
 }
+/* Le due scene di una funzione in un'immagine sola (From a message): il menu col puntatore sulla voce e quello che si
+   apre dopo. Sono catture a 2× sullo sfondo trasparente: l'immagine sta alla misura che dicono width e height, o più
+   piccola, larga quanto la colonna; sul telefono il <picture> serve le due scene una sopra l'altra. */
+.prose .screen-steps { display: block; margin: 1.2rem 0; }
+.prose .screen-steps img { display: block; max-width: 100%; height: auto; }
 
 /* ── L'indice ────────────────────────────────────────────────────────────────────────────────────────── */
 /* La ricerca sotto il sottotitolo, poi una sezione per gruppo. Le pagine sono un elenco: tutta la voce è il link, col

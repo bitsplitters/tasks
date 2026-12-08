@@ -1,17 +1,21 @@
 ---
 title: Von der Nachricht zur Aufgabe
 description: "Mach aus einer Nachricht eine Aufgabe einer Liste oder eine neue Liste, über das Apps-Menü der Nachricht."
-fonte: f2cb5e48fae4
+fonte: 8338b0b3e80c
 ---
 
-Pläne beginnen oft im Chat: Jemand schreibt, was zu tun ist, und die Nachricht rutscht nach oben weg. TTM macht aus dieser Nachricht eine Aufgabe oder eine ganze Liste, ohne dass du sie von Hand abtippst. Klicke die Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, und öffne **Apps**:
-
-- **Zu einer Liste hinzufügen** — die Nachricht wird eine Aufgabe am Ende einer Liste des Kanals, mit einem Link zurück zur Nachricht.
-- **Neue Liste aus Nachricht** — die Nachricht wird eine neue Liste, eine Aufgabe pro Zeile, im Erstellungsformular von `/liste-erstellen`: Du korrigierst sie und speicherst.
+Pläne beginnen oft im Chat: Jemand schreibt, was zu tun ist, und die Nachricht rutscht nach oben weg. TTM macht aus dieser Nachricht eine Aufgabe oder eine ganze Liste, ohne dass du sie von Hand abtippst. Klicke die Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, und öffne **Apps**: Dort findest du **Zu einer Liste hinzufügen** und **Neue Liste aus Nachricht**.
 
 Beide funktionieren mit jeder Nachricht mit Text, deiner oder der einer anderen Person. Die Nachricht bleibt, wie sie ist: TTM reagiert nicht darauf und antwortet nicht darauf.
 
 ## Zu einer Liste hinzufügen
+
+<picture class="screen-steps">
+  <source media="(max-width: 640px)" srcset="/screens/de/from-message-add-mobile.png" width="454" height="607" />
+  <img src="/screens/de/from-message-add-desktop.png" width="884" height="458" loading="lazy" alt="Mias Nachricht in Discord mit geöffnetem Menü: Apps ist hervorgehoben, und im Menü daneben steht der Mauszeiger auf Zu einer Liste hinzufügen. Danach die Bestätigung, die nur du siehst: Zu Samstagsturnier hinzugefügt, mit einem Button, der die Liste öffnet." />
+</picture>
+
+Die Nachricht wird eine Aufgabe am Ende einer Liste des Kanals, mit einem Link zurück zur Nachricht.
 
 Mit **einer einzigen Liste** im Kanal geht die Aufgabe direkt dorthin. Bei **mehreren Listen** fragt TTM, in welche: Das Menü zeigt sie von der zuletzt geänderten an, jede mit der Zahl der erledigten Aufgaben. Eine Nachricht, die nur du siehst, bestätigt es, mit einem Button, der zur Liste führt.
 
@@ -39,6 +43,13 @@ TTM sagt dir warum, in einer Nachricht, die nur du siehst:
 - **Du darfst TTM in diesem Kanal nicht nutzen**, wegen der [Berechtigungen](/docs/configuration/#sync-permissions) des Servers.
 
 ## Neue Liste aus Nachricht
+
+<picture class="screen-steps">
+  <source media="(max-width: 640px)" srcset="/screens/de/from-message-new-mobile.png" width="454" height="939" />
+  <img src="/screens/de/from-message-new-desktop.png" width="884" height="546" loading="lazy" alt="Leos Nachricht in Discord, ein Titel und eine Liste mit einer Unteraufgabe, mit geöffnetem Menü: Apps ist hervorgehoben, und der Mauszeiger steht auf Neue Liste aus Nachricht. Danach das Formular Erstelle deine Aufgabenliste, mit der Nachricht ausgefüllt: der Titel Samstagsturnier und eine Aufgabe pro Zeile, die Unteraufgabe eingerückt und der Link zurück zur Nachricht an der ersten Aufgabe." />
+</picture>
+
+Die Nachricht wird eine neue Liste, eine Aufgabe pro Zeile.
 
 Das Erstellungsformular von `/liste-erstellen` öffnet sich, mit der Nachricht ausgefüllt. Korrigiere, was nötig ist, und sende es ab: Die Liste erscheint im Kanal, wie bei `/liste-erstellen`. Das Formular öffnet sich sofort, auch wenn dein Server zuerst die Erklärung zeigt: Der Text steht schon da.
 

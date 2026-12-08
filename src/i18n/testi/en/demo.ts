@@ -41,6 +41,9 @@ export const testi = {
   'discord.soloTu': 'Only you can see this',
   'discord.dismiss': 'Dismiss message',
   'discord.scrivi': 'Message #{nome}',
+  'discord.app': 'Apps',
+  // From a message: il messaggio di Mia che diventa un task
+  'messaggio.aggiungi': "Don't forget to order pizza for the final",
 
   'avviso': "For illustration only: this demo doesn't fully replicate how TTM works.",
 

@@ -42,9 +42,10 @@ function rehypeNoTranslateCode() {
 
 // Le pagine da cui si registrano i video (spec 2026-11-15-home-video-e-demo-design.md, §7.1, e
 // 2026-11-17-video-activity-esplora-design.md, §8, nel repo team-tasks-manager): i video della home e quello di
-// Esplora sull'Activity; con loro quella delle schermate della lista di Getting started. Esistono solo con `astro dev`:
+// Esplora sull'Activity; con loro quelle delle schermate della lista di Getting started e di From a message. Esistono solo con `astro dev`:
 // injectRoute le aggiunge quando il comando è dev, e così `astro build` non le conosce e `dist` non le contiene. Non
-// sono pagine del sito: disegnano le scene per scripts/registra-video.cjs e scripts/schermate-lista.cjs.
+// sono pagine del sito: disegnano le scene per scripts/registra-video.cjs, scripts/schermate-lista.cjs e
+// scripts/schermate-messaggio.cjs.
 const registrazioneVideo = {
   name: 'registrazione-video',
   hooks: {
@@ -54,6 +55,7 @@ const registrazioneVideo = {
       injectRoute({ pattern: '/registrazione-video/[...lingua]', entrypoint: pagina('Registrazione') });
       injectRoute({ pattern: '/registrazione-esplora', entrypoint: pagina('RegistrazioneEsplora') });
       injectRoute({ pattern: '/schermate-lista/[...lingua]', entrypoint: pagina('Schermate') });
+      injectRoute({ pattern: '/schermate-messaggio/[...lingua]', entrypoint: pagina('SchermateMessaggio') });
     },
   },
 };

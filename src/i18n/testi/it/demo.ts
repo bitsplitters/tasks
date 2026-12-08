@@ -1,5 +1,5 @@
 // I testi della demo in italiano: le stesse chiavi di src/i18n/testi/en/demo.ts.
-export const fonte = '3bcdfb372983';
+export const fonte = '076360bfccf0';
 
 export const testi = {
   // Cosa fanno i pulsanti, nei tooltip: la prima riga del canale
@@ -37,6 +37,9 @@ export const testi = {
   'discord.soloTu': 'Solo tu puoi vedere questo messaggio',
   'discord.dismiss': 'Ignora messaggio',
   'discord.scrivi': 'Invia un messaggio in #{nome}',
+  'discord.app': 'App',
+  // From a message: il messaggio di Mia che diventa un task
+  'messaggio.aggiungi': 'Non dimentichiamo di ordinare la pizza per la finale',
 
   'avviso': 'Solo a scopo illustrativo: questa demo non riproduce del tutto il funzionamento di TTM.',
 

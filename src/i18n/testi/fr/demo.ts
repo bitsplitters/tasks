@@ -1,6 +1,6 @@
 // Les textes de la démo de la home et des vidéos en français : les mêmes clés que src/i18n/testi/en/demo.ts. Ceux du
 // bot sont dans src/components/home/demo/testi/.
-export const fonte = '3bcdfb372983';
+export const fonte = '076360bfccf0';
 
 export const testi = {
   // Ce que font les boutons, dans les infobulles : la première ligne du salon
@@ -38,6 +38,9 @@ export const testi = {
   'discord.soloTu': 'Toi seul peux voir ça',
   'discord.dismiss': 'Ignorer le message',
   'discord.scrivi': 'Envoyer un message dans #{nome}',
+  'discord.app': 'Applications',
+  // From a message: il messaggio di Mia che diventa un task
+  'messaggio.aggiungi': "N'oubliez pas de commander les pizzas pour la finale",
 
   'avviso': 'À titre d’illustration uniquement : cette démo ne reproduit pas entièrement le fonctionnement de TTM.',
 

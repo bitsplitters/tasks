@@ -1,6 +1,6 @@
 // Os textos da demo da home em português do Brasil: as chaves de src/i18n/testi/en/demo.ts. `fonte` é a impressão
 // digital do inglês traduzido (npm run traduzioni -- --firma).
-export const fonte = '3bcdfb372983';
+export const fonte = '076360bfccf0';
 
 export const testi = {
   // O que os botões fazem, nos tooltips: a primeira linha do canal
@@ -38,6 +38,9 @@ export const testi = {
   'discord.soloTu': 'Somente você pode ver isso',
   'discord.dismiss': 'Dispensar mensagem',
   'discord.scrivi': 'Conversar em #{nome}',
+  'discord.app': 'Apps',
+  // From a message: il messaggio di Mia che diventa un task
+  'messaggio.aggiungi': 'Não esqueçam de pedir pizza para a final',
 
   'avviso': 'Apenas ilustrativo: esta demo não reproduz por completo o funcionamento do TTM.',
 

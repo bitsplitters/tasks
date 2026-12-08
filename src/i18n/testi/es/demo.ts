@@ -1,5 +1,5 @@
 // Los textos de la demo en español de España: las claves de src/i18n/testi/en/demo.ts. `{n}` y `{nome}` son marcadores.
-export const fonte = '3bcdfb372983';
+export const fonte = '076360bfccf0';
 
 export const testi = {
   // Qué hacen los botones, en los tooltips: la primera fila del canal
@@ -37,6 +37,9 @@ export const testi = {
   'discord.soloTu': 'Solo tú puedes ver esto',
   'discord.dismiss': 'Descartar mensaje',
   'discord.scrivi': 'Enviar mensaje a #{nome}',
+  'discord.app': 'Aplicaciones',
+  // From a message: il messaggio di Mia che diventa un task
+  'messaggio.aggiungi': 'No os olvidéis de pedir pizza para la final',
 
   'avviso': 'Solo ilustrativo: esta demo no reproduce del todo cómo funciona TTM.',
 

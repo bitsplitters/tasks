@@ -6,14 +6,18 @@ place: channel
 order: 3
 ---
 
-Plans often start in the chat: someone writes what needs doing, and the message scrolls away. TTM turns that message into a task, or into a whole list, without copying it by hand. Right-click the message, or press and hold it on your phone, then open **Apps**:
-
-- **Add to a list** — the message becomes a task at the bottom of a list in the channel, with a link back to the message.
-- **New list from message** — the message becomes a new list, one task per line, in the creation form of `/create-list`: you fix it, then save.
+Plans often start in the chat: someone writes what needs doing, and the message scrolls away. TTM turns that message into a task, or into a whole list, without copying it by hand. Right-click the message, or press and hold it on your phone, then open **Apps**: there you find **Add to a list** and **New list from message**.
 
 Both work on any message with text, yours or someone else's. The message stays as it is: TTM doesn't react to it or reply to it.
 
 ## Add to a list
+
+<picture class="screen-steps">
+  <source media="(max-width: 640px)" srcset="/screens/from-message-add-mobile.png" width="454" height="589" />
+  <img src="/screens/from-message-add-desktop.png" width="868" height="458" loading="lazy" alt="Mia's message in Discord with its menu open: Apps is highlighted, and in the menu beside it the pointer is on Add to a list. Then the confirmation only you can see: Added to Saturday tournament, with a button that opens the list." />
+</picture>
+
+The message becomes a task at the bottom of a list in the channel, with a link back to the message.
 
 With **one list** in the channel, the task goes straight into it. With **more lists**, TTM asks which one: the menu shows them from the most recently changed, each with how many tasks are done. A message only you can see confirms it, with a button that takes you to the list.
 
@@ -41,6 +45,13 @@ TTM tells you why, in a message only you can see:
 - **You can't use TTM in this channel**, by the server's [permissions](/docs/configuration/#sync-permissions).
 
 ## New list from message
+
+<picture class="screen-steps">
+  <source media="(max-width: 640px)" srcset="/screens/from-message-new-mobile.png" width="454" height="939" />
+  <img src="/screens/from-message-new-desktop.png" width="868" height="546" loading="lazy" alt="Leo's message in Discord, a title and a list with a subtask, with its menu open: Apps is highlighted, and the pointer is on New list from message. Then the Create your activities list form, filled in with the message: the title Saturday tournament and one task per line, the subtask indented and the link back to the message on the first task." />
+</picture>
+
+The message becomes a new list, one task per line.
 
 The creation form of `/create-list` opens, filled in with the message. Fix what you need and submit: the list appears in the channel, as with `/create-list`. The form opens straight away, even if your server shows the explanation first: the text is already there.
 

@@ -286,4 +286,14 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     '{0} You are changing task {1}: Edit, Clean and Reopen all wait until you save or close its panel.',
   'news.voce.stato.daleggere': '● Unread',
   'news.voce.stato.letta': '✓ Read',
+  // Dal messaggio al task (2.9.0): le schermate di From a message (src/video/SchermateMessaggio.astro)
+  'addtolist.name': 'Add to a list',
+  'addtolist.done': 'Added to **{0}**. Owner, tags and reminder can be set with the buttons under the list.',
+  'listfrommessage.name': 'New list from message',
+  'tasklist.modal.create.title': 'Create your activities list',
+  'tasklist.modal.create.txt.title.label': 'List Title',
+  'tasklist.modal.create.txt.list.label': 'List of activities',
+  'tasklist.modal.names.legend.rules.create':
+    'People: add them using the **Owner** and **Tag** buttons once the list exists. [How to write the list]' +
+    '(https://tasks.bitsplitters.app/docs/writing-a-list/#people-roles-and-channels-by-name)',
 });
