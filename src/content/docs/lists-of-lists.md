@@ -54,7 +54,7 @@ TTM saves nothing and lists every problem with its line. The message gives you b
 
 ## What the message shows
 
-Each line is a list: an icon, then its title, which takes you to its message, even in another channel. A group is its name in bold, with its lists indented under it. Titles always come from the lists themselves: rename a list and the list of lists follows, at the next redraw.
+Each line is a list: an icon, its title, then a small ↗ that takes you to its message, even in another channel. A group is its name in bold, with its lists indented under it. Titles always come from the lists themselves: rename a list and the list of lists follows, at the next redraw.
 
 The icon shows how much of the list is done:
 

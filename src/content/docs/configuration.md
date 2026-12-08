@@ -111,7 +111,7 @@ Both change the list in the channel. In the Activity each person sets their own 
 
 ### Completed tasks and lists dimmed
 
-Shows every completed task in Discord's smaller, grey text, so what is still to do stands out. On by default; switch it off to show completed tasks like all the others. A list picks up the change the next time it's updated. In a [list of lists](/docs/lists-of-lists/) it does the same with each complete list, and with a group whose lists are all complete: the battery keeps its size, in the channel and in the Activity. In the channel the title turns grey too, and its link moves to a small ↗ at the end.
+Shows every completed task in Discord's smaller, grey text, so what is still to do stands out. On by default; switch it off to show completed tasks like all the others. A list picks up the change the next time it's updated. In a [list of lists](/docs/lists-of-lists/) it does the same with each complete list, and with a group whose lists are all complete: the battery keeps its size, in the channel and in the Activity. In the channel the title turns grey too.
 
 ### Space around groups
 
