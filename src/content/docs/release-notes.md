@@ -11,7 +11,7 @@ Every change you can see in Discord is listed here, newest first. Each entry lin
 
 ## 2.9.0 — From a message to a task
 
-Released 2026-12-07
+Released 2026-12-09
 
 - **Add to a list** — right-click a message, or press and hold it on your phone, then open **Apps** and choose **Add to a list**: the message becomes a task at the bottom of a list in the channel, with a link back to it. With more lists in the channel, TTM asks which one. See [Add to a list](/docs/from-a-message/#add-to-a-list).
 - **New list from message** — from the same menu, the creation form of `/create-list` opens filled in with the message: the first line becomes the title, the other lines tasks, indented items subtasks. Fix what you need, then save. See [New list from message](/docs/from-a-message/#new-list-from-message).
