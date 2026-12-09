@@ -227,6 +227,10 @@
    batterie della lista di liste no: mostrano ciò che si vede in Discord (§5.3). */
 .prose .inline-ic:not([src$="_blue.png"]):not([src*="/checkbox"]):not([src*="/battery"]) { filter: var(--icon-filter); }
 .prose td:has(> img.inline-ic:only-child) { text-align: center; }
+/* L'icona della funzione accanto al titolo che la spiega (Regenerate, Seal, Delete in /config lists): chi legge lega
+   la parola all'immagine che vede sul pulsante. Sta attaccata al testo nel Markdown, così l'ancora resta «seal» e non
+   «seal-»: lo spazio lo dà il margine. */
+.prose :is(h2, h3) > .inline-ic { width: 1.1em; height: 1.1em; margin: 0 0 0 .4em; vertical-align: -.16em; }
 /* Nelle tabelle dei pulsanti il nome e la sua icona stanno su una riga: la colonna si allarga quanto serve, invece
    di lasciare l'icona da sola sulla riga sotto. Sono celle corte: il nome di un pulsante, non una frase. */
 .prose td:has(> img.inline-ic) { white-space: nowrap; }

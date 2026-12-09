@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Sieh jede Liste des Servers, versiegle oder lösche die, mit denen du fertig bist, oder hole eine zurück, deren Nachricht versehentlich gelöscht wurde."
-fonte: 4a2206d80c11
+fonte: 43e6ad3269bd
 ---
 
 Führe den Befehl aus:
@@ -30,12 +30,12 @@ Standardmäßig können nur Mitglieder mit der Berechtigung *Server verwalten* `
 
 Jede Zeile hat einen einzigen Button, der bei jedem Druck weiterschaltet:
 
-| Zustand | Bedeutung |
-| :--- | :--- |
-| <span class="c-grey">Grau</span> <img class="inline-ic" src="/icons/noaction.png" alt="" /> | keine Aktion |
-| <span class="c-blue">Blau</span> <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **regenerieren** |
-| <span class="c-green">Grün</span> <img class="inline-ic" src="/icons/seal.png" alt="" /> | **versiegeln** |
-| <span class="c-red">Rot</span> <img class="inline-ic" src="/icons/delete.png" alt="" /> | **löschen** |
+| Zustand | | Bedeutung |
+| :--- | :---: | :--- |
+| <span class="c-grey">Grau</span> | <img class="inline-ic" src="/icons/noaction.png" alt="" /> | keine Aktion |
+| <span class="c-blue">Blau</span> | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **regenerieren** |
+| <span class="c-green">Grün</span> | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **versiegeln** |
+| <span class="c-red">Rot</span> | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **löschen** |
 
 Markiere so viele Listen, wie du brauchst, etwa zwei zum Löschen, eine zum Versiegeln und drei zum Regenerieren, und drücke dann **Anwenden**. Bevor etwas passiert, listet ein Bestätigungsfenster sie nach Namen auf, nach Aktion gruppiert: Sende es ab, um fortzufahren, schließe es, um abzubrechen.
 
@@ -49,7 +49,7 @@ Zu jeder davon gehört ihr Grund, zum Beispiel eine Liste, die es nicht mehr gib
 
 Die Auswahl auf der Seite vor dir steckt im Panel selbst, sie läuft also nie ab, während du nachdenkst. Die auf anderen Seiten werden eine Stunde lang gemerkt, nachdem du das Panel zuletzt angefasst hast.
 
-## Regenerieren
+## Regenerieren<img class="inline-ic" src="/icons/refresh.png" alt="" />
 
 Veröffentlicht die Liste erneut, in ihrem ursprünglichen Kanal, mit demselben Inhalt: Aufgaben, Besitzer, Tags und Erinnerungen. Nutze es, wenn die Nachricht der Liste versehentlich gelöscht wurde: Die Daten waren noch da, nur die Nachricht fehlte.
 
@@ -59,7 +59,7 @@ Drei Dinge, die du wissen solltest:
 - **die alte Nachricht wird entfernt**, falls es sie noch gibt. Das ist Absicht: Eine übrig gebliebene Nachricht hat noch funktionierende Buttons. Sie zu drücken würde den Bot die Liste ein zweites Mal aufbauen lassen, und es gäbe zwei Listen, die auseinanderdriften;
 - **Regenerieren zählt als Arbeit an der Liste.** Eine Liste, die schon einen Platz deines Tarifs belegt, behält ihn. Eine Liste ohne Platz braucht einen freien, sonst landet sie in der Zusammenfassung bei denen, die nicht bearbeitet wurden.
 
-## Versiegeln
+## Versiegeln<img class="inline-ic" src="/icons/seal.png" alt="" />
 
 Für eine Liste, mit der du fertig bist, die du aber als Protokoll behalten willst. Die Liste **bleibt im Kanal** mit demselben Inhalt, aber ohne Buttons oder Menüs und mit einer Zeile *Versiegelte Liste* ganz unten. Alles andere entfällt:
 
@@ -76,7 +76,7 @@ Eine Liste, deren Nachricht nicht mehr existiert, **lässt sich nicht versiegeln
 
 Es ist dasselbe Versiegeln wie über **Versiegeln** im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste.
 
-## Löschen
+## Löschen<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 Entfernt die Liste dauerhaft: Aufgaben, Besitzer, Tags, Erinnerungen und den Aktivitätsverlauf. Im Kanal der Liste wird eine Quittung gepostet, und die letzte Zeile des Verlaufs hält das Löschen fest, bevor der Thread sich selbst überlassen wird.
 

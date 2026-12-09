@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Consulta todas las listas del servidor, sella o elimina las que ya has terminado, o recupera una cuyo mensaje se borró por error."
-fonte: 4a2206d80c11
+fonte: 43e6ad3269bd
 ---
 
 Ejecuta el comando:
@@ -30,12 +30,12 @@ Por defecto, solo los miembros con el permiso *Gestionar servidor* pueden usar `
 
 Cada fila tiene un único botón que cambia de estado cada vez que lo pulsas:
 
-| Estado | Significado |
-| :--- | :--- |
-| <span class="c-grey">Gris</span> <img class="inline-ic" src="/icons/noaction.png" alt="" /> | ninguna acción |
-| <span class="c-blue">Azul</span> <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **regenerarla** |
-| <span class="c-green">Verde</span> <img class="inline-ic" src="/icons/seal.png" alt="" /> | **sellarla** |
-| <span class="c-red">Rojo</span> <img class="inline-ic" src="/icons/delete.png" alt="" /> | **eliminarla** |
+| Estado | | Significado |
+| :--- | :---: | :--- |
+| <span class="c-grey">Gris</span> | <img class="inline-ic" src="/icons/noaction.png" alt="" /> | ninguna acción |
+| <span class="c-blue">Azul</span> | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **regenerarla** |
+| <span class="c-green">Verde</span> | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **sellarla** |
+| <span class="c-red">Rojo</span> | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **eliminarla** |
 
 Marca tantas listas como necesites (dos para eliminar, una para sellar y tres para regenerar, si es el caso) y pulsa **Aplicar**. Antes de que ocurra nada, una ventana de confirmación las enumera por nombre, agrupadas por acción: envíala para seguir adelante, ciérrala para cancelar.
 
@@ -49,7 +49,7 @@ Cada una de ellas viene con su motivo, por ejemplo una lista que ya no existe, o
 
 Las elecciones de la página que tienes delante viven en el propio panel, así que nunca caducan mientras lo piensas. Las de otras páginas se recuerdan durante una hora desde la última vez que tocas el panel.
 
-## Regenerar
+## Regenerar<img class="inline-ic" src="/icons/refresh.png" alt="" />
 
 Vuelve a publicar la lista, en su canal original, con el mismo contenido: tareas, propietarios, etiquetas y recordatorios. Úsalo cuando el mensaje de la lista se borró por error: los datos seguían ahí, solo faltaba el mensaje.
 
@@ -59,7 +59,7 @@ Tres cosas que conviene saber:
 - **el mensaje antiguo se elimina** si todavía existe. Es a propósito: un mensaje que se queda atrás aún tiene botones que funcionan. Pulsarlos haría que el bot reconstruyera la lista una segunda vez, dejando dos listas que se van separando;
 - **regenerar cuenta como trabajar en la lista.** Una lista que ya ocupa una de las plazas de tu plan la conserva. Una lista sin plaza necesita una libre, o acaba en el resumen entre las que no se hicieron.
 
-## Sellar
+## Sellar<img class="inline-ic" src="/icons/seal.png" alt="" />
 
 Para una lista que has terminado pero quieres conservar como registro. La lista **se queda en el canal** con el mismo contenido, pero sin botones ni menús, y con una línea *Lista sellada* al final. Todo lo demás desaparece:
 
@@ -76,7 +76,7 @@ Una lista cuyo mensaje ya no existe **no se puede sellar**: no queda ningún reg
 
 Es el mismo sellado que obtienes con **Sellar** en el panel **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> de una lista.
 
-## Eliminar
+## Eliminar<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 Quita la lista de forma permanente: tareas, propietarios, etiquetas, recordatorios y el historial de actividad. Se publica un recibo en el canal de la lista, y la última línea del historial registra la eliminación antes de dejar el hilo en paz.
 

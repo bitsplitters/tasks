@@ -31,12 +31,12 @@ By default, only members with the *Manage Server* permission can use `/config li
 
 Each row has a single button that cycles every time you press it:
 
-| State | Meaning |
-| :--- | :--- |
-| <span class="c-grey">Grey</span> <img class="inline-ic" src="/icons/noaction.png" alt="" /> | no action |
-| <span class="c-blue">Blue</span> <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **regenerate** it |
-| <span class="c-green">Green</span> <img class="inline-ic" src="/icons/seal.png" alt="" /> | **seal** it |
-| <span class="c-red">Red</span> <img class="inline-ic" src="/icons/delete.png" alt="" /> | **delete** it |
+| State | | Meaning |
+| :--- | :---: | :--- |
+| <span class="c-grey">Grey</span> | <img class="inline-ic" src="/icons/noaction.png" alt="" /> | no action |
+| <span class="c-blue">Blue</span> | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **regenerate** it |
+| <span class="c-green">Green</span> | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **seal** it |
+| <span class="c-red">Red</span> | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **delete** it |
 
 Mark as many lists as you need — two to delete, one to seal and three to regenerate, if that's the case — then press **Apply**. Before anything happens, a confirmation window lists them by name, grouped by action: submit it to go ahead, close it to cancel.
 
@@ -50,7 +50,7 @@ Each of those comes with its reason, for example a list that no longer exists, o
 
 The choices on the page in front of you live in the panel itself, so they never expire while you think. Those on other pages are remembered for an hour after you last touch the panel.
 
-## Regenerate
+## Regenerate<img class="inline-ic" src="/icons/refresh.png" alt="" />
 
 Publishes the list again, in its original channel, with the same contents: tasks, owners, tags and reminders. Use it when the list's message was deleted by mistake — the data was still there, only the message was gone.
 
@@ -60,7 +60,7 @@ Three things worth knowing:
 - **the old message is removed** if it still exists. That's deliberate: a message left behind still has working buttons. Pressing them would make the bot rebuild the list a second time, leaving two lists that drift apart;
 - **regenerating counts as working on the list.** A list that already holds one of your plan's places keeps it. A list without a place needs a free one, or it ends up in the summary among the ones not done.
 
-## Seal
+## Seal<img class="inline-ic" src="/icons/seal.png" alt="" />
 
 For a list you are done with but want to keep as a record. The list **stays in the channel** with the same contents, but without buttons or menus, and with a *Sealed list* line at the bottom. Everything else goes:
 
@@ -77,7 +77,7 @@ A list whose message no longer exists **can't be sealed**: there is no record le
 
 It is the same sealing you get from **Seal** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list.
 
-## Delete
+## Delete<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 Removes the list permanently: tasks, owners, tags, reminders and the activity history. A receipt is posted in the list's channel, and the last line of the timeline records the deletion before the thread is left alone.
 

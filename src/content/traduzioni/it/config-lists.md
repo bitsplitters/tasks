@@ -1,7 +1,7 @@
 ---
 title: /config lists
 description: Guarda tutte le liste del server, sigilla o elimina quelle che hai finito, oppure recupera una lista il cui messaggio è stato eliminato per errore.
-fonte: 4a2206d80c11
+fonte: 43e6ad3269bd
 ---
 
 Esegui il comando:
@@ -30,12 +30,12 @@ Di base solo i membri con il permesso *Gestisci server* possono usare `/config l
 
 Ogni riga ha un solo pulsante che cambia stato a ogni pressione:
 
-| Stato | Significato |
-| :--- | :--- |
-| <span class="c-grey">Grigio</span> <img class="inline-ic" src="/icons/noaction.png" alt="" /> | nessuna azione |
-| <span class="c-blue">Blu</span> <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **rigenerala** |
-| <span class="c-green">Verde</span> <img class="inline-ic" src="/icons/seal.png" alt="" /> | **sigillala** |
-| <span class="c-red">Rosso</span> <img class="inline-ic" src="/icons/delete.png" alt="" /> | **eliminala** |
+| Stato | | Significato |
+| :--- | :---: | :--- |
+| <span class="c-grey">Grigio</span> | <img class="inline-ic" src="/icons/noaction.png" alt="" /> | nessuna azione |
+| <span class="c-blue">Blu</span> | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **rigenerala** |
+| <span class="c-green">Verde</span> | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **sigillala** |
+| <span class="c-red">Rosso</span> | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **eliminala** |
 
 Segna tutte le liste che ti servono (due da eliminare, una da sigillare e tre da rigenerare, se è il caso) e poi premi **Applica**. Prima che succeda qualcosa, una finestra di conferma le elenca per nome, raggruppate per azione: inviala per andare avanti, chiudila per annullare.
 
@@ -49,7 +49,7 @@ Ognuna di queste ha il suo motivo, per esempio una lista che non esiste più, op
 
 Le scelte della pagina che hai davanti vivono nel pannello stesso, quindi non scadono mai mentre ci pensi. Quelle delle altre pagine vengono ricordate per un'ora dopo l'ultima volta che tocchi il pannello.
 
-## Rigenera
+## Rigenera<img class="inline-ic" src="/icons/refresh.png" alt="" />
 
 Pubblica di nuovo la lista, nel suo canale originale, con gli stessi contenuti: task, proprietari, tag e promemoria. Usala quando il messaggio della lista è stato eliminato per errore: i dati c'erano ancora, mancava solo il messaggio.
 
@@ -59,7 +59,7 @@ Tre cose da sapere:
 - **il vecchio messaggio viene rimosso** se esiste ancora. È voluto: un messaggio lasciato indietro ha ancora pulsanti funzionanti. Premerli farebbe ricostruire la lista al bot una seconda volta, lasciando due liste che si allontanano l'una dall'altra;
 - **rigenerare conta come lavorare sulla lista.** Una lista che occupa già uno dei posti del tuo piano lo mantiene. Una lista senza posto ne richiede uno libero, altrimenti finisce nel riepilogo tra quelle non riuscite.
 
-## Sigilla
+## Sigilla<img class="inline-ic" src="/icons/seal.png" alt="" />
 
 Per una lista che hai finito ma vuoi conservare come resoconto. La lista **resta nel canale** con gli stessi contenuti, ma senza pulsanti né menu e con una riga *Lista sigillata* in fondo. Tutto il resto se ne va:
 
@@ -76,7 +76,7 @@ Una lista il cui messaggio non esiste più **non si può sigillare**: non è rim
 
 È la stessa sigillatura che ottieni con **Sigilla** nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista.
 
-## Elimina
+## Elimina<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 Rimuove la lista in modo definitivo: task, proprietari, tag, promemoria e cronologia delle attività. Nel canale della lista viene pubblicata una ricevuta e l'ultima riga della cronologia registra l'eliminazione prima che il thread venga lasciato stare.
 

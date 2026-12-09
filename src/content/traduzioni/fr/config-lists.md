@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Vois toutes les listes du serveur, scelle ou supprime celles dont tu as fini, ou ramène celle dont le message a été supprimé par erreur."
-fonte: 4a2206d80c11
+fonte: 43e6ad3269bd
 ---
 
 Lance la commande :
@@ -30,12 +30,12 @@ Par défaut, seuls les membres qui ont la permission *Gérer le serveur* peuvent
 
 Chaque ligne a un seul bouton qui change d'état à chaque appui :
 
-| État | Signification |
-| :--- | :--- |
-| <span class="c-grey">Gris</span> <img class="inline-ic" src="/icons/noaction.png" alt="" /> | aucune action |
-| <span class="c-blue">Bleu</span> <img class="inline-ic" src="/icons/refresh.png" alt="" /> | la **régénérer** |
-| <span class="c-green">Vert</span> <img class="inline-ic" src="/icons/seal.png" alt="" /> | la **sceller** |
-| <span class="c-red">Rouge</span> <img class="inline-ic" src="/icons/delete.png" alt="" /> | la **supprimer** |
+| État | | Signification |
+| :--- | :---: | :--- |
+| <span class="c-grey">Gris</span> | <img class="inline-ic" src="/icons/noaction.png" alt="" /> | aucune action |
+| <span class="c-blue">Bleu</span> | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | la **régénérer** |
+| <span class="c-green">Vert</span> | <img class="inline-ic" src="/icons/seal.png" alt="" /> | la **sceller** |
+| <span class="c-red">Rouge</span> | <img class="inline-ic" src="/icons/delete.png" alt="" /> | la **supprimer** |
 
 Marque autant de listes que tu veux (deux à supprimer, une à sceller et trois à régénérer, par exemple), puis appuie sur **Appliquer**. Avant que quoi que ce soit se passe, une fenêtre de confirmation les liste par nom, regroupées par action : envoie-la pour continuer, ferme-la pour annuler.
 
@@ -49,7 +49,7 @@ Chacune de ces dernières vient avec sa raison, par exemple une liste qui n'exis
 
 Les choix de la page que tu as devant les yeux vivent dans le panneau lui-même, donc ils n'expirent jamais pendant que tu réfléchis. Ceux des autres pages sont retenus pendant une heure après ta dernière action sur le panneau.
 
-## Régénérer
+## Régénérer<img class="inline-ic" src="/icons/refresh.png" alt="" />
 
 Publie de nouveau la liste, dans son salon d'origine, avec le même contenu : tâches, propriétaires, tags et rappels. Utilise-le quand le message de la liste a été supprimé par erreur : les données étaient toujours là, seul le message avait disparu.
 
@@ -59,7 +59,7 @@ Trois choses à savoir :
 - **l'ancien message est supprimé** s'il existe encore. C'est voulu : un message laissé derrière a encore des boutons qui marchent. Appuyer dessus ferait reconstruire la liste une seconde fois par le bot, ce qui laisserait deux listes qui divergent ;
 - **régénérer compte comme travailler sur la liste.** Une liste qui occupe déjà l'une des places de ton offre la garde. Une liste sans place a besoin d'une place libre, sinon elle finit dans le récapitulatif parmi celles qui n'ont pas été traitées.
 
-## Sceller
+## Sceller<img class="inline-ic" src="/icons/seal.png" alt="" />
 
 Pour une liste dont tu as fini mais que tu veux garder comme compte rendu. La liste **reste dans le salon** avec le même contenu, mais sans boutons ni menus, et avec une ligne *Liste scellée* en bas. Tout le reste disparaît :
 
@@ -76,7 +76,7 @@ Une liste dont le message n'existe plus **ne peut pas être scellée** : il ne 
 
 C'est le même scellement que celui de **Sceller** dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste.
 
-## Supprimer
+## Supprimer<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 Retire la liste définitivement : tâches, propriétaires, tags, rappels et historique d'activité. Un reçu est publié dans le salon de la liste, et la dernière ligne de la timeline enregistre la suppression avant que le fil ne soit laissé tranquille.
 
