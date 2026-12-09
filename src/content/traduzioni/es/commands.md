@@ -1,7 +1,7 @@
 ---
 title: "Referencia de comandos"
 description: "Todos los comandos de barra en un solo lugar, con la página que los explica. La mayor parte de TTM vive en botones, no en comandos."
-fonte: d0219858ed1f
+fonte: d18b80a35c43
 ---
 
 TTM mantiene los comandos al mínimo: una vez creada una lista, lo haces todo con botones y menús. Para ejecutar un comando, escribe `/` en el cuadro de mensajes y elígelo. También puedes abrir el **Lanzador de aplicaciones** en la barra de mensajes y elegir **Team Tasks Manager** en *Aplicaciones en este servidor*.
@@ -27,7 +27,7 @@ Si tu Discord está en otro idioma, algunos nombres están traducidos: consulta 
 
 Para crear una lista desde cero, consulta [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list). Esta sección trata de las dos opciones del comando, que puedes omitir: **`tipo`** y **`archivo`**.
 
-**`tipo`** elige qué crear: **Lista de tareas**, la de siempre, o **Lista de listas**, un mensaje que reúne las listas del servidor. Consulta [Lista de listas](/docs/lists-of-lists/). Una lista de listas no puede venir de un archivo, así que TTM rechaza **Lista de listas** junto con `archivo`.
+**`tipo`** elige qué crear: **Lista de tareas**, la de siempre, o **Lista de listas**, un mensaje que reúne las listas del servidor. Consulta [Lista de listas en el canal](/docs/lists-of-lists/). Una lista de listas no puede venir de un archivo, así que TTM rechaza **Lista de listas** junto con `archivo`.
 
 Con **`archivo`**, adjunta el archivo `.txt` que te da **Descargar** en una lista. Lleva el nombre de la lista y puede venir de otro servidor. TTM reconstruye entonces la lista a partir del archivo en lugar de abrir el formulario de creación.
 

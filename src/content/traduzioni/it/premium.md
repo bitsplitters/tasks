@@ -1,7 +1,7 @@
 ---
 title: Cosa sblocca Premium
 description: "Cosa aggiunge il piano a pagamento al Free e cosa cambia ogni limite, giorno per giorno."
-fonte: a57c7c9deadf
+fonte: 429108e6ffd7
 ---
 
 TTM è **completamente sbloccato durante la beta**, quindi per ora niente di questa pagina si applica. Descrive il piano Free e cosa toglierà Premium quando la beta finirà. Cosa succede al tuo server quando la beta finisce è in [Come funziona la beta](/docs/beta/).
@@ -30,7 +30,7 @@ Oltre un limite del Free non puoi aggiungere altro, ma niente di ciò che c'è g
 
 Sul piano Free non puoi creare webhook nuovi, ma quelli creati durante la beta restano: vedi [Cosa conserva una lista della beta](/docs/beta/#what-a-beta-list-keeps).
 
-**Liste di liste — nessuna → illimitate.** Una lista di liste è un messaggio che raccoglie le liste del server, anche di altri canali, con quanto è fatto in ognuna. Sul piano Free non puoi crearne né modificarne, ma quelle che hai restano: puoi guardarle, aggiornarle ed eliminarle. Vedi [Lista di liste](/docs/lists-of-lists/#premium).
+**Liste di liste — nessuna → illimitate.** Una lista di liste è un messaggio che raccoglie le liste del server, anche di altri canali, con quanto è fatto in ognuna. Sul piano Free non puoi crearne né modificarne, ma quelle che hai restano: puoi guardarle, aggiornarle ed eliminarle. Vedi [Lista di liste nel canale](/docs/lists-of-lists/#premium).
 
 ## Come funzionano i tre posti
 

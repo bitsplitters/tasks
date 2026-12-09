@@ -1,7 +1,7 @@
 ---
 title: Riferimento dei comandi
 description: Tutti gli slash command in un posto solo, con la pagina che li spiega. Gran parte di TTM vive nei pulsanti, non nei comandi.
-fonte: d0219858ed1f
+fonte: d18b80a35c43
 ---
 
 TTM tiene i comandi al minimo: una volta creata una lista, fai tutto con pulsanti e menu. Per eseguire un comando, scrivi `/` nella casella dei messaggi e sceglilo. Puoi anche aprire l'**Avvio app** nella barra dei messaggi e scegliere **Team Tasks Manager** sotto *App su questo server*.
@@ -27,7 +27,7 @@ Se il tuo Discord è in un'altra lingua, alcuni nomi sono tradotti: vedi [Nomi d
 
 Per creare una lista da zero, vedi [Crea la tua prima lista](/docs/getting-started/#2-create-your-first-list). Questa sezione parla delle due opzioni del comando, che puoi omettere: **`tipo`** e **`file`**.
 
-**`tipo`** sceglie cosa creare: **Lista di task**, quella solita, oppure **Lista di liste**, un messaggio che raccoglie le liste del server. Vedi [Lista di liste](/docs/lists-of-lists/). Una lista di liste non può venire da un file, quindi TTM rifiuta **Lista di liste** insieme a `file`.
+**`tipo`** sceglie cosa creare: **Lista di task**, quella solita, oppure **Lista di liste**, un messaggio che raccoglie le liste del server. Vedi [Lista di liste nel canale](/docs/lists-of-lists/). Una lista di liste non può venire da un file, quindi TTM rifiuta **Lista di liste** insieme a `file`.
 
 Con **`file`**, allega il file `.txt` che ti dà il **Download** di una lista. Ha il nome della lista e può arrivare da un altro server. TTM ricostruisce allora la lista dal file invece di aprire la form di creazione.
 

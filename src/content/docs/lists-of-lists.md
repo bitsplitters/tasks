@@ -1,5 +1,5 @@
 ---
-title: List of lists
+title: List of lists in the channel
 description: "One message that gathers task lists of the server, even from other channels, with how much of each is done."
 group: In the channel
 icons: [task_list]

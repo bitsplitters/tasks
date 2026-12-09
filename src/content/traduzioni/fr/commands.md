@@ -1,7 +1,7 @@
 ---
 title: "Référence des commandes"
 description: "Toutes les commandes slash au même endroit, avec la page qui l'explique : l'essentiel de TTM vit dans les boutons, pas dans les commandes."
-fonte: d0219858ed1f
+fonte: d18b80a35c43
 ---
 
 TTM réduit les commandes au minimum : une fois qu'une liste existe, tu fais tout avec des boutons et des menus. Pour exécuter une commande, tape `/` dans la zone de message et choisis-la. Tu peux aussi ouvrir le **Lanceur d'applications** dans la barre de messages et choisir **Team Tasks Manager** sous *Applications sur ce serveur*.
@@ -27,7 +27,7 @@ Si ton Discord est dans une autre langue, certains noms sont traduits : voir [N
 
 Pour créer une liste de zéro, voir [Crée ta première liste](/docs/getting-started/#2-create-your-first-list). Cette section parle des deux options de la commande, que tu peux omettre : **`type`** et **`fichier`**.
 
-**`type`** choisit ce que tu crées : **Liste de tâches**, la liste habituelle, ou **Liste de listes**, un message qui rassemble les listes du serveur. Voir [Liste de listes](/docs/lists-of-lists/). Une liste de listes ne peut pas venir d'un fichier, donc TTM refuse **Liste de listes** avec `fichier`.
+**`type`** choisit ce que tu crées : **Liste de tâches**, la liste habituelle, ou **Liste de listes**, un message qui rassemble les listes du serveur. Voir [Liste de listes dans le salon](/docs/lists-of-lists/). Une liste de listes ne peut pas venir d'un fichier, donc TTM refuse **Liste de listes** avec `fichier`.
 
 Avec **`fichier`**, joins le fichier `.txt` que te donne **Télécharger** sur une liste. Il porte le nom de la liste, et il peut venir d'un autre serveur. TTM reconstruit alors la liste à partir du fichier au lieu d'ouvrir le formulaire de création.
 

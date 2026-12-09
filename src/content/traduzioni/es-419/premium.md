@@ -1,7 +1,7 @@
 ---
 title: "Qué desbloquea Premium"
 description: "Qué agrega el plan de pago al Free y qué cambia cada límite en el día a día."
-fonte: a57c7c9deadf
+fonte: 429108e6ffd7
 ---
 
 TTM está **totalmente desbloqueado durante la beta**, así que por ahora nada de esta página se aplica. Describe el plan Free y lo que Premium quitará cuando termine la beta. Lo que le pasa a tu servidor cuando termina la beta está en [Cómo funciona la beta](/docs/beta/).
@@ -30,7 +30,7 @@ Es Premium porque cada persona cuesta una solicitud a Discord. Discord limita la
 
 En el plan Free no puedes crear webhooks nuevos, pero los creados durante la beta se quedan: consulta [Qué conserva una lista de la beta](/docs/beta/#what-a-beta-list-keeps).
 
-**Listas de listas — ninguna → ilimitadas.** Una lista de listas es un mensaje que reúne las listas del servidor, también de otros canales, con cuánto está hecho en cada una. En el plan Free no puedes crear ni editar ninguna, pero las que tienes se quedan: puedes verlas, actualizarlas y eliminarlas. Consulta [Lista de listas](/docs/lists-of-lists/#premium).
+**Listas de listas — ninguna → ilimitadas.** Una lista de listas es un mensaje que reúne las listas del servidor, también de otros canales, con cuánto está hecho en cada una. En el plan Free no puedes crear ni editar ninguna, pero las que tienes se quedan: puedes verlas, actualizarlas y eliminarlas. Consulta [Lista de listas en el canal](/docs/lists-of-lists/#premium).
 
 ## Cómo funcionan los tres lugares
 

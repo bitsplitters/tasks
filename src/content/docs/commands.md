@@ -28,7 +28,7 @@ If your Discord is in another language, some names are translated: see [Command 
 
 To create a list from scratch, see [Create your first list](/docs/getting-started/#2-create-your-first-list). This section is about the command's two options, which you can leave out: **`type`** and **`file`**.
 
-**`type`** chooses what to create: **Task list**, the usual one, or **List of lists**, one message that gathers the server's lists. See [List of lists](/docs/lists-of-lists/). A list of lists can't come from a file, so TTM refuses **List of lists** together with `file`.
+**`type`** chooses what to create: **Task list**, the usual one, or **List of lists**, one message that gathers the server's lists. See [List of lists in the channel](/docs/lists-of-lists/). A list of lists can't come from a file, so TTM refuses **List of lists** together with `file`.
 
 With **`file`**, attach the `.txt` file that a list's **Download** gives you. It is named after the list, and it can come from another server. TTM then rebuilds the list from the file instead of opening the creation form.
 

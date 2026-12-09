@@ -1,7 +1,7 @@
 ---
-title: Lista di liste
+title: "Lista di liste nel canale"
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: a2d826367aa3
+fonte: c43ea4bd6aa0
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](/docs/activity-lists-of-lists/) la disponi trascinando le righe.

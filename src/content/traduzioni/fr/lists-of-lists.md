@@ -1,7 +1,7 @@
 ---
-title: Liste de listes
+title: "Liste de listes dans le salon"
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: a2d826367aa3
+fonte: c43ea4bd6aa0
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](/docs/activity-lists-of-lists/), tu l'organises en faisant glisser les lignes.

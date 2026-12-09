@@ -1,7 +1,7 @@
 ---
 title: "Befehlsreferenz"
 description: "Jeder Slash-Befehl an einem Ort, mit der Seite, die ihn erklärt: Das meiste von TTM steckt in Buttons, nicht in Befehlen."
-fonte: d0219858ed1f
+fonte: d18b80a35c43
 ---
 
 TTM hält Befehle auf ein Minimum: Sobald eine Liste existiert, machst du alles mit Buttons und Menüs. Um einen Befehl auszuführen, tippe `/` in das Nachrichtenfeld und wähle ihn. Du kannst auch den **App-Launcher** in der Nachrichtenleiste öffnen und unter *Apps auf diesem Server* **Team Tasks Manager** wählen.
@@ -27,7 +27,7 @@ Ist dein Discord in einer anderen Sprache, sind einige Namen übersetzt: siehe [
 
 Um eine Liste von Grund auf zu erstellen, siehe [Erstelle deine erste Liste](/docs/getting-started/#2-create-your-first-list). Dieser Abschnitt handelt von den zwei Optionen des Befehls, die du weglassen kannst: **`typ`** und **`datei`**.
 
-**`typ`** wählt, was entsteht: **Aufgabenliste**, die übliche, oder **Liste von Listen**, eine Nachricht, die die Listen des Servers sammelt. Siehe [Liste von Listen](/docs/lists-of-lists/). Eine Liste von Listen kann nicht aus einer Datei kommen, deshalb lehnt TTM **Liste von Listen** zusammen mit `datei` ab.
+**`typ`** wählt, was entsteht: **Aufgabenliste**, die übliche, oder **Liste von Listen**, eine Nachricht, die die Listen des Servers sammelt. Siehe [Liste von Listen im Kanal](/docs/lists-of-lists/). Eine Liste von Listen kann nicht aus einer Datei kommen, deshalb lehnt TTM **Liste von Listen** zusammen mit `datei` ab.
 
 Mit **`datei`** hängst du die `.txt`-Datei an, die dir **Herunterladen** einer Liste gibt. Sie ist nach der Liste benannt und kann von einem anderen Server stammen. TTM baut die Liste dann aus der Datei neu auf, statt das Formular zum Erstellen zu öffnen.
 
