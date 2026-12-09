@@ -1,7 +1,7 @@
 ---
 title: "Ce que Premium débloque"
 description: "Ce que l'offre payante ajoute au Free, et ce que chaque limite change au quotidien."
-fonte: 429108e6ffd7
+fonte: 318a664b92a7
 ---
 
 TTM est **entièrement débloqué pendant la bêta**, donc rien de cette page ne s'applique encore. Elle décrit l'offre Free, et ce que Premium lèvera quand la bêta se terminera. Ce qui arrive à ton serveur à la fin de la bêta est dans [Comment fonctionne la bêta](/docs/beta/).
@@ -20,7 +20,7 @@ Au-delà d'une limite du Free, tu ne peux plus rien ajouter, mais rien de ce qui
 
 **Rappels actifs — 10 → illimités.** La limite compte les rappels *en attente au même moment*, pas les rappels par jour. Un rappel cesse de compter après sa dernière alerte ou quand tu le retires, et un rappel répété compte une seule fois.
 
-**Répétitions par rappel — unique seulement → jusqu'à 50.** Avec l'offre Free, chaque rappel se déclenche une fois. Avec Premium, un rappel peut arriver jusqu'à 50 fois au total, le premier compris, si un administrateur active **Rappels récurrents** dans [/config app](/docs/configuration/#recurring-reminders). Les rappels récurrents que tu as déjà continuent de se déclencher avec l'offre Free : voir [Rappels répétés](/docs/reminders/#repeating-reminders).
+**Répétitions par rappel — unique seulement → jusqu'à 50.** Avec l'offre Free, chaque rappel se déclenche une fois. Avec Premium, un rappel peut arriver jusqu'à 50 fois au total, le premier compris, si un administrateur active **Rappels récurrents** dans [/config app](/docs/configuration/#recurring-reminders). Les rappels récurrents que tu as déjà continuent de se déclencher avec l'offre Free : voir [Rappels répétés](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Personnes par propriétaire — 1 → jusqu'à 25 \*.** Avec l'offre Free, le propriétaire d'une tâche est une personne ou un rôle. Avec Premium, ce peut être jusqu'à 25 personnes, qui partagent un rôle créé par TTM : voir [Les rôles que TTM crée](/docs/owners-and-tags/#the-roles-ttm-creates).
 

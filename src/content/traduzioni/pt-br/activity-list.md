@@ -1,7 +1,7 @@
 ---
 title: "Trabalhando em uma lista na Activity"
 description: "As caixas, a primeira linha, o painel de uma tarefa (Chamar a atenção, Conteúdo, Proprietário, Tag, Lembrete e Webhook) e quem está editando o quê."
-fonte: c354edae2b8f
+fonte: 1cb9a0df991a
 ---
 
 Dentro da Activity, a lista é uma página própria: uma caixa na frente de cada tarefa, uma linha de botões no alto e um painel para cada tarefa. As regras são as do canal: proprietários, configurações do servidor, limites do plano. O que cada recurso faz: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/), [Ações da lista](/docs/list-actions/).
@@ -26,8 +26,6 @@ Acima da linha, **Início** leva você ao [início do canal](/docs/activity/#the
 
 **Toque na caixa** na frente de uma tarefa para marcá-la e toque de novo para reabri-la. Um grupo leva as subtarefas junto e fica marcado quando todas estão, como no canal. Cada tarefa que muda dispara o seu [webhook](#webhook), subtarefas e grupo incluídos, como no canal.
 
-Quando uma marcação é recusada, um balão na caixa diz por quê: uma tarefa com proprietário só pode ser marcada por ele e por quem tem *Gerenciar mensagens* no canal (veja [Quem pode marcar uma tarefa](/docs/core-concepts/#who-can-tick-a-task)). Em uma tarefa que outra pessoa está editando, o balão diz quem.
-
 ## O painel de uma tarefa
 
 <picture class="screen-steps" data-schermata="activity-task-reminder">
@@ -47,8 +45,6 @@ Enquanto o painel está aberto, a tarefa fica bloqueada para os outros: veja [Qu
 ## Chamar a atenção<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 **Toque nele** para lembrar na hora o proprietário da tarefa: o TTM manda no canal da lista uma mensagem que o menciona, com a tarefa. Não há uma segunda cor nem nada para salvar: o painel diz *Chamada de atenção enviada*, e a tarefa fica como estava. Diferente das outras alterações, cujas menções chegam com o resumo no fim da sessão, a chamada de atenção sai na hora.
-
-Ela precisa de uma tarefa com proprietário que ainda não esteja concluída: sem isso, o painel avisa e não envia nada. Uma tarefa sua não recebe a chamada, porque ela serve para lembrar algo a outra pessoa; e a mesma pessoa pode receber uma chamada de atenção a cada 30 minutos em uma lista, como no canal: veja [Chamar a atenção](/docs/channel-tasks/#nudge).
 
 ## Conteúdo<img class="inline-ic" src="/icons/task.png" alt="" />
 
@@ -72,8 +68,7 @@ Ela precisa de uma tarefa com proprietário que ainda não esteja concluída: se
 
 Para dá-la a outra pessoa, toque no nome dela: ele toma o lugar do seu. Uma tarefa que já tem proprietário o mostra, e só muda se você escolher alguém.
 
-- Uma pessoa ou um cargo basta em todos os planos.
-- Várias pessoas viram um cargo que o TTM cria, no Premium: veja [Os cargos que o TTM cria](/docs/owners-and-tags/#the-roles-ttm-creates). Quando algo falta, **Salvar** continua desligado e o painel diz por quê.
+Várias pessoas em uma tarefa exigem o Premium: veja [Premium](#premium).
 
 **Vermelho** remove o proprietário, e o lembrete dele também: não sobra ninguém para recebê-lo. Se o lembrete ainda não disparou, o painel pede que você confirme antes.
 
@@ -101,17 +96,12 @@ Remova todas e **Salvar** remove todas as tags, como faz o **Vermelho**.
 
 - Um lembrete **novo** começa dez minutos a partir de agora, com **Salvar** já ligado.
 - Um lembrete **existente** mostra os valores dele. **Salvar** continua desligado até você mudar algo.
-- **Salvar** continua desligado para uma data que já passou ou que está a menos de 5 minutos: *A data já passou* diz para escolher uma nova.
 
 Toque em **Fuso horário** para escolhê-lo: pesquise por cidade, país, um nome como `Europe/Rome` ou um deslocamento como `+5:30`.
 
 - *Seus fusos horários* lista os que importam para você: o deste dispositivo, o seu, o do servidor.
 - Uma linha embaixo do campo diz de onde vem o fuso: o seu, o deste dispositivo ou o do servidor, com **Configurações** para escolher o seu. Um fuso diferente vale só para aquela data: veja [Seu fuso horário](/docs/reminders/#your-time-zone).
 - *Neste dispositivo* mostra o mesmo momento na hora do seu dispositivo, quando o fuso é diferente.
-
-Os três menus de repetição aparecem no Premium, com a opção de [lembretes repetidos](/docs/reminders/#repeating-reminders) ativada, ou quando o lembrete já se repete: veja [Os campos da repetição](/docs/reminders/#the-repetition-fields).
-
-Uma tarefa marcada não pode ter lembrete. Em uma tarefa sem proprietário, o painel avisa que salvar torna você o proprietário dela.
 
 **Vermelho** remove o lembrete.
 
@@ -125,8 +115,6 @@ Os webhooks são um recurso [Premium](/docs/premium/).
 
 **Azul** lista os webhooks do servidor pelo nome, cada um com o momento em que dispara: *na conclusão*, *na reabertura* ou *sempre*. O endereço nunca aparece. Escolha um e depois **Salvar**.
 
-Um webhook que não existe mais aparece no alto, marcado como *não existe mais*, para você escolher outro. Se o servidor não tem nenhum, o painel avisa que eles são criados com [/config webhook](/docs/config-webhook/).
-
 **Vermelho** remove o webhook da tarefa.
 
 ## Editar a lista<img class="inline-ic" src="/icons/edit.png" alt="" />
@@ -138,8 +126,6 @@ Um webhook que não existe mais aparece no alto, marcado como *não existe mais*
 **Editar a lista** mostra o título e cada tarefa como texto, no formato explicado em [Editando uma lista à mão](/docs/writing-a-list/): o mesmo texto da **Atualização em bloco** do canal, lido pelas mesmas regras: pessoas, cargos e canais pelo nome, datas dos lembretes no seu fuso horário.
 
 Uma linha embaixo do texto diz como adicionar alguém novo e leva a [Editando uma lista à mão](/docs/writing-a-list/#people-roles-and-channels-by-name). Altere o que precisar e salve.
-
-A lista fica bloqueada para os outros desde o momento em que abre até você salvar ou cancelar: **Cancelar**, o ✕ e um toque fora a desbloqueiam. Ela fecha sozinha depois de 30 segundos sem atividade. Se o texto não pode ser salvo, os problemas aparecem embaixo dele: veja [Quando o texto não pode ser salvo](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
 ## Limpar a lista<img class="inline-ic" src="/icons/clean.png" alt="" /> e Reabrir tudo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
@@ -155,7 +141,38 @@ A lista fica bloqueada para os outros desde o momento em que abre até você sal
 
 **Reabrir tudo** pede confirmação toda vez. **Nova data**, na mesma janela, move os lembretes das tarefas que você reabre. Reabrir dispara os webhooks de reabertura das tarefas que você reabre. O que as duas ações alteram: [Ações da lista](/docs/list-actions/).
 
-## Quem está editando o quê
+## Limites e casos particulares
+
+### Quando uma marcação é recusada
+
+Quando uma marcação é recusada, um balão na caixa diz por quê: uma tarefa com proprietário só pode ser marcada por ele e por quem tem *Gerenciar mensagens* no canal (veja [Quem pode marcar uma tarefa](/docs/core-concepts/#who-can-tick-a-task)). Em uma tarefa que outra pessoa está editando, o balão diz quem.
+
+### Quem pode ser chamado
+
+Ela precisa de uma tarefa com proprietário que ainda não esteja concluída: sem isso, o painel avisa e não envia nada. Uma tarefa sua não recebe a chamada, porque ela serve para lembrar algo a outra pessoa; e a mesma pessoa pode receber uma chamada de atenção a cada 30 minutos em uma lista, como no canal: veja [Chamar a atenção](/docs/channel-tasks/#nudge).
+
+### Premium
+
+- Uma pessoa ou um cargo basta em todos os planos.
+- Várias pessoas viram um cargo que o TTM cria, no Premium: veja [Os cargos que o TTM cria](/docs/owners-and-tags/#the-roles-ttm-creates). Quando algo falta, **Salvar** continua desligado e o painel diz por quê.
+
+Os três menus de repetição aparecem no Premium, com a opção de [lembretes repetidos](/docs/reminders/#repeating-reminders-and-the-plan) ativada, ou quando o lembrete já se repete: veja [Os campos da repetição](/docs/reminders/#the-repetition-fields).
+
+### Regras dos lembretes
+
+**Salvar** continua desligado para uma data que já passou ou que está a menos de 5 minutos: *A data já passou* diz para escolher uma nova.
+
+Uma tarefa marcada não pode ter lembrete. Em uma tarefa sem proprietário, o painel avisa que salvar torna você o proprietário dela.
+
+### Webhooks que não existem mais
+
+Um webhook que não existe mais aparece no alto, marcado como *não existe mais*, para você escolher outro. Se o servidor não tem nenhum, o painel avisa que eles são criados com [/config webhook](/docs/config-webhook/).
+
+### A lista enquanto você a edita
+
+A lista fica bloqueada para os outros desde o momento em que abre até você salvar ou cancelar: **Cancelar**, o ✕ e um toque fora a desbloqueiam. Ela fecha sozinha depois de 30 segundos sem atividade. Se o texto não pode ser salvo, os problemas aparecem embaixo dele: veja [Quando o texto não pode ser salvo](/docs/writing-a-list/#when-the-text-cant-be-saved).
+
+### Quem está editando o quê
 
 <picture class="screen-steps" data-schermata="activity-lock">
   <img alt="O que os outros veem enquanto Sam edita a tarefa 4, Transmitir a final: a caixa dela está esmaecida, e o ponteiro está em cima. Depois o balão branco na caixa: @Sam está editando esta tarefa agora: tente de novo quando terminar." />

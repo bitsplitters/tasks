@@ -8,9 +8,7 @@ premium: true
 
 `/config webhook` creates the webhooks of your server: the HTTP call that a task sends when it is completed or reopened. What a webhook does, and how to link it to a task: see [Webhooks](/docs/webhooks/).
 
-By default, only members with the *Manage Server* permission can use `/config webhook`, like the rest of `/config`. See [Who can open /config](/docs/config/#who-can-open-config).
-
-Webhooks are **Premium**, unlocked for every server during the beta. After the beta, on the Free plan the webhooks you already have stay, and you can still change or delete them, but you can't create new ones: see [What a beta list keeps](/docs/beta/#what-a-beta-list-keeps).
+Webhooks are a [Premium](#premium) feature: see Premium at the bottom.
 
 ## Creating a webhook
 
@@ -45,8 +43,6 @@ A webhook is really a **pair of actions**, one for completion and one for reopen
 | **view** | Prints both. |
 | **modify** | Pre-fills from the completion action, and overwrites both. |
 | **delete** | Removes the webhook entirely, with all its actions. |
-
-Each server can keep up to **25** webhooks. Reached the ceiling? Delete one you no longer use: TTM lists them all in the error.
 
 A new webhook isn't linked to any task yet: see [Associating a webhook with a task](/docs/webhooks/#associating-a-webhook-with-a-task).
 
@@ -87,7 +83,21 @@ Body:
 }
 ```
 
-## Security
+## Limits and special cases
+
+### Who can open it
+
+By default, only members with the *Manage Server* permission can use `/config webhook`, like the rest of `/config`. See [Who can open /config](/docs/config/#who-can-open-config).
+
+### Premium
+
+Webhooks are **Premium**, unlocked for every server during the beta. After the beta, on the Free plan the webhooks you already have stay, and you can still change or delete them, but you can't create new ones: see [What a beta list keeps](/docs/beta/#what-a-beta-list-keeps).
+
+### Number of webhooks
+
+Each server can keep up to **25** webhooks. Reached the ceiling? Delete one you no longer use: TTM lists them all in the error.
+
+### Security
 
 For everyone's safety, TTM only accepts **public `https` URLs**. Internal or non-routable destinations — `localhost`, private IP ranges, link-local addresses — are blocked.
 

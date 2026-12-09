@@ -30,12 +30,7 @@ From then on, completing or reopening that task fires the call.
 A webhook fires when its task is **completed or reopened**, by a tick or by **Reopen all**. In the channel you tick with the check selector, the drop-down menu under the list. In the Activity you tick the box of the task.
 
 - **Every task that changes** fires its webhook: the one you picked, and the ones that change with it. These are subtasks ticked in cascade, or a group completed by its last subtask. A subtask that was already ticked doesn't change, so it doesn't fire.
-- The calls go out **one after the other**, in the order of the list. The whole tick counts as **one click**, however many tasks it changes.
 - **Reopen all** fires the reopening webhooks of the tasks it reopens.
-- **Bulk update** and **Edit the list** change many tasks at once, and fire **no** webhook.
-- **The list must be in use**, holding one of the places of your plan: see [How the three places work](/docs/premium/#how-the-three-places-work).
-
-A list created during the beta is the exception: its tasks can still be ticked without counting toward the three-list limit. Until the list becomes one of the three in use, their webhooks stay silent, and TTM tells you so privately.
 
 ## When a webhook fails
 
@@ -45,14 +40,31 @@ A list created during the beta is the exception: its tasks can still be ticked w
 
 If the call doesn't reach its destination, TTM writes a warning in the list's channel. It names the webhook and the task, then explains the error in one sentence. It also says what to check: the address, the headers, the method, or the server you are calling.
 
-When the same webhook is on several tasks that change together, you get one warning, not one per task.
-
-If notifications are off on the server, or TTM can't post in that channel, the warning reaches only whoever ticked the task. In the Activity, the warning reaches whoever ticked the task, in a bubble on its box.
-
 ## The webhook in the text
 
 The link lives in the task itself, as the reserved token `{{wb=…}}`. You see it in **Bulk update** and in **Edit the list**: see [Webhooks in the text](/docs/writing-a-list/#webhooks-in-the-text).
 
-The **Content** form of the task panel in the Activity doesn't show the token, and removes one you type there, telling you.
-
 A task's text can also carry **free variables**: write `{{key=value}}` anywhere in it, and the webhook can use `{{key}}`. So one webhook can send different values for each task. See [Tokens](/docs/config-webhook/#tokens).
+
+## Limits and special cases
+
+### What fires and what doesn't
+
+- The calls go out **one after the other**, in the order of the list. The whole tick counts as **one click**, however many tasks it changes.
+- **Bulk update** and **Edit the list** change many tasks at once, and fire **no** webhook.
+
+### Lists in use and the plan
+
+- **The list must be in use**, holding one of the places of your plan: see [How the three places work](/docs/premium/#how-the-three-places-work).
+
+A list created during the beta is the exception: its tasks can still be ticked without counting toward the three-list limit. Until the list becomes one of the three in use, their webhooks stay silent, and TTM tells you so privately.
+
+### Warnings
+
+When the same webhook is on several tasks that change together, you get one warning, not one per task.
+
+If notifications are off on the server, or TTM can't post in that channel, the warning reaches only whoever ticked the task. In the Activity, the warning reaches whoever ticked the task, in a bubble on its box.
+
+### The Content form
+
+The **Content** form of the task panel in the Activity doesn't show the token, and removes one you type there, telling you.

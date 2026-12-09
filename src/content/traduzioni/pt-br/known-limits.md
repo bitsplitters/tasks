@@ -1,7 +1,7 @@
 ---
 title: "Limites conhecidos"
 description: "Os tetos de listas, tarefas, lembretes e mais: a maioria vem do próprio Discord, e como trabalhar dentro deles."
-fonte: 7f7c2ffe589c
+fonte: b6f65d96b0e5
 ---
 
 O Team Tasks Manager funciona inteiramente dentro do Discord, então a maioria dos limites abaixo não é escolha do TTM. Eles vêm do próprio Discord. Por exemplo: o tamanho máximo de uma mensagem, quantos menus cabem em uma mensagem. Quando um limite é do Discord, nós dizemos.
@@ -46,7 +46,7 @@ O TTM recusa uma lista de listas só se ela não coubesse nem com cada título r
 | Com que antecedência um lembrete pode disparar | **5 minutos** a partir de agora | A data de início precisa estar pelo menos cinco minutos no futuro, para que o agendador tenha tempo de pegá-lo. |
 | Quão pontual é um lembrete | em cerca de **10 segundos** | Lembretes que vencem juntos são distribuídos em até dez segundos, para ficar dentro dos limites de taxa do Discord. O lembrete ainda chega no minuto certo. |
 
-As repetições só são oferecidas em um plano que inclui lembretes recorrentes, e só quando **Lembretes recorrentes** está ativado em [/config app](/docs/configuration/#recurring-reminders). Por padrão, todo lembrete é um evento único. Os lembretes recorrentes que você já tem continuam disparando de qualquer forma: veja [Lembretes repetidos](/docs/reminders/#repeating-reminders).
+As repetições só são oferecidas em um plano que inclui lembretes recorrentes, e só quando **Lembretes recorrentes** está ativado em [/config app](/docs/configuration/#recurring-reminders). Por padrão, todo lembrete é um evento único. Os lembretes recorrentes que você já tem continuam disparando de qualquer forma: veja [Lembretes repetidos](/docs/reminders/#repeating-reminders-and-the-plan).
 
 ### Lembretes por mensagem direta
 

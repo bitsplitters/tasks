@@ -26,7 +26,7 @@ On the Free plan a server has [three places for lists](/docs/premium/#how-the-th
 - **stays in the channel as it is.** Its reminders keep arriving, and you can still download it there.
 - **lets you tick or untick its tasks**, without counting toward the three-list limit. Its webhooks stay silent until the list takes a place.
 - **takes a place for any other work**, such as a bulk update, Clean list, owners or reminders. Without a free place, that work is refused: see [What happens to a fourth list](/docs/premium/#what-happens-to-a-fourth-list).
-- **keeps its recurring reminders firing.** [Reminders](/docs/reminders/#repeating-reminders) explains what you can still change.
+- **keeps its recurring reminders firing.** [Reminders](/docs/reminders/#repeating-reminders-and-the-plan) explains what you can still change.
 
 A list with more than twenty tasks keeps all of them. On the Free plan, **Bulk update** can save it again only with twenty tasks or fewer. You can still edit or remove a single task: like any other work, it takes a place.
 

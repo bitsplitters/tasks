@@ -1,7 +1,7 @@
 ---
 title: L'Activity
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: 7a781bf8197b
+fonte: 65d9df36c111
 ---
 
 Prova la modalità Activity: più fluida e libera dai limiti dei canali testuali, ideale per sessioni di lavoro più lunghe o collaborative.
@@ -27,17 +27,6 @@ L'Avvio app e la chiamata vocale aprono la home del canale, con tutte le sue lis
 
 Premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, il primo pulsante della [prima riga](/docs/the-task-list/#row-1--acts-on-the-whole-list), in un canale di testo o nella chat di un canale vocale. Una lista più vecchia riceve il pulsante la prima volta che cambia.
 
-Se la finestra non si connette entro 30 secondi, TTM ti avvisa e la lista resta nel canale.
-
-### Quando la lista non si apre
-
-Il pulsante segue le regole del resto della lista, come i [permessi sincronizzati](/docs/configuration/#sync-permissions) in `/config app`. TTM rifiuta anche, con un messaggio che vedi solo tu:
-
-- senza il permesso di Discord *Usare le attività* sul canale, che un amministratore concede in *Permessi* del canale;
-- mentre il database non risponde;
-- mentre qualcuno sta modificando la lista nel canale: vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked);
-- quando il tuo piano non ha posti liberi: vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work).
-
 ## Unirti agli altri
 
 <picture class="screen-steps" data-schermata="activity-join">
@@ -47,8 +36,6 @@ Il pulsante segue le regole del resto della lista, come i [permessi sincronizzat
 Finché una lista è nell'Activity, il suo messaggio tiene un solo pulsante, **Entra nell'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> e l'ultima riga dice <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *La lista è in lavorazione nell'Activity*. Funziona anche **Unisciti** di Discord, sul profilo di chi è dentro. Nel frattempo niente cambia la lista dal canale.
 
 Per portare dentro qualcuno, premi **Invita** <img class="inline-ic" src="/icons/invite.png" alt="" />, in alto a destra nella home e in ogni lista. Discord apre la sua finestra, dove scegli gli amici o un canale a cui mandare l'invito.
-
-Serve il permesso di Discord *Creare invito* sul canale: senza, TTM te lo dice sul pulsante e spiega come lo concede un amministratore.
 
 ## Il tuo stato su Discord
 
@@ -71,8 +58,6 @@ Quando parti dall'**Avvio app** o da una **chiamata vocale** (vedi [Quattro modi
 - **Nel canale** — le liste, dalla più recente. Quando nel canale ci sono liste di liste, questa parte si divide in due: prima **Liste di liste**, per titolo, poi **Liste di task**. Ogni riga dice quanto è fatto, con l'icona all'inizio e i task fatti in fondo. Tocca una lista per leggerla, poi **Porta nell'Activity**, che resta in attesa finché qualcuno la modifica nel canale. Una lista di liste si apre in sola lettura, con **Modifica** per disporla: vedi [Lista di liste nell'Activity](/docs/activity-lists-of-lists/).
 
 Il pulsante **Home** <img class="inline-ic" src="/icons/home.png" alt="" />, in alto a sinistra in ogni lista, ti riporta lì.
-
-La home mostra solo le liste di questo canale, mai quelle degli altri: vedi [Limiti noti](/docs/known-limits/#the-activity).
 
 In alto a destra, qui e in ogni lista, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> apre l'ultima news di TTM. Finché non l'hai letta, una cometa gira intorno al pulsante. Con «riduci animazioni» attivo sul dispositivo, il bordo resta acceso e fermo.
 
@@ -97,10 +82,6 @@ Poi segue un **riepilogo**, una riga per modifica con chi l'ha fatta: nel canale
 
 Un amministratore può comunque **Eliminare**, **Sigillare** o **Rigenerare** una lista nell'Activity da [`/config lists`](/docs/config-lists/). Elimina la rimuove anche per chi è dentro; Sigilla la riporta prima nel canale.
 
-## Quando il database non risponde
-
-Nessuna lista entra nell'Activity e la home nasconde **Nuova lista**. Una lista già dentro diventa di sola lettura finché il database non torna e una striscia offre di riportarla nel canale.
-
 ## Le tue impostazioni
 
 <picture class="screen-steps" data-schermata="activity-settings">
@@ -110,6 +91,31 @@ Nessuna lista entra nell'Activity e la home nasconde **Nuova lista**. Una lista 
 L'ingranaggio in alto a destra ha due gruppi. Sotto **Per te, ovunque**, **Fuso orario** è il tuo fuso orario, lo stesso di [/my timezone](/docs/my-timezone/): TTM te lo propone nel canale e in ogni server e **Togli il mio fuso** lo dimentica.
 
 Sotto **Su questo dispositivo**, **Dimensione del testo**, **Tema** e **Righe distanziate**, più spazio per toccare su un telefono, valgono solo per te, su quel dispositivo.
+
+## Limiti e casi particolari
+
+### Quando la lista non si apre
+
+Se la finestra non si connette entro 30 secondi, TTM ti avvisa e la lista resta nel canale.
+
+Il pulsante segue le regole del resto della lista, come i [permessi sincronizzati](/docs/configuration/#sync-permissions) in `/config app`. TTM rifiuta anche, con un messaggio che vedi solo tu:
+
+- senza il permesso di Discord *Usare le attività* sul canale, che un amministratore concede in *Permessi* del canale;
+- mentre il database non risponde;
+- mentre qualcuno sta modificando la lista nel canale: vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked);
+- quando il tuo piano non ha posti liberi: vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work).
+
+### Invitare altre persone
+
+Serve il permesso di Discord *Creare invito* sul canale: senza, TTM te lo dice sul pulsante e spiega come lo concede un amministratore.
+
+### Quali liste mostra la home
+
+La home mostra solo le liste di questo canale, mai quelle degli altri: vedi [Limiti noti](/docs/known-limits/#the-activity).
+
+### Quando il database non risponde
+
+Nessuna lista entra nell'Activity e la home nasconde **Nuova lista**. Una lista già dentro diventa di sola lettura finché il database non torna e una striscia offre di riportarla nel canale.
 
 ## Dove andare dopo
 

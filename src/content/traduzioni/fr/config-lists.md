@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Vois toutes les listes du serveur, scelle ou supprime celles dont tu as fini, ou ramène celle dont le message a été supprimé par erreur."
-fonte: 4702620577b8
+fonte: 3a0532e9e7d6
 ---
 
 Lance la commande :
@@ -12,15 +12,9 @@ Lance la commande :
 
 Elle ouvre un panneau privé, que toi seul peux voir, avec **toutes les listes que ce serveur a encore**. Chaque liste a une ligne : le nom de la liste, et le salon où elle vit sous forme de lien cliquable.
 
-Une liste qui occupe l'une des places de ton offre est marquée **utilisée** à côté de son salon. Quand tu dois libérer une place, ce sont les listes à sceller ou à supprimer.
-
-Pendant la bêta, il n'y a aucune limite, donc aucune liste n'est marquée. Comment une liste prend une place : voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work).
-
 Une liste sur laquelle quelqu'un travaille dans l'[Activity](/docs/activity/) est marquée **dans l'Activity**. Tu peux quand même la régénérer, la sceller ou la supprimer, et la confirmation te prévient d'abord : voir [Ce qui reste dans le salon](/docs/activity/#what-stays-in-the-channel).
 
 Les [listes de listes](/docs/lists-of-lists/) viennent en premier, par titre, marquées **📋 liste de listes**. Tu peux les régénérer ou les supprimer, mais pas les sceller : leur bouton saute **Sceller**.
-
-Par défaut, seuls les membres qui ont la permission *Gérer le serveur* peuvent utiliser `/config lists`, comme le reste de `/config`. Voir [Qui peut ouvrir /config](/docs/config/#who-can-open-config).
 
 ## Un bouton, quatre états
 
@@ -47,8 +41,6 @@ Chacune de ces dernières vient avec sa raison, par exemple une liste qui n'exis
 
 **Annuler** ferme le panneau et ne fait rien. Tes choix survivent à un changement de page : l'en-tête te dit combien tu en as marqué sur d'autres pages, et la confirmation les inclut.
 
-Les choix de la page que tu as devant les yeux vivent dans le panneau lui-même, donc ils n'expirent jamais pendant que tu réfléchis. Ceux des autres pages sont retenus pendant une heure après ta dernière action sur le panneau.
-
 ## Régénérer<img class="inline-ic" src="/icons/refresh.png" alt="" />
 
 Publie de nouveau la liste, dans son salon d'origine, avec le même contenu : tâches, propriétaires, tags et rappels. Utilise-le quand le message de la liste a été supprimé par erreur : les données étaient toujours là, seul le message avait disparu.
@@ -70,10 +62,6 @@ Pour une liste dont tu as fini mais que tu veux garder comme compte rendu. La li
 
 La timeline de l'activité reste où elle est. Sceller est irréversible : si tu penses pouvoir réutiliser la liste, télécharge-la avant de la sceller.
 
-La notification dans le salon et la ligne dans la timeline suivent les options de ton serveur : avec les deux désactivées, rien n'enregistre qui a scellé la liste.
-
-Une liste dont le message n'existe plus **ne peut pas être scellée** : il ne reste aucun compte rendu à garder. Elle apparaît dans le récapitulatif parmi celles qui n'ont pas été traitées, avec la raison, et le reste du lot s'exécute quand même. Pour la retirer, marque-la en rouge pour la **supprimer**.
-
 C'est le même scellement que celui de **Sceller** dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste.
 
 ## Supprimer<img class="inline-ic" src="/icons/delete.png" alt="" />
@@ -84,6 +72,28 @@ C'est la même suppression que celle de **Supprimer** dans le panneau **Autre** 
 
 <div class="callout"><div class="callout-t">Pourquoi le bot ne sait-il pas quelles listes sont mortes ?</div>Distinguer une liste vivante d'une liste supprimée demande d'interroger Discord sur chaque liste, à chaque ouverture du panneau. TTM ne le fait pas : il te montre ce qui existe et met un lien vers chaque salon, pour que tu puisses regarder toi-même. Deviner à partir d'un silence, c'est exactement comme ça que des données sont détruites par accident.</div>
 
-## Si la base de données est injoignable
+## Limites et cas particuliers
+
+### Places de ton offre
+
+Une liste qui occupe l'une des places de ton offre est marquée **utilisée** à côté de son salon. Quand tu dois libérer une place, ce sont les listes à sceller ou à supprimer.
+
+Pendant la bêta, il n'y a aucune limite, donc aucune liste n'est marquée. Comment une liste prend une place : voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work).
+
+### Qui peut l'ouvrir
+
+Par défaut, seuls les membres qui ont la permission *Gérer le serveur* peuvent utiliser `/config lists`, comme le reste de `/config`. Voir [Qui peut ouvrir /config](/docs/config/#who-can-open-config).
+
+### Les choix entre les pages
+
+Les choix de la page que tu as devant les yeux vivent dans le panneau lui-même, donc ils n'expirent jamais pendant que tu réfléchis. Ceux des autres pages sont retenus pendant une heure après ta dernière action sur le panneau.
+
+### Quand on scelle
+
+La notification dans le salon et la ligne dans la timeline suivent les options de ton serveur : avec les deux désactivées, rien n'enregistre qui a scellé la liste.
+
+Une liste dont le message n'existe plus **ne peut pas être scellée** : il ne reste aucun compte rendu à garder. Elle apparaît dans le récapitulatif parmi celles qui n'ont pas été traitées, avec la raison, et le reste du lot s'exécute quand même. Pour la retirer, marque-la en rouge pour la **supprimer**.
+
+### Si la base de données est injoignable
 
 Si la base de données est injoignable, la commande refuse de s'ouvrir, et le dit. Chaque ligne de ce panneau vient de la base de données. Une suppression qui ne pourrait pas retirer les données laisserait des rappels se déclencher pour une liste qui n'apparaît plus nulle part.

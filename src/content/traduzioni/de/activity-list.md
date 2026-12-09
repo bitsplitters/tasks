@@ -1,7 +1,7 @@
 ---
 title: "An einer Liste in der Activity arbeiten"
 description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser, Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
-fonte: c354edae2b8f
+fonte: 1cb9a0df991a
 ---
 
 In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
@@ -26,8 +26,6 @@ Diese Buttons wirken auf die ganze Liste.
 
 **Tippe auf das Kästchen** vor einer Aufgabe, um sie abzuhaken, und tippe noch einmal, um sie wieder zu öffnen. Eine Gruppe nimmt ihre Unteraufgaben mit und ist abgehakt, wenn alle es sind, wie im Kanal. Jede Aufgabe, die sich ändert, löst ihren [Webhook](#webhook) aus, Unteraufgaben und Gruppe eingeschlossen, wie im Kanal.
 
-Wird ein Haken abgelehnt, sagt dir eine Sprechblase am Kästchen, warum: Eine Aufgabe mit Besitzer können nur ihr Besitzer und alle mit *Nachrichten verwalten* im Kanal abhaken (siehe [Wer eine Aufgabe abhaken darf](/docs/core-concepts/#who-can-tick-a-task)). Bei einer Aufgabe, die jemand anderes bearbeitet, sagt die Sprechblase, wer.
-
 ## Das Panel einer Aufgabe
 
 <picture class="screen-steps" data-schermata="activity-task-reminder">
@@ -47,8 +45,6 @@ Solange das Panel offen ist, ist die Aufgabe für die anderen gesperrt: Siehe [W
 ## Anstupser<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 **Tippe darauf**, um den Besitzer der Aufgabe sofort zu erinnern: TTM schickt im Kanal der Liste eine Nachricht, die ihn erwähnt, mit der Aufgabe. Es gibt keine zweite Farbe und nichts zu speichern: Das Panel sagt *Anstupser gesendet*, und die Aufgabe bleibt, wie sie war. Anders als bei den übrigen Änderungen, deren Erwähnungen mit der Zusammenfassung am Ende der Sitzung ankommen, geht der Anstupser sofort raus.
-
-Er braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist: Ohne sagt das Panel es und schickt nichts. Eine Aufgabe von dir bekommt keinen Anstupser, denn er erinnert jemand anderen; dieselbe Person kann in einer Liste alle 30 Minuten einen bekommen, wie im Kanal: Siehe [Anstupser](/docs/channel-tasks/#nudge).
 
 ## Inhalt<img class="inline-ic" src="/icons/task.png" alt="" />
 
@@ -72,8 +68,7 @@ Er braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist: Ohne sagt das
 
 Um sie stattdessen jemand anderem zu geben, tippe auf dessen Namen: Er tritt an die Stelle deines. Eine Aufgabe, die schon einen Besitzer hat, zeigt ihn und ändert sich nur, wenn du jemanden wählst.
 
-- Eine Person oder eine Rolle genügt in jedem Tarif.
-- Mehrere Personen werden zu einer Rolle, die TTM erstellt, in Premium: Siehe [Die Rollen, die TTM erstellt](/docs/owners-and-tags/#the-roles-ttm-creates). Fehlt etwas, bleibt **Speichern** aus und das Panel sagt, warum.
+Mehrere Personen bei einer Aufgabe erfordern Premium: Siehe [Premium](#premium).
 
 **Rot** entfernt den Besitzer und auch seine Erinnerung: Niemand ist mehr übrig, der sie bekommt. Wurde die Erinnerung noch nicht ausgelöst, bittet dich das Panel vorher um Bestätigung.
 
@@ -101,17 +96,12 @@ Entferne sie alle, und **Speichern** entfernt alle Tags, wie es **Rot** tut.
 
 - Eine **neue** Erinnerung beginnt bei zehn Minuten ab jetzt, mit schon eingeschaltetem **Speichern**.
 - Eine **bestehende** Erinnerung zeigt ihre Werte. **Speichern** bleibt aus, bis du etwas änderst.
-- **Speichern** bleibt aus bei einem Datum, das vergangen ist oder weniger als 5 Minuten entfernt liegt: *Das Datum ist bereits vergangen* sagt dir, ein neues zu wählen.
 
 Tippe auf **Zeitzone**, um sie zu wählen: Suche nach Stadt, Land, einem Namen wie `Europe/Rome` oder einem Versatz wie `+5:30`.
 
 - *Deine Zeitzonen* listet die auf, die für dich zählen: die dieses Geräts, deine eigene, die des Servers.
 - Eine Zeile unter dem Feld sagt dir, woher die Zone kommt: deine, die dieses Geräts oder die des Servers, mit **Einstellungen**, um deine zu wählen. Eine andere Zone gilt nur für dieses Datum: Siehe [Deine Zeitzone](/docs/reminders/#your-time-zone).
 - *Auf diesem Gerät* zeigt denselben Moment in der Zeit deines Geräts, wenn die Zone eine andere ist.
-
-Die drei Wiederholungsmenüs erscheinen in Premium, bei eingeschaltetem Schalter für [wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders), oder wenn sich die Erinnerung schon wiederholt: Siehe [Die Wiederholungsfelder](/docs/reminders/#the-repetition-fields).
-
-Eine abgehakte Aufgabe kann keine Erinnerung bekommen. Bei einer Aufgabe ohne Besitzer sagt das Panel, dass du mit dem Speichern ihr Besitzer wirst.
 
 **Rot** entfernt die Erinnerung.
 
@@ -125,8 +115,6 @@ Webhooks sind eine [Premium](/docs/premium/)-Funktion.
 
 **Blau** listet die Webhooks des Servers mit Namen auf, jeden mit dem Zeitpunkt, an dem er auslöst: *beim Abschluss*, *bei Wiedereröffnung* oder *immer*. Die Adresse erscheint nie. Wähle einen, dann **Speichern**.
 
-Ein Webhook, den es nicht mehr gibt, erscheint oben, markiert mit *gibt es nicht mehr*, damit du einen anderen wählen kannst. Hat der Server keinen, sagt das Panel, dass sie mit [/config webhook](/docs/config-webhook/) erstellt werden.
-
 **Rot** entfernt den Webhook von der Aufgabe.
 
 ## Liste bearbeiten<img class="inline-ic" src="/icons/edit.png" alt="" />
@@ -138,8 +126,6 @@ Ein Webhook, den es nicht mehr gibt, erscheint oben, markiert mit *gibt es nicht
 **Liste bearbeiten** zeigt den Titel und jede Aufgabe als Text, im Format, das unter [Eine Liste von Hand bearbeiten](/docs/writing-a-list/) erklärt wird: derselbe Text wie bei der **Sammelbearbeitung** des Kanals, nach denselben Regeln gelesen: Personen, Rollen und Kanäle mit Namen, Erinnerungsdaten in deiner Zeitzone.
 
 Eine Zeile unter dem Text sagt, wie man jemand Neuen hinzufügt, und verlinkt auf [Eine Liste von Hand bearbeiten](/docs/writing-a-list/#people-roles-and-channels-by-name). Ändere, was du brauchst, und speichere.
-
-Die Liste ist für die anderen gesperrt, ab dem Moment, in dem sie sich öffnet, bis du speicherst oder abbrichst: **Abbrechen**, das ✕ und ein Tippen außerhalb entsperren sie. Das Fenster schließt sich von selbst nach 30 Sekunden ohne Aktivität. Lässt sich der Text nicht speichern, erscheinen die Probleme darunter: Siehe [Wenn der Text sich nicht speichern lässt](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
 ## Liste bereinigen<img class="inline-ic" src="/icons/clean.png" alt="" /> und Alle wieder öffnen<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
@@ -155,7 +141,38 @@ Die Liste ist für die anderen gesperrt, ab dem Moment, in dem sie sich öffnet,
 
 **Alle wieder öffnen** bittet dich jedes Mal um Bestätigung. **Neues Datum** im selben Fenster verschiebt die Erinnerungen der Aufgaben, die du wieder öffnest. Das Wiedereröffnen löst die Webhooks zur Wiedereröffnung der Aufgaben aus, die du wieder öffnest. Was beide Aktionen ändern: [Aktionen auf der Liste](/docs/list-actions/).
 
-## Wer bearbeitet was
+## Grenzen und Sonderfälle
+
+### Wenn das Abhaken abgelehnt wird
+
+Wird ein Haken abgelehnt, sagt dir eine Sprechblase am Kästchen, warum: Eine Aufgabe mit Besitzer können nur ihr Besitzer und alle mit *Nachrichten verwalten* im Kanal abhaken (siehe [Wer eine Aufgabe abhaken darf](/docs/core-concepts/#who-can-tick-a-task)). Bei einer Aufgabe, die jemand anderes bearbeitet, sagt die Sprechblase, wer.
+
+### Wer angestupst werden kann
+
+Er braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist: Ohne sagt das Panel es und schickt nichts. Eine Aufgabe von dir bekommt keinen Anstupser, denn er erinnert jemand anderen; dieselbe Person kann in einer Liste alle 30 Minuten einen bekommen, wie im Kanal: Siehe [Anstupser](/docs/channel-tasks/#nudge).
+
+### Premium
+
+- Eine Person oder eine Rolle genügt in jedem Tarif.
+- Mehrere Personen werden zu einer Rolle, die TTM erstellt, in Premium: Siehe [Die Rollen, die TTM erstellt](/docs/owners-and-tags/#the-roles-ttm-creates). Fehlt etwas, bleibt **Speichern** aus und das Panel sagt, warum.
+
+Die drei Wiederholungsmenüs erscheinen in Premium, bei eingeschaltetem Schalter für [wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders-and-the-plan), oder wenn sich die Erinnerung schon wiederholt: Siehe [Die Wiederholungsfelder](/docs/reminders/#the-repetition-fields).
+
+### Regeln für Erinnerungen
+
+**Speichern** bleibt aus bei einem Datum, das vergangen ist oder weniger als 5 Minuten entfernt liegt: *Das Datum ist bereits vergangen* sagt dir, ein neues zu wählen.
+
+Eine abgehakte Aufgabe kann keine Erinnerung bekommen. Bei einer Aufgabe ohne Besitzer sagt das Panel, dass du mit dem Speichern ihr Besitzer wirst.
+
+### Webhooks, die es nicht mehr gibt
+
+Ein Webhook, den es nicht mehr gibt, erscheint oben, markiert mit *gibt es nicht mehr*, damit du einen anderen wählen kannst. Hat der Server keinen, sagt das Panel, dass sie mit [/config webhook](/docs/config-webhook/) erstellt werden.
+
+### Die Liste während der Bearbeitung
+
+Die Liste ist für die anderen gesperrt, ab dem Moment, in dem sie sich öffnet, bis du speicherst oder abbrichst: **Abbrechen**, das ✕ und ein Tippen außerhalb entsperren sie. Das Fenster schließt sich von selbst nach 30 Sekunden ohne Aktivität. Lässt sich der Text nicht speichern, erscheinen die Probleme darunter: Siehe [Wenn der Text sich nicht speichern lässt](/docs/writing-a-list/#when-the-text-cant-be-saved).
+
+### Wer bearbeitet was
 
 <picture class="screen-steps" data-schermata="activity-lock">
   <img alt="Was die anderen sehen, während Sam Aufgabe 4, Das Finale streamen, bearbeitet: Ihr Kästchen ist blass, und der Zeiger steht darauf. Dann die weiße Sprechblase am Kästchen: @Sam bearbeitet gerade diese Aufgabe: Versuche es erneut, wenn die Person fertig ist." />

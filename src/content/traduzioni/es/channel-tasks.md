@@ -1,7 +1,7 @@
 ---
 title: "Editar una tarea en el canal"
 description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: e3c9f2469bf3
+fonte: 76e661e20f87
 ---
 
 La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -22,8 +22,6 @@ El procedimiento es siempre el mismo: **pon un botón en azul o en rojo y luego 
 
 Mientras un botón está azul o rojo, el selector dice qué va a pasar, por ejemplo *Editar tarea*, *Eliminar tarea* o *Enviar un zumbido al propietario*; con todos los botones apagados dice *Marcar tarea*: elige ahí una tarea para marcarla o desmarcarla.
 
-Hasta que hayas elegido una tarea así una vez, poner **Zumbido** o **Recordatorio** en azul o en rojo te envía un mensaje que solo ves tú. Dice qué tarea elegir y qué hace volver a pulsar el botón. Cuando ya has elegido una tarea con un botón de la segunda fila encendido, el mensaje deja de salir, en todos los servidores.
-
 |  | Botón | <span class="c-blue">Azul (editar)</span> | <span class="c-red">Rojo (eliminar)</span> |
 | :---: | :--- | :--- | :--- |
 | <img class="inline-ic" src="/icons/nudge.png" alt="" /> | [**Zumbido**](#nudge) | Le recuerda al instante la tarea a su propietario, con una mención en el canal. | — |
@@ -32,11 +30,7 @@ Hasta que hayas elegido una tarea así una vez, poner **Zumbido** o **Recordator
 | <img class="inline-ic" src="/icons/alertW.png" alt="" /> | [**Recordatorio**](#reminder) | Añade o edita un recordatorio. | Quita el recordatorio. |
 | <img class="inline-ic" src="/icons/api.png" alt="" /> | [**Webhook**](#webhook) <a class="premium-tag" href="/docs/premium/" title="Desbloqueado para todos los servidores durante la beta">Premium</a> | Vincula un webhook a la tarea. | Quita el webhook de la tarea. |
 
-Con **Propietario**, **Etiqueta**, **Recordatorio** o **Webhook** en rojo, el selector lista solo las tareas que tienen algo que quitar: un propietario, etiquetas, un recordatorio o un webhook. Una tarea hecha solo de etiquetas no aparece, porque sin ellas se quedaría sin texto.
-
-Si ninguna tarea tiene algo que quitar, el selector está apagado y lo dice, por ejemplo *Ningún propietario que quitar*, y recibes una nota sobre cómo añadir uno.
-
-Después de usar **Zumbido**, **Propietario**, **Etiqueta** o **Recordatorio**, el botón vuelve a gris, o se queda encendido para la tarea siguiente: lo decide tu servidor, con **Mantener el estado tras la selección** en el menú **Comportamiento** de [/config app](/docs/configuration/#keep-the-state-after-a-selection). Mantener el estado cambia lo que pueden hacer Propietario y Etiqueta: consulta [Propietario](#owner) y [Etiqueta](#tag).
+Después de usar **Zumbido**, **Propietario**, **Etiqueta** o **Recordatorio**, el botón vuelve a gris, o se queda encendido para la tarea siguiente: lo decide tu servidor, con **Mantener el estado tras la selección** en el menú **Comportamiento** de [/config app](/docs/configuration/#keep-the-state-after-a-selection).
 
 ## Zumbido<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
@@ -48,13 +42,7 @@ El **azul** le recuerda al instante su tarea al propietario. Haz clic en **Zumbi
 
 Es el camino rápido cuando un recordatorio llegaría tarde y una mención escrita a mano no diría de qué tarea hablas. Marcar y desmarcar la tarea para que suene cambiaría la lista y su historial: un zumbido no cambia nada en la tarea.
 
-- **A quién se menciona:** al propietario, sea una persona, un rol o el rol que TTM creó para varias personas. Tu nombre en el mensaje es texto sin más: no avisa a nadie.
-- **Un zumbido cada 30 minutos** para la misma persona en la misma lista, lo envíe quien lo envíe. Si es demasiado pronto, TTM te dice cuándo podrás enviar otro. La espera protege a quien lo recibe, incluso cuando envías zumbidos por varias tareas seguidas a la misma persona.
-- **Una tarea tuya** no recibe zumbido: TTM te lo dice. Un zumbido sirve para recordarle algo a otra persona. Si el propietario es un rol del que formas parte, el zumbido sale.
-- **Ninguna tarea a la que enviar un zumbido:** el botón se queda gris y recibes una nota. Un zumbido necesita una tarea con propietario que aún no esté terminada.
-- **Un rol que nadie puede mencionar** en ese canal no avisa a nadie, y TTM te dice cómo arreglarlo.
-- **El mensaje sigue el Modo de notificación.** Como las demás notificaciones, se limpia según el [Modo de notificación](/docs/configuration/#notification-mode), pero no mientras su tarea siga abierta: se va cuando la tarea se marca o se borra, o cuando la lista se reescribe, por ejemplo con Actualización en bloque. Sale incluso con *Notificaciones desactivadas*, porque el zumbido es la acción misma. Con el historial activado, una línea en el hilo de la lista dice quién envió un zumbido a quién.
-- **Quién puede usarlo:** quien puede usar la segunda fila, con los mismos permisos.
+**A quién se menciona:** al propietario, sea una persona, un rol o el rol que TTM creó para varias personas. Tu nombre en el mensaje es texto sin más: no avisa a nadie.
 
 **No hay rojo**: un zumbido enviado no se puede retirar.
 
@@ -68,8 +56,6 @@ Es el camino rápido cuando un recordatorio llegaría tarde y una mención escri
 
 **Para tomar una tarea**, haz clic en **Propietario** hasta que se ponga azul y elige la tarea en el menú de marcado sin elegir a nadie: pasa a ser tuya, y el canal muestra quién la tomó.
 
-Una tarea que ya es tuya, o que tiene otro propietario, se queda como está, y TTM te dice por qué. Para quitarle una tarea a otra persona, elígete a ti en el menú, confirma la selección y luego elige la tarea: sustituir a un propietario requiere una elección explícita.
-
 **Para dar una tarea a alguien**, elige al propietario en el menú, confirma la selección y luego elige la tarea. Para dar una tarea a varias personas, una función [Premium](/docs/premium/):
 
 1. Haz clic en **Propietario** hasta que se ponga azul.
@@ -82,14 +68,6 @@ Una tarea que ya es tuya, o que tiene otro propietario, se queda como está, y T
 
 Qué puede ser un propietario, y los roles que crea TTM: [Propietarios y etiquetas](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
-Con **Mantener el estado tras la selección** activado, **Propietario** sigue azul después de tomar una tarea, y el menú se queda vacío: elige la tarea siguiente para tomarla también.
-
-- Una tarea que tiene otro propietario carga a ese propietario en el menú; para un rol creado por TTM, el menú muestra a las personas a las que se dio el rol.
-- Cada cambio que confirmas se aplica a esa tarea al instante.
-- Si vacías el menú, se quita el propietario, y su recordatorio también, como en el modo rojo.
-
-Para volver a tomar tareas, haz clic en **Propietario** hasta que vuelva a estar azul.
-
 **Rojo** quita el propietario, y su recordatorio también: ya no queda nadie que lo reciba. Si el recordatorio aún no ha llegado, TTM te pide confirmación antes.
 
 ## Etiqueta<img class="inline-ic" src="/icons/tag.png" alt="" />
@@ -100,31 +78,11 @@ Para volver a tomar tareas, haz clic en **Propietario** hasta que vuelva a estar
 
 **Azul** muestra un menú bajo los botones, con la etiqueta *Elige una tarea en el menú de arriba para añadirte a sus etiquetas, o elige las etiquetas*.
 
-**Para añadirte**, haz clic en **Etiqueta** hasta que se ponga azul y elige la tarea en el menú de marcado sin elegir a nadie: entras en sus etiquetas, después de las que ya tiene. Si eliges una tarea en la que ya estás, sales de ella: solo tú, las demás se quedan. El canal muestra lo que has hecho sin mencionarte, porque ya lo sabes. Una tarea admite hasta 25 etiquetas: en una llena, TTM te avisa de que antes hay que quitar a alguien.
+**Para añadirte**, haz clic en **Etiqueta** hasta que se ponga azul y elige la tarea en el menú de marcado sin elegir a nadie: entras en sus etiquetas, después de las que ya tiene. Si eliges una tarea en la que ya estás, sales de ella: solo tú, las demás se quedan. El canal muestra lo que has hecho sin mencionarte, porque ya lo sabes.
 
 **Para etiquetar a otros**, elige en el menú hasta 25 usuarios o roles, confirma la selección (consulta [Confirmar una selección](#confirming-a-selection--desktop-vs-mobile)) y luego elige la tarea. Elige a *Anna* y *@Devs*, y la tarea queda etiquetada con Anna y @Devs, nada más: tu elección **sustituye** las etiquetas de la tarea.
 
 **Rojo** quita todas las etiquetas de la tarea.
-
-### Con el estado mantenido — dos modos
-
-Con **Mantener el estado tras la selección** activado, en el menú **Comportamiento** de [/config app](/docs/configuration/#keep-the-state-after-a-selection), el botón sigue azul después de cada tarea. Lo que hace Etiqueta entonces depende de lo que elijas primero:
-
-- **Primero las personas** significa **asignar**.
-- **Primero la tarea**, con el menú todavía vacío, significa **edición en vivo**.
-
-Así que, con el estado mantenido, una tarea elegida con el menú vacío no te añade: abre la edición en vivo. Para añadirte ahí, elige la tarea, marca tu nombre y cierra el menú.
-
-**Asignar — elige personas y luego la tarea.** Las etiquetas de la tarea pasan a ser exactamente tu elección, como arriba. Tus elecciones se quedan en el menú, así que puedes aplicar el mismo conjunto a la tarea siguiente, y a la siguiente, sin elegir de nuevo.
-
-**Edición en vivo — elige la tarea, menú vacío.** Pon Etiqueta en azul y elige la tarea que quieres reetiquetar, sin elegir a nadie. No es un error: las etiquetas actuales de la tarea se cargan en el menú, ya marcadas. Ahora editas esa tarea directamente:
-
-- cada vez que cierras el menú, la tarea se actualiza al instante;
-- desmarca a alguien y deja la tarea; marca a alguien y se une a ella;
-- no hay paso de confirmación, y no se sobrescribe nada: ajustas el conjunto existente;
-- desmarca a todos para quitar todas las etiquetas.
-
-Si eliges otra tarea, la edición pasa a ella. Pon Etiqueta en gris para terminar: la próxima activación empieza de cero.
 
 ### Confirmar una selección — ordenador y móvil
 
@@ -153,21 +111,6 @@ Haz clic en **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt=
 
 Todo llega rellenado con **diez minutos a partir de ahora**. Envíalo, y la tarea muestra la hora programada. Mientras el formulario está abierto, la lista queda bloqueada para los demás. Quién recibe el recordatorio y la zona horaria: consulta [Recordatorios](/docs/reminders/#the-rules).
 
-### La tarjeta resumen
-
-Con los [recordatorios recurrentes](/docs/reminders/#repeating-reminders) activados (una función Premium), enviar **Cuándo** todavía no guarda. TTM te muestra una tarjeta resumen privada con la fecha que entendió, una línea **Recurrencia** y cuatro botones. La línea dice *ninguna* para un recordatorio único, o muestra la insignia de recurrencia:
-
-| Botón | Qué hace |
-| :--- | :--- |
-| **Guardar** | Guarda el recordatorio exactamente como lo muestra la tarjeta. Cuando editas un recordatorio existente, se activa cuando cambias algo. |
-| **Editar fecha** | Vuelve a abrir **Cuándo**, rellenado con los valores actuales. |
-| **Editar recurrencia** | Abre el formulario de repetición, con sus tres menús: consulta [Los campos de la repetición](/docs/reminders/#the-repetition-fields). Para un recordatorio único se abre en 2 veces, cada 1 día. Con **1 vez** el recordatorio sigue siendo único. |
-| **Cancelar** | Descarta todo — la lista se desbloquea. |
-
-<div class="callout"><div class="callout-t">No se guarda nada hasta que pulsas Guardar</div>Editar la fecha o la recurrencia solo actualiza la tarjeta. Puedes cambiarlas tantas veces como necesites, y <strong>Cancelar</strong> cancela de verdad.</div>
-
-Con los recordatorios recurrentes desactivados, o en el plan Free, la tarjeta aparece solo cuando editas un recordatorio que **ya es recurrente**, para que conserve sus repeticiones: consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders). Un recordatorio nuevo pasa directamente por **Cuándo** y se guarda como evento único.
-
 ### Editar o quitar
 
 - **Editar** — pon **Recordatorio** en azul y elige la tarea:
@@ -189,6 +132,74 @@ Los webhooks son una función [Premium](/docs/premium/).
 Haz clic en **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> hasta que se ponga **azul**, elige el webhook en el selector que aparece y luego elige la tarea. A partir de entonces, completar o reabrir esa tarea dispara la llamada. Haz clic en **Webhook** hasta que se ponga **rojo** y elige la tarea para quitar el vínculo.
 
 Los webhooks en sí se crean con [/config webhook](/docs/config-webhook/), por quien gestiona el servidor. En **Actualización en bloque** el webhook de una tarea se muestra como un token: consulta [Webhooks en el texto](/docs/writing-a-list/#webhooks-in-the-text).
+
+## Límites y casos particulares
+
+### Azul y rojo
+
+- Hasta que hayas elegido una tarea así una vez, poner **Zumbido** o **Recordatorio** en azul o en rojo te envía un mensaje que solo ves tú. Dice qué tarea elegir y qué hace volver a pulsar el botón. Cuando ya has elegido una tarea con un botón de la segunda fila encendido, el mensaje deja de salir, en todos los servidores.
+- Con **Propietario**, **Etiqueta**, **Recordatorio** o **Webhook** en rojo, el selector lista solo las tareas que tienen algo que quitar: un propietario, etiquetas, un recordatorio o un webhook. Una tarea hecha solo de etiquetas no aparece, porque sin ellas se quedaría sin texto.
+- Si ninguna tarea tiene algo que quitar, el selector está apagado y lo dice, por ejemplo *Ningún propietario que quitar*, y recibes una nota sobre cómo añadir uno.
+
+### Reglas del zumbido
+
+- **Un zumbido cada 30 minutos** para la misma persona en la misma lista, lo envíe quien lo envíe. Si es demasiado pronto, TTM te dice cuándo podrás enviar otro. La espera protege a quien lo recibe, incluso cuando envías zumbidos por varias tareas seguidas a la misma persona.
+- **Una tarea tuya** no recibe zumbido: TTM te lo dice. Un zumbido sirve para recordarle algo a otra persona. Si el propietario es un rol del que formas parte, el zumbido sale.
+- **Ninguna tarea a la que enviar un zumbido:** el botón se queda gris y recibes una nota. Un zumbido necesita una tarea con propietario que aún no esté terminada.
+- **Un rol que nadie puede mencionar** en ese canal no avisa a nadie, y TTM te dice cómo arreglarlo.
+- **El mensaje sigue el Modo de notificación.** Como las demás notificaciones, se limpia según el [Modo de notificación](/docs/configuration/#notification-mode), pero no mientras su tarea siga abierta: se va cuando la tarea se marca o se borra, o cuando la lista se reescribe, por ejemplo con Actualización en bloque. Sale incluso con *Notificaciones desactivadas*, porque el zumbido es la acción misma. Con el historial activado, una línea en el hilo de la lista dice quién envió un zumbido a quién.
+- **Quién puede usarlo:** quien puede usar la segunda fila, con los mismos permisos.
+
+### Reglas del propietario
+
+Una tarea que ya es tuya, o que tiene otro propietario, se queda como está, y TTM te dice por qué. Para quitarle una tarea a otra persona, elígete a ti en el menú, confirma la selección y luego elige la tarea: sustituir a un propietario requiere una elección explícita.
+
+Con **Mantener el estado tras la selección** activado, **Propietario** sigue azul después de tomar una tarea, y el menú se queda vacío: elige la tarea siguiente para tomarla también.
+
+- Una tarea que tiene otro propietario carga a ese propietario en el menú; para un rol creado por TTM, el menú muestra a las personas a las que se dio el rol.
+- Cada cambio que confirmas se aplica a esa tarea al instante.
+- Si vacías el menú, se quita el propietario, y su recordatorio también, como en el modo rojo.
+
+Para volver a tomar tareas, haz clic en **Propietario** hasta que vuelva a estar azul.
+
+### Reglas de las etiquetas
+
+- Una tarea admite hasta 25 etiquetas: en una llena, TTM te avisa de que antes hay que quitar a alguien.
+
+### Con el estado mantenido — dos modos
+
+Con **Mantener el estado tras la selección** activado, en el menú **Comportamiento** de [/config app](/docs/configuration/#keep-the-state-after-a-selection), el botón sigue azul después de cada tarea. Lo que hace Etiqueta entonces depende de lo que elijas primero:
+
+- **Primero las personas** significa **asignar**.
+- **Primero la tarea**, con el menú todavía vacío, significa **edición en vivo**.
+
+Así que, con el estado mantenido, una tarea elegida con el menú vacío no te añade: abre la edición en vivo. Para añadirte ahí, elige la tarea, marca tu nombre y cierra el menú.
+
+**Asignar — elige personas y luego la tarea.** Las etiquetas de la tarea pasan a ser exactamente tu elección, como arriba. Tus elecciones se quedan en el menú, así que puedes aplicar el mismo conjunto a la tarea siguiente, y a la siguiente, sin elegir de nuevo.
+
+**Edición en vivo — elige la tarea, menú vacío.** Pon Etiqueta en azul y elige la tarea que quieres reetiquetar, sin elegir a nadie. No es un error: las etiquetas actuales de la tarea se cargan en el menú, ya marcadas. Ahora editas esa tarea directamente:
+
+- cada vez que cierras el menú, la tarea se actualiza al instante;
+- desmarca a alguien y deja la tarea; marca a alguien y se une a ella;
+- no hay paso de confirmación, y no se sobrescribe nada: ajustas el conjunto existente;
+- desmarca a todos para quitar todas las etiquetas.
+
+Si eliges otra tarea, la edición pasa a ella. Pon Etiqueta en gris para terminar: la próxima activación empieza de cero.
+
+### La tarjeta resumen
+
+Con los [recordatorios recurrentes](/docs/reminders/#repeating-reminders) activados (una función Premium), enviar **Cuándo** todavía no guarda. TTM te muestra una tarjeta resumen privada con la fecha que entendió, una línea **Recurrencia** y cuatro botones. La línea dice *ninguna* para un recordatorio único, o muestra la insignia de recurrencia:
+
+| Botón | Qué hace |
+| :--- | :--- |
+| **Guardar** | Guarda el recordatorio exactamente como lo muestra la tarjeta. Cuando editas un recordatorio existente, se activa cuando cambias algo. |
+| **Editar fecha** | Vuelve a abrir **Cuándo**, rellenado con los valores actuales. |
+| **Editar recurrencia** | Abre el formulario de repetición, con sus tres menús: consulta [Los campos de la repetición](/docs/reminders/#the-repetition-fields). Para un recordatorio único se abre en 2 veces, cada 1 día. Con **1 vez** el recordatorio sigue siendo único. |
+| **Cancelar** | Descarta todo — la lista se desbloquea. |
+
+<div class="callout"><div class="callout-t">No se guarda nada hasta que pulsas Guardar</div>Editar la fecha o la recurrencia solo actualiza la tarjeta. Puedes cambiarlas tantas veces como necesites, y <strong>Cancelar</strong> cancela de verdad.</div>
+
+Con los recordatorios recurrentes desactivados, o en el plan Free, la tarjeta aparece solo cuando editas un recordatorio que **ya es recurrente**, para que conserve sus repeticiones: consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders-and-the-plan). Un recordatorio nuevo pasa directamente por **Cuándo** y se guarda como evento único.
 
 ## Adónde ir después
 

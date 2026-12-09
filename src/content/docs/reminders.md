@@ -13,17 +13,16 @@ A reminder turns a task into something that reminds *you*, instead of the other 
 ## The rules
 
 - **A reminder has a date, a time and a time zone.** It fires **once**, unless your server uses [repeating reminders](#repeating-reminders), a Premium feature.
-- **The start must be at least 5 minutes in the future.** The form starts from ten minutes from now, so a reminder for "in a moment" needs no typing at all.
+
 - **Only a task still to do can get one.** Completing a task stops its reminder — no need to clean up afterwards.
 - **The reminder goes to the task's owner**, by direct message if the owner is a person. If the task has no owner yet, **you become it** when you save the reminder.
 
   From then on only you, and whoever has *Manage messages* on the channel, can tick that task. To give it to someone else, set the owner before or after creating the reminder: see [Owners and tags](/docs/owners-and-tags/).
-- **Nothing changes until you save.** When you edit a reminder, Save stays off until you change the date or the recurrence.
+
 - **Removing the owner removes the reminder**, because nobody is left to receive it.
 
 **Need it right now?** A reminder waits for its date. To remind the owner of a task at once, use [Nudge](/docs/channel-tasks/#nudge): a mention in the channel, with the task's text.
 
-Nothing arrived? The owner must accept direct messages from members of that server: see [Reminders by direct message](/docs/known-limits/#reminders-by-direct-message).
 
 ## Your time zone
 
@@ -44,8 +43,6 @@ When the time comes, TTM reminds the task's owner. The reminder shows the task, 
 
 Either way, it arrives **within about ten seconds** of the scheduled time, and always in the right minute. TTM spreads the sends out to stay within Discord's limits. With [Readable push notifications](/docs/configuration/#readable-push-notifications) off it still arrives, without the plain text that makes phone previews readable.
 
-A direct message can be refused, and then TTM waits some hours before it tries that person again: see [Reminders by direct message](/docs/known-limits/#reminders-by-direct-message).
-
 ### Done and Snooze in the direct message
 
 The direct message lets the owner act on the task without opening the list. Under the task there are a **Done** button and a **Snooze for…** menu:
@@ -54,6 +51,61 @@ The direct message lets the owner act on the task without opening the list. Unde
 - **Snooze for…** moves the reminder to 15 minutes, 1 hour, 3 hours or 1 day from the moment you choose. The new date shows in the list, and the new reminder arrives with its own Done and Snooze.
 
 Afterwards the message keeps its link to the list. After **Snooze for…** it says when the reminder comes back; after **Done** TTM confirms in a message of its own, with a link to the list.
+
+Only a single reminder to a person has them: see [Done and Snooze: the exceptions](#done-and-snooze-the-exceptions).
+
+### Don't want reminders by direct message?
+
+You decide, from Discord's own settings:
+
+- **Keep them, without a ping.** Right-click your conversation with TTM and choose *Mute*. The reminders still arrive, silently.
+- **Stop them.** Click the server name, then *Privacy Settings*, and turn off *Direct Messages*. This stops direct messages from every member of that server, not only TTM.
+- **Hand the task over.** Ask whoever manages the list to give the task to someone else, with **Owner** <img class="inline-ic" src="/icons/owner.png" alt="" />.
+
+Muting the server is not enough: it silences the server's channels, not your direct messages.
+
+## Repeating reminders
+
+By default every reminder is a **single event** — one ping, nothing else to decide. Repetitions are a [Premium](/docs/premium/) feature: on the Free plan every reminder is single.
+
+### The repetition fields
+
+There are three menus, in the channel and in the Activity, so there is nothing to type and no format to get wrong.
+
+| Menu | Meaning | Choices |
+| :--- | :--- | :--- |
+| **How many times, in total** | How many pings the reminder sends, the **first included**. **1 time** is a single reminder. The most is 50 on Premium. Where recurring reminders can't grow, on the Free plan or with the toggle off, the menu stops at the number the reminder already has, and the form says why. | 1 to 10, then 15 to 50 in steps of 5 |
+| **Every** | The time between two pings, in the unit of the next menu. It doesn't count with **1 time**. | 1 to 10, 12, 14, then 15 to 50 in steps of 5, 60 and 90 |
+| **Unit** | Minutes, hours or days. There are no weeks or months: a week is 7 days. | minutes, hours, days |
+
+<div class="callout"><div class="callout-t">Daylight saving — the detail that matters</div>In the <strong>Unit</strong> menu, <strong>Days</strong> keep the <strong>same wall-clock time</strong> across a clock change, for example always 09:00. <strong>Hours</strong> are <strong>exact</strong>: every 24 hours can shift by an hour after the clocks change. Pick the one that matches what you mean.</div>
+
+## Reading a reminder on the task
+
+On the task line the reminder always shows the date of the **first** ping, rendered by Discord in each reader's local time. A repeating reminder adds two compact values:
+
+`↻` interval · `×` times in total
+
+So `↻1h ×4` means four pings, one an hour, the first included. A single event shows **just the timestamp** — there is no badge, because there is nothing to repeat.
+
+In the text of a list, the same reminder is a date in your time zone and a triplet, such as `2026-12-08 18:00 [0m,0m,0]`: see [Reminders in the text](/docs/writing-a-list/#reminders-in-the-text).
+
+## Limits and special cases
+
+### Saving a reminder
+
+- **The start must be at least 5 minutes in the future.** The form starts from ten minutes from now, so a reminder for "in a moment" needs no typing at all.
+- **Nothing changes until you save.** When you edit a reminder, Save stays off until you change the date or the recurrence.
+
+### Reminders that don't arrive
+
+Nothing arrived? The owner must accept direct messages from members of that server: see [Reminders by direct message](/docs/known-limits/#reminders-by-direct-message).
+
+A direct message can be refused, and then TTM waits some hours before it tries that person again: see [Reminders by direct message](/docs/known-limits/#reminders-by-direct-message).
+
+A role is notified only if it can be mentioned. When that is the case, and what happens with @everyone or a deleted role: see [Reminders to a role](/docs/known-limits/#reminders-to-a-role).
+
+### Done and Snooze: the exceptions
 
 Which reminders have them:
 
@@ -72,35 +124,11 @@ Sometimes nothing changes, and TTM tells you why:
 
 The server's channel permissions and the limits of your plan apply as they do in the channel.
 
-### Don't want reminders by direct message?
+### Repeating reminders and the plan
 
-You decide, from Discord's own settings:
-
-- **Keep them, without a ping.** Right-click your conversation with TTM and choose *Mute*. The reminders still arrive, silently.
-- **Stop them.** Click the server name, then *Privacy Settings*, and turn off *Direct Messages*. This stops direct messages from every member of that server, not only TTM.
-- **Hand the task over.** Ask whoever manages the list to give the task to someone else, with **Owner** <img class="inline-ic" src="/icons/owner.png" alt="" />.
-
-Muting the server is not enough: it silences the server's channels, not your direct messages.
-
-A role is notified only if it can be mentioned. When that is the case, and what happens with @everyone or a deleted role: see [Reminders to a role](/docs/known-limits/#reminders-to-a-role).
-
-## Repeating reminders
-
-By default every reminder is a **single event** — one ping, nothing else to decide. Repetitions are a [Premium](/docs/premium/) feature: on the Free plan every reminder is single.
-
-On a plan that includes them they are still an opt-in: a server manager enables **Recurring reminders** in [/config app](/docs/configuration/#recurring-reminders). Until then, only a reminder that is already recurring shows the repetition menus.
+On a plan that includes repetitions, they are still an opt-in: a server manager enables **Recurring reminders** in [/config app](/docs/configuration/#recurring-reminders). Until then, only a reminder that is already recurring shows the repetition menus.
 
 <div class="callout"><div class="callout-t">Recurring reminders you already have keep working</div>A reminder that was already recurring keeps firing on the Free plan, and on Premium while the toggle is off: you can change its date, move it to another task or lower the number of times it arrives, but not raise it. Cloning or importing a list creates new reminders, so where new recurring reminders can't be created, a clone or an import refuses a recurring one: clone without reminders, or set its repetitions to <code>0</code>.</div>
-
-### The repetition fields
-
-There are three menus, in the channel and in the Activity, so there is nothing to type and no format to get wrong.
-
-| Menu | Meaning | Choices |
-| :--- | :--- | :--- |
-| **How many times, in total** | How many pings the reminder sends, the **first included**. **1 time** is a single reminder. The most is 50 on Premium. Where recurring reminders can't grow, on the Free plan or with the toggle off, the menu stops at the number the reminder already has, and the form says why. | 1 to 10, then 15 to 50 in steps of 5 |
-| **Every** | The time between two pings, in the unit of the next menu. It doesn't count with **1 time**. | 1 to 10, 12, 14, then 15 to 50 in steps of 5, 60 and 90 |
-| **Unit** | Minutes, hours or days. There are no weeks or months: a week is 7 days. | minutes, hours, days |
 
 Going from one time to more, **Every** starts from 1 day. The menus always offer the values the reminder already has, even when they aren't in the list:
 
@@ -108,21 +136,11 @@ Going from one time to more, **Every** starts from 1 day. The menus always offer
 - one that already runs more than 50 times keeps its number;
 - an interval that mixes units, such as `1d12h`, shows in its smallest unit, 36 hours: leave **Every** and **Unit** as they are and it stays `1d12h`.
 
-<div class="callout"><div class="callout-t">Daylight saving — the detail that matters</div>In the <strong>Unit</strong> menu, <strong>Days</strong> keep the <strong>same wall-clock time</strong> across a clock change, for example always 09:00. <strong>Hours</strong> are <strong>exact</strong>: every 24 hours can shift by an hour after the clocks change. Pick the one that matches what you mean.</div>
-
-## Reading a reminder on the task
-
-On the task line the reminder always shows the date of the **first** ping, rendered by Discord in each reader's local time. A repeating reminder adds two compact values:
-
-`↻` interval · `×` times in total
-
-So `↻1h ×4` means four pings, one an hour, the first included. A single event shows **just the timestamp** — there is no badge, because there is nothing to repeat.
+### Past reminders
 
 TTM never removes a reminder by itself. A reminder whose alerts are all **in the past** stays on its task, as a record. It sends nothing more, and it doesn't count among the reminders waiting. To set it again, choose a new date: until then, Save stays off.
 
-In the text of a list, the same reminder is a date in your time zone and a triplet, such as `2026-12-08 18:00 [0m,0m,0]`: see [Reminders in the text](/docs/writing-a-list/#reminders-in-the-text).
-
-## Common errors
+### Common errors
 
 Several of these come from the channel's **When** form, where you type the date, the time and the zone. In the Activity you pick them from menus, so those can't go wrong there.
 

@@ -1,7 +1,7 @@
 ---
 title: "Trabajar con una lista en la Activity"
 description: "Las casillas, la primera fila, el panel de una tarea (Zumbido, Contenido, Propietario, Etiqueta, Recordatorio y Webhook) y quién está editando qué."
-fonte: c354edae2b8f
+fonte: 1cb9a0df991a
 ---
 
 Dentro de la Activity la lista es una página propia: una casilla delante de cada tarea, una fila de botones arriba y un panel para cada tarea. Las reglas son las del canal: propietarios, ajustes del servidor, límites del plan. Qué hace cada función: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/), [Acciones sobre la lista](/docs/list-actions/).
@@ -26,8 +26,6 @@ Sobre la fila, **Inicio** te lleva al [inicio del canal](/docs/activity/#the-hom
 
 **Toca la casilla** delante de una tarea para marcarla y tócala otra vez para reabrirla. Un grupo arrastra a sus subtareas y queda marcado cuando lo están todas, como en el canal. Cada tarea que cambia dispara su [webhook](#webhook), subtareas y grupo incluidos, como en el canal.
 
-Cuando se rechaza un marcado, un globo sobre la casilla te dice por qué: una tarea con propietario solo puede marcarla su propietario y quien tenga *Gestionar mensajes* en el canal (consulta [Quién puede marcar una tarea](/docs/core-concepts/#who-can-tick-a-task)). En una tarea que otra persona está editando, el globo dice quién.
-
 ## El panel de una tarea
 
 <picture class="screen-steps" data-schermata="activity-task-reminder">
@@ -47,8 +45,6 @@ Mientras el panel está abierto, la tarea está bloqueada para los demás: consu
 ## Zumbido<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 **Tócalo** para recordarle al instante la tarea a su propietario: TTM envía al canal de la lista un mensaje que lo menciona, con la tarea. No hay un segundo color ni nada que guardar: el panel dice *Zumbido enviado*, y la tarea se queda como estaba. A diferencia de los demás cambios, cuyas menciones llegan con el resumen al final de la sesión, el zumbido sale al momento.
-
-Hace falta una tarea con propietario que aún no esté terminada: si no la hay, el panel lo dice y no envía nada. Una tarea tuya no recibe zumbido, porque sirve para recordarle algo a otra persona; y la misma persona puede recibir un zumbido cada 30 minutos en una lista, como en el canal: consulta [Zumbido](/docs/channel-tasks/#nudge).
 
 ## Contenido<img class="inline-ic" src="/icons/task.png" alt="" />
 
@@ -72,8 +68,7 @@ Hace falta una tarea con propietario que aún no esté terminada: si no la hay, 
 
 Para dársela a otra persona, toca su nombre: ocupa el lugar del tuyo. Una tarea que ya tiene propietario lo muestra, y solo cambia si eliges a alguien.
 
-- Una persona o un rol bastan en cualquier plan.
-- Varias personas se convierten en un rol que crea TTM, en Premium: consulta [Los roles que crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates). Cuando falta algo, **Guardar** se queda apagado y el panel dice por qué.
+Varias personas en una tarea requieren Premium: consulta [Premium](#premium).
 
 **Rojo** quita el propietario, y también su recordatorio: no queda nadie que lo reciba. Si el recordatorio aún no ha llegado, el panel te pide confirmación antes.
 
@@ -101,17 +96,12 @@ Quítalas todas y **Guardar** elimina todas las etiquetas, igual que **Rojo**.
 
 - Un recordatorio **nuevo** parte de diez minutos desde ahora, con **Guardar** ya encendido.
 - Un recordatorio **existente** muestra sus valores. **Guardar** se queda apagado hasta que cambies algo.
-- **Guardar** se queda apagado con una fecha pasada o a menos de 5 minutos de ahora: *La fecha ya ha pasado* te dice que elijas una nueva.
 
 Toca **Zona horaria** para elegirla: busca por ciudad, por país, por un nombre como `Europe/Rome` o por una diferencia como `+5:30`.
 
 - *Tus zonas horarias* enumera las que te importan: la de este dispositivo, la tuya, la del servidor.
 - Una línea bajo el campo te dice de dónde viene la zona: la tuya, la de este dispositivo o la del servidor, con **Ajustes** para elegir la tuya. Una zona distinta vale solo para esa fecha: consulta [Tu zona horaria](/docs/reminders/#your-time-zone).
 - *En este dispositivo* muestra el mismo momento en la hora de tu dispositivo, cuando la zona es distinta.
-
-Los tres menús de repetición aparecen en Premium, con el interruptor de los [recordatorios repetidos](/docs/reminders/#repeating-reminders) activado, o cuando el recordatorio ya se repite: consulta [Los campos de la repetición](/docs/reminders/#the-repetition-fields).
-
-Una tarea marcada no puede tener recordatorio. En una tarea sin propietario, el panel dice que al guardar te conviertes en su propietario.
 
 **Rojo** quita el recordatorio.
 
@@ -125,8 +115,6 @@ Los webhooks son una función [Premium](/docs/premium/).
 
 **Azul** enumera los webhooks del servidor por nombre, cada uno con el momento en que se dispara: *al completarse*, *al reabrirse* o *siempre*. La dirección nunca se muestra. Elige uno y después **Guardar**.
 
-Un webhook que ya no existe aparece arriba, marcado como *ya no existe*, para que puedas elegir otro. Si el servidor no tiene ninguno, el panel dice que se crean con [/config webhook](/docs/config-webhook/).
-
 **Rojo** quita el webhook de la tarea.
 
 ## Editar la lista<img class="inline-ic" src="/icons/edit.png" alt="" />
@@ -138,8 +126,6 @@ Un webhook que ya no existe aparece arriba, marcado como *ya no existe*, para qu
 **Editar la lista** muestra el título y cada tarea como texto, en el formato explicado en [Editar una lista a mano](/docs/writing-a-list/): el mismo texto que la **Actualización en bloque** del canal, leído con las mismas reglas: personas, roles y canales por su nombre, fechas de los recordatorios en tu zona horaria.
 
 Una línea bajo el texto explica cómo añadir a alguien nuevo y enlaza a [Editar una lista a mano](/docs/writing-a-list/#people-roles-and-channels-by-name). Cambia lo que necesites y guarda.
-
-La lista está bloqueada para los demás desde el momento en que se abre hasta que guardas o cancelas: **Cancelar**, la ✕ y un toque fuera la desbloquean. Se cierra sola tras 30 segundos sin actividad. Si el texto no se puede guardar, los problemas aparecen debajo: consulta [Cuando el texto no se puede guardar](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
 ## Limpiar la lista<img class="inline-ic" src="/icons/clean.png" alt="" /> y Reabrir todo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
@@ -155,7 +141,38 @@ La lista está bloqueada para los demás desde el momento en que se abre hasta q
 
 **Reabrir todo** te pide confirmación cada vez. **Nueva fecha**, en la misma ventana, mueve los recordatorios de las tareas que reabres. Reabrir dispara los webhooks de reapertura de las tareas que reabres. Qué cambian las dos acciones: [Acciones sobre la lista](/docs/list-actions/).
 
-## Quién está editando qué
+## Límites y casos particulares
+
+### Cuando se rechaza una marca
+
+Cuando se rechaza un marcado, un globo sobre la casilla te dice por qué: una tarea con propietario solo puede marcarla su propietario y quien tenga *Gestionar mensajes* en el canal (consulta [Quién puede marcar una tarea](/docs/core-concepts/#who-can-tick-a-task)). En una tarea que otra persona está editando, el globo dice quién.
+
+### Quién puede recibir un Zumbido
+
+Hace falta una tarea con propietario que aún no esté terminada: si no la hay, el panel lo dice y no envía nada. Una tarea tuya no recibe zumbido, porque sirve para recordarle algo a otra persona; y la misma persona puede recibir un zumbido cada 30 minutos en una lista, como en el canal: consulta [Zumbido](/docs/channel-tasks/#nudge).
+
+### Premium
+
+- Una persona o un rol bastan en cualquier plan.
+- Varias personas se convierten en un rol que crea TTM, en Premium: consulta [Los roles que crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates). Cuando falta algo, **Guardar** se queda apagado y el panel dice por qué.
+
+Los tres menús de repetición aparecen en Premium, con el interruptor de los [recordatorios repetidos](/docs/reminders/#repeating-reminders-and-the-plan) activado, o cuando el recordatorio ya se repite: consulta [Los campos de la repetición](/docs/reminders/#the-repetition-fields).
+
+### Reglas de los recordatorios
+
+**Guardar** se queda apagado con una fecha pasada o a menos de 5 minutos de ahora: *La fecha ya ha pasado* te dice que elijas una nueva.
+
+Una tarea marcada no puede tener recordatorio. En una tarea sin propietario, el panel dice que al guardar te conviertes en su propietario.
+
+### Webhooks que ya no existen
+
+Un webhook que ya no existe aparece arriba, marcado como *ya no existe*, para que puedas elegir otro. Si el servidor no tiene ninguno, el panel dice que se crean con [/config webhook](/docs/config-webhook/).
+
+### La lista mientras la editas
+
+La lista está bloqueada para los demás desde el momento en que se abre hasta que guardas o cancelas: **Cancelar**, la ✕ y un toque fuera la desbloquean. Se cierra sola tras 30 segundos sin actividad. Si el texto no se puede guardar, los problemas aparecen debajo: consulta [Cuando el texto no se puede guardar](/docs/writing-a-list/#when-the-text-cant-be-saved).
+
+### Quién está editando qué
 
 <picture class="screen-steps" data-schermata="activity-lock">
   <img alt="Lo que ven los demás mientras Sam edita la tarea 4, Retransmitir la final: su casilla está atenuada y el puntero está encima. Luego el globo blanco sobre la casilla: @Sam está editando esta tarea ahora: inténtalo de nuevo cuando termine." />

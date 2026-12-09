@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Passe Benachrichtigungen, Verlauf, Erinnerungen, Zeitzone und Berechtigungen mit /config app an."
-fonte: 147e4694322f
+fonte: 1a421d3579ff
 ---
 
 Führe den Befehl aus:
@@ -15,8 +15,6 @@ TTM öffnet ein privates Panel mit einer Übersicht deiner aktuellen Einstellung
 <picture class="screen-steps" data-schermata="config-app">
   <img alt="Das private Panel von /config app, wie auf einem Server, der TTM gerade hinzugefügt hat: Konfiguration, dann Tipps mit An in Grün. Darunter Benachrichtigungsmodus auf Alle Benachrichtigungen außer der letzten löschen, Verlaufsverfolgung auf Verlaufsverfolgung aktiviert, Verhalten mit Lesbare Push-Benachrichtigungen, Besitzer in neuen Listen erwähnen und Hinweis auf Neuigkeiten, Darstellung der Listen mit Erledigte Aufgaben und Listen abgedunkelt, Wiederkehrende Erinnerungen, mit dem Premium-Emoji, auf Wiederkehrend aus. Unten Zeitzone, Aktuell: Europe/Rome +01:00, mit dem Button Zeitzone, und Berechtigungen synchronisieren mit Berechtigungen laden." />
 </picture>
-
-Standardmäßig können nur Mitglieder mit der Berechtigung *Server verwalten* `/config app` benutzen, wie den Rest von `/config`. Siehe [Wer /config öffnen kann](/docs/config/#who-can-open-config).
 
 Die Einstellungen gelten für die Listen im Kanal und in der [Activity](/docs/activity/) gleichermaßen. Wo eine nur an einer Stelle zählt oder an beiden anders funktioniert, sagt es ihr Abschnitt.
 
@@ -70,8 +68,6 @@ Sie erscheint einmal pro Liste und nur, wenn Tipps und Benachrichtigungen beide 
 
 Wenn aktiviert, wird **jede Aktion auf deinen Listen in einem eigenen Thread festgehalten** und du bekommst ein Protokoll darüber, wer was wann getan hat. Standardmäßig an. Der Thread beginnt mit der Liste: Seine erste Zeile sagt, wer sie erstellt hat.
 
-Listen in Sprachkanälen haben keinen Verlaufs-Thread, weil Discord dort keine Threads erlaubt: Siehe [Sprachkanäle](/docs/known-limits/#voice-channels). Eine Sitzung in der Activity kommt vollständig in den Thread, eine Zeile pro Änderung, wenn die Liste in den Kanal zurückkehrt.
-
 ## Verhalten
 
 Ein Dropdown mit vier Optionen: **Lesbare Push-Benachrichtigungen**, **Zustand nach der Auswahl beibehalten**, **Besitzer in neuen Listen erwähnen** und **Hinweis auf Neuigkeiten**. Sie bestimmen, was TTM tut, wenn jemand eine Liste benutzt. Hake an, was an sein soll: Du kannst alle vier, einige oder keine anhaken.
@@ -95,8 +91,6 @@ In der Activity funktioniert das Panel einer Aufgabe immer gleich: Nach einer Ak
 ### Besitzer in neuen Listen erwähnen
 
 Wenn jemand eine Liste erstellt, importiert oder klont, erwähnt ihre erste Benachrichtigung die Besitzer ihrer Aufgaben: Personen und Rollen, jeweils einmal, in der Reihenfolge der Liste. Die Erwähnungen stehen im Klartext der Benachrichtigung, sodass Discord die Besitzer benachrichtigt.
-
-Die Person, die die Liste erstellt hat, wird nicht erwähnt: Sie weiß es schon. @everyone ebenfalls nicht, auch wenn es eine Aufgabe besitzt: Eine neue Liste benachrichtigt nicht den ganzen Server.
 
 Standardmäßig an, auch auf Servern, die TTM hinzugefügt haben, bevor es diese Option gab. Eine Liste, die innerhalb einer Activity-Sitzung erstellt wird, erwähnt ihre Besitzer in der Zusammenfassung, wenn sie in den Kanal zurückkehrt. Siehe [Wenn eine Liste erstellt wird](#when-a-list-is-created).
 
@@ -134,11 +128,7 @@ Standardmäßig aus. Wenn sie aus sind, ist jede Erinnerung ein **Einzelereignis
 
 Schalte sie **ein**, um **Wiederholungen und Intervalle** freizuschalten. Im Kanal nutzt das Erstellen einer Erinnerung dann den Ablauf in zwei Schritten: eine [Zusammenfassungskarte](/docs/channel-tasks/#the-summary-card) plus ein Wiederholungsdialog. In der Activity kommen die Wiederholungsmenüs zum Datum im [Erinnerungs-Panel](/docs/activity-list/#reminder) hinzu. Siehe [Die Wiederholungsfelder](/docs/reminders/#the-repetition-fields).
 
-Wiederkehrende Erinnerungen sind eine [Premium](/docs/premium/)-Funktion. Im Free-Tarif wird dieses Dropdown angezeigt, aber ausgeschaltet, und seine Notiz sagt es. Deine Wahl geht nicht verloren: In Premium kommt das Dropdown so zurück, wie du es verlassen hast.
-
-Das Premium-Emoji im Titel der Gruppe erscheint auf jedem Server, Premium eingeschlossen: Es markiert eine Premium-Funktion, keine fehlende.
-
-Eine Erinnerung, die *schon* wiederkehrend ist, löst weiter aus, auch bei ausgeschaltetem Schalter oder im Free-Tarif. Was du noch ändern kannst: Siehe [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders).
+Wiederkehrende Erinnerungen sind eine [Premium](#premium)-Funktion: Siehe Premium am Ende.
 
 ## Zeitzone
 
@@ -155,3 +145,25 @@ Lege die Regeln unter *Servereinstellungen → Integrationen → Team Tasks Mana
 <div class="callout"><div class="callout-t">Webhooks haben einen eigenen Befehl</div>Webhooks werden nicht in diesem Panel konfiguriert: Nutze <a href="/docs/config-webhook/"><code>/config webhook</code></a>. Was sie tun: Siehe <a href="/docs/webhooks/">Webhooks</a>.</div>
 
 <div class="callout"><div class="callout-t">Suchst du deine Listen?</div>Dieses Panel enthält <em>Einstellungen</em>: wie sich der Bot verhält. Um die Listen zu sehen, die dieser Server hat, und um eine zu löschen, zu versiegeln oder zu regenerieren, nutze <code>/config lists</code>: Siehe <a href="/docs/config-lists/">/config lists</a>.</div>
+
+## Grenzen und Sonderfälle
+
+### Wer es öffnen kann
+
+Standardmäßig können nur Mitglieder mit der Berechtigung *Server verwalten* `/config app` benutzen, wie den Rest von `/config`. Siehe [Wer /config öffnen kann](/docs/config/#who-can-open-config).
+
+### Verlauf und Sprachkanäle
+
+Listen in Sprachkanälen haben keinen Verlaufs-Thread, weil Discord dort keine Threads erlaubt: Siehe [Sprachkanäle](/docs/known-limits/#voice-channels). Eine Sitzung in der Activity kommt vollständig in den Thread, eine Zeile pro Änderung, wenn die Liste in den Kanal zurückkehrt.
+
+### Erwähnungen in neuen Listen
+
+Die Person, die die Liste erstellt hat, wird nicht erwähnt: Sie weiß es schon. @everyone ebenfalls nicht, auch wenn es eine Aufgabe besitzt: Eine neue Liste benachrichtigt nicht den ganzen Server.
+
+### Premium
+
+Wiederkehrende Erinnerungen sind eine [Premium](/docs/premium/)-Funktion. Im Free-Tarif wird dieses Dropdown angezeigt, aber ausgeschaltet, und seine Notiz sagt es. Deine Wahl geht nicht verloren: In Premium kommt das Dropdown so zurück, wie du es verlassen hast.
+
+Das Premium-Emoji im Titel der Gruppe erscheint auf jedem Server, Premium eingeschlossen: Es markiert eine Premium-Funktion, keine fehlende.
+
+Eine Erinnerung, die *schon* wiederkehrend ist, löst weiter aus, auch bei ausgeschaltetem Schalter oder im Free-Tarif. Was du noch ändern kannst: Siehe [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders-and-the-plan).

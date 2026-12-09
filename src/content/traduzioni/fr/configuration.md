@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: 147e4694322f
+fonte: 1a421d3579ff
 ---
 
 Lance la commande :
@@ -15,8 +15,6 @@ TTM ouvre un panneau privé avec un résumé de tes réglages actuels : d'abord
 <picture class="screen-steps" data-schermata="config-app">
   <img alt="Le panneau privé de /config app, comme sur un serveur qui vient d'ajouter TTM : Configuration, puis Astuces avec Activées en vert. Dessous, Mode de notification sur Supprimer toutes les notifications sauf la dernière, Suivi de l'historique sur Suivi des notifications activé, Comportement avec Notifications push lisibles, Mentionner les propriétaires dans les nouvelles listes et Notification des nouveautés, Apparence des listes avec Tâches et listes terminées estompées, Rappels récurrents, avec l'emoji Premium, sur Récurrents désactivés. En bas, Fuseau horaire, Actuel : Europe/Rome +01:00, avec le bouton Fuseau horaire, et Synchroniser les permissions avec Charger les permissions." />
 </picture>
-
-Par défaut, seuls les membres qui ont la permission *Gérer le serveur* peuvent utiliser `/config app`, comme le reste de `/config`. Voir [Qui peut ouvrir /config](/docs/config/#who-can-open-config).
 
 Les réglages s'appliquent aux listes du salon comme à celles de l'[Activity](/docs/activity/). Quand l'un d'eux ne compte qu'à un seul endroit, ou fonctionne différemment dans les deux, sa section le dit.
 
@@ -70,8 +68,6 @@ Elle apparaît une seule fois par liste, et seulement si les astuces et les noti
 
 Quand il est activé, **chaque action sur tes listes est enregistrée dans un fil dédié**, ce qui te donne une piste d'audit de qui a fait quoi et quand. Activé par défaut. Le fil commence avec la liste : sa première ligne dit qui l'a créée.
 
-Les listes dans les salons vocaux n'ont pas de fil d'historique, parce que Discord n'y autorise pas les fils : voir [Salons vocaux](/docs/known-limits/#voice-channels). Une session dans l'Activity entre en entier dans le fil, une ligne par modification, quand la liste revient dans le salon.
-
 ## Comportement
 
 Un menu déroulant avec quatre options : **Notifications push lisibles**, **Conserver l'état après la sélection**, **Mentionner les propriétaires dans les nouvelles listes** et **Notification des nouveautés**. Elles décident de ce que fait TTM quand quelqu'un agit sur une liste. Coche celles que tu veux activer : tu peux cocher les quatre, quelques-unes ou aucune.
@@ -95,8 +91,6 @@ Dans l'Activity, le panneau d'une tâche fonctionne toujours de la même façon�
 ### Mentionner les propriétaires dans les nouvelles listes
 
 Quand quelqu'un crée, importe ou clone une liste, sa première notification mentionne les propriétaires de ses tâches : personnes et rôles, chacun une fois, dans l'ordre de la liste. Les mentions vont dans le texte simple de la notification, et Discord prévient donc les propriétaires.
-
-La personne qui a créé la liste n'est pas mentionnée : elle sait déjà. @everyone ne l'est pas non plus, même s'il est propriétaire d'une tâche : une nouvelle liste ne prévient pas tout le serveur.
 
 Activée par défaut, y compris sur les serveurs qui ont ajouté TTM avant l'arrivée de cette option. Une liste créée pendant une session de l'Activity mentionne ses propriétaires dans le récapitulatif, quand elle revient dans le salon. Voir [Quand une liste est créée](#when-a-list-is-created).
 
@@ -134,11 +128,7 @@ Désactivés par défaut. Quand ils sont désactivés, chaque rappel est un **é
 
 **Active-les** pour débloquer les **répétitions et les intervalles**. Dans le salon, la création d'un rappel passe alors par le parcours en deux étapes : une [carte récapitulative](/docs/channel-tasks/#the-summary-card) plus une fenêtre de répétition. Dans l'Activity, les menus de répétition rejoignent la date dans le [panneau du rappel](/docs/activity-list/#reminder). Voir [Les champs de la répétition](/docs/reminders/#the-repetition-fields).
 
-Les rappels récurrents sont une fonctionnalité [Premium](/docs/premium/). Sur l'offre Free, ce menu déroulant est affiché mais désactivé, et sa note le dit. Ton choix n'est pas perdu : sur Premium, le menu revient réglé comme tu l'avais laissé.
-
-L'emoji Premium dans le titre du groupe s'affiche sur tous les serveurs, Premium compris : il signale une fonctionnalité Premium, pas une fonctionnalité manquante.
-
-Un rappel qui est *déjà* récurrent continue de partir même quand l'interrupteur est désactivé, ou sur l'offre Free. Ce que tu peux encore changer : voir [Rappels répétés](/docs/reminders/#repeating-reminders).
+Les rappels récurrents sont une fonctionnalité [Premium](#premium) : voir Premium en bas de page.
 
 ## Fuseau horaire
 
@@ -155,3 +145,25 @@ Définis les règles dans *Paramètres du serveur → Intégrations → Team Tas
 <div class="callout"><div class="callout-t">Les webhooks ont leur propre commande</div>Les webhooks ne se configurent pas depuis ce panneau : utilise <a href="/docs/config-webhook/"><code>/config webhook</code></a>. Ce qu'ils font : voir <a href="/docs/webhooks/">Webhooks</a>.</div>
 
 <div class="callout"><div class="callout-t">Tu cherches tes listes ?</div>Ce panneau contient des <em>réglages</em> : la façon dont se comporte le bot. Pour voir les listes de ce serveur, et pour en supprimer, sceller ou régénérer une, utilise <code>/config lists</code> : voir <a href="/docs/config-lists/">/config lists</a>.</div>
+
+## Limites et cas particuliers
+
+### Qui peut l'ouvrir
+
+Par défaut, seuls les membres qui ont la permission *Gérer le serveur* peuvent utiliser `/config app`, comme le reste de `/config`. Voir [Qui peut ouvrir /config](/docs/config/#who-can-open-config).
+
+### Historique et salons vocaux
+
+Les listes dans les salons vocaux n'ont pas de fil d'historique, parce que Discord n'y autorise pas les fils : voir [Salons vocaux](/docs/known-limits/#voice-channels). Une session dans l'Activity entre en entier dans le fil, une ligne par modification, quand la liste revient dans le salon.
+
+### Mentions dans les nouvelles listes
+
+La personne qui a créé la liste n'est pas mentionnée : elle sait déjà. @everyone ne l'est pas non plus, même s'il est propriétaire d'une tâche : une nouvelle liste ne prévient pas tout le serveur.
+
+### Premium
+
+Les rappels récurrents sont une fonctionnalité [Premium](/docs/premium/). Sur l'offre Free, ce menu déroulant est affiché mais désactivé, et sa note le dit. Ton choix n'est pas perdu : sur Premium, le menu revient réglé comme tu l'avais laissé.
+
+L'emoji Premium dans le titre du groupe s'affiche sur tous les serveurs, Premium compris : il signale une fonctionnalité Premium, pas une fonctionnalité manquante.
+
+Un rappel qui est *déjà* récurrent continue de partir même quand l'interrupteur est désactivé, ou sur l'offre Free. Ce que tu peux encore changer : voir [Rappels répétés](/docs/reminders/#repeating-reminders-and-the-plan).

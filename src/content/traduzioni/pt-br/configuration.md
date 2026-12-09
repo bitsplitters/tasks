@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personalize notificações, histórico, lembretes, fuso horário e permissões com /config app."
-fonte: 147e4694322f
+fonte: 1a421d3579ff
 ---
 
 Execute o comando:
@@ -15,8 +15,6 @@ O TTM abre um painel privado com um resumo das suas configurações atuais: prim
 <picture class="screen-steps" data-schermata="config-app">
   <img alt="O painel privado do /config app, como em um servidor que acabou de adicionar o TTM: Configuração, depois Dicas com Ativadas em verde. Embaixo, Modo de notificação em Excluir todas as notificações exceto a última, Rastreamento do histórico em Rastreamento de notificações ativado, Comportamento com Notificações push legíveis, Mencionar os proprietários nas listas novas e Aviso de novidades, Aparência das listas com Tarefas e listas concluídas atenuadas, Lembretes recorrentes, com o emoji Premium, em Recorrentes desativados. No fim, Fuso horário, Atual: Europe/Rome +01:00, com o botão Fuso horário, e Sincronizar permissões com Carregar permissões." />
 </picture>
-
-Por padrão, só os membros com a permissão *Gerenciar servidor* podem usar `/config app`, como no resto do `/config`. Veja [Quem pode abrir o /config](/docs/config/#who-can-open-config).
 
 As configurações valem para as listas no canal e na [Activity](/docs/activity/). Quando uma configuração vale em um só lugar, ou funciona de modo diferente nos dois, a seção dela avisa.
 
@@ -70,8 +68,6 @@ Ela aparece uma vez por lista, e só se as dicas e as notificações estavam ati
 
 Quando ativado, **cada ação nas suas listas é registrada em um tópico dedicado**, o que dá uma trilha de auditoria de quem fez o quê e quando. Ativado por padrão. O tópico começa com a lista: a primeira linha dele diz quem a criou.
 
-As listas em canais de voz não têm tópico de histórico, porque o Discord não permite tópicos lá: veja [Canais de voz](/docs/known-limits/#voice-channels). Uma sessão na Activity entra no tópico por inteiro, uma linha por alteração, quando a lista volta ao canal.
-
 ## Comportamento
 
 Um menu suspenso com quatro opções: **Notificações push legíveis**, **Manter o estado após a seleção**, **Mencionar os proprietários nas listas novas** e **Aviso de novidades**. Elas decidem o que o TTM faz quando alguém age em uma lista. Marque as que você quer ativadas: pode marcar as quatro, algumas ou nenhuma.
@@ -95,8 +91,6 @@ Na Activity, o painel de uma tarefa sempre funciona do mesmo jeito: depois de um
 ### Mencionar os proprietários nas listas novas
 
 Quando alguém cria, importa ou clona uma lista, a primeira notificação dela menciona os proprietários das tarefas: pessoas e cargos, cada um uma vez, na ordem da lista. As menções vão no texto simples da notificação, então o Discord avisa os proprietários.
-
-Quem criou a lista não é mencionado: já sabe. O @everyone também não, mesmo quando é proprietário de uma tarefa: uma lista nova não avisa o servidor inteiro.
 
 Ativada por padrão, inclusive nos servidores que adicionaram o TTM antes de essa opção existir. Uma lista criada dentro de uma sessão da Activity menciona os proprietários no resumo, quando volta ao canal. Veja [Quando uma lista é criada](#when-a-list-is-created).
 
@@ -134,11 +128,7 @@ Desativados por padrão. Quando estão desativados, cada lembrete é um **evento
 
 **Ative** para liberar **repetições e intervalos**. No canal, a criação de lembretes passa a usar o fluxo de dois passos: um [cartão de resumo](/docs/channel-tasks/#the-summary-card) mais uma janela de repetição. Na Activity, os menus de repetição se juntam à data no [painel do lembrete](/docs/activity-list/#reminder). Veja [Os campos da repetição](/docs/reminders/#the-repetition-fields).
 
-Os lembretes recorrentes são um recurso [Premium](/docs/premium/). No plano Free, este menu suspenso aparece, mas desligado, e a nota dele avisa. A sua escolha não se perde: no Premium, o menu volta configurado como você o deixou.
-
-O emoji Premium no título do grupo aparece em todos os servidores, Premium inclusive: ele marca um recurso Premium, não um recurso que falta.
-
-Um lembrete que *já* é recorrente continua disparando mesmo com a opção desativada ou no plano Free. O que ainda dá para mudar: veja [Lembretes repetidos](/docs/reminders/#repeating-reminders).
+Os lembretes recorrentes são um recurso [Premium](#premium): veja Premium no final.
 
 ## Fuso horário
 
@@ -155,3 +145,25 @@ Defina as regras em *Configurações do servidor → Integrações → Team Task
 <div class="callout"><div class="callout-t">Os webhooks têm o próprio comando</div>Os webhooks não são configurados neste painel: use <a href="/docs/config-webhook/"><code>/config webhook</code></a>. O que eles fazem: veja <a href="/docs/webhooks/">Webhooks</a>.</div>
 
 <div class="callout"><div class="callout-t">Procurando as suas listas?</div>Este painel guarda <em>configurações</em>: como o bot se comporta. Para ver as listas que este servidor tem e para excluir, selar ou regenerar uma, use <code>/config lists</code>: veja <a href="/docs/config-lists/">/config lists</a>.</div>
+
+## Limites e casos particulares
+
+### Quem pode abri-lo
+
+Por padrão, só os membros com a permissão *Gerenciar servidor* podem usar `/config app`, como no resto do `/config`. Veja [Quem pode abrir o /config](/docs/config/#who-can-open-config).
+
+### Histórico e canais de voz
+
+As listas em canais de voz não têm tópico de histórico, porque o Discord não permite tópicos lá: veja [Canais de voz](/docs/known-limits/#voice-channels). Uma sessão na Activity entra no tópico por inteiro, uma linha por alteração, quando a lista volta ao canal.
+
+### Menções nas listas novas
+
+Quem criou a lista não é mencionado: já sabe. O @everyone também não, mesmo quando é proprietário de uma tarefa: uma lista nova não avisa o servidor inteiro.
+
+### Premium
+
+Os lembretes recorrentes são um recurso [Premium](/docs/premium/). No plano Free, este menu suspenso aparece, mas desligado, e a nota dele avisa. A sua escolha não se perde: no Premium, o menu volta configurado como você o deixou.
+
+O emoji Premium no título do grupo aparece em todos os servidores, Premium inclusive: ele marca um recurso Premium, não um recurso que falta.
+
+Um lembrete que *já* é recorrente continua disparando mesmo com a opção desativada ou no plano Free. O que ainda dá para mudar: veja [Lembretes repetidos](/docs/reminders/#repeating-reminders-and-the-plan).

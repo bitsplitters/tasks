@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: 147e4694322f
+fonte: 1a421d3579ff
 ---
 
 Esegui il comando:
@@ -15,8 +15,6 @@ TTM apre un pannello privato con un riepilogo delle tue impostazioni attuali: pr
 <picture class="screen-steps" data-schermata="config-app">
   <img alt="Il pannello privato di /config app, come su un server che ha appena aggiunto TTM: Configurazione, poi Suggerimenti con Attivi in verde. Sotto, Modalità notifica su Elimina tutte le notifiche tranne l'ultima, Tracciamento cronologia su Tracciamento notifiche attivato, Comportamento con Notifiche push leggibili, Menziona i proprietari nelle liste nuove e Notifica news, Aspetto delle liste con Task e liste completati in secondo piano, Promemoria ricorrenti, con l'emoji Premium, su Ricorrenti disattivati. In fondo Fuso orario, Attuale: Europe/Rome +01:00, col pulsante Fuso orario; poi Sincronizza permessi con Carica permessi." />
 </picture>
-
-Di default, solo i membri con il permesso *Gestisci server* possono usare `/config app`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 Le impostazioni valgono per le liste nel canale e nell'[Activity](/docs/activity/) allo stesso modo. Dove una conta in un solo posto, o funziona in modo diverso nei due, la sua sezione lo dice.
 
@@ -70,8 +68,6 @@ Compare una volta per lista e solo se suggerimenti e notifiche erano entrambi at
 
 Quando è attivo, **ogni azione sulle tue liste viene registrata in un thread dedicato** e ottieni una traccia di chi ha fatto cosa e quando. Attivo di default. Il thread parte con la lista: la sua prima riga dice chi l'ha creata.
 
-Le liste nei canali vocali non hanno un thread della cronologia, perché Discord non permette i thread lì: vedi [Canali vocali](/docs/known-limits/#voice-channels). Una sessione nell'Activity va nel thread per intero, una riga per modifica, quando la lista torna nel canale.
-
 ## Comportamento
 
 Un menu a tendina con quattro opzioni: **Notifiche push leggibili**, **Mantieni lo stato dopo la selezione**, **Menziona i proprietari nelle liste nuove** e **Notifica news**. Decidono cosa fa TTM quando qualcuno agisce su una lista. Spunta quelle che vuoi attive: puoi spuntarle tutte e quattro, alcune o nessuna.
@@ -95,8 +91,6 @@ Nell'Activity il pannello di un task funziona sempre allo stesso modo: dopo un'a
 ### Menziona i proprietari nelle liste nuove
 
 Quando qualcuno crea, importa o clona una lista, la sua prima notifica menziona i proprietari dei suoi task: persone e ruoli, ciascuno una volta, nell'ordine della lista. Le menzioni stanno nel testo semplice della notifica, quindi Discord avvisa i proprietari.
-
-Chi ha creato la lista non viene menzionato: lo sa già. Non viene menzionato nemmeno @everyone, anche quando è proprietario di un task: una lista nuova non avvisa tutto il server.
 
 Attiva di default, anche sui server che hanno aggiunto TTM prima che arrivasse questa opzione. Una lista creata dentro una sessione dell'Activity menziona i suoi proprietari nel riepilogo, quando torna nel canale. Vedi [Quando una lista viene creata](#when-a-list-is-created).
 
@@ -134,11 +128,7 @@ Spenti di default. Quando sono spenti, ogni promemoria è un **evento singolo**:
 
 **Attivali** per sbloccare **ripetizioni e intervalli**. Nel canale, la creazione di un promemoria usa allora il flusso in due passaggi: una [scheda riepilogo](/docs/channel-tasks/#the-summary-card) più una finestra di ripetizione. Nell'Activity, i menu della ripetizione si aggiungono alla data nel [pannello del promemoria](/docs/activity-list/#reminder). Vedi [I campi della ripetizione](/docs/reminders/#the-repetition-fields).
 
-I promemoria ricorrenti sono una funzione [Premium](/docs/premium/). Sul piano Free questo menu a tendina è mostrato ma spento e la sua nota lo dice. La tua scelta non va persa: su Premium il menu a tendina torna impostato come l'avevi lasciato.
-
-L'emoji Premium nel titolo del gruppo compare su ogni server, Premium compreso: segnala una funzione Premium, non una funzione assente.
-
-Un promemoria che è *già* ricorrente continua a scattare anche con l'interruttore spento, o sul piano Free. Cosa puoi ancora cambiare: vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders).
+I promemoria ricorrenti sono una funzione [Premium](#premium): vedi Premium in fondo.
 
 ## Fuso orario
 
@@ -155,3 +145,25 @@ Definisci le regole in *Impostazioni del server → Integrazioni → Team Tasks 
 <div class="callout"><div class="callout-t">I webhook hanno un comando tutto loro</div>I webhook non si configurano da questo pannello: usa <a href="/docs/config-webhook/"><code>/config webhook</code></a>. Che cosa fanno: vedi <a href="/docs/webhooks/">Webhook</a>.</div>
 
 <div class="callout"><div class="callout-t">Cerchi le tue liste?</div>Questo pannello contiene le <em>impostazioni</em> — come si comporta il bot. Per vedere le liste che ha questo server e per eliminarne, sigillarne o rigenerarne una, usa <code>/config lists</code>: vedi <a href="/docs/config-lists/">/config lists</a>.</div>
+
+## Limiti e casi particolari
+
+### Chi può aprirlo
+
+Di default, solo i membri con il permesso *Gestisci server* possono usare `/config app`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
+
+### Cronologia e canali vocali
+
+Le liste nei canali vocali non hanno un thread della cronologia, perché Discord non permette i thread lì: vedi [Canali vocali](/docs/known-limits/#voice-channels). Una sessione nell'Activity va nel thread per intero, una riga per modifica, quando la lista torna nel canale.
+
+### Menzioni nelle liste nuove
+
+Chi ha creato la lista non viene menzionato: lo sa già. Non viene menzionato nemmeno @everyone, anche quando è proprietario di un task: una lista nuova non avvisa tutto il server.
+
+### Premium
+
+I promemoria ricorrenti sono una funzione [Premium](/docs/premium/). Sul piano Free questo menu a tendina è mostrato ma spento e la sua nota lo dice. La tua scelta non va persa: su Premium il menu a tendina torna impostato come l'avevi lasciato.
+
+L'emoji Premium nel titolo del gruppo compare su ogni server, Premium compreso: segnala una funzione Premium, non una funzione assente.
+
+Un promemoria che è *già* ricorrente continua a scattare anche con l'interruttore spento, o sul piano Free. Cosa puoi ancora cambiare: vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders-and-the-plan).

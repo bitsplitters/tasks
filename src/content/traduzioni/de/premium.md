@@ -1,7 +1,7 @@
 ---
 title: "Was Premium freischaltet"
 description: "Was der kostenpflichtige Tarif zu Free hinzufügt und was jede Grenze im Alltag ändert."
-fonte: 429108e6ffd7
+fonte: 318a664b92a7
 ---
 
 TTM ist **während der Beta komplett freigeschaltet**, deshalb gilt von dieser Seite noch nichts. Sie beschreibt den Free-Tarif und was Premium aufhebt, sobald die Beta endet. Was mit deinem Server passiert, wenn die Beta endet, steht in [So funktioniert die Beta](/docs/beta/).
@@ -20,7 +20,7 @@ TTM ist **während der Beta komplett freigeschaltet**, deshalb gilt von dieser S
 
 **Aktive Erinnerungen — 10 → unbegrenzt.** Die Grenze zählt die Erinnerungen, die *gleichzeitig warten*, nicht die Erinnerungen pro Tag. Eine Erinnerung zählt nicht mehr, wenn sie zum letzten Mal ausgelöst hat oder du sie entfernst, und eine wiederkehrende zählt einmal.
 
-**Wiederholungen pro Erinnerung — nur einmalig → bis zu 50.** Im Free-Tarif löst jede Erinnerung einmal aus. Mit Premium kann eine Erinnerung insgesamt bis zu 50 Mal ankommen, die erste mitgezählt, wenn ein Admin **Wiederkehrende Erinnerungen** in [/config app](/docs/configuration/#recurring-reminders) einschaltet. Wiederkehrende Erinnerungen, die du schon hast, lösen im Free-Tarif weiter aus: siehe [Erinnerungen](/docs/reminders/#repeating-reminders).
+**Wiederholungen pro Erinnerung — nur einmalig → bis zu 50.** Im Free-Tarif löst jede Erinnerung einmal aus. Mit Premium kann eine Erinnerung insgesamt bis zu 50 Mal ankommen, die erste mitgezählt, wenn ein Admin **Wiederkehrende Erinnerungen** in [/config app](/docs/configuration/#recurring-reminders) einschaltet. Wiederkehrende Erinnerungen, die du schon hast, lösen im Free-Tarif weiter aus: siehe [Erinnerungen](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Personen pro Besitzer — 1 → bis zu 25 \*.** Im Free-Tarif ist der Besitzer einer Aufgabe eine Person oder eine Rolle. Mit Premium können es bis zu 25 Personen sein, die sich eine Rolle teilen, die TTM erstellt: siehe [Die Rollen, die TTM erstellt](/docs/owners-and-tags/#the-roles-ttm-creates).
 

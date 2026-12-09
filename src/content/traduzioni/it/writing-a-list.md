@@ -1,7 +1,7 @@
 ---
 title: Modificare una lista a mano
 description: Modifica una lista scrivendo il suo testo, per cambiare molte cose insieme o incollare una lista da un'altra parte. Per tutto il resto usa i pulsanti, che sono più semplici e non fanno sbagliare.
-fonte: 5fca1369cd17
+fonte: db9e612e428a
 ---
 
 Questa pagina è per quando preferisci cambiare tu il testo di una lista, in **Aggiornamento in blocco** nel canale o in **Modifica la lista** nell'Activity.
@@ -53,8 +53,6 @@ Nella form **Contenuto** del pannello del task nell'Activity, proprietario, tag,
 - **Gli spazi prima del trattino ne fanno un subtask** del task sopra. Un task con dei subtask diventa un **gruppo**.
 - **La prima riga non può essere un subtask.**
 - **La casella va dopo il trattino**: `[]` per un task da fare, `[X]` per uno completato. Cambiala per spuntare o togliere la spunta al task. Una riga nuova senza casella è un task da fare.
-- **Il titolo** può avere fino a 90 caratteri.
-- **La lista** può arrivare a circa 4000 caratteri e 50 task, subtask compresi. Dopo la beta il piano Free ammette 20 task: vedi [Cosa sblocca Premium](/docs/premium/).
 
 ## Persone, ruoli e canali per nome
 
@@ -224,7 +222,7 @@ Una data di Discord nel testo, come `<t:1765213200:F>`, non è un promemoria: di
 
 `1d` e `24h` non sono la stessa cosa quando cambia l'ora legale: `1d` mantiene la stessa ora del giorno, `24h` è esatto e può slittare di un'ora. Vedi [I campi della ripetizione](/docs/reminders/#the-repetition-fields).
 
-Valgono le regole della form del promemoria, compreso quanti promemoria possono essere in attesa insieme: vedi [Limiti noti](/docs/known-limits/). Dove non si possono creare nuovi promemoria ricorrenti, una tripletta con ripetizioni sopra `0` è accettata solo per un promemoria che la lista aveva già, nei limiti di [Promemoria ripetuti](/docs/reminders/#repeating-reminders).
+Valgono le regole della form del promemoria, compreso quanti promemoria possono essere in attesa insieme: vedi [Limiti noti](/docs/known-limits/). Dove non si possono creare nuovi promemoria ricorrenti, una tripletta con ripetizioni sopra `0` è accettata solo per un promemoria che la lista aveva già, nei limiti di [Promemoria ripetuti](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Questi promemoria non si possono salvare** e il messaggio indica il task da correggere:
 
@@ -287,13 +285,20 @@ Un singolo task può combinare tutto questo:
 - @Ava: Rivedere le note di rilascio in #rilasci, avvisare @Moderatori a lavoro finito — domande a [il responsabile del rilascio](mailto:release@example.com)
 ```
 
-## Quando il testo non si può salvare
+## Limiti e casi particolari
+
+### Titolo e lunghezza della lista
+
+- **Il titolo** può avere fino a 90 caratteri.
+- **La lista** può arrivare a circa 4000 caratteri e 50 task, subtask compresi. Dopo la beta il piano Free ammette 20 task: vedi [Cosa sblocca Premium](/docs/premium/).
+
+### Quando il testo non si può salvare
 
 Se TTM non riesce a leggere una riga, ti mostra di nuovo il testo con una **freccia** su ogni riga sbagliata, da una riga senza trattino a un promemoria scritto male. Il messaggio dice cosa scrivere e rimanda alla parte di questa pagina che lo spiega.
 
 Altrimenti **un solo messaggio elenca tutti i problemi insieme**, uno per paragrafo: una lista troppo lunga, un promemoria oltre un limite o senza proprietario. Correggili tutti e salva di nuovo.
 
-Un promemoria le cui notifiche sono tutte nel passato non ferma il salvataggio: resta sul suo task. Vedi [Leggere un promemoria sul task](/docs/reminders/#reading-a-reminder-on-the-task).
+Un promemoria le cui notifiche sono tutte nel passato non ferma il salvataggio: resta sul suo task. Vedi [Leggere un promemoria sul task](/docs/reminders/#past-reminders).
 
 Altri due casi non salvano nulla e TTM te lo dice:
 

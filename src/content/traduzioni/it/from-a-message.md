@@ -1,7 +1,7 @@
 ---
 title: Dal messaggio al task
 description: "Trasforma un messaggio in un task di una lista, o in una lista nuova, dal menu App del messaggio."
-fonte: 42637c89519e
+fonte: 63895a854f8b
 ---
 
 I piani spesso nascono nella chat: qualcuno scrive cosa c'è da fare e il messaggio scorre via. TTM trasforma quel messaggio in un task, o in un'intera lista, senza ricopiarlo a mano. Fai click destro sul messaggio, o tienilo premuto sul telefono, poi apri **App**: lì trovi **Aggiungi a una lista** e **Crea nuova lista da messaggio**.
@@ -26,9 +26,35 @@ Il task è il testo del messaggio:
 - **Con un link per tornare.** Il task finisce con *(link)*: cliccalo per aprire il messaggio. In **Aggiornamento in blocco** si legge `[link](🔗1)`, come ogni altro [link](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Com'è stato scritto.** Un `@nome` digitato a mano, un `#` o una data restano testo: il task non ha proprietario né promemoria. Le menzioni vere di persone e ruoli diventano [tag](/docs/owners-and-tags/#tags) e nessuno viene avvisato.
 - **Le date di Discord scritte per esteso.** Una data di Discord nel messaggio, come `<t:1765213200:F>`, diventa una data scritta nel tuo fuso orario, così non sparisce.
-- **Fino a 1000 caratteri**, il massimo di un task, link compreso. Un messaggio più lungo viene accorciato con «…» e un messaggio che vedi solo tu te lo dice.
 
 Il task non ha proprietario né promemoria: aggiungili con la [seconda riga](/docs/channel-tasks/#the-second-row) sotto la lista. La [notifica](/docs/configuration/#notification-mode) parte come per ogni modifica alla lista. Con la cronologia accesa, una riga nel thread della lista dice chi ha aggiunto un task da un messaggio.
+
+## Nuova lista da messaggio<img class="inline-ic" src="/icons/task_list.png" alt="" />
+
+<picture class="screen-steps" data-schermata="from-message-new">
+  <img alt="Il messaggio di Leo in Discord, un titolo e una lista con un subtask, col suo menu aperto: App è evidenziata e il puntatore è su Crea nuova lista da messaggio. Poi la form Crea la tua lista attività, compilata con il messaggio: il titolo Torneo del sabato e un task per riga, il subtask rientrato e il link per tornare al messaggio sul primo task." />
+</picture>
+
+Il messaggio diventa una lista nuova, un task per riga.
+
+Si apre la form di creazione di `/crea-lista`, compilata con il messaggio. Correggi quello che serve e invia: la lista compare nel canale, come con `/crea-lista`. La form si apre subito, anche se il tuo server mostra prima la spiegazione: il testo è già lì.
+
+Come viene compilata la form:
+
+- **Il titolo.** Se il messaggio ha più righe e la prima non è una voce di lista, la prima riga diventa il titolo, senza i due punti finali. Altrimenti il titolo è vuoto: scrivilo, la form lo richiede.
+- **I task.** Ogni altra riga non vuota diventa un task. I punti elenco `*` e `•` e i numeri `1.` e `1)` diventano un trattino `-`; una riga che non ce l'ha lo riceve.
+- **I subtask.** Una voce rientrata diventa subtask di quella sopra, come in [Task e subtask](/docs/writing-a-list/#tasks-and-subtasks). Il primo task non può essere un subtask.
+- **Titoli e citazioni** perdono il loro segno. Le righe vuote spariscono.
+- **Le menzioni** di persone e ruoli diventano tag. Una menzione seguita dai due punti a inizio riga, come `@Ava: prenotare la sala`, rende quella persona il [proprietario](/docs/writing-a-list/#owners-the-mention-with-a-colon): controllalo nella form prima di salvare.
+- **Il link per tornare** al messaggio chiude il primo task.
+
+## Limiti e casi particolari
+
+### Limiti di lunghezza
+
+- **Fino a 1000 caratteri**, il massimo di un task, link compreso. Un messaggio più lungo viene accorciato con «…» e un messaggio che vedi solo tu te lo dice.
+- Un titolo più lungo di 90 caratteri viene accorciato.
+- Il testo si ferma all'ultima riga intera che sta nei 4000 caratteri della form. Gli altri limiti di una lista, 50 task e la lunghezza di un messaggio, vengono controllati al salvataggio, con i loro soliti messaggi.
 
 ### Quando non aggiunge
 
@@ -43,27 +69,6 @@ TTM ti dice perché, in un messaggio che vedi solo tu:
 - **La lista non c'è più**: è stata eliminata o sigillata dopo che il menu l'ha mostrata.
 - **Il menu è scaduto.** Vale 15 minuti: usa di nuovo **Aggiungi a una lista** sul messaggio.
 - **Non puoi usare TTM in questo canale**, per i [permessi](/docs/configuration/#sync-permissions) del server.
-
-## Nuova lista da messaggio<img class="inline-ic" src="/icons/task_list.png" alt="" />
-
-<picture class="screen-steps" data-schermata="from-message-new">
-  <img alt="Il messaggio di Leo in Discord, un titolo e una lista con un subtask, col suo menu aperto: App è evidenziata e il puntatore è su Crea nuova lista da messaggio. Poi la form Crea la tua lista attività, compilata con il messaggio: il titolo Torneo del sabato e un task per riga, il subtask rientrato e il link per tornare al messaggio sul primo task." />
-</picture>
-
-Il messaggio diventa una lista nuova, un task per riga.
-
-Si apre la form di creazione di `/crea-lista`, compilata con il messaggio. Correggi quello che serve e invia: la lista compare nel canale, come con `/crea-lista`. La form si apre subito, anche se il tuo server mostra prima la spiegazione: il testo è già lì.
-
-Come viene compilata la form:
-
-- **Il titolo.** Se il messaggio ha più righe e la prima non è una voce di lista, la prima riga diventa il titolo, senza i due punti finali. Altrimenti il titolo è vuoto: scrivilo, la form lo richiede. Un titolo più lungo di 90 caratteri viene accorciato.
-- **I task.** Ogni altra riga non vuota diventa un task. I punti elenco `*` e `•` e i numeri `1.` e `1)` diventano un trattino `-`; una riga che non ce l'ha lo riceve.
-- **I subtask.** Una voce rientrata diventa subtask di quella sopra, come in [Task e subtask](/docs/writing-a-list/#tasks-and-subtasks). Il primo task non può essere un subtask.
-- **Titoli e citazioni** perdono il loro segno. Le righe vuote spariscono.
-- **Le menzioni** di persone e ruoli diventano tag. Una menzione seguita dai due punti a inizio riga, come `@Ava: prenotare la sala`, rende quella persona il [proprietario](/docs/writing-a-list/#owners-the-mention-with-a-colon): controllalo nella form prima di salvare.
-- **Il link per tornare** al messaggio chiude il primo task.
-
-Il testo si ferma all'ultima riga intera che sta nei 4000 caratteri della form. Gli altri limiti di una lista, 50 task e la lunghezza di un messaggio, vengono controllati al salvataggio, con i loro soliti messaggi.
 
 ### Quando la form non si apre
 

@@ -54,8 +54,6 @@ In the **Content** form of the task panel in the Activity, owner, tags, reminder
 - **Spaces before the dash make it a subtask** of the task above. A task with subtasks becomes a **group**.
 - **The first line can't be a subtask.**
 - **The box comes after the dash**: `[]` for a task to do, `[X]` for a completed one. Change it to tick or untick the task. A new line without a box is a task to do.
-- **The title** can be up to 90 characters.
-- **The list** can be up to about 4000 characters and 50 tasks, subtasks included. After the beta, the Free plan allows 20 tasks: see [What Premium unlocks](/docs/premium/).
 
 ## People, roles and channels by name
 
@@ -225,7 +223,7 @@ A Discord date in the text, such as `<t:1765213200:F>`, isn't a reminder: it bec
 
 `1d` and `24h` are not the same across a daylight-saving change: `1d` keeps the same time of day, `24h` is exact and can shift by an hour. See [The repetition fields](/docs/reminders/#the-repetition-fields).
 
-The rules are those of the reminder form, including how many reminders can wait at a time: see [Known limits](/docs/known-limits/). Where new recurring reminders can't be created, a triplet with repetitions above `0` is accepted only for a reminder the list already had, within the limits of [Repeating reminders](/docs/reminders/#repeating-reminders).
+The rules are those of the reminder form, including how many reminders can wait at a time: see [Known limits](/docs/known-limits/). Where new recurring reminders can't be created, a triplet with repetitions above `0` is accepted only for a reminder the list already had, within the limits of [Repeating reminders](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **These reminders can't be saved**, and the message names the task to fix:
 
@@ -288,13 +286,20 @@ A single task can combine all of these:
 - @Ava: Review the release notes in #releases, ping @Moderators when done — questions to [the release owner](mailto:release@example.com)
 ```
 
-## When the text can't be saved
+## Limits and special cases
+
+### Title and list size
+
+- **The title** can be up to 90 characters.
+- **The list** can be up to about 4000 characters and 50 tasks, subtasks included. After the beta, the Free plan allows 20 tasks: see [What Premium unlocks](/docs/premium/).
+
+### When the text can't be saved
 
 If TTM can't read a line, it shows your text back with an **arrow** on each wrong line, from a line without a dash to a reminder written badly. The message says what to write, and links to the part of this page that explains it.
 
 Otherwise, **one message lists every problem at once**, one per paragraph: a list that's too long, a reminder over a limit or without an owner. Fix them all and save again.
 
-A reminder whose alerts are all in the past doesn't stop the save: it stays on its task. See [Reading a reminder on the task](/docs/reminders/#reading-a-reminder-on-the-task).
+A reminder whose alerts are all in the past doesn't stop the save: it stays on its task. See [Reading a reminder on the task](/docs/reminders/#past-reminders).
 
 Two more cases save nothing, and TTM tells you:
 

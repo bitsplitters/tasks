@@ -1,7 +1,7 @@
 ---
 title: "La Activity"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 7a781bf8197b
+fonte: 65d9df36c111
 ---
 
 Prueba el modo Activity: más fluido y libre de los límites de los canales de texto, ideal para sesiones de trabajo largas o colaborativas.
@@ -27,17 +27,6 @@ El Lanzador de aplicaciones y la llamada de voz abren el inicio del canal, con t
 
 Pulsa **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, el primer botón de la [primera fila](/docs/the-task-list/#row-1--acts-on-the-whole-list), en un canal de texto o en el chat de un canal de voz. Una lista más antigua recibe el botón la primera vez que cambia.
 
-Si la ventana no conecta en 30 segundos, TTM te avisa y la lista se queda en el canal.
-
-### Cuando la lista no se abre
-
-El botón sigue las reglas del resto de la lista, como los [permisos sincronizados](/docs/configuration/#sync-permissions) en `/config app`. TTM también la rechaza, en un mensaje que solo ves tú:
-
-- sin el permiso *Usar actividades* de Discord en el canal, que un administrador concede en los *Permisos* del canal;
-- mientras la base de datos no responde;
-- mientras alguien está editando la lista en el canal: consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked);
-- cuando tu plan no tiene ninguna plaza libre: consulta [Cómo funcionan las tres plazas](/docs/premium/#how-the-three-places-work).
-
 ## Únete a los demás
 
 <picture class="screen-steps" data-schermata="activity-join">
@@ -47,8 +36,6 @@ El botón sigue las reglas del resto de la lista, como los [permisos sincronizad
 Mientras una lista está en la Activity, su mensaje conserva un único botón, **Entrar en la Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, y la última línea dice <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Se está trabajando en esta lista en la Activity*. El **Unirse** de Discord, en el perfil de alguien que está dentro, también funciona. Mientras tanto, nada cambia la lista desde el canal.
 
 Para traer a alguien, pulsa **Invitar** <img class="inline-ic" src="/icons/invite.png" alt="" />, arriba a la derecha del inicio y de cada lista. Discord abre su propia ventana, donde eliges amigos o un canal al que enviar la invitación.
-
-Necesita el permiso *Crear invitación* de Discord en el canal: sin él, TTM te lo dice en el botón, y cómo lo concede un administrador.
 
 ## Tu estado en Discord
 
@@ -71,8 +58,6 @@ Cuando empiezas desde el **Lanzador de aplicaciones** o desde una **llamada de v
 - **En el canal**: las listas, las más recientes primero. Cuando el canal tiene listas de listas, esta parte se divide en dos: primero **Listas de listas**, por título, y luego **Listas de tareas**. Cada línea muestra cuánto está hecho, con el icono al principio y las tareas hechas al final. Toca una lista para leerla y luego **Llevar a la Activity**, que espera mientras alguien la edita en el canal. Una lista de listas se abre en solo lectura, con **Editar** para ordenarla: consulta [Lista de listas en la Activity](/docs/activity-lists-of-lists/).
 
 El botón **Inicio** <img class="inline-ic" src="/icons/home.png" alt="" />, arriba a la izquierda de cada lista, te lleva de vuelta allí.
-
-El inicio muestra solo las listas de este canal, nunca las de otros: consulta [Límites conocidos](/docs/known-limits/#the-activity).
 
 Arriba a la derecha, aquí y en cada lista, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre la última novedad de TTM. Mientras no la hayas leído, un cometa gira alrededor del botón. Con «reducir movimiento» activado en el dispositivo, el borde queda encendido y quieto.
 
@@ -97,10 +82,6 @@ Después llega un **resumen**, una línea por cambio con quién lo hizo: en el c
 
 Un admin aún puede **Eliminar**, **Sellar** o **Regenerar** una lista en la Activity desde [`/config lists`](/docs/config-lists/). Eliminar la quita también para las personas que están dentro; Sellar la devuelve primero al canal.
 
-## Cuando la base de datos no responde
-
-Ninguna lista entra en la Activity, y el inicio oculta **Nueva lista**. Una lista que ya está dentro pasa a ser de solo lectura hasta que la base de datos vuelva, y una franja ofrece devolverla al canal.
-
 ## Tus ajustes
 
 <picture class="screen-steps" data-schermata="activity-settings">
@@ -110,6 +91,31 @@ Ninguna lista entra en la Activity, y el inicio oculta **Nueva lista**. Una list
 La rueda dentada arriba a la derecha tiene dos grupos. En **Para ti, en todas partes**, **Zona horaria** es tu zona horaria, la misma que en [/my timezone](/docs/my-timezone/): TTM la propone en el canal y también en todos los servidores, y **Quitar mi zona horaria** la olvida.
 
 En **En este dispositivo**, **Tamaño del texto**, **Tema** y **Filas espaciadas**, más espacio para tocar en un móvil, se aplican solo a ti, en ese dispositivo.
+
+## Límites y casos particulares
+
+### Cuando la lista no se abre
+
+Si la ventana no conecta en 30 segundos, TTM te avisa y la lista se queda en el canal.
+
+El botón sigue las reglas del resto de la lista, como los [permisos sincronizados](/docs/configuration/#sync-permissions) en `/config app`. TTM también la rechaza, en un mensaje que solo ves tú:
+
+- sin el permiso *Usar actividades* de Discord en el canal, que un administrador concede en los *Permisos* del canal;
+- mientras la base de datos no responde;
+- mientras alguien está editando la lista en el canal: consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked);
+- cuando tu plan no tiene ninguna plaza libre: consulta [Cómo funcionan las tres plazas](/docs/premium/#how-the-three-places-work).
+
+### Invitar a otras personas
+
+Necesita el permiso *Crear invitación* de Discord en el canal: sin él, TTM te lo dice en el botón, y cómo lo concede un administrador.
+
+### Qué listas muestra el inicio
+
+El inicio muestra solo las listas de este canal, nunca las de otros: consulta [Límites conocidos](/docs/known-limits/#the-activity).
+
+### Cuando la base de datos no responde
+
+Ninguna lista entra en la Activity, y el inicio oculta **Nueva lista**. Una lista que ya está dentro pasa a ser de solo lectura hasta que la base de datos vuelva, y una franja ofrece devolverla al canal.
 
 ## Adónde ir después
 

@@ -1,7 +1,7 @@
 ---
 title: "Qué desbloquea Premium"
 description: "Qué añade el plan de pago al Free y qué cambia cada límite en el día a día."
-fonte: 429108e6ffd7
+fonte: 318a664b92a7
 ---
 
 TTM está **totalmente desbloqueado durante la beta**, así que de momento nada de esta página se aplica. Describe el plan Free y qué límites levanta Premium cuando termine la beta. Lo que le pasa a tu servidor cuando termina la beta está en [Cómo funciona la beta](/docs/beta/).
@@ -20,7 +20,7 @@ Por encima de un límite de Free no puedes añadir más, pero nada de lo que ya 
 
 **Recordatorios activos — 10 → ilimitados.** El límite cuenta los recordatorios *que esperan al mismo tiempo*, no los recordatorios por día. Un recordatorio deja de contar tras su último aviso o cuando lo quitas, y uno repetido cuenta una sola vez.
 
-**Repeticiones por recordatorio — solo uno → hasta 50.** En el plan Free cada recordatorio llega una sola vez. En Premium un recordatorio puede llegar hasta 50 veces en total, el primero incluido, si un administrador activa **Recordatorios recurrentes** en [/config app](/docs/configuration/#recurring-reminders). Los recordatorios recurrentes que ya tienes siguen llegando en el plan Free: consulta [Recordatorios](/docs/reminders/#repeating-reminders).
+**Repeticiones por recordatorio — solo uno → hasta 50.** En el plan Free cada recordatorio llega una sola vez. En Premium un recordatorio puede llegar hasta 50 veces en total, el primero incluido, si un administrador activa **Recordatorios recurrentes** en [/config app](/docs/configuration/#recurring-reminders). Los recordatorios recurrentes que ya tienes siguen llegando en el plan Free: consulta [Recordatorios](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Personas por propietario — 1 → hasta 25 \*.** En el plan Free el propietario de una tarea es una persona o un rol. En Premium pueden ser hasta 25 personas, que comparten un rol creado por TTM: consulta [Los roles que crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates).
 

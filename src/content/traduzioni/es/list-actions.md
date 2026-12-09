@@ -1,7 +1,7 @@
 ---
 title: "Acciones sobre la lista"
 description: "Limpiar, Reabrir todo, Clonar, Descargar, Sellar y Eliminar: qué hace cada una con la lista entera y dónde la encuentras."
-fonte: 93058435dffe
+fonte: 0d754bb04ea0
 ---
 
 Estas acciones trabajan sobre la **lista entera**, nunca sobre una sola tarea. Dos existen en los dos sitios; las demás, solo en el canal.
@@ -27,18 +27,13 @@ Estas acciones trabajan sobre la **lista entera**, nunca sobre una sola tarea. D
 
 Primero, una confirmación te dice cuántas tareas se irán y qué se va con ellas. Se van **para siempre**, con sus recordatorios y etiquetas, si los tienen.
 
-En el canal, si la configuración de tu servidor lo permite, la notificación en el canal de la lista o en su hilo muestra las tareas quitadas: consulta [Modo de notificación](/docs/configuration/#notification-mode). En la Activity acaban en el resumen del final de la sesión.
-
-- **Ninguna tarea completada**: no hay nada que quitar, y el bot te lo dice al instante.
-- **Todas las tareas completadas**: Limpiar se niega, porque una lista no puede quedarse vacía. Desmarca al menos una tarea, o elimina la lista entera con [Eliminar](#delete), en el canal.
-
 ## Reabrir todo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-reopen">
   <img alt="Todas las tareas de la lista están marcadas y la barra verde está llena; Retransmitir la final tiene además un recordatorio. El puntero está sobre Reabrir todo, el cuarto botón bajo la lista. Luego la pregunta que solo ves tú: ¿Reabro las 6 tareas completadas de Torneo del sábado? Debajo, tres botones: Reabrir; Nueva fecha, que también mueve los recordatorios; Cancelar." />
 </picture>
 
-**Reabrir todo** devuelve a pendiente cada tarea completada. El texto, los propietarios, las etiquetas y los recordatorios se quedan como están. Si ninguna tarea está completada, el bot te dice que no hay nada que reabrir.
+**Reabrir todo** devuelve a pendiente cada tarea completada. El texto, los propietarios, las etiquetas y los recordatorios se quedan como están.
 
 Primero, el bot te pide que elijas:
 
@@ -48,8 +43,6 @@ Primero, el bot te pide que elijas:
   Los recordatorios de las tareas aún pendientes se quedan como están. Esta opción solo aparece cuando una tarea que reabres tiene un recordatorio.
 - **Cancelar**: deja la lista como está.
 
-Al reabrir se activan los **webhooks de reapertura** de las tareas que reabre, y se ignoran los propietarios: cualquiera que pueda editar la lista puede reabrirla.
-
 ## Clonar<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
@@ -58,15 +51,9 @@ Al reabrir se activan los **webhooks de reapertura** de las tareas que reabre, y
 
 **Clonar** copia la lista en otro canal, como una lista nueva. Tú eliges:
 
-- el canal: canales de texto y canales de voz. Un clon en un canal de voz no tiene historial de actividad: consulta [Canales de voz](/docs/known-limits/#voice-channels);
+- el canal: canales de texto y canales de voz;
 - si el clon conserva las marcas;
 - si conserva los recordatorios.
-
-Un clon recibe recordatorios nuevos, así que un recordatorio recurrente puede ser rechazado: consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders).
-
-El clon publica su propia notificación en el canal nuevo y puede mencionar a los propietarios de sus tareas: consulta [Cuando se crea una lista](/docs/configuration/#when-a-list-is-created). El canal de la lista original recibe la notificación habitual del clon, sin menciones.
-
-Un clon es una lista nueva: necesita una plaza libre y no puede tener más tareas de las que permite tu plan. Consulta [Qué desbloquea Premium](/docs/premium/).
 
 Solo en el canal, incluso con la lista bloqueada.
 
@@ -75,8 +62,6 @@ Solo en el canal, incluso con la lista bloqueada.
 **Descargar** te da un archivo `.txt` de la lista, escrito como se explica en [Editar una lista a mano](/docs/writing-a-list/) y enviado **solo a ti**. El archivo conserva los códigos de Discord en lugar de los nombres: consulta [Los códigos detrás de los nombres](/docs/writing-a-list/#the-codes-behind-the-names).
 
 Guárdalo como copia de seguridad, o reconstruye la lista a partir de él con `/crear-lista`, incluso en otro servidor: consulta [Reutiliza una lista en cualquier sitio](/docs/tips/#reuse-a-list-anywhere).
-
-Un mensaje de Discord está limitado a 2000 caracteres, así que Descargar nunca publica la lista como texto: siempre es un archivo.
 
 Solo en el canal.
 
@@ -90,8 +75,6 @@ Solo en el canal.
 
 Sellar no se puede deshacer, y el bot te pide confirmación antes. Si es posible que quieras reutilizar la lista, descárgala antes de sellarla.
 
-En el canal, desde **Más**, sellar requiere *Gestionar mensajes* en el canal, y una lista que alguien está editando no se puede sellar. Desde [`/config lists`](/docs/config-lists/) valen los permisos de `/config`, y un administrador puede sellar incluso una lista que está en la Activity: antes vuelve al canal.
-
 ## Eliminar<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-delete">
@@ -100,6 +83,33 @@ En el canal, desde **Más**, sellar requiere *Gestionar mensajes* en el canal, y
 
 **Eliminar** quita la lista **de forma permanente**, con sus tareas, propietarios, etiquetas y recordatorios. El mensaje se quita y, en su lugar, aparece en el canal un breve recibo.
 
-Eliminar no se puede deshacer, y el bot te pide confirmación antes. Los permisos son los mismos que para [Sellar](#seal). Desde `/config lists`, eliminar una lista que está en la Activity se la quita también a quienes están dentro.
+Eliminar no se puede deshacer, y el bot te pide confirmación antes.
 
 <div class="callout"><div class="callout-t">¿Por qué eliminar en lugar de quitar el mensaje?</div>Si borras el mensaje a mano, los datos de la lista se quedan y sus recordatorios siguen llegando. <strong>Eliminar lista</strong> se lleva también los recordatorios. Si un mensaje ya no existe, <a href="/docs/config-lists/"><code>/config lists</code></a> te permite limpiar, o recuperar la lista.</div>
+
+## Límites y casos particulares
+
+### Limpiar y Reabrir todo: casos particulares
+
+- En el canal, si la configuración de tu servidor lo permite, la notificación en el canal de la lista o en su hilo muestra las tareas quitadas: consulta [Modo de notificación](/docs/configuration/#notification-mode). En la Activity acaban en el resumen del final de la sesión.
+- **Ninguna tarea completada**: no hay nada que quitar, y el bot te lo dice al instante.
+- **Todas las tareas completadas**: Limpiar se niega, porque una lista no puede quedarse vacía. Desmarca al menos una tarea, o elimina la lista entera con [Eliminar](#delete), en el canal.
+- Si ninguna tarea está completada, el bot te dice que no hay nada que reabrir.
+- Al reabrir se activan los **webhooks de reapertura** de las tareas que reabre, y se ignoran los propietarios: cualquiera que pueda editar la lista puede reabrirla.
+
+### Clonar: casos particulares
+
+- Un clon en un canal de voz no tiene historial de actividad: consulta [Canales de voz](/docs/known-limits/#voice-channels).
+- Un clon recibe recordatorios nuevos, así que un recordatorio recurrente puede ser rechazado: consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders-and-the-plan).
+- El clon publica su propia notificación en el canal nuevo y puede mencionar a los propietarios de sus tareas: consulta [Cuando se crea una lista](/docs/configuration/#when-a-list-is-created). El canal de la lista original recibe la notificación habitual del clon, sin menciones.
+- Un clon es una lista nueva: necesita una plaza libre y no puede tener más tareas de las que permite tu plan. Consulta [Qué desbloquea Premium](/docs/premium/).
+
+### Descargar: el tamaño
+
+Un mensaje de Discord está limitado a 2000 caracteres, así que Descargar nunca publica la lista como texto: siempre es un archivo.
+
+### Sellar y Eliminar: los permisos
+
+- En el canal, desde **Más**, sellar requiere *Gestionar mensajes* en el canal, y una lista que alguien está editando no se puede sellar. Desde [`/config lists`](/docs/config-lists/) valen los permisos de `/config`, y un administrador puede sellar incluso una lista que está en la Activity: antes vuelve al canal.
+- Los permisos de Eliminar son los mismos que para [Sellar](#seal).
+- Desde `/config lists`, eliminar una lista que está en la Activity se la quita también a quienes están dentro.

@@ -1,7 +1,7 @@
 ---
 title: "Referência de comandos"
 description: "Todos os slash commands em um só lugar, com a página que explica cada um — a maior parte do TTM vive em botões, não em comandos."
-fonte: d18b80a35c43
+fonte: 6d08b97fcf8d
 ---
 
 O TTM mantém os comandos no mínimo: depois que uma lista existe, você faz tudo com botões e menus. Para executar um comando, digite `/` na caixa de mensagem e escolha-o. Você também pode abrir o **Iniciador de apps** na barra de mensagens e escolher **Team Tasks Manager** em *Apps neste servidor*.
@@ -32,17 +32,6 @@ Para criar uma lista do zero, veja [Crie sua primeira lista](/docs/getting-start
 Com **`arquivo`**, anexe o arquivo `.txt` que o **Download** de uma lista entrega. Ele leva o nome da lista e pode vir de outro servidor. O TTM então reconstrói a lista a partir do arquivo, em vez de abrir o formulário de criação.
 
 A lista volta com as tarefas e o estado delas, proprietários, tags, lembretes e webhooks. Como qualquer lista nova, ela precisa de uma vaga livre no seu plano (veja [Como funcionam as três vagas](/docs/premium/#how-the-three-places-work)).
-
-O TTM recusa um arquivo na hora se ele não for um `.txt` ou for maior que **64 KB**. Caso contrário, o TTM lê o arquivo. Se algo não se encaixar, o TTM não cria nada e lista todos os problemas em uma mensagem, cada um com a linha ou a tarefa correspondente:
-
-- **O formato** — o arquivo não é texto UTF-8, ou não começa com `#!ttm/1`. O título está faltando.
-
-  Uma linha não é uma tarefa, ou um lembrete está escrito em meses (`M`) ou escrito errado. Um webhook está vinculado a uma tarefa sem texto, a lista começa com uma subtarefa, ou não há tarefas.
-- **O tamanho** — a lista é longa demais para uma mensagem, ou tem mais tarefas do que uma lista comporta ou do que o seu plano permite.
-- **Os lembretes** — um lembrete não tem proprietário, não tem data e tem distância zero, ou se repete mais vezes do que o seu plano permite. Um lembrete recorrente é recusado onde não é possível criar novos (veja [Lembretes](/docs/reminders/#repeating-reminders)). Lembretes demais estariam aguardando ao mesmo tempo.
-- **Este servidor** — um cargo, um canal ou um webhook do arquivo não existe aqui, ou um usuário do arquivo não é membro.
-
-Lembretes cujos avisos estão todos no passado não são um problema: eles voltam nas tarefas deles e não enviam mais nada.
 
 → Veja [Reutilize uma lista em qualquer lugar](/docs/tips/#reuse-a-list-anywhere).
 
@@ -84,10 +73,6 @@ Sob o texto, **Servidor do Discord** abre o nosso servidor de suporte e **Notas 
 
 Voltando, você encontra todas as versões desde a primeira, a 1.0.0, cada uma com o dia em que saiu. Funciona só em servidores e não precisa de permissão.
 
-Quando há uma novidade que ninguém no seu servidor leu ainda, a última linha dos painéis do bot avisa, no lugar do rodapé de sempre: no `/help` (menos o início), no Guia, no `/config app` e na explicação que o `/criar-lista` mostra. **Mais** e o início do `/help` não têm a linha: a novidade já está lá, com o seu *Não lida* ou *Lida*.
-
-Assim que alguém no servidor abre o `/news`, a linha some para todos. Um servidor que adiciona o TTM depois de uma novidade não recebe a linha: a novidade está no `/news`.
-
 ## A partir de uma mensagem
 
 Dois comandos não se digitam: ficam no menu de uma mensagem. Clique com o botão direito em uma mensagem, ou mantenha-a pressionada no celular, e abra **Apps**:
@@ -122,3 +107,24 @@ Os dois comandos do menu de uma mensagem também são traduzidos:
 | Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
 | Français | **Ajouter à une liste** | **Créer une liste du message** |
 | Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |
+
+## Limites e casos particulares
+
+### Arquivos que o TTM recusa
+
+O TTM recusa um arquivo na hora se ele não for um `.txt` ou for maior que **64 KB**. Caso contrário, o TTM lê o arquivo. Se algo não se encaixar, o TTM não cria nada e lista todos os problemas em uma mensagem, cada um com a linha ou a tarefa correspondente:
+
+- **O formato** — o arquivo não é texto UTF-8, ou não começa com `#!ttm/1`. O título está faltando.
+
+  Uma linha não é uma tarefa, ou um lembrete está escrito em meses (`M`) ou escrito errado. Um webhook está vinculado a uma tarefa sem texto, a lista começa com uma subtarefa, ou não há tarefas.
+- **O tamanho** — a lista é longa demais para uma mensagem, ou tem mais tarefas do que uma lista comporta ou do que o seu plano permite.
+- **Os lembretes** — um lembrete não tem proprietário, não tem data e tem distância zero, ou se repete mais vezes do que o seu plano permite. Um lembrete recorrente é recusado onde não é possível criar novos (veja [Lembretes](/docs/reminders/#repeating-reminders-and-the-plan)). Lembretes demais estariam aguardando ao mesmo tempo.
+- **Este servidor** — um cargo, um canal ou um webhook do arquivo não existe aqui, ou um usuário do arquivo não é membro.
+
+Lembretes cujos avisos estão todos no passado não são um problema: eles voltam nas tarefas deles e não enviam mais nada.
+
+### A linha de novidades não lidas
+
+Quando há uma novidade que ninguém no seu servidor leu ainda, a última linha dos painéis do bot avisa, no lugar do rodapé de sempre: no `/help` (menos o início), no Guia, no `/config app` e na explicação que o `/criar-lista` mostra. **Mais** e o início do `/help` não têm a linha: a novidade já está lá, com o seu *Não lida* ou *Lida*.
+
+Assim que alguém no servidor abre o `/news`, a linha some para todos. Um servidor que adiciona o TTM depois de uma novidade não recebe a linha: a novidade está no `/news`.

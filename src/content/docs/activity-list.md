@@ -28,8 +28,6 @@ Above the row, **Home** takes you to the [home of the channel](/docs/activity/#t
 
 **Tap the box** in front of a task to tick it, and tap it again to reopen it. A group carries its subtasks along, and it is ticked when all of them are, as in the channel. Every task that changes fires its [webhook](#webhook), the subtasks and the group included, as in the channel.
 
-When a tick is refused, a bubble on the box tells you why: a task with an owner can be ticked only by its owner, and by whoever has *Manage messages* on the channel (see [Who can tick a task](/docs/core-concepts/#who-can-tick-a-task)). On a task someone else is editing, the bubble says who.
-
 ## The panel of a task
 
 <picture class="screen-steps" data-schermata="activity-task-reminder">
@@ -49,8 +47,6 @@ While the panel is open, the task is locked for the others: see [Who is editing 
 ## Nudge<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 **Tap it** to remind the owner of the task right now: TTM posts a message in the list's channel that mentions them, with the task. There is no second color and nothing to save: the panel says *Nudge sent*, and the task stays as it was. Unlike the other changes, whose mentions arrive with the summary at the end of the session, the nudge goes out at once.
-
-It needs a task with an owner, not done yet: with none, the panel says so and sends nothing. A task of yours gets no nudge, since it reminds someone else, and the same person can be nudged once every 30 minutes in a list, as in the channel: see [Nudge](/docs/channel-tasks/#nudge).
 
 ## Content<img class="inline-ic" src="/icons/task.png" alt="" />
 
@@ -74,8 +70,7 @@ It needs a task with an owner, not done yet: with none, the panel says so and se
 
 To give it to someone else instead, tap their name: it takes the place of yours. A task that already has an owner shows it, and changes only if you choose someone.
 
-- One person or one role is enough on every plan.
-- Several people become a role that TTM creates, on Premium: see [The roles TTM creates](/docs/owners-and-tags/#the-roles-ttm-creates). When something is missing, **Save** stays off and the panel says why.
+Several people on one task need Premium: see [Premium](#premium).
 
 **Red** removes the owner, and its reminder too: nobody is left to receive it. If the reminder hasn't fired yet, the panel asks you to confirm first.
 
@@ -103,17 +98,12 @@ Remove them all and **Save** removes every tag, as **Red** does.
 
 - A **new** reminder starts from ten minutes from now, with **Save** already on.
 - An **existing** reminder shows its values. **Save** stays off until you change something.
-- **Save** stays off for a date that has passed, or one less than 5 minutes away: *The date has already passed* tells you to choose a new one.
 
 Tap **Time zone** to choose it: search by city, country, a name such as `Europe/Rome` or an offset such as `+5:30`.
 
 - *Your time zones* lists the ones that matter to you: this device's, yours, the server's.
 - A line under the field tells you where the zone comes from: yours, this device's or the server's, with **Settings** to choose yours. A different zone applies to that date only: see [Your time zone](/docs/reminders/#your-time-zone).
 - *On this device* shows the same moment in your device's time, when the zone is different.
-
-The three repetition menus appear on Premium, with the [repeating reminders](/docs/reminders/#repeating-reminders) toggle on, or when the reminder already repeats: see [The repetition fields](/docs/reminders/#the-repetition-fields).
-
-A ticked task can't get a reminder. On a task without an owner, the panel says that saving makes you its owner.
 
 **Red** removes the reminder.
 
@@ -127,8 +117,6 @@ Webhooks are a [Premium](/docs/premium/) feature.
 
 **Blue** lists the server's webhooks by name, each with when it fires: *on completion*, *on reopening* or *always*. The address never shows. Choose one, then **Save**.
 
-A webhook that no longer exists shows on top, marked *no longer exists*, so you can choose another one. If the server has none, the panel says they are created with [/config webhook](/docs/config-webhook/).
-
 **Red** removes the webhook from the task.
 
 ## Edit the list<img class="inline-ic" src="/icons/edit.png" alt="" />
@@ -140,8 +128,6 @@ A webhook that no longer exists shows on top, marked *no longer exists*, so you 
 **Edit the list** shows the title and every task as text, in the format explained in [Editing a list by hand](/docs/writing-a-list/): the same text as the channel's **Bulk update**, read by the same rules: people, roles and channels by name, reminder dates in your time zone.
 
 A line under the text says how to add someone new, and links to [Editing a list by hand](/docs/writing-a-list/#people-roles-and-channels-by-name). Change what you need and save.
-
-The list is locked for the others from the moment it opens until you save or cancel: **Cancel**, the ✕ and a tap outside unlock it. It closes by itself after 30 seconds without activity. If the text can't be saved, the problems show under it: see [When the text can't be saved](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
 ## Clean the list<img class="inline-ic" src="/icons/clean.png" alt="" /> and Reopen all<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
@@ -157,7 +143,38 @@ The list is locked for the others from the moment it opens until you save or can
 
 **Reopen all** asks you to confirm every time. **New date**, in the same window, moves the reminders of the tasks you reopen. Reopening fires the reopening webhooks of the tasks you reopen. What both actions change: [List actions](/docs/list-actions/).
 
-## Who is editing what
+## Limits and special cases
+
+### When a tick is refused
+
+When a tick is refused, a bubble on the box tells you why: a task with an owner can be ticked only by its owner, and by whoever has *Manage messages* on the channel (see [Who can tick a task](/docs/core-concepts/#who-can-tick-a-task)). On a task someone else is editing, the bubble says who.
+
+### Who can be nudged
+
+It needs a task with an owner, not done yet: with none, the panel says so and sends nothing. A task of yours gets no nudge, since it reminds someone else, and the same person can be nudged once every 30 minutes in a list, as in the channel: see [Nudge](/docs/channel-tasks/#nudge).
+
+### Premium
+
+- One person or one role is enough on every plan.
+- Several people become a role that TTM creates, on Premium: see [The roles TTM creates](/docs/owners-and-tags/#the-roles-ttm-creates). When something is missing, **Save** stays off and the panel says why.
+
+The three repetition menus appear on Premium, with the [repeating reminders](/docs/reminders/#repeating-reminders-and-the-plan) toggle on, or when the reminder already repeats: see [The repetition fields](/docs/reminders/#the-repetition-fields).
+
+### Reminder rules
+
+**Save** stays off for a date that has passed, or one less than 5 minutes away: *The date has already passed* tells you to choose a new one.
+
+A ticked task can't get a reminder. On a task without an owner, the panel says that saving makes you its owner.
+
+### Webhooks that no longer exist
+
+A webhook that no longer exists shows on top, marked *no longer exists*, so you can choose another one. If the server has none, the panel says they are created with [/config webhook](/docs/config-webhook/).
+
+### The list while you edit it
+
+The list is locked for the others from the moment it opens until you save or cancel: **Cancel**, the ✕ and a tap outside unlock it. It closes by itself after 30 seconds without activity. If the text can't be saved, the problems show under it: see [When the text can't be saved](/docs/writing-a-list/#when-the-text-cant-be-saved).
+
+### Who is editing what
 
 <picture class="screen-steps" data-schermata="activity-lock">
   <img alt="What the others see while Sam is editing task 4, Stream the final: its box is faded, and the pointer is on it. Then the white bubble on the box: @Sam is editing this task now: try again when they are done." />

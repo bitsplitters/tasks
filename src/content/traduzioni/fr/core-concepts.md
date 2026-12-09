@@ -1,7 +1,7 @@
 ---
 title: "Concepts de base"
 description: "Une liste à deux endroits, le vocabulaire de TTM (tâches, groupes, propriétaires, tags, rappels) et les permissions qu'il demande."
-fonte: 2ee34f970045
+fonte: b5aa43a976cc
 ---
 
 Quelques termes reviennent dans toute l'app. Apprends-les une fois et le reste devient clair.
@@ -85,7 +85,9 @@ Quand une liste est créée, ou qu'une tâche est cochée ou décochée, TTM peu
 
 Les changements faits dans l'Activity arrivent sous forme d'un seul récapitulatif, quand la liste retourne dans le salon. Le niveau de bruit que tu veux dépend entièrement de toi : voir [/config app](/docs/configuration/).
 
-## Qui peut utiliser les listes et les commandes
+## Limites et cas particuliers
+
+### Qui peut utiliser les listes et les commandes
 
 Par défaut, les commandes de l'app suivent les règles de visibilité propres à Discord (Paramètres du serveur → Intégrations). Les boutons et les listes, en revanche, restent utilisables par tout le monde, sauf si tu **synchronises les permissions** : la liste devient alors en lecture seule pour les utilisateurs non autorisés, dans le salon et dans l'Activity. Cela aussi se règle dans [/config app](/docs/configuration/#sync-permissions).
 
@@ -97,7 +99,7 @@ Quelques actions ont leur propre règle :
 - sceller ou supprimer une liste depuis son panneau *Autre*, dans le salon, demande *Gérer les messages* sur le salon. Depuis `/config lists`, ce sont les permissions de `/config` qui s'appliquent ;
 - ouvrir une liste dans l'Activity demande la permission Discord *Utiliser les Activités* sur le salon : voir [Quand la liste ne s'ouvre pas](/docs/activity/#when-the-list-doesnt-open).
 
-## Les permissions que TTM demande
+### Les permissions que TTM demande
 
 Quand tu invites le bot, Discord affiche les permissions qu'il demande. Voici à quoi sert chacune :
 

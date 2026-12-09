@@ -1,7 +1,7 @@
 ---
 title: Limiti noti
 description: "I tetti su liste, task, promemoria e altro: la maggior parte viene da Discord stesso e come lavorarci dentro."
-fonte: 7f7c2ffe589c
+fonte: b6f65d96b0e5
 ---
 
 Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte dei limiti qui sotto non è una scelta di TTM. Vengono da Discord stesso. Per esempio: quanto può essere lungo un messaggio, quanti menu stanno in un messaggio. Dove un limite è di Discord, lo diciamo.
@@ -46,7 +46,7 @@ TTM rifiuta una lista di liste solo se non ci starebbe nemmeno con ogni titolo r
 | Quanto presto può scattare un promemoria | **5 minuti** da adesso | La data di inizio deve essere almeno cinque minuti nel futuro, così lo scheduler ha il tempo di prenderlo in carico. |
 | Quanto è puntuale un promemoria | entro circa **10 secondi** | I promemoria in scadenza insieme vengono distribuiti su un massimo di dieci secondi, per restare nei limiti di Discord. Il promemoria arriva comunque nel minuto giusto. |
 
-Le ripetizioni sono offerte solo con un piano che include i promemoria ricorrenti e solo quando **Promemoria ricorrenti** è acceso in [/config app](/docs/configuration/#recurring-reminders). Di base ogni promemoria è un evento singolo. I promemoria ricorrenti che hai già continuano a scattare in ogni caso: vedi [Promemoria ricorrenti](/docs/reminders/#repeating-reminders).
+Le ripetizioni sono offerte solo con un piano che include i promemoria ricorrenti e solo quando **Promemoria ricorrenti** è acceso in [/config app](/docs/configuration/#recurring-reminders). Di base ogni promemoria è un evento singolo. I promemoria ricorrenti che hai già continuano a scattare in ogni caso: vedi [Promemoria ricorrenti](/docs/reminders/#repeating-reminders-and-the-plan).
 
 ### Promemoria con messaggio diretto
 

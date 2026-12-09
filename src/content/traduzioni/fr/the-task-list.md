@@ -1,7 +1,7 @@
 ---
 title: "La liste dans le salon"
 description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe pendant que quelqu'un la modifie."
-fonte: 58730ff4c878
+fonte: 7c56b53229c0
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
@@ -31,12 +31,12 @@ Tant que la liste est dans l'[Activity](/docs/activity/), la ligne le dit, et **
   <img alt="Le menu de cochage sous la liste, Cocher une tâche, est ouvert : le pointeur est sur 1 Réserver les salons vocaux. Puis la liste avec cette tâche cochée et grisée, et la barre verte qui commence à se remplir." />
 </picture>
 
-Au-dessus des boutons se trouve le **menu de cochage** : le menu déroulant qui indique *Cocher une tâche*. Une liste de plus de 25 tâches a deux menus : chacun affiche aussi la position de sa dernière tâche, par exemple *Cocher une tâche · ...25*. Utilise-le pour :
+Au-dessus des boutons se trouve le **menu de cochage** : le menu déroulant qui indique *Cocher une tâche*. Utilise-le pour :
 
 1. **Marquer des tâches comme terminées ou à faire** : coche une tâche pour la terminer, décoche-la pour la rouvrir. Sa case affiche <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> ou <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />.
 2. **Choisir la tâche sur laquelle agit un bouton actif** (voir [la deuxième rangée](/docs/channel-tasks/#the-second-row)).
 
-Cocher ou décocher un groupe fait la même chose à ses sous-tâches. Terminer toutes ses sous-tâches termine le groupe. Une tâche qui a un propriétaire ne peut être cochée que par son propriétaire, et par ceux qui ont *Gérer les messages* sur le salon : voir [Qui peut cocher une tâche](/docs/core-concepts/#who-can-tick-a-task). Un refus n'arrive qu'à la personne qui a choisi la tâche.
+Cocher ou décocher un groupe fait la même chose à ses sous-tâches. Terminer toutes ses sous-tâches termine le groupe.
 
 <div class="callout"><div class="callout-t">Garde les boutons de tâche éteints</div>Pour cocher ou décocher des tâches, <strong>chaque bouton de la deuxième rangée doit être éteint</strong>. Si un bouton de tâche est actif (bleu ou rouge), choisir une tâche applique cette action au lieu de la cocher.</div>
 
@@ -60,7 +60,7 @@ Ces boutons ne touchent jamais une seule tâche : ils agissent sur la **liste e
 - Une ligne sous le texte explique comment ajouter quelqu'un de nouveau : voir [Personnes, rôles et salons par leur nom](/docs/writing-a-list/#people-roles-and-channels-by-name).
 - Tant que le formulaire est ouvert, la liste est verrouillée pour tous les autres : voir [Quand la liste est verrouillée](#when-the-list-is-locked).
 
-Si la liste a changé pendant que tu la modifiais, TTM te demande quoi faire avant d'enregistrer : voir [Quand la liste change pendant que tu la modifies](#when-the-list-changes-while-you-edit-it). Si le texte ne peut pas être enregistré, TTM te le montre de nouveau avec chaque problème : voir [Quand le texte ne peut pas être enregistré](/docs/writing-a-list/#when-the-text-cant-be-saved).
+Si le texte ne peut pas être enregistré, TTM te le montre de nouveau avec chaque problème : voir [Quand le texte ne peut pas être enregistré](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
 ### Nettoyer la liste<img class="inline-ic" src="/icons/clean.png" alt="" />
 
@@ -69,8 +69,6 @@ Une fenêtre de confirmation te dit combien de tâches vont partir, et ce qui pa
 ### Tout rouvrir<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 Le bot te pose la question dans un message que toi seul peux voir : **Rouvrir**, **Nouvelle date** ou **Annuler**. **Nouvelle date** ouvre la fenêtre **Quand**, la même qu'un [rappel](/docs/channel-tasks/#reminder) : choisis la date à laquelle se déplace le premier rappel. Ce que change Tout rouvrir : [Tout rouvrir](/docs/list-actions/#reopen-all).
-
-Si quelqu'un verrouille ou scelle la liste avant que tu confirmes, rien ne change : voir [Quand la liste est verrouillée](#when-the-list-is-locked).
 
 ### Ce qu'il y a dans Autre<img class="inline-ic" src="/icons/other.png" alt="" />
 
@@ -97,15 +95,9 @@ Discord autorise cinq boutons par rangée, donc les actions dont tu as moins sou
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Sceller** | Garde dans le salon une liste terminée comme compte rendu, sans boutons ni menus. Voir [Sceller](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Supprimer** | Supprime la liste **définitivement**. Voir [Supprimer](/docs/list-actions/#delete). |
 
-Le pied de page du panneau n'affiche pas la ligne sur les nouveautés non lues : la nouveauté est déjà en haut.
-
-Le bouton **Autre** sous la liste s'anime aussi, tant que le serveur a une nouveauté que personne n'a ouverte. Dès que quelqu'un du serveur l'ouvre, le bouton s'arrête, mais seulement à la prochaine action sur chaque liste : d'ici là, une liste garde son animation. Si tu préfères **Autre** toujours immobile, désactive [Notification des nouveautés](/docs/configuration/#news-notification) dans `/config app` : la nouveauté reste en haut du panneau.
-
 Sceller et supprimer sont irréversibles, et le bot te demande de confirmer d'abord. Les deux demandent *Gérer les messages* sur le salon : la même permission qui te permet de supprimer à la main le message de la liste.
 
 Sans elle, ces deux entrées ne sont pas là. Guide, Cloner la liste et Télécharger sont là pour tout le monde, et Déverrouiller la liste aussi quand la liste est verrouillée. News est là pour tout le monde aussi, tant qu'il y a une nouveauté.
-
-Tant que la liste est verrouillée, Sceller la liste et Supprimer la liste ne sont pas là. La personne qui modifie enregistrerait sur une liste qui n'existe plus.
 
 ### Options de clonage<img class="inline-ic" src="/icons/clone.png" alt="" />
 
@@ -138,13 +130,26 @@ Pour tous les autres, ceci est désactivé : le menu de cochage, le bouton Acti
 
 La dernière ligne de la liste le dit aussi : *🔒 @nom modifie la liste. Elle est restée verrouillée ? Autre → Déverrouiller*. Elle prend la place de la ligne des Astuces, et elle s'affiche même quand ton serveur masque les Astuces.
 
-La mention montre le nom et ne prévient personne. Quand la liste est déverrouillée, la ligne des Astuces revient, si ton serveur l'affiche.
-
-Verrouiller la liste désactive aussi **Propriétaire**, **Tag** et **Webhook** si l'un d'eux était actif : rouvre-le depuis son bouton quand tu en as besoin.
-
 Enregistrer le formulaire déverrouille la liste. Le fermer avec **Annuler** ou avec la ✕ ne le fait pas, parce que Discord ne le dit pas au bot : **Mise à jour groupée** et le formulaire du texte d'une tâche le disent dans leur dernière ligne. N'importe qui peut alors déverrouiller la liste : ouvre **Autre** et appuie sur **Déverrouiller** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
 
-Un administrateur peut quand même sceller, supprimer ou régénérer une liste verrouillée depuis [`/config lists`](/docs/config-lists/). Si cela arrive pendant que tu modifies, ta modification n'est pas enregistrée. Le bot te le dit et te rend le texte que tu avais écrit.
+## Limites et cas particuliers
+
+### Cocher des tâches
+
+- Une liste de plus de 25 tâches a deux menus : chacun affiche aussi la position de sa dernière tâche, par exemple *Cocher une tâche · ...25*.
+- Une tâche qui a un propriétaire ne peut être cochée que par son propriétaire, et par ceux qui ont *Gérer les messages* sur le salon : voir [Qui peut cocher une tâche](/docs/core-concepts/#who-can-tick-a-task). Un refus n'arrive qu'à la personne qui a choisi la tâche.
+
+### Le panneau Autre
+
+- Le pied de page du panneau n'affiche pas la ligne sur les nouveautés non lues : la nouveauté est déjà en haut.
+- Le bouton **Autre** sous la liste s'anime aussi, tant que le serveur a une nouveauté que personne n'a ouverte. Dès que quelqu'un du serveur l'ouvre, le bouton s'arrête, mais seulement à la prochaine action sur chaque liste : d'ici là, une liste garde son animation. Si tu préfères **Autre** toujours immobile, désactive [Notification des nouveautés](/docs/configuration/#news-notification) dans `/config app` : la nouveauté reste en haut du panneau.
+- Tant que la liste est verrouillée, Sceller la liste et Supprimer la liste ne sont pas là. La personne qui modifie enregistrerait sur une liste qui n'existe plus.
+
+### Listes verrouillées
+
+- La mention montre le nom et ne prévient personne. Quand la liste est déverrouillée, la ligne des Astuces revient, si ton serveur l'affiche.
+- Verrouiller la liste désactive aussi **Propriétaire**, **Tag** et **Webhook** si l'un d'eux était actif : rouvre-le depuis son bouton quand tu en as besoin.
+- Un administrateur peut quand même sceller, supprimer ou régénérer une liste verrouillée depuis [`/config lists`](/docs/config-lists/). Si cela arrive pendant que tu modifies, ta modification n'est pas enregistrée. Le bot te le dit et te rend le texte que tu avais écrit.
 
 ### Quand la liste change pendant que tu la modifies
 

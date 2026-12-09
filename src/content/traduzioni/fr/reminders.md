@@ -1,7 +1,7 @@
 ---
 title: "Rappels"
 description: "Associe un horaire à une tâche pour que TTM prévienne son propriétaire à temps : qui le reçoit, les fuseaux horaires, les répétitions."
-fonte: c5dbc556b67a
+fonte: 6b26278698b3
 ---
 
 Un rappel fait d'une tâche quelque chose qui te rappelle *à toi*, et non l'inverse. Tu le définis une fois, et TTM s'occupe des alertes. Tu en ajoutes un avec **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> : dans le salon, dans la deuxième rangée sous la liste ; dans l'Activity, dans le panneau d'une tâche.
@@ -11,17 +11,16 @@ Un rappel fait d'une tâche quelque chose qui te rappelle *à toi*, et non l'inv
 ## Les règles
 
 - **Un rappel a une date, une heure et un fuseau horaire.** Il part **une seule fois**, sauf si ton serveur utilise les [rappels répétés](#repeating-reminders), une fonctionnalité Premium.
-- **Le début doit être au moins 5 minutes dans le futur.** Le formulaire part de dix minutes à partir de maintenant, donc un rappel « dans un instant » n'a besoin d'aucune saisie.
+
 - **Seule une tâche encore à faire peut en recevoir un.** Terminer une tâche arrête son rappel : pas besoin de nettoyer ensuite.
 - **Le rappel va au propriétaire de la tâche**, par message privé si le propriétaire est une personne. Si la tâche n'a pas encore de propriétaire, **tu le deviens** quand tu enregistres le rappel.
 
   À partir de là, toi et ceux qui ont *Gérer les messages* sur le salon êtes les seuls à pouvoir cocher cette tâche. Pour la donner à quelqu'un d'autre, définis le propriétaire avant ou après avoir créé le rappel : voir [Propriétaires et tags](/docs/owners-and-tags/).
-- **Rien ne change tant que tu n'enregistres pas.** Quand tu modifies un rappel, Enregistrer reste éteint tant que tu ne changes pas la date ou la récurrence.
+
 - **Retirer le propriétaire retire le rappel**, parce que plus personne ne peut le recevoir.
 
 **Besoin tout de suite ?** Un rappel attend sa date. Pour rappeler tout de suite sa tâche à son propriétaire, utilise le [Wizz](/docs/channel-tasks/#nudge) : une mention dans le salon, avec le texte de la tâche.
 
-Rien n'est arrivé ? Le propriétaire doit accepter les messages privés des membres de ce serveur : voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
 
 ## Ton fuseau horaire
 
@@ -42,8 +41,6 @@ Quand l'heure arrive, TTM prévient le propriétaire de la tâche. Le rappel mon
 
 Dans les deux cas, il arrive **à environ dix secondes près** de l'heure prévue, et toujours dans la bonne minute. TTM étale les envois pour rester dans les limites de Discord. Avec les [Notifications push lisibles](/docs/configuration/#readable-push-notifications) désactivées, il arrive quand même, sans le texte simple qui rend lisibles les aperçus sur téléphone.
 
-Un message privé peut être refusé, et TTM attend alors quelques heures avant de réessayer avec cette personne : voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
-
 ### Fait et Reporter dans le message privé
 
 Le message privé permet au propriétaire d'agir sur la tâche sans ouvrir la liste. Sous la tâche, il y a un bouton **Fait** et un menu **Reporter…** :
@@ -52,6 +49,61 @@ Le message privé permet au propriétaire d'agir sur la tâche sans ouvrir la li
 - **Reporter…** déplace le rappel à 15 minutes, 1 heure, 3 heures ou 1 jour à partir du moment où tu choisis. La nouvelle date s'affiche dans la liste et le nouveau rappel arrive avec ses propres Fait et Reporter.
 
 Ensuite, le message garde son lien vers la liste. Après **Reporter…** il dit quand le rappel revient ; après **Fait** TTM confirme dans un message à part, avec un lien vers la liste.
+
+Seul un rappel unique envoyé à une personne les a : voir [Fait et Reporter : les exceptions](#done-and-snooze-the-exceptions).
+
+### Tu ne veux pas de rappels par message privé ?
+
+Tu décides, depuis les réglages de Discord :
+
+- **Les garder, sans notification.** Fais un clic droit sur ta conversation avec TTM et choisis *Mettre en sourdine*. Les rappels arrivent quand même, en silence.
+- **Les arrêter.** Clique sur le nom du serveur, puis *Paramètres de confidentialité*, et désactive *Messages privés*. Cela arrête les messages privés de tous les membres de ce serveur, pas seulement de TTM.
+- **Passer la main.** Demande à la personne qui gère la liste de donner la tâche à quelqu'un d'autre, avec **Propriétaire** <img class="inline-ic" src="/icons/owner.png" alt="" />.
+
+Mettre le serveur en sourdine ne suffit pas : cela réduit au silence les salons du serveur, pas tes messages privés.
+
+## Rappels répétés
+
+Par défaut, chaque rappel est un **événement unique** : une seule alerte, rien d'autre à décider. Les répétitions sont une fonctionnalité [Premium](/docs/premium/) : sur l'offre Free, chaque rappel est unique.
+
+### Les champs de la répétition
+
+Il y a trois menus, dans le salon et dans l'Activity : il n'y a donc rien à saisir et aucun format à rater.
+
+| Menu | Signification | Choix |
+| :--- | :--- | :--- |
+| **Combien de fois, au total** | Combien d'alertes envoie le rappel, **la première comprise**. **1 fois** est un rappel unique. Le maximum est 50 sur Premium. Là où les rappels récurrents ne peuvent pas augmenter, sur l'offre Free ou avec l'interrupteur désactivé, le menu s'arrête au nombre que le rappel a déjà, et le formulaire dit pourquoi. | de 1 à 10, puis de 15 à 50 par pas de 5 |
+| **Intervalle** | Le temps entre deux alertes, dans l'unité du menu suivant. Il ne compte pas avec **1 fois**. | de 1 à 10, 12, 14, puis de 15 à 50 par pas de 5, 60 et 90 |
+| **Unité** | Minutes, heures ou jours. Il n'y a ni semaines ni mois : une semaine, c'est 7 jours. | minutes, heures, jours |
+
+<div class="callout"><div class="callout-t">Heure d'été : le détail qui compte</div>Dans le menu <strong>Unité</strong>, les <strong>jours</strong> gardent la <strong>même heure sur l'horloge</strong> à travers un changement d'heure, par exemple toujours 09:00. Les <strong>heures</strong> sont <strong>exactes</strong> : toutes les 24 heures peut se décaler d'une heure après le changement d'heure. Choisis celle qui correspond à ce que tu veux dire.</div>
+
+## Lire un rappel sur la tâche
+
+Sur la ligne de la tâche, le rappel affiche toujours la date de la **première** alerte, rendue par Discord à l'heure locale de chaque lecteur. Un rappel répété ajoute deux valeurs compactes :
+
+`↻` intervalle · `×` fois au total
+
+Ainsi `↻1h ×4` signifie quatre alertes, une par heure, la première comprise. Un événement unique n'affiche que **l'horodatage** : il n'y a pas de badge, parce qu'il n'y a rien à répéter.
+
+Dans le texte d'une liste, le même rappel est une date dans ton fuseau horaire et un triplet, comme `2026-12-08 18:00 [0m,0m,0]` : voir [Les rappels dans le texte](/docs/writing-a-list/#reminders-in-the-text).
+
+## Limites et cas particuliers
+
+### Enregistrer un rappel
+
+- **Le début doit être au moins 5 minutes dans le futur.** Le formulaire part de dix minutes à partir de maintenant, donc un rappel « dans un instant » n'a besoin d'aucune saisie.
+- **Rien ne change tant que tu n'enregistres pas.** Quand tu modifies un rappel, Enregistrer reste éteint tant que tu ne changes pas la date ou la récurrence.
+
+### Rappels qui n'arrivent pas
+
+Rien n'est arrivé ? Le propriétaire doit accepter les messages privés des membres de ce serveur : voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
+
+Un message privé peut être refusé, et TTM attend alors quelques heures avant de réessayer avec cette personne : voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
+
+Un rôle n'est prévenu que s'il peut être mentionné. Quand c'est le cas, et ce qui se passe avec @everyone ou un rôle supprimé : voir [Rappels à un rôle](/docs/known-limits/#reminders-to-a-role).
+
+### Fait et Reporter : les exceptions
 
 Quels rappels les ont :
 
@@ -70,35 +122,11 @@ Parfois rien ne change, et TTM te dit pourquoi :
 
 Les permissions du salon du serveur et les limites de ton forfait s'appliquent comme dans le salon.
 
-### Tu ne veux pas de rappels par message privé ?
+### Rappels répétés et offre
 
-Tu décides, depuis les réglages de Discord :
-
-- **Les garder, sans notification.** Fais un clic droit sur ta conversation avec TTM et choisis *Mettre en sourdine*. Les rappels arrivent quand même, en silence.
-- **Les arrêter.** Clique sur le nom du serveur, puis *Paramètres de confidentialité*, et désactive *Messages privés*. Cela arrête les messages privés de tous les membres de ce serveur, pas seulement de TTM.
-- **Passer la main.** Demande à la personne qui gère la liste de donner la tâche à quelqu'un d'autre, avec **Propriétaire** <img class="inline-ic" src="/icons/owner.png" alt="" />.
-
-Mettre le serveur en sourdine ne suffit pas : cela réduit au silence les salons du serveur, pas tes messages privés.
-
-Un rôle n'est prévenu que s'il peut être mentionné. Quand c'est le cas, et ce qui se passe avec @everyone ou un rôle supprimé : voir [Rappels à un rôle](/docs/known-limits/#reminders-to-a-role).
-
-## Rappels répétés
-
-Par défaut, chaque rappel est un **événement unique** : une seule alerte, rien d'autre à décider. Les répétitions sont une fonctionnalité [Premium](/docs/premium/) : sur l'offre Free, chaque rappel est unique.
-
-Sur une offre qui les inclut, elles restent facultatives : une personne qui gère le serveur active **Rappels récurrents** dans [/config app](/docs/configuration/#recurring-reminders). Jusque-là, seul un rappel déjà récurrent affiche les menus de répétition.
+Sur une offre qui inclut les répétitions, elles restent facultatives : une personne qui gère le serveur active **Rappels récurrents** dans [/config app](/docs/configuration/#recurring-reminders). Jusque-là, seul un rappel déjà récurrent affiche les menus de répétition.
 
 <div class="callout"><div class="callout-t">Les rappels récurrents que tu as déjà continuent de fonctionner</div>Un rappel qui était déjà récurrent continue de partir sur l'offre Free, et sur Premium tant que l'interrupteur est désactivé : tu peux changer sa date, le déplacer vers une autre tâche ou baisser le nombre de fois où il arrive, mais pas l'augmenter. Cloner ou importer une liste crée de nouveaux rappels : là où l'on ne peut pas créer de nouveaux rappels récurrents, un clone ou un import refuse un rappel récurrent. Clone sans les rappels, ou mets ses répétitions à <code>0</code>.</div>
-
-### Les champs de la répétition
-
-Il y a trois menus, dans le salon et dans l'Activity : il n'y a donc rien à saisir et aucun format à rater.
-
-| Menu | Signification | Choix |
-| :--- | :--- | :--- |
-| **Combien de fois, au total** | Combien d'alertes envoie le rappel, **la première comprise**. **1 fois** est un rappel unique. Le maximum est 50 sur Premium. Là où les rappels récurrents ne peuvent pas augmenter, sur l'offre Free ou avec l'interrupteur désactivé, le menu s'arrête au nombre que le rappel a déjà, et le formulaire dit pourquoi. | de 1 à 10, puis de 15 à 50 par pas de 5 |
-| **Intervalle** | Le temps entre deux alertes, dans l'unité du menu suivant. Il ne compte pas avec **1 fois**. | de 1 à 10, 12, 14, puis de 15 à 50 par pas de 5, 60 et 90 |
-| **Unité** | Minutes, heures ou jours. Il n'y a ni semaines ni mois : une semaine, c'est 7 jours. | minutes, heures, jours |
 
 En passant d'une fois à plusieurs, **Intervalle** part de 1 jour. Les menus proposent toujours les valeurs que le rappel a déjà, même si elles ne sont pas dans la liste :
 
@@ -106,21 +134,11 @@ En passant d'une fois à plusieurs, **Intervalle** part de 1 jour. Les menus pro
 - un rappel qui s'exécute déjà plus de 50 fois garde son nombre ;
 - un intervalle qui mélange les unités, comme `1d12h`, s'affiche dans sa plus petite unité, 36 heures : laisse **Intervalle** et **Unité** tels quels et il reste `1d12h`.
 
-<div class="callout"><div class="callout-t">Heure d'été : le détail qui compte</div>Dans le menu <strong>Unité</strong>, les <strong>jours</strong> gardent la <strong>même heure sur l'horloge</strong> à travers un changement d'heure, par exemple toujours 09:00. Les <strong>heures</strong> sont <strong>exactes</strong> : toutes les 24 heures peut se décaler d'une heure après le changement d'heure. Choisis celle qui correspond à ce que tu veux dire.</div>
-
-## Lire un rappel sur la tâche
-
-Sur la ligne de la tâche, le rappel affiche toujours la date de la **première** alerte, rendue par Discord à l'heure locale de chaque lecteur. Un rappel répété ajoute deux valeurs compactes :
-
-`↻` intervalle · `×` fois au total
-
-Ainsi `↻1h ×4` signifie quatre alertes, une par heure, la première comprise. Un événement unique n'affiche que **l'horodatage** : il n'y a pas de badge, parce qu'il n'y a rien à répéter.
+### Rappels passés
 
 TTM ne retire jamais un rappel de lui-même. Un rappel dont toutes les alertes sont **dans le passé** reste sur sa tâche, comme trace. Il n'envoie plus rien, et il ne compte pas parmi les rappels en attente. Pour le définir de nouveau, choisis une nouvelle date : jusque-là, Enregistrer reste éteint.
 
-Dans le texte d'une liste, le même rappel est une date dans ton fuseau horaire et un triplet, comme `2026-12-08 18:00 [0m,0m,0]` : voir [Les rappels dans le texte](/docs/writing-a-list/#reminders-in-the-text).
-
-## Erreurs courantes
+### Erreurs courantes
 
 Plusieurs viennent du formulaire **Quand** du salon, où tu saisis la date, l'heure et le fuseau. Dans l'Activity, tu les choisis dans des menus : elles ne peuvent donc pas s'y produire.
 

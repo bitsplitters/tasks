@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Sieh jede Liste des Servers, versiegle oder lösche die, mit denen du fertig bist, oder hole eine zurück, deren Nachricht versehentlich gelöscht wurde."
-fonte: 4702620577b8
+fonte: 3a0532e9e7d6
 ---
 
 Führe den Befehl aus:
@@ -12,15 +12,9 @@ Führe den Befehl aus:
 
 Er öffnet ein privates Panel, das nur du siehst, mit **jeder Liste, die dieser Server noch hat**. Jede Liste hat eine Zeile: den Namen der Liste und den Kanal, in dem sie lebt, als anklickbaren Link.
 
-Eine Liste, die einen der Plätze deines Tarifs belegt, ist neben ihrem Kanal als **in Gebrauch** markiert. Wenn du einen Platz freimachen musst, sind das die Listen, die du versiegeln oder löschen kannst.
-
-Während der Beta gibt es keine Grenze, deshalb ist keine Liste markiert. Wie eine Liste einen Platz belegt: siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work).
-
 Eine Liste, an der jemand in der [Activity](/docs/activity/) arbeitet, ist als **in der Activity** markiert. Du kannst sie trotzdem regenerieren, versiegeln oder löschen, und die Bestätigung warnt dich vorher: siehe [Was im Kanal bleibt](/docs/activity/#what-stays-in-the-channel).
 
 Die [Listen von Listen](/docs/lists-of-lists/) kommen zuerst, nach Titel, markiert mit **📋 Liste von Listen**. Du kannst sie regenerieren oder löschen, aber nicht versiegeln: Ihr Button überspringt **Versiegeln**.
-
-Standardmäßig können nur Mitglieder mit der Berechtigung *Server verwalten* `/config lists` nutzen, wie den Rest von `/config`. Siehe [Wer /config öffnen kann](/docs/config/#who-can-open-config).
 
 ## Ein Button, vier Zustände
 
@@ -47,8 +41,6 @@ Zu jeder davon gehört ihr Grund, zum Beispiel eine Liste, die es nicht mehr gib
 
 **Abbrechen** schließt das Panel und tut nichts. Deine Auswahl überlebt einen Seitenwechsel: Die Kopfzeile sagt dir, wie viele du auf anderen Seiten markiert hast, und die Bestätigung bezieht sie mit ein.
 
-Die Auswahl auf der Seite vor dir steckt im Panel selbst, sie läuft also nie ab, während du nachdenkst. Die auf anderen Seiten werden eine Stunde lang gemerkt, nachdem du das Panel zuletzt angefasst hast.
-
 ## Regenerieren<img class="inline-ic" src="/icons/refresh.png" alt="" />
 
 Veröffentlicht die Liste erneut, in ihrem ursprünglichen Kanal, mit demselben Inhalt: Aufgaben, Besitzer, Tags und Erinnerungen. Nutze es, wenn die Nachricht der Liste versehentlich gelöscht wurde: Die Daten waren noch da, nur die Nachricht fehlte.
@@ -70,10 +62,6 @@ Für eine Liste, mit der du fertig bist, die du aber als Protokoll behalten will
 
 Der Aktivitätsverlauf bleibt, wo er ist. Das Versiegeln lässt sich nicht rückgängig machen: Wenn du die Liste vielleicht wiederverwenden willst, lade sie vor dem Versiegeln herunter.
 
-Die Benachrichtigung im Kanal und die Zeile im Verlauf folgen den Optionen deines Servers: Sind beide aus, hält nichts fest, wer die Liste versiegelt hat.
-
-Eine Liste, deren Nachricht nicht mehr existiert, **lässt sich nicht versiegeln**: Es gibt kein Protokoll mehr, das man behalten könnte. Sie taucht in der Zusammenfassung bei denen auf, die nicht bearbeitet wurden, mit dem Grund, und der Rest des Blocks läuft trotzdem. Um sie zu entfernen, markiere sie rot, um sie zu **löschen**.
-
 Es ist dasselbe Versiegeln wie über **Versiegeln** im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste.
 
 ## Löschen<img class="inline-ic" src="/icons/delete.png" alt="" />
@@ -84,6 +72,28 @@ Es ist dasselbe Löschen wie über **Löschen** im Panel **Mehr** <img class="in
 
 <div class="callout"><div class="callout-t">Warum weiß der Bot nicht, welche Listen tot sind?</div>Eine lebende von einer gelöschten Liste zu unterscheiden hieße, Discord bei jedem Öffnen des Panels nach jeder Liste zu fragen. TTM tut das nicht: Es zeigt dir, was existiert, und verlinkt jeden Kanal, damit du selbst nachsehen kannst. Aus Schweigen zu raten ist genau die Art, wie Daten versehentlich zerstört werden.</div>
 
-## Wenn die Datenbank nicht erreichbar ist
+## Grenzen und Sonderfälle
+
+### Plätze deines Tarifs
+
+Eine Liste, die einen der Plätze deines Tarifs belegt, ist neben ihrem Kanal als **in Gebrauch** markiert. Wenn du einen Platz freimachen musst, sind das die Listen, die du versiegeln oder löschen kannst.
+
+Während der Beta gibt es keine Grenze, deshalb ist keine Liste markiert. Wie eine Liste einen Platz belegt: siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work).
+
+### Wer es öffnen kann
+
+Standardmäßig können nur Mitglieder mit der Berechtigung *Server verwalten* `/config lists` nutzen, wie den Rest von `/config`. Siehe [Wer /config öffnen kann](/docs/config/#who-can-open-config).
+
+### Auswahl über mehrere Seiten
+
+Die Auswahl auf der Seite vor dir steckt im Panel selbst, sie läuft also nie ab, während du nachdenkst. Die auf anderen Seiten werden eine Stunde lang gemerkt, nachdem du das Panel zuletzt angefasst hast.
+
+### Beim Versiegeln
+
+Die Benachrichtigung im Kanal und die Zeile im Verlauf folgen den Optionen deines Servers: Sind beide aus, hält nichts fest, wer die Liste versiegelt hat.
+
+Eine Liste, deren Nachricht nicht mehr existiert, **lässt sich nicht versiegeln**: Es gibt kein Protokoll mehr, das man behalten könnte. Sie taucht in der Zusammenfassung bei denen auf, die nicht bearbeitet wurden, mit dem Grund, und der Rest des Blocks läuft trotzdem. Um sie zu entfernen, markiere sie rot, um sie zu **löschen**.
+
+### Wenn die Datenbank nicht erreichbar ist
 
 Ist die Datenbank nicht erreichbar, öffnet sich der Befehl nicht und sagt es dir. Jede Zeile dieses Panels kommt aus der Datenbank. Ein Löschen, das die Daten nicht entfernen kann, ließe Erinnerungen für eine Liste weiterlaufen, die nirgends mehr auftaucht.

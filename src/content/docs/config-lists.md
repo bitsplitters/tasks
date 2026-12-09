@@ -14,15 +14,9 @@ Run the command:
 
 It opens a private panel, which only you can see, with **every list this server still has**. Each list has one row: the list name, and the channel it lives in as a clickable link.
 
-A list that holds one of the places of your plan is marked **in use** next to its channel. When you need to free a place, those are the lists to seal or delete.
-
-During the beta there is no limit, so no list is marked. How a list takes a place: see [How the three places work](/docs/premium/#how-the-three-places-work).
-
 A list that someone is working on in the [Activity](/docs/activity/) is marked **in the Activity**. You can still regenerate, seal or delete it, and the confirmation warns you first: see [What stays in the channel](/docs/activity/#what-stays-in-the-channel).
 
 The [lists of lists](/docs/lists-of-lists/) come first, by title, marked **📋 list of lists**. You can regenerate or delete them, but not seal them: their button skips **Seal**.
-
-By default, only members with the *Manage Server* permission can use `/config lists`, like the rest of `/config`. See [Who can open /config](/docs/config/#who-can-open-config).
 
 ## One button, four states
 
@@ -49,8 +43,6 @@ Each of those comes with its reason, for example a list that no longer exists, o
 
 **Cancel** closes the panel and does nothing. Your choices survive a change of page: the header tells you how many you have marked on other pages, and the confirmation includes them.
 
-The choices on the page in front of you live in the panel itself, so they never expire while you think. Those on other pages are remembered for an hour after you last touch the panel.
-
 ## Regenerate<img class="inline-ic" src="/icons/refresh.png" alt="" />
 
 Publishes the list again, in its original channel, with the same contents: tasks, owners, tags and reminders. Use it when the list's message was deleted by mistake — the data was still there, only the message was gone.
@@ -72,10 +64,6 @@ For a list you are done with but want to keep as a record. The list **stays in t
 
 The activity timeline stays where it is. Sealing cannot be undone: if you may want to reuse the list, download it before you seal it.
 
-The notification in the channel and the line in the timeline follow your server's options: with both off, nothing records who sealed the list.
-
-A list whose message no longer exists **can't be sealed**: there is no record left to keep. It shows up in the summary among the ones not done, with the reason, and the rest of the block runs anyway. To remove it, mark it red to **delete** it.
-
 It is the same sealing you get from **Seal** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list.
 
 ## Delete<img class="inline-ic" src="/icons/delete.png" alt="" />
@@ -86,6 +74,28 @@ It is the same deletion you get from **Delete** in the **More** <img class="inli
 
 <div class="callout"><div class="callout-t">Why doesn't the bot know which lists are dead?</div>Telling a live list from a deleted one means asking Discord about every list, every time the panel opens. TTM doesn't: it shows you what exists and links each channel, so you can look for yourself. Guessing from silence is exactly how data gets destroyed by accident.</div>
 
-## If the database is unreachable
+## Limits and special cases
+
+### Places on your plan
+
+A list that holds one of the places of your plan is marked **in use** next to its channel. When you need to free a place, those are the lists to seal or delete.
+
+During the beta there is no limit, so no list is marked. How a list takes a place: see [How the three places work](/docs/premium/#how-the-three-places-work).
+
+### Who can open it
+
+By default, only members with the *Manage Server* permission can use `/config lists`, like the rest of `/config`. See [Who can open /config](/docs/config/#who-can-open-config).
+
+### Choices across pages
+
+The choices on the page in front of you live in the panel itself, so they never expire while you think. Those on other pages are remembered for an hour after you last touch the panel.
+
+### When sealing
+
+The notification in the channel and the line in the timeline follow your server's options: with both off, nothing records who sealed the list.
+
+A list whose message no longer exists **can't be sealed**: there is no record left to keep. It shows up in the summary among the ones not done, with the reason, and the rest of the block runs anyway. To remove it, mark it red to **delete** it.
+
+### If the database is unreachable
 
 If the database is unreachable, the command refuses to open, and says so. Every row of that panel comes from the database. A deletion that can't remove the data would leave reminders firing for a list that no longer appears anywhere.

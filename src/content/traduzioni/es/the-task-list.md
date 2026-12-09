@@ -1,7 +1,7 @@
 ---
 title: "La lista en el canal"
 description: "El mensaje de la lista en un canal de Discord: el menú de marcado, la primera fila de botones, Más y qué pasa mientras alguien la edita."
-fonte: 58730ff4c878
+fonte: 7c56b53229c0
 ---
 
 Cuando una lista existe, TTM muestra un **menú de marcado** y **dos filas de botones** debajo. Casi nada aquí necesita un comando: basta con hacer clic. La primera fila actúa sobre toda la lista y se explica aquí. La segunda actúa sobre una sola tarea: consulta [Editar una tarea en el canal](/docs/channel-tasks/).
@@ -31,12 +31,12 @@ Mientras la lista está en la [Activity](/docs/activity/), la línea lo dice y *
   <img alt="El menú de marcado bajo la lista, Marcar tarea, está abierto: el puntero está sobre 1 Reservar los canales de voz. Luego la lista con esa tarea marcada y en gris, y la barra verde que empieza a llenarse." />
 </picture>
 
-Sobre los botones está el **menú de marcado**: el menú desplegable que dice *Marcar tarea*. Una lista con más de 25 tareas tiene dos menús: cada uno muestra también la posición de su última tarea, por ejemplo *Marcar tarea · ...25*. Sirve para:
+Sobre los botones está el **menú de marcado**: el menú desplegable que dice *Marcar tarea*. Sirve para:
 
 1. **Marcar tareas como hechas o pendientes**: marca una tarea para completarla, desmárcala para reabrirla. Su casilla muestra <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> o <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />.
 2. **Elegir la tarea sobre la que actúa un botón activo** (consulta [la segunda fila](/docs/channel-tasks/#the-second-row)).
 
-Marcar o desmarcar un grupo hace lo mismo con sus subtareas. Completar todas sus subtareas completa el grupo. Una tarea con propietario solo puede marcarla su propietario y quien tenga *Gestionar mensajes* en el canal: consulta [Quién puede marcar una tarea](/docs/core-concepts/#who-can-tick-a-task). Un rechazo llega solo a quien ha elegido la tarea.
+Marcar o desmarcar un grupo hace lo mismo con sus subtareas. Completar todas sus subtareas completa el grupo.
 
 <div class="callout"><div class="callout-t">Mantén apagados los botones de las tareas</div>Para marcar o desmarcar tareas, <strong>todos los botones de la segunda fila deben estar apagados</strong>. Si algún botón de tarea está activo (azul o rojo), elegir una tarea aplica esa acción en lugar de marcarla.</div>
 
@@ -60,7 +60,7 @@ Estos botones nunca tocan una sola tarea: actúan sobre **toda la lista**. Qué 
 - Una línea bajo el texto explica cómo añadir a alguien nuevo: consulta [Personas, roles y canales por su nombre](/docs/writing-a-list/#people-roles-and-channels-by-name).
 - Mientras el formulario está abierto, la lista está bloqueada para todos los demás: consulta [Cuando la lista está bloqueada](#when-the-list-is-locked).
 
-Si la lista ha cambiado mientras la estabas editando, TTM te pregunta qué hacer antes de guardar: consulta [Cuando la lista cambia mientras la editas](#when-the-list-changes-while-you-edit-it). Si el texto no se puede guardar, TTM te lo muestra de nuevo con todos los problemas: consulta [Cuando el texto no se puede guardar](/docs/writing-a-list/#when-the-text-cant-be-saved).
+Si el texto no se puede guardar, TTM te lo muestra de nuevo con todos los problemas: consulta [Cuando el texto no se puede guardar](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
 ### Limpiar lista<img class="inline-ic" src="/icons/clean.png" alt="" />
 
@@ -69,8 +69,6 @@ Una ventana de confirmación te dice cuántas tareas se van y qué se va con ell
 ### Reabrir todo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 El bot te pregunta en un mensaje que solo tú puedes ver: **Reabrir**, **Nueva fecha** o **Cancelar**. **Nueva fecha** abre la ventana **Cuándo**, la misma que la de un [recordatorio](/docs/channel-tasks/#reminder): elige la fecha a la que se mueve el primer recordatorio. Qué cambia Reabrir todo: [Reabrir todo](/docs/list-actions/#reopen-all).
-
-Si alguien bloquea o sella la lista antes de que confirmes, no cambia nada: consulta [Cuando la lista está bloqueada](#when-the-list-is-locked).
 
 ### Qué hay dentro de Más<img class="inline-ic" src="/icons/other.png" alt="" />
 
@@ -97,15 +95,9 @@ Discord permite cinco botones por fila, así que las acciones que necesitas meno
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Sellar** | Conserva en el canal una lista terminada como registro, sin botones ni menús. Consulta [Sellar](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Eliminar** | Elimina la lista **de forma permanente**. Consulta [Eliminar](/docs/list-actions/#delete). |
 
-El pie del panel no lleva la línea de las novedades sin leer: la novedad ya está arriba.
-
-El botón **Más** bajo la lista también se anima, mientras el servidor tiene una novedad que nadie ha abierto. En cuanto alguien del servidor la abre, el botón se queda quieto, pero solo en la próxima acción sobre cada lista: hasta entonces, una lista conserva su animación. Si prefieres **Más** siempre quieto, desactiva [Aviso de novedades](/docs/configuration/#news-notification) en `/config app`: la novedad sigue arriba en el panel.
-
 Sellar y eliminar no se pueden deshacer, y el bot te pide confirmación antes. Las dos necesitan *Gestionar mensajes* en el canal: el mismo permiso que te permite eliminar a mano el mensaje de la lista.
 
 Sin él, esas dos entradas no aparecen. Guía, Clonar lista y Descargar están para todos, y también Desbloquear lista cuando la lista está bloqueada. News también está para todos, mientras haya una novedad.
-
-Mientras la lista está bloqueada, Sellar lista y Eliminar lista no aparecen. Quien la está editando guardaría sobre una lista que ya no existe.
 
 ### Opciones de clonación<img class="inline-ic" src="/icons/clone.png" alt="" />
 
@@ -138,13 +130,26 @@ Para todos los demás se apagan: el menú de marcado, el botón de la Activity, 
 
 La última línea de la lista también lo dice: *🔒 @nombre está editando la lista. ¿Se ha quedado bloqueada? Más → Desbloquear*. Ocupa el lugar de la línea de los Consejos y aparece incluso cuando tu servidor oculta los Consejos.
 
-La mención muestra el nombre y no avisa a nadie. Cuando la lista se desbloquea, la línea de los Consejos vuelve, si tu servidor la muestra.
-
-Bloquear la lista también apaga **Propietario**, **Etiqueta** y **Webhook** si uno de ellos estaba encendido: ábrelo de nuevo desde su botón cuando lo necesites.
-
 Guardar el formulario desbloquea la lista. Cerrarlo con **Cancelar** o con la ✕ no, porque Discord no se lo comunica al bot: **Actualización en bloque** y el formulario del texto de una tarea lo dicen en su última línea. Entonces cualquiera puede desbloquear la lista: abre **Más** y pulsa **Desbloquear** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
 
-Un administrador puede, aun así, sellar, eliminar o regenerar una lista bloqueada desde [`/config lists`](/docs/config-lists/). Si eso ocurre mientras la estás editando, tu cambio no se guarda. El bot te lo dice y te devuelve el texto que habías escrito.
+## Límites y casos particulares
+
+### Marcar tareas
+
+- Una lista con más de 25 tareas tiene dos menús: cada uno muestra también la posición de su última tarea, por ejemplo *Marcar tarea · ...25*.
+- Una tarea con propietario solo puede marcarla su propietario y quien tenga *Gestionar mensajes* en el canal: consulta [Quién puede marcar una tarea](/docs/core-concepts/#who-can-tick-a-task). Un rechazo llega solo a quien ha elegido la tarea.
+
+### El panel Más
+
+- El pie del panel no lleva la línea de las novedades sin leer: la novedad ya está arriba.
+- El botón **Más** bajo la lista también se anima, mientras el servidor tiene una novedad que nadie ha abierto. En cuanto alguien del servidor la abre, el botón se queda quieto, pero solo en la próxima acción sobre cada lista: hasta entonces, una lista conserva su animación. Si prefieres **Más** siempre quieto, desactiva [Aviso de novedades](/docs/configuration/#news-notification) en `/config app`: la novedad sigue arriba en el panel.
+- Mientras la lista está bloqueada, Sellar lista y Eliminar lista no aparecen. Quien la está editando guardaría sobre una lista que ya no existe.
+
+### Listas bloqueadas
+
+- La mención muestra el nombre y no avisa a nadie. Cuando la lista se desbloquea, la línea de los Consejos vuelve, si tu servidor la muestra.
+- Bloquear la lista también apaga **Propietario**, **Etiqueta** y **Webhook** si uno de ellos estaba encendido: ábrelo de nuevo desde su botón cuando lo necesites.
+- Un administrador puede, aun así, sellar, eliminar o regenerar una lista bloqueada desde [`/config lists`](/docs/config-lists/). Si eso ocurre mientras la estás editando, tu cambio no se guarda. El bot te lo dice y te devuelve el texto que habías escrito.
 
 ### Cuando la lista cambia mientras la editas
 

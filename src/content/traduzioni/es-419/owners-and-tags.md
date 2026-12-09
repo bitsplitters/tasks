@@ -1,7 +1,7 @@
 ---
 title: "Propietarios y etiquetas"
 description: "A quién pertenece una tarea, a quién menciona y los roles que crea TTM cuando varias personas son propietarias de una tarea."
-fonte: 1da5b869d217
+fonte: 3f588843a0ee
 ---
 
 Una tarea puede tener un **propietario** y varias **etiquetas**. El propietario es a quien pertenece la tarea: quien puede marcarla y quien recibe su recordatorio. Las etiquetas son los usuarios y roles mencionados en la tarea, por ejemplo las personas a las que hay que notificar cuando se completa.
@@ -22,8 +22,6 @@ El propietario es a quien pertenece una tarea: quien puede marcarla y quien reci
 - **Un rol**: todos los que tienen ese rol son propietarios de la tarea, y cualquiera de ellos puede marcarla. Su recordatorio es un mensaje en el canal de la lista que menciona al rol.
 - **Varias personas**: TTM crea un rol para ellas y lo convierte en propietario. Es una función [Premium](/docs/premium/).
 
-No puedes mezclar personas y roles, y como máximo puedes elegir un rol: una tarea tiene un propietario.
-
 **Una tarea para varias personas** funciona como una tarea cuyo propietario es un rol. El rol se llama TTM1, TTM2 y así sucesivamente, y solo lo tienen las personas que elegiste. TTM necesita el permiso *Gestionar roles* para crearlo: consulta [Los roles que crea TTM](#the-roles-ttm-creates).
 
 **Para quedarte tú con una tarea**, en el canal: haz clic en **Propietario** hasta que se ponga azul y elige la tarea sin escoger a nadie. Funciona en una tarea sin propietario. Una tarea que ya tiene uno solo cambia si te eliges a ti en el menú: consulta [Propietario](/docs/channel-tasks/#owner).
@@ -42,7 +40,7 @@ Cómo llega el recordatorio a una persona o a un rol: consulta [Cómo llega el r
   <img alt="Etiqueta, el tercer botón de la segunda fila, está azul, y Mia y el rol Entrenadores están elegidos en el menú debajo de los botones. El selector de marcado abierto arriba dice Agrégate o elige las etiquetas: el puntero está sobre 4 Transmitir la final. Luego la lista, donde Transmitir la final termina con @Entrenadores y @Mia." />
 </picture>
 
-Una etiqueta es un usuario o un rol mencionado en la tarea. Una tarea puede llevar **hasta 25 etiquetas**, personas y roles juntos. Las etiquetas no cambian quién puede marcar la tarea: dicen quién debería enterarse.
+Una etiqueta es un usuario o un rol mencionado en la tarea. Las etiquetas no cambian quién puede marcar la tarea: dicen quién debería enterarse.
 
 Una nueva elección de etiquetas **reemplaza** la anterior: la tarea queda etiquetada exactamente con las personas y los roles que elegiste. Para agregar a alguien, mantén a los demás en tu elección. Quitar las etiquetas las quita todas a la vez.
 
@@ -52,7 +50,14 @@ Cómo las eliges cambia un poco entre los dos lugares. En el canal, un ajuste de
 
 En el texto de una lista, una etiqueta es `@` y el nombre, como `@Ava`, y el propietario es el mismo nombre seguido de dos puntos, `@Ava:`: consulta [Editar una lista a mano](/docs/writing-a-list/#owners-the-mention-with-a-colon).
 
-## Los roles que crea TTM
+## Límites y casos particulares
+
+### La elección de propietario y etiquetas
+
+- No puedes mezclar personas y roles, y como máximo puedes elegir un rol: una tarea tiene un propietario.
+- Una tarea puede llevar **hasta 25 etiquetas**, personas y roles juntos.
+
+### Los roles que crea TTM
 
 Esta parte es para quien administra el servidor: qué hace TTM con los roles que crea para las tareas de varias personas, qué necesita y cuándo los elimina.
 
@@ -62,7 +67,7 @@ Cuando asignas una tarea a varias personas, TTM:
 - asigna el rol a las personas que elegiste, una a una;
 - convierte el rol en el propietario de la tarea.
 
-### Qué necesita
+#### Qué necesita
 
 El bot necesita el permiso *Gestionar roles*, y el enlace de invitación lo incluye. Sin él, TTM no crea ni elimina roles. En un servidor que agregó el bot antes, puede que un administrador tenga que concedérselo al rol del bot. Hazlo en *Configuración del servidor → Roles*, no en un canal.
 
@@ -72,7 +77,7 @@ Un servidor puede tener como máximo **250 roles**: es un límite de Discord. Cu
 
 Asignar el rol también lleva tiempo. Discord permite que un bot lo haga diez veces cada diez segundos, así que 25 personas tardan unos veinte segundos. Con más de diez personas, TTM te dice cuánto va a tardar.
 
-### Cuándo crea TTM un rol nuevo
+#### Cuándo crea TTM un rol nuevo
 
 **TTM nunca cambia un rol una vez creado.**
 
@@ -80,7 +85,7 @@ Asignar el rol también lleva tiempo. Discord permite que un bot lo haga diez ve
 - Elegir exactamente las mismas personas que el propietario actual no cambia nada.
 - En el canal, con **Mantener el estado tras la selección** activado, la misma selección en varias tareas seguidas reutiliza el rol creado para la primera tarea.
 
-### Cuándo un rol deja de ser de TTM
+#### Cuándo un rol deja de ser de TTM
 
 TTM recuerda los roles que crea y las personas a las que se los asignó. Un rol sigue siendo de TTM solo mientras conserve el aspecto con el que TTM lo dejó:
 
@@ -96,7 +101,7 @@ Así que, para conservar un rol en tu servidor, **renómbralo**. Entonces puedes
 
 TTM puede ver *cuántos* miembros tiene un rol, pero no *quiénes* son. Así que si cambias un miembro por otro, TTM no puede notarlo: sigue mostrando a las personas a las que asignó el rol.
 
-### Cuándo elimina TTM un rol
+#### Cuándo elimina TTM un rol
 
 TTM elimina un rol que creó, también del servidor, cuando se cumplen las dos condiciones:
 

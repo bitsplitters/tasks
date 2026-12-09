@@ -1,7 +1,7 @@
 ---
 title: "Besitzer und Tags"
 description: "Wem eine Aufgabe gehört, wen sie erwähnt und welche Rollen TTM erstellt, wenn mehrere Personen eine Aufgabe besitzen."
-fonte: 1da5b869d217
+fonte: 3f588843a0ee
 ---
 
 Eine Aufgabe kann einen **Besitzer** und mehrere **Tags** haben. Der Besitzer ist, wem die Aufgabe gehört: wer sie abhaken darf und wer ihre Erinnerung bekommt. Tags sind die Benutzer und Rollen, die an der Aufgabe erwähnt werden, zum Beispiel die Personen, die bei ihrem Abschluss benachrichtigt werden sollen.
@@ -22,8 +22,6 @@ Der Besitzer ist, wem eine Aufgabe gehört: wer sie abhaken darf und wer ihre Er
 - **Eine Rolle**: Alle mit dieser Rolle besitzen die Aufgabe, und jede dieser Personen kann sie abhaken. Die Erinnerung ist eine Nachricht im Kanal der Liste, die die Rolle erwähnt.
 - **Mehrere Personen**: TTM erstellt eine Rolle für sie und macht sie zum Besitzer. Das ist eine [Premium](/docs/premium/)-Funktion.
 
-Du kannst Personen und Rollen nicht mischen und höchstens eine Rolle wählen: Eine Aufgabe hat einen Besitzer.
-
 **Eine Aufgabe für mehrere Personen** funktioniert wie eine Aufgabe, die einer Rolle gehört. Die Rolle heißt TTM1, TTM2 und so weiter, und nur die Personen, die du gewählt hast, haben sie. TTM braucht die Berechtigung *Rollen verwalten*, um sie zu erstellen: siehe [Die Rollen, die TTM erstellt](#the-roles-ttm-creates).
 
 **Um eine Aufgabe selbst zu übernehmen**, im Kanal: Klicke auf **Besitzer**, bis der Button blau wird, und wähle dann die Aufgabe, ohne jemanden auszuwählen. Das funktioniert bei einer Aufgabe ohne Besitzer. Eine Aufgabe, die schon einen hat, ändert sich nur, wenn du im Menü dich selbst auswählst: siehe [Besitzer](/docs/channel-tasks/#owner).
@@ -42,7 +40,7 @@ Wie die Erinnerung eine Person oder eine Rolle erreicht: siehe [Wie die Erinneru
   <img alt="Tag, der dritte Button der zweiten Reihe, ist blau, und im Menü unter den Buttons sind Mia und die Rolle Coaches gewählt. Das geöffnete Abhak-Menü darüber zeigt Dich hinzufügen oder Tags wählen: Der Zeiger steht auf 4 Das Finale streamen. Dann die Liste, in der Das Finale streamen mit @Coaches und @Mia endet." />
 </picture>
 
-Ein Tag ist ein Benutzer oder eine Rolle, die an der Aufgabe erwähnt wird. Eine Aufgabe kann **bis zu 25 Tags** tragen, Personen und Rollen zusammen. Tags ändern nicht, wer die Aufgabe abhaken darf: Sie sagen, wer davon wissen soll.
+Ein Tag ist ein Benutzer oder eine Rolle, die an der Aufgabe erwähnt wird. Tags ändern nicht, wer die Aufgabe abhaken darf: Sie sagen, wer davon wissen soll.
 
 Eine neue Auswahl von Tags **ersetzt** die alte: Die Aufgabe trägt genau die Personen und Rollen, die du gewählt hast. Um jemanden hinzuzufügen, behalte die anderen in deiner Auswahl. Entfernst du die Tags, verschwinden alle auf einmal.
 
@@ -52,7 +50,14 @@ Wie du sie wählst, unterscheidet sich ein wenig zwischen den beiden Orten. Im K
 
 Im Text einer Liste ist ein Tag `@` und der Name, etwa `@Ava`, und der Besitzer ist derselbe Name gefolgt von einem Doppelpunkt, `@Ava:`: siehe [Eine Liste von Hand bearbeiten](/docs/writing-a-list/#owners-the-mention-with-a-colon).
 
-## Die Rollen, die TTM erstellt
+## Grenzen und Sonderfälle
+
+### Die Wahl von Besitzer und Tags
+
+- Du kannst Personen und Rollen nicht mischen und höchstens eine Rolle wählen: Eine Aufgabe hat einen Besitzer.
+- Eine Aufgabe kann **bis zu 25 Tags** tragen, Personen und Rollen zusammen.
+
+### Die Rollen, die TTM erstellt
 
 Dieser Teil ist für alle, die den Server verwalten: was TTM mit den Rollen macht, die es für Aufgaben mehrerer Personen erstellt, was es dafür braucht und wann es sie löscht.
 
@@ -62,7 +67,7 @@ Wenn du eine Aufgabe mehreren Personen gibst, macht TTM Folgendes:
 - es gibt die Rolle den gewählten Personen, eine nach der anderen;
 - es macht die Rolle zum Besitzer der Aufgabe.
 
-### Was es braucht
+#### Was es braucht
 
 Der Bot braucht die Berechtigung *Rollen verwalten*, und der Einladungslink enthält sie. Ohne sie erstellt und löscht TTM keine Rollen. Wurde der Bot einem Server früher hinzugefügt, muss ein Admin sie eventuell der Rolle des Bots geben. Mach das in *Servereinstellungen → Rollen*, nicht in einem Kanal.
 
@@ -72,7 +77,7 @@ Ein Server kann höchstens **250 Rollen** haben: Das ist eine Grenze von Discord
 
 Auch das Vergeben der Rolle braucht Zeit. Discord erlaubt einem Bot, das zehnmal alle zehn Sekunden zu tun, also brauchen 25 Personen etwa zwanzig Sekunden. Bei mehr als zehn Personen sagt dir TTM, wie lange es dauert.
 
-### Wann TTM eine neue Rolle erstellt
+#### Wann TTM eine neue Rolle erstellt
 
 **TTM ändert eine Rolle nie, nachdem es sie erstellt hat.**
 
@@ -80,7 +85,7 @@ Auch das Vergeben der Rolle braucht Zeit. Discord erlaubt einem Bot, das zehnmal
 - Wählst du genau dieselben Personen wie beim aktuellen Besitzer, ändert sich nichts.
 - Ist im Kanal **Zustand nach der Auswahl beibehalten** eingeschaltet, nutzt dieselbe Auswahl bei mehreren Aufgaben hintereinander die Rolle weiter, die für die erste Aufgabe erstellt wurde.
 
-### Wann eine Rolle nicht mehr TTM gehört
+#### Wann eine Rolle nicht mehr TTM gehört
 
 TTM merkt sich die Rollen, die es erstellt, und die Personen, denen es sie gegeben hat. Eine Rolle bleibt nur so lange die von TTM, wie sie so aussieht, wie TTM sie hinterlassen hat:
 
@@ -96,7 +101,7 @@ Um eine Rolle für deinen Server zu behalten, **benenne sie also um**. Dann kann
 
 TTM sieht, *wie viele* Mitglieder eine Rolle hat, aber nicht, *wer* sie sind. Tauschst du also ein Mitglied gegen ein anderes, merkt TTM das nicht: Es zeigt weiter die Personen an, denen es die Rolle gegeben hat.
 
-### Wann TTM eine Rolle löscht
+#### Wann TTM eine Rolle löscht
 
 TTM löscht eine Rolle, die es erstellt hat, auch vom Server, wenn beides zutrifft:
 

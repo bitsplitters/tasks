@@ -1,7 +1,7 @@
 ---
 title: Concetti di base
 description: Una lista in due posti, il vocabolario di TTM (task, gruppi, proprietari, tag, promemoria) e i permessi che chiede.
-fonte: 2ee34f970045
+fonte: b5aa43a976cc
 ---
 
 Alcuni termini ricorrono in tutta l'app. Imparali una volta e il resto va a posto da solo.
@@ -85,7 +85,9 @@ Quando una lista viene creata, o un task viene spuntato o despuntato, TTM può p
 
 Le modifiche fatte nell'Activity arrivano in un unico riepilogo, quando la lista torna nel canale. Quanto rumore vuoi è del tutto una tua scelta: vedi [/config app](/docs/configuration/).
 
-## Chi può usare liste e comandi
+## Limiti e casi particolari
+
+### Chi può usare liste e comandi
 
 Di default i comandi dell'app seguono le regole di visibilità di Discord (Impostazioni del server → Integrazioni). Pulsanti e liste restano invece usabili da chiunque, a meno che tu non **sincronizzi i permessi**: da quel momento la lista diventa di sola lettura per chi non è autorizzato, nel canale e nell'Activity. Anche questo sta in [/config app](/docs/configuration/#sync-permissions).
 
@@ -97,7 +99,7 @@ Alcune azioni hanno una regola propria:
 - sigillare o eliminare una lista dal suo pannello *Altro*, nel canale, richiede *Gestisci messaggi* sul canale. Da `/config lists` valgono i permessi di `/config`;
 - aprire una lista nell'Activity richiede il permesso di Discord *Usare le attività* sul canale: vedi [Quando la lista non si apre](/docs/activity/#when-the-list-doesnt-open).
 
-## I permessi che chiede TTM
+### I permessi che chiede TTM
 
 Quando inviti il bot, Discord mostra i permessi che chiede. Ecco a che cosa serve ciascuno:
 

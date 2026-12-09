@@ -17,8 +17,6 @@ TTM opens a private panel with a summary of your current settings: the **Tips** 
   <img alt="TTM's private panel for /config app, as on a server that has just added TTM: Configuration, then Tips with On in green. Under it, Notification mode on Delete all notifications except the last one, History tracking on Notification tracking enabled, Behavior with Readable push notifications, Mention owners in new lists and News notification, List appearance with Completed tasks and lists dimmed, Recurring reminders, with the Premium emoji, on Recurring off. At the bottom, Time zone, Current: Europe/Rome +01:00, with the Time zone button, and Sync permissions with Load Permissions." />
 </picture>
 
-By default, only members with the *Manage Server* permission can use `/config app`, like the rest of `/config`. See [Who can open /config](/docs/config/#who-can-open-config).
-
 The settings apply to the lists in the channel and in the [Activity](/docs/activity/) alike. Where one counts in a single place, or works differently in the two, its section says so.
 
 ## Tips
@@ -71,8 +69,6 @@ It appears once per list, and only if tips and notifications were both on when t
 
 When enabled, **every action on your lists is recorded in a dedicated thread**, giving you an audit trail of who did what and when. On by default. The thread starts with the list: its first line says who created it.
 
-Lists in voice channels have no history thread, because Discord doesn't allow threads there: see [Voice channels](/docs/known-limits/#voice-channels). A session in the Activity goes in the thread in full, one line per change, when the list goes back to the channel.
-
 ## Behavior
 
 One dropdown with four options: **Readable push notifications**, **Keep the state after a selection**, **Mention owners in new lists** and **News notification**. They decide what TTM does when someone acts on a list. Tick the ones you want on: you can tick all four, some, or none.
@@ -96,8 +92,6 @@ In the Activity the panel of a task always works the same way: after an action i
 ### Mention owners in new lists
 
 When someone creates, imports or clones a list, its first notification mentions the owners of its tasks: people and roles, each once, in the order of the list. The mentions go in the plain text of the notification, so Discord notifies the owners.
-
-Whoever created the list isn't mentioned: they already know. Neither is @everyone, even when it owns a task: a new list doesn't notify the whole server.
 
 On by default, also on servers that added TTM before this option came. A list created inside an Activity session mentions its owners in the summary, when it goes back to the channel. See [When a list is created](#when-a-list-is-created).
 
@@ -135,11 +129,7 @@ Off by default. When it's off, every reminder is a **single event**: creating or
 
 Turn it **on** to unlock **repetitions and intervals**. In the channel, reminder creation then uses the two-step flow: a [summary card](/docs/channel-tasks/#the-summary-card) plus a repetition dialog. In the Activity, the repetition menus join the date in the [reminder panel](/docs/activity-list/#reminder). See [The repetition fields](/docs/reminders/#the-repetition-fields).
 
-Recurring reminders are a [Premium](/docs/premium/) feature. On the Free plan this dropdown is shown but switched off, and its note says so. Your choice isn't lost: on Premium the dropdown comes back set the way you left it.
-
-The Premium emoji in the group's title shows on every server, Premium included: it marks a Premium feature, not a missing one.
-
-A reminder that is *already* recurring keeps firing even while the toggle is off, or on the Free plan. What you can still change: see [Repeating reminders](/docs/reminders/#repeating-reminders).
+Recurring reminders are a [Premium](#premium) feature: see Premium at the bottom.
 
 ## Time zone
 
@@ -156,3 +146,25 @@ Define the rules in *Server Settings → Integrations → Team Tasks Manager*, t
 <div class="callout"><div class="callout-t">Webhooks live in their own command</div>Webhooks are not configured from this panel: use <a href="/docs/config-webhook/"><code>/config webhook</code></a>. What they do: see <a href="/docs/webhooks/">Webhooks</a>.</div>
 
 <div class="callout"><div class="callout-t">Looking for your lists?</div>This panel holds <em>settings</em> — how the bot behaves. To see the lists this server has, and to delete, seal or regenerate one, use <code>/config lists</code>: see <a href="/docs/config-lists/">/config lists</a>.</div>
+
+## Limits and special cases
+
+### Who can open it
+
+By default, only members with the *Manage Server* permission can use `/config app`, like the rest of `/config`. See [Who can open /config](/docs/config/#who-can-open-config).
+
+### History and voice channels
+
+Lists in voice channels have no history thread, because Discord doesn't allow threads there: see [Voice channels](/docs/known-limits/#voice-channels). A session in the Activity goes in the thread in full, one line per change, when the list goes back to the channel.
+
+### Mentions in new lists
+
+Whoever created the list isn't mentioned: they already know. Neither is @everyone, even when it owns a task: a new list doesn't notify the whole server.
+
+### Premium
+
+Recurring reminders are a [Premium](/docs/premium/) feature. On the Free plan this dropdown is shown but switched off, and its note says so. Your choice isn't lost: on Premium the dropdown comes back set the way you left it.
+
+The Premium emoji in the group's title shows on every server, Premium included: it marks a Premium feature, not a missing one.
+
+A reminder that is *already* recurring keeps firing even while the toggle is off, or on the Free plan. What you can still change: see [Repeating reminders](/docs/reminders/#repeating-reminders-and-the-plan).

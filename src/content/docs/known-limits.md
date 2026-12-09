@@ -47,7 +47,7 @@ TTM refuses a list of lists only if it wouldn't fit even with every title down t
 | How soon a reminder can fire | **5 minutes** from now | The start date must be at least five minutes in the future, so the scheduler has time to pick it up. |
 | How punctual a reminder is | within about **10 seconds** | Reminders due together are spread over up to ten seconds, to stay within Discord's rate limits. The reminder still arrives within the right minute. |
 
-Repetitions are offered only on a plan that includes recurring reminders, and only when **Recurring reminders** is on in [/config app](/docs/configuration/#recurring-reminders). By default every reminder is a single event. Recurring reminders you already have keep firing either way: see [Repeating reminders](/docs/reminders/#repeating-reminders).
+Repetitions are offered only on a plan that includes recurring reminders, and only when **Recurring reminders** is on in [/config app](/docs/configuration/#recurring-reminders). By default every reminder is a single event. Recurring reminders you already have keep firing either way: see [Repeating reminders](/docs/reminders/#repeating-reminders-and-the-plan).
 
 ### Reminders by direct message
 

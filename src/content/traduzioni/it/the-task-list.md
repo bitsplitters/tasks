@@ -1,7 +1,7 @@
 ---
 title: La lista nel canale
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede mentre qualcuno la modifica."
-fonte: 58730ff4c878
+fonte: 7c56b53229c0
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -31,12 +31,12 @@ Mentre la lista è nell'[Activity](/docs/activity/), la riga lo dice e **Entra n
   <img alt="Il menu di spunta sotto la lista, Spunta task, è aperto: il puntatore è su 1 Prenotare i canali vocali. Poi la lista con quel task spuntato e in grigio, con la barra verde che comincia a riempirsi." />
 </picture>
 
-Sopra i pulsanti c'è il **menu di spunta**: il menu a tendina che dice *Spunta task*. Una lista con più di 25 task ha due menu: ognuno mostra anche la posizione del suo ultimo task, per esempio *Spunta task · ...25*. Serve a:
+Sopra i pulsanti c'è il **menu di spunta**: il menu a tendina che dice *Spunta task*. Serve a:
 
 1. **Segnare i task come fatti o aperti**: spunta un task per completarlo, toglici la spunta per riaprirlo. La sua casella mostra <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> oppure <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />.
 2. **Scegliere il task su cui agisce un pulsante attivo** (vedi [la seconda riga](/docs/channel-tasks/#the-second-row)).
 
-Spuntare o togliere la spunta a un gruppo fa lo stesso ai suoi subtask. Completare tutti i suoi subtask completa il gruppo. Un task con un proprietario può essere spuntato solo dal suo proprietario e da chi ha *Gestisci messaggi* sul canale: vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task). Un rifiuto arriva solo a chi ha scelto il task.
+Spuntare o togliere la spunta a un gruppo fa lo stesso ai suoi subtask. Completare tutti i suoi subtask completa il gruppo.
 
 <div class="callout"><div class="callout-t">Tieni spenti i pulsanti dei task</div>Per spuntare o togliere la spunta ai task, <strong>ogni pulsante della seconda riga deve essere spento</strong>. Se un pulsante dei task è attivo (blu o rosso), scegliere un task applica quell'azione invece di spuntarlo.</div>
 
@@ -60,7 +60,7 @@ Questi pulsanti non toccano mai un singolo task: agiscono sull'**intera lista**.
 - Una riga sotto il testo spiega come aggiungere qualcuno di nuovo: vedi [Persone, ruoli e canali per nome](/docs/writing-a-list/#people-roles-and-channels-by-name).
 - Mentre il modulo è aperto, la lista è bloccata per tutti gli altri: vedi [Quando la lista è bloccata](#when-the-list-is-locked).
 
-Se la lista è cambiata mentre la modificavi, TTM ti chiede che cosa fare prima di salvare: vedi [Quando la lista cambia mentre la modifichi](#when-the-list-changes-while-you-edit-it). Se il testo non si può salvare, TTM te lo mostra di nuovo con tutti i problemi: vedi [Quando il testo non si può salvare](/docs/writing-a-list/#when-the-text-cant-be-saved).
+Se il testo non si può salvare, TTM te lo mostra di nuovo con tutti i problemi: vedi [Quando il testo non si può salvare](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
 ### Pulisci lista<img class="inline-ic" src="/icons/clean.png" alt="" />
 
@@ -69,8 +69,6 @@ Una finestra di conferma ti dice quanti task se ne vanno e che cosa se ne va con
 ### Riapri tutti<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 Il bot ti chiede in un messaggio che solo tu puoi vedere: **Riapri**, **Nuova data** oppure **Annulla**. **Nuova data** apre la finestra della data, la stessa di un [promemoria](/docs/channel-tasks/#reminder): scegli la data a cui si sposta il primo promemoria. Che cosa cambia Riapri tutti: [Riapri tutti](/docs/list-actions/#reopen-all).
-
-Se qualcuno blocca o sigilla la lista prima che tu confermi, non cambia niente: vedi [Quando la lista è bloccata](#when-the-list-is-locked).
 
 ### Che cosa c'è in Altro<img class="inline-ic" src="/icons/other.png" alt="" />
 
@@ -97,15 +95,9 @@ Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno 
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Sigilla** | Conserva nel canale una lista finita come resoconto, senza pulsanti né menu. Vedi [Sigilla](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Elimina** | Elimina la lista **in modo definitivo**. Vedi [Elimina](/docs/list-actions/#delete). |
 
-Il piè di pagina del pannello non porta la riga sulle novità non lette: la novità è già in cima.
-
-Anche il pulsante **Altro** sotto la lista si anima, finché il server ha una novità che nessuno ha aperto. Appena qualcuno del server la apre, il pulsante si ferma, ma solo alla prossima azione su ogni lista: fino ad allora una lista tiene la sua animazione. Se preferisci **Altro** sempre fermo, spegni [Notifica news](/docs/configuration/#news-notification) in `/config app`: la novità resta in cima al pannello.
-
 Sigillare ed eliminare non si possono annullare e il bot ti chiede prima di confermare. Entrambe richiedono *Gestisci messaggi* sul canale: lo stesso permesso che ti permette di eliminare a mano il messaggio della lista.
 
 Senza, queste due voci non ci sono. Guida, Clona lista e Download ci sono per tutti e così Sblocca lista quando la lista è bloccata. News c'è per tutti, quando c'è una novità.
-
-Mentre la lista è bloccata, Sigilla lista ed Elimina lista non ci sono. Chi la sta modificando salverebbe su una lista che non esiste più.
 
 ### Opzioni di clonazione<img class="inline-ic" src="/icons/clone.png" alt="" />
 
@@ -138,13 +130,26 @@ Per tutti gli altri si spengono: il menu di spunta, il pulsante Activity, **Aggi
 
 Lo dice anche l'ultima riga della lista: *🔒 @nome sta modificando la lista. Se è rimasta bloccata: Altro → Sblocca*. Prende il posto della riga dei Suggerimenti e compare anche quando il tuo server nasconde i Suggerimenti.
 
-La menzione mostra il nome e non avvisa nessuno. Quando la lista viene sbloccata, la riga dei Suggerimenti torna, se il tuo server la mostra.
-
-Bloccare la lista spegne anche **Proprietario**, **Tag** e **Webhook** se uno di loro era acceso: riaprilo dal suo pulsante quando ti serve.
-
 Salvare il modulo sblocca la lista. Chiuderlo con **Annulla** o con la ✕ no, perché Discord non lo comunica al bot: **Aggiornamento in blocco** e il modulo del testo di un task lo dicono nell'ultima riga. Allora chiunque può sbloccare la lista: apri **Altro** e premi **Sblocca** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
 
-Un amministratore può comunque sigillare, eliminare o rigenerare una lista bloccata da [`/config lists`](/docs/config-lists/). Se succede mentre la stai modificando, la tua modifica non viene salvata. Il bot te lo dice e ti restituisce il testo che avevi scritto.
+## Limiti e casi particolari
+
+### Spuntare i task
+
+- Una lista con più di 25 task ha due menu: ognuno mostra anche la posizione del suo ultimo task, per esempio *Spunta task · ...25*.
+- Un task con un proprietario può essere spuntato solo dal suo proprietario e da chi ha *Gestisci messaggi* sul canale: vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task). Un rifiuto arriva solo a chi ha scelto il task.
+
+### Il pannello Altro
+
+- Il piè di pagina del pannello non porta la riga sulle novità non lette: la novità è già in cima.
+- Anche il pulsante **Altro** sotto la lista si anima, finché il server ha una novità che nessuno ha aperto. Appena qualcuno del server la apre, il pulsante si ferma, ma solo alla prossima azione su ogni lista: fino ad allora una lista tiene la sua animazione. Se preferisci **Altro** sempre fermo, spegni [Notifica news](/docs/configuration/#news-notification) in `/config app`: la novità resta in cima al pannello.
+- Mentre la lista è bloccata, Sigilla lista ed Elimina lista non ci sono. Chi la sta modificando salverebbe su una lista che non esiste più.
+
+### Liste bloccate
+
+- La menzione mostra il nome e non avvisa nessuno. Quando la lista viene sbloccata, la riga dei Suggerimenti torna, se il tuo server la mostra.
+- Bloccare la lista spegne anche **Proprietario**, **Tag** e **Webhook** se uno di loro era acceso: riaprilo dal suo pulsante quando ti serve.
+- Un amministratore può comunque sigillare, eliminare o rigenerare una lista bloccata da [`/config lists`](/docs/config-lists/). Se succede mentre la stai modificando, la tua modifica non viene salvata. Il bot te lo dice e ti restituisce il testo che avevi scritto.
 
 ### Quando la lista cambia mentre la modifichi
 

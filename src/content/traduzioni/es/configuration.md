@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personaliza notificaciones, historial, recordatorios, zona horaria y permisos con /config app."
-fonte: 147e4694322f
+fonte: 1a421d3579ff
 ---
 
 Ejecuta el comando:
@@ -15,8 +15,6 @@ TTM abre un panel privado con un resumen de tus ajustes actuales: primero el bot
 <picture class="screen-steps" data-schermata="config-app">
   <img alt="El panel privado de /config app, como en un servidor que acaba de añadir TTM: Configuración, luego Consejos con Activados en verde. Debajo, Modo de notificación en Eliminar todas las notificaciones excepto la última, Seguimiento del historial en Seguimiento de notificaciones activado, Comportamiento con Notificaciones push legibles, Mencionar a los propietarios en listas nuevas y Aviso de novedades, Aspecto de las listas con Tareas y listas completadas atenuadas, Recordatorios recurrentes, con el emoji Premium, en Recurrentes desactivados. Abajo, Zona horaria, Actual: Europe/Rome +01:00, con el botón Zona horaria, y Sincronizar permisos con Cargar permisos." />
 </picture>
-
-Por defecto, solo los miembros con el permiso *Gestionar servidor* pueden usar `/config app`, igual que el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 Los ajustes valen igual para las listas del canal y de la [Activity](/docs/activity/). Cuando uno cuenta solo en un lugar, o funciona de forma distinta en los dos, su sección lo dice.
 
@@ -70,8 +68,6 @@ Aparece una vez por lista, y solo si los consejos y las notificaciones estaban l
 
 Cuando está activado, **cada acción sobre tus listas se registra en un hilo dedicado**, y tienes un rastro de quién hizo qué y cuándo. Activado por defecto. El hilo empieza con la lista: su primera línea dice quién la creó.
 
-Las listas de los canales de voz no tienen hilo de historial, porque Discord no permite hilos ahí: consulta [Canales de voz](/docs/known-limits/#voice-channels). Una sesión en la Activity va al hilo completa, una línea por cambio, cuando la lista vuelve al canal.
-
 ## Comportamiento
 
 Un menú desplegable con cuatro opciones: **Notificaciones push legibles**, **Mantener el estado tras la selección**, **Mencionar a los propietarios en listas nuevas** y **Aviso de novedades**. Deciden qué hace TTM cuando alguien actúa sobre una lista. Marca las que quieras activar: puedes marcar las cuatro, algunas o ninguna.
@@ -95,8 +91,6 @@ En la Activity, el panel de una tarea siempre funciona igual: tras una acción s
 ### Mencionar a los propietarios en listas nuevas
 
 Cuando alguien crea, importa o clona una lista, su primera notificación menciona a los propietarios de sus tareas: personas y roles, cada uno una vez, en el orden de la lista. Las menciones van en el texto plano de la notificación, así que Discord avisa a los propietarios.
-
-A quien ha creado la lista no se le menciona: ya lo sabe. Tampoco se menciona a @everyone, aunque sea propietario de una tarea: una lista nueva no avisa a todo el servidor.
 
 Activada por defecto, también en los servidores que añadieron TTM antes de que llegara esta opción. Una lista creada dentro de una sesión de la Activity menciona a sus propietarios en el resumen, cuando vuelve al canal. Consulta [Cuando se crea una lista](#when-a-list-is-created).
 
@@ -134,11 +128,7 @@ Desactivados por defecto. Cuando están desactivados, cada recordatorio es un **
 
 **Actívalos** para desbloquear **repeticiones e intervalos**. En el canal, la creación de un recordatorio usa entonces el flujo de dos pasos: una [tarjeta resumen](/docs/channel-tasks/#the-summary-card) más un formulario de repetición. En la Activity, los menús de repetición se suman a la fecha en el [panel del recordatorio](/docs/activity-list/#reminder). Consulta [Los campos de la repetición](/docs/reminders/#the-repetition-fields).
 
-Los recordatorios recurrentes son una función [Premium](/docs/premium/). En el plan Free este menú desplegable se muestra pero apagado, y su nota lo dice. Tu elección no se pierde: en Premium el menú desplegable vuelve como lo dejaste.
-
-El emoji Premium del título del grupo aparece en todos los servidores, también en los Premium: señala una función Premium, no una función ausente.
-
-Un recordatorio que *ya* es recurrente sigue llegando aunque el interruptor esté desactivado, o en el plan Free. Lo que todavía puedes cambiar: consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders).
+Los recordatorios recurrentes son una función [Premium](#premium): consulta Premium al final.
 
 ## Zona horaria
 
@@ -155,3 +145,25 @@ Define las reglas en *Ajustes del servidor → Integraciones → Team Tasks Mana
 <div class="callout"><div class="callout-t">Los webhooks tienen su propio comando</div>Los webhooks no se configuran desde este panel: usa <a href="/docs/config-webhook/"><code>/config webhook</code></a>. Qué hacen: consulta <a href="/docs/webhooks/">Webhooks</a>.</div>
 
 <div class="callout"><div class="callout-t">¿Buscas tus listas?</div>Este panel contiene los <em>ajustes</em>: cómo se comporta el bot. Para ver las listas que tiene este servidor y para eliminar, sellar o regenerar una, usa <code>/config lists</code>: consulta <a href="/docs/config-lists/">/config lists</a>.</div>
+
+## Límites y casos particulares
+
+### Quién puede abrirlo
+
+Por defecto, solo los miembros con el permiso *Gestionar servidor* pueden usar `/config app`, igual que el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
+
+### Historial y canales de voz
+
+Las listas de los canales de voz no tienen hilo de historial, porque Discord no permite hilos ahí: consulta [Canales de voz](/docs/known-limits/#voice-channels). Una sesión en la Activity va al hilo completa, una línea por cambio, cuando la lista vuelve al canal.
+
+### Menciones en listas nuevas
+
+A quien ha creado la lista no se le menciona: ya lo sabe. Tampoco se menciona a @everyone, aunque sea propietario de una tarea: una lista nueva no avisa a todo el servidor.
+
+### Premium
+
+Los recordatorios recurrentes son una función [Premium](/docs/premium/). En el plan Free este menú desplegable se muestra pero apagado, y su nota lo dice. Tu elección no se pierde: en Premium el menú desplegable vuelve como lo dejaste.
+
+El emoji Premium del título del grupo aparece en todos los servidores, también en los Premium: señala una función Premium, no una función ausente.
+
+Un recordatorio que *ya* es recurrente sigue llegando aunque el interruptor esté desactivado, o en el plan Free. Lo que todavía puedes cambiar: consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders-and-the-plan).

@@ -1,7 +1,7 @@
 ---
 title: "Editando uma lista à mão"
 description: "Edite uma lista escrevendo o texto dela, para mudar muitas coisas de uma vez ou colar uma lista de outro lugar. Para todo o resto, use os botões, que são mais simples e evitam erros."
-fonte: 5fca1369cd17
+fonte: db9e612e428a
 ---
 
 Esta página é para quando você prefere mudar o texto de uma lista por conta própria, em **Atualização em bloco** no canal ou em **Editar a lista** na Activity.
@@ -53,8 +53,6 @@ No formulário **Conteúdo** do painel de uma tarefa na Activity, proprietário,
 - **Espaços antes do traço fazem dela uma subtarefa** da tarefa acima. Uma tarefa com subtarefas vira um **grupo**.
 - **A primeira linha não pode ser uma subtarefa.**
 - **A caixa vem depois do traço**: `[]` para uma tarefa a fazer, `[X]` para uma concluída. Mude-a para marcar ou desmarcar a tarefa. Uma linha nova sem caixa é uma tarefa a fazer.
-- **O título** pode ter até 90 caracteres.
-- **A lista** pode ter até cerca de 4000 caracteres e 50 tarefas, subtarefas incluídas. Depois da beta, o plano Free permite 20 tarefas: veja [O que o Premium desbloqueia](/docs/premium/).
 
 ## Pessoas, cargos e canais pelo nome
 
@@ -224,7 +222,7 @@ Uma data do Discord no texto, como `<t:1765213200:F>`, não é um lembrete: ela 
 
 `1d` e `24h` não são a mesma coisa quando muda o horário de verão: `1d` mantém a mesma hora do dia, `24h` é exato e pode deslocar uma hora. Veja [Os campos da repetição](/docs/reminders/#the-repetition-fields).
 
-As regras são as do formulário do lembrete, inclusive quantos lembretes podem esperar ao mesmo tempo: veja [Limites conhecidos](/docs/known-limits/). Onde não se podem criar lembretes recorrentes novos, um trio com repetições acima de `0` só é aceito para um lembrete que a lista já tinha, dentro dos limites de [Lembretes repetidos](/docs/reminders/#repeating-reminders).
+As regras são as do formulário do lembrete, inclusive quantos lembretes podem esperar ao mesmo tempo: veja [Limites conhecidos](/docs/known-limits/). Onde não se podem criar lembretes recorrentes novos, um trio com repetições acima de `0` só é aceito para um lembrete que a lista já tinha, dentro dos limites de [Lembretes repetidos](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Estes lembretes não podem ser salvos**, e a mensagem diz qual tarefa corrigir:
 
@@ -287,13 +285,20 @@ Uma única tarefa pode combinar tudo isso:
 - @Ava: Revisar as notas de versão em #lancamentos, avisar @Moderadores quando terminar — dúvidas para [o responsável pela versão](mailto:release@example.com)
 ```
 
-## Quando o texto não pode ser salvo
+## Limites e casos particulares
+
+### Título e tamanho da lista
+
+- **O título** pode ter até 90 caracteres.
+- **A lista** pode ter até cerca de 4000 caracteres e 50 tarefas, subtarefas incluídas. Depois da beta, o plano Free permite 20 tarefas: veja [O que o Premium desbloqueia](/docs/premium/).
+
+### Quando o texto não pode ser salvo
 
 Se o TTM não consegue ler uma linha, ele mostra o seu texto de volta com uma **seta** em cada linha errada, de uma linha sem traço a um lembrete mal escrito. A mensagem diz o que escrever e leva à parte desta página que o explica.
 
 Fora isso, **uma mensagem lista todos os problemas de uma vez**, um por parágrafo: uma lista longa demais, um lembrete acima de um limite ou sem proprietário. Corrija todos e salve de novo.
 
-Um lembrete cujos avisos estão todos no passado não impede de salvar: ele continua na tarefa dele. Veja [Ler um lembrete na tarefa](/docs/reminders/#reading-a-reminder-on-the-task).
+Um lembrete cujos avisos estão todos no passado não impede de salvar: ele continua na tarefa dele. Veja [Ler um lembrete na tarefa](/docs/reminders/#past-reminders).
 
 Mais dois casos não salvam nada, e o TTM avisa:
 

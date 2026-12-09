@@ -1,14 +1,12 @@
 ---
 title: "/config webhook"
 description: "Crie os webhooks do seu servidor: a chamada HTTP, os tokens que ela pode levar e os endereços que o TTM aceita."
-fonte: eec4f9dea6c3
+fonte: 8b7b5eabf11c
 ---
 
 `/config webhook` cria os webhooks do seu servidor: a chamada HTTP que uma tarefa envia quando é concluída ou reaberta. O que um webhook faz e como vinculá-lo a uma tarefa: veja [Webhooks](/docs/webhooks/).
 
-Por padrão, só membros com a permissão *Gerenciar servidor* podem usar `/config webhook`, como o resto de `/config`. Veja [Quem pode abrir o /config](/docs/config/#who-can-open-config).
-
-Os webhooks são **Premium**, desbloqueados para todos os servidores durante a beta. Depois da beta, no plano Free os webhooks que você já tem continuam, e você ainda pode alterá-los ou excluí-los, mas não pode criar novos: veja [O que uma lista da beta mantém](/docs/beta/#what-a-beta-list-keeps).
+Os webhooks são um recurso [Premium](#premium): veja Premium no final.
 
 ## Criando um webhook
 
@@ -43,8 +41,6 @@ Um webhook é, na verdade, um **par de ações**, uma para a conclusão e outra 
 | **ver** | Mostra as duas. |
 | **editar** | Preenche a partir da ação de conclusão e sobrescreve as duas. |
 | **excluir** | Remove o webhook por inteiro, com todas as ações dele. |
-
-Cada servidor pode manter até **25** webhooks. Chegou ao teto? Exclua um que você não usa mais: o TTM lista todos no erro.
 
 Um webhook novo ainda não está vinculado a nenhuma tarefa: veja [Vinculando um webhook a uma tarefa](/docs/webhooks/#associating-a-webhook-with-a-task).
 
@@ -85,7 +81,21 @@ Body:
 }
 ```
 
-## Segurança
+## Limites e casos particulares
+
+### Quem pode abri-lo
+
+Por padrão, só membros com a permissão *Gerenciar servidor* podem usar `/config webhook`, como o resto de `/config`. Veja [Quem pode abrir o /config](/docs/config/#who-can-open-config).
+
+### Premium
+
+Os webhooks são **Premium**, desbloqueados para todos os servidores durante a beta. Depois da beta, no plano Free os webhooks que você já tem continuam, e você ainda pode alterá-los ou excluí-los, mas não pode criar novos: veja [O que uma lista da beta mantém](/docs/beta/#what-a-beta-list-keeps).
+
+### Número de webhooks
+
+Cada servidor pode manter até **25** webhooks. Chegou ao teto? Exclua um que você não usa mais: o TTM lista todos no erro.
+
+### Segurança
 
 Pela segurança de todos, o TTM só aceita **URLs `https` públicas**. Destinos internos ou não roteáveis — `localhost`, faixas de IP privadas, endereços link-local — são bloqueados.
 

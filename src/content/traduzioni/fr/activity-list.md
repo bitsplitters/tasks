@@ -1,7 +1,7 @@
 ---
 title: "Travailler sur une liste dans l'Activity"
 description: "Les cases, la première rangée, le panneau d'une tâche (Wizz, Contenu, Propriétaire, Tag, Rappel et Webhook) et qui modifie quoi."
-fonte: c354edae2b8f
+fonte: 1cb9a0df991a
 ---
 
 Dans l'Activity, la liste est une page à part : une case devant chaque tâche, une rangée de boutons en haut et un panneau pour chaque tâche. Les règles sont celles du salon : propriétaires, réglages du serveur, limites de l'offre. Ce que fait chaque fonctionnalité : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/), [Actions sur la liste](/docs/list-actions/).
@@ -26,8 +26,6 @@ Au-dessus de la rangée, **Accueil** t'emmène à l'[accueil du salon](/docs/act
 
 **Touche la case** devant une tâche pour la cocher, et touche-la de nouveau pour la rouvrir. Un groupe entraîne ses sous-tâches, et il est coché quand elles le sont toutes, comme dans le salon. Chaque tâche qui change déclenche son [webhook](#webhook), sous-tâches et groupe compris, comme dans le salon.
 
-Quand un cochage est refusé, une bulle sur la case t'en donne la raison : une tâche qui a un propriétaire ne peut être cochée que par son propriétaire, et par ceux qui ont *Gérer les messages* sur le salon (voir [Qui peut cocher une tâche](/docs/core-concepts/#who-can-tick-a-task)). Sur une tâche que quelqu'un d'autre modifie, la bulle dit qui.
-
 ## Le panneau d'une tâche
 
 <picture class="screen-steps" data-schermata="activity-task-reminder">
@@ -47,8 +45,6 @@ Tant que le panneau est ouvert, la tâche est verrouillée pour les autres : vo
 ## Wizz<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 **Touche-le** pour rappeler tout de suite sa tâche à son propriétaire : TTM envoie dans le salon de la liste un message qui le mentionne, avec la tâche. Il n'y a pas de deuxième couleur ni rien à enregistrer : le panneau dit *Wizz envoyé*, et la tâche reste comme elle était. Contrairement aux autres modifications, dont les mentions arrivent avec le récapitulatif de fin de session, le Wizz part tout de suite.
-
-Il faut une tâche avec un propriétaire, pas encore terminée : sans cela, le panneau le dit et n'envoie rien. Une tâche à toi ne reçoit pas de Wizz, puisqu'il sert à rappeler quelque chose à quelqu'un d'autre ; et la même personne peut en recevoir un toutes les 30 minutes dans une liste, comme dans le salon : voir [Wizz](/docs/channel-tasks/#nudge).
 
 ## Contenu<img class="inline-ic" src="/icons/task.png" alt="" />
 
@@ -72,8 +68,7 @@ Il faut une tâche avec un propriétaire, pas encore terminée : sans cela, le 
 
 Pour la donner à quelqu'un d'autre, touche son nom : il prend la place du tien. Une tâche qui a déjà un propriétaire l'affiche, et ne change que si tu choisis quelqu'un.
 
-- Une personne ou un rôle suffit sur toutes les offres.
-- Plusieurs personnes deviennent un rôle que TTM crée, sur Premium : voir [Les rôles que crée TTM](/docs/owners-and-tags/#the-roles-ttm-creates). Quand il manque quelque chose, **Enregistrer** reste éteint et le panneau dit pourquoi.
+Plusieurs personnes sur une tâche demandent Premium : voir [Premium](#premium).
 
 **Rouge** retire le propriétaire, et son rappel aussi : plus personne ne peut le recevoir. Si le rappel n'a pas encore été envoyé, le panneau te demande d'abord de confirmer.
 
@@ -101,17 +96,12 @@ Retire-les tous et **Enregistrer** retire tous les tags, comme le fait **Rouge**
 
 - Un **nouveau** rappel part de dix minutes à partir de maintenant, avec **Enregistrer** déjà activé.
 - Un rappel **existant** affiche ses valeurs. **Enregistrer** reste éteint tant que tu ne changes rien.
-- **Enregistrer** reste éteint pour une date passée, ou à moins de 5 minutes : *La date est déjà passée* te demande d'en choisir une nouvelle.
 
 Touche **Fuseau horaire** pour le choisir : cherche par ville, par pays, par un nom comme `Europe/Paris` ou par un décalage comme `+5:30`.
 
 - *Tes fuseaux horaires* liste ceux qui comptent pour toi : celui de cet appareil, le tien, celui du serveur.
 - Une ligne sous le champ te dit d'où vient le fuseau : le tien, celui de cet appareil ou celui du serveur, avec **Paramètres** pour choisir le tien. Un autre fuseau ne vaut que pour cette date : voir [Ton fuseau horaire](/docs/reminders/#your-time-zone).
 - *Sur cet appareil* affiche le même moment à l'heure de ton appareil, quand le fuseau est différent.
-
-Les trois menus de répétition apparaissent sur Premium, avec l'interrupteur des [rappels répétés](/docs/reminders/#repeating-reminders) activé, ou quand le rappel se répète déjà : voir [Les champs de la répétition](/docs/reminders/#the-repetition-fields).
-
-Une tâche cochée ne peut pas avoir de rappel. Sur une tâche sans propriétaire, le panneau dit qu'en enregistrant, tu en deviens le propriétaire.
 
 **Rouge** retire le rappel.
 
@@ -125,8 +115,6 @@ Les webhooks sont une fonctionnalité [Premium](/docs/premium/).
 
 **Bleu** liste les webhooks du serveur par leur nom, chacun avec le moment où il part : *à l'achèvement*, *à la réouverture* ou *toujours*. L'adresse ne s'affiche jamais. Choisis-en un, puis **Enregistrer**.
 
-Un webhook qui n'existe plus s'affiche en haut, marqué *n'existe plus*, pour que tu en choisisses un autre. Si le serveur n'en a aucun, le panneau dit qu'ils se créent avec [/config webhook](/docs/config-webhook/).
-
 **Rouge** retire le webhook de la tâche.
 
 ## Modifier la liste<img class="inline-ic" src="/icons/edit.png" alt="" />
@@ -138,8 +126,6 @@ Un webhook qui n'existe plus s'affiche en haut, marqué *n'existe plus*, pour qu
 **Modifier la liste** affiche le titre et chaque tâche sous forme de texte, dans le format expliqué dans [Modifier une liste à la main](/docs/writing-a-list/) : le même texte que la **Mise à jour groupée** du salon, lu selon les mêmes règles : personnes, rôles et salons par leur nom, dates de rappel dans ton fuseau horaire.
 
 Une ligne sous le texte explique comment ajouter quelqu'un de nouveau, et renvoie vers [Modifier une liste à la main](/docs/writing-a-list/#people-roles-and-channels-by-name). Change ce qu'il faut et enregistre.
-
-La liste est verrouillée pour les autres à partir de son ouverture jusqu'à ce que tu enregistres ou annules : **Annuler**, la ✕ et un appui en dehors la déverrouillent. Elle se ferme toute seule après 30 secondes sans activité. Si le texte ne peut pas être enregistré, les problèmes s'affichent dessous : voir [Quand le texte ne peut pas être enregistré](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
 ## Nettoyer la liste<img class="inline-ic" src="/icons/clean.png" alt="" /> et Tout rouvrir<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
@@ -155,7 +141,38 @@ La liste est verrouillée pour les autres à partir de son ouverture jusqu'à ce
 
 **Tout rouvrir** te demande de confirmer à chaque fois. **Nouvelle date**, dans la même fenêtre, déplace les rappels des tâches que tu rouvres. Rouvrir déclenche les webhooks de réouverture des tâches que tu rouvres. Ce que changent les deux actions : [Actions sur la liste](/docs/list-actions/).
 
-## Qui modifie quoi
+## Limites et cas particuliers
+
+### Quand une coche est refusée
+
+Quand un cochage est refusé, une bulle sur la case t'en donne la raison : une tâche qui a un propriétaire ne peut être cochée que par son propriétaire, et par ceux qui ont *Gérer les messages* sur le salon (voir [Qui peut cocher une tâche](/docs/core-concepts/#who-can-tick-a-task)). Sur une tâche que quelqu'un d'autre modifie, la bulle dit qui.
+
+### Qui peut recevoir un Wizz
+
+Il faut une tâche avec un propriétaire, pas encore terminée : sans cela, le panneau le dit et n'envoie rien. Une tâche à toi ne reçoit pas de Wizz, puisqu'il sert à rappeler quelque chose à quelqu'un d'autre ; et la même personne peut en recevoir un toutes les 30 minutes dans une liste, comme dans le salon : voir [Wizz](/docs/channel-tasks/#nudge).
+
+### Premium
+
+- Une personne ou un rôle suffit sur toutes les offres.
+- Plusieurs personnes deviennent un rôle que TTM crée, sur Premium : voir [Les rôles que crée TTM](/docs/owners-and-tags/#the-roles-ttm-creates). Quand il manque quelque chose, **Enregistrer** reste éteint et le panneau dit pourquoi.
+
+Les trois menus de répétition apparaissent sur Premium, avec l'interrupteur des [rappels répétés](/docs/reminders/#repeating-reminders-and-the-plan) activé, ou quand le rappel se répète déjà : voir [Les champs de la répétition](/docs/reminders/#the-repetition-fields).
+
+### Règles des rappels
+
+**Enregistrer** reste éteint pour une date passée, ou à moins de 5 minutes : *La date est déjà passée* te demande d'en choisir une nouvelle.
+
+Une tâche cochée ne peut pas avoir de rappel. Sur une tâche sans propriétaire, le panneau dit qu'en enregistrant, tu en deviens le propriétaire.
+
+### Webhooks qui n'existent plus
+
+Un webhook qui n'existe plus s'affiche en haut, marqué *n'existe plus*, pour que tu en choisisses un autre. Si le serveur n'en a aucun, le panneau dit qu'ils se créent avec [/config webhook](/docs/config-webhook/).
+
+### La liste pendant la modification
+
+La liste est verrouillée pour les autres à partir de son ouverture jusqu'à ce que tu enregistres ou annules : **Annuler**, la ✕ et un appui en dehors la déverrouillent. Elle se ferme toute seule après 30 secondes sans activité. Si le texte ne peut pas être enregistré, les problèmes s'affichent dessous : voir [Quand le texte ne peut pas être enregistré](/docs/writing-a-list/#when-the-text-cant-be-saved).
+
+### Qui modifie quoi
 
 <picture class="screen-steps" data-schermata="activity-lock">
   <img alt="Ce que voient les autres pendant que Sam modifie la tâche 4, Diffuser la finale : sa case est pâlie, et le pointeur est dessus. Puis la bulle blanche sur la case : @Sam est en train de modifier cette tâche : réessaie quand cette personne aura fini." />

@@ -1,7 +1,7 @@
 ---
 title: "Límites conocidos"
 description: "Los techos de listas, tareas, recordatorios y más: la mayoría vienen de Discord, y cómo trabajar dentro de ellos."
-fonte: 7f7c2ffe589c
+fonte: b6f65d96b0e5
 ---
 
 Team Tasks Manager funciona por completo dentro de Discord, así que la mayoría de los límites de abajo no son una decisión de TTM. Vienen de Discord. Por ejemplo: cuánto puede durar un mensaje, cuántos menús caben en un mensaje. Cuando un límite es de Discord, lo decimos.
@@ -46,7 +46,7 @@ TTM rechaza una lista de listas solo si no cabría ni con cada título reducido 
 | Antelación mínima de un recordatorio | **5 minutos** desde ahora | La fecha de inicio debe estar al menos cinco minutos en el futuro, para que el planificador tenga tiempo de recogerlo. |
 | Puntualidad de un recordatorio | en torno a **10 segundos** | Los recordatorios que vencen a la vez se reparten en un máximo de diez segundos, para respetar los límites de Discord. El recordatorio llega igualmente en el minuto correcto. |
 
-Las repeticiones solo se ofrecen con un plan que incluye recordatorios recurrentes, y solo cuando **Recordatorios recurrentes** está activado en [/config app](/docs/configuration/#recurring-reminders). Por defecto cada recordatorio es un evento único. Los recordatorios recurrentes que ya tienes siguen llegando en cualquier caso: consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders).
+Las repeticiones solo se ofrecen con un plan que incluye recordatorios recurrentes, y solo cuando **Recordatorios recurrentes** está activado en [/config app](/docs/configuration/#recurring-reminders). Por defecto cada recordatorio es un evento único. Los recordatorios recurrentes que ya tienes siguen llegando en cualquier caso: consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders-and-the-plan).
 
 ### Recordatorios por mensaje directo
 

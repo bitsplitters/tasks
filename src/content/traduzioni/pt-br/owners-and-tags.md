@@ -1,7 +1,7 @@
 ---
 title: "Proprietários e tags"
 description: "A quem uma tarefa pertence, quem ela menciona e os cargos que o TTM cria quando várias pessoas são donas de uma tarefa."
-fonte: 1da5b869d217
+fonte: 3f588843a0ee
 ---
 
 Uma tarefa pode ter um **proprietário** e várias **tags**. O proprietário é a quem a tarefa pertence: quem pode marcá-la e quem recebe o lembrete dela. As tags são os usuários e cargos mencionados na tarefa, por exemplo as pessoas a avisar quando ela for concluída.
@@ -22,8 +22,6 @@ O proprietário é a quem uma tarefa pertence: quem pode marcá-la e quem recebe
 - **Um cargo** — todos os que têm esse cargo são donos da tarefa, e qualquer um deles pode marcá-la. O lembrete é uma mensagem no canal da lista que menciona o cargo.
 - **Várias pessoas** — o TTM cria um cargo para elas e o torna o proprietário. Este é um recurso [Premium](/docs/premium/).
 
-Você não pode misturar pessoas e cargos, e pode escolher no máximo um cargo: uma tarefa tem um proprietário.
-
 **Uma tarefa para várias pessoas** funciona como uma tarefa de um cargo. O cargo se chama TTM1, TTM2 e assim por diante, e só as pessoas que você escolheu o têm. O TTM precisa da permissão *Gerenciar cargos* para criá-lo: veja [Os cargos que o TTM cria](#the-roles-ttm-creates).
 
 **Para pegar uma tarefa para você**, no canal: clique em **Proprietário** até ele ficar azul e depois escolha a tarefa sem escolher ninguém. Funciona em uma tarefa sem proprietário. Uma tarefa que já tem proprietário só muda se você escolher a si mesmo no menu: veja [Proprietário](/docs/channel-tasks/#owner).
@@ -42,7 +40,7 @@ Como o lembrete chega a uma pessoa ou a um cargo: veja [Como o lembrete chega](/
   <img alt="Tag, o terceiro botão da segunda linha, está azul, e Mia e o cargo Treinadores estão escolhidos no menu sob os botões. O seletor de marcação aberto acima dele diz Adicione-se ou escolha as tags: o ponteiro está em 4 Transmitir a final. Depois a lista, onde Transmitir a final termina com @Treinadores e @Mia." />
 </picture>
 
-Uma tag é um usuário ou um cargo mencionado na tarefa. Uma tarefa pode ter **até 25 tags**, pessoas e cargos juntos. As tags não mudam quem pode marcar a tarefa: elas dizem quem deve saber dela.
+Uma tag é um usuário ou um cargo mencionado na tarefa. As tags não mudam quem pode marcar a tarefa: elas dizem quem deve saber dela.
 
 Uma nova escolha de tags **substitui** a antiga: a tarefa fica marcada exatamente com as pessoas e os cargos que você escolheu. Para adicionar alguém, mantenha os outros na sua escolha. Remover as tags remove todas de uma vez.
 
@@ -52,7 +50,14 @@ O jeito de escolher é um pouco diferente nos dois lugares. No canal, uma config
 
 No texto de uma lista, uma tag é `@` e o nome, como `@Ava`, e o proprietário é o mesmo nome seguido de dois-pontos, `@Ava:`: veja [Editando uma lista à mão](/docs/writing-a-list/#owners-the-mention-with-a-colon).
 
-## Os cargos que o TTM cria
+## Limites e casos particulares
+
+### A escolha de proprietário e tags
+
+- Você não pode misturar pessoas e cargos, e pode escolher no máximo um cargo: uma tarefa tem um proprietário.
+- Uma tarefa pode ter **até 25 tags**, pessoas e cargos juntos.
+
+### Os cargos que o TTM cria
 
 Esta parte é para quem administra o servidor: o que o TTM faz com os cargos que cria para tarefas de várias pessoas, do que ele precisa e quando os exclui.
 
@@ -62,7 +67,7 @@ Quando você dá uma tarefa a várias pessoas, o TTM:
 - dá o cargo às pessoas que você escolheu, uma de cada vez;
 - torna o cargo o proprietário da tarefa.
 
-### Do que ele precisa
+#### Do que ele precisa
 
 O bot precisa da permissão *Gerenciar cargos*, e o link de convite a inclui. Sem ela, o TTM não cria nem exclui cargos. Em um servidor que adicionou o bot antes, um administrador pode ter que concedê-la ao cargo do bot. Faça isso em *Configurações do servidor → Cargos*, não em um canal.
 
@@ -72,7 +77,7 @@ Um servidor pode ter no máximo **250 cargos**: este é um limite do Discord. Qu
 
 Dar o cargo também leva tempo. O Discord deixa um bot fazer isso dez vezes a cada dez segundos, então 25 pessoas levam cerca de vinte segundos. Com mais de dez pessoas, o TTM avisa quanto tempo vai demorar.
 
-### Quando o TTM cria um cargo novo
+#### Quando o TTM cria um cargo novo
 
 **O TTM nunca muda um cargo depois de criá-lo.**
 
@@ -80,7 +85,7 @@ Dar o cargo também leva tempo. O Discord deixa um bot fazer isso dez vezes a ca
 - Escolher exatamente as mesmas pessoas do proprietário atual não muda nada.
 - No canal, com **Manter o estado após a seleção** ativado, a mesma seleção em várias tarefas seguidas reutiliza o cargo criado para a primeira tarefa.
 
-### Quando um cargo deixa de ser do TTM
+#### Quando um cargo deixa de ser do TTM
 
 O TTM se lembra dos cargos que cria e das pessoas a quem os deu. Um cargo continua sendo do TTM só enquanto estiver do jeito que o TTM o deixou:
 
@@ -96,7 +101,7 @@ Então, para manter um cargo para o seu servidor, **renomeie-o**. Assim você po
 
 O TTM vê *quantos* membros um cargo tem, mas não *quem* são. Então, se você trocar um membro por outro, o TTM não percebe: ele continua mostrando as pessoas a quem deu o cargo.
 
-### Quando o TTM exclui um cargo
+#### Quando o TTM exclui um cargo
 
 O TTM exclui um cargo que criou, também do servidor, quando as duas condições a seguir são verdadeiras:
 

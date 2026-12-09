@@ -1,7 +1,7 @@
 ---
 title: Du message à la tâche
 description: "Transforme un message en tâche d'une liste, ou en nouvelle liste, depuis le menu Applications du message."
-fonte: 42637c89519e
+fonte: 63895a854f8b
 ---
 
 Les plans naissent souvent dans le chat : quelqu'un écrit ce qu'il y a à faire et le message disparaît vers le haut. TTM transforme ce message en tâche, ou en liste entière, sans le recopier à la main. Fais un clic droit sur le message, ou appuie longuement dessus sur ton téléphone, puis ouvre **Applications** : tu y trouves **Ajouter à une liste** et **Créer une liste du message**.
@@ -26,9 +26,35 @@ La tâche est le texte du message :
 - **Avec un lien de retour.** La tâche se termine par *(link)* : clique dessus pour ouvrir le message. Dans **Mise à jour groupée**, on lit `[link](🔗1)`, comme tout autre [lien](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Comme elle a été écrite.** Un `@nom` tapé à la main, un `#` ou une date restent du texte : la tâche n'a ni propriétaire ni rappel. Les vraies mentions de personnes et de rôles deviennent des [tags](/docs/owners-and-tags/#tags) et personne n'est prévenu.
 - **Les dates Discord écrites en clair.** Une date Discord dans le message, comme `<t:1765213200:F>`, devient une date écrite dans ton fuseau horaire, pour ne pas disparaître.
-- **Jusqu'à 1000 caractères**, le maximum d'une tâche, lien compris. Un message plus long est raccourci avec «…» et un message que toi seul vois te le dit.
 
 La tâche n'a ni propriétaire ni rappel : ajoute-les avec la [deuxième rangée](/docs/channel-tasks/#the-second-row) sous la liste. La [notification](/docs/configuration/#notification-mode) part comme pour toute modification de la liste. Avec la timeline allumée, une ligne dans le fil de la liste dit qui a ajouté une tâche depuis un message.
+
+## Créer une liste du message<img class="inline-ic" src="/icons/task_list.png" alt="" />
+
+<picture class="screen-steps" data-schermata="from-message-new">
+  <img alt="Le message de Leo dans Discord, un titre et une liste avec une sous-tâche, avec son menu ouvert : Applications est en surbrillance et le pointeur est sur Créer une liste du message. Puis le formulaire Crée ta liste d'activités, rempli avec le message : le titre Tournoi du samedi et une tâche par ligne, la sous-tâche en retrait et le lien de retour vers le message sur la première tâche." />
+</picture>
+
+Le message devient une nouvelle liste, une tâche par ligne.
+
+Le formulaire de création de `/creer-liste` s'ouvre, rempli avec le message. Corrige ce qu'il faut et envoie : la liste apparaît dans le salon, comme avec `/creer-liste`. Le formulaire s'ouvre tout de suite, même si ton serveur montre d'abord l'explication : le texte y est déjà.
+
+Comment le formulaire est rempli :
+
+- **Le titre.** Si le message a plusieurs lignes et que la première n'est pas un élément de liste, la première ligne devient le titre, sans les deux-points à la fin. Sinon le titre est vide : écris-en un, le formulaire l'exige.
+- **Les tâches.** Chaque autre ligne non vide devient une tâche. Les puces `*` et `•` et les numéros `1.` et `1)` deviennent un tiret `-` ; une ligne qui n'en a pas en reçoit un.
+- **Les sous-tâches.** Un élément en retrait devient une sous-tâche de celui du dessus, comme dans [Tâches et sous-tâches](/docs/writing-a-list/#tasks-and-subtasks). La première tâche ne peut pas être une sous-tâche.
+- **Les titres et les citations** perdent leur signe. Les lignes vides disparaissent.
+- **Les mentions** de personnes et de rôles deviennent des tags. Une mention suivie de deux-points en début de ligne, comme `@Ava : réserver la salle`, fait de cette personne le [propriétaire](/docs/writing-a-list/#owners-the-mention-with-a-colon) : vérifie-le dans le formulaire avant d'enregistrer.
+- **Le lien de retour** vers le message termine la première tâche.
+
+## Limites et cas particuliers
+
+### Limites de longueur
+
+- **Jusqu'à 1000 caractères**, le maximum d'une tâche, lien compris. Un message plus long est raccourci avec «…» et un message que toi seul vois te le dit.
+- Un titre de plus de 90 caractères est raccourci.
+- Le texte s'arrête à la dernière ligne entière qui tient dans les 4000 caractères du formulaire. Les autres limites d'une liste, 50 tâches et la longueur d'un message, sont vérifiées à l'enregistrement, avec leurs messages habituels.
 
 ### Quand rien n'est ajouté
 
@@ -43,27 +69,6 @@ TTM te dit pourquoi, dans un message que toi seul vois :
 - **La liste n'existe plus** : elle a été supprimée ou scellée après que le menu l'a montrée.
 - **Le menu a expiré.** Il dure 15 minutes : utilise de nouveau **Ajouter à une liste** sur le message.
 - **Tu ne peux pas utiliser TTM dans ce salon**, à cause des [permissions](/docs/configuration/#sync-permissions) du serveur.
-
-## Créer une liste du message<img class="inline-ic" src="/icons/task_list.png" alt="" />
-
-<picture class="screen-steps" data-schermata="from-message-new">
-  <img alt="Le message de Leo dans Discord, un titre et une liste avec une sous-tâche, avec son menu ouvert : Applications est en surbrillance et le pointeur est sur Créer une liste du message. Puis le formulaire Crée ta liste d'activités, rempli avec le message : le titre Tournoi du samedi et une tâche par ligne, la sous-tâche en retrait et le lien de retour vers le message sur la première tâche." />
-</picture>
-
-Le message devient une nouvelle liste, une tâche par ligne.
-
-Le formulaire de création de `/creer-liste` s'ouvre, rempli avec le message. Corrige ce qu'il faut et envoie : la liste apparaît dans le salon, comme avec `/creer-liste`. Le formulaire s'ouvre tout de suite, même si ton serveur montre d'abord l'explication : le texte y est déjà.
-
-Comment le formulaire est rempli :
-
-- **Le titre.** Si le message a plusieurs lignes et que la première n'est pas un élément de liste, la première ligne devient le titre, sans les deux-points à la fin. Sinon le titre est vide : écris-en un, le formulaire l'exige. Un titre de plus de 90 caractères est raccourci.
-- **Les tâches.** Chaque autre ligne non vide devient une tâche. Les puces `*` et `•` et les numéros `1.` et `1)` deviennent un tiret `-` ; une ligne qui n'en a pas en reçoit un.
-- **Les sous-tâches.** Un élément en retrait devient une sous-tâche de celui du dessus, comme dans [Tâches et sous-tâches](/docs/writing-a-list/#tasks-and-subtasks). La première tâche ne peut pas être une sous-tâche.
-- **Les titres et les citations** perdent leur signe. Les lignes vides disparaissent.
-- **Les mentions** de personnes et de rôles deviennent des tags. Une mention suivie de deux-points en début de ligne, comme `@Ava : réserver la salle`, fait de cette personne le [propriétaire](/docs/writing-a-list/#owners-the-mention-with-a-colon) : vérifie-le dans le formulaire avant d'enregistrer.
-- **Le lien de retour** vers le message termine la première tâche.
-
-Le texte s'arrête à la dernière ligne entière qui tient dans les 4000 caractères du formulaire. Les autres limites d'une liste, 50 tâches et la longueur d'un message, sont vérifiées à l'enregistrement, avec leurs messages habituels.
 
 ### Quand le formulaire ne s'ouvre pas
 

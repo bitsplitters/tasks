@@ -1,7 +1,7 @@
 ---
 title: Riferimento dei comandi
 description: Tutti gli slash command in un posto solo, con la pagina che li spiega. Gran parte di TTM vive nei pulsanti, non nei comandi.
-fonte: d18b80a35c43
+fonte: 6d08b97fcf8d
 ---
 
 TTM tiene i comandi al minimo: una volta creata una lista, fai tutto con pulsanti e menu. Per eseguire un comando, scrivi `/` nella casella dei messaggi e sceglilo. Puoi anche aprire l'**Avvio app** nella barra dei messaggi e scegliere **Team Tasks Manager** sotto *App su questo server*.
@@ -32,17 +32,6 @@ Per creare una lista da zero, vedi [Crea la tua prima lista](/docs/getting-start
 Con **`file`**, allega il file `.txt` che ti dà il **Download** di una lista. Ha il nome della lista e può arrivare da un altro server. TTM ricostruisce allora la lista dal file invece di aprire la form di creazione.
 
 La lista torna con i suoi task e il loro stato, i proprietari, i tag, i promemoria e i webhook. Come ogni lista nuova, richiede un posto libero nel tuo piano (vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work)).
-
-TTM rifiuta subito un file che non sia un `.txt` o che pesi più di **64 KB**. Negli altri casi TTM legge il file. Se qualcosa non torna, TTM non crea niente ed elenca tutti i problemi in un solo messaggio, ognuno con la sua riga o il suo task:
-
-- **Il formato** — il file non è testo UTF-8 o non inizia con `#!ttm/1`. Il titolo manca.
-
-  Una riga non è un task, oppure un promemoria è scritto in mesi (`M`) o scritto male. Un webhook è collegato a un task senza testo, la lista inizia con un subtask o non ci sono task.
-- **La dimensione** — la lista è troppo lunga per un messaggio o ha più task di quanti ne possa contenere una lista o ne consenta il tuo piano.
-- **I promemoria** — un promemoria non ha un proprietario, non ha una data e ha una distanza pari a zero, oppure si ripete più volte di quanto consenta il tuo piano. Un promemoria ricorrente viene rifiutato dove non se ne possono creare di nuovi (vedi [Promemoria](/docs/reminders/#repeating-reminders)). Ci sarebbero troppi promemoria in attesa nello stesso momento.
-- **Questo server** — un ruolo, un canale o un webhook del file non esiste qui oppure un utente del file non è un membro.
-
-I promemoria i cui avvisi sono tutti nel passato non sono un problema: tornano sui loro task e non inviano più nulla.
 
 → Vedi [Riusa una lista ovunque](/docs/tips/#reuse-a-list-anywhere).
 
@@ -84,10 +73,6 @@ Sotto il testo, **Server Discord** apre il nostro server di supporto e **Note di
 
 Tornando indietro trovi ogni versione dalla prima, la 1.0.0, ciascuna con il giorno in cui è uscita. Funziona solo nei server e non richiede permessi.
 
-Quando ci sono novità che nessuno nel tuo server ha ancora letto, l'ultima riga dei pannelli del bot lo dice, al posto del solito piè di pagina: in `/help` (tranne la Home), nella Guida, in `/config app` e nella spiegazione che mostra `/crea-lista`. **Altro** e la Home di `/help` non hanno la riga: la novità è già lì, con il tuo *Da leggere* o *Letta*.
-
-Appena qualcuno nel server apre `/news`, la riga sparisce per tutti. Un server che aggiunge TTM dopo una novità non ottiene la riga: la novità è in `/news`.
-
 ## Da un messaggio
 
 Due comandi non si scrivono: stanno nel menu di un messaggio. Fai click destro su un messaggio, o tienilo premuto sul telefono, poi apri **App**:
@@ -122,3 +107,24 @@ Anche i due comandi nel menu di un messaggio sono tradotti:
 | Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
 | Français | **Ajouter à une liste** | **Créer une liste du message** |
 | Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |
+
+## Limiti e casi particolari
+
+### File che TTM rifiuta
+
+TTM rifiuta subito un file che non sia un `.txt` o che pesi più di **64 KB**. Negli altri casi TTM legge il file. Se qualcosa non torna, TTM non crea niente ed elenca tutti i problemi in un solo messaggio, ognuno con la sua riga o il suo task:
+
+- **Il formato** — il file non è testo UTF-8 o non inizia con `#!ttm/1`. Il titolo manca.
+
+  Una riga non è un task, oppure un promemoria è scritto in mesi (`M`) o scritto male. Un webhook è collegato a un task senza testo, la lista inizia con un subtask o non ci sono task.
+- **La dimensione** — la lista è troppo lunga per un messaggio o ha più task di quanti ne possa contenere una lista o ne consenta il tuo piano.
+- **I promemoria** — un promemoria non ha un proprietario, non ha una data e ha una distanza pari a zero, oppure si ripete più volte di quanto consenta il tuo piano. Un promemoria ricorrente viene rifiutato dove non se ne possono creare di nuovi (vedi [Promemoria](/docs/reminders/#repeating-reminders-and-the-plan)). Ci sarebbero troppi promemoria in attesa nello stesso momento.
+- **Questo server** — un ruolo, un canale o un webhook del file non esiste qui oppure un utente del file non è un membro.
+
+I promemoria i cui avvisi sono tutti nel passato non sono un problema: tornano sui loro task e non inviano più nulla.
+
+### La riga delle news non lette
+
+Quando ci sono novità che nessuno nel tuo server ha ancora letto, l'ultima riga dei pannelli del bot lo dice, al posto del solito piè di pagina: in `/help` (tranne la Home), nella Guida, in `/config app` e nella spiegazione che mostra `/crea-lista`. **Altro** e la Home di `/help` non hanno la riga: la novità è già lì, con il tuo *Da leggere* o *Letta*.
+
+Appena qualcuno nel server apre `/news`, la riga sparisce per tutti. Un server che aggiunge TTM dopo una novità non ottiene la riga: la novità è in `/news`.

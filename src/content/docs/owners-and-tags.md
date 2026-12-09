@@ -24,8 +24,6 @@ The owner is who a task belongs to: who can tick it, and who gets its reminder. 
 - **One role** — everyone with that role owns the task, and any of them can tick it. Its reminder is a message in the list's channel that mentions the role.
 - **Several people** — TTM creates a role for them and makes it the owner. This is a [Premium](/docs/premium/) feature.
 
-You can't mix people and roles, and you can pick one role at most: a task has one owner.
-
 **A task for several people** works like a task owned by a role. The role is called TTM1, TTM2 and so on, and only the people you picked have it. TTM needs the *Manage Roles* permission to create it: see [The roles TTM creates](#the-roles-ttm-creates).
 
 **To take a task yourself**, in the channel: click **Owner** until it turns blue, then pick the task without choosing anyone. It works on a task with no owner. A task that already has one changes only if you choose yourself in the menu: see [Owner](/docs/channel-tasks/#owner).
@@ -44,7 +42,7 @@ How the reminder reaches a person or a role: see [How the reminder arrives](/doc
   <img alt="Tag, the third button of the second row, is blue, and Mia and the Coaches role are chosen in the menu under the buttons. The check selector open above says Tag yourself or choose the tags: the pointer is on 4 Stream the final. Then the list, where Stream the final ends with @Coaches and @Mia." />
 </picture>
 
-A tag is a user or a role mentioned on the task. A task can carry **up to 25 tags**, people and roles together. Tags don't change who can tick the task: they say who should know about it.
+A tag is a user or a role mentioned on the task. Tags don't change who can tick the task: they say who should know about it.
 
 A new choice of tags **replaces** the old one: the task is tagged with exactly the people and roles you chose. To add someone, keep the others in your choice. Removing the tags removes all of them at once.
 
@@ -54,7 +52,14 @@ How you choose them differs a little between the two places. In the channel, a s
 
 In the text of a list, a tag is `@` and the name, such as `@Ava`, and the owner is the same name followed by a colon, `@Ava:`: see [Editing a list by hand](/docs/writing-a-list/#owners-the-mention-with-a-colon).
 
-## The roles TTM creates
+## Limits and special cases
+
+### Owner and tag choices
+
+- You can't mix people and roles, and you can pick one role at most: a task has one owner.
+- A task can carry **up to 25 tags**, people and roles together.
+
+### The roles TTM creates
 
 This part is for whoever manages the server: what TTM does with the roles it creates for tasks of several people, what it needs, and when it deletes them.
 
@@ -64,7 +69,7 @@ When you give a task to several people, TTM:
 - gives the role to the people you picked, one at a time;
 - makes the role the owner of the task.
 
-### What it needs
+#### What it needs
 
 The bot needs the *Manage Roles* permission, and the invite link includes it. Without it, TTM neither creates nor deletes roles. On a server that added the bot before, an admin may have to grant it to the bot's role. Do it in *Server Settings → Roles*, not on a channel.
 
@@ -74,7 +79,7 @@ A server can have at most **250 roles**: this is a Discord limit. When the serve
 
 Giving the role also takes time. Discord lets a bot do it ten times every ten seconds, so 25 people take about twenty seconds. With more than ten people, TTM tells you how long it will take.
 
-### When TTM creates a new role
+#### When TTM creates a new role
 
 **TTM never changes a role once it has created it.**
 
@@ -82,7 +87,7 @@ Giving the role also takes time. Discord lets a bot do it ten times every ten se
 - Picking exactly the same people as the current owner changes nothing.
 - In the channel, with **Keep the state after a selection** on, the same selection on several tasks in a row reuses the role created for the first task.
 
-### When a role stops being TTM's
+#### When a role stops being TTM's
 
 TTM remembers the roles it creates and the people it gave them to. A role stays TTM's only while it looks the way TTM left it:
 
@@ -98,7 +103,7 @@ So, to keep a role for your server, **rename it**. Then you can use it anywhere.
 
 TTM can see *how many* members a role has, but not *who* they are. So if you swap one member for another, TTM can't tell: it keeps showing the people it gave the role to.
 
-### When TTM deletes a role
+#### When TTM deletes a role
 
 TTM deletes a role it created, from the server too, when both of these are true:
 

@@ -1,7 +1,7 @@
 ---
 title: "Bekannte Grenzen"
 description: "Die Obergrenzen für Listen, Aufgaben, Erinnerungen und mehr: Die meisten kommen von Discord selbst, und so arbeitest du damit."
-fonte: 7f7c2ffe589c
+fonte: b6f65d96b0e5
 ---
 
 Team Tasks Manager arbeitet komplett innerhalb von Discord, deshalb sind die meisten Grenzen unten nicht die Entscheidung von TTM. Sie kommen von Discord selbst. Zum Beispiel: wie lang eine Nachricht sein darf, wie viele Menüs in eine Nachricht passen. Wo eine Grenze von Discord kommt, sagen wir es dazu.
@@ -46,7 +46,7 @@ TTM lehnt eine Liste von Listen nur ab, wenn sie nicht einmal mit jedem Titel au
 | Wie bald eine Erinnerung ausgelöst werden kann | **5 Minuten** ab jetzt | Das Startdatum muss mindestens fünf Minuten in der Zukunft liegen, damit der Scheduler Zeit hat, sie aufzunehmen. |
 | Wie pünktlich eine Erinnerung ist | innerhalb von etwa **10 Sekunden** | Gleichzeitig fällige Erinnerungen werden auf bis zu zehn Sekunden verteilt, um innerhalb der Rate-Limits von Discord zu bleiben. Die Erinnerung kommt trotzdem in der richtigen Minute an. |
 
-Wiederholungen gibt es nur in einem Tarif, der wiederkehrende Erinnerungen enthält, und nur, wenn **Wiederkehrende Erinnerungen** in [/config app](/docs/configuration/#recurring-reminders) eingeschaltet ist. Standardmäßig ist jede Erinnerung ein Einzelereignis. Wiederkehrende Erinnerungen, die du schon hast, werden in jedem Fall weiter ausgelöst: siehe [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders).
+Wiederholungen gibt es nur in einem Tarif, der wiederkehrende Erinnerungen enthält, und nur, wenn **Wiederkehrende Erinnerungen** in [/config app](/docs/configuration/#recurring-reminders) eingeschaltet ist. Standardmäßig ist jede Erinnerung ein Einzelereignis. Wiederkehrende Erinnerungen, die du schon hast, werden in jedem Fall weiter ausgelöst: siehe [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders-and-the-plan).
 
 ### Erinnerungen per Direktnachricht
 

@@ -1,7 +1,7 @@
 ---
 title: "Propriétaires et tags"
 description: "À qui appartient une tâche, qui elle mentionne, et les rôles que TTM crée quand plusieurs personnes possèdent une tâche."
-fonte: 1da5b869d217
+fonte: 3f588843a0ee
 ---
 
 Une tâche peut avoir un **propriétaire** et plusieurs **tags**. Le propriétaire est celui ou celle à qui la tâche appartient : la personne qui peut la cocher et qui reçoit son rappel. Les tags sont les utilisateurs et les rôles mentionnés sur la tâche, par exemple les personnes à prévenir quand elle est terminée.
@@ -22,8 +22,6 @@ Le propriétaire est celui ou celle à qui une tâche appartient : la personne 
 - **Un rôle** : tous les membres de ce rôle possèdent la tâche, et n'importe lequel peut la cocher. Son rappel est un message dans le salon de la liste qui mentionne le rôle.
 - **Plusieurs personnes** : TTM crée un rôle pour elles et en fait le propriétaire. C'est une fonctionnalité [Premium](/docs/premium/).
 
-Tu ne peux pas mélanger personnes et rôles, et tu ne peux choisir qu'un seul rôle : une tâche a un seul propriétaire.
-
 **Une tâche pour plusieurs personnes** fonctionne comme une tâche possédée par un rôle. Le rôle s'appelle TTM1, TTM2 et ainsi de suite, et seules les personnes que tu as choisies l'ont. TTM a besoin de la permission *Gérer les rôles* pour le créer : voir [Les rôles que TTM crée](#the-roles-ttm-creates).
 
 **Pour prendre une tâche toi-même**, dans le salon : clique sur **Propriétaire** jusqu'à ce qu'il devienne bleu, puis choisis la tâche sans choisir personne. Ça marche sur une tâche sans propriétaire. Une tâche qui en a déjà un ne change que si tu te choisis toi-même dans le menu : voir [Propriétaire](/docs/channel-tasks/#owner).
@@ -42,7 +40,7 @@ Comment le rappel atteint une personne ou un rôle : voir [Comment le rappel ar
   <img alt="Tag, le troisième bouton de la deuxième rangée, est bleu, et Mia et le rôle Coachs sont choisis dans le menu sous les boutons. Le menu de cochage ouvert au-dessus indique Ajoute-toi ou choisis les tags : le pointeur est sur 4 Diffuser la finale. Puis la liste, où Diffuser la finale se termine par @Coachs et @Mia." />
 </picture>
 
-Un tag est un utilisateur ou un rôle mentionné sur la tâche. Une tâche peut porter **jusqu'à 25 tags**, personnes et rôles confondus. Les tags ne changent pas qui peut cocher la tâche : ils disent qui doit être au courant.
+Un tag est un utilisateur ou un rôle mentionné sur la tâche. Les tags ne changent pas qui peut cocher la tâche : ils disent qui doit être au courant.
 
 Un nouveau choix de tags **remplace** l'ancien : la tâche est taguée avec exactement les personnes et les rôles que tu as choisis. Pour ajouter quelqu'un, garde les autres dans ton choix. Retirer les tags les retire tous d'un coup.
 
@@ -52,7 +50,14 @@ La façon de les choisir diffère un peu entre les deux endroits. Dans le salon,
 
 Dans le texte d'une liste, un tag s'écrit `@` suivi du nom, comme `@Ava`, et le propriétaire est le même nom suivi de deux-points, `@Ava:` : voir [Modifier une liste à la main](/docs/writing-a-list/#owners-the-mention-with-a-colon).
 
-## Les rôles que TTM crée
+## Limites et cas particuliers
+
+### Le choix du propriétaire et des tags
+
+- Tu ne peux pas mélanger personnes et rôles, et tu ne peux choisir qu'un seul rôle : une tâche a un seul propriétaire.
+- Une tâche peut porter **jusqu'à 25 tags**, personnes et rôles confondus.
+
+### Les rôles que TTM crée
 
 Cette partie s'adresse à ceux qui gèrent le serveur : ce que TTM fait des rôles qu'il crée pour les tâches de plusieurs personnes, ce dont il a besoin, et quand il les supprime.
 
@@ -62,7 +67,7 @@ Quand tu donnes une tâche à plusieurs personnes, TTM :
 - donne le rôle aux personnes que tu as choisies, une par une ;
 - fait du rôle le propriétaire de la tâche.
 
-### Ce dont il a besoin
+#### Ce dont il a besoin
 
 Le bot a besoin de la permission *Gérer les rôles*, et le lien d'invitation l'inclut. Sans elle, TTM ne crée ni ne supprime de rôles. Sur un serveur qui a ajouté le bot avant, un administrateur devra peut-être l'accorder au rôle du bot. Fais-le dans *Paramètres du serveur → Rôles*, pas sur un salon.
 
@@ -72,7 +77,7 @@ Un serveur peut avoir au maximum **250 rôles** : c'est une limite de Discord. 
 
 Donner le rôle prend aussi du temps. Discord permet à un bot de le faire dix fois toutes les dix secondes, donc 25 personnes prennent environ vingt secondes. Avec plus de dix personnes, TTM te dit combien de temps ça va prendre.
 
-### Quand TTM crée un nouveau rôle
+#### Quand TTM crée un nouveau rôle
 
 **TTM ne modifie jamais un rôle une fois qu'il l'a créé.**
 
@@ -80,7 +85,7 @@ Donner le rôle prend aussi du temps. Discord permet à un bot de le faire dix f
 - Choisir exactement les mêmes personnes que le propriétaire actuel ne change rien.
 - Dans le salon, avec **Conserver l'état après la sélection** activé, la même sélection sur plusieurs tâches de suite réutilise le rôle créé pour la première tâche.
 
-### Quand un rôle cesse d'être à TTM
+#### Quand un rôle cesse d'être à TTM
 
 TTM se souvient des rôles qu'il crée et des personnes à qui il les a donnés. Un rôle ne reste à TTM que tant qu'il a l'aspect que TTM lui a laissé :
 
@@ -96,7 +101,7 @@ Donc, pour garder un rôle pour ton serveur, **renomme-le**. Tu peux alors l'uti
 
 TTM peut voir *combien* de membres a un rôle, mais pas *qui* ils sont. Donc si tu remplaces un membre par un autre, TTM ne peut pas le savoir : il continue d'afficher les personnes à qui il a donné le rôle.
 
-### Quand TTM supprime un rôle
+#### Quand TTM supprime un rôle
 
 TTM supprime un rôle qu'il a créé, y compris sur le serveur, quand ces deux conditions sont réunies :
 

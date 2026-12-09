@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Consulta todas las listas del servidor, sella o elimina las que ya has terminado, o recupera una cuyo mensaje se borró por error."
-fonte: 4702620577b8
+fonte: 3a0532e9e7d6
 ---
 
 Ejecuta el comando:
@@ -12,15 +12,9 @@ Ejecuta el comando:
 
 Abre un panel privado, que solo ves tú, con **todas las listas que aún tiene este servidor**. Cada lista tiene una fila: el nombre de la lista y el canal en el que vive, como enlace en el que se puede hacer clic.
 
-Una lista que ocupa una de las plazas de tu plan se marca como **en uso** junto a su canal. Cuando necesites liberar una plaza, esas son las listas que sellar o eliminar.
-
-Durante la beta no hay límite, así que ninguna lista se marca. Cómo ocupa una lista una plaza: consulta [Cómo funcionan las tres plazas](/docs/premium/#how-the-three-places-work).
-
 Una lista en la que alguien está trabajando en la [Activity](/docs/activity/) se marca como **en la Activity**. Aún puedes regenerarla, sellarla o eliminarla, y la confirmación te avisa antes: consulta [Qué se queda en el canal](/docs/activity/#what-stays-in-the-channel).
 
 Las [listas de listas](/docs/lists-of-lists/) van primero, por título, marcadas **📋 lista de listas**. Puedes regenerarlas o eliminarlas, pero no sellarlas: su botón se salta **Sellar**.
-
-Por defecto, solo los miembros con el permiso *Gestionar servidor* pueden usar `/config lists`, como el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 ## Un botón, cuatro estados
 
@@ -47,8 +41,6 @@ Cada una de ellas viene con su motivo, por ejemplo una lista que ya no existe, o
 
 **Cancelar** cierra el panel y no hace nada. Tus elecciones sobreviven a un cambio de página: la cabecera te dice cuántas has marcado en otras páginas, y la confirmación las incluye.
 
-Las elecciones de la página que tienes delante viven en el propio panel, así que nunca caducan mientras lo piensas. Las de otras páginas se recuerdan durante una hora desde la última vez que tocas el panel.
-
 ## Regenerar<img class="inline-ic" src="/icons/refresh.png" alt="" />
 
 Vuelve a publicar la lista, en su canal original, con el mismo contenido: tareas, propietarios, etiquetas y recordatorios. Úsalo cuando el mensaje de la lista se borró por error: los datos seguían ahí, solo faltaba el mensaje.
@@ -70,10 +62,6 @@ Para una lista que has terminado pero quieres conservar como registro. La lista 
 
 El historial de actividad se queda donde está. Sellar no se puede deshacer: si puede que quieras reutilizar la lista, descárgala antes de sellarla.
 
-La notificación en el canal y la línea del historial siguen las opciones de tu servidor: con las dos desactivadas, nada registra quién selló la lista.
-
-Una lista cuyo mensaje ya no existe **no se puede sellar**: no queda ningún registro que conservar. Aparece en el resumen entre las que no se hicieron, con el motivo, y el resto del bloque se ejecuta igualmente. Para quitarla, márcala en rojo para **eliminarla**.
-
 Es el mismo sellado que obtienes con **Sellar** en el panel **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> de una lista.
 
 ## Eliminar<img class="inline-ic" src="/icons/delete.png" alt="" />
@@ -84,6 +72,28 @@ Es la misma eliminación que obtienes con **Eliminar** en el panel **Más** <img
 
 <div class="callout"><div class="callout-t">¿Por qué el bot no sabe qué listas están muertas?</div>Distinguir una lista viva de una eliminada significa preguntarle a Discord por cada lista, cada vez que se abre el panel. TTM no lo hace: te muestra lo que existe y enlaza cada canal, para que mires tú mismo. Adivinar a partir del silencio es justo como se destruyen datos por accidente.</div>
 
-## Si la base de datos no está disponible
+## Límites y casos particulares
+
+### Plazas de tu plan
+
+Una lista que ocupa una de las plazas de tu plan se marca como **en uso** junto a su canal. Cuando necesites liberar una plaza, esas son las listas que sellar o eliminar.
+
+Durante la beta no hay límite, así que ninguna lista se marca. Cómo ocupa una lista una plaza: consulta [Cómo funcionan las tres plazas](/docs/premium/#how-the-three-places-work).
+
+### Quién puede abrirlo
+
+Por defecto, solo los miembros con el permiso *Gestionar servidor* pueden usar `/config lists`, como el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
+
+### Las elecciones entre páginas
+
+Las elecciones de la página que tienes delante viven en el propio panel, así que nunca caducan mientras lo piensas. Las de otras páginas se recuerdan durante una hora desde la última vez que tocas el panel.
+
+### Al sellar
+
+La notificación en el canal y la línea del historial siguen las opciones de tu servidor: con las dos desactivadas, nada registra quién selló la lista.
+
+Una lista cuyo mensaje ya no existe **no se puede sellar**: no queda ningún registro que conservar. Aparece en el resumen entre las que no se hicieron, con el motivo, y el resto del bloque se ejecuta igualmente. Para quitarla, márcala en rojo para **eliminarla**.
+
+### Si la base de datos no está disponible
 
 Si la base de datos no está disponible, el comando se niega a abrirse y lo dice. Cada fila de ese panel sale de la base de datos. Una eliminación que no pudiera quitar los datos dejaría recordatorios llegando de una lista que ya no aparece en ningún sitio.

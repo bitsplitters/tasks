@@ -1,7 +1,7 @@
 ---
 title: "A Activity"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: 7a781bf8197b
+fonte: 65d9df36c111
 ---
 
 Experimente o modo Activity: mais fluido e livre dos limites dos canais de texto, ideal para sessões de trabalho mais longas ou colaborativas.
@@ -27,17 +27,6 @@ O Iniciador de apps e a chamada de voz abrem o início do canal, com todas as li
 
 Aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, o primeiro botão da [primeira linha](/docs/the-task-list/#row-1--acts-on-the-whole-list), em um canal de texto ou no chat de um canal de voz. Uma lista mais antiga recebe o botão na primeira vez que muda.
 
-Se a janela não conectar em 30 segundos, o TTM avisa você e a lista continua no canal.
-
-### Quando a lista não abre
-
-O botão segue as regras do resto da lista, como as [permissões sincronizadas](/docs/configuration/#sync-permissions) no `/config app`. O TTM também recusa, em uma mensagem que só você vê:
-
-- sem a permissão *Usar atividades* do Discord no canal, que um administrador concede em *Permissões* do canal;
-- enquanto o banco de dados não responde;
-- enquanto alguém está editando a lista no canal: veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked);
-- quando o seu plano não tem uma vaga livre: veja [Como funcionam as três vagas](/docs/premium/#how-the-three-places-work).
-
 ## Entrar com os outros
 
 <picture class="screen-steps" data-schermata="activity-join">
@@ -47,8 +36,6 @@ O botão segue as regras do resto da lista, como as [permissões sincronizadas](
 Enquanto uma lista está na Activity, a mensagem dela mantém um único botão, **Entrar na Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, e a última linha diz <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Estão trabalhando nesta lista na Activity*. O **Participar** do Discord, no perfil de quem está dentro, também funciona. Enquanto isso, nada muda a lista a partir do canal.
 
 Para trazer alguém, aperte **Convidar** <img class="inline-ic" src="/icons/invite.png" alt="" />, no canto superior direito do início e de cada lista. O Discord abre a própria janela, onde você escolhe amigos ou um canal para enviar o convite.
-
-Isso exige a permissão *Criar convite* do Discord no canal: sem ela, o TTM avisa você no botão e diz como um administrador a concede.
 
 ## Seu status no Discord
 
@@ -71,8 +58,6 @@ Quando você começa pelo **Iniciador de apps** ou por uma **chamada de voz** (v
 - **No canal** — as listas, as mais novas primeiro. Quando o canal tem listas de listas, essa parte se divide em duas: primeiro **Listas de listas**, por título, depois **Listas de tarefas**. Cada linha mostra quanto está feito, com o ícone no começo e as tarefas feitas no final. Toque em uma lista para lê-la e depois em **Levar para a Activity**, que espera enquanto alguém a edita no canal. Uma lista de listas abre só para leitura, com **Editar** para você organizá-la: veja [Lista de listas na Activity](/docs/activity-lists-of-lists/).
 
 O botão **Início** <img class="inline-ic" src="/icons/home.png" alt="" />, no canto superior esquerdo de cada lista, leva você de volta para lá.
-
-O início mostra só as listas deste canal, nunca as de outros: veja [Limites conhecidos](/docs/known-limits/#the-activity).
 
 No canto superior direito, aqui e em cada lista, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre a última novidade do TTM. Enquanto você não leu, um cometa gira em volta do botão. Com «reduzir movimento» ativado no dispositivo, a borda fica acesa e parada.
 
@@ -97,10 +82,6 @@ Depois vem um **resumo**, uma linha por mudança com quem a fez: no canal como d
 
 Um administrador ainda pode **Excluir**, **Selar** ou **Regenerar** uma lista na Activity pelo [`/config lists`](/docs/config-lists/). Excluir a remove também para quem está dentro; Selar a leva de volta ao canal primeiro.
 
-## Quando o banco de dados não responde
-
-Nenhuma lista entra na Activity, e o início esconde **Nova lista**. Uma lista que já está nela fica somente leitura até o banco de dados voltar, e uma faixa oferece levá-la de volta ao canal.
-
 ## Suas configurações
 
 <picture class="screen-steps" data-schermata="activity-settings">
@@ -110,6 +91,31 @@ Nenhuma lista entra na Activity, e o início esconde **Nova lista**. Uma lista q
 A engrenagem no canto superior direito tem dois grupos. Em **Para você, em todo lugar**, **Fuso horário** é o seu fuso horário, o mesmo do [/my timezone](/docs/my-timezone/): o TTM o propõe no canal e também em todos os servidores, e **Remover meu fuso** o esquece.
 
 Em **Neste dispositivo**, **Tamanho do texto**, **Tema** e **Linhas espaçadas**, mais espaço para tocar no celular, valem só para você, naquele dispositivo.
+
+## Limites e casos particulares
+
+### Quando a lista não abre
+
+Se a janela não conectar em 30 segundos, o TTM avisa você e a lista continua no canal.
+
+O botão segue as regras do resto da lista, como as [permissões sincronizadas](/docs/configuration/#sync-permissions) no `/config app`. O TTM também recusa, em uma mensagem que só você vê:
+
+- sem a permissão *Usar atividades* do Discord no canal, que um administrador concede em *Permissões* do canal;
+- enquanto o banco de dados não responde;
+- enquanto alguém está editando a lista no canal: veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked);
+- quando o seu plano não tem uma vaga livre: veja [Como funcionam as três vagas](/docs/premium/#how-the-three-places-work).
+
+### Convidar outras pessoas
+
+Isso exige a permissão *Criar convite* do Discord no canal: sem ela, o TTM avisa você no botão e diz como um administrador a concede.
+
+### Quais listas o início mostra
+
+O início mostra só as listas deste canal, nunca as de outros: veja [Limites conhecidos](/docs/known-limits/#the-activity).
+
+### Quando o banco de dados não responde
+
+Nenhuma lista entra na Activity, e o início esconde **Nova lista**. Uma lista que já está nela fica somente leitura até o banco de dados voltar, e uma faixa oferece levá-la de volta ao canal.
 
 ## Para onde ir depois
 

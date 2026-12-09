@@ -1,7 +1,7 @@
 ---
 title: Come funziona la beta
 description: Durante la beta ogni funzione è sbloccata e anche dopo non perdi mai quello che hai costruito.
-fonte: 84125ff8589f
+fonte: 7e967ce35d18
 ---
 
 Team Tasks Manager è in **beta aperta**. Ogni funzione è sbloccata, per ogni server e per tutta la beta: liste, promemoria, webhook e tutto il resto. Non c'è nessun periodo di prova, nessuna carta di credito da inserire e nessun pulsante bloccato.
@@ -25,7 +25,7 @@ Nel piano Free un server ha [tre posti per le liste](/docs/premium/#how-the-thre
 - **resta nel canale così com'è.** I suoi promemoria continuano ad arrivare e lì puoi ancora scaricarla.
 - **ti lascia spuntare e togliere la spunta ai suoi task**, senza contare nel limite delle tre liste. I suoi webhook restano in silenzio finché la lista non occupa un posto.
 - **occupa un posto per qualsiasi altra operazione**, come un aggiornamento in blocco, Pulisci lista, i proprietari o i promemoria. Senza un posto libero, quell'operazione viene rifiutata: vedi [Cosa succede a una quarta lista](/docs/premium/#what-happens-to-a-fourth-list).
-- **mantiene attivi i suoi promemoria ricorrenti.** [Promemoria](/docs/reminders/#repeating-reminders) spiega cosa puoi ancora cambiare.
+- **mantiene attivi i suoi promemoria ricorrenti.** [Promemoria](/docs/reminders/#repeating-reminders-and-the-plan) spiega cosa puoi ancora cambiare.
 
 Una lista con più di venti task li mantiene tutti. Nel piano Free, **Aggiornamento in blocco** può salvarla di nuovo solo con venti task o meno. Puoi ancora modificare o rimuovere un singolo task: come ogni altra operazione, occupa un posto.
 

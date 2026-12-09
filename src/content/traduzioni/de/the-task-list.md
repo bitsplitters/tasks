@@ -1,7 +1,7 @@
 ---
 title: "Die Liste im Kanal"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, während jemand sie bearbeitet."
-fonte: 58730ff4c878
+fonte: 7c56b53229c0
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -31,12 +31,12 @@ Solange die Liste in der [Activity](/docs/activity/) ist, sagt die Zeile es, und
   <img alt="Das Abhak-Menü unter der Liste, Aufgabe abhaken, ist geöffnet: Der Zeiger steht auf 1 Die Sprachkanäle buchen. Dann die Liste mit dieser Aufgabe abgehakt und ausgegraut, und der grüne Balken, der sich zu füllen beginnt." />
 </picture>
 
-Über den Buttons sitzt das **Abhak-Menü**: das Dropdown-Menü mit der Aufschrift *Aufgabe abhaken*. Eine Liste mit mehr als 25 Aufgaben hat zwei Menüs: Jedes zeigt auch die Position seiner letzten Aufgabe, zum Beispiel *Aufgabe abhaken · ...25*. Damit kannst du:
+Über den Buttons sitzt das **Abhak-Menü**: das Dropdown-Menü mit der Aufschrift *Aufgabe abhaken*. Damit kannst du:
 
 1. **Aufgaben als erledigt oder offen markieren**: Hake eine Aufgabe ab, um sie abzuschließen, nimm den Haken weg, um sie wieder zu öffnen. Ihr Kästchen zeigt <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> oder <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />.
 2. **Die Aufgabe wählen, auf die ein aktiver Button wirkt** (siehe [die zweite Reihe](/docs/channel-tasks/#the-second-row)).
 
-Eine Gruppe abzuhaken oder den Haken wegzunehmen, macht dasselbe mit ihren Unteraufgaben. Alle ihre Unteraufgaben abzuschließen schließt die Gruppe ab. Eine Aufgabe mit Besitzer können nur ihr Besitzer und alle mit *Nachrichten verwalten* im Kanal abhaken: Siehe [Wer eine Aufgabe abhaken darf](/docs/core-concepts/#who-can-tick-a-task). Eine Ablehnung erreicht nur die Person, die die Aufgabe gewählt hat.
+Eine Gruppe abzuhaken oder den Haken wegzunehmen, macht dasselbe mit ihren Unteraufgaben. Alle ihre Unteraufgaben abzuschließen schließt die Gruppe ab.
 
 <div class="callout"><div class="callout-t">Lass die Aufgaben-Buttons aus</div>Um Aufgaben abzuhaken oder den Haken wegzunehmen, muss <strong>jeder Button der zweiten Reihe aus sein</strong>. Ist ein Aufgaben-Button aktiv (blau oder rot), wendet die Auswahl einer Aufgabe diese Aktion an, statt sie abzuhaken.</div>
 
@@ -60,7 +60,7 @@ Diese Buttons berühren nie eine einzelne Aufgabe: Sie wirken auf die **ganze Li
 - Eine Zeile unter dem Text sagt, wie man jemand Neuen hinzufügt: Siehe [Personen, Rollen und Kanäle mit Namen](/docs/writing-a-list/#people-roles-and-channels-by-name).
 - Solange das Formular offen ist, ist die Liste für alle anderen gesperrt: Siehe [Wenn die Liste gesperrt ist](#when-the-list-is-locked).
 
-Hat sich die Liste geändert, während du sie bearbeitet hast, fragt TTM dich, was zu tun ist, bevor es speichert: Siehe [Wenn sich die Liste ändert, während du sie bearbeitest](#when-the-list-changes-while-you-edit-it). Lässt sich der Text nicht speichern, zeigt TTM ihn dir mit allen Problemen wieder an: Siehe [Wenn der Text sich nicht speichern lässt](/docs/writing-a-list/#when-the-text-cant-be-saved).
+Lässt sich der Text nicht speichern, zeigt TTM ihn dir mit allen Problemen wieder an: Siehe [Wenn der Text sich nicht speichern lässt](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
 ### Liste bereinigen<img class="inline-ic" src="/icons/clean.png" alt="" />
 
@@ -69,8 +69,6 @@ Ein Bestätigungsfenster sagt dir, wie viele Aufgaben gehen und was mit ihnen ge
 ### Alle wieder öffnen<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 Der Bot fragt dich in einer Nachricht, die nur du sehen kannst: **Wieder öffnen**, **Neues Datum** oder **Abbrechen**. **Neues Datum** öffnet das Fenster **Wann**, dasselbe wie bei einer [Erinnerung](/docs/channel-tasks/#reminder): Wähle das Datum, auf das die erste Erinnerung verschoben wird. Was Alle wieder öffnen ändert: [Alle wieder öffnen](/docs/list-actions/#reopen-all).
-
-Sperrt oder versiegelt jemand die Liste, bevor du bestätigst, ändert sich nichts: Siehe [Wenn die Liste gesperrt ist](#when-the-list-is-locked).
 
 ### Was in Mehr steckt<img class="inline-ic" src="/icons/other.png" alt="" />
 
@@ -97,15 +95,9 @@ Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du sel
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Versiegeln** | Behält eine fertige Liste als Protokoll im Kanal, ohne Buttons oder Menüs. Siehe [Versiegeln](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Löschen** | Löscht die Liste **endgültig**. Siehe [Löschen](/docs/list-actions/#delete). |
 
-Die Fußzeile des Panels zeigt die Zeile über ungelesene Neuigkeiten nicht: Die Neuigkeit steht schon ganz oben.
-
-Auch der Button **Mehr** unter der Liste ist animiert, solange der Server eine Neuigkeit hat, die niemand geöffnet hat. Sobald jemand auf dem Server sie öffnet, steht der Button wieder still, aber erst bei der nächsten Aktion auf jeder Liste: Bis dahin behält eine Liste ihre Animation. Wenn du **Mehr** lieber immer ruhig hast, schalte [Hinweis auf Neuigkeiten](/docs/configuration/#news-notification) in `/config app` aus: Die Neuigkeit bleibt oben im Panel.
-
 Versiegeln und Löschen lassen sich nicht rückgängig machen und der Bot bittet dich vorher um Bestätigung. Beide brauchen *Nachrichten verwalten* im Kanal: dieselbe Berechtigung, mit der du die Nachricht der Liste von Hand löschen könntest.
 
 Ohne sie fehlen diese zwei Einträge. Anleitung, Liste klonen und Herunterladen gibt es für alle, ebenso Liste entsperren, wenn die Liste gesperrt ist. News gibt es ebenfalls für alle, sobald es eine Neuigkeit gibt.
-
-Solange die Liste gesperrt ist, fehlen Liste versiegeln und Liste löschen. Wer gerade bearbeitet, würde auf eine Liste speichern, die es nicht mehr gibt.
 
 ### Klon-Optionen<img class="inline-ic" src="/icons/clone.png" alt="" />
 
@@ -138,13 +130,26 @@ Für alle anderen gehen dann aus: das Abhak-Menü, der Activity-Button, **Sammel
 
 Auch die letzte Zeile der Liste sagt es: *🔒 @name bearbeitet gerade die Liste. Bleibt sie gesperrt? Mehr → Entsperren*. Sie tritt an die Stelle der Tipps-Zeile und erscheint auch, wenn dein Server die Tipps ausblendet.
 
-Die Erwähnung zeigt den Namen und benachrichtigt niemanden. Wenn die Liste entsperrt wird, kommt die Tipps-Zeile zurück, falls dein Server sie zeigt.
-
-Die Liste zu sperren schaltet auch **Besitzer**, **Tag** und **Webhook** aus, wenn einer davon an war: Öffne ihn über seinen Button neu, wenn du ihn brauchst.
-
 Das Formular zu speichern entsperrt die Liste. Es mit **Abbrechen** oder mit dem ✕ zu schließen entsperrt sie nicht, weil Discord es dem Bot nicht mitteilt: **Sammelbearbeitung** und das Formular für den Text einer Aufgabe sagen es in ihrer letzten Zeile. Dann kann jeder die Liste entsperren: Öffne **Mehr** und drücke **Entsperren** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
 
-Ein Admin kann eine gesperrte Liste trotzdem über [`/config lists`](/docs/config-lists/) versiegeln, löschen oder regenerieren. Passiert das, während du bearbeitest, wird deine Änderung nicht gespeichert. Der Bot sagt es dir und gibt dir den Text zurück, den du geschrieben hast.
+## Grenzen und Sonderfälle
+
+### Aufgaben abhaken
+
+- Eine Liste mit mehr als 25 Aufgaben hat zwei Menüs: Jedes zeigt auch die Position seiner letzten Aufgabe, zum Beispiel *Aufgabe abhaken · ...25*.
+- Eine Aufgabe mit Besitzer können nur ihr Besitzer und alle mit *Nachrichten verwalten* im Kanal abhaken: Siehe [Wer eine Aufgabe abhaken darf](/docs/core-concepts/#who-can-tick-a-task). Eine Ablehnung erreicht nur die Person, die die Aufgabe gewählt hat.
+
+### Das Panel Mehr
+
+- Die Fußzeile des Panels zeigt die Zeile über ungelesene Neuigkeiten nicht: Die Neuigkeit steht schon ganz oben.
+- Auch der Button **Mehr** unter der Liste ist animiert, solange der Server eine Neuigkeit hat, die niemand geöffnet hat. Sobald jemand auf dem Server sie öffnet, steht der Button wieder still, aber erst bei der nächsten Aktion auf jeder Liste: Bis dahin behält eine Liste ihre Animation. Wenn du **Mehr** lieber immer ruhig hast, schalte [Hinweis auf Neuigkeiten](/docs/configuration/#news-notification) in `/config app` aus: Die Neuigkeit bleibt oben im Panel.
+- Solange die Liste gesperrt ist, fehlen Liste versiegeln und Liste löschen. Wer gerade bearbeitet, würde auf eine Liste speichern, die es nicht mehr gibt.
+
+### Gesperrte Listen
+
+- Die Erwähnung zeigt den Namen und benachrichtigt niemanden. Wenn die Liste entsperrt wird, kommt die Tipps-Zeile zurück, falls dein Server sie zeigt.
+- Die Liste zu sperren schaltet auch **Besitzer**, **Tag** und **Webhook** aus, wenn einer davon an war: Öffne ihn über seinen Button neu, wenn du ihn brauchst.
+- Ein Admin kann eine gesperrte Liste trotzdem über [`/config lists`](/docs/config-lists/) versiegeln, löschen oder regenerieren. Passiert das, während du bearbeitest, wird deine Änderung nicht gespeichert. Der Bot sagt es dir und gibt dir den Text zurück, den du geschrieben hast.
 
 ### Wenn sich die Liste ändert, während du sie bearbeitest
 

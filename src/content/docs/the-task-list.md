@@ -33,12 +33,12 @@ While the list is in the [Activity](/docs/activity/), the line says so, and **Jo
   <img alt="The check selector under the list, Tick a task, is open: the pointer is on 1 Book the voice channels. Then the list with that task ticked and greyed out, and the green bar that starts to fill." />
 </picture>
 
-Above the buttons sits the **check selector**: the drop-down menu that says *Tick a task*. A list with more than 25 tasks has two menus: each also shows the position of its last task, for example *Tick a task · ...25*. Use it to:
+Above the buttons sits the **check selector**: the drop-down menu that says *Tick a task*. Use it to:
 
 1. **Mark tasks done or open** — tick a task to complete it, untick it to reopen it. Its checkbox shows <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> or <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />.
 2. **Pick the task that an active button acts on** (see [the second row](/docs/channel-tasks/#the-second-row)).
 
-Ticking or unticking a group does the same to its subtasks. Completing all its subtasks completes the group. A task with an owner can be ticked only by its owner, and by whoever has *Manage messages* on the channel: see [Who can tick a task](/docs/core-concepts/#who-can-tick-a-task). A refusal reaches only whoever picked the task.
+Ticking or unticking a group does the same to its subtasks. Completing all its subtasks completes the group.
 
 <div class="callout"><div class="callout-t">Keep the task buttons off</div>To tick or untick tasks, <strong>every button in the second row must be off</strong>. If any task button is active (blue or red), picking a task applies that action instead of ticking it.</div>
 
@@ -62,7 +62,7 @@ These buttons never touch a single task: they act on the **entire list**. What e
 - A line under the text says how to add someone new: see [People, roles and channels by name](/docs/writing-a-list/#people-roles-and-channels-by-name).
 - While the form is open, the list is locked for everyone else: see [When the list is locked](#when-the-list-is-locked).
 
-If the list changed while you were editing, TTM asks you what to do before it saves: see [When the list changes while you edit it](#when-the-list-changes-while-you-edit-it). If the text can't be saved, TTM shows it back with every problem: see [When the text can't be saved](/docs/writing-a-list/#when-the-text-cant-be-saved).
+If the text can't be saved, TTM shows it back with every problem: see [When the text can't be saved](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
 ### Clean list<img class="inline-ic" src="/icons/clean.png" alt="" />
 
@@ -71,8 +71,6 @@ A confirmation window tells you how many tasks will go, and what goes with them.
 ### Reopen all<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 The bot asks you in a message that only you can see: **Reopen**, **New date** or **Cancel**. **New date** opens the **When** window, the same as a [reminder](/docs/channel-tasks/#reminder): pick the date the first reminder moves to. What Reopen all changes: [Reopen all](/docs/list-actions/#reopen-all).
-
-If someone locks or seals the list before you confirm, nothing changes: see [When the list is locked](#when-the-list-is-locked).
 
 ### What's inside More<img class="inline-ic" src="/icons/other.png" alt="" />
 
@@ -99,15 +97,9 @@ Discord allows five buttons per row, so the actions you need less often sit in a
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Seal** | Keeps a finished list in the channel as a record, without buttons or menus. See [Seal](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Delete** | Deletes the list **permanently**. See [Delete](/docs/list-actions/#delete). |
 
-The panel's footer doesn't carry the line about unread news: the news is already at the top.
-
-The **More** button under the list is animated too, while the server has news that nobody has opened. As soon as someone in the server opens it, the button goes still, but only at the next action on each list: until then, a list keeps its animation. If you prefer **More** always still, turn off [News notification](/docs/configuration/#news-notification) in `/config app`: the news stays at the top of the panel.
-
 Sealing and deleting can't be undone, and the bot asks you to confirm first. Both need *Manage messages* on the channel: the same permission that lets you delete the list's message by hand.
 
 Without it, those two entries aren't there. Guide, Clone list and Download are there for everyone, and so is Unlock list when the list is locked. News is there for everyone too, as long as there's news.
-
-While the list is locked, Seal list and Delete list aren't there. Whoever is editing would save onto a list that no longer exists.
 
 ### Clone options<img class="inline-ic" src="/icons/clone.png" alt="" />
 
@@ -140,13 +132,26 @@ For everyone else, these turn off: the check selector, the Activity button, **Bu
 
 The last line of the list says it too: *🔒 @name is editing this list. Stuck? More → Unlock*. It takes the place of the Tips line, and it shows even when your server hides the Tips.
 
-The mention shows the name and doesn't notify anyone. When the list is unlocked, the Tips line comes back, if your server shows it.
-
-Locking the list also turns **Owner**, **Tag** and **Webhook** off if one of them was on: open it again from its button when you need it.
-
 Saving the form unlocks the list. Closing it with **Cancel** or the ✕ doesn't, because Discord doesn't tell the bot: **Bulk update** and the form of a task's text say so in their last line. Then anyone can unlock the list: open **More** and press **Unlock** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
 
-An admin can still seal, delete or regenerate a locked list from [`/config lists`](/docs/config-lists/). If that happens while you are editing, your change isn't saved. The bot tells you, and gives you back the text you wrote.
+## Limits and special cases
+
+### Ticking tasks
+
+- A list with more than 25 tasks has two menus: each also shows the position of its last task, for example *Tick a task · ...25*.
+- A task with an owner can be ticked only by its owner, and by whoever has *Manage messages* on the channel: see [Who can tick a task](/docs/core-concepts/#who-can-tick-a-task). A refusal reaches only whoever picked the task.
+
+### The More panel
+
+- The panel's footer doesn't carry the line about unread news: the news is already at the top.
+- The **More** button under the list is animated too, while the server has news that nobody has opened. As soon as someone in the server opens it, the button goes still, but only at the next action on each list: until then, a list keeps its animation. If you prefer **More** always still, turn off [News notification](/docs/configuration/#news-notification) in `/config app`: the news stays at the top of the panel.
+- While the list is locked, Seal list and Delete list aren't there. Whoever is editing would save onto a list that no longer exists.
+
+### Locked lists
+
+- The mention shows the name and doesn't notify anyone. When the list is unlocked, the Tips line comes back, if your server shows it.
+- Locking the list also turns **Owner**, **Tag** and **Webhook** off if one of them was on: open it again from its button when you need it.
+- An admin can still seal, delete or regenerate a locked list from [`/config lists`](/docs/config-lists/). If that happens while you are editing, your change isn't saved. The bot tells you, and gives you back the text you wrote.
 
 ### When the list changes while you edit it
 

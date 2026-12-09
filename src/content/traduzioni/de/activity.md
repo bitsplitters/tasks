@@ -1,7 +1,7 @@
 ---
 title: "Die Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: 7a781bf8197b
+fonte: 65d9df36c111
 ---
 
 Probiere den Activity-Modus: flüssiger und frei von den Grenzen der Textkanäle, ideal für längere oder gemeinsame Arbeitssitzungen.
@@ -27,17 +27,6 @@ Der App-Launcher und der Sprachanruf öffnen die Startseite des Kanals mit allen
 
 Drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, den ersten Button der [ersten Reihe](/docs/the-task-list/#row-1--acts-on-the-whole-list), in einem Textkanal oder im Chat eines Sprachkanals. Eine ältere Liste bekommt den Button, sobald sie sich zum ersten Mal ändert.
 
-Verbindet sich das Fenster nicht innerhalb von 30 Sekunden, warnt dich TTM, und die Liste bleibt im Kanal.
-
-### Wenn sich die Liste nicht öffnet
-
-Der Button folgt den Regeln der restlichen Liste, etwa den [synchronisierten Berechtigungen](/docs/configuration/#sync-permissions) in `/config app`. TTM lehnt auch ab, in einer Nachricht, die nur du siehst:
-
-- ohne die Discord-Berechtigung *Aktivitäten verwenden* im Kanal, die ein Administrator in den *Berechtigungen* des Kanals gewährt;
-- solange die Datenbank nicht antwortet;
-- solange jemand die Liste im Kanal bearbeitet: siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked);
-- wenn dein Tarif keinen freien Platz hat: siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work).
-
 ## Den anderen beitreten
 
 <picture class="screen-steps" data-schermata="activity-join">
@@ -47,8 +36,6 @@ Der Button folgt den Regeln der restlichen Liste, etwa den [synchronisierten Ber
 Solange eine Liste in der Activity ist, behält ihre Nachricht einen einzigen Button, **Activity beitreten** <img class="inline-ic" src="/icons/activity.png" alt="" />, und die letzte Zeile sagt <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *An dieser Liste wird gerade in der Activity gearbeitet*. Auch das **Beitreten** von Discord im Profil einer Person, die drin ist, funktioniert. In der Zwischenzeit ändert nichts die Liste vom Kanal aus.
 
 Um jemanden dazuzuholen, drücke **Einladen** <img class="inline-ic" src="/icons/invite.png" alt="" />, oben rechts auf der Startseite und in jeder Liste. Discord öffnet sein eigenes Fenster, in dem du Freunde oder einen Kanal wählst, an die die Einladung geht.
-
-Dafür braucht es die Discord-Berechtigung *Einladung erstellen* im Kanal: Fehlt sie, sagt dir TTM das am Button und wie ein Administrator sie gewährt.
 
 ## Dein Status auf Discord
 
@@ -71,8 +58,6 @@ Wenn du vom **App-Launcher** oder aus einem **Sprachanruf** startest (siehe [Vie
 - **Im Kanal**: die Listen, die neueste zuerst. Hat der Kanal Listen von Listen, teilt sich dieser Teil in zwei: zuerst **Listen von Listen**, nach Titel, dann **Aufgabenlisten**. Jede Zeile zeigt, wie viel erledigt ist, mit dem Symbol am Anfang und den erledigten Aufgaben am Ende. Tippe auf eine Liste, um sie zu lesen, dann auf **In die Activity bringen**; der Button wartet, solange jemand sie im Kanal bearbeitet. Eine Liste von Listen öffnet sich schreibgeschützt, mit **Bearbeiten** zum Anordnen: siehe [Liste von Listen in der Activity](/docs/activity-lists-of-lists/).
 
 Der Button **Startseite** <img class="inline-ic" src="/icons/home.png" alt="" /> oben links in jeder Liste bringt dich dorthin zurück.
-
-Die Startseite zeigt nur die Listen dieses Kanals, nie die anderer Kanäle: Siehe [Bekannte Grenzen](/docs/known-limits/#the-activity).
 
 Oben rechts, hier und in jeder Liste, öffnet **News** <img class="inline-ic" src="/icons/news.png" alt="" /> die letzte Neuigkeit von TTM. Solange du sie nicht gelesen hast, läuft ein Komet um den Button. Ist auf dem Gerät «Bewegung reduzieren» aktiv, bleibt der Rand erleuchtet und steht still.
 
@@ -97,10 +82,6 @@ Danach folgt eine **Zusammenfassung**, eine Zeile pro Änderung mit der Person, 
 
 Ein Admin kann eine Liste in der Activity trotzdem über [`/config lists`](/docs/config-lists/) **löschen**, **versiegeln** oder **regenerieren**. Löschen entfernt sie auch für die Personen, die drin sind; Versiegeln bringt sie vorher in den Kanal zurück.
 
-## Wenn die Datenbank nicht antwortet
-
-Keine Liste kommt in die Activity, und die Startseite blendet **Neue Liste** aus. Eine Liste, die schon drin ist, wird schreibgeschützt, bis die Datenbank wieder da ist, und ein Streifen bietet an, sie in den Kanal zurückzubringen.
-
 ## Deine Einstellungen
 
 <picture class="screen-steps" data-schermata="activity-settings">
@@ -110,6 +91,31 @@ Keine Liste kommt in die Activity, und die Startseite blendet **Neue Liste** aus
 Das Zahnrad oben rechts hat zwei Gruppen. Unter **Für dich, überall** ist **Zeitzone** deine Zeitzone, dieselbe wie bei [/my timezone](/docs/my-timezone/): TTM schlägt sie dir im Kanal und auch auf jedem Server vor, und **Meine Zeitzone entfernen** vergisst sie.
 
 Unter **Auf diesem Gerät** gelten **Textgröße**, **Design** und **Zeilen mit Abstand**, mehr Platz zum Tippen auf dem Handy, nur für dich und auf diesem Gerät.
+
+## Grenzen und Sonderfälle
+
+### Wenn sich die Liste nicht öffnet
+
+Verbindet sich das Fenster nicht innerhalb von 30 Sekunden, warnt dich TTM, und die Liste bleibt im Kanal.
+
+Der Button folgt den Regeln der restlichen Liste, etwa den [synchronisierten Berechtigungen](/docs/configuration/#sync-permissions) in `/config app`. TTM lehnt auch ab, in einer Nachricht, die nur du siehst:
+
+- ohne die Discord-Berechtigung *Aktivitäten verwenden* im Kanal, die ein Administrator in den *Berechtigungen* des Kanals gewährt;
+- solange die Datenbank nicht antwortet;
+- solange jemand die Liste im Kanal bearbeitet: siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked);
+- wenn dein Tarif keinen freien Platz hat: siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work).
+
+### Andere einladen
+
+Dafür braucht es die Discord-Berechtigung *Einladung erstellen* im Kanal: Fehlt sie, sagt dir TTM das am Button und wie ein Administrator sie gewährt.
+
+### Welche Listen die Startseite zeigt
+
+Die Startseite zeigt nur die Listen dieses Kanals, nie die anderer Kanäle: Siehe [Bekannte Grenzen](/docs/known-limits/#the-activity).
+
+### Wenn die Datenbank nicht antwortet
+
+Keine Liste kommt in die Activity, und die Startseite blendet **Neue Liste** aus. Eine Liste, die schon drin ist, wird schreibgeschützt, bis die Datenbank wieder da ist, und ein Streifen bietet an, sie in den Kanal zurückzubringen.
 
 ## Wie es weitergeht
 

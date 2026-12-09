@@ -86,7 +86,9 @@ When a list is created, or a task is ticked or unticked, TTM can post a notifica
 
 Changes made in the Activity arrive as one summary, when the list goes back to the channel. How much noise you want is entirely up to you: see [/config app](/docs/configuration/).
 
-## Who can use lists and commands
+## Limits and special cases
+
+### Who can use lists and commands
 
 By default the app's commands follow Discord's own visibility rules (Server Settings → Integrations). Buttons and lists, however, stay usable by anyone unless you **sync permissions** — after which the list becomes read-only for users who are not allowed, in the channel and in the Activity. This too lives in [/config app](/docs/configuration/#sync-permissions).
 
@@ -98,7 +100,7 @@ A few actions have a rule of their own:
 - sealing or deleting a list from its *More* panel, in the channel, needs *Manage messages* on the channel. From `/config lists`, the `/config` permissions apply;
 - opening a list in the Activity needs Discord's *Use Activities* permission on the channel: see [When the list doesn't open](/docs/activity/#when-the-list-doesnt-open).
 
-## The permissions TTM asks for
+### The permissions TTM asks for
 
 When you invite the bot, Discord shows the permissions it asks for. This is what each one is for:
 

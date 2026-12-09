@@ -1,7 +1,7 @@
 ---
 title: /config lists
 description: Guarda tutte le liste del server, sigilla o elimina quelle che hai finito, oppure recupera una lista il cui messaggio è stato eliminato per errore.
-fonte: 4702620577b8
+fonte: 3a0532e9e7d6
 ---
 
 Esegui il comando:
@@ -12,15 +12,9 @@ Esegui il comando:
 
 Apre un pannello privato, che solo tu puoi vedere, con **tutte le liste che questo server ha ancora**. Ogni lista ha una riga: il nome della lista e il canale in cui vive, come link cliccabile.
 
-Una lista che occupa uno dei posti del tuo piano è segnata **in uso** accanto al suo canale. Quando devi liberare un posto, sono queste le liste da sigillare o eliminare.
-
-Durante la beta non c'è nessun limite, quindi nessuna lista è segnata. Come una lista occupa un posto: vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work).
-
 Una lista su cui qualcuno sta lavorando nell'[Activity](/docs/activity/) è segnata **nell'Activity**. Puoi comunque rigenerarla, sigillarla o eliminarla e la conferma ti avvisa prima: vedi [Che cosa resta nel canale](/docs/activity/#what-stays-in-the-channel).
 
 Le [liste di liste](/docs/lists-of-lists/) vengono prima, per titolo, segnate **📋 lista di liste**. Puoi rigenerarle o eliminarle, ma non sigillarle: il loro pulsante salta **Sigilla**.
-
-Di base solo i membri con il permesso *Gestisci server* possono usare `/config lists`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 ## Un pulsante, quattro stati
 
@@ -47,8 +41,6 @@ Ognuna di queste ha il suo motivo, per esempio una lista che non esiste più, op
 
 **Annulla** chiude il pannello e non fa niente. Le tue scelte sopravvivono al cambio di pagina: l'intestazione ti dice quante ne hai segnate su altre pagine e la conferma le include.
 
-Le scelte della pagina che hai davanti vivono nel pannello stesso, quindi non scadono mai mentre ci pensi. Quelle delle altre pagine vengono ricordate per un'ora dopo l'ultima volta che tocchi il pannello.
-
 ## Rigenera<img class="inline-ic" src="/icons/refresh.png" alt="" />
 
 Pubblica di nuovo la lista, nel suo canale originale, con gli stessi contenuti: task, proprietari, tag e promemoria. Usala quando il messaggio della lista è stato eliminato per errore: i dati c'erano ancora, mancava solo il messaggio.
@@ -70,10 +62,6 @@ Per una lista che hai finito ma vuoi conservare come resoconto. La lista **resta
 
 La cronologia delle attività resta dov'è. Sigillare non si può annullare: se pensi di riusare la lista, scaricala prima di sigillarla.
 
-La notifica nel canale e la riga nella cronologia seguono le opzioni del tuo server: con entrambe spente, niente registra chi ha sigillato la lista.
-
-Una lista il cui messaggio non esiste più **non si può sigillare**: non è rimasto nessun resoconto da conservare. Compare nel riepilogo tra quelle non riuscite, con il motivo e il resto del blocco viene eseguito comunque. Per rimuoverla, segnala in rosso per **eliminarla**.
-
 È la stessa sigillatura che ottieni con **Sigilla** nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista.
 
 ## Elimina<img class="inline-ic" src="/icons/delete.png" alt="" />
@@ -84,6 +72,28 @@ Rimuove la lista in modo definitivo: task, proprietari, tag, promemoria e cronol
 
 <div class="callout"><div class="callout-t">Perché il bot non sa quali liste sono morte?</div>Distinguere una lista viva da una eliminata vorrebbe dire chiedere a Discord di ogni lista, a ogni apertura del pannello. TTM non lo fa: ti mostra ciò che esiste e linka ogni canale, così puoi controllare tu. Indovinare dal silenzio è proprio il modo in cui i dati vengono distrutti per sbaglio.</div>
 
-## Se il database non è raggiungibile
+## Limiti e casi particolari
+
+### Posti del tuo piano
+
+Una lista che occupa uno dei posti del tuo piano è segnata **in uso** accanto al suo canale. Quando devi liberare un posto, sono queste le liste da sigillare o eliminare.
+
+Durante la beta non c'è nessun limite, quindi nessuna lista è segnata. Come una lista occupa un posto: vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work).
+
+### Chi può aprirlo
+
+Di base solo i membri con il permesso *Gestisci server* possono usare `/config lists`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
+
+### Le scelte tra le pagine
+
+Le scelte della pagina che hai davanti vivono nel pannello stesso, quindi non scadono mai mentre ci pensi. Quelle delle altre pagine vengono ricordate per un'ora dopo l'ultima volta che tocchi il pannello.
+
+### Quando si sigilla
+
+La notifica nel canale e la riga nella cronologia seguono le opzioni del tuo server: con entrambe spente, niente registra chi ha sigillato la lista.
+
+Una lista il cui messaggio non esiste più **non si può sigillare**: non è rimasto nessun resoconto da conservare. Compare nel riepilogo tra quelle non riuscite, con il motivo e il resto del blocco viene eseguito comunque. Per rimuoverla, segnala in rosso per **eliminarla**.
+
+### Se il database non è raggiungibile
 
 Se il database non è raggiungibile, il comando rifiuta di aprirsi e lo dice. Ogni riga di quel pannello viene dal database. Un'eliminazione che non riuscisse a rimuovere i dati lascerebbe promemoria che scattano per una lista che non compare più da nessuna parte.

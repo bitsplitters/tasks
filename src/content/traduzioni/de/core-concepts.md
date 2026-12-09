@@ -1,7 +1,7 @@
 ---
 title: "Grundbegriffe"
 description: "Eine Liste an zwei Orten, das Vokabular von TTM (Aufgaben, Gruppen, Besitzer, Tags, Erinnerungen) und die Berechtigungen, die es anfragt."
-fonte: 2ee34f970045
+fonte: b5aa43a976cc
 ---
 
 Ein paar Begriffe tauchen in der ganzen App auf. Lerne sie einmal, und alles andere fügt sich zusammen.
@@ -85,7 +85,9 @@ Wenn eine Liste erstellt oder eine Aufgabe abgehakt oder wieder geöffnet wird, 
 
 Änderungen in der Activity kommen als eine einzige Zusammenfassung, wenn die Liste in den Kanal zurückkehrt. Wie viele Benachrichtigungen du willst, entscheidest allein du: siehe [/config app](/docs/configuration/).
 
-## Wer Listen und Befehle nutzen darf
+## Grenzen und Sonderfälle
+
+### Wer Listen und Befehle nutzen darf
 
 Standardmäßig folgen die Befehle der App den Sichtbarkeitsregeln von Discord (Servereinstellungen → Integrationen). Buttons und Listen dagegen bleiben für alle nutzbar, außer du **synchronisierst die Berechtigungen**. Danach ist die Liste für Benutzer ohne Erlaubnis schreibgeschützt, im Kanal und in der Activity. Auch das findest du in [/config app](/docs/configuration/#sync-permissions).
 
@@ -97,7 +99,7 @@ Ein paar Aktionen haben eine eigene Regel:
 - eine Liste aus ihrem Panel *Mehr* im Kanal zu versiegeln oder zu löschen, braucht *Nachrichten verwalten* im Kanal. Aus `/config lists` gelten die Berechtigungen von `/config`;
 - eine Liste in der Activity zu öffnen, braucht die Discord-Berechtigung *Aktivitäten verwenden* im Kanal: siehe [Wenn sich die Liste nicht öffnet](/docs/activity/#when-the-list-doesnt-open).
 
-## Die Berechtigungen, die TTM verlangt
+### Die Berechtigungen, die TTM verlangt
 
 Wenn du den Bot einlädst, zeigt Discord die Berechtigungen, die er anfragt. Wofür jede gebraucht wird:
 

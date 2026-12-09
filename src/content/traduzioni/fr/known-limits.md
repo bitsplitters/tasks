@@ -1,7 +1,7 @@
 ---
 title: "Limites connues"
 description: "Les plafonds sur les listes, les tâches, les rappels et le reste : la plupart viennent de Discord lui-même, et comment travailler avec."
-fonte: 7f7c2ffe589c
+fonte: b6f65d96b0e5
 ---
 
 Team Tasks Manager travaille entièrement dans Discord, donc la plupart des limites ci-dessous ne sont pas un choix de TTM. Elles viennent de Discord lui-même. Par exemple : la longueur maximale d'un message, le nombre de menus qui tiennent dans un message. Quand une limite est celle de Discord, on le dit.
@@ -46,7 +46,7 @@ TTM refuse une liste de listes seulement si elle ne tiendrait pas même avec cha
 | Délai minimum d'un rappel | **5 minutes** à partir de maintenant | La date de départ doit être au moins cinq minutes dans le futur, pour que le planificateur ait le temps de le prendre en charge. |
 | Ponctualité d'un rappel | à environ **10 secondes** près | Les rappels qui arrivent à échéance en même temps sont étalés sur dix secondes au maximum, pour rester dans les limites de débit de Discord. Le rappel arrive quand même dans la bonne minute. |
 
-Les répétitions ne sont proposées qu'avec une offre qui inclut les rappels récurrents, et seulement quand **Rappels récurrents** est activé dans [/config app](/docs/configuration/#recurring-reminders). Par défaut, chaque rappel est un événement unique. Les rappels récurrents que tu as déjà continuent de se déclencher dans tous les cas : voir [Rappels répétés](/docs/reminders/#repeating-reminders).
+Les répétitions ne sont proposées qu'avec une offre qui inclut les rappels récurrents, et seulement quand **Rappels récurrents** est activé dans [/config app](/docs/configuration/#recurring-reminders). Par défaut, chaque rappel est un événement unique. Les rappels récurrents que tu as déjà continuent de se déclencher dans tous les cas : voir [Rappels répétés](/docs/reminders/#repeating-reminders-and-the-plan).
 
 ### Rappels par message privé
 

@@ -1,7 +1,7 @@
 ---
 title: Da mensagem à tarefa
 description: "Transforme uma mensagem em uma tarefa de uma lista, ou em uma lista nova, pelo menu Apps da mensagem."
-fonte: 42637c89519e
+fonte: 63895a854f8b
 ---
 
 Os planos costumam começar no chat: alguém escreve o que precisa ser feito e a mensagem some para cima. O TTM transforma essa mensagem em uma tarefa, ou em uma lista inteira, sem copiar à mão. Clique com o botão direito na mensagem, ou mantenha-a pressionada no celular, e abra **Apps**: lá você encontra **Adicionar a uma lista** e **Criar lista da mensagem**.
@@ -26,9 +26,35 @@ A tarefa é o texto da mensagem:
 - **Com um link de volta.** A tarefa termina com *(link)*: clique para abrir a mensagem. Em **Atualização em bloco** aparece `[link](🔗1)`, como qualquer outro [link](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Como foi escrita.** Um `@nome` digitado à mão, um `#` ou uma data continuam sendo texto: a tarefa fica sem proprietário e sem lembrete. As menções reais de pessoas e cargos viram [tags](/docs/owners-and-tags/#tags) e ninguém é avisado.
 - **Datas do Discord por extenso.** Uma data do Discord na mensagem, como `<t:1765213200:F>`, vira uma data escrita no seu fuso horário, para não desaparecer.
-- **Até 1000 caracteres**, o máximo de uma tarefa, link incluído. Uma mensagem mais longa é encurtada com «…» e uma mensagem que só você vê avisa.
 
 A tarefa não tem proprietário nem lembrete: adicione-os pela [segunda linha](/docs/channel-tasks/#the-second-row) sob a lista. A [notificação](/docs/configuration/#notification-mode) sai como em qualquer alteração da lista. Com a timeline ligada, uma linha no tópico da lista diz quem adicionou uma tarefa a partir de uma mensagem.
+
+## Criar lista da mensagem<img class="inline-ic" src="/icons/task_list.png" alt="" />
+
+<picture class="screen-steps" data-schermata="from-message-new">
+  <img alt="A mensagem do Leo no Discord, um título e uma lista com uma subtarefa, com o menu aberto: Apps está destacado e o ponteiro está em Criar lista da mensagem. Depois, o formulário Crie sua lista de atividades, preenchido com a mensagem: o título Torneio de sábado e uma tarefa por linha, a subtarefa recuada e o link de volta para a mensagem na primeira tarefa." />
+</picture>
+
+A mensagem vira uma lista nova, uma tarefa por linha.
+
+O formulário de criação do `/criar-lista` abre, preenchido com a mensagem. Corrija o que precisar e envie: a lista aparece no canal, como com o `/criar-lista`. O formulário abre na hora, mesmo que o seu servidor mostre antes a explicação: o texto já está lá.
+
+Como o formulário é preenchido:
+
+- **O título.** Se a mensagem tem várias linhas e a primeira não é um item de lista, a primeira linha vira o título, sem os dois-pontos no fim. Caso contrário o título fica vazio: escreva um, o formulário exige.
+- **As tarefas.** Cada outra linha que não esteja vazia vira uma tarefa. Os marcadores `*` e `•` e os números `1.` e `1)` viram um hífen `-`; uma linha sem ele ganha um.
+- **As subtarefas.** Um item recuado vira subtarefa do de cima, como em [Tarefas e subtarefas](/docs/writing-a-list/#tasks-and-subtasks). A primeira tarefa não pode ser uma subtarefa.
+- **Títulos e citações** perdem o seu sinal. As linhas vazias somem.
+- **As menções** de pessoas e cargos viram tags. Uma menção seguida de dois-pontos no início de uma linha, como `@Ava: reservar a sala`, faz dessa pessoa o [proprietário](/docs/writing-a-list/#owners-the-mention-with-a-colon): confira no formulário antes de salvar.
+- **O link de volta** para a mensagem fecha a primeira tarefa.
+
+## Limites e casos particulares
+
+### Limites de comprimento
+
+- **Até 1000 caracteres**, o máximo de uma tarefa, link incluído. Uma mensagem mais longa é encurtada com «…» e uma mensagem que só você vê avisa.
+- Um título com mais de 90 caracteres é encurtado.
+- O texto para na última linha inteira que cabe nos 4000 caracteres do formulário. Os outros limites de uma lista, 50 tarefas e o tamanho de uma mensagem, são conferidos ao salvar, com as mensagens de sempre.
 
 ### Quando não adiciona
 
@@ -43,27 +69,6 @@ O TTM diz por quê, em uma mensagem que só você vê:
 - **A lista não existe mais**: foi excluída ou selada depois que o menu a mostrou.
 - **O menu expirou.** Ele vale 15 minutos: use **Adicionar a uma lista** de novo na mensagem.
 - **Você não pode usar o TTM neste canal**, pelas [permissões](/docs/configuration/#sync-permissions) do servidor.
-
-## Criar lista da mensagem<img class="inline-ic" src="/icons/task_list.png" alt="" />
-
-<picture class="screen-steps" data-schermata="from-message-new">
-  <img alt="A mensagem do Leo no Discord, um título e uma lista com uma subtarefa, com o menu aberto: Apps está destacado e o ponteiro está em Criar lista da mensagem. Depois, o formulário Crie sua lista de atividades, preenchido com a mensagem: o título Torneio de sábado e uma tarefa por linha, a subtarefa recuada e o link de volta para a mensagem na primeira tarefa." />
-</picture>
-
-A mensagem vira uma lista nova, uma tarefa por linha.
-
-O formulário de criação do `/criar-lista` abre, preenchido com a mensagem. Corrija o que precisar e envie: a lista aparece no canal, como com o `/criar-lista`. O formulário abre na hora, mesmo que o seu servidor mostre antes a explicação: o texto já está lá.
-
-Como o formulário é preenchido:
-
-- **O título.** Se a mensagem tem várias linhas e a primeira não é um item de lista, a primeira linha vira o título, sem os dois-pontos no fim. Caso contrário o título fica vazio: escreva um, o formulário exige. Um título com mais de 90 caracteres é encurtado.
-- **As tarefas.** Cada outra linha que não esteja vazia vira uma tarefa. Os marcadores `*` e `•` e os números `1.` e `1)` viram um hífen `-`; uma linha sem ele ganha um.
-- **As subtarefas.** Um item recuado vira subtarefa do de cima, como em [Tarefas e subtarefas](/docs/writing-a-list/#tasks-and-subtasks). A primeira tarefa não pode ser uma subtarefa.
-- **Títulos e citações** perdem o seu sinal. As linhas vazias somem.
-- **As menções** de pessoas e cargos viram tags. Uma menção seguida de dois-pontos no início de uma linha, como `@Ava: reservar a sala`, faz dessa pessoa o [proprietário](/docs/writing-a-list/#owners-the-mention-with-a-colon): confira no formulário antes de salvar.
-- **O link de volta** para a mensagem fecha a primeira tarefa.
-
-O texto para na última linha inteira que cabe nos 4000 caracteres do formulário. Os outros limites de uma lista, 50 tarefas e o tamanho de uma mensagem, são conferidos ao salvar, com as mensagens de sempre.
 
 ### Quando o formulário não abre
 

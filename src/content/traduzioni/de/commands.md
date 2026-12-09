@@ -1,7 +1,7 @@
 ---
 title: "Befehlsreferenz"
 description: "Jeder Slash-Befehl an einem Ort, mit der Seite, die ihn erklärt: Das meiste von TTM steckt in Buttons, nicht in Befehlen."
-fonte: d18b80a35c43
+fonte: 6d08b97fcf8d
 ---
 
 TTM hält Befehle auf ein Minimum: Sobald eine Liste existiert, machst du alles mit Buttons und Menüs. Um einen Befehl auszuführen, tippe `/` in das Nachrichtenfeld und wähle ihn. Du kannst auch den **App-Launcher** in der Nachrichtenleiste öffnen und unter *Apps auf diesem Server* **Team Tasks Manager** wählen.
@@ -32,17 +32,6 @@ Um eine Liste von Grund auf zu erstellen, siehe [Erstelle deine erste Liste](/do
 Mit **`datei`** hängst du die `.txt`-Datei an, die dir **Herunterladen** einer Liste gibt. Sie ist nach der Liste benannt und kann von einem anderen Server stammen. TTM baut die Liste dann aus der Datei neu auf, statt das Formular zum Erstellen zu öffnen.
 
 Die Liste kommt mit ihren Aufgaben und deren Zustand, Besitzern, Tags, Erinnerungen und Webhooks zurück. Wie jede neue Liste braucht sie einen freien Platz in deinem Tarif (siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work)).
-
-TTM lehnt eine Datei sofort ab, wenn sie keine `.txt` ist oder größer als **64 KB**. Sonst liest TTM die Datei. Passt etwas nicht, erstellt TTM nichts und listet alle Probleme in einer Nachricht auf, jedes mit seiner Zeile oder seiner Aufgabe:
-
-- **Das Format**: Die Datei ist kein UTF-8-Text oder beginnt nicht mit `#!ttm/1`. Der Titel fehlt.
-
-  Eine Zeile ist keine Aufgabe, oder eine Erinnerung ist in Monaten (`M`) oder fehlerhaft geschrieben. Ein Webhook ist mit einer Aufgabe ohne Text verknüpft, die Liste beginnt mit einer Unteraufgabe oder es gibt keine Aufgaben.
-- **Die Größe**: Die Liste ist zu lang für eine Nachricht oder hat mehr Aufgaben, als eine Liste fassen kann oder dein Tarif erlaubt.
-- **Die Erinnerungen**: Eine Erinnerung hat keinen Besitzer, hat kein Datum und einen Abstand von null oder wiederholt sich öfter, als dein Tarif erlaubt. Eine wiederkehrende Erinnerung wird abgelehnt, wo keine neuen erstellt werden können (siehe [Erinnerungen](/docs/reminders/#repeating-reminders)). Es würden zu viele Erinnerungen gleichzeitig warten.
-- **Dieser Server**: Eine Rolle, ein Kanal oder ein Webhook in der Datei existiert hier nicht, oder ein Benutzer in der Datei ist kein Mitglied.
-
-Erinnerungen, deren Termine alle in der Vergangenheit liegen, sind kein Problem: Sie kommen an ihren Aufgaben zurück und senden nichts mehr.
 
 → Siehe [Eine Liste überall wiederverwenden](/docs/tips/#reuse-a-list-anywhere).
 
@@ -84,10 +73,6 @@ Unter dem Text öffnet **Discord-Server** unseren Support-Server und **Versionsh
 
 Gehst du zurück, findest du jede Version seit der ersten, 1.0.0, jeweils mit ihrem Erscheinungsdatum. Es funktioniert nur auf Servern und braucht keine Berechtigung.
 
-Gibt es Neuigkeiten, die noch niemand auf deinem Server gelesen hat, sagt das die letzte Zeile der Panels des Bots, anstelle der üblichen Fußzeile: in `/help` (außer der Startseite), der Anleitung, `/config app` und der Erklärung, die `/liste-erstellen` zeigt. **Mehr** und die Startseite von `/help` haben die Zeile nicht: Die Neuigkeit steht dort schon, mit deinem *Ungelesen* oder *Gelesen*.
-
-Sobald jemand auf dem Server `/news` öffnet, verschwindet die Zeile für alle. Ein Server, der TTM nach einer Neuigkeit hinzufügt, bekommt die Zeile nicht: Die Neuigkeit steht in `/news`.
-
 ## Aus einer Nachricht
 
 Zwei Befehle tippt man nicht: Sie stehen im Menü einer Nachricht. Klicke eine Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, und öffne **Apps**:
@@ -122,3 +107,24 @@ Auch die beiden Befehle im Menü einer Nachricht sind übersetzt:
 | Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
 | Français | **Ajouter à une liste** | **Créer une liste du message** |
 | Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |
+
+## Grenzen und Sonderfälle
+
+### Dateien, die TTM ablehnt
+
+TTM lehnt eine Datei sofort ab, wenn sie keine `.txt` ist oder größer als **64 KB**. Sonst liest TTM die Datei. Passt etwas nicht, erstellt TTM nichts und listet alle Probleme in einer Nachricht auf, jedes mit seiner Zeile oder seiner Aufgabe:
+
+- **Das Format**: Die Datei ist kein UTF-8-Text oder beginnt nicht mit `#!ttm/1`. Der Titel fehlt.
+
+  Eine Zeile ist keine Aufgabe, oder eine Erinnerung ist in Monaten (`M`) oder fehlerhaft geschrieben. Ein Webhook ist mit einer Aufgabe ohne Text verknüpft, die Liste beginnt mit einer Unteraufgabe oder es gibt keine Aufgaben.
+- **Die Größe**: Die Liste ist zu lang für eine Nachricht oder hat mehr Aufgaben, als eine Liste fassen kann oder dein Tarif erlaubt.
+- **Die Erinnerungen**: Eine Erinnerung hat keinen Besitzer, hat kein Datum und einen Abstand von null oder wiederholt sich öfter, als dein Tarif erlaubt. Eine wiederkehrende Erinnerung wird abgelehnt, wo keine neuen erstellt werden können (siehe [Erinnerungen](/docs/reminders/#repeating-reminders-and-the-plan)). Es würden zu viele Erinnerungen gleichzeitig warten.
+- **Dieser Server**: Eine Rolle, ein Kanal oder ein Webhook in der Datei existiert hier nicht, oder ein Benutzer in der Datei ist kein Mitglied.
+
+Erinnerungen, deren Termine alle in der Vergangenheit liegen, sind kein Problem: Sie kommen an ihren Aufgaben zurück und senden nichts mehr.
+
+### Die Zeile für ungelesene Neuigkeiten
+
+Gibt es Neuigkeiten, die noch niemand auf deinem Server gelesen hat, sagt das die letzte Zeile der Panels des Bots, anstelle der üblichen Fußzeile: in `/help` (außer der Startseite), der Anleitung, `/config app` und der Erklärung, die `/liste-erstellen` zeigt. **Mehr** und die Startseite von `/help` haben die Zeile nicht: Die Neuigkeit steht dort schon, mit deinem *Ungelesen* oder *Gelesen*.
+
+Sobald jemand auf dem Server `/news` öffnet, verschwindet die Zeile für alle. Ein Server, der TTM nach einer Neuigkeit hinzufügt, bekommt die Zeile nicht: Die Neuigkeit steht in `/news`.

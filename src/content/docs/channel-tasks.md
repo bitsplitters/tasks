@@ -25,8 +25,6 @@ The workflow is always the same: **turn a button blue or red, then pick the task
 
 While a button is blue or red, the selector says what will happen, for example *Edit task*, *Delete task* or *Nudge the owner*; with every button off, it says *Tick a task*: pick a task there to tick or untick it.
 
-Until you've picked a task this way once, turning **Nudge** or **Reminder** blue or red sends you a message only you can see. It says which task to pick and what pressing the button again does. Once you've picked a task with a second-row button on, the message stops, on every server.
-
 |  | Button | <span class="c-blue">Blue (edit)</span> | <span class="c-red">Red (delete)</span> |
 | :---: | :--- | :--- | :--- |
 | <img class="inline-ic" src="/icons/nudge.png" alt="" /> | [**Nudge**](#nudge) | Remind the owner of the task now, with a mention in the channel. | — |
@@ -35,11 +33,7 @@ Until you've picked a task this way once, turning **Nudge** or **Reminder** blue
 | <img class="inline-ic" src="/icons/alertW.png" alt="" /> | [**Reminder**](#reminder) | Add or edit a reminder. | Remove the reminder. |
 | <img class="inline-ic" src="/icons/api.png" alt="" /> | [**Webhook**](#webhook) <a class="premium-tag" href="/docs/premium/" title="Unlocked for every server during the beta">Premium</a> | Link a webhook to the task. | Remove the webhook from the task. |
 
-With **Owner**, **Tag**, **Reminder** or **Webhook** red, the selector lists only the tasks that have something to remove: an owner, tags, a reminder or a webhook. A task made only of tags isn't listed, since without them it would have no text.
-
-If no task has anything to remove, the selector is off and says so, for example *No owner to remove*, and you get a note on how to add one.
-
-After you use **Nudge**, **Owner**, **Tag** or **Reminder**, the button goes back to grey, or stays on for the next task: your server decides, with **Keep the state after a selection** in the **Behavior** menu of [/config app](/docs/configuration/#keep-the-state-after-a-selection). Keeping the state changes what Owner and Tag can do: see [Owner](#owner) and [Tag](#tag).
+After you use **Nudge**, **Owner**, **Tag** or **Reminder**, the button goes back to grey, or stays on for the next task: your server decides, with **Keep the state after a selection** in the **Behavior** menu of [/config app](/docs/configuration/#keep-the-state-after-a-selection).
 
 ## Nudge<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
@@ -51,13 +45,7 @@ After you use **Nudge**, **Owner**, **Tag** or **Reminder**, the button goes bac
 
 It is the quick way when a reminder would come too late and a mention typed by hand wouldn't say which task you mean. Ticking and unticking the task to make it ring would change the list and its timeline: a nudge changes nothing in the task.
 
-- **Who is mentioned:** the owner, whether a person, a role or the role TTM created for several people. Your name in the message is plain text: it alerts nobody.
-- **One nudge every 30 minutes** for the same person in the same list, whoever sends it. If it's too early, TTM tells you when you can send another. The wait protects whoever receives the nudges, even when you nudge them for several tasks in a row.
-- **A task of yours** gets no nudge: TTM says so. A nudge is for reminding someone else. If the owner is a role you belong to, it goes out.
-- **No task to nudge:** the button stays grey and you get a note. A nudge needs a task with an owner, not done yet.
-- **A role nobody can mention** in that channel alerts nobody, and TTM tells you how to fix it.
-- **The message follows Notification mode.** Like the other notifications, it is cleaned up as your [Notification mode](/docs/configuration/#notification-mode) says, but not while its task is open: it goes when the task is ticked or deleted, or when the list is rewritten, for example with Bulk update. It goes out even with *Disabled*, because the nudge is the action itself. With the timeline on, a line in the list's thread says who nudged whom.
-- **Who can use it:** whoever can use the second row, with the same permissions.
+**Who is mentioned:** the owner, whether a person, a role or the role TTM created for several people. Your name in the message is plain text: it alerts nobody.
 
 **There is no red**: a nudge, once sent, can't be taken back.
 
@@ -71,8 +59,6 @@ It is the quick way when a reminder would come too late and a mention typed by h
 
 **To take a task**, click **Owner** until it turns blue, then pick the task in the check selector without choosing anyone: it becomes yours, and the channel shows who took it.
 
-A task that is already yours, or that someone else owns, stays as it is, and TTM tells you why. To take a task from someone else, choose yourself in the menu, confirm the selection, then pick the task: replacing an owner takes an explicit choice.
-
 **To give a task to someone**, pick the owner in the menu, confirm the selection, then pick the task. To give a task to several people, a [Premium](/docs/premium/) feature:
 
 1. Click **Owner** until it turns blue.
@@ -85,14 +71,6 @@ A task that is already yours, or that someone else owns, stays as it is, and TTM
 
 What an owner can be, and the roles TTM creates: [Owners and tags](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
-With **Keep the state after a selection** on, **Owner** stays blue after you take a task, and the menu stays empty: pick the next task to take it too.
-
-- A task someone else owns loads its owner into the menu instead; for a role TTM created, the menu shows the people it gave the role to.
-- Every change you confirm applies to that task at once.
-- If you empty the menu, the owner is removed, and its reminder too, as in red mode.
-
-To go back to taking tasks, click **Owner** until it's blue again.
-
 **Red** removes the owner, and its reminder too: nobody is left to receive it. If the reminder hasn't fired yet, TTM asks you to confirm first.
 
 ## Tag<img class="inline-ic" src="/icons/tag.png" alt="" />
@@ -103,31 +81,11 @@ To go back to taking tasks, click **Owner** until it's blue again.
 
 **Blue** shows a menu under the buttons, labelled *Pick a task in the menu above to tag yourself, or choose the tags*.
 
-**To tag yourself**, click **Tag** until it turns blue, then pick the task in the check selector without choosing anyone: you join its tags, after the ones it already has. Pick a task where you are already tagged and you leave it: only you, the others stay. The channel shows what you did without mentioning you, because you already know. A task holds up to 25 tags: on a full one, TTM tells you someone has to be removed first.
+**To tag yourself**, click **Tag** until it turns blue, then pick the task in the check selector without choosing anyone: you join its tags, after the ones it already has. Pick a task where you are already tagged and you leave it: only you, the others stay. The channel shows what you did without mentioning you, because you already know.
 
 **To tag others**, choose up to 25 users or roles in the menu, confirm the selection (see [Confirming a selection](#confirming-a-selection--desktop-vs-mobile)), then pick the task. Choose *Anna* and *@Devs*, and the task is tagged Anna and @Devs, nothing else: your choice **replaces** the task's tags.
 
 **Red** removes every tag on the task.
-
-### With the state kept — two modes
-
-With **Keep the state after a selection** on, in the **Behavior** menu of [/config app](/docs/configuration/#keep-the-state-after-a-selection), the button stays blue after each task. What Tag does then depends on what you pick first:
-
-- **People first** means **assign**.
-- **Task first**, with the menu still empty, means **live editing**.
-
-So with the state kept, a task picked with the menu empty doesn't tag you: it opens live editing. To tag yourself there, pick the task, tick yourself and close the menu.
-
-**Assign — pick people, then the task.** The task's tags become exactly your choice, as above. Your picks stay in the menu, so you can apply the same set to the next task, and the next, without choosing again.
-
-**Live editing — pick the task, menu empty.** Turn Tag blue and pick the task you want to re-tag, without choosing anyone. This is not a mistake: the task's current tags load into the menu, already ticked. Now you edit that task directly:
-
-- each time you close the menu, the task updates at once;
-- untick someone and they leave the task; tick someone and they join it;
-- there is no confirmation step, and nothing is overwritten: you adjust the existing set;
-- untick everyone to remove all tags.
-
-If you pick a different task, the editing moves there. Turn Tag off (grey) to finish: the next activation starts fresh.
 
 ### Confirming a selection — desktop vs mobile
 
@@ -156,21 +114,6 @@ Click **Reminder** <img class="inline-ic" src="/icons/alertW.png" alt="" /> unti
 
 Everything arrives pre-filled with **ten minutes from now**. Submit it, and the task shows the scheduled time. While the form is open, the list is locked for the others. Who gets the reminder, and the time zone: see [Reminders](/docs/reminders/#the-rules).
 
-### The summary card
-
-With [recurring reminders](/docs/reminders/#repeating-reminders) on (a Premium feature), submitting **When** doesn't save yet. TTM shows you a private summary card with the date it understood, a **Recurrence** line and four buttons. The line says *none* for a single reminder, or shows the recurrence badge:
-
-| Button | What it does |
-| :--- | :--- |
-| **Save** | Store the reminder exactly as the card shows it. When you edit an existing reminder, it turns on once you change something. |
-| **Edit date** | Reopen **When**, pre-filled with the current values. |
-| **Edit recurrence** | Open the repetition form, with its three menus: see [The repetition fields](/docs/reminders/#the-repetition-fields). For a single reminder it opens on 2 times, every 1 day. With **1 time** the reminder stays single. |
-| **Cancel** | Drop the whole thing — the list is unlocked. |
-
-<div class="callout"><div class="callout-t">Nothing is saved until you press Save</div>Editing the date or the recurrence only updates the card. You can change them as often as you need, and <strong>Cancel</strong> really cancels.</div>
-
-With recurring reminders off, or on the Free plan, the card appears only when you edit a reminder that is **already recurring**, so that it keeps its repetitions: see [Repeating reminders](/docs/reminders/#repeating-reminders). A new reminder goes straight through **When** and is saved as a single event.
-
 ### Editing or removing
 
 - **Edit** — click **Reminder** to blue and pick the task:
@@ -192,6 +135,74 @@ Webhooks are a [Premium](/docs/premium/) feature.
 Click **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> until it turns **blue**, pick the webhook from the selector that appears, then pick the task. From then on, completing or reopening that task fires the call. Click **Webhook** until it turns **red** and pick the task to remove the link.
 
 The webhooks themselves are created with [/config webhook](/docs/config-webhook/), by whoever manages the server. In **Bulk update** the webhook of a task shows as a token: see [Webhooks in the text](/docs/writing-a-list/#webhooks-in-the-text).
+
+## Limits and special cases
+
+### Blue and red
+
+- Until you've picked a task this way once, turning **Nudge** or **Reminder** blue or red sends you a message only you can see. It says which task to pick and what pressing the button again does. Once you've picked a task with a second-row button on, the message stops, on every server.
+- With **Owner**, **Tag**, **Reminder** or **Webhook** red, the selector lists only the tasks that have something to remove: an owner, tags, a reminder or a webhook. A task made only of tags isn't listed, since without them it would have no text.
+- If no task has anything to remove, the selector is off and says so, for example *No owner to remove*, and you get a note on how to add one.
+
+### Nudge rules
+
+- **One nudge every 30 minutes** for the same person in the same list, whoever sends it. If it's too early, TTM tells you when you can send another. The wait protects whoever receives the nudges, even when you nudge them for several tasks in a row.
+- **A task of yours** gets no nudge: TTM says so. A nudge is for reminding someone else. If the owner is a role you belong to, it goes out.
+- **No task to nudge:** the button stays grey and you get a note. A nudge needs a task with an owner, not done yet.
+- **A role nobody can mention** in that channel alerts nobody, and TTM tells you how to fix it.
+- **The message follows Notification mode.** Like the other notifications, it is cleaned up as your [Notification mode](/docs/configuration/#notification-mode) says, but not while its task is open: it goes when the task is ticked or deleted, or when the list is rewritten, for example with Bulk update. It goes out even with *Disabled*, because the nudge is the action itself. With the timeline on, a line in the list's thread says who nudged whom.
+- **Who can use it:** whoever can use the second row, with the same permissions.
+
+### Owner rules
+
+A task that is already yours, or that someone else owns, stays as it is, and TTM tells you why. To take a task from someone else, choose yourself in the menu, confirm the selection, then pick the task: replacing an owner takes an explicit choice.
+
+With **Keep the state after a selection** on, **Owner** stays blue after you take a task, and the menu stays empty: pick the next task to take it too.
+
+- A task someone else owns loads its owner into the menu instead; for a role TTM created, the menu shows the people it gave the role to.
+- Every change you confirm applies to that task at once.
+- If you empty the menu, the owner is removed, and its reminder too, as in red mode.
+
+To go back to taking tasks, click **Owner** until it's blue again.
+
+### Tag rules
+
+- A task holds up to 25 tags: on a full one, TTM tells you someone has to be removed first.
+
+### With the state kept — two modes
+
+With **Keep the state after a selection** on, in the **Behavior** menu of [/config app](/docs/configuration/#keep-the-state-after-a-selection), the button stays blue after each task. What Tag does then depends on what you pick first:
+
+- **People first** means **assign**.
+- **Task first**, with the menu still empty, means **live editing**.
+
+So with the state kept, a task picked with the menu empty doesn't tag you: it opens live editing. To tag yourself there, pick the task, tick yourself and close the menu.
+
+**Assign — pick people, then the task.** The task's tags become exactly your choice, as above. Your picks stay in the menu, so you can apply the same set to the next task, and the next, without choosing again.
+
+**Live editing — pick the task, menu empty.** Turn Tag blue and pick the task you want to re-tag, without choosing anyone. This is not a mistake: the task's current tags load into the menu, already ticked. Now you edit that task directly:
+
+- each time you close the menu, the task updates at once;
+- untick someone and they leave the task; tick someone and they join it;
+- there is no confirmation step, and nothing is overwritten: you adjust the existing set;
+- untick everyone to remove all tags.
+
+If you pick a different task, the editing moves there. Turn Tag off (grey) to finish: the next activation starts fresh.
+
+### The summary card
+
+With [recurring reminders](/docs/reminders/#repeating-reminders) on (a Premium feature), submitting **When** doesn't save yet. TTM shows you a private summary card with the date it understood, a **Recurrence** line and four buttons. The line says *none* for a single reminder, or shows the recurrence badge:
+
+| Button | What it does |
+| :--- | :--- |
+| **Save** | Store the reminder exactly as the card shows it. When you edit an existing reminder, it turns on once you change something. |
+| **Edit date** | Reopen **When**, pre-filled with the current values. |
+| **Edit recurrence** | Open the repetition form, with its three menus: see [The repetition fields](/docs/reminders/#the-repetition-fields). For a single reminder it opens on 2 times, every 1 day. With **1 time** the reminder stays single. |
+| **Cancel** | Drop the whole thing — the list is unlocked. |
+
+<div class="callout"><div class="callout-t">Nothing is saved until you press Save</div>Editing the date or the recurrence only updates the card. You can change them as often as you need, and <strong>Cancel</strong> really cancels.</div>
+
+With recurring reminders off, or on the Free plan, the card appears only when you edit a reminder that is **already recurring**, so that it keeps its repetitions: see [Repeating reminders](/docs/reminders/#repeating-reminders-and-the-plan). A new reminder goes straight through **When** and is saved as a single event.
 
 ## Where to go next
 

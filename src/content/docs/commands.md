@@ -34,17 +34,6 @@ With **`file`**, attach the `.txt` file that a list's **Download** gives you. It
 
 The list comes back with its tasks and their state, owners, tags, reminders and webhooks. Like any new list, it needs a free place on your plan (see [How the three places work](/docs/premium/#how-the-three-places-work)).
 
-TTM refuses a file straight away if it isn't a `.txt` or is bigger than **64 KB**. Otherwise TTM reads the file. If something doesn't fit, TTM creates nothing and lists every problem in one message, each with its line or its task:
-
-- **The format** — the file isn't UTF-8 text, or it doesn't start with `#!ttm/1`. The title is missing.
-
-  A line isn't a task, or a reminder is written in months (`M`) or written badly. A webhook is linked to a task with no text, the list starts with a subtask, or there are no tasks.
-- **The size** — the list is too long for one message, or it has more tasks than a list can hold or your plan allows.
-- **The reminders** — a reminder has no owner, has no date and a distance of zero, or repeats more times than your plan allows. A recurring reminder is refused where new ones can't be created (see [Reminders](/docs/reminders/#repeating-reminders)). Too many reminders would be waiting at the same time.
-- **This server** — a role, a channel or a webhook in the file doesn't exist here, or a user in the file isn't a member.
-
-Reminders whose alerts are all in the past are not a problem: they come back on their tasks, and send nothing more.
-
 → See [Reuse a list anywhere](/docs/tips/#reuse-a-list-anywhere).
 
 ## `/help`
@@ -85,10 +74,6 @@ Under the text, **Discord server** opens our support server and **Release notes*
 
 Going back, you find every release since the first one, 1.0.0, each with the day it came out. It works in servers only, and needs no permission.
 
-When there's news nobody in your server has read yet, the last line of the bot's panels says so, in place of the usual footer: in `/help` (except its Home), the Guide, `/config app` and the explanation that `/create-list` shows. **More** and the Home of `/help` don't have the line: the news is already there, with your own *Unread* or *Read*.
-
-As soon as someone in the server opens `/news`, the line goes away for everyone. A server that adds TTM after a piece of news doesn't get the line: the news is in `/news`.
-
 ## From a message
 
 Two commands aren't typed: they are in the menu of a message. Right-click a message, or press and hold it on your phone, then open **Apps**:
@@ -123,3 +108,24 @@ The two commands in the menu of a message are translated too:
 | Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
 | Français | **Ajouter à une liste** | **Créer une liste du message** |
 | Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |
+
+## Limits and special cases
+
+### Files TTM refuses
+
+TTM refuses a file straight away if it isn't a `.txt` or is bigger than **64 KB**. Otherwise TTM reads the file. If something doesn't fit, TTM creates nothing and lists every problem in one message, each with its line or its task:
+
+- **The format** — the file isn't UTF-8 text, or it doesn't start with `#!ttm/1`. The title is missing.
+
+  A line isn't a task, or a reminder is written in months (`M`) or written badly. A webhook is linked to a task with no text, the list starts with a subtask, or there are no tasks.
+- **The size** — the list is too long for one message, or it has more tasks than a list can hold or your plan allows.
+- **The reminders** — a reminder has no owner, has no date and a distance of zero, or repeats more times than your plan allows. A recurring reminder is refused where new ones can't be created (see [Reminders](/docs/reminders/#repeating-reminders-and-the-plan)). Too many reminders would be waiting at the same time.
+- **This server** — a role, a channel or a webhook in the file doesn't exist here, or a user in the file isn't a member.
+
+Reminders whose alerts are all in the past are not a problem: they come back on their tasks, and send nothing more.
+
+### The line for unread news
+
+When there's news nobody in your server has read yet, the last line of the bot's panels says so, in place of the usual footer: in `/help` (except its Home), the Guide, `/config app` and the explanation that `/create-list` shows. **More** and the Home of `/help` don't have the line: the news is already there, with your own *Unread* or *Read*.
+
+As soon as someone in the server opens `/news`, the line goes away for everyone. A server that adds TTM after a piece of news doesn't get the line: the news is in `/news`.

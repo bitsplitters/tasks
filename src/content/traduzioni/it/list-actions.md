@@ -1,7 +1,7 @@
 ---
 title: Azioni sulla lista
 description: Pulisci, Riapri tutti, Clona, Download, Sigilla ed Elimina — cosa fa ognuna all'intera lista e dove la trovi.
-fonte: 93058435dffe
+fonte: 0d754bb04ea0
 ---
 
 Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esistono in entrambi i posti; le altre solo nel canale.
@@ -27,18 +27,13 @@ Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esisto
 
 Prima, una conferma ti dice quanti task se ne andranno e cosa se ne va con loro. Se ne vanno **per sempre**, con i loro promemoria e tag, se ne hanno.
 
-Nel canale, se la configurazione del tuo server lo prevede, la notifica nel canale della lista o nel suo thread mostra i task tolti: vedi [Modalità notifica](/docs/configuration/#notification-mode). Nell'Activity finiscono nel riepilogo alla fine della sessione.
-
-- **Nessun task completato**: non c'è niente da togliere e il bot lo dice subito.
-- **Ogni task completato**: Pulisci rifiuta, perché una lista non può essere vuota. Togli la spunta ad almeno un task, oppure elimina l'intera lista con [Elimina](#delete), nel canale.
-
 ## Riapri tutti<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-reopen">
   <img alt="Tutti i task della lista sono spuntati e la barra verde è piena; Trasmettere la finale ha anche un promemoria. Il puntatore è su Riapri tutti, il quarto pulsante sotto la lista. Poi la domanda che vedi solo tu: Riapro i 6 task completati di Torneo del sabato? Sotto ci sono tre pulsanti: Riapri; Nuova data, che sposta anche i promemoria; Annulla." />
 </picture>
 
-**Riapri tutti** riporta da fare ogni task completato. Testo, proprietari, tag e promemoria restano come sono. Se nessun task è completato, il bot dice che non c'è niente da riaprire.
+**Riapri tutti** riporta da fare ogni task completato. Testo, proprietari, tag e promemoria restano come sono.
 
 Prima, il bot ti chiede di scegliere:
 
@@ -48,8 +43,6 @@ Prima, il bot ti chiede di scegliere:
   I promemoria dei task ancora da fare restano come sono. Questa scelta compare solo quando un task che riapri ha un promemoria.
 - **Annulla** — lascia la lista com'è.
 
-Riaprire fa partire i **webhook di riapertura** dei task che riapre e ignora i proprietari: chiunque può modificare la lista può riaprirla.
-
 ## Clona<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
@@ -58,15 +51,9 @@ Riaprire fa partire i **webhook di riapertura** dei task che riapre e ignora i p
 
 **Clona** copia la lista in un altro canale, come lista nuova. Scegli:
 
-- il canale: canali di testo e canali vocali. Una copia in un canale vocale non ha la cronologia delle attività: vedi [Canali vocali](/docs/known-limits/#voice-channels);
+- il canale: canali di testo e canali vocali;
 - se la copia mantiene le spunte;
 - se mantiene i promemoria.
-
-Una copia riceve promemoria nuovi, quindi un promemoria ricorrente può essere rifiutato: vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders).
-
-La copia pubblica la propria notifica nel canale nuovo e può menzionare i proprietari dei suoi task: vedi [Quando una lista viene creata](/docs/configuration/#when-a-list-is-created). Il canale della lista originale riceve la solita notifica della copia, senza menzioni.
-
-Una copia è una lista nuova: le serve un posto libero e non può avere più task di quanti ne consente il tuo piano. Vedi [Cosa sblocca Premium](/docs/premium/).
 
 Solo nel canale, anche quando la lista è bloccata.
 
@@ -75,8 +62,6 @@ Solo nel canale, anche quando la lista è bloccata.
 **Download** ti dà un file `.txt` della lista, scritto come spiegato in [Modificare una lista a mano](/docs/writing-a-list/) e inviato **solo a te**. Il file mantiene i codici di Discord al posto dei nomi: vedi [I codici dietro i nomi](/docs/writing-a-list/#the-codes-behind-the-names).
 
 Tienilo come backup, oppure ricostruisci la lista da lì con `/crea-lista`, anche su un altro server: vedi [Riusare una lista ovunque](/docs/tips/#reuse-a-list-anywhere).
-
-Un messaggio di Discord è limitato a 2000 caratteri, quindi Download non pubblica mai la lista come testo: è sempre un file.
 
 Solo nel canale.
 
@@ -90,8 +75,6 @@ Solo nel canale.
 
 Sigillare non si può annullare e il bot ti chiede prima di confermare. Se pensi di riusare la lista, scaricala prima di sigillarla.
 
-Nel canale, da **Altro**, sigillare richiede *Gestisci messaggi* sul canale e una lista che qualcuno sta modificando non si può sigillare. Da [`/config lists`](/docs/config-lists/) valgono i permessi di `/config` e un admin può sigillare anche una lista nell'Activity: prima torna nel canale.
-
 ## Elimina<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-delete">
@@ -100,6 +83,33 @@ Nel canale, da **Altro**, sigillare richiede *Gestisci messaggi* sul canale e un
 
 **Elimina** toglie la lista **definitivamente**, con i suoi task, proprietari, tag e promemoria. Il messaggio viene tolto e al suo posto compare nel canale una breve ricevuta.
 
-Eliminare non si può annullare e il bot ti chiede prima di confermare. I permessi sono gli stessi di [Sigilla](#seal). Da `/config lists`, eliminare una lista nell'Activity la toglie anche a chi ci sta dentro.
+Eliminare non si può annullare e il bot ti chiede prima di confermare.
 
 <div class="callout"><div class="callout-t">Perché eliminare invece di togliere il messaggio?</div>Se elimini il messaggio a mano, i dati della lista restano e i suoi promemoria continuano ad arrivare. <strong>Elimina lista</strong> si porta via anche i promemoria. Se un messaggio non c'è già più, <a href="/docs/config-lists/"><code>/config lists</code></a> ti permette di fare pulizia, o di riportare la lista.</div>
+
+## Limiti e casi particolari
+
+### Pulisci e Riapri tutti: casi particolari
+
+- Nel canale, se la configurazione del tuo server lo prevede, la notifica nel canale della lista o nel suo thread mostra i task tolti: vedi [Modalità notifica](/docs/configuration/#notification-mode). Nell'Activity finiscono nel riepilogo alla fine della sessione.
+- **Nessun task completato**: non c'è niente da togliere e il bot lo dice subito.
+- **Ogni task completato**: Pulisci rifiuta, perché una lista non può essere vuota. Togli la spunta ad almeno un task, oppure elimina l'intera lista con [Elimina](#delete), nel canale.
+- Se nessun task è completato, il bot dice che non c'è niente da riaprire.
+- Riaprire fa partire i **webhook di riapertura** dei task che riapre e ignora i proprietari: chiunque può modificare la lista può riaprirla.
+
+### Clona: casi particolari
+
+- Una copia in un canale vocale non ha la cronologia delle attività: vedi [Canali vocali](/docs/known-limits/#voice-channels).
+- Una copia riceve promemoria nuovi, quindi un promemoria ricorrente può essere rifiutato: vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders-and-the-plan).
+- La copia pubblica la propria notifica nel canale nuovo e può menzionare i proprietari dei suoi task: vedi [Quando una lista viene creata](/docs/configuration/#when-a-list-is-created). Il canale della lista originale riceve la solita notifica della copia, senza menzioni.
+- Una copia è una lista nuova: le serve un posto libero e non può avere più task di quanti ne consente il tuo piano. Vedi [Cosa sblocca Premium](/docs/premium/).
+
+### Download: la dimensione
+
+Un messaggio di Discord è limitato a 2000 caratteri, quindi Download non pubblica mai la lista come testo: è sempre un file.
+
+### Sigilla ed Elimina: i permessi
+
+- Nel canale, da **Altro**, sigillare richiede *Gestisci messaggi* sul canale e una lista che qualcuno sta modificando non si può sigillare. Da [`/config lists`](/docs/config-lists/) valgono i permessi di `/config` e un admin può sigillare anche una lista nell'Activity: prima torna nel canale.
+- I permessi di Elimina sono gli stessi di [Sigilla](#seal).
+- Da `/config lists`, eliminare una lista nell'Activity la toglie anche a chi ci sta dentro.
