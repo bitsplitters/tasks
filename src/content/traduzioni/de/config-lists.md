@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Sieh jede Liste des Servers, versiegle oder lösche die, mit denen du fertig bist, oder hole eine zurück, deren Nachricht versehentlich gelöscht wurde."
-fonte: 43e6ad3269bd
+fonte: 4702620577b8
 ---
 
 Führe den Befehl aus:

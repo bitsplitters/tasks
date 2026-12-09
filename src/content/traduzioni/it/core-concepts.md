@@ -1,7 +1,7 @@
 ---
 title: Concetti di base
 description: Una lista in due posti, il vocabolario di TTM (task, gruppi, proprietari, tag, promemoria) e i permessi che chiede.
-fonte: 43bc713d5e14
+fonte: 0017bed6afe2
 ---
 
 Alcuni termini ricorrono in tutta l'app. Imparali una volta e il resto va a posto da solo.
@@ -46,8 +46,10 @@ I gruppi si comportano come un'unità: spuntare un gruppo spunta anche i suoi su
 
 Ogni task è **aperto** oppure **completato**, come mostra la sua casella:
 
-- **Aperto** <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> — ancora da fare.
-- **Completato** <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> — fatto.
+|  | Stato | Significato |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> | **Aperto** | Ancora da fare. |
+| <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> | **Completato** | Fatto. |
 
 Nel canale spunti o despunti un task nel [menu di spunta](/docs/the-task-list/#the-check-selector), il menu sotto la lista. Nell'Activity tocchi la sua [casella](/docs/activity-list/#tick-a-task). Completare o riaprire un task può far partire notifiche e webhook.
 
@@ -60,16 +62,18 @@ Nel canale spunti o despunti un task nel [menu di spunta](/docs/the-task-list/#t
 
 Chiunque altro riceve un rifiuto che vede solo lui e non cambia nulla. La regola vale anche per i subtask: non puoi spuntare o despuntare un gruppo se questo cambia un subtask che appartiene a qualcun altro. Chiunque possa usare la lista può spuntare un task senza proprietario.
 
-## Proprietario o tag
+## Proprietario o tag<img class="inline-ic" src="/icons/owner.png" alt="" /><img class="inline-ic" src="/icons/tag.png" alt="" />
 
 Sembrano simili ma hanno compiti diversi:
 
-- **Proprietario** <img class="inline-ic" src="/icons/owner.png" alt="" /> — la persona o il ruolo *responsabile* del task. Un task ha un solo proprietario e con Premium può essere composto da più persone: TTM crea un ruolo per loro (vedi [I ruoli che crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates)).
-- **Tag** <img class="inline-ic" src="/icons/tag.png" alt="" /> — uno o più utenti o ruoli *menzionati* sul task, per esempio le persone da avvisare quando viene completato.
+|  | Nome | Significato |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Proprietario** | La persona o il ruolo *responsabile* del task. Un task ha un solo proprietario e con Premium può essere composto da più persone: TTM crea un ruolo per loro (vedi [I ruoli che crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates)). |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | **Tag** | Uno o più utenti o ruoli *menzionati* sul task, per esempio le persone da avvisare quando viene completato. |
 
 Le regole di entrambi: [Proprietari e tag](/docs/owners-and-tags/).
 
-## Promemoria
+## Promemoria<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 Un **promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" /> collega a un task una pianificazione: una data, un'ora e un fuso orario. Quando scade, TTM ricorda il **proprietario** del task, così nessuno deve controllare di continuo. Una persona riceve un messaggio diretto e un ruolo riceve una menzione nel canale della lista.
 

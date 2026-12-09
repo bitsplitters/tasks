@@ -1,7 +1,7 @@
 ---
 title: "Die Liste im Kanal"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, während jemand sie bearbeitet."
-fonte: 6f6cfa256da3
+fonte: 58730ff4c878
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -72,7 +72,7 @@ Der Bot fragt dich in einer Nachricht, die nur du sehen kannst: **Wieder öffnen
 
 Sperrt oder versiegelt jemand die Liste, bevor du bestätigst, ändert sich nichts: Siehe [Wenn die Liste gesperrt ist](#when-the-list-is-locked).
 
-### Was in Mehr steckt
+### Was in Mehr steckt<img class="inline-ic" src="/icons/other.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-more">
   <img alt="Der Zeiger auf Mehr, dem letzten Button der ersten Reihe. Dann das Panel, das nur du siehst: Infos, mit der neuesten Neuigkeit, schon gelesen, und der Anleitung; Aktionen für die Liste Samstagsturnier, mit Klonen, Herunterladen, Versiegeln und Löschen, jeweils mit einer Erklärung und ihrem Button." />
@@ -107,7 +107,7 @@ Ohne sie fehlen diese zwei Einträge. Anleitung, Liste klonen und Herunterladen 
 
 Solange die Liste gesperrt ist, fehlen Liste versiegeln und Liste löschen. Wer gerade bearbeitet, würde auf eine Liste speichern, die es nicht mehr gibt.
 
-### Klon-Optionen
+### Klon-Optionen<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 Wenn du in **Mehr** **Klonen** drückst, ersetzen die Klon-Steuerelemente die erste Reihe unter der Liste und das Panel verlinkt dich auf die Liste:
 

@@ -1,7 +1,7 @@
 ---
 title: "Referencia de comandos"
 description: "Todos los comandos de barra en un solo lugar, con la página que los explica. La mayor parte de TTM vive en botones, no en comandos."
-fonte: 5efca9b1397e
+fonte: d0219858ed1f
 ---
 
 TTM mantiene los comandos al mínimo: una vez creada una lista, lo haces todo con botones y menús. Para ejecutar un comando, escribe `/` en el cuadro de mensajes y elígelo. También puedes abrir el **Lanzador de aplicaciones** en la barra de mensajes y elegir **Team Tasks Manager** en *Aplicaciones en este servidor*.
@@ -54,11 +54,13 @@ Los recordatorios cuyos avisos están todos en el pasado no son un problema: vue
 
 Este comando es tu punto de partida dentro de Discord. Abre un panel con cinco botones:
 
-- **Inicio** <img class="inline-ic" src="/icons/home.png" alt="" />: un resumen de la app.
-- **Empezar** <img class="inline-ic" src="/icons/start.png" alt="" />: un inicio rápido, con un enlace a esta documentación.
-- **Configuración** <img class="inline-ic" src="/icons/config.png" alt="" />: para qué sirven `/config app`, `/config lists` y `/config webhook`.
-- **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" />: cómo será el plan de pago cuando termine la beta, límites gratuitos incluidos.
-- **Quiénes somos** <img class="inline-ic" src="/icons/aboutus.png" alt="" />: quién construye TTM.
+|  | Botón | Qué hace |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/home.png" alt="" /> | **Inicio** | Un resumen de la app. |
+| <img class="inline-ic" src="/icons/start.png" alt="" /> | **Empezar** | Un inicio rápido, con un enlace a esta documentación. |
+| <img class="inline-ic" src="/icons/config.png" alt="" /> | **Configuración** | Para qué sirven `/config app`, `/config lists` y `/config webhook`. |
+| <img class="inline-ic" src="/icons/premium.png" alt="" /> | **Premium** | Cómo será el plan de pago cuando termine la beta, límites gratuitos incluidos. |
+| <img class="inline-ic" src="/icons/aboutus.png" alt="" /> | **Quiénes somos** | Quién construye TTM. |
 
 En el inicio, al final, la entrada **News** muestra la última novedad, con su título y su primera frase, cuando hay una. Encima, una línea dice si **tú** la has leído, *Sin leer* o *Leída*, y **News** está azul y animado hasta que la lees, gris con el icono quieto después. Es el mismo bloque que en [Más](/docs/the-task-list/#whats-inside-more). Púlsala para abrirla como con [`/news`](#news).
 

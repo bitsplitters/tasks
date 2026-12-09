@@ -1,7 +1,7 @@
 ---
 title: Lista de listas
 description: "Uma mensagem que reúne listas de tarefas do servidor, até de outros canais, com quanto está feito em cada uma."
-fonte: 263c739706cd
+fonte: 1bd5205f1833
 ---
 
 Uma equipe com muitas listas acaba perdendo elas de vista: cada uma vive no seu canal, e ninguém vê o quadro inteiro. Uma **lista de listas** é uma mensagem que reúne elas, sozinhas ou em grupos, com quanto está feito em cada uma. Cada linha leva você à lista dela com um clique. Na [Activity](#in-the-activity) você organiza ela arrastando as linhas.
@@ -87,10 +87,12 @@ A mensagem também é redesenhada quando é criada, quando alguém salva **Edita
 
 ## Os botões
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — abre a lista de listas na Activity, para organizá-la arrastando: veja [Na Activity](#in-the-activity).
-- **Editar** <img class="inline-ic" src="/icons/edit.png" alt="" /> — o título e as listas, no mesmo formulário da criação, com as linhas que ela tem agora.
-- **Atualizar** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — redesenha a mensagem com as listas como estão agora, títulos e progresso. Não muda nada, então qualquer pessoa que vê a mensagem pode apertar.
-- **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> — o Guia e as novidades, e depois **Desbloquear** e **Excluir** quando cabem.
+|  | Botão | O que faz |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Abre a lista de listas na Activity, para organizá-la arrastando: veja [Na Activity](#in-the-activity). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Editar** | O título e as listas, no mesmo formulário da criação, com as linhas que ela tem agora. |
+| <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Atualizar** | Redesenha a mensagem com as listas como estão agora, títulos e progresso. Não muda nada, então qualquer pessoa que vê a mensagem pode apertar. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mais** | O Guia e as novidades, e depois **Desbloquear** e **Excluir** quando cabem. |
 
 ### Editar e o bloqueio
 
@@ -100,7 +102,7 @@ Se a lista de listas mudou nesse meio-tempo, o TTM não salva o seu formulário:
 
 Quem pode editar uma lista de tarefas no canal pode editar também uma lista de listas, conforme as [permissões](/docs/configuration/#sync-permissions) do servidor.
 
-### Excluir
+### Excluir<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 **Excluir**, em **Mais**, pede uma confirmação e depois tira a mensagem e a lista de listas. Precisa de *Gerenciar mensagens*, como numa lista de tarefas. As listas reunidas ficam intactas nos seus canais.
 

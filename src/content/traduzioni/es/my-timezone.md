@@ -1,7 +1,7 @@
 ---
 title: "/my timezone"
 description: "Tu zona horaria, elegida una sola vez: TTM te la propone cada vez que eliges una fecha, en cada servidor, en el canal y en la Activity."
-fonte: 03f477a1bed5
+fonte: 004fc115e1b1
 ---
 
 Cada vez que eliges una fecha para un recordatorio, TTM te propone una zona horaria. Con `/my timezone` eliges **la tuya** una sola vez, y TTM te la propone en todos los servidores, en el canal y en la Activity.

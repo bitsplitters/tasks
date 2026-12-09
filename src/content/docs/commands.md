@@ -55,11 +55,13 @@ Reminders whose alerts are all in the past are not a problem: they come back on 
 
 This command is your starting point inside Discord. It opens a panel with five buttons:
 
-- **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> — an overview of the app.
-- **Get started** <img class="inline-ic" src="/icons/start.png" alt="" /> — a quick start, with a link to this documentation.
-- **Configuration** <img class="inline-ic" src="/icons/config.png" alt="" /> — what `/config app`, `/config lists` and `/config webhook` are for.
-- **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> — what the paid plan will look like once the beta ends, free limits included.
-- **About us** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> — who builds TTM.
+|  | Button | What it does |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/home.png" alt="" /> | **Home** | An overview of the app. |
+| <img class="inline-ic" src="/icons/start.png" alt="" /> | **Get started** | A quick start, with a link to this documentation. |
+| <img class="inline-ic" src="/icons/config.png" alt="" /> | **Configuration** | What `/config app`, `/config lists` and `/config webhook` are for. |
+| <img class="inline-ic" src="/icons/premium.png" alt="" /> | **Premium** | What the paid plan will look like once the beta ends, free limits included. |
+| <img class="inline-ic" src="/icons/aboutus.png" alt="" /> | **About us** | Who builds TTM. |
 
 On the Home, at the bottom, **News** shows the latest news, with its title and first sentence, when there is one. Above them a line says whether **you** have read it, *Unread* or *Read*, and **News** is blue and animated until you do, grey with a still icon after. It's the same block as in [More](/docs/the-task-list/#whats-inside-more). Press it to open the news like [`/news`](#news).
 

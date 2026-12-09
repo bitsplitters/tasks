@@ -1,7 +1,7 @@
 ---
 title: Liste von Listen
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: 263c739706cd
+fonte: 1bd5205f1833
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](#in-the-activity) ordnest du sie an, indem du die Zeilen ziehst.
@@ -87,10 +87,12 @@ Die Nachricht wird auch neu gezeichnet, wenn sie entsteht, wenn jemand **Bearbei
 
 ## Die Buttons
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — öffnet die Liste von Listen in der Activity, um sie durch Ziehen anzuordnen: siehe [In der Activity](#in-the-activity).
-- **Bearbeiten** <img class="inline-ic" src="/icons/edit.png" alt="" /> — der Titel und die Listen, im selben Formular wie beim Erstellen, mit den Zeilen, die sie jetzt hat.
-- **Aktualisieren** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — zeichnet die Nachricht mit den Listen neu, wie sie jetzt sind, Titel und Fortschritt. Er ändert nichts, deshalb kann ihn jeder drücken, der die Nachricht sieht.
-- **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> — die Anleitung und die News, dann **Entsperren** und **Löschen**, wenn sie passen.
+|  | Button | Was er tut |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Öffnet die Liste von Listen in der Activity, um sie durch Ziehen anzuordnen: siehe [In der Activity](#in-the-activity). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Bearbeiten** | Der Titel und die Listen, im selben Formular wie beim Erstellen, mit den Zeilen, die sie jetzt hat. |
+| <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Aktualisieren** | Zeichnet die Nachricht mit den Listen neu, wie sie jetzt sind, Titel und Fortschritt. Er ändert nichts, deshalb kann ihn jeder drücken, der die Nachricht sieht. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mehr** | Die Anleitung und die News, dann **Entsperren** und **Löschen**, wenn sie passen. |
 
 ### Bearbeiten und die Sperre
 
@@ -100,7 +102,7 @@ Hat sich die Liste von Listen inzwischen geändert, speichert TTM dein Formular 
 
 Wer im Kanal eine Aufgabenliste bearbeiten darf, darf auch eine Liste von Listen bearbeiten, nach den [Berechtigungen](/docs/configuration/#sync-permissions) des Servers.
 
-### Löschen
+### Löschen<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 **Löschen** in **Mehr** fragt nach einer Bestätigung und entfernt dann die Nachricht und die Liste von Listen. Dafür brauchst du *Nachrichten verwalten*, wie bei einer Aufgabenliste. Die gesammelten Listen bleiben unverändert in ihren Kanälen.
 

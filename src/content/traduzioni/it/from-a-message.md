@@ -1,14 +1,14 @@
 ---
 title: Dal messaggio al task
 description: "Trasforma un messaggio in un task di una lista, o in una lista nuova, dal menu App del messaggio."
-fonte: 1159402dccf8
+fonte: 42637c89519e
 ---
 
 I piani spesso nascono nella chat: qualcuno scrive cosa c'è da fare e il messaggio scorre via. TTM trasforma quel messaggio in un task, o in un'intera lista, senza ricopiarlo a mano. Fai click destro sul messaggio, o tienilo premuto sul telefono, poi apri **App**: lì trovi **Aggiungi a una lista** e **Crea nuova lista da messaggio**.
 
 Funzionano con qualsiasi messaggio di testo, tuo o di altri. Il messaggio resta com'è: TTM non reagisce e non risponde.
 
-## Aggiungere a una lista
+## Aggiungere a una lista<img class="inline-ic" src="/icons/task.png" alt="" />
 
 <picture class="screen-steps" data-schermata="from-message-add">
   <img alt="Il messaggio di Mia in Discord col suo menu aperto: App è evidenziata e, nel menu accanto, il puntatore è su Aggiungi a una lista. Poi la notifica di TTM nel canale, Mia: ho aggiunto un task da un messaggio. Sotto, con Mia come autrice, il task nuovo: 5 Non dimentichiamo di ordinare la pizza per la finale (link)." />
@@ -44,7 +44,7 @@ TTM ti dice perché, in un messaggio che vedi solo tu:
 - **Il menu è scaduto.** Vale 15 minuti: usa di nuovo **Aggiungi a una lista** sul messaggio.
 - **Non puoi usare TTM in questo canale**, per i [permessi](/docs/configuration/#sync-permissions) del server.
 
-## Nuova lista da messaggio
+## Nuova lista da messaggio<img class="inline-ic" src="/icons/task_list.png" alt="" />
 
 <picture class="screen-steps" data-schermata="from-message-new">
   <img alt="Il messaggio di Leo in Discord, un titolo e una lista con un subtask, col suo menu aperto: App è evidenziata e il puntatore è su Crea nuova lista da messaggio. Poi la form Crea la tua lista attività, compilata con il messaggio: il titolo Torneo del sabato e un task per riga, il subtask rientrato e il link per tornare al messaggio sul primo task." />

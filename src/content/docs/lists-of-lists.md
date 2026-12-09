@@ -2,6 +2,7 @@
 title: List of lists
 description: "One message that gathers task lists of the server, even from other channels, with how much of each is done."
 group: In the channel
+icons: [task_list]
 place: channel
 order: 4
 ---
@@ -89,10 +90,12 @@ The message is also redrawn when it is created, when someone saves **Edit**, and
 
 ## The buttons
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — opens the list of lists in the Activity, to arrange it by dragging: see [In the Activity](#in-the-activity).
-- **Edit** <img class="inline-ic" src="/icons/edit.png" alt="" /> — the title and the lists, in the same form as at creation, with the lines it holds now.
-- **Refresh** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — redraws the message with the lists as they are now, titles and progress. It changes nothing, so anyone who sees the message can press it.
-- **More** <img class="inline-ic" src="/icons/other.png" alt="" /> — the Guide and the news, then **Unlock** and **Delete** when they apply.
+|  | Button | What it does |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Opens the list of lists in the Activity, to arrange it by dragging: see [In the Activity](#in-the-activity). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Edit** | The title and the lists, in the same form as at creation, with the lines it holds now. |
+| <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Refresh** | Redraws the message with the lists as they are now, titles and progress. It changes nothing, so anyone who sees the message can press it. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **More** | The Guide and the news, then **Unlock** and **Delete** when they apply. |
 
 ### Edit and the lock
 
@@ -102,7 +105,7 @@ If the list of lists changed in the meantime, TTM doesn't save your form: the me
 
 Whoever can edit a task list in the channel can edit a list of lists, by the server's [permissions](/docs/configuration/#sync-permissions).
 
-### Delete
+### Delete<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 **Delete**, in **More**, asks for a confirmation, then removes the message and the list of lists. It needs *Manage Messages*, as for a task list. The lists it gathers stay untouched in their channels.
 

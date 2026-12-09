@@ -1,7 +1,7 @@
 ---
 title: "La liste dans le salon"
 description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe pendant que quelqu'un la modifie."
-fonte: 6f6cfa256da3
+fonte: 58730ff4c878
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
@@ -72,7 +72,7 @@ Le bot te pose la question dans un message que toi seul peux voir : **Rouvrir**
 
 Si quelqu'un verrouille ou scelle la liste avant que tu confirmes, rien ne change : voir [Quand la liste est verrouillée](#when-the-list-is-locked).
 
-### Ce qu'il y a dans Autre
+### Ce qu'il y a dans Autre<img class="inline-ic" src="/icons/other.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-more">
   <img alt="Le pointeur sur Autre, le dernier bouton de la première rangée. Puis le panneau que toi seul peux voir : Infos, avec la dernière nouveauté, déjà lue, et le Guide ; Actions sur la liste Tournoi du samedi, avec Cloner, Télécharger, Sceller et Supprimer, chacune avec ce qu'elle fait et son bouton." />
@@ -107,7 +107,7 @@ Sans elle, ces deux entrées ne sont pas là. Guide, Cloner la liste et Téléch
 
 Tant que la liste est verrouillée, Sceller la liste et Supprimer la liste ne sont pas là. La personne qui modifie enregistrerait sur une liste qui n'existe plus.
 
-### Options de clonage
+### Options de clonage<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 Quand tu appuies sur **Cloner** dans **Autre**, les commandes de clonage remplacent la première rangée sous la liste, et le panneau te renvoie vers la liste :
 

@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: 9b0be02daccc
+fonte: 5fca1369cd17
 ---
 
 Diese Seite ist für den Fall, dass du den Text einer Liste lieber selbst änderst, in **Sammelbearbeitung** im Kanal oder in **Liste bearbeiten** in der Activity.
@@ -162,13 +162,13 @@ Ein Link kann auch auf **eine andere Liste** zeigen: Klicke mit rechts auf ihre 
 
 Eine Aufgabe kann das Emoji eines Listen-Buttons zeigen, wie es die Lektionen des [Tutorials](/docs/getting-started/#2-create-your-first-list) tun. Im Text erscheint jedes dieser Emoji als kurzer Name:
 
-| Name | Im Text | Button |
-| :--- | :---: | :--- |
-| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Besitzer** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
-| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Inhalt** <img class="inline-ic" src="/icons/task.png" alt="" /> im Aufgaben-Panel der Activity |
-| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> |
-| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
+| Name | Im Text |  | Button |
+| :--- | :---: | :---: | :--- |
+| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Besitzer** |
+| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | <img class="inline-ic" src="/icons/alertW.png" alt="" /> | **Erinnerung** |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | <img class="inline-ic" src="/icons/task.png" alt="" /> | **Inhalt** im Aufgaben-Panel der Activity |
+| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mehr** |
+| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** |
 
 Lass einen Namen, wo er ist, und das Emoji bleibt. Schreibe selbst einen, in Kleinbuchstaben, und die Liste zeigt das Emoji des Buttons: praktisch, wenn eine Aufgabe sagt, welchen Button du drücken sollst. Jedes andere Wort zwischen Doppelpunkten bleibt, wie du es geschrieben hast.
 

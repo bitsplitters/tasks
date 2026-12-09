@@ -1,7 +1,7 @@
 ---
 title: "An einer Liste in der Activity arbeiten"
 description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser, Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
-fonte: 611701ace593
+fonte: ca493f6ed684
 ---
 
 In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
@@ -12,13 +12,13 @@ Unter der Liste hilft eine Zeile allen, die neu sind: *Du weißt nicht, wo du an
 
 Diese Buttons wirken auf die ganze Liste.
 
-| Button | Was er tut |
-| :--- | :--- |
-| **Anleitung** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Eine kurze Anleitung zur Activity, auf fünf Seiten. |
-| **Liste bearbeiten** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Der Titel und die ganze Liste als Text: Siehe [Liste bearbeiten](#edit-the-list). |
-| **Liste bereinigen** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Entfernt die erledigten Aufgaben: Siehe [Liste bereinigen und Alle wieder öffnen](#clean-the-list-and-reopen-all). |
-| **Alle wieder öffnen** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Setzt die erledigten Aufgaben wieder auf offen; **Neues Datum** verschiebt ihre Erinnerungen. |
-| **Verlassen** <img class="inline-ic" src="/icons/back.png" alt="" /> | Bringt die Liste in den Kanal zurück: Siehe [Zurück in den Kanal](/docs/activity/#back-to-the-channel). |
+|  | Button | Was er tut |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Anleitung** | Eine kurze Anleitung zur Activity, auf fünf Seiten. |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Liste bearbeiten** | Der Titel und die ganze Liste als Text: Siehe [Liste bearbeiten](#edit-the-list). |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Liste bereinigen** | Entfernt die erledigten Aufgaben: Siehe [Liste bereinigen und Alle wieder öffnen](#clean-the-list-and-reopen-all). |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Alle wieder öffnen** | Setzt die erledigten Aufgaben wieder auf offen; **Neues Datum** verschiebt ihre Erinnerungen. |
+| <img class="inline-ic" src="/icons/back.png" alt="" /> | **Verlassen** | Bringt die Liste in den Kanal zurück: Siehe [Zurück in den Kanal](/docs/activity/#back-to-the-channel). |
 
 Über der Reihe führt dich **Startseite** zur [Startseite des Kanals](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> öffnet die letzte Neuigkeit von TTM und das Zahnrad öffnet [deine Einstellungen](/docs/activity/#your-settings). Klonen, Herunterladen, Versiegeln, Löschen und Entsperren sind nicht hier: Sie [bleiben im Kanal](/docs/activity/#what-stays-in-the-channel).
 
@@ -44,13 +44,13 @@ Ein drittes Tippen macht den Button wieder grau. Nichts passiert, bis du auf **S
 
 Solange das Panel offen ist, ist die Aufgabe für die anderen gesperrt: Siehe [Wer bearbeitet was](#who-is-editing-what).
 
-## Anstupser
+## Anstupser<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 **Tippe darauf**, um den Besitzer der Aufgabe sofort zu erinnern: TTM schickt im Kanal der Liste eine Nachricht, die ihn erwähnt, mit der Aufgabe. Es gibt keine zweite Farbe und nichts zu speichern: Das Panel sagt *Anstupser gesendet*, und die Aufgabe bleibt, wie sie war. Anders als bei den übrigen Änderungen, deren Erwähnungen mit der Zusammenfassung am Ende der Sitzung ankommen, geht der Anstupser sofort raus.
 
 Er braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist: Ohne sagt das Panel es und schickt nichts. Eine Aufgabe von dir bekommt keinen Anstupser, denn er erinnert jemand anderen; dieselbe Person kann in einer Liste alle 30 Minuten einen bekommen, wie im Kanal: Siehe [Anstupser](/docs/channel-tasks/#nudge).
 
-## Inhalt
+## Inhalt<img class="inline-ic" src="/icons/task.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-content">
   <img alt="Das Panel von Aufgabe 4, Das Finale streamen, mit dem Titel Wähle, was du an Aufgabe 4 ändern möchtest, und dem Zeiger auf Inhalt, dem zweiten Button. Dann ist Inhalt blau: Text der Aufgabe enthält Das Finale streamen, bereit zum Ändern. Darunter eine Zeile dazu, wie man Kanäle und Rollen erwähnt, dann Schließen und Speichern, noch deaktiviert." />
@@ -60,7 +60,7 @@ Er braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist: Ohne sagt das
 
 **Rot** löscht die Aufgabe. Eine Gruppe mit Unteraufgaben zu löschen, fragt dich vorher, wie im Kanal. Die letzte Aufgabe einer Liste lässt sich nicht löschen: Eine Liste kann nicht leer bleiben. Um die ganze Liste zu löschen, nutze den Kanal.
 
-## Besitzer
+## Besitzer<img class="inline-ic" src="/icons/owner.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-owner">
   <img alt="Das Panel von Aufgabe 4, Das Finale streamen, mit dem Zeiger auf Besitzer, dem dritten Button. Dann ist Besitzer blau: Die Aufgabe hat keinen Besitzer, also ist Sam (du) schon gewählt. Darunter die Suche nach Personen und Rollen, dann Mia unter Jetzt in der Activity, zum Hinzufügen. Speichern ist schon aktiv." />
@@ -77,7 +77,7 @@ Um sie stattdessen jemand anderem zu geben, tippe auf dessen Namen: Er tritt an 
 
 **Rot** entfernt den Besitzer und auch seine Erinnerung: Niemand ist mehr übrig, der sie bekommt. Wurde die Erinnerung noch nicht ausgelöst, bittet dich das Panel vorher um Bestätigung.
 
-## Tag
+## Tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-tag">
   <img alt="Aufgabe 4, Das Finale streamen, hat die Tags @Coaches und @Mia; der Zeiger steht auf Tag, dem vierten Button ihres Panels. Dann ist Tag blau: @Coaches und Mia sind schon gewählt, Sam (du) ist hinter ihnen hinzugefügt. Speichern, schon aktiv, fügt dich also hinzu." />
@@ -91,7 +91,7 @@ Entferne sie alle, und **Speichern** entfernt alle Tags, wie es **Rot** tut.
 
 **Rot** entfernt alle Tags. In beiden Fällen behält eine Aufgabe, die nur aus Tags besteht, sie, denn ohne sie hätte sie keinen Text.
 
-## Erinnerung
+## Erinnerung<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-reminder">
   <img alt="Das Panel von Aufgabe 4 mit Erinnerung in Blau: der Hinweis, dass du beim Speichern zum Besitzer wirst, Datum, Uhrzeit und das Feld Zeitzone mit der Zeitzone von Rom, darauf der Zeiger. Dann die Zeitzonen: die Suche, Stadt, Land, Europe/Berlin oder +5:30, und unter Deine Zeitzonen Rom, die Zeitzone dieses Geräts und des Servers." />
@@ -115,7 +115,7 @@ Eine abgehakte Aufgabe kann keine Erinnerung bekommen. Bei einer Aufgabe ohne Be
 
 **Rot** entfernt die Erinnerung.
 
-## Webhook
+## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-webhook">
   <img alt="Das Panel von Aufgabe 4, Das Finale streamen, mit dem Zeiger auf Webhook, dem letzten Button. Dann ist Webhook blau: die Webhooks des Servers mit Namen, jeder mit dem Zeitpunkt, an dem er auslöst: Scrim-Ergebnisse beim Abschluss, Staff-Hinweise immer. Noch ist keiner gewählt, also ist Speichern deaktiviert." />
@@ -129,7 +129,7 @@ Ein Webhook, den es nicht mehr gibt, erscheint oben, markiert mit *gibt es nicht
 
 **Rot** entfernt den Webhook von der Aufgabe.
 
-## Liste bearbeiten
+## Liste bearbeiten<img class="inline-ic" src="/icons/edit.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-edit">
   <img alt="Die Liste, in der Leo der Besitzer von Aufgabe 3 ist und Sam der von Aufgabe 4, die eine Erinnerung hat. Der Zeiger steht auf Liste bearbeiten, dem zweiten Button der ersten Reihe. Dann das Fenster Bearbeite deine Aufgabenliste: In Titel der Liste steht Samstagsturnier, in Aufgabenliste die ganze Liste als Text, mit @Leo, @Sam und dem Datum der Erinnerung. Unter dem Text die Zeile für jemand Neues mit So schreibst du die Liste, dann Die Liste ist für die anderen gesperrt, bis du speicherst oder abbrichst. Unten Abbrechen und Speichern." />
@@ -141,7 +141,7 @@ Eine Zeile unter dem Text sagt, wie man jemand Neuen hinzufügt, und verlinkt au
 
 Die Liste ist für die anderen gesperrt, ab dem Moment, in dem sie sich öffnet, bis du speicherst oder abbrichst: **Abbrechen**, das ✕ und ein Tippen außerhalb entsperren sie. Das Fenster schließt sich von selbst nach 30 Sekunden ohne Aktivität. Lässt sich der Text nicht speichern, erscheinen die Probleme darunter: Siehe [Wenn der Text sich nicht speichern lässt](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
-## Liste bereinigen und Alle wieder öffnen
+## Liste bereinigen und Alle wieder öffnen<img class="inline-ic" src="/icons/clean.png" alt="" /><img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
   <img alt="Die Liste mit zwei abgehakten Aufgaben, 1 Die Sprachkanäle buchen und 2.1 Die Anmeldungen sammeln. Der Zeiger steht auf Liste bereinigen, dem dritten Button der ersten Reihe. Dann das Fenster Liste bereinigen: Soll ich die 2 erledigten Aufgaben aus Samstagsturnier entfernen? Darunter: In der Zusammenfassung am Ende der Sitzung steht, wie viele Aufgaben du entfernt hast. Unten Abbrechen und Bereinigen, in Rot." />

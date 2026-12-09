@@ -47,8 +47,10 @@ Groups behave as a unit: ticking a group ticks its subtasks too, and ticking eve
 
 Every task is either **open** or **completed**, shown by its checkbox:
 
-- **Open** <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> — still to do.
-- **Completed** <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> — done.
+|  | State | Meaning |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> | **Open** | Still to do. |
+| <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> | **Completed** | Done. |
 
 In the channel you tick or untick a task in the [check selector](/docs/the-task-list/#the-check-selector), the menu under the list. In the Activity you tap its [box](/docs/activity-list/#tick-a-task). Completing or reopening a task is what can trigger notifications and webhooks.
 
@@ -61,16 +63,18 @@ In the channel you tick or untick a task in the [check selector](/docs/the-task-
 
 Anyone else gets a refusal that only they see, and nothing changes. The rule covers subtasks too: you can't tick or untick a group if that changes a subtask that belongs to someone else. Anyone who can use the list can tick a task without an owner.
 
-## Owner vs. tag
+## Owner vs. tag<img class="inline-ic" src="/icons/owner.png" alt="" /><img class="inline-ic" src="/icons/tag.png" alt="" />
 
 These look similar but do different jobs:
 
-- **Owner** <img class="inline-ic" src="/icons/owner.png" alt="" /> — the person or role *responsible* for the task. A task has one owner, and on Premium it can be several people: TTM creates a role for them (see [The roles TTM creates](/docs/owners-and-tags/#the-roles-ttm-creates)).
-- **Tag** <img class="inline-ic" src="/icons/tag.png" alt="" /> — one or more users or roles *mentioned* on the task, for example the people to notify when it is completed.
+|  | Name | Meaning |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Owner** | The person or role *responsible* for the task. A task has one owner, and on Premium it can be several people: TTM creates a role for them (see [The roles TTM creates](/docs/owners-and-tags/#the-roles-ttm-creates)). |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | **Tag** | One or more users or roles *mentioned* on the task, for example the people to notify when it is completed. |
 
 The rules of both: [Owners and tags](/docs/owners-and-tags/).
 
-## Reminders
+## Reminders<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 A **reminder** <img class="inline-ic" src="/icons/alertW.png" alt="" /> attaches a schedule to a task: a date, a time and a time zone. When it comes due, TTM reminds the task's **owner**, so nobody has to keep checking. A person gets a direct message, and a role gets a mention in the list's channel.
 

@@ -1,7 +1,7 @@
 ---
 title: /my timezone
 description: "Il tuo fuso orario, scelto una volta sola: TTM te lo propone ogni volta che scegli una data, in ogni server, nel canale e nell'Activity."
-fonte: 03f477a1bed5
+fonte: 004fc115e1b1
 ---
 
 Ogni volta che scegli una data per un promemoria, TTM ti propone un fuso orario. Con `/my timezone` scegli il **tuo** una volta sola e TTM te lo propone in ogni server, nel canale e nell'Activity.

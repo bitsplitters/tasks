@@ -1,7 +1,7 @@
 ---
 title: "Grundbegriffe"
 description: "Eine Liste an zwei Orten, das Vokabular von TTM (Aufgaben, Gruppen, Besitzer, Tags, Erinnerungen) und die Berechtigungen, die es anfragt."
-fonte: 43bc713d5e14
+fonte: 0017bed6afe2
 ---
 
 Ein paar Begriffe tauchen in der ganzen App auf. Lerne sie einmal, und alles andere fügt sich zusammen.
@@ -46,8 +46,10 @@ Gruppen verhalten sich als Einheit: Wer eine Gruppe abhakt, hakt auch ihre Unter
 
 Jede Aufgabe ist entweder **offen** oder **erledigt**, erkennbar an ihrem Kästchen:
 
-- **Offen** <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" />: noch zu tun.
-- **Erledigt** <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />: fertig.
+|  | Zustand | Bedeutung |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> | **Offen** | Noch zu tun. |
+| <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> | **Erledigt** | Fertig. |
 
 Im Kanal hakst du eine Aufgabe im [Abhak-Menü](/docs/the-task-list/#the-check-selector) unter der Liste ab oder wieder ab. In der Activity tippst du auf ihr [Kästchen](/docs/activity-list/#tick-a-task). Eine Aufgabe zu erledigen oder wieder zu öffnen kann Benachrichtigungen und Webhooks auslösen.
 
@@ -60,16 +62,18 @@ Im Kanal hakst du eine Aufgabe im [Abhak-Menü](/docs/the-task-list/#the-check-s
 
 Alle anderen bekommen eine Ablehnung, die nur sie sehen, und nichts ändert sich. Die Regel gilt auch für Unteraufgaben: Du kannst eine Gruppe nicht abhaken oder wieder öffnen, wenn sich dabei eine Unteraufgabe ändert, die jemand anderem gehört. Eine Aufgabe ohne Besitzer kann jede Person abhaken, die die Liste benutzen darf.
 
-## Besitzer oder Tag
+## Besitzer oder Tag<img class="inline-ic" src="/icons/owner.png" alt="" /><img class="inline-ic" src="/icons/tag.png" alt="" />
 
 Sie sehen ähnlich aus, haben aber unterschiedliche Aufgaben:
 
-- **Besitzer** <img class="inline-ic" src="/icons/owner.png" alt="" />: die Person oder Rolle, die für die Aufgabe *verantwortlich* ist. Eine Aufgabe hat einen Besitzer, und mit Premium können es mehrere Personen sein: TTM erstellt dafür eine Rolle (siehe [Die Rollen, die TTM erstellt](/docs/owners-and-tags/#the-roles-ttm-creates)).
-- **Tag** <img class="inline-ic" src="/icons/tag.png" alt="" />: ein oder mehrere Benutzer oder Rollen, die an der Aufgabe *erwähnt* werden, zum Beispiel die Personen, die bei ihrem Abschluss benachrichtigt werden sollen.
+|  | Name | Bedeutung |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Besitzer** | Die Person oder Rolle, die für die Aufgabe *verantwortlich* ist. Eine Aufgabe hat einen Besitzer, und mit Premium können es mehrere Personen sein: TTM erstellt dafür eine Rolle (siehe [Die Rollen, die TTM erstellt](/docs/owners-and-tags/#the-roles-ttm-creates)). |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | **Tag** | Ein oder mehrere Benutzer oder Rollen, die an der Aufgabe *erwähnt* werden, zum Beispiel die Personen, die bei ihrem Abschluss benachrichtigt werden sollen. |
 
 Die Regeln für beide: [Besitzer und Tags](/docs/owners-and-tags/).
 
-## Erinnerungen
+## Erinnerungen<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 Eine **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> hängt einer Aufgabe einen Zeitplan an: ein Datum, eine Uhrzeit und eine Zeitzone. Wenn sie fällig wird, erinnert TTM den **Besitzer** der Aufgabe, sodass niemand ständig nachsehen muss. Eine Person bekommt eine Direktnachricht, eine Rolle eine Erwähnung im Kanal der Liste.
 

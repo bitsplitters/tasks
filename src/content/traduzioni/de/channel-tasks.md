@@ -1,7 +1,7 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
 description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: 605f75a2726e
+fonte: e3c9f2469bf3
 ---
 
 Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -38,7 +38,7 @@ Hat keine Aufgabe etwas zum Entfernen, ist das Menü aus und sagt es, zum Beispi
 
 Nachdem du **Anstupser**, **Besitzer**, **Tag** oder **Erinnerung** benutzt hast, wird der Button wieder grau oder bleibt für die nächste Aufgabe an: Das entscheidet dein Server mit **Zustand nach der Auswahl beibehalten** im Menü **Verhalten** von [/config app](/docs/configuration/#keep-the-state-after-a-selection). Das Beibehalten des Zustands ändert, was Besitzer und Tag können: Siehe [Besitzer](#owner) und [Tag](#tag).
 
-## Anstupser
+## Anstupser<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-nudge">
   <img alt="Anstupser, der erste Button der zweiten Reihe, ist blau. Das geöffnete Abhak-Menü darüber zeigt Besitzer anstupsen und bietet nur die zwei Aufgaben mit einem Besitzer an: 3 von Leo und 4 von Mia. Der Zeiger steht auf 3 Die Regeln posten. Dann die Nachricht von TTM im Kanal, die @Leo erwähnt und die Aufgabe zeigt." />
@@ -58,7 +58,7 @@ Das ist der schnelle Weg, wenn eine Erinnerung zu spät käme und eine von Hand 
 
 **Rot gibt es nicht**: Ein gesendeter Anstupser lässt sich nicht zurücknehmen.
 
-## Besitzer
+## Besitzer<img class="inline-ic" src="/icons/owner.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-owner">
   <img alt="Besitzer, der zweite Button der zweiten Reihe, ist blau, und im Menü unter den Buttons ist Leo gewählt. Das geöffnete Abhak-Menü darüber zeigt Aufgabe übernehmen oder zuweisen: Der Zeiger steht auf 3 Die Regeln posten. Dann die Liste, in der Die Regeln posten mit @Leo beginnt, dem Besitzer." />
@@ -92,7 +92,7 @@ Um wieder Aufgaben zu übernehmen, klicke **Besitzer**, bis er wieder blau ist.
 
 **Rot** entfernt den Besitzer, und seine Erinnerung auch: Niemand ist mehr da, um sie zu erhalten. Wurde die Erinnerung noch nicht ausgelöst, bittet TTM dich vorher um Bestätigung.
 
-## Tag
+## Tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-tag">
   <img alt="Tag, der dritte Button der zweiten Reihe, ist blau, und im Menü unter den Buttons sind Mia und die Rolle Coaches gewählt. Das geöffnete Abhak-Menü darüber zeigt Dich hinzufügen oder Tags wählen: Der Zeiger steht auf 4 Das Finale streamen. Dann die Liste, in der Das Finale streamen mit @Coaches und @Mia endet." />
@@ -135,7 +135,7 @@ Die Menüs **Tag** und **Besitzer** lassen dich mehrere auf einmal wählen. Dies
 
 Das zählt am meisten bei der Live-Bearbeitung von Tags oder Besitzer: Am Desktop speichert jeder Klick außerhalb des Menüs eine Änderung.
 
-## Erinnerung
+## Erinnerung<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-reminder">
   <img alt="Erinnerung, der vierte Button der zweiten Reihe, ist blau, und das geöffnete Abhak-Menü darüber zeigt Erinnerung bearbeiten: Der Zeiger steht auf 4 Das Finale streamen. Dann das Formular Erinnerung für Aufgabe 4, ausgefüllt mit einer Zeit in zehn Minuten: Tag, Monat, Jahr, Uhrzeit und die Zeitzone Europe/Rome." />
@@ -178,7 +178,7 @@ Sind wiederkehrende Erinnerungen aus oder bist du im Free-Tarif, erscheint die K
 
 <div class="callout"><div class="callout-t">Ein Formular zu schließen heißt nicht abbrechen</div>Ein mit dem ✕ geschlossenes Formular lässt die Liste gesperrt. Nimm <strong>Abbrechen</strong> auf der <a href="#the-summary-card">Übersichtskarte</a>, wenn es sie gibt; sonst siehe <a href="/docs/the-task-list/#when-the-list-is-locked">Wenn die Liste gesperrt ist</a>.</div>
 
-## Webhook
+## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-webhook">
   <img alt="Webhook, der letzte Button der zweiten Reihe, ist blau, und im Menü unter den Buttons ist der Webhook Scrim-Ergebnisse gewählt. Das geöffnete Abhak-Menü darüber zeigt Webhook verknüpfen: Der Zeiger steht auf 4 Das Finale streamen. Dann die Liste, in der Das Finale streamen den Webhook Scrim-Ergebnisse in der Zeile darüber hat." />

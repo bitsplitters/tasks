@@ -1,7 +1,7 @@
 ---
 title: "Trabalhando em uma lista na Activity"
 description: "As caixas, a primeira linha, o painel de uma tarefa (Chamar a atenção, Conteúdo, Proprietário, Tag, Lembrete e Webhook) e quem está editando o quê."
-fonte: 611701ace593
+fonte: ca493f6ed684
 ---
 
 Dentro da Activity, a lista é uma página própria: uma caixa na frente de cada tarefa, uma linha de botões no alto e um painel para cada tarefa. As regras são as do canal: proprietários, configurações do servidor, limites do plano. O que cada recurso faz: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/), [Ações da lista](/docs/list-actions/).
@@ -12,13 +12,13 @@ Embaixo da lista, uma linha ajuda quem é novo: *Não sabe por onde começar? To
 
 Esses botões agem sobre a lista inteira.
 
-| Botão | O que faz |
-| :--- | :--- |
-| **Guia** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Um guia curto da Activity, em cinco páginas. |
-| **Editar a lista** <img class="inline-ic" src="/icons/edit.png" alt="" /> | O título e a lista inteira como texto: veja [Editar a lista](#edit-the-list). |
-| **Limpar a lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Remove as tarefas concluídas: veja [Limpar a lista e Reabrir tudo](#clean-the-list-and-reopen-all). |
-| **Reabrir tudo** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Devolve as tarefas concluídas para pendentes; **Nova data** move os lembretes delas. |
-| **Sair** <img class="inline-ic" src="/icons/back.png" alt="" /> | Leva a lista de volta ao canal: veja [De volta ao canal](/docs/activity/#back-to-the-channel). |
+|  | Botão | O que faz |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Guia** | Um guia curto da Activity, em cinco páginas. |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Editar a lista** | O título e a lista inteira como texto: veja [Editar a lista](#edit-the-list). |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Limpar a lista** | Remove as tarefas concluídas: veja [Limpar a lista e Reabrir tudo](#clean-the-list-and-reopen-all). |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Reabrir tudo** | Devolve as tarefas concluídas para pendentes; **Nova data** move os lembretes delas. |
+| <img class="inline-ic" src="/icons/back.png" alt="" /> | **Sair** | Leva a lista de volta ao canal: veja [De volta ao canal](/docs/activity/#back-to-the-channel). |
 
 Acima da linha, **Início** leva você ao [início do canal](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre a última novidade do TTM, e a engrenagem abre [as suas configurações](/docs/activity/#your-settings). Clonar, Download, Selar, Excluir e Desbloquear não estão aqui: eles [ficam no canal](/docs/activity/#what-stays-in-the-channel).
 
@@ -44,13 +44,13 @@ Um terceiro toque deixa o botão cinza de novo. Nada acontece até você tocar e
 
 Enquanto o painel está aberto, a tarefa fica bloqueada para os outros: veja [Quem está editando o quê](#who-is-editing-what).
 
-## Chamar a atenção
+## Chamar a atenção<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 **Toque nele** para lembrar na hora o proprietário da tarefa: o TTM manda no canal da lista uma mensagem que o menciona, com a tarefa. Não há uma segunda cor nem nada para salvar: o painel diz *Chamada de atenção enviada*, e a tarefa fica como estava. Diferente das outras alterações, cujas menções chegam com o resumo no fim da sessão, a chamada de atenção sai na hora.
 
 Ela precisa de uma tarefa com proprietário que ainda não esteja concluída: sem isso, o painel avisa e não envia nada. Uma tarefa sua não recebe a chamada, porque ela serve para lembrar algo a outra pessoa; e a mesma pessoa pode receber uma chamada de atenção a cada 30 minutos em uma lista, como no canal: veja [Chamar a atenção](/docs/channel-tasks/#nudge).
 
-## Conteúdo
+## Conteúdo<img class="inline-ic" src="/icons/task.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-content">
   <img alt="O painel da tarefa 4, Transmitir a final, com o título Escolha o que alterar na tarefa 4 e o ponteiro em Conteúdo, o segundo botão. Depois Conteúdo fica azul: Texto da tarefa contém Transmitir a final, pronto para alterar. Embaixo, uma linha sobre como mencionar canais e cargos, depois Fechar e Salvar, ainda desligado." />
@@ -60,7 +60,7 @@ Ela precisa de uma tarefa com proprietário que ainda não esteja concluída: se
 
 **Vermelho** exclui a tarefa. Excluir um grupo com subtarefas pergunta antes, como no canal. A última tarefa de uma lista não pode ser excluída: uma lista não pode ficar vazia. Para excluir a lista inteira, use o canal.
 
-## Proprietário
+## Proprietário<img class="inline-ic" src="/icons/owner.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-owner">
   <img alt="O painel da tarefa 4, Transmitir a final, com o ponteiro em Proprietário, o terceiro botão. Depois Proprietário fica azul: a tarefa não tem proprietário, então Sam (você) já está escolhido. Embaixo, a busca de pessoas e cargos, depois Mia em Agora na Activity, para adicionar. Salvar já está ligado." />
@@ -77,7 +77,7 @@ Para dá-la a outra pessoa, toque no nome dela: ele toma o lugar do seu. Uma tar
 
 **Vermelho** remove o proprietário, e o lembrete dele também: não sobra ninguém para recebê-lo. Se o lembrete ainda não disparou, o painel pede que você confirme antes.
 
-## Tag
+## Tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-tag">
   <img alt="A tarefa 4, Transmitir a final, tem as tags @Treinadores e @Mia; o ponteiro está em Tag, o quarto botão do painel dela. Depois Tag fica azul: @Treinadores e Mia já estão escolhidos, Sam (você) está adicionado depois deles. Então Salvar, já ligado, adiciona você." />
@@ -91,7 +91,7 @@ Remova todas e **Salvar** remove todas as tags, como faz o **Vermelho**.
 
 **Vermelho** remove todas as tags. De qualquer modo, uma tarefa feita só de tags as mantém, porque sem elas ficaria sem texto.
 
-## Lembrete
+## Lembrete<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-reminder">
   <img alt="O painel da tarefa 4 com Lembrete em azul: o aviso de que ao salvar você vira o proprietário, Data, Hora e o campo Fuso horário com o fuso de Roma, com o ponteiro em cima. Depois os fusos: a busca, Cidade, país, America/Sao_Paulo ou +5:30, e em Seus fusos horários Roma, o fuso deste dispositivo e do servidor." />
@@ -115,7 +115,7 @@ Uma tarefa marcada não pode ter lembrete. Em uma tarefa sem proprietário, o pa
 
 **Vermelho** remove o lembrete.
 
-## Webhook
+## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-webhook">
   <img alt="O painel da tarefa 4, Transmitir a final, com o ponteiro em Webhook, o último botão. Depois Webhook fica azul: os webhooks do servidor pelo nome, cada um com o momento em que dispara: Resultados dos treinos na conclusão, Alertas da equipe técnica sempre. Nenhum está escolhido ainda, então Salvar está desligado." />
@@ -129,7 +129,7 @@ Um webhook que não existe mais aparece no alto, marcado como *não existe mais*
 
 **Vermelho** remove o webhook da tarefa.
 
-## Editar a lista
+## Editar a lista<img class="inline-ic" src="/icons/edit.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-edit">
   <img alt="A lista em que Leo é o proprietário da tarefa 3 e Sam o da tarefa 4, que tem um lembrete. O ponteiro está em Editar a lista, o segundo botão da primeira linha. Depois a janela Edite sua lista de atividades: em Título da lista está Torneio de sábado, em Lista de atividades a lista inteira como texto, com @Leo, @Sam e a data do lembrete. Embaixo do texto, a linha para alguém novo com Como escrever a lista, depois A lista fica bloqueada para os outros até você salvar ou cancelar. No fim, Cancelar e Salvar." />
@@ -141,7 +141,7 @@ Uma linha embaixo do texto diz como adicionar alguém novo e leva a [Editando um
 
 A lista fica bloqueada para os outros desde o momento em que abre até você salvar ou cancelar: **Cancelar**, o ✕ e um toque fora a desbloqueiam. Ela fecha sozinha depois de 30 segundos sem atividade. Se o texto não pode ser salvo, os problemas aparecem embaixo dele: veja [Quando o texto não pode ser salvo](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
-## Limpar a lista e Reabrir tudo
+## Limpar a lista e Reabrir tudo<img class="inline-ic" src="/icons/clean.png" alt="" /><img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
   <img alt="A lista com duas tarefas marcadas, 1 Reservar os canais de voz e 2.1 Coletar as inscrições. O ponteiro está em Limpar a lista, o terceiro botão da primeira linha. Depois a janela Limpar a lista: Removo as 2 tarefas concluídas de Torneio de sábado? Embaixo: O resumo do fim da sessão mostra quantas tarefas você removeu. No fim, Cancelar e Limpar, em vermelho." />

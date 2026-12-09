@@ -1,7 +1,7 @@
 ---
 title: Riferimento dei comandi
 description: Tutti gli slash command in un posto solo, con la pagina che li spiega. Gran parte di TTM vive nei pulsanti, non nei comandi.
-fonte: 5efca9b1397e
+fonte: d0219858ed1f
 ---
 
 TTM tiene i comandi al minimo: una volta creata una lista, fai tutto con pulsanti e menu. Per eseguire un comando, scrivi `/` nella casella dei messaggi e sceglilo. Puoi anche aprire l'**Avvio app** nella barra dei messaggi e scegliere **Team Tasks Manager** sotto *App su questo server*.
@@ -54,11 +54,13 @@ I promemoria i cui avvisi sono tutti nel passato non sono un problema: tornano s
 
 Questo comando è il tuo punto di partenza dentro Discord. Apre un pannello con cinque pulsanti:
 
-- **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> — una panoramica dell'app.
-- **Per iniziare** <img class="inline-ic" src="/icons/start.png" alt="" /> — una guida rapida, con un link a questa documentazione.
-- **Configurazione** <img class="inline-ic" src="/icons/config.png" alt="" /> — a che cosa servono `/config app`, `/config lists` e `/config webhook`.
-- **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> — come sarà il piano a pagamento quando la beta finirà, compresi i limiti del piano Free.
-- **Chi siamo** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> — chi costruisce TTM.
+|  | Pulsante | Che cosa fa |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/home.png" alt="" /> | **Home** | Una panoramica dell'app. |
+| <img class="inline-ic" src="/icons/start.png" alt="" /> | **Per iniziare** | Una guida rapida, con un link a questa documentazione. |
+| <img class="inline-ic" src="/icons/config.png" alt="" /> | **Configurazione** | A che cosa servono `/config app`, `/config lists` e `/config webhook`. |
+| <img class="inline-ic" src="/icons/premium.png" alt="" /> | **Premium** | Come sarà il piano a pagamento quando la beta finirà, compresi i limiti del piano Free. |
+| <img class="inline-ic" src="/icons/aboutus.png" alt="" /> | **Chi siamo** | Chi costruisce TTM. |
 
 Nella Home, in fondo, la voce **News** mostra l'ultima novità, con il titolo e la prima frase, quando ce n'è una. Sopra, una riga dice se **tu** l'hai letta (*Da leggere* o *Letta*); **News** è blu e animata finché non la leggi, grigia con l'icona ferma dopo. È lo stesso blocco di [Altro](/docs/the-task-list/#whats-inside-more). Premila per aprirla come con [`/news`](#news).
 

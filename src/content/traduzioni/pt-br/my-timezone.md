@@ -1,7 +1,7 @@
 ---
 title: "/my timezone"
 description: "Seu fuso horário, escolhido uma vez: o TTM o propõe sempre que você escolhe uma data, em todos os servidores, no canal e na Activity."
-fonte: 03f477a1bed5
+fonte: 004fc115e1b1
 ---
 
 Toda vez que você escolhe uma data para um lembrete, o TTM propõe um fuso horário. Com `/my timezone` você escolhe o **seu** uma vez só, e o TTM o propõe em todos os servidores, no canal e na Activity.

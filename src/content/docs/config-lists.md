@@ -2,6 +2,7 @@
 title: /config lists
 description: See every list of the server, seal or delete the ones you are done with, or bring back one whose message was deleted by mistake.
 group: Configuration
+icons: [config]
 order: 2
 ---
 

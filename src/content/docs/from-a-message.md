@@ -2,6 +2,7 @@
 title: From a message
 description: "Turn a message into a task of a list, or into a new list, from the message's Apps menu."
 group: In the channel
+icons: [task]
 place: channel
 order: 3
 ---
@@ -10,7 +11,7 @@ Plans often start in the chat: someone writes what needs doing, and the message 
 
 Both work on any message with text, yours or someone else's. The message stays as it is: TTM doesn't react to it or reply to it.
 
-## Add to a list
+## Add to a list<img class="inline-ic" src="/icons/task.png" alt="" />
 
 <picture class="screen-steps" data-schermata="from-message-add">
   <img alt="Mia's message in Discord with its menu open: Apps is highlighted, and in the menu beside it the pointer is on Add to a list. Then TTM's notification in the channel, Mia: I added a task from a message. Below, with Mia as its author, the new task: 5 Don't forget to order pizza for the final (link)." />
@@ -46,7 +47,7 @@ TTM tells you why, in a message only you can see:
 - **The menu has expired.** It lasts 15 minutes: use **Add to a list** on the message again.
 - **You can't use TTM in this channel**, by the server's [permissions](/docs/configuration/#sync-permissions).
 
-## New list from message
+## New list from message<img class="inline-ic" src="/icons/task_list.png" alt="" />
 
 <picture class="screen-steps" data-schermata="from-message-new">
   <img alt="Leo's message in Discord, a title and a list with a subtask, with its menu open: Apps is highlighted, and the pointer is on New list from message. Then the Create your activities list form, filled in with the message: the title Saturday tournament and one task per line, the subtask indented and the link back to the message on the first task." />

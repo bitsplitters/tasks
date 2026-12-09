@@ -1,14 +1,14 @@
 ---
 title: Von der Nachricht zur Aufgabe
 description: "Mach aus einer Nachricht eine Aufgabe einer Liste oder eine neue Liste, über das Apps-Menü der Nachricht."
-fonte: 1159402dccf8
+fonte: 42637c89519e
 ---
 
 Pläne beginnen oft im Chat: Jemand schreibt, was zu tun ist, und die Nachricht rutscht nach oben weg. TTM macht aus dieser Nachricht eine Aufgabe oder eine ganze Liste, ohne dass du sie von Hand abtippst. Klicke die Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, und öffne **Apps**: Dort findest du **Zu einer Liste hinzufügen** und **Neue Liste aus Nachricht**.
 
 Beide funktionieren mit jeder Nachricht mit Text, deiner oder der einer anderen Person. Die Nachricht bleibt, wie sie ist: TTM reagiert nicht darauf und antwortet nicht darauf.
 
-## Zu einer Liste hinzufügen
+## Zu einer Liste hinzufügen<img class="inline-ic" src="/icons/task.png" alt="" />
 
 <picture class="screen-steps" data-schermata="from-message-add">
   <img alt="Mias Nachricht in Discord mit geöffnetem Menü: Apps ist hervorgehoben, und im Menü daneben steht der Mauszeiger auf Zu einer Liste hinzufügen. Danach die Benachrichtigung von TTM im Kanal, Mia: ich habe eine Aufgabe aus einer Nachricht hinzugefügt. Darunter, mit Mia als Autorin, die neue Aufgabe: 5 Nicht vergessen: Pizza fürs Finale bestellen (link)." />
@@ -44,7 +44,7 @@ TTM sagt dir warum, in einer Nachricht, die nur du siehst:
 - **Das Menü ist abgelaufen.** Es gilt 15 Minuten: Nutze **Zu einer Liste hinzufügen** erneut auf der Nachricht.
 - **Du darfst TTM in diesem Kanal nicht nutzen**, wegen der [Berechtigungen](/docs/configuration/#sync-permissions) des Servers.
 
-## Neue Liste aus Nachricht
+## Neue Liste aus Nachricht<img class="inline-ic" src="/icons/task_list.png" alt="" />
 
 <picture class="screen-steps" data-schermata="from-message-new">
   <img alt="Leos Nachricht in Discord, ein Titel und eine Liste mit einer Unteraufgabe, mit geöffnetem Menü: Apps ist hervorgehoben, und der Mauszeiger steht auf Neue Liste aus Nachricht. Danach das Formular Erstelle deine Aufgabenliste, mit der Nachricht ausgefüllt: der Titel Samstagsturnier und eine Aufgabe pro Zeile, die Unteraufgabe eingerückt und der Link zurück zur Nachricht an der ersten Aufgabe." />

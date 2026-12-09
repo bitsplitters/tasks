@@ -1,7 +1,7 @@
 ---
 title: "Trabajar con una lista en la Activity"
 description: "Las casillas, la primera fila, el panel de una tarea (Zumbido, Contenido, Propietario, Etiqueta, Recordatorio y Webhook) y quién está editando qué."
-fonte: 611701ace593
+fonte: ca493f6ed684
 ---
 
 Dentro de la Activity la lista es una página propia: una casilla delante de cada tarea, una fila de botones arriba y un panel para cada tarea. Las reglas son las del canal: propietarios, ajustes del servidor, límites del plan. Qué hace cada función: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/), [Acciones sobre la lista](/docs/list-actions/).
@@ -12,13 +12,13 @@ Bajo la lista, una línea ayuda a quien empieza: *¿No sabes por dónde empezar?
 
 Estos botones actúan sobre toda la lista.
 
-| Botón | Qué hace |
-| :--- | :--- |
-| **Guía** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Una breve guía de la Activity, en cinco páginas. |
-| **Editar la lista** <img class="inline-ic" src="/icons/edit.png" alt="" /> | El título y toda la lista como texto: consulta [Editar la lista](#edit-the-list). |
-| **Limpiar la lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Quita las tareas completadas: consulta [Limpiar la lista y Reabrir todo](#clean-the-list-and-reopen-all). |
-| **Reabrir todo** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Devuelve a pendientes las tareas completadas; **Nueva fecha** mueve sus recordatorios. |
-| **Salir** <img class="inline-ic" src="/icons/back.png" alt="" /> | Devuelve la lista al canal: consulta [Volver al canal](/docs/activity/#back-to-the-channel). |
+|  | Botón | Qué hace |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Guía** | Una breve guía de la Activity, en cinco páginas. |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Editar la lista** | El título y toda la lista como texto: consulta [Editar la lista](#edit-the-list). |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Limpiar la lista** | Quita las tareas completadas: consulta [Limpiar la lista y Reabrir todo](#clean-the-list-and-reopen-all). |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Reabrir todo** | Devuelve a pendientes las tareas completadas; **Nueva fecha** mueve sus recordatorios. |
+| <img class="inline-ic" src="/icons/back.png" alt="" /> | **Salir** | Devuelve la lista al canal: consulta [Volver al canal](/docs/activity/#back-to-the-channel). |
 
 Sobre la fila, **Inicio** te lleva al [inicio del canal](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre la última novedad de TTM y el engranaje abre [tus ajustes](/docs/activity/#your-settings). Clonar, Descargar, Sellar, Eliminar y Desbloquear no están aquí: [se quedan en el canal](/docs/activity/#what-stays-in-the-channel).
 
@@ -44,13 +44,13 @@ Un tercer toque vuelve a poner el botón en gris. No pasa nada hasta que tocas *
 
 Mientras el panel está abierto, la tarea está bloqueada para los demás: consulta [Quién está editando qué](#who-is-editing-what).
 
-## Zumbido
+## Zumbido<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 **Tócalo** para recordarle al instante la tarea a su propietario: TTM envía al canal de la lista un mensaje que lo menciona, con la tarea. No hay un segundo color ni nada que guardar: el panel dice *Zumbido enviado*, y la tarea se queda como estaba. A diferencia de los demás cambios, cuyas menciones llegan con el resumen al final de la sesión, el zumbido sale al momento.
 
 Hace falta una tarea con propietario que aún no esté terminada: si no la hay, el panel lo dice y no envía nada. Una tarea tuya no recibe zumbido, porque sirve para recordarle algo a otra persona; y la misma persona puede recibir un zumbido cada 30 minutos en una lista, como en el canal: consulta [Zumbido](/docs/channel-tasks/#nudge).
 
-## Contenido
+## Contenido<img class="inline-ic" src="/icons/task.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-content">
   <img alt="El panel de la tarea 4, Retransmitir la final, con el título Elige qué cambiar en la tarea 4 y el puntero sobre Contenido, el segundo botón. Luego Contenido está en azul: Texto de la tarea contiene Retransmitir la final, listo para cambiarlo. Debajo, una línea sobre cómo mencionar canales y roles, luego Cerrar y Guardar, todavía apagado." />
@@ -60,7 +60,7 @@ Hace falta una tarea con propietario que aún no esté terminada: si no la hay, 
 
 **Rojo** elimina la tarea. Eliminar un grupo con subtareas te pide confirmación antes, como en el canal. La última tarea de una lista no se puede eliminar: una lista no puede quedarse vacía. Para eliminar toda la lista, usa el canal.
 
-## Propietario
+## Propietario<img class="inline-ic" src="/icons/owner.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-owner">
   <img alt="El panel de la tarea 4, Retransmitir la final, con el puntero sobre Propietario, el tercer botón. Luego Propietario está en azul: la tarea no tiene propietario, así que Sam (tú) ya está elegido. Debajo, la búsqueda de personas y roles, luego Mia bajo Ahora en la Activity, para añadirla. Guardar ya está encendido." />
@@ -77,7 +77,7 @@ Para dársela a otra persona, toca su nombre: ocupa el lugar del tuyo. Una tarea
 
 **Rojo** quita el propietario, y también su recordatorio: no queda nadie que lo reciba. Si el recordatorio aún no ha llegado, el panel te pide confirmación antes.
 
-## Etiqueta
+## Etiqueta<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-tag">
   <img alt="La tarea 4, Retransmitir la final, tiene las etiquetas @Entrenadores y @Mia; el puntero está sobre Etiqueta, el cuarto botón de su panel. Luego Etiqueta está en azul: @Entrenadores y Mia ya están elegidos, Sam (tú) está añadido después de ellos. Así Guardar, ya encendido, te añade." />
@@ -91,7 +91,7 @@ Quítalas todas y **Guardar** elimina todas las etiquetas, igual que **Rojo**.
 
 **Rojo** quita todas las etiquetas. En ambos casos, una tarea formada solo por etiquetas las conserva, porque sin ellas se quedaría sin texto.
 
-## Recordatorio
+## Recordatorio<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-reminder">
   <img alt="El panel de la tarea 4 con Recordatorio en azul: el aviso de que al guardar pasas a ser el propietario, Fecha, Hora y el campo Zona horaria con la zona de Roma, con el puntero encima. Luego las zonas horarias: la búsqueda, Ciudad, país, Europe/Madrid o +5:30, y bajo Tus zonas horarias Roma, la zona de este dispositivo y del servidor." />
@@ -115,7 +115,7 @@ Una tarea marcada no puede tener recordatorio. En una tarea sin propietario, el 
 
 **Rojo** quita el recordatorio.
 
-## Webhook
+## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-webhook">
   <img alt="El panel de la tarea 4, Retransmitir la final, con el puntero sobre Webhook, el último botón. Luego Webhook está en azul: los webhooks del servidor por nombre, cada uno con el momento en que se dispara: Resultados de scrims al completarse, Alertas del staff siempre. Todavía no hay ninguno elegido, así que Guardar está apagado." />
@@ -129,7 +129,7 @@ Un webhook que ya no existe aparece arriba, marcado como *ya no existe*, para qu
 
 **Rojo** quita el webhook de la tarea.
 
-## Editar la lista
+## Editar la lista<img class="inline-ic" src="/icons/edit.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-edit">
   <img alt="La lista en la que Leo es el propietario de la tarea 3 y Sam el de la tarea 4, que tiene un recordatorio. El puntero está sobre Editar la lista, el segundo botón de la primera fila. Luego la ventana Edita tu lista de tareas: en Título de la lista está Torneo del sábado, en Lista de tareas toda la lista como texto, con @Leo, @Sam y la fecha del recordatorio. Bajo el texto, la línea para alguien nuevo con Cómo escribir la lista, luego La lista está bloqueada para los demás hasta que guardes o canceles. Abajo, Cancelar y Guardar." />
@@ -141,7 +141,7 @@ Una línea bajo el texto explica cómo añadir a alguien nuevo y enlaza a [Edita
 
 La lista está bloqueada para los demás desde el momento en que se abre hasta que guardas o cancelas: **Cancelar**, la ✕ y un toque fuera la desbloquean. Se cierra sola tras 30 segundos sin actividad. Si el texto no se puede guardar, los problemas aparecen debajo: consulta [Cuando el texto no se puede guardar](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
-## Limpiar la lista y Reabrir todo
+## Limpiar la lista y Reabrir todo<img class="inline-ic" src="/icons/clean.png" alt="" /><img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
   <img alt="La lista con dos tareas marcadas, 1 Reservar los canales de voz y 2.1 Recoger las inscripciones. El puntero está sobre Limpiar la lista, el tercer botón de la primera fila. Luego la ventana Limpiar la lista: ¿Quito las 2 tareas completadas de Torneo del sábado? Debajo: El resumen al final de la sesión dice cuántas tareas has quitado. Abajo, Cancelar y Limpiar, en rojo." />

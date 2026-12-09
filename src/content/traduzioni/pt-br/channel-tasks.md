@@ -1,7 +1,7 @@
 ---
 title: "Editando uma tarefa no canal"
 description: "A segunda linha de botões sob a lista — Chamar a atenção, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
-fonte: 605f75a2726e
+fonte: e3c9f2469bf3
 ---
 
 A segunda linha sob a lista age sobre **uma tarefa por vez**: uma chamada de atenção ao proprietário, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -38,7 +38,7 @@ Se nenhuma tarefa tem algo a remover, o seletor fica desligado e diz isso, por e
 
 Depois que você usa **Chamar a atenção**, **Proprietário**, **Tag** ou **Lembrete**, o botão volta para cinza ou continua ligado para a próxima tarefa: quem decide é o seu servidor, com **Manter o estado após a seleção** no menu **Comportamento** do [/config app](/docs/configuration/#keep-the-state-after-a-selection). Manter o estado muda o que Proprietário e Tag podem fazer: veja [Proprietário](#owner) e [Tag](#tag).
 
-## Chamar a atenção
+## Chamar a atenção<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-nudge">
   <img alt="Chamar a atenção, o primeiro botão da segunda linha, está azul. O seletor de marcação aberto acima dele diz Chamar a atenção do proprietário e oferece só as duas tarefas que têm proprietário: a 3 de Leo e a 4 de Mia. O ponteiro está em 3 Publicar as regras. Depois a mensagem do TTM no canal, que menciona @Leo e mostra a tarefa." />
@@ -58,7 +58,7 @@ O **azul** lembra na hora o proprietário de uma tarefa. Clique em **Chamar a at
 
 **Não existe vermelho**: uma chamada de atenção enviada não pode ser retirada.
 
-## Proprietário
+## Proprietário<img class="inline-ic" src="/icons/owner.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-owner">
   <img alt="Proprietário, o segundo botão da segunda linha, está azul, e Leo está escolhido no menu sob os botões. O seletor de marcação aberto acima dele diz Pegue ou atribua uma tarefa: o ponteiro está em 3 Publicar as regras. Depois a lista, onde Publicar as regras começa com @Leo, o proprietário." />
@@ -92,7 +92,7 @@ Para voltar a pegar tarefas, clique em **Proprietário** até ficar azul de novo
 
 O **vermelho** remove o proprietário, e o lembrete dele também: não sobra ninguém para recebê-lo. Se o lembrete ainda não disparou, o TTM pede confirmação antes.
 
-## Tag
+## Tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-tag">
   <img alt="Tag, o terceiro botão da segunda linha, está azul, e Mia e o cargo Treinadores estão escolhidos no menu sob os botões. O seletor de marcação aberto acima dele diz Adicione-se ou escolha as tags: o ponteiro está em 4 Transmitir a final. Depois a lista, onde Transmitir a final termina com @Treinadores e @Mia." />
@@ -135,7 +135,7 @@ Os menus de **Tag** e **Proprietário** deixam você escolher vários de uma vez
 
 Isso importa mais na edição ao vivo de tags ou do proprietário: no computador, cada clique fora do menu salva uma mudança.
 
-## Lembrete
+## Lembrete<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-reminder">
   <img alt="Lembrete, o quarto botão da segunda linha, está azul, e o seletor de marcação aberto acima dele diz Editar lembrete: o ponteiro está em 4 Transmitir a final. Depois o formulário Lembrete para a tarefa 4, preenchido para daqui a dez minutos: dia, mês, ano, hora e o fuso horário Europe/Rome." />
@@ -178,7 +178,7 @@ Com os lembretes recorrentes desligados, ou no plano Free, o cartão só aparece
 
 <div class="callout"><div class="callout-t">Fechar um formulário não é cancelar</div>Um formulário fechado com o ✕ deixa a lista bloqueada. Use <strong>Cancelar</strong> no <a href="#the-summary-card">cartão de resumo</a> quando ele estiver ali; caso contrário, veja <a href="/docs/the-task-list/#when-the-list-is-locked">Quando a lista está bloqueada</a>.</div>
 
-## Webhook
+## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-webhook">
   <img alt="Webhook, o último botão da segunda linha, está azul, e o webhook Resultados dos treinos está escolhido no menu sob os botões. O seletor de marcação aberto acima dele diz Vincular webhook: o ponteiro está em 4 Transmitir a final. Depois a lista, onde Transmitir a final tem o webhook Resultados dos treinos na linha de cima." />

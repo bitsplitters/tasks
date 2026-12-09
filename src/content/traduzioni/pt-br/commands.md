@@ -1,7 +1,7 @@
 ---
 title: "Referência de comandos"
 description: "Todos os slash commands em um só lugar, com a página que explica cada um — a maior parte do TTM vive em botões, não em comandos."
-fonte: 5efca9b1397e
+fonte: d0219858ed1f
 ---
 
 O TTM mantém os comandos no mínimo: depois que uma lista existe, você faz tudo com botões e menus. Para executar um comando, digite `/` na caixa de mensagem e escolha-o. Você também pode abrir o **Iniciador de apps** na barra de mensagens e escolher **Team Tasks Manager** em *Apps neste servidor*.
@@ -54,11 +54,13 @@ Lembretes cujos avisos estão todos no passado não são um problema: eles volta
 
 Este comando é o seu ponto de partida dentro do Discord. Ele abre um painel com cinco botões:
 
-- **Início** <img class="inline-ic" src="/icons/home.png" alt="" /> — uma visão geral do app.
-- **Começar** <img class="inline-ic" src="/icons/start.png" alt="" /> — um início rápido, com um link para esta documentação.
-- **Configuração** <img class="inline-ic" src="/icons/config.png" alt="" /> — para que servem `/config app`, `/config lists` e `/config webhook`.
-- **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" /> — como será o plano pago quando a beta terminar, limites do Free incluídos.
-- **Quem somos** <img class="inline-ic" src="/icons/aboutus.png" alt="" /> — quem faz o TTM.
+|  | Botão | O que faz |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/home.png" alt="" /> | **Início** | Uma visão geral do app. |
+| <img class="inline-ic" src="/icons/start.png" alt="" /> | **Começar** | Um início rápido, com um link para esta documentação. |
+| <img class="inline-ic" src="/icons/config.png" alt="" /> | **Configuração** | Para que servem `/config app`, `/config lists` e `/config webhook`. |
+| <img class="inline-ic" src="/icons/premium.png" alt="" /> | **Premium** | Como será o plano pago quando a beta terminar, limites do Free incluídos. |
+| <img class="inline-ic" src="/icons/aboutus.png" alt="" /> | **Quem somos** | Quem faz o TTM. |
 
 No início, no fim da tela, a opção **News** mostra a última novidade, com o título e a primeira frase, quando há uma. Acima, uma linha diz se **você** já leu, *Não lida* ou *Lida*, e **News** fica azul e animado até você ler, cinza com o ícone parado depois. É o mesmo bloco de [Mais](/docs/the-task-list/#whats-inside-more). Pressione-a para abrir como em [`/news`](#news).
 

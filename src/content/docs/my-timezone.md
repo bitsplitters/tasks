@@ -2,6 +2,7 @@
 title: /my timezone
 description: Your time zone, chosen once — TTM proposes it whenever you pick a date, in every server, in the channel and in the Activity.
 group: For you
+icons: [timeZone]
 order: 1
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "Conceptos básicos"
 description: "Una lista en dos lugares, el vocabulario de TTM (tareas, grupos, propietarios, etiquetas, recordatorios) y los permisos que pide."
-fonte: 43bc713d5e14
+fonte: 0017bed6afe2
 ---
 
 Unos cuantos términos aparecen por toda la app. Apréndelos una vez y todo lo demás encaja.
@@ -46,8 +46,10 @@ Los grupos se comportan como una unidad: marcar un grupo marca también sus subt
 
 Cada tarea está **abierta** o **completada**, y lo muestra su casilla:
 
-- **Abierta** <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" />: pendiente.
-- **Completada** <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />: hecha.
+|  | Estado | Significado |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> | **Abierta** | Pendiente. |
+| <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> | **Completada** | Hecha. |
 
 En el canal marcas o desmarcas una tarea en el [selector de marcado](/docs/the-task-list/#the-check-selector), el menú debajo de la lista. En la Activity tocas su [casilla](/docs/activity-list/#tick-a-task). Completar o reabrir una tarea es lo que puede activar notificaciones y webhooks.
 
@@ -60,16 +62,18 @@ En el canal marcas o desmarcas una tarea en el [selector de marcado](/docs/the-t
 
 Cualquier otra persona recibe un rechazo que solo ella ve, y no cambia nada. La regla también cubre las subtareas: no puedes marcar ni desmarcar un grupo si eso cambia una subtarea que pertenece a otra persona. Cualquiera que pueda usar la lista puede marcar una tarea sin propietario.
 
-## Propietario frente a etiqueta
+## Propietario frente a etiqueta<img class="inline-ic" src="/icons/owner.png" alt="" /><img class="inline-ic" src="/icons/tag.png" alt="" />
 
 Parecen similares, pero hacen trabajos distintos:
 
-- **Propietario** <img class="inline-ic" src="/icons/owner.png" alt="" />: la persona o el rol *responsable* de la tarea. Una tarea tiene un propietario, y con Premium pueden ser varias personas: TTM crea un rol para ellas (consulta [Los roles que crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates)).
-- **Etiqueta** <img class="inline-ic" src="/icons/tag.png" alt="" />: uno o varios usuarios o roles *mencionados* en la tarea, por ejemplo las personas a las que hay que notificar cuando se completa.
+|  | Nombre | Significado |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Propietario** | La persona o el rol *responsable* de la tarea. Una tarea tiene un propietario, y con Premium pueden ser varias personas: TTM crea un rol para ellas (consulta [Los roles que crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates)). |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | **Etiqueta** | Uno o varios usuarios o roles *mencionados* en la tarea, por ejemplo las personas a las que hay que notificar cuando se completa. |
 
 Las reglas de ambos: [Propietarios y etiquetas](/docs/owners-and-tags/).
 
-## Recordatorios
+## Recordatorios<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 Un **recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" /> asocia un horario a una tarea: una fecha, una hora y una zona horaria. Cuando llega el momento, TTM le avisa al **propietario** de la tarea, para que nadie tenga que estar pendiente. Una persona recibe un mensaje directo, y un rol recibe una mención en el canal de la lista.
 

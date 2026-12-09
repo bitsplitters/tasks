@@ -1,14 +1,14 @@
 ---
 title: Da mensagem à tarefa
 description: "Transforme uma mensagem em uma tarefa de uma lista, ou em uma lista nova, pelo menu Apps da mensagem."
-fonte: 1159402dccf8
+fonte: 42637c89519e
 ---
 
 Os planos costumam começar no chat: alguém escreve o que precisa ser feito e a mensagem some para cima. O TTM transforma essa mensagem em uma tarefa, ou em uma lista inteira, sem copiar à mão. Clique com o botão direito na mensagem, ou mantenha-a pressionada no celular, e abra **Apps**: lá você encontra **Adicionar a uma lista** e **Criar lista da mensagem**.
 
 Os dois funcionam com qualquer mensagem de texto, sua ou de outra pessoa. A mensagem fica como está: o TTM não reage nem responde a ela.
 
-## Adicionar a uma lista
+## Adicionar a uma lista<img class="inline-ic" src="/icons/task.png" alt="" />
 
 <picture class="screen-steps" data-schermata="from-message-add">
   <img alt="A mensagem da Mia no Discord com o menu aberto: Apps está destacado e, no menu ao lado, o ponteiro está em Adicionar a uma lista. Depois, a notificação do TTM no canal, Mia: adicionei uma tarefa a partir de uma mensagem. Embaixo, com a Mia como autora, a tarefa nova: 5 Não esqueçam de pedir pizza para a final (link)." />
@@ -44,7 +44,7 @@ O TTM diz por quê, em uma mensagem que só você vê:
 - **O menu expirou.** Ele vale 15 minutos: use **Adicionar a uma lista** de novo na mensagem.
 - **Você não pode usar o TTM neste canal**, pelas [permissões](/docs/configuration/#sync-permissions) do servidor.
 
-## Criar lista da mensagem
+## Criar lista da mensagem<img class="inline-ic" src="/icons/task_list.png" alt="" />
 
 <picture class="screen-steps" data-schermata="from-message-new">
   <img alt="A mensagem do Leo no Discord, um título e uma lista com uma subtarefa, com o menu aberto: Apps está destacado e o ponteiro está em Criar lista da mensagem. Depois, o formulário Crie sua lista de atividades, preenchido com a mensagem: o título Torneio de sábado e uma tarefa por linha, a subtarefa recuada e o link de volta para a mensagem na primeira tarefa." />

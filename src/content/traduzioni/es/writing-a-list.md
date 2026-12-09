@@ -1,7 +1,7 @@
 ---
 title: "Editar una lista a mano"
 description: "Edita una lista escribiendo su texto, para cambiar muchas cosas a la vez o pegar una lista de otro sitio. Para todo lo demás usa los botones, que son más sencillos y evitan errores."
-fonte: 9b0be02daccc
+fonte: 5fca1369cd17
 ---
 
 Esta página es para cuando prefieres cambiar tú el texto de una lista, en **Actualización en bloque** en el canal o en **Editar la lista** en la Activity.
@@ -162,13 +162,13 @@ Un enlace también puede apuntar a **otra lista**: haz clic derecho en su mensaj
 
 Una tarea puede mostrar el emoji de un botón de la lista, como hacen las lecciones del [Tutorial](/docs/getting-started/#2-create-your-first-list). En el texto, cada uno de estos emoji se muestra como un nombre corto:
 
-| Nombre | En el texto | Botón |
-| :--- | :---: | :--- |
-| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Propietario** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
-| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Contenido** <img class="inline-ic" src="/icons/task.png" alt="" /> en el panel de una tarea de la Activity |
-| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> |
-| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
+| Nombre | En el texto |  | Botón |
+| :--- | :---: | :---: | :--- |
+| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Propietario** |
+| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | <img class="inline-ic" src="/icons/alertW.png" alt="" /> | **Recordatorio** |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | <img class="inline-ic" src="/icons/task.png" alt="" /> | **Contenido** en el panel de una tarea de la Activity |
+| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Más** |
+| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** |
 
 Deja un nombre donde está y el emoji se queda. Escribe uno tú, en minúsculas, y la lista muestra el emoji del botón: útil cuando una tarea dice qué botón pulsar. Cualquier otra palabra entre dos puntos se queda como la escribiste.
 

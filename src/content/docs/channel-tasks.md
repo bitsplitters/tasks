@@ -2,6 +2,7 @@
 title: Editing a task in the channel
 description: The second row of buttons under the list — Nudge, Owner, Tag, Reminder and Webhook — with their forms and menus.
 group: In the channel
+icons: [single_task]
 place: channel
 order: 2
 ---
@@ -40,7 +41,7 @@ If no task has anything to remove, the selector is off and says so, for example 
 
 After you use **Nudge**, **Owner**, **Tag** or **Reminder**, the button goes back to grey, or stays on for the next task: your server decides, with **Keep the state after a selection** in the **Behavior** menu of [/config app](/docs/configuration/#keep-the-state-after-a-selection). Keeping the state changes what Owner and Tag can do: see [Owner](#owner) and [Tag](#tag).
 
-## Nudge
+## Nudge<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-nudge">
   <img alt="Nudge, the first button of the second row, is blue. The check selector open above it says Nudge the owner and lists only the two tasks that have an owner: 3, owned by Leo, and 4, owned by Mia. The pointer is on 3 Post the rules. Then TTM's message in the channel, which mentions @Leo and shows the task." />
@@ -60,7 +61,7 @@ It is the quick way when a reminder would come too late and a mention typed by h
 
 **There is no red**: a nudge, once sent, can't be taken back.
 
-## Owner
+## Owner<img class="inline-ic" src="/icons/owner.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-owner">
   <img alt="Owner, the second button of the second row, is blue, and Leo is chosen in the menu under the buttons. The check selector open above says Take or assign a task: the pointer is on 3 Post the rules. Then the list, where Post the rules starts with @Leo, its owner." />
@@ -94,7 +95,7 @@ To go back to taking tasks, click **Owner** until it's blue again.
 
 **Red** removes the owner, and its reminder too: nobody is left to receive it. If the reminder hasn't fired yet, TTM asks you to confirm first.
 
-## Tag
+## Tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-tag">
   <img alt="Tag, the third button of the second row, is blue, and Mia and the Coaches role are chosen in the menu under the buttons. The check selector open above says Tag yourself or choose the tags: the pointer is on 4 Stream the final. Then the list, where Stream the final ends with @Coaches and @Mia." />
@@ -137,7 +138,7 @@ The **Tag** and **Owner** menus let you pick several at once. These multi-select
 
 This matters most in live editing of tags or owner: on desktop, each click outside the menu saves one change.
 
-## Reminder
+## Reminder<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-reminder">
   <img alt="Reminder, the fourth button of the second row, is blue, and the check selector open above it says Edit reminder: the pointer is on 4 Stream the final. Then the Set reminder for task 4 form, filled in with ten minutes from now: day, month, year, time and the time zone Europe/Rome." />
@@ -180,7 +181,7 @@ With recurring reminders off, or on the Free plan, the card appears only when yo
 
 <div class="callout"><div class="callout-t">Closing a form is not cancelling</div>A form closed with the ✕ leaves the list locked. Use <strong>Cancel</strong> on the <a href="#the-summary-card">summary card</a> when it's there; otherwise see <a href="/docs/the-task-list/#when-the-list-is-locked">When the list is locked</a>.</div>
 
-## Webhook
+## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-webhook">
   <img alt="Webhook, the last button of the second row, is blue, and the Scrim results webhook is chosen in the menu under the buttons. The check selector open above says Link webhook: the pointer is on 4 Stream the final. Then the list, where Stream the final has the Scrim results webhook on the line above it." />

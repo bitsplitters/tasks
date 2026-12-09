@@ -1,7 +1,7 @@
 ---
 title: Lista di liste
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: 263c739706cd
+fonte: 1bd5205f1833
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](#in-the-activity) la disponi trascinando le righe.
@@ -87,10 +87,12 @@ Il messaggio si ridisegna anche quando nasce, quando qualcuno salva **Modifica**
 
 ## I pulsanti
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — apre la lista di liste nell'Activity, per disporla trascinando: vedi [Nell'Activity](#in-the-activity).
-- **Modifica** <img class="inline-ic" src="/icons/edit.png" alt="" /> — il titolo e le liste, nella stessa form della creazione, con le righe che contiene adesso.
-- **Aggiorna** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — ridisegna il messaggio con le liste come sono adesso, titoli e avanzamento. Non cambia niente, quindi lo può premere chiunque veda il messaggio.
-- **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> — la Guida e le novità, poi **Sblocca** ed **Elimina** quando servono.
+|  | Pulsante | Che cosa fa |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Apre la lista di liste nell'Activity, per disporla trascinando: vedi [Nell'Activity](#in-the-activity). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Modifica** | Il titolo e le liste, nella stessa form della creazione, con le righe che contiene adesso. |
+| <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Aggiorna** | Ridisegna il messaggio con le liste come sono adesso, titoli e avanzamento. Non cambia niente, quindi lo può premere chiunque veda il messaggio. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Altro** | La Guida e le novità, poi **Sblocca** ed **Elimina** quando servono. |
 
 ### Modifica e il blocco
 
@@ -100,7 +102,7 @@ Se nel frattempo la lista di liste è cambiata, TTM non salva la tua form: il me
 
 Chi può modificare una lista di task nel canale può modificare anche una lista di liste, secondo i [permessi](/docs/configuration/#sync-permissions) del server.
 
-### Elimina
+### Elimina<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 **Elimina**, in **Altro**, chiede una conferma, poi toglie il messaggio e la lista di liste. Serve *Gestisci messaggi*, come per una lista di task. Le liste raccolte restano intatte nei loro canali.
 

@@ -1,7 +1,7 @@
 ---
 title: "Conceitos básicos"
 description: "Uma lista em dois lugares, o vocabulário do TTM — tarefas, grupos, proprietários, tags, lembretes — e as permissões que ele pede."
-fonte: 43bc713d5e14
+fonte: 0017bed6afe2
 ---
 
 Alguns termos aparecem em todo o app. Aprenda-os uma vez e o resto se encaixa.
@@ -46,8 +46,10 @@ Os grupos se comportam como uma unidade: marcar um grupo marca as subtarefas del
 
 Toda tarefa está **aberta** ou **concluída**, mostrado pela caixa dela:
 
-- **Aberta** <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> — ainda por fazer.
-- **Concluída** <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> — feita.
+|  | Estado | Significado |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> | **Aberta** | Ainda por fazer. |
+| <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> | **Concluída** | Feita. |
 
 No canal você marca ou desmarca uma tarefa no [seletor de marcação](/docs/the-task-list/#the-check-selector), o menu sob a lista. Na Activity você toca na [caixa](/docs/activity-list/#tick-a-task) dela. Concluir ou reabrir uma tarefa é o que pode disparar notificações e webhooks.
 
@@ -60,16 +62,18 @@ No canal você marca ou desmarca uma tarefa no [seletor de marcação](/docs/the
 
 Qualquer outra pessoa recebe uma recusa que só ela vê, e nada muda. A regra vale também para subtarefas: você não pode marcar nem desmarcar um grupo se isso mudar uma subtarefa que pertence a outra pessoa. Qualquer pessoa que possa usar a lista pode marcar uma tarefa sem proprietário.
 
-## Proprietário vs. tag
+## Proprietário vs. tag<img class="inline-ic" src="/icons/owner.png" alt="" /><img class="inline-ic" src="/icons/tag.png" alt="" />
 
 Parecem iguais, mas têm funções diferentes:
 
-- **Proprietário** <img class="inline-ic" src="/icons/owner.png" alt="" /> — a pessoa ou o cargo *responsável* pela tarefa. Uma tarefa tem um proprietário, e no Premium podem ser várias pessoas: o TTM cria um cargo para elas (veja [Os cargos que o TTM cria](/docs/owners-and-tags/#the-roles-ttm-creates)).
-- **Tag** <img class="inline-ic" src="/icons/tag.png" alt="" /> — um ou mais usuários ou cargos *mencionados* na tarefa, por exemplo as pessoas a avisar quando ela for concluída.
+|  | Nome | Significado |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Proprietário** | A pessoa ou o cargo *responsável* pela tarefa. Uma tarefa tem um proprietário, e no Premium podem ser várias pessoas: o TTM cria um cargo para elas (veja [Os cargos que o TTM cria](/docs/owners-and-tags/#the-roles-ttm-creates)). |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | **Tag** | Um ou mais usuários ou cargos *mencionados* na tarefa, por exemplo as pessoas a avisar quando ela for concluída. |
 
 As regras dos dois: [Proprietários e tags](/docs/owners-and-tags/).
 
-## Lembretes
+## Lembretes<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 Um **lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" /> prende um horário a uma tarefa: uma data, uma hora e um fuso horário. Quando chega a hora, o TTM lembra o **proprietário** da tarefa, e ninguém precisa ficar conferindo. Uma pessoa recebe uma mensagem direta, e um cargo recebe uma menção no canal da lista.
 

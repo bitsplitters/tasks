@@ -1,7 +1,7 @@
 ---
 title: La lista nel canale
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede mentre qualcuno la modifica."
-fonte: 6f6cfa256da3
+fonte: 58730ff4c878
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -72,7 +72,7 @@ Il bot ti chiede in un messaggio che solo tu puoi vedere: **Riapri**, **Nuova da
 
 Se qualcuno blocca o sigilla la lista prima che tu confermi, non cambia niente: vedi [Quando la lista è bloccata](#when-the-list-is-locked).
 
-### Che cosa c'è in Altro
+### Che cosa c'è in Altro<img class="inline-ic" src="/icons/other.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-more">
   <img alt="Il puntatore su Altro, l'ultimo pulsante della prima riga. Poi il pannello che vedi solo tu: Info, con l'ultima news già letta e la Guida; Azioni sulla lista Torneo del sabato, con Clona, Download, Sigilla ed Elimina. Ogni voce dice che cosa fa e ha il suo pulsante." />
@@ -107,7 +107,7 @@ Senza, queste due voci non ci sono. Guida, Clona lista e Download ci sono per tu
 
 Mentre la lista è bloccata, Sigilla lista ed Elimina lista non ci sono. Chi la sta modificando salverebbe su una lista che non esiste più.
 
-### Opzioni di clonazione
+### Opzioni di clonazione<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 Quando premi **Clona** in **Altro**, i controlli della clonazione prendono il posto della prima riga sotto la lista e il pannello ti rimanda alla lista:
 

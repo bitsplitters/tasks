@@ -1,7 +1,7 @@
 ---
 title: "/my timezone"
 description: "Ton fuseau horaire, choisi une fois : TTM te le propose chaque fois que tu choisis une date, sur tous les serveurs, dans le salon et dans l'Activity."
-fonte: 03f477a1bed5
+fonte: 004fc115e1b1
 ---
 
 Chaque fois que tu choisis une date pour un rappel, TTM te propose un fuseau horaire. Avec `/my timezone`, tu choisis **le tien** une seule fois, et TTM te le propose sur tous les serveurs, dans le salon et dans l'Activity.

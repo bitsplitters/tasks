@@ -1,7 +1,7 @@
 ---
 title: "Travailler sur une liste dans l'Activity"
 description: "Les cases, la première rangée, le panneau d'une tâche (Wizz, Contenu, Propriétaire, Tag, Rappel et Webhook) et qui modifie quoi."
-fonte: 611701ace593
+fonte: ca493f6ed684
 ---
 
 Dans l'Activity, la liste est une page à part : une case devant chaque tâche, une rangée de boutons en haut et un panneau pour chaque tâche. Les règles sont celles du salon : propriétaires, réglages du serveur, limites de l'offre. Ce que fait chaque fonctionnalité : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/), [Actions sur la liste](/docs/list-actions/).
@@ -12,13 +12,13 @@ Sous la liste, une ligne aide ceux qui débutent : *Tu ne sais pas par où comm
 
 Ces boutons agissent sur toute la liste.
 
-| Bouton | Ce qu'il fait |
-| :--- | :--- |
-| **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> | Un court guide de l'Activity, en cinq pages. |
-| **Modifier la liste** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Le titre et toute la liste sous forme de texte : voir [Modifier la liste](#edit-the-list). |
-| **Nettoyer la liste** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Retire les tâches terminées : voir [Nettoyer la liste et Tout rouvrir](#clean-the-list-and-reopen-all). |
-| **Tout rouvrir** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Remet à faire les tâches terminées ; **Nouvelle date** déplace leurs rappels. |
-| **Quitter** <img class="inline-ic" src="/icons/back.png" alt="" /> | Ramène la liste dans le salon : voir [Revenir dans le salon](/docs/activity/#back-to-the-channel). |
+|  | Bouton | Ce qu'il fait |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Guide** | Un court guide de l'Activity, en cinq pages. |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Modifier la liste** | Le titre et toute la liste sous forme de texte : voir [Modifier la liste](#edit-the-list). |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Nettoyer la liste** | Retire les tâches terminées : voir [Nettoyer la liste et Tout rouvrir](#clean-the-list-and-reopen-all). |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Tout rouvrir** | Remet à faire les tâches terminées ; **Nouvelle date** déplace leurs rappels. |
+| <img class="inline-ic" src="/icons/back.png" alt="" /> | **Quitter** | Ramène la liste dans le salon : voir [Revenir dans le salon](/docs/activity/#back-to-the-channel). |
 
 Au-dessus de la rangée, **Accueil** t'emmène à l'[accueil du salon](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM, et l'engrenage ouvre [tes paramètres](/docs/activity/#your-settings). Cloner, Télécharger, Sceller, Supprimer et Déverrouiller ne sont pas ici : ils [restent dans le salon](/docs/activity/#what-stays-in-the-channel).
 
@@ -44,13 +44,13 @@ Un troisième appui remet le bouton au gris. Rien ne se passe tant que tu ne tou
 
 Tant que le panneau est ouvert, la tâche est verrouillée pour les autres : voir [Qui modifie quoi](#who-is-editing-what).
 
-## Wizz
+## Wizz<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 **Touche-le** pour rappeler tout de suite sa tâche à son propriétaire : TTM envoie dans le salon de la liste un message qui le mentionne, avec la tâche. Il n'y a pas de deuxième couleur ni rien à enregistrer : le panneau dit *Wizz envoyé*, et la tâche reste comme elle était. Contrairement aux autres modifications, dont les mentions arrivent avec le récapitulatif de fin de session, le Wizz part tout de suite.
 
 Il faut une tâche avec un propriétaire, pas encore terminée : sans cela, le panneau le dit et n'envoie rien. Une tâche à toi ne reçoit pas de Wizz, puisqu'il sert à rappeler quelque chose à quelqu'un d'autre ; et la même personne peut en recevoir un toutes les 30 minutes dans une liste, comme dans le salon : voir [Wizz](/docs/channel-tasks/#nudge).
 
-## Contenu
+## Contenu<img class="inline-ic" src="/icons/task.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-content">
   <img alt="Le panneau de la tâche 4, Diffuser la finale, intitulé Choisis ce que tu veux modifier dans la tâche 4, avec le pointeur sur Contenu, le deuxième bouton. Puis Contenu est bleu : Texte de la tâche contient Diffuser la finale, prêt à être modifié. Dessous, une ligne sur la façon de mentionner salons et rôles, puis Fermer et Enregistrer, encore éteint." />
@@ -60,7 +60,7 @@ Il faut une tâche avec un propriétaire, pas encore terminée : sans cela, le 
 
 **Rouge** supprime la tâche. Supprimer un groupe qui a des sous-tâches te le demande d'abord, comme dans le salon. La dernière tâche d'une liste ne peut pas être supprimée : une liste ne peut pas rester vide. Pour supprimer la liste entière, passe par le salon.
 
-## Propriétaire
+## Propriétaire<img class="inline-ic" src="/icons/owner.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-owner">
   <img alt="Le panneau de la tâche 4, Diffuser la finale, avec le pointeur sur Propriétaire, le troisième bouton. Puis Propriétaire est bleu : la tâche n'a pas de propriétaire, donc Sam (toi) est déjà choisi. Dessous, la recherche parmi les personnes et les rôles, puis Mia sous En ce moment dans l'Activity, à ajouter. Enregistrer est déjà allumé." />
@@ -77,7 +77,7 @@ Pour la donner à quelqu'un d'autre, touche son nom : il prend la place du tien
 
 **Rouge** retire le propriétaire, et son rappel aussi : plus personne ne peut le recevoir. Si le rappel n'a pas encore été envoyé, le panneau te demande d'abord de confirmer.
 
-## Tag
+## Tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-tag">
   <img alt="La tâche 4, Diffuser la finale, a les tags @Coachs et @Mia ; le pointeur est sur Tag, le quatrième bouton de son panneau. Puis Tag est bleu : @Coachs et Mia sont déjà choisis, Sam (toi) est ajouté après eux. Enregistrer, déjà allumé, t'ajoute donc." />
@@ -91,7 +91,7 @@ Retire-les tous et **Enregistrer** retire tous les tags, comme le fait **Rouge**
 
 **Rouge** retire tous les tags. Dans les deux cas, une tâche faite seulement de tags les garde, parce que sans eux elle n'aurait plus de texte.
 
-## Rappel
+## Rappel<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-reminder">
   <img alt="Le panneau de la tâche 4 avec Rappel en bleu : la note qui dit qu'en enregistrant tu deviens le propriétaire, Date, Heure et le champ Fuseau horaire sur le fuseau de Rome, avec le pointeur dessus. Puis les fuseaux : la recherche, Ville, pays, Europe/Paris ou +5:30, et sous Tes fuseaux horaires Rome, le fuseau de cet appareil et du serveur." />
@@ -115,7 +115,7 @@ Une tâche cochée ne peut pas avoir de rappel. Sur une tâche sans propriétair
 
 **Rouge** retire le rappel.
 
-## Webhook
+## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-webhook">
   <img alt="Le panneau de la tâche 4, Diffuser la finale, avec le pointeur sur Webhook, le dernier bouton. Puis Webhook est bleu : les webhooks du serveur par leur nom, chacun avec le moment où il part : Résultats des scrims à l'achèvement, Alertes staff toujours. Aucun n'est encore choisi, donc Enregistrer est éteint." />
@@ -129,7 +129,7 @@ Un webhook qui n'existe plus s'affiche en haut, marqué *n'existe plus*, pour qu
 
 **Rouge** retire le webhook de la tâche.
 
-## Modifier la liste
+## Modifier la liste<img class="inline-ic" src="/icons/edit.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-edit">
   <img alt="La liste où Leo est le propriétaire de la tâche 3 et Sam celui de la tâche 4, qui a un rappel. Le pointeur est sur Modifier la liste, le deuxième bouton de la première rangée. Puis la fenêtre Modifie ta liste d'activités : Titre de la liste contient Tournoi du samedi, Liste des activités toute la liste sous forme de texte, avec @Leo, @Sam et la date du rappel. Sous le texte, la ligne pour quelqu'un de nouveau avec Comment écrire la liste, puis La liste est verrouillée pour les autres jusqu'à ce que tu enregistres ou annules. En bas, Annuler et Enregistrer." />
@@ -141,7 +141,7 @@ Une ligne sous le texte explique comment ajouter quelqu'un de nouveau, et renvoi
 
 La liste est verrouillée pour les autres à partir de son ouverture jusqu'à ce que tu enregistres ou annules : **Annuler**, la ✕ et un appui en dehors la déverrouillent. Elle se ferme toute seule après 30 secondes sans activité. Si le texte ne peut pas être enregistré, les problèmes s'affichent dessous : voir [Quand le texte ne peut pas être enregistré](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
-## Nettoyer la liste et Tout rouvrir
+## Nettoyer la liste et Tout rouvrir<img class="inline-ic" src="/icons/clean.png" alt="" /><img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
   <img alt="La liste avec deux tâches cochées, 1 Réserver les salons vocaux et 2.1 Recueillir les inscriptions. Le pointeur est sur Nettoyer la liste, le troisième bouton de la première rangée. Puis la fenêtre Nettoyer la liste : Enlever les 2 tâches terminées de Tournoi du samedi ? Dessous : Le récapitulatif de fin de session indique combien de tâches tu as retirées. En bas, Annuler et Nettoyer, en rouge." />

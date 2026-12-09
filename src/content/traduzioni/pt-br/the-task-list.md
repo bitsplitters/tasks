@@ -1,7 +1,7 @@
 ---
 title: "A lista no canal"
 description: "A mensagem da lista em um canal do Discord: o seletor de marcação, a primeira linha de botões, Mais e o que acontece enquanto alguém a edita."
-fonte: 6f6cfa256da3
+fonte: 58730ff4c878
 ---
 
 Quando uma lista existe, o TTM mostra um **seletor de marcação** e **duas linhas de botões** embaixo dela. Quase nada aqui precisa de um comando: basta clicar. A primeira linha age sobre a lista inteira e é explicada aqui. A segunda age sobre uma única tarefa: veja [Editando uma tarefa no canal](/docs/channel-tasks/).
@@ -72,7 +72,7 @@ O bot pergunta em uma mensagem que só você vê: **Reabrir**, **Nova data** ou 
 
 Se alguém bloquear ou selar a lista antes de você confirmar, nada muda: veja [Quando a lista está bloqueada](#when-the-list-is-locked).
 
-### O que há dentro de Mais
+### O que há dentro de Mais<img class="inline-ic" src="/icons/other.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-more">
   <img alt="O ponteiro em Mais, o último botão da primeira linha. Depois o painel que só você vê: Info, com a última novidade, já lida, e o Guia; Ações na lista Torneio de sábado, com Clonar, Download, Selar e Excluir, cada uma com o que faz e o seu botão." />
@@ -107,7 +107,7 @@ Sem ela, essas duas opções não aparecem. Guia, Clonar lista e Download aparec
 
 Enquanto a lista está bloqueada, Selar lista e Excluir lista não aparecem. Quem está editando salvaria em uma lista que não existe mais.
 
-### Opções de clonagem
+### Opções de clonagem<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 Quando você pressiona **Clonar** em **Mais**, os controles de clonagem substituem a primeira linha embaixo da lista, e o painel leva você até a lista:
 

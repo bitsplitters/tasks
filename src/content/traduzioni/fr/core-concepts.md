@@ -1,7 +1,7 @@
 ---
 title: "Concepts de base"
 description: "Une liste à deux endroits, le vocabulaire de TTM (tâches, groupes, propriétaires, tags, rappels) et les permissions qu'il demande."
-fonte: 43bc713d5e14
+fonte: 0017bed6afe2
 ---
 
 Quelques termes reviennent dans toute l'app. Apprends-les une fois et le reste devient clair.
@@ -46,8 +46,10 @@ Les groupes se comportent comme un tout : cocher un groupe coche aussi ses sous
 
 Chaque tâche est soit **ouverte**, soit **terminée**, ce que montre sa case :
 
-- **Ouverte** <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> : reste à faire.
-- **Terminée** <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> : faite.
+|  | État | Signification |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> | **Ouverte** | Reste à faire. |
+| <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> | **Terminée** | Faite. |
 
 Dans le salon, tu coches ou décoches une tâche dans le [menu de cochage](/docs/the-task-list/#the-check-selector), le menu sous la liste. Dans l'Activity, tu touches sa [case](/docs/activity-list/#tick-a-task). Terminer ou rouvrir une tâche peut déclencher des notifications et des webhooks.
 
@@ -60,16 +62,18 @@ Dans le salon, tu coches ou décoches une tâche dans le [menu de cochage](/docs
 
 Toute autre personne reçoit un refus que seule elle voit, et rien ne change. La règle vaut aussi pour les sous-tâches : tu ne peux pas cocher ou décocher un groupe si cela change une sous-tâche qui appartient à quelqu'un d'autre. Toute personne qui peut utiliser la liste peut cocher une tâche sans propriétaire.
 
-## Propriétaire ou tag
+## Propriétaire ou tag<img class="inline-ic" src="/icons/owner.png" alt="" /><img class="inline-ic" src="/icons/tag.png" alt="" />
 
 Les deux se ressemblent mais font des choses différentes :
 
-- **Propriétaire** <img class="inline-ic" src="/icons/owner.png" alt="" /> : la personne ou le rôle *responsable* de la tâche. Une tâche n'a qu'un propriétaire, et avec Premium ce peut être plusieurs personnes : TTM crée un rôle pour elles (voir [Les rôles que TTM crée](/docs/owners-and-tags/#the-roles-ttm-creates)).
-- **Tag** <img class="inline-ic" src="/icons/tag.png" alt="" /> : un ou plusieurs utilisateurs ou rôles *mentionnés* sur la tâche, par exemple les personnes à prévenir quand elle est terminée.
+|  | Nom | Signification |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Propriétaire** | La personne ou le rôle *responsable* de la tâche. Une tâche n'a qu'un propriétaire, et avec Premium ce peut être plusieurs personnes : TTM crée un rôle pour elles (voir [Les rôles que TTM crée](/docs/owners-and-tags/#the-roles-ttm-creates)). |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | **Tag** | Un ou plusieurs utilisateurs ou rôles *mentionnés* sur la tâche, par exemple les personnes à prévenir quand elle est terminée. |
 
 Les règles des deux : [Propriétaires et tags](/docs/owners-and-tags/).
 
-## Rappels
+## Rappels<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 Un **rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> associe un horaire à une tâche : une date, une heure et un fuseau horaire. Quand il arrive à échéance, TTM rappelle la tâche à son **propriétaire**, donc personne n'a besoin de vérifier sans cesse. Une personne reçoit un message privé, et un rôle reçoit une mention dans le salon de la liste.
 

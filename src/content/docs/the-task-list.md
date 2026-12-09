@@ -74,7 +74,7 @@ The bot asks you in a message that only you can see: **Reopen**, **New date** or
 
 If someone locks or seals the list before you confirm, nothing changes: see [When the list is locked](#when-the-list-is-locked).
 
-### What's inside More
+### What's inside More<img class="inline-ic" src="/icons/other.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-more">
   <img alt="The pointer on More, the last button of the first row. Then the panel only you can see: Info, with the latest news, already read, and the Guide; Actions on the list Saturday tournament, with Clone, Download, Seal and Delete, each with what it does and its button." />
@@ -109,7 +109,7 @@ Without it, those two entries aren't there. Guide, Clone list and Download are t
 
 While the list is locked, Seal list and Delete list aren't there. Whoever is editing would save onto a list that no longer exists.
 
-### Clone options
+### Clone options<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 When you press **Clone** in **More**, the cloning controls replace the first row under the list, and the panel links you to the list:
 

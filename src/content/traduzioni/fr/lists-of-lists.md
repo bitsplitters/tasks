@@ -1,7 +1,7 @@
 ---
 title: Liste de listes
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: 263c739706cd
+fonte: 1bd5205f1833
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](#in-the-activity), tu l'organises en faisant glisser les lignes.
@@ -87,10 +87,12 @@ Le message est aussi redessiné à sa création, quand quelqu'un enregistre **Mo
 
 ## Les boutons
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> — ouvre la liste de listes dans l'Activity, pour l'organiser en faisant glisser les lignes : voir [Dans l'Activity](#in-the-activity).
-- **Modifier** <img class="inline-ic" src="/icons/edit.png" alt="" /> — le titre et les listes, dans le même formulaire qu'à la création, avec les lignes qu'elle contient maintenant.
-- **Actualiser** <img class="inline-ic" src="/icons/refresh.png" alt="" /> — redessine le message avec les listes telles qu'elles sont maintenant, titres et avancement. Il ne change rien, donc toute personne qui voit le message peut appuyer dessus.
-- **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> — le Guide et les nouveautés, puis **Déverrouiller** et **Supprimer** quand ils s'appliquent.
+|  | Bouton | Ce qu'il fait |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Ouvre la liste de listes dans l'Activity, pour l'organiser en faisant glisser les lignes : voir [Dans l'Activity](#in-the-activity). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Modifier** | Le titre et les listes, dans le même formulaire qu'à la création, avec les lignes qu'elle contient maintenant. |
+| <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Actualiser** | Redessine le message avec les listes telles qu'elles sont maintenant, titres et avancement. Il ne change rien, donc toute personne qui voit le message peut appuyer dessus. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Autre** | Le Guide et les nouveautés, puis **Déverrouiller** et **Supprimer** quand ils s'appliquent. |
 
 ### Modifier et le verrou
 
@@ -100,7 +102,7 @@ Si la liste de listes a changé entre-temps, TTM n'enregistre pas ton formulaire
 
 Qui peut modifier une liste de tâches dans le salon peut aussi modifier une liste de listes, selon les [permissions](/docs/configuration/#sync-permissions) du serveur.
 
-### Supprimer
+### Supprimer<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 **Supprimer**, dans **Autre**, demande une confirmation, puis retire le message et la liste de listes. Il faut *Gérer les messages*, comme pour une liste de tâches. Les listes rassemblées restent intactes dans leurs salons.
 

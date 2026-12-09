@@ -14,13 +14,13 @@ Under the list, a line helps whoever is new: *Not sure where to start? Tap a box
 
 These buttons act on the whole list.
 
-| Button | What it does |
-| :--- | :--- |
-| **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> | A short guide to the Activity, in five pages. |
-| **Edit the list** <img class="inline-ic" src="/icons/edit.png" alt="" /> | The title and the whole list as text: see [Edit the list](#edit-the-list). |
-| **Clean the list** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Removes the completed tasks: see [Clean the list and Reopen all](#clean-the-list-and-reopen-all). |
-| **Reopen all** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Brings the completed tasks back to to-do; **New date** moves their reminders. |
-| **Exit** <img class="inline-ic" src="/icons/back.png" alt="" /> | Takes the list back to the channel: see [Back to the channel](/docs/activity/#back-to-the-channel). |
+|  | Button | What it does |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Guide** | A short guide to the Activity, in five pages. |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Edit the list** | The title and the whole list as text: see [Edit the list](#edit-the-list). |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Clean the list** | Removes the completed tasks: see [Clean the list and Reopen all](#clean-the-list-and-reopen-all). |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Reopen all** | Brings the completed tasks back to to-do; **New date** moves their reminders. |
+| <img class="inline-ic" src="/icons/back.png" alt="" /> | **Exit** | Takes the list back to the channel: see [Back to the channel](/docs/activity/#back-to-the-channel). |
 
 Above the row, **Home** takes you to the [home of the channel](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> opens the latest news from TTM, and the gear opens [your settings](/docs/activity/#your-settings). Clone, Download, Seal, Delete and Unlock aren't here: they [stay in the channel](/docs/activity/#what-stays-in-the-channel).
 
@@ -46,13 +46,13 @@ A third tap turns the button grey again. Nothing happens until you tap **Save** 
 
 While the panel is open, the task is locked for the others: see [Who is editing what](#who-is-editing-what).
 
-## Nudge
+## Nudge<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 **Tap it** to remind the owner of the task right now: TTM posts a message in the list's channel that mentions them, with the task. There is no second color and nothing to save: the panel says *Nudge sent*, and the task stays as it was. Unlike the other changes, whose mentions arrive with the summary at the end of the session, the nudge goes out at once.
 
 It needs a task with an owner, not done yet: with none, the panel says so and sends nothing. A task of yours gets no nudge, since it reminds someone else, and the same person can be nudged once every 30 minutes in a list, as in the channel: see [Nudge](/docs/channel-tasks/#nudge).
 
-## Content
+## Content<img class="inline-ic" src="/icons/task.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-content">
   <img alt="The panel of task 4, Stream the final, titled Choose what to change in task 4, with the pointer on Content, the second button. Then Content is blue: Text of the task holds Stream the final, ready to change. Under it, a line on how to mention channels and roles, then Close and Save, still off." />
@@ -62,7 +62,7 @@ It needs a task with an owner, not done yet: with none, the panel says so and se
 
 **Red** deletes the task. Deleting a group with subtasks asks you first, as in the channel. The last task of a list can't be deleted: a list can't be left empty. To delete the whole list, use the channel.
 
-## Owner
+## Owner<img class="inline-ic" src="/icons/owner.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-owner">
   <img alt="The panel of task 4, Stream the final, with the pointer on Owner, the third button. Then Owner is blue: the task has no owner, so Sam (you) is already chosen. Below, the search over people and roles, then Mia under Now in the Activity, ready to add. Save is already on." />
@@ -79,7 +79,7 @@ To give it to someone else instead, tap their name: it takes the place of yours.
 
 **Red** removes the owner, and its reminder too: nobody is left to receive it. If the reminder hasn't fired yet, the panel asks you to confirm first.
 
-## Tag
+## Tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-tag">
   <img alt="Task 4, Stream the final, has the tags @Coaches and @Mia; the pointer is on Tag, the fourth button of its panel. Then Tag is blue: @Coaches and Mia are already chosen, and Sam (you) is added after them. So Save, already on, tags you." />
@@ -93,7 +93,7 @@ Remove them all and **Save** removes every tag, as **Red** does.
 
 **Red** removes every tag. Either way, a task made only of tags keeps them, because without them it would have no text.
 
-## Reminder
+## Reminder<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-reminder">
   <img alt="The panel of task 4 with Reminder blue: the note that saving makes you the owner, Date, Time and the Time zone field, set to Rome, with the pointer on it. Then the time zones: the search, City, country, Europe/Rome or +5:30, and under Your time zones Rome, the zone of this device and of the server." />
@@ -117,7 +117,7 @@ A ticked task can't get a reminder. On a task without an owner, the panel says t
 
 **Red** removes the reminder.
 
-## Webhook
+## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-webhook">
   <img alt="The panel of task 4, Stream the final, with the pointer on Webhook, the last button. Then Webhook is blue: the server's webhooks by name, each with when it fires: Scrim results on completion, Staff alerts always. None is chosen yet, so Save is off." />
@@ -131,7 +131,7 @@ A webhook that no longer exists shows on top, marked *no longer exists*, so you 
 
 **Red** removes the webhook from the task.
 
-## Edit the list
+## Edit the list<img class="inline-ic" src="/icons/edit.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-edit">
   <img alt="The list where Leo owns task 3 and Sam owns task 4, which has a reminder. The pointer is on Edit the list, the second button of the first row. Then the window Edit your activities list: List title holds Saturday tournament, List of activities the whole list as text, with @Leo, @Sam and the date of the reminder. Under the text, the line for someone new with How to write the list, then The list is locked for the others until you save or cancel. At the bottom, Cancel and Save." />
@@ -143,7 +143,7 @@ A line under the text says how to add someone new, and links to [Editing a list 
 
 The list is locked for the others from the moment it opens until you save or cancel: **Cancel**, the ✕ and a tap outside unlock it. It closes by itself after 30 seconds without activity. If the text can't be saved, the problems show under it: see [When the text can't be saved](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
-## Clean the list and Reopen all
+## Clean the list and Reopen all<img class="inline-ic" src="/icons/clean.png" alt="" /><img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
   <img alt="The list with two tasks ticked, 1 Book the voice channels and 2.1 Collect the sign-ups. The pointer is on Clean the list, the third button of the first row. Then the window Clean the list: Remove the 2 completed tasks of Saturday tournament? Under it: The summary at the end of the session records how many tasks you removed. At the bottom, Cancel and Clean, in red." />

@@ -1,7 +1,7 @@
 ---
 title: Modificare un task nel canale
 description: La seconda riga di pulsanti sotto la lista — Trillo, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
-fonte: 605f75a2726e
+fonte: e3c9f2469bf3
 ---
 
 La seconda riga sotto la lista agisce su **un task alla volta**: un trillo al suo proprietario, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
@@ -38,7 +38,7 @@ Se nessun task ha qualcosa da togliere, il menu è spento e lo dice, per esempio
 
 Dopo che usi **Trillo**, **Proprietario**, **Tag** o **Promemoria**, il pulsante torna grigio oppure resta acceso per il task successivo: lo decide il tuo server con **Mantieni lo stato dopo la selezione** nel menu **Comportamento** di [/config app](/docs/configuration/#keep-the-state-after-a-selection). Mantenere lo stato cambia cosa possono fare Proprietario e Tag: vedi [Proprietario](#owner) e [Tag](#tag).
 
-## Trillo
+## Trillo<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-nudge">
   <img alt="Trillo, il primo pulsante della seconda riga, è blu. Il menu di spunta aperto sopra dice Manda un trillo al proprietario e offre solo i due task che hanno un proprietario: il 3 di Leo e il 4 di Mia. Il puntatore è su 3 Pubblicare il regolamento. Poi il messaggio di TTM nel canale, che menziona @Leo e mostra il task." />
@@ -58,7 +58,7 @@ Il **blu** ricorda subito al proprietario di un task che il task lo aspetta. Cli
 
 **Non c'è il rosso**: un trillo mandato non si può ritirare.
 
-## Proprietario
+## Proprietario<img class="inline-ic" src="/icons/owner.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-owner">
   <img alt="Proprietario, il secondo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti è scelto Leo. Il menu di spunta aperto sopra dice Prendi o assegna un task: il puntatore è su 3 Pubblicare il regolamento. Poi la lista, dove Pubblicare il regolamento comincia con @Leo, il suo proprietario." />
@@ -92,7 +92,7 @@ Per tornare a prendere i task, clicca **Proprietario** finché è di nuovo blu.
 
 Il **rosso** toglie il proprietario e anche il suo promemoria: non resta nessuno a riceverlo. Se il promemoria non è ancora scattato, TTM ti chiede prima di confermare.
 
-## Tag
+## Tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-tag">
   <img alt="Tag, il terzo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti sono scelti Mia e il ruolo Coach. Il menu di spunta aperto sopra dice Taggati o scegli i tag: il puntatore è su 4 Trasmettere la finale. Poi la lista, dove Trasmettere la finale finisce con @Coach e @Mia." />
@@ -135,7 +135,7 @@ I menu **Tag** e **Proprietario** permettono di sceglierne più d'uno insieme. Q
 
 Conta soprattutto nella modifica in diretta di tag o proprietario: da desktop, ogni click fuori dal menu salva una modifica.
 
-## Promemoria
+## Promemoria<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-reminder">
   <img alt="Promemoria, il quarto pulsante della seconda riga, è blu. Il menu di spunta aperto sopra dice Modifica promemoria: il puntatore è su 4 Trasmettere la finale. Poi la finestra Imposta il promemoria per il task 4, compilata a dieci minuti da adesso: giorno, mese, anno, ora e il fuso orario Europe/Rome." />
@@ -178,7 +178,7 @@ Con i promemoria ricorrenti spenti, o sul piano Free, la scheda compare solo qua
 
 <div class="callout"><div class="callout-t">Chiudere una finestra non è annullare</div>Una finestra chiusa con la ✕ lascia la lista bloccata. Usa <strong>Annulla</strong> sulla <a href="#the-summary-card">scheda riepilogo</a> quando c'è; altrimenti vedi <a href="/docs/the-task-list/#when-the-list-is-locked">Quando la lista è bloccata</a>.</div>
 
-## Webhook
+## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-webhook">
   <img alt="Webhook, l'ultimo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti è scelto il webhook Risultati scrim. Il menu di spunta aperto sopra dice Collega webhook: il puntatore è su 4 Trasmettere la finale. Poi la lista, dove Trasmettere la finale ha il webhook Risultati scrim nella riga sopra." />
