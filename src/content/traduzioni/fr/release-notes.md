@@ -1,14 +1,14 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: d266ca4473b4
+fonte: 8e6c5510246c
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
 
 ## 2.9.0 — D'un message à une tâche
 
-Released 2026-12-07
+Released 2026-12-09
 
 - **Ajouter à une liste** — fais un clic droit sur un message, ou appuie longuement dessus sur ton téléphone, ouvre **Applications** et choisis **Ajouter à une liste** : le message devient une tâche au bas d'une liste du salon, avec un lien de retour. S'il y a plusieurs listes dans le salon, TTM demande laquelle. Voir [Ajouter à une liste](/docs/from-a-message/#add-to-a-list).
 - **Créer une liste du message** — depuis le même menu, le formulaire de création de `/creer-liste` s'ouvre, rempli avec le message : la première ligne devient le titre, les autres des tâches, les éléments en retrait des sous-tâches. Corrige ce qu'il faut, puis enregistre. Voir [Créer une liste du message](/docs/from-a-message/#new-list-from-message).

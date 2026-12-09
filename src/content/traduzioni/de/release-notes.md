@@ -1,14 +1,14 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: d266ca4473b4
+fonte: 8e6c5510246c
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
 
 ## 2.9.0 — Aus einer Nachricht eine Aufgabe
 
-Released 2026-12-07
+Released 2026-12-09
 
 - **Zu einer Liste hinzufügen** — klicke eine Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, öffne **Apps** und wähle **Zu einer Liste hinzufügen**: Die Nachricht wird eine Aufgabe am Ende einer Liste des Kanals, mit einem Link zurück. Gibt es mehrere Listen im Kanal, fragt TTM, welche. Siehe [Zu einer Liste hinzufügen](/docs/from-a-message/#add-to-a-list).
 - **Neue Liste aus Nachricht** — im selben Menü öffnet sich das Erstellungsformular von `/liste-erstellen`, ausgefüllt mit der Nachricht: Die erste Zeile wird der Titel, die anderen Zeilen werden Aufgaben, eingerückte Punkte Unteraufgaben. Korrigiere, was nötig ist, und speichere. Siehe [Neue Liste aus Nachricht](/docs/from-a-message/#new-list-from-message).
