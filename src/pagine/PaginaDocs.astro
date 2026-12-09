@@ -17,6 +17,9 @@ import { percorso } from '../i18n/percorsi.ts';
 import { t, traduttore } from '../i18n/t.ts';
 // docs.css dopo Base, che importa global.css: le regole della documentazione vengono dopo quelle comuni.
 import '../styles/docs.css';
+// Solo qui, non nell'indice né nei casi d'uso: il passaggio fra due pagine della documentazione (spec
+// 2026-12-09-indice-delle-sezioni-design.md, §9, nel repo team-tasks-manager).
+import '../styles/docs-transizione.css';
 
 interface Props {
   lingua: Lingua;
@@ -62,6 +65,8 @@ const titoloConIcone: Array<string | { icona: string }> = data.icons?.length ===
 ---
 <Base title={testo('pagina.suffisso', { titolo: data.title })} previewTitle={data.title} description={data.description} embed={docsCard(lingua, data.title, data.description, Astro.url.pathname)}>
   <VetrinaFont slot="head" />
+  {/* La prima immagine aspetta la barra laterale, col suo script in fondo: vedi sotto. */}
+  <link slot="head" rel="expect" href="#docs-side" blocking="render" />
   {/* Il <main> dà a chi usa uno screen reader un punto di arrivo per il contenuto, come nelle pagine della vetrina.
       Porta il carattere: il menu in alto e il piè di pagina restano in mono. */}
   <main class="docs-main">
@@ -85,8 +90,10 @@ const titoloConIcone: Array<string | { icona: string }> = data.icons?.length ===
             <div class={g.place ? `grp grp-place is-${g.place}` : 'grp'}>
               {g.place && <img class="place-ic" src={POSTI[g.place].icon} alt="" />}{testo(`gruppo.${g.chiave}`)}
             </div>
+            {/* Ogni voce sta nel suo contenitore, che porta con sé le sezioni della pagina aperta: nel passaggio fra due
+                pagine è una riga della fisarmonica (spec 2026-12-09-indice-delle-sezioni-design.md, §9). */}
             {g.items.map((it) => (
-              <>
+              <div class="side-voce">
                 <a href={percorso(lingua, `/docs/${it.id}/`)} class={it.id === current ? 'active' : ''}
                   aria-current={it.id === current ? 'page' : undefined}>{it.data.title}{it.data.premium && <> <span class="premium-tag">Premium</span></>}</a>
                 {/* Le sezioni della pagina aperta, sotto la sua voce (spec 2026-12-09-indice-delle-sezioni-design.md, nel
@@ -96,12 +103,86 @@ const titoloConIcone: Array<string | { icona: string }> = data.icons?.length ===
                     {sezioni.map((s) => <li><a href={`#${s.slug}`} data-sez={s.slug}>{s.testo}</a></li>)}
                   </ul>
                 )}
-              </>
+              </div>
             ))}
             {/* La pagina dei piani sta fuori dalla collezione docs: in fondo al gruppo Plans, mai `active`. */}
-            {g.name === 'Plans' && <a href={PAGINA_PIANI.path}>{PAGINA_PIANI.title}</a>}
+            {g.name === 'Plans' && <div class="side-voce"><a href={PAGINA_PIANI.path}>{PAGINA_PIANI.title}</a></div>}
           </div>
         ))}
+        {/* La posizione della barra all'arrivo e i nomi della transizione fra pagine (spec
+            2026-12-09-indice-delle-sezioni-design.md, §9, nel repo team-tasks-manager). Inline e in fondo alla barra:
+            gli script di Astro sono moduli e partono a pagina letta, troppo tardi; questo gira appena il browser ha letto
+            le voci, e il <link rel="expect"> nella testa tiene la prima immagine fino a lì. Così il menu non si vede
+            partire dall'alto e `pagereveal` trova già chi lo ascolta. */}
+        <script is:inline>
+          (() => {
+            const side = document.getElementById('docs-side');
+            const telefono = matchMedia('(max-width: 820px)');
+            const CHIAVE = 'docs-menu-voce';
+            // Le righe della fisarmonica, nell'ordine del menu: lo stesso in ogni pagina della lingua.
+            const righe = () => side.querySelectorAll('#docs-search, .side-overview, .grp, .side-voce');
+
+            // All'arrivo, sul computer: la voce aperta dove stava, nella finestra, quella cliccata nella pagina lasciata.
+            // Arrivando da un link nel testo o con Indietro, la regola di sempre: al centro se non si vede.
+            let arrivo = null;
+            try {
+              arrivo = JSON.parse(sessionStorage.getItem(CHIAVE) || 'null');
+              sessionStorage.removeItem(CHIAVE);
+            } catch {}
+            const aperta = side.querySelector('a.active');
+            const posiziona = () => {
+              if (!aperta || telefono.matches) return;
+              const v = aperta.getBoundingClientRect();
+              if (arrivo && arrivo.pagina === location.pathname) {
+                side.scrollTop += v.top - arrivo.y;
+              } else {
+                const barra = side.getBoundingClientRect();
+                const alto = Math.max(barra.top, 0);
+                const basso = Math.min(barra.bottom, innerHeight);
+                if (v.top < alto || v.bottom > basso) side.scrollTop += v.top - alto - (basso - alto - v.height) / 2;
+              }
+            };
+            // Adesso, e di nuovo appena prima della prima immagine (e della transizione, che la cattura dopo): qui Mona
+            // Sans può non essere ancora pronta, e col carattere di riserva una voce lunga sta su una riga invece di due.
+            posiziona();
+            requestAnimationFrame(posiziona);
+
+            // Al clic su una voce, sul computer: dove sta nella finestra. Non con un tasto premuto, che apre altrove.
+            side.addEventListener('click', (e) => {
+              const voce = e.target instanceof Element ? e.target.closest('.side-voce > a') : null;
+              if (!voce || telefono.matches || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+              try {
+                sessionStorage.setItem(CHIAVE, JSON.stringify({ pagina: new URL(voce.href).pathname, y: voce.getBoundingClientRect().top }));
+              } catch {}
+            });
+
+            // I nomi della transizione, alla partenza e all'arrivo: la barra, e le righe per posizione nel menu. Le righe
+            // si muovono dentro la barra, che le taglia ai suoi bordi (docs-transizione.css). Dove i gruppi annidati non
+            // ci sono, le righe sopra la parte visibile restano senza nome: i pezzi di una transizione si disegnano sopra
+            // tutto, e una riga scorsa sopra comparirebbe per un attimo sull'intestazione. Via a transizione finita.
+            const annidati = CSS.supports('view-transition-group: contain');
+            const nomina = (transizione) => {
+              if (!transizione) return;
+              side.style.viewTransitionName = 'docs-barra';
+              const alto = Math.max(side.getBoundingClientRect().top, 0) - 1;
+              righe().forEach((r, i) => {
+                if (annidati || r.getBoundingClientRect().top >= alto) r.style.viewTransitionName = `docs-riga-${i}`;
+              });
+              const togli = () => [side, ...righe()].forEach((r) => { r.style.viewTransitionName = ''; });
+              transizione.finished.then(togli, togli);
+            };
+            // Verso una pagina che non è della documentazione (l'indice, la home, i casi d'uso) la transizione non ci
+            // sarebbe, perché quella pagina non la chiede: la si toglie qui, altrimenti Chrome la rifiuta con un errore in
+            // console. Le pagine della documentazione sono /docs/<pagina>/, con la lingua davanti o no.
+            addEventListener('pageswap', (e) => {
+              if (!e.viewTransition) return;
+              const verso = e.activation ? new URL(e.activation.entry.url).pathname : '';
+              if (/^(\/[^/]+)?\/docs\/[^/]+/.test(verso)) nomina(e.viewTransition);
+              else e.viewTransition.skipTransition();
+            });
+            addEventListener('pagereveal', (e) => nomina(e.viewTransition));
+          })();
+        </script>
       </aside>
       {/* data-pagefind-body delimita CIO' CHE VA INDICIZZATO. Senza, Pagefind indicizza tutta la
           pagina, sidebar compresa: ogni voce del menu comparirebbe in ogni pagina e una ricerca per
