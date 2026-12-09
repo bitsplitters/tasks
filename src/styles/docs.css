@@ -227,6 +227,8 @@
    batterie della lista di liste no: mostrano ciò che si vede in Discord (§5.3). */
 .prose .inline-ic:not([src$="_blue.png"]):not([src*="/checkbox"]):not([src*="/battery"]) { filter: var(--icon-filter); }
 .prose td:has(> img.inline-ic:only-child) { text-align: center; vertical-align: middle; }
+/* Il nome accanto all'icona sta alla sua altezza, anche quando la descrizione occupa più righe. */
+.prose td:has(> img.inline-ic:only-child) + td { vertical-align: middle; }
 /* Da sola nella cella, un'icona con max-width: 100% si stringe a pochi pixel: la tabella calcola la colonna dal contenuto,
    e il contenuto dalla colonna. La misura la dà la classe. */
 .prose td > img.inline-ic { max-width: none; }
