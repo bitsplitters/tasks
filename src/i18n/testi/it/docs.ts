@@ -12,6 +12,7 @@ export const testi = {
   'menu.apri': 'Apri il menu della documentazione',
   'menu.pulsante': 'Documentazione',
   'menu.chiudi': 'Chiudi il menu',
+  'menu.sezioni': 'In questa pagina',
   'riserva': 'Questa pagina non è ancora tradotta: eccola in inglese.',
   'copia': 'Copia',
   'copiato': 'Copiato',

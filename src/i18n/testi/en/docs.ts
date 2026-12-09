@@ -13,6 +13,8 @@ export const testi = {
   'menu.apri': 'Open documentation menu',
   'menu.pulsante': 'Documentation',
   'menu.chiudi': 'Close menu',
+  // Il nome dell'elenco delle sezioni nel menu, per gli screen reader.
+  'menu.sezioni': 'On this page',
   'riserva': 'This page is not translated yet: here it is in English.',
   // Il pulsante di copia sui blocchi di codice: l'etichetta e l'annuncio dopo il click.
   'copia': 'Copy',

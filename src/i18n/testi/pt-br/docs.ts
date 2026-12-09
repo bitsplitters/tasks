@@ -12,6 +12,7 @@ export const testi = {
   'menu.apri': 'Abrir o menu da documentação',
   'menu.pulsante': 'Documentação',
   'menu.chiudi': 'Fechar o menu',
+  'menu.sezioni': 'Nesta página',
   'riserva': 'Esta página ainda não foi traduzida: aqui está ela em inglês.',
   // O botão de copiar nos blocos de código: o rótulo e o aviso depois do clique.
   'copia': 'Copiar',
