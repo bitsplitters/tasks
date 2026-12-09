@@ -1,19 +1,19 @@
 ---
 title: "Listenaktionen"
 description: "Bereinigen, Alle wieder öffnen, Klonen, Herunterladen, Versiegeln und Löschen — was jede Aktion mit der ganzen Liste macht und wo du sie findest."
-fonte: 7717f367686e
+fonte: 93058435dffe
 ---
 
 Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zwei gibt es an beiden Orten, die anderen nur im Kanal.
 
-| Aktion | Im Kanal | In der Activity |
-| :--- | :---: | :---: |
-| <img class="inline-ic" src="/icons/clean.png" alt="" /> [Bereinigen](#clean) | ja | ja |
-| <img class="inline-ic" src="/icons/reopen.png" alt="" /> [Alle wieder öffnen](#reopen-all) | ja | ja |
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> [Klonen](#clone) | ja | — |
-| <img class="inline-ic" src="/icons/download.png" alt="" /> [Herunterladen](#download) | ja | — |
-| <img class="inline-ic" src="/icons/seal.png" alt="" /> [Versiegeln](#seal) | ja, und in `/config lists` | nur über `/config lists` |
-| <img class="inline-ic" src="/icons/delete.png" alt="" /> [Löschen](#delete) | ja, und in `/config lists` | nur über `/config lists` |
+|  | Aktion | Im Kanal | In der Activity |
+| :---: | :--- | :---: | :---: |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | [**Bereinigen**](#clean) | ja | ja |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | [**Alle wieder öffnen**](#reopen-all) | ja | ja |
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | [**Klonen**](#clone) | ja | — |
+| <img class="inline-ic" src="/icons/download.png" alt="" /> | [**Herunterladen**](#download) | ja | — |
+| <img class="inline-ic" src="/icons/seal.png" alt="" /> | [**Versiegeln**](#seal) | ja, und in `/config lists` | nur über `/config lists` |
+| <img class="inline-ic" src="/icons/delete.png" alt="" /> | [**Löschen**](#delete) | ja, und in `/config lists` | nur über `/config lists` |
 
 <div class="howto" id="how-to-do-it"><div class="howto-t">So geht's</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Im Kanal</span><span class="howto-d">Die erste Reihe unter der Liste, und Mehr für Aktionen (Entsperren, Klonen, Herunterladen, Versiegeln, Löschen) und Infos (Anleitung, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In der Activity</span><span class="howto-d">Liste bereinigen und Alle wieder öffnen, oben in der Liste.</span></a></div></div>
 

@@ -1,19 +1,19 @@
 ---
 title: "Actions sur la liste"
 description: "Nettoyer, Tout rouvrir, Cloner, Télécharger, Sceller et Supprimer : ce que chacune fait à la liste entière, et où la trouver."
-fonte: 7717f367686e
+fonte: 93058435dffe
 ---
 
 Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deux existent aux deux endroits ; les autres seulement dans le salon.
 
-| Action | Dans le salon | Dans l'Activity |
-| :--- | :---: | :---: |
-| <img class="inline-ic" src="/icons/clean.png" alt="" /> [Nettoyer](#clean) | oui | oui |
-| <img class="inline-ic" src="/icons/reopen.png" alt="" /> [Tout rouvrir](#reopen-all) | oui | oui |
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> [Cloner](#clone) | oui | — |
-| <img class="inline-ic" src="/icons/download.png" alt="" /> [Télécharger](#download) | oui | — |
-| <img class="inline-ic" src="/icons/seal.png" alt="" /> [Sceller](#seal) | oui, et dans `/config lists` | seulement depuis `/config lists` |
-| <img class="inline-ic" src="/icons/delete.png" alt="" /> [Supprimer](#delete) | oui, et dans `/config lists` | seulement depuis `/config lists` |
+|  | Action | Dans le salon | Dans l'Activity |
+| :---: | :--- | :---: | :---: |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | [**Nettoyer**](#clean) | oui | oui |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | [**Tout rouvrir**](#reopen-all) | oui | oui |
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | [**Cloner**](#clone) | oui | — |
+| <img class="inline-ic" src="/icons/download.png" alt="" /> | [**Télécharger**](#download) | oui | — |
+| <img class="inline-ic" src="/icons/seal.png" alt="" /> | [**Sceller**](#seal) | oui, et dans `/config lists` | seulement depuis `/config lists` |
+| <img class="inline-ic" src="/icons/delete.png" alt="" /> | [**Supprimer**](#delete) | oui, et dans `/config lists` | seulement depuis `/config lists` |
 
 <div class="howto" id="how-to-do-it"><div class="howto-t">Comment faire</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Dans le salon</span><span class="howto-d">La première rangée sous la liste, et Autre pour les Actions (Déverrouiller, Cloner, Télécharger, Sceller, Supprimer) et les Infos (Guide, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Dans l'Activity</span><span class="howto-d">Nettoyer la liste et Tout rouvrir, en haut de la liste.</span></a></div></div>
 

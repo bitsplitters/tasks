@@ -8,14 +8,14 @@ order: 4
 
 These actions work on the **whole list**, never on a single task. Two of them exist in both places; the others only in the channel.
 
-| Action | In the channel | In the Activity |
-| :--- | :---: | :---: |
-| <img class="inline-ic" src="/icons/clean.png" alt="" /> [Clean](#clean) | yes | yes |
-| <img class="inline-ic" src="/icons/reopen.png" alt="" /> [Reopen all](#reopen-all) | yes | yes |
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> [Clone](#clone) | yes | — |
-| <img class="inline-ic" src="/icons/download.png" alt="" /> [Download](#download) | yes | — |
-| <img class="inline-ic" src="/icons/seal.png" alt="" /> [Seal](#seal) | yes, and in `/config lists` | only from `/config lists` |
-| <img class="inline-ic" src="/icons/delete.png" alt="" /> [Delete](#delete) | yes, and in `/config lists` | only from `/config lists` |
+|  | Action | In the channel | In the Activity |
+| :---: | :--- | :---: | :---: |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | [**Clean**](#clean) | yes | yes |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | [**Reopen all**](#reopen-all) | yes | yes |
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | [**Clone**](#clone) | yes | — |
+| <img class="inline-ic" src="/icons/download.png" alt="" /> | [**Download**](#download) | yes | — |
+| <img class="inline-ic" src="/icons/seal.png" alt="" /> | [**Seal**](#seal) | yes, and in `/config lists` | only from `/config lists` |
+| <img class="inline-ic" src="/icons/delete.png" alt="" /> | [**Delete**](#delete) | yes, and in `/config lists` | only from `/config lists` |
 
 <div class="howto" id="how-to-do-it"><div class="howto-t">How to do it</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />In the channel</span><span class="howto-d">The first row under the list, and More for Actions (Unlock, Clone, Download, Seal, Delete) and Info (Guide, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In the Activity</span><span class="howto-d">Clean the list and Reopen all, at the top of the list.</span></a></div></div>
 

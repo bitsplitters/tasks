@@ -1,19 +1,19 @@
 ---
 title: "Ações da lista"
 description: "Limpar, Reabrir tudo, Clonar, Download, Selar e Excluir: o que cada uma faz com a lista inteira e onde encontrá-la."
-fonte: 7717f367686e
+fonte: 93058435dffe
 ---
 
 Estas ações agem sobre a **lista inteira**, nunca sobre uma única tarefa. Duas existem nos dois lugares; as outras, só no canal.
 
-| Ação | No canal | Na Activity |
-| :--- | :---: | :---: |
-| <img class="inline-ic" src="/icons/clean.png" alt="" /> [Limpar](#clean) | sim | sim |
-| <img class="inline-ic" src="/icons/reopen.png" alt="" /> [Reabrir tudo](#reopen-all) | sim | sim |
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> [Clonar](#clone) | sim | — |
-| <img class="inline-ic" src="/icons/download.png" alt="" /> [Download](#download) | sim | — |
-| <img class="inline-ic" src="/icons/seal.png" alt="" /> [Selar](#seal) | sim, e em `/config lists` | só em `/config lists` |
-| <img class="inline-ic" src="/icons/delete.png" alt="" /> [Excluir](#delete) | sim, e em `/config lists` | só em `/config lists` |
+|  | Ação | No canal | Na Activity |
+| :---: | :--- | :---: | :---: |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | [**Limpar**](#clean) | sim | sim |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | [**Reabrir tudo**](#reopen-all) | sim | sim |
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | [**Clonar**](#clone) | sim | — |
+| <img class="inline-ic" src="/icons/download.png" alt="" /> | [**Download**](#download) | sim | — |
+| <img class="inline-ic" src="/icons/seal.png" alt="" /> | [**Selar**](#seal) | sim, e em `/config lists` | só em `/config lists` |
+| <img class="inline-ic" src="/icons/delete.png" alt="" /> | [**Excluir**](#delete) | sim, e em `/config lists` | só em `/config lists` |
 
 <div class="howto" id="how-to-do-it"><div class="howto-t">Como fazer</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />No canal</span><span class="howto-d">A primeira linha sob a lista, e Mais para Ações (Desbloquear, Clonar, Download, Selar, Excluir) e Info (Guia, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Na Activity</span><span class="howto-d">Limpar a lista e Reabrir tudo, no alto da lista.</span></a></div></div>
 

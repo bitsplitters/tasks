@@ -1,19 +1,19 @@
 ---
 title: Azioni sulla lista
 description: Pulisci, Riapri tutti, Clona, Download, Sigilla ed Elimina — cosa fa ognuna all'intera lista e dove la trovi.
-fonte: 7717f367686e
+fonte: 93058435dffe
 ---
 
 Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esistono in entrambi i posti; le altre solo nel canale.
 
-| Azione | Nel canale | Nell'Activity |
-| :--- | :---: | :---: |
-| <img class="inline-ic" src="/icons/clean.png" alt="" /> [Pulisci](#clean) | sì | sì |
-| <img class="inline-ic" src="/icons/reopen.png" alt="" /> [Riapri tutti](#reopen-all) | sì | sì |
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> [Clona](#clone) | sì | — |
-| <img class="inline-ic" src="/icons/download.png" alt="" /> [Download](#download) | sì | — |
-| <img class="inline-ic" src="/icons/seal.png" alt="" /> [Sigilla](#seal) | sì e in `/config lists` | solo da `/config lists` |
-| <img class="inline-ic" src="/icons/delete.png" alt="" /> [Elimina](#delete) | sì e in `/config lists` | solo da `/config lists` |
+|  | Azione | Nel canale | Nell'Activity |
+| :---: | :--- | :---: | :---: |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | [**Pulisci**](#clean) | sì | sì |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | [**Riapri tutti**](#reopen-all) | sì | sì |
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | [**Clona**](#clone) | sì | — |
+| <img class="inline-ic" src="/icons/download.png" alt="" /> | [**Download**](#download) | sì | — |
+| <img class="inline-ic" src="/icons/seal.png" alt="" /> | [**Sigilla**](#seal) | sì e in `/config lists` | solo da `/config lists` |
+| <img class="inline-ic" src="/icons/delete.png" alt="" /> | [**Elimina**](#delete) | sì e in `/config lists` | solo da `/config lists` |
 
 <div class="howto" id="how-to-do-it"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">La prima riga sotto la lista e Altro per le Azioni (Sblocca, Clona, Download, Sigilla, Elimina) e le Info (Guida, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Pulisci la lista e Riapri tutti, in alto nella lista.</span></a></div></div>
 
