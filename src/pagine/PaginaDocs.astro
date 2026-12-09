@@ -11,6 +11,7 @@ import { docsCard } from '../lib/preview-card';
 import { paginaPiani } from '../lib/pagina-piani';
 import { GRUPPI_DOCS, POSTI } from '../lib/gruppi-docs';
 import { docsDellaLingua } from '../lib/docs-lingua';
+import { sezioniDelMenu } from '../lib/sezioni-del-menu';
 import type { Lingua } from '../i18n/lingue.ts';
 import { percorso } from '../i18n/percorsi.ts';
 import { t, traduttore } from '../i18n/t.ts';
@@ -47,6 +48,8 @@ const grouped = GRUPPI_DOCS
   .filter((g) => g.items.length);
 const current = id;
 const data = pagina.data;
+// Le sezioni della pagina nel menu, sotto la sua voce: i titoli principali; nelle note di rilascio le ultime versioni.
+const sezioni = sezioniDelMenu(headings, data.releases === true);
 const posto = data.place ?? null;
 // Le icone del titolo (`icons` nel frontmatter) stanno accanto alla parola che rappresentano: con due icone e due
 // cose nel titolo («Proprietari e tag»), la prima va dopo la prima parola, la seconda in fondo. Vale in ogni lingua
@@ -83,8 +86,17 @@ const titoloConIcone: Array<string | { icona: string }> = data.icons?.length ===
               {g.place && <img class="place-ic" src={POSTI[g.place].icon} alt="" />}{testo(`gruppo.${g.chiave}`)}
             </div>
             {g.items.map((it) => (
-              <a href={percorso(lingua, `/docs/${it.id}/`)} class={it.id === current ? 'active' : ''}
-                aria-current={it.id === current ? 'page' : undefined}>{it.data.title}{it.data.premium && <> <span class="premium-tag">Premium</span></>}</a>
+              <>
+                <a href={percorso(lingua, `/docs/${it.id}/`)} class={it.id === current ? 'active' : ''}
+                  aria-current={it.id === current ? 'page' : undefined}>{it.data.title}{it.data.premium && <> <span class="premium-tag">Premium</span></>}</a>
+                {/* Le sezioni della pagina aperta, sotto la sua voce (spec 2026-12-09-indice-delle-sezioni-design.md, nel
+                    repo team-tasks-manager). Lo script accende quella che si sta leggendo. */}
+                {it.id === current && sezioni.length > 0 && (
+                  <ul class="side-sez" aria-label={testo('menu.sezioni')}>
+                    {sezioni.map((s) => <li><a href={`#${s.slug}`} data-sez={s.slug}>{s.testo}</a></li>)}
+                  </ul>
+                )}
+              </>
             ))}
             {/* La pagina dei piani sta fuori dalla collezione docs: in fondo al gruppo Plans, mai `active`. */}
             {g.name === 'Plans' && <a href={PAGINA_PIANI.path}>{PAGINA_PIANI.title}</a>}
