@@ -1,10 +1,10 @@
 ---
 title: Lista de listas
 description: "Un mensaje que reúne listas de tareas del servidor, también de otros canales, con cuánto está hecho en cada una."
-fonte: 1bd5205f1833
+fonte: 9bf074d4d671
 ---
 
-Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** es un mensaje que las reúne, sueltas o en grupos, con cuánto está hecho en cada una. Cada línea te lleva a su lista con un clic. En la [Activity](#in-the-activity) la ordenas arrastrando las líneas.
+Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** es un mensaje que las reúne, sueltas o en grupos, con cuánto está hecho en cada una. Cada línea te lleva a su lista con un clic. En la [Activity](/docs/activity-lists-of-lists/) la ordenas arrastrando las líneas.
 
 Es una función Premium: consulta [Premium](#premium) al final.
 
@@ -22,7 +22,7 @@ Usa `/crear-lista` y pon su opción **`tipo`** en **Lista de listas**. El formul
 
 Mueve las líneas que quieras de **Listas sin usar** a **La lista de listas** y envía: la lista de listas aparece en el canal. **Listas sin usar** nunca se guarda: solo sirve para tomar las líneas.
 
-También puedes crear una en la Activity, sin escribir: consulta [Crear una desde el inicio](#create-one-from-the-home).
+También puedes crear una en la Activity, sin escribir: consulta [Crear una desde el inicio](/docs/activity-lists-of-lists/#create-one-from-the-home).
 
 ## Cómo se escriben las líneas
 
@@ -81,7 +81,7 @@ La barra de abajo cuenta las tareas hechas de todas las listas frente a su total
 
 En el canal, una lista de listas muestra las listas como estaban cuando se dibujó. Una lista marcada, renombrada o eliminada después se ve como estaba hasta que alguien pulsa **Actualizar**. Redibujar cada lista de listas en cada cambio gastaría peticiones que Discord limita para todo el bot, en todos sus servidores.
 
-En la Activity, en cambio, sí se actualiza sola: consulta [Allí se actualiza sola](#it-updates-by-itself-there).
+En la Activity, en cambio, sí se actualiza sola: consulta [Se actualiza sola](/docs/activity-lists-of-lists/#it-updates-by-itself).
 
 El mensaje también se redibuja cuando se crea, cuando alguien guarda **Editar** y con **Regenerar** en `/config lists`. Una lista eliminada pierde su línea, y un grupo que se queda sin listas desaparece.
 
@@ -89,7 +89,7 @@ El mensaje también se redibuja cuando se crea, cuando alguien guarda **Editar**
 
 |  | Botón | Qué hace |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Abre la lista de listas en la Activity, para ordenarla arrastrando: consulta [En la Activity](#in-the-activity). |
+| <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Abre la lista de listas en la Activity, para ordenarla arrastrando: consulta [Lista de listas en la Activity](/docs/activity-lists-of-lists/). |
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Editar** | El título y las listas, en el mismo formulario que al crearla, con las líneas que tiene ahora. |
 | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Actualizar** | Redibuja el mensaje con las listas como están ahora, títulos y progreso. No cambia nada, así que puede pulsarlo cualquiera que vea el mensaje. |
 | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Más** | La Guía y las novedades, y luego **Desbloquear** y **Eliminar** cuando corresponden. |
@@ -108,48 +108,6 @@ Quien puede editar una lista de tareas en el canal puede editar también una lis
 
 Eliminar el mensaje a mano no es lo mismo: la lista de listas se queda en TTM. [`/config lists`](/docs/config-lists/) puede recuperarla con **Regenerar**, o eliminarla.
 
-## En la Activity
-
-La [Activity](/docs/activity/) es donde ordenas una lista de listas sin escribir: arrastras sus líneas a su sitio. La abres allí para cambiarla; para leerla basta con el mensaje del canal.
-
-### Cómo entrar
-
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo la lista de listas — la Activity se abre directamente en ella, en el editor si está libre.
-- **El inicio del canal** — las listas de listas tienen su propia parte, **Listas de listas**, encima de las listas de tareas, por título, con su icono y las tareas hechas de todas sus listas. Toca una para verla, con **Editar** debajo para empezar a organizarla. Una que se está editando en el canal se ve, pero no se abre.
-- **Entrar en la Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo una lista de listas que alguien está ordenando — entras y la ves bloqueada hasta que termine.
-
-La Activity pertenece al canal desde el que se abre, y su inicio solo muestra las listas de ese canal: una lista de listas es la forma de ver las listas de todo el servidor desde un solo canal. Consulta [Límites conocidos](/docs/known-limits/#the-activity).
-
-### Una persona cada vez
-
-Quien abre una lista de listas libre desde **Activity** bajo su mensaje, o pulsa **Editar**, se la queda, y la página pasa a ser el editor. Los demás ven sus líneas en solo lectura, siempre al día, con *Marco la está editando* debajo.
-
-Mientras tanto, el mensaje del canal mantiene sus líneas y enlaces, con solo **Entrar en la Activity** debajo, y su última línea dice *En edición en la Activity: Marco*.
-
-Cuando la lista de listas vuelve a estar libre, **Editar** se enciende para todos los que la miran: el primero que lo pulsa se la queda. El turno termina con **Guardar** o **Cancelar**, tras 30 segundos sin tocar nada (a los 20 llega un aviso), o cuando la conexión se cae y no vuelve en 30 segundos. Quien termina se queda en la lista de listas, e **Inicio** <img class="inline-ic" src="/icons/home.png" alt="" /> vuelve al inicio.
-
-Este bloqueo no tiene **Desbloquear**: termina solo.
-
-### Ordenarla
-
-- **El título** es el campo de arriba, de hasta 90 caracteres.
-- **Arrastra** una línea por su asa, a la izquierda, con el ratón o con el dedo. Con el teclado, pon el foco en el asa y usa ↑ y ↓. Una línea muestra dónde cae, con sangría cuando la lista entra en un grupo. Un grupo se lleva sus listas consigo. Una lista que sueltas bajo el nombre de un grupo entra en el grupo; al final de un grupo, muévela a la izquierda para sacarla.
-- **Añade** una lista desde **Listas sin usar**: al lado de las líneas en una ventana ancha, o en el móvil en una hoja que abre el botón con una hoja y un más, abajo junto a **Cancelar**. Busca por título o canal y arrastra la lista a su sitio, o pulsa **+** para ponerla al final.
-- El botón con una **carpeta y un más**, a su lado, añade un grupo y abre su nombre. Los dos siguen a la vista abajo con **Cancelar** y **Guardar** mientras las líneas se desplazan.
-- **×** quita una línea. Una lista vuelve a las sin usar; un grupo deja sus listas fuera de los grupos.
-
-Aquí una línea nunca se parte en dos: en una pantalla estrecha, un título largo termina en «…», y la ↗ que lo sigue sigue a la vista. Como en el canal, la ↗ te lleva al mensaje de la lista, también en otro canal: Discord pregunta antes de salir de la Activity.
-
-**Guardar** sigue apagado mientras nada cambie o alguna regla no se cumpla. Las reglas son las de [Cuando no se guarda](#when-it-doesnt-save), y un grupo sin listas dice por qué en su línea. Al guardar, TTM redibuja el mensaje del canal.
-
-### Crear una desde el inicio
-
-**Nueva lista**, en el inicio del canal, pide primero el **Tipo de lista**: **Lista de tareas** o **Lista de listas**. Para una lista de listas tienes el título y el mismo editor, vacío, con las listas del servidor debajo. Pulsa **Crear**: la lista de listas nace libre en el canal de la Activity, y la página pasa a ella.
-
-### Allí se actualiza sola
-
-Mientras la Activity está abierta, las líneas siguen a sus listas: iconos y títulos cambian cuando las listas se marcan o se renombran, en el editor, en solo lectura y en el inicio. El orden que elegiste nunca cambia. Una lista eliminada mientras tanto sale de las líneas, y la franja de arriba la nombra.
-
 ## En /config lists
 
 Las listas de listas van primero en `/config lists`, por título, con **📋 lista de listas** junto a su canal. **Regenerar** vuelve a publicar el mensaje al final de su canal, dibujado desde TTM, y quita el antiguo si todavía existe. **Eliminar** funciona como en una lista de tareas, sola o con otras. Una lista de listas no se puede sellar, así que su botón se salta **Sellar**.
@@ -157,8 +115,6 @@ Las listas de listas van primero en `/config lists`, por título, con **📋 lis
 ## Si la base de datos no está disponible
 
 TTM se niega a crear, editar o actualizar una lista de listas y dice por qué: la lista de listas y el progreso de sus listas están en la base de datos. Vuelve a intentarlo en unos minutos. El mensaje se queda en el canal como estaba.
-
-En la Activity, una lista de listas no se abre ni se puede crear. Un editor ya abierto se queda como está, sin actualizaciones, y no puede guardar hasta que vuelva la base de datos.
 
 ## Premium
 

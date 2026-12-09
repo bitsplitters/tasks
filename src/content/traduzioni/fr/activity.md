@@ -1,7 +1,7 @@
 ---
 title: "L'Activity"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 7e7cda1003cd
+fonte: 7a781bf8197b
 ---
 
 Essaie le mode Activity : plus fluide et libéré des limites des salons textuels, idéal pour les sessions de travail longues ou collaboratives.
@@ -64,11 +64,11 @@ Discord te le demande d'abord, dans la fenêtre où tu fais savoir à TTM qui tu
 
 Quand tu pars du **Lanceur d'applications** ou d'un **appel vocal** (voir [Quatre façons d'entrer](#four-ways-in)), TTM ouvre l'accueil du salon, avec le nom du salon pour titre. Les fils, les posts de forum, les salons d'annonces et les salons Stage sont exclus. L'accueil a trois parties :
 
-- **Nouvelle liste**, sous le titre : une liste de tâches ou une [liste de listes](/docs/lists-of-lists/#create-one-from-the-home). Une liste de tâches, c'est un titre et les tâches, écrits comme dans [Crée ta première liste](/docs/getting-started/#2-create-your-first-list), créée ici et déjà dans l'Activity.
+- **Nouvelle liste**, sous le titre : une liste de tâches ou une [liste de listes](/docs/activity-lists-of-lists/#create-one-from-the-home). Une liste de tâches, c'est un titre et les tâches, écrits comme dans [Crée ta première liste](/docs/getting-started/#2-create-your-first-list), créée ici et déjà dans l'Activity.
 
   Le récapitulatif qui la suit dans le salon commence par sa création, et peut mentionner les propriétaires de ses tâches : voir [Quand une liste est créée](/docs/configuration/#when-a-list-is-created). Les fichiers s'importent avec `/creer-liste`, dans le salon.
 - **En ce moment dans l'Activity** : les listes déjà ouvertes, et qui est en train de les modifier. Touches-en une pour la rejoindre.
-- **Dans le salon** : les listes, les plus récentes d'abord. Quand le salon a des listes de listes, cette partie se divise en deux : d'abord **Listes de listes**, par titre, puis **Listes de tâches**. Chaque ligne montre ce qui est fait, avec l'icône au début et les tâches faites à la fin. Touche une liste pour la lire, puis **Emmener dans l'Activity**, qui attend tant que quelqu'un la modifie dans le salon. Une liste de listes s'ouvre en lecture seule, avec **Modifier** pour l'organiser : voir [Liste de listes](/docs/lists-of-lists/#in-the-activity).
+- **Dans le salon** : les listes, les plus récentes d'abord. Quand le salon a des listes de listes, cette partie se divise en deux : d'abord **Listes de listes**, par titre, puis **Listes de tâches**. Chaque ligne montre ce qui est fait, avec l'icône au début et les tâches faites à la fin. Touche une liste pour la lire, puis **Emmener dans l'Activity**, qui attend tant que quelqu'un la modifie dans le salon. Une liste de listes s'ouvre en lecture seule, avec **Modifier** pour l'organiser : voir [Liste de listes dans l'Activity](/docs/activity-lists-of-lists/).
 
 Le bouton **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" />, en haut à gauche de chaque liste, te ramène là.
 
@@ -114,6 +114,7 @@ Sous **Sur cet appareil**, **Taille du texte**, **Thème** et **Lignes espacées
 ## Pour aller plus loin
 
 - [Travailler sur une liste dans l'Activity](/docs/activity-list/) : les cases, le panneau d'une tâche, et qui modifie quoi.
+- [Liste de listes dans l'Activity](/docs/activity-lists-of-lists/) : organiser une liste de listes en faisant glisser ses lignes.
 - [La liste dans le salon](/docs/the-task-list/) : chaque bouton sous la liste, dans le salon.
 - [Ce que Premium débloque](/docs/premium/) : les places de ton offre, et ce qu'ajoute l'offre payante.
 - [FAQ](/docs/troubleshooting/#in-the-activity) : des réponses rapides aux problèmes les plus courants.
