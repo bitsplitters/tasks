@@ -68,7 +68,7 @@ const titoloConIcone: Array<string | { icona: string }> = data.icons?.length ===
     <button
       class="docs-menu-toggle" id="docs-menu-toggle" aria-label={testo('menu.apri')}
       aria-expanded="false" aria-controls="docs-side"
-    >&#9776; {testo('menu.pulsante')}</button>
+    >&#9776; {testo('menu.pulsante')}<span class="docs-menu-sez" id="docs-menu-sez" hidden></span></button>
     <div class="docs-shell">
       <aside class="docs-side" id="docs-side">
         {/* La prima riga del pannello del telefono: la croce, a destra. Lo switch del tema stava a sinistra (spec
@@ -141,18 +141,76 @@ const titoloConIcone: Array<string | { icona: string }> = data.icons?.length ===
     const fuori = () =>
       document.querySelectorAll<HTMLElement>('.site-top, .site-nav, #docs-menu-toggle, .docs-shell > article, .site-foot');
 
-    // La voce della pagina aperta, portata in vista dentro la barra laterale o il pannello. Scorre la barra, mai la
-    // pagina: scrollIntoView muoverebbe anche la finestra.
-    const voceApertaInVista = () => {
-      const voce = side?.querySelector('a.active');
+    // Una voce portata in vista dentro la barra laterale o il pannello: al centro se non si vede, o se `centra`. Scorre
+    // la barra, mai la pagina: scrollIntoView muoverebbe anche la finestra.
+    const voceInVista = (voce: Element | null | undefined, centra = false) => {
       if (!side || !voce) return;
       const barra = side.getBoundingClientRect();
       const v = voce.getBoundingClientRect();
       const alto = Math.max(barra.top, 0);
       const basso = Math.min(barra.bottom, window.innerHeight);
-      if (v.top >= alto && v.bottom <= basso) return;
+      if (!centra && v.top >= alto && v.bottom <= basso) return;
       side.scrollTop += v.top - alto - (basso - alto - v.height) / 2;
     };
+    // All'apertura: la sezione accesa al centro, con quelle intorno, se il menu la elenca; altrimenti la voce della
+    // pagina aperta, che si sposta solo se non si vede.
+    const voceApertaInVista = () => {
+      const sezione = side?.querySelector('.side-sez a[aria-current]');
+      if (sezione) voceInVista(sezione, true);
+      else voceInVista(side?.querySelector('a.active'));
+    };
+
+    // La sezione accesa (spec 2026-12-09-indice-delle-sezioni-design.md, nel repo team-tasks-manager): quella il cui
+    // titolo è l'ultimo ad aver passato la linea dove arrivano le ancore, lo scroll-padding-top della pagina. In fondo
+    // alla pagina l'ultima, anche se è troppo corta per salire fin lì. Sul telefono il suo nome sta anche nella barra in
+    // alto, che segue tutti i titoli, pure le versioni che il menu delle note di rilascio non elenca.
+    const vociSezioni = new Map(
+      [...document.querySelectorAll<HTMLAnchorElement>('.side-sez a')].map((a) => [a.dataset.sez ?? '', a]),
+    );
+    const titoli = [...document.querySelectorAll<HTMLElement>('article.prose h2[id]')];
+    const nomeInBarra = document.getElementById('docs-menu-sez');
+    const telefono = window.matchMedia('(max-width: 820px)');
+    let accesa: HTMLElement | null = null;
+    const titoloCorrente = (): HTMLElement | null => {
+      const radice = document.documentElement;
+      if (window.scrollY > 0 && window.scrollY + window.innerHeight >= radice.scrollHeight - 2) return titoli.at(-1) ?? null;
+      const linea = (parseFloat(getComputedStyle(radice).scrollPaddingTop) || 0) + 8;
+      let corrente: HTMLElement | null = null;
+      for (const t of titoli) {
+        if (t.getBoundingClientRect().top > linea) break;
+        corrente = t;
+      }
+      return corrente;
+    };
+    const aggiornaSezione = () => {
+      // A pannello aperto resta la sezione che si stava leggendo: dove la barra di scorrimento occupa spazio, il blocco
+      // dello scorrimento la toglie, il testo si allarga e la pagina si sposta di qualche riga sotto il pannello.
+      if (side?.classList.contains('open')) return;
+      const titolo = titoloCorrente();
+      if (titolo === accesa) return;
+      if (accesa) vociSezioni.get(accesa.id)?.removeAttribute('aria-current');
+      accesa = titolo;
+      const voce = titolo ? vociSezioni.get(titolo.id) : undefined;
+      voce?.setAttribute('aria-current', 'location');
+      if (nomeInBarra) {
+        nomeInBarra.textContent = titolo?.textContent?.replace(/\s+/g, ' ').trim() ?? '';
+        nomeInBarra.hidden = !titolo;
+      }
+      // Sul computer la barra laterale segue la sezione; sul telefono il pannello la cerca quando si apre.
+      if (voce && !telefono.matches) voceInVista(voce);
+    };
+    // Senza sezioni nel menu niente: né voce accesa né nome nella barra (spec, §5).
+    if (vociSezioni.size > 0) {
+      let inAttesa = false;
+      const pianifica = () => {
+        if (inAttesa) return;
+        inAttesa = true;
+        requestAnimationFrame(() => { inAttesa = false; aggiornaSezione(); });
+      };
+      window.addEventListener('scroll', pianifica, { passive: true });
+      window.addEventListener('resize', pianifica);
+      aggiornaSezione();
+    }
 
     if (toggle && side && close) {
       const apri = () => {

@@ -319,6 +319,11 @@
   .docs-menu-toggle:hover { color: var(--accent-text); }
   /* L'anello del fuoco dentro la barra: è larga quanto lo schermo, fuori il bordo lo taglierebbe. */
   .docs-menu-toggle:focus-visible { outline-offset: -3px; border-radius: 0; }
+  /* La sezione che si sta leggendo, dopo «Documentation» (spec 2026-12-09-indice-delle-sezioni-design.md, §5): su una
+     riga sola, coi «…» se non ci sta. «Documentation» non si accorcia mai. */
+  .docs-menu-toggle { white-space: nowrap; }
+  .docs-menu-sez { min-width: 0; overflow: hidden; text-overflow: ellipsis; font-weight: 500; color: var(--muted); }
+  .docs-menu-sez::before { content: '·'; margin-right: .6rem; }
   .d-search { margin-top: -1.5rem; }
   .docs-side {
     position: fixed; inset: 0; z-index: 100;
