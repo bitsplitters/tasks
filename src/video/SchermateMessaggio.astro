@@ -1,0 +1,299 @@
+---
+/*
+ * Le schermate di From a message (public/screens/[<prefisso>/]from-message-<funzione>-<misura>.png). Per ognuna
+ * delle due funzioni del menu App del messaggio ci sono due scene: il menu aperto sul messaggio, col puntatore sulla
+ * voce del comando, e quello che appare dopo. Per «Add to a list» è la notifica che TTM scrive nel canale, per «New
+ * list from message» la modale di /create-list precompilata. Come Schermate.astro esiste solo con `astro dev`; le
+ * schermate le fa scripts/schermate-messaggio.cjs.
+ *
+ *   /schermate-messaggio[/it]
+ *
+ * Ogni funzione ha due composizioni. Larga, le due scene affiancate; stretta, per il telefono, una sopra l'altra, con
+ * la seconda che copre un poco la coda della prima: sono un'immagine sola, e sul telefono si vedono insieme a una
+ * misura che si legge (richiesta dell'utente dell'8/12: «su mobile si vedano una affianco all'altra oppure creare una
+ * che raggruppa le due scene»). Lo sfondo resta trasparente: le scene sono scure come Discord in tutti e due i temi
+ * del sito.
+ *
+ * Del menu di Discord resta a fuoco solo il percorso, App e la voce del comando; le altre voci sono sfocate. Non ne
+ * copiamo nomi, ordine e icone nelle sette lingue, e il fuoco dice dove guardare. Il testo della modale è quello che
+ * la pagina descrive: un trattino per task, due spazi prima del trattino per un subtask, il link al messaggio in coda
+ * al primo task.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import '../components/home/scene.css';
+import { usaLingua } from '../components/home/demo/lingua.ts';
+import { markdown, escape } from '../components/home/demo/markdown.ts';
+import { ADESSO, CANALE, LEO, MIA, NOME_DEL_CANALE, PERSONE, dataDelCanale } from '../components/home/demo/modello.ts';
+import { delSito } from '../components/home/demo/sito.ts';
+import { testo } from '../components/home/demo/testi.ts';
+import { righeDelCanale } from '../components/home/demo/righe.ts';
+import { htmlDellaModale } from '../components/home/demo/ui/modale.ts';
+import { CHEV } from '../components/home/scene-data.ts';
+import { LINGUE_PUBBLICATE, datiDi, type Lingua } from '../i18n/lingue.ts';
+
+export function getStaticPaths() {
+  return LINGUE_PUBBLICATE.map((l) => ({ params: { lingua: l.prefisso || undefined }, props: { lingua: l.codice } }));
+}
+
+const { lingua } = Astro.props as { lingua: Lingua };
+usaLingua(lingua);
+
+// La lista d'esempio di Getting started nella lingua della pagina, letta come in Schermate.astro: il titolo in corsivo
+// prima del blocco di codice e le righe del blocco.
+const prefisso = datiDi(lingua).prefisso;
+const file = path.join(process.cwd(), 'src', 'content',
+  ...(prefisso ? ['traduzioni', prefisso] : ['docs']), 'getting-started.md');
+const md = fs.readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
+const esempio = /\*([^*\n]+)\*[ \u00a0]?:\s*\n+```\n([\s\S]*?)```/.exec(md);
+if (!esempio) throw new Error(`${file}: manca la lista d'esempio, «*titolo*:» seguito dal blocco di codice`);
+const titolo = esempio[1];
+const righe = esempio[2].split('\n').filter((r) => r.trim()).map((r) => {
+  const riga = /^(\s*)- (.+)$/.exec(r);
+  if (!riga) throw new Error(`${file}: «${r}» non è una riga della lista`);
+  return { sub: riga[1].length > 0, testo: riga[2] };
+});
+// Il messaggio di Leo: il titolo coi due punti, poi quattro voci della lista d'esempio, una rientrata. I due punti in
+// francese hanno lo spazio insecabile davanti, come nella pagina.
+const principali = righe.filter((r) => !r.sub);
+const primoSub = righe.find((r, i) => r.sub && !righe[i - 1].sub);
+if (principali.length < 3 || !primoSub) throw new Error(`${file}: la lista d'esempio vuole tre task e un subtask`);
+const padre = righe[righe.indexOf(primoSub) - 1];
+const voci = [principali[0], ...(padre === principali[0] ? [] : [padre]), primoSub, principali[principali.length - 1]];
+const dueP = lingua === 'fr' ? ' :' : ':';
+
+// Il link al messaggio di Leo, in coda al primo task (BozzaDellaLista): server, canale e messaggio della demo.
+const LINK = `https://discord.com/channels/1181730456203947100/${CANALE}/1181730456203947812`;
+const bozza = voci.map((v, i) => `${v.sub ? '  - ' : '- '}${v.testo}${i === 0 ? ` ([link](${LINK}))` : ''}`).join('\n');
+
+const contesto = {
+  persona: (id: string) => PERSONE.find((p) => p.id === id)?.nome,
+  ruolo: () => undefined,
+  canale: (id: string) => (id === CANALE ? NOME_DEL_CANALE : undefined),
+  data: dataDelCanale,
+};
+const persona = (id: string) => PERSONE.find((p) => p.id === id)!;
+
+// Il menu del messaggio. Le voci sfocate sono segnaposto: non si leggono, e restano in inglese in tutte le lingue.
+type Voce = { tipo: 'reazioni' } | { tipo: 'linea' } | { tipo: 'voce'; nome: string; sotto?: boolean; rossa?: boolean };
+const MENU: Voce[] = [
+  { tipo: 'reazioni' },
+  { tipo: 'voce', nome: 'Add Reaction', sotto: true },
+  { tipo: 'linea' },
+  { tipo: 'voce', nome: 'Reply' },
+  { tipo: 'voce', nome: 'Forward' },
+  { tipo: 'voce', nome: 'Create Thread' },
+  { tipo: 'linea' },
+  { tipo: 'voce', nome: 'Copy Text' },
+  { tipo: 'voce', nome: 'APPS', sotto: true },
+  { tipo: 'voce', nome: 'Mark Unread' },
+  { tipo: 'voce', nome: 'Copy Message Link' },
+  { tipo: 'voce', nome: 'Speak Message' },
+  { tipo: 'linea' },
+  { tipo: 'voce', nome: 'Report Message', rossa: true },
+];
+const app = delSito('discord.app');
+const chev = `<svg class="fm-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="${CHEV}" fill="currentColor"/></svg>`;
+const htmlDelMenu = MENU.map((v) => {
+  if (v.tipo === 'reazioni') {
+    return '<div class="fm-react fm-blur" aria-hidden="true"><span>👍</span><span>❤️</span><span>😂</span><span>🔥</span></div>';
+  }
+  if (v.tipo === 'linea') return '<div class="fm-sep" aria-hidden="true"></div>';
+  if (v.nome === 'APPS') return `<div class="fm-item" data-apps data-on><span>${escape(app)}</span>${chev}</div>`;
+  const dopo = v.sotto ? chev : '<i class="fm-ico"></i>';
+  return `<div class="fm-item fm-blur${v.rossa ? ' fm-red' : ''}" aria-hidden="true"><span>${v.nome}</span>${dopo}</div>`;
+}).join('');
+
+const COMANDI = [
+  { k: 'add', nome: testo('addtolist.name') },
+  { k: 'new', nome: testo('listfrommessage.name') },
+];
+const sottomenu = (scelto: string) => COMANDI.map((c) =>
+  `<div class="fm-item"${c.k === scelto ? ' data-on data-scelto' : ''}><span>${escape(c.nome)}</span></div>`).join('');
+
+const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
+const avatar = (id: string) => {
+  const p = persona(id);
+  return `<span class="fm-av" style="--av: ${p.colore}" aria-hidden="true">${escape(p.nome[0])}</span>` +
+    `<p class="sc-mhead"><span class="sc-name">${escape(p.nome)}</span>` +
+    `<span class="sc-time">${dataDelCanale(ADESSO - 180, 't')}</span></p>`;
+};
+
+// Il messaggio di Mia (Add to a list) e quello di Leo (New list from message), come li mostra Discord: le righe col
+// trattino sono un elenco puntato, quella rientrata un elenco dentro l'elenco.
+const messaggioDiMia = `${avatar(MIA)}<div class="fm-testo">${escape(delSito('messaggio.aggiungi'))}</div>`;
+const elenco = (() => {
+  let html = '<ul>';
+  voci.forEach((v, i) => {
+    const prossima = voci[i + 1];
+    html += `<li>${escape(v.testo)}`;
+    if (prossima?.sub && !v.sub) html += '<ul>';
+    else html += '</li>';
+    if (v.sub && !prossima?.sub) html += '</ul></li>';
+  });
+  return `${html}</ul>`;
+})();
+const messaggioDiLeo = `${avatar(LEO)}<div class="fm-testo"><p>${escape(titolo + dueP)}</p>${elenco}</div>`;
+
+const sceneDelMenu = (messaggio: string, scelto: string) =>
+  `<div class="fm-card fm-a scene"><div class="fm-msg">${messaggio}</div>` +
+  `<div class="fm-menus"><div class="fm-menu fm-main">${htmlDelMenu}</div>` +
+  `<div class="fm-menu fm-sub">${sottomenu(scelto)}</div></div>` +
+  `<svg class="fm-cursor" viewBox="0 0 24 24" aria-hidden="true"><path d="${CURSORE}" fill="#fff" stroke="#111" ` +
+  'stroke-width="1.3" stroke-linejoin="round"/></svg></div>';
+
+// La notifica di Add to a list. Dall'8/12 il bot non conferma più a chi ha agito (AggiuntaDalMessaggio): lo dice la
+// notifica nel canale, che vede anche lui (SalvataggioModifica.notifica, con la frase di ScritturaDelTaskDaMessaggio).
+// Ha la forma di quella del Trillo (demo/trillo.ts): il testo push, acceso come di default, poi l'embed con Mia come
+// autore, l'azione citata e, dopo una riga vuota, il task nuovo com'è nella lista. È il quinto della lista d'esempio,
+// col link al messaggio di Mia in coda.
+const LINK_DI_MIA = `https://discord.com/channels/1181730456203947100/${CANALE}/1181730456203947811`;
+const RIGA = '@@riga@@';
+// In francese lo spazio prima dei segni doppi è indivisibile, come nella pagina: il bundle del bot ha lo spazio
+// normale, e i due punti della citazione andrebbero a capo da soli. Dalla 2.10.0 lo fa testo() (tipografia in
+// demo/testi.ts).
+const insecabile = (s: string) => (lingua === 'fr' ? s.replace(/ ([?!:;»])/g, '\u00a0$1') : s);
+const mia = persona(MIA);
+const nuovo = {
+  titolo,
+  tasks: [{
+    pos: { main: principali.length + 1, sub: 0 },
+    testo: `${delSito('messaggio.aggiungi')} ([link](${LINK_DI_MIA}))`,
+    fatto: false,
+  }],
+};
+const descrizione = markdown(`${insecabile(testo('addtolist.log'))}\n\n${RIGA}`, contesto)
+  .replace(RIGA, righeDelCanale(nuovo, contesto));
+const push = insecabile(testo('addtolist.log.push', mia.nome)) + testo('config.slct.push.msg');
+const notifica = '<div class="sc-msg ui-trillo fm-notifica"><img class="sc-avatar" src="/icons/ttm-avatar.png" alt="">' +
+  '<p class="sc-mhead"><span class="sc-name">Team Tasks Manager</span><span class="sc-app">APP</span>' +
+  `<span class="sc-time">${dataDelCanale(ADESSO, 't')}</span></p>` +
+  `<div class="ui-trtesto">${markdown(push, contesto)}</div>` +
+  `<div class="sc-embed ui-emb"><p class="ui-autore"><span class="ui-av" style="--av: ${mia.colore}" aria-hidden="true">` +
+  `${escape(mia.nome[0])}</span><span>${escape(mia.nome)}</span></p><div class="ui-td">${descrizione}</div></div></div>`;
+const sceneDellaNotifica = `<div class="fm-card fm-b scene">${notifica}</div>`;
+
+// La modale di /create-list precompilata (ModaleDellaListaDaMessaggio): il titolo, la lista, poi la legenda.
+const modale = htmlDellaModale({
+  titolo: testo('tasklist.modal.create.title'),
+  campi: [
+    { tipo: 'testo', id: 'title', etichetta: testo('tasklist.modal.create.txt.title.label'), valore: titolo, obbligatorio: true, max: 90 },
+    { tipo: 'testo', id: 'list', etichetta: testo('tasklist.modal.create.txt.list.label'), valore: bozza, obbligatorio: true, paragrafo: true },
+    { tipo: 'testoFisso', html: markdown(`-# ${testo('tasklist.modal.names.legend.rules.create')}`, contesto) },
+  ],
+}, 1);
+const sceneDellaModale = `<div class="fm-b fm-modale scene">${modale}</div>`;
+
+const COMPOSIZIONI = [
+  { k: 'add', a: sceneDelMenu(messaggioDiMia, 'add'), b: sceneDellaNotifica },
+  { k: 'new', a: sceneDelMenu(messaggioDiLeo, 'new'), b: sceneDellaModale },
+];
+---
+<!doctype html>
+<html lang={lingua}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Schermate di From a message</title>
+    <style is:global>
+      html, body { margin: 0; background: transparent; }
+      body { padding: 24px; }
+      astro-dev-toolbar { display: none !important; }
+      .fm-comp { display: flex; align-items: center; gap: 16px; width: max-content; margin-bottom: 48px; padding: 1px; }
+      .fm-comp[data-misura="mobile"] { flex-direction: column; align-items: flex-start; gap: 0; }
+      .fm-comp[data-misura="mobile"] > .fm-b { position: relative; z-index: 2; margin: -44px 0 0 12px; }
+      /* Le scene: i px di Discord, senza la cornice delle scene della home. */
+      .fm-comp .scene {
+        --u: 1px; position: relative; aspect-ratio: auto; height: auto; box-shadow: none;
+        border: 1px solid var(--dc-border); border-radius: 12px;
+      }
+      .fm-card { overflow: hidden; background: var(--dc-bg-chat); }
+      /* Il menu: la scena finisce poco sotto il sottomenu, e la coda del menu sfuma. */
+      .fm-a { width: max-content; min-width: 400px; -webkit-mask-image: linear-gradient(#000 calc(100% - 56px), transparent); mask-image: linear-gradient(#000 calc(100% - 56px), transparent); }
+      .fm-msg { position: relative; padding: 14px 24px 8px 72px; background: rgba(255, 255, 255, .035); }
+      .fm-av {
+        position: absolute; left: 16px; top: 16px; display: flex; align-items: center; justify-content: center;
+        width: 40px; height: 40px; border-radius: 50%; background: var(--av); color: var(--dc-white);
+        font-size: 18px; font-weight: 600; text-shadow: 0 1px 1px rgba(0, 0, 0, .35);
+      }
+      .fm-testo { font-size: 16px; line-height: 22px; color: var(--dc-text); }
+      .fm-testo ul { margin: 0; padding-left: 24px; list-style: disc; }
+      .fm-testo ul ul { list-style: circle; }
+      .fm-menus { display: flex; align-items: flex-start; gap: 6px; padding: 4px 16px 0 12px; }
+      .fm-menu {
+        min-width: 188px; padding: 8px; background: var(--dc-bg-menu); border: 1px solid var(--dc-border);
+        border-radius: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, .45);
+      }
+      .fm-item {
+        display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 32px;
+        margin: 2px 0; padding: 6px 8px; border-radius: 4px; font-size: 14px; line-height: 18px; font-weight: 500;
+        color: var(--dc-text); white-space: nowrap;
+      }
+      .fm-item[data-on] { background: var(--dc-bg-hover); color: var(--dc-white); }
+      /* Il posto del puntatore, dopo la scritta del comando: non la copre. */
+      .fm-sub .fm-item { padding-right: 36px; }
+      /* Il menu sfocato più stretto di quello vero: le sue voci non si leggono, e l'immagine guadagna spazio. */
+      .fm-main { width: 168px; min-width: 0; }
+      .fm-main .fm-blur span { overflow: hidden; }
+      .fm-sep { height: 1px; margin: 4px; background: var(--dc-border); }
+      .fm-react { display: flex; gap: 6px; padding: 2px 0 6px; }
+      .fm-react span {
+        display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 8px;
+        background: var(--dc-bg-option-hover); font-size: 20px;
+      }
+      .fm-blur { filter: blur(3.4px); opacity: .45; }
+      .fm-red { color: var(--dc-text-danger); }
+      .fm-ico { flex: none; width: 16px; height: 16px; border-radius: 4px; background: currentColor; opacity: .6; }
+      .fm-chev { flex: none; width: 16px; height: 16px; transform: rotate(-90deg); }
+      .fm-cursor { position: absolute; left: 0; top: 0; z-index: 3; width: 24px; height: 24px; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .5)); }
+      /* La notifica nel canale: l'avatar di Mia col suo colore, come nel suo messaggio; i link col blu di Discord. */
+      .fm-b.fm-card { width: 440px; }
+      .fm-notifica { padding-bottom: 16px; }
+      .fm-notifica .ui-av { background: var(--av); color: var(--dc-white); text-shadow: 0 1px 1px rgba(0, 0, 0, .35); }
+      .fm-notifica a { color: #00a8fc; text-decoration: none; }
+      /* La modale, da sola: senza il velo, che la scena non ha. */
+      .fm-modale { width: max-content; border: 0 !important; background: transparent; }
+      /* Senza ombra, come le altre schede: l'immagine la taglierebbe sul bordo, e sul tema chiaro si vedrebbe. */
+      .fm-modale .sc-modal { margin: 0; box-shadow: none; }
+      .fm-modale textarea.ui-minput { overflow: hidden; }
+    </style>
+  </head>
+  <body>
+    {COMPOSIZIONI.map((c) => ['desktop', 'mobile'].map((m) => (
+      <div class="fm-comp" data-composto={`${c.k}-${m}`} data-misura={m} set:html={c.a + c.b} />
+    )))}
+    <script>
+      // Il sottomenu accanto ad App, col primo comando alla sua altezza; il puntatore sul comando scelto; la scena del
+      // menu alta fin poco sotto il sottomenu; il campo della lista alto quanto il testo. Poi data-pronto: lo aspetta
+      // lo script delle schermate.
+      async function posiziona() {
+        await document.fonts.ready;
+        for (const a of document.querySelectorAll<HTMLElement>('.fm-a')) {
+          const main = a.querySelector<HTMLElement>('.fm-main')!;
+          const apps = a.querySelector<HTMLElement>('[data-apps]')!;
+          const sub = a.querySelector<HTMLElement>('.fm-sub')!;
+          const primo = sub.querySelector<HTMLElement>('.fm-item')!;
+          const scarto = (apps.getBoundingClientRect().top - main.getBoundingClientRect().top) -
+            (primo.getBoundingClientRect().top - sub.getBoundingClientRect().top);
+          sub.style.marginTop = `${scarto}px`;
+          const scena = a.getBoundingClientRect();
+          // La punta del puntatore (5, 2.5 nel disegno) poco dopo la scritta del comando, a metà della voce.
+          const voce = sub.querySelector<HTMLElement>('[data-scelto]')!;
+          const scritta = voce.querySelector('span')!.getBoundingClientRect();
+          const scelto = voce.getBoundingClientRect();
+          const cursore = a.querySelector<SVGElement>('.fm-cursor')!;
+          cursore.style.left = `${scritta.right - scena.left + 12 - 5}px`;
+          cursore.style.top = `${scelto.top - scena.top + scelto.height * .45 - 2.5}px`;
+          a.style.height = `${sub.getBoundingClientRect().bottom - scena.top + 64}px`;
+        }
+        for (const t of document.querySelectorAll<HTMLTextAreaElement>('.fm-modale textarea')) {
+          t.style.height = 'auto';
+          t.style.height = `${t.scrollHeight + 2}px`;
+        }
+        document.documentElement.dataset.pronto = '';
+      }
+      posiziona();
+    </script>
+  </body>
+</html>

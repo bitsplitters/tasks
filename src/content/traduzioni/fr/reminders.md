@@ -1,7 +1,7 @@
 ---
 title: "Rappels"
 description: "Associe un horaire à une tâche pour que TTM prévienne son propriétaire à temps : qui le reçoit, les fuseaux horaires, les répétitions."
-fonte: f027afda4797
+fonte: b664f17b8871
 ---
 
 Un rappel fait d'une tâche quelque chose qui te rappelle *à toi*, et non l'inverse. Tu le définis une fois, et TTM s'occupe des alertes. Tu en ajoutes un avec **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> : dans le salon, dans la deuxième rangée sous la liste ; dans l'Activity, dans le panneau d'une tâche.
@@ -39,6 +39,32 @@ Quand l'heure arrive, TTM prévient le propriétaire de la tâche. Le rappel mon
 Dans les deux cas, il arrive **à environ dix secondes près** de l'heure prévue, et toujours dans la bonne minute. TTM étale les envois pour rester dans les limites de Discord. Avec les [Notifications push lisibles](/docs/configuration/#readable-push-notifications) désactivées, il arrive quand même, sans le texte simple qui rend lisibles les aperçus sur téléphone.
 
 Un message privé peut être refusé, et TTM attend alors quelques heures avant de réessayer avec cette personne : voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
+
+### Fait et Reporter dans le message privé
+
+Le message privé permet au propriétaire d'agir sur la tâche sans ouvrir la liste. Sous la tâche, il y a un bouton **Fait** et un menu **Reporter…** :
+
+- **Fait** termine la tâche, comme quand tu la coches dans le salon : ses sous-tâches sont terminées aussi et le rappel s'arrête. La liste est redessinée. La notification, le webhook et la ligne de la timeline partent comme pour une coche, avec ton nom.
+- **Reporter…** déplace le rappel à 15 minutes, 1 heure, 3 heures ou 1 jour à partir du moment où tu choisis. La nouvelle date s'affiche dans la liste et le nouveau rappel arrive avec ses propres Fait et Reporter.
+
+Ensuite, le message garde son lien vers la liste. Après **Reporter…** il dit quand le rappel revient ; après **Fait** TTM confirme dans un message à part, avec un lien vers la liste.
+
+Quels rappels les ont :
+
+- **Un rappel unique à une personne :** Fait et Reporter.
+- **Un rappel répété :** seulement Fait, qui arrête la série. Reporter déplacerait une seule occurrence, et le rappel de la tâche ne peut pas la contenir.
+- **Un rappel à un rôle :** rien ne change. Dans le salon, tout le monde verrait les commandes et le premier qui clique déciderait pour tout le rôle.
+- **Un message privé envoyé avant la 2.9.0** ne garde que le lien.
+
+Parfois rien ne change, et TTM te dit pourquoi :
+
+- **La tâche n'existe plus.** Elle a été supprimée, ou toute la liste a été réécrite, par exemple avec **Mise à jour groupée**, qui donne à chaque tâche une nouvelle identité. Ouvre la liste depuis le lien et coche la tâche là-bas.
+- **La tâche n'est plus à toi.** Quelqu'un l'a donnée à une autre personne.
+- **La liste est ouverte dans l'Activity.** Réessaie quand elle sera fermée, ou fais-le là-bas : les commandes restent.
+- **Le rappel a changé après le message.** Reporter n'écrase pas la date choisie par quelqu'un d'autre.
+- **La tâche était déjà terminée.** Le message le dit.
+
+Les permissions du salon du serveur et les limites de ton forfait s'appliquent comme dans le salon.
 
 ### Tu ne veux pas de rappels par message privé ?
 

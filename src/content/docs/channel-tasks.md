@@ -171,5 +171,6 @@ The webhooks themselves are created with [/config webhook](/docs/config-webhook/
 ## Where to go next
 
 - [The list in the channel](/docs/the-task-list/) — the check selector, the first row and More.
+- [From a message](/docs/from-a-message/) — a message of the chat becomes a task, or a new list.
 - [Working on a list in the Activity](/docs/activity-list/) — the same five buttons, in the panel of a task.
 - [FAQ](/docs/troubleshooting/#in-the-channel) — quick answers to the most common problems.

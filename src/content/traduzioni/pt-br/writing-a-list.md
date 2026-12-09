@@ -1,7 +1,7 @@
 ---
 title: "Editando uma lista à mão"
 description: "Edite uma lista escrevendo o texto dela, para mudar muitas coisas de uma vez ou colar uma lista de outro lugar. Para todo o resto, use os botões, que são mais simples e evitam erros."
-fonte: 67a318b551e0
+fonte: e6c52dedcf02
 ---
 
 Esta página é para quando você prefere mudar o texto de uma lista por conta própria, em **Atualização em bloco** no canal ou em **Editar a lista** na Activity.
@@ -9,6 +9,8 @@ Esta página é para quando você prefere mudar o texto de uma lista por conta p
 Os botões fazem as mesmas coisas sem erros: **Proprietário**, **Tag**, **Lembrete** e **Webhook** escrevem os códigos para você, e o TTM os confere enquanto você avança. Use-os primeiro. O texto serve para muitas mudanças de uma vez ou para uma lista que você copia de outro lugar.
 
 O traço e os espaços que formam tarefas e subtarefas estão em [Crie sua primeira lista](/docs/getting-started/#2-create-your-first-list). O mesmo texto está no `/criar-lista`, em **Nova lista** na Activity e no arquivo que o **Download** entrega.
+
+Já tem o texto em uma mensagem? Transforme-o em uma lista pelo menu **Apps** da mensagem, com **Criar lista da mensagem**: veja [Da mensagem à tarefa](/docs/from-a-message/#new-list-from-message).
 
 No formulário **Conteúdo** do painel de uma tarefa na Activity, proprietário, tags, lembrete e webhook têm botões próprios: o formulário remove um proprietário, um lembrete ou um webhook que você digitar, e avisa.
 

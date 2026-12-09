@@ -1,7 +1,7 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
 description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: 343c153627cd
+fonte: bff3b02c8532
 ---
 
 Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -169,5 +169,6 @@ Die Webhooks selbst werden mit [/config webhook](/docs/config-webhook/) von den 
 ## Wie es weitergeht
 
 - [Die Liste im Kanal](/docs/the-task-list/) — das Abhak-Menü, die erste Reihe und Mehr.
+- [Von der Nachricht zur Aufgabe](/docs/from-a-message/) — eine Nachricht aus dem Chat wird eine Aufgabe oder eine neue Liste.
 - [An einer Liste in der Activity arbeiten](/docs/activity-list/) — dieselben fünf Buttons, im Panel einer Aufgabe.
 - [FAQ](/docs/troubleshooting/#in-the-channel) — kurze Antworten auf die häufigsten Probleme.

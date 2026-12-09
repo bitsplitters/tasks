@@ -1,7 +1,7 @@
 ---
 title: "Lembretes"
 description: "Associe um horário a uma tarefa para o TTM avisar o proprietário na hora certa: quem recebe, fusos horários, repetições."
-fonte: f027afda4797
+fonte: b664f17b8871
 ---
 
 Um lembrete faz da tarefa algo que lembra *você*, em vez do contrário. Você o define uma vez, e o TTM cuida dos avisos. Você adiciona um com **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" />: no canal, na segunda linha embaixo da lista; na Activity, no painel de uma tarefa.
@@ -39,6 +39,32 @@ Quando chega a hora, o TTM lembra o proprietário da tarefa. O lembrete mostra a
 De qualquer modo, ele chega **em cerca de dez segundos** do horário marcado, e sempre no minuto certo. O TTM distribui os envios para ficar dentro dos limites do Discord. Com as [Notificações push legíveis](/docs/configuration/#readable-push-notifications) desativadas, ele ainda chega, sem o texto simples que deixa as prévias do celular legíveis.
 
 Uma mensagem direta pode ser recusada, e então o TTM espera algumas horas antes de tentar essa pessoa de novo: veja [Lembretes por mensagem direta](/docs/known-limits/#reminders-by-direct-message).
+
+### Feito e Adiar na mensagem direta
+
+A mensagem direta permite que o proprietário aja sobre a tarefa sem abrir a lista. Sob a tarefa há um botão **Feito** e um menu **Adiar…**:
+
+- **Feito** conclui a tarefa, como quando você a marca no canal: as subtarefas também são concluídas e o lembrete para. A lista é redesenhada. A notificação, o webhook e a linha da timeline saem como para uma marcação, com o seu nome.
+- **Adiar…** move o lembrete para 15 minutos, 1 hora, 3 horas ou 1 dia a partir do momento em que você escolhe. A nova data aparece na lista e o novo lembrete chega com o seu próprio Feito e Adiar.
+
+Depois, a mensagem mantém o link para a lista. Depois de **Adiar…** ela diz quando o lembrete volta; depois de **Feito** o TTM confirma em uma mensagem à parte, com um link para a lista.
+
+Quais lembretes os têm:
+
+- **Um lembrete único para uma pessoa:** Feito e Adiar.
+- **Um lembrete repetido:** só Feito, que encerra a série. Adiar moveria uma única ocorrência, e o lembrete da tarefa não consegue guardá-la.
+- **Um lembrete para um cargo:** nada muda. No canal todos veriam os comandos e o primeiro a clicar decidiria por todo o cargo.
+- **Uma mensagem direta enviada antes da 2.9.0** mantém só o link.
+
+Às vezes nada muda, e o TTM diz por quê:
+
+- **A tarefa não existe mais.** Foi excluída, ou a lista inteira foi reescrita, por exemplo com **Atualização em bloco**, que dá a cada tarefa uma identidade nova. Abra a lista pelo link e marque a tarefa lá.
+- **A tarefa não é mais sua.** Alguém a passou para outra pessoa.
+- **A lista está aberta na Activity.** Tente de novo quando for fechada, ou faça lá: os comandos continuam.
+- **O lembrete mudou depois da mensagem.** Adiar não sobrescreve a data que outra pessoa escolheu.
+- **A tarefa já estava feita.** A mensagem diz isso.
+
+As permissões do canal do servidor e os limites do seu plano valem como no canal.
 
 ### Não quer lembretes por mensagem direta?
 

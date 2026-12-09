@@ -1,7 +1,7 @@
 ---
 title: "Referencia de comandos"
 description: "Todos los comandos de barra en un solo lugar, con la página que los explica. La mayor parte de TTM vive en botones, no en comandos."
-fonte: 88dd17c82077
+fonte: fd16dde877da
 ---
 
 TTM mantiene los comandos al mínimo: una vez creada una lista, lo haces todo con botones y menús. Para ejecutar un comando, escribe `/` en el cuadro de mensajes y elígelo. También puedes abrir el **Lanzador de aplicaciones** en la barra de mensajes y elegir **Team Tasks Manager** en *Aplicaciones en este servidor*.
@@ -20,6 +20,8 @@ Si tu Discord está en otro idioma, algunos nombres están traducidos: consulta 
 | `/help` | Tu punto de partida dentro de Discord | [Más abajo](#help) |
 | `/invite` | Una tarjeta para agregar TTM a otro servidor | [Más abajo](#invite) |
 | `/news` | Las últimas novedades de TTM | [Más abajo](#news) |
+| **Añadir a una lista** | En el menú de un mensaje: el mensaje se convierte en una tarea de una lista | [Del mensaje a la tarea](/docs/from-a-message/) |
+| **Crear lista desde mensaje** | En el menú de un mensaje: el mensaje se convierte en una lista nueva | [Del mensaje a la tarea](/docs/from-a-message/) |
 
 ## `/crear-lista`
 
@@ -74,6 +76,15 @@ Cuando hay novedades que nadie de tu servidor ha leído todavía, la última lí
 
 En cuanto alguien del servidor abre `/news`, la línea desaparece para todos. Un servidor que agrega TTM después de una novedad no recibe la línea: la novedad está en `/news`.
 
+## Desde un mensaje
+
+Dos comandos no se escriben: están en el menú de un mensaje. Haz clic con el botón derecho en un mensaje, o mantenlo pulsado en el celular, y abre **Aplicaciones**:
+
+- **Añadir a una lista** — el mensaje se convierte en una tarea al final de una lista del canal, con un enlace de vuelta al mensaje.
+- **Crear lista desde mensaje** — el mensaje rellena el formulario de creación de `/crear-lista`, una tarea por línea.
+
+→ Consulta [Del mensaje a la tarea](/docs/from-a-message/).
+
 ## Nombres de los comandos en tu idioma
 
 Discord muestra cada comando en el idioma de tu app de Discord, y en inglés para un idioma al que TTM no está traducido. `/config app`, `/config lists`, `/config webhook` (con su opción `webhook`), `/my timezone`, `/beta`, `/help`, `/invite` y `/news` tienen el mismo nombre en todas partes.
@@ -88,3 +99,14 @@ Discord muestra cada comando en el idioma de tu app de Discord, y en inglés par
 | Deutsch | `/liste-erstellen` | `datei` | `aktion` · `ereignis` |
 
 Las elecciones dentro de las opciones (ver, crear, editar, eliminar; finalización, reapertura) también aparecen en tu idioma.
+
+Los dos comandos del menú de un mensaje también están traducidos:
+
+| Idioma | Añadir a una lista | Crear lista desde mensaje |
+| :--- | :--- | :--- |
+| Inglés y cualquier otro idioma | **Add to a list** | **New list from message** |
+| Italiano | **Aggiungi a una lista** | **Crea nuova lista da messaggio** |
+| Español | **Añadir a una lista** | **Crear lista desde mensaje** |
+| Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
+| Français | **Ajouter à une liste** | **Créer une liste du message** |
+| Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |

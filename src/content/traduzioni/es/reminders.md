@@ -1,7 +1,7 @@
 ---
 title: "Recordatorios"
 description: "Asocia un horario a una tarea para que TTM avise a su propietario a tiempo: quién lo recibe, zonas horarias, repeticiones."
-fonte: f027afda4797
+fonte: b664f17b8871
 ---
 
 Un recordatorio convierte una tarea en algo que te recuerda *a ti*, en lugar de al revés. Lo configuras una vez; TTM se encarga de los avisos. Se añade con **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" />: en el canal, en la segunda fila bajo la lista; en la Activity, en el panel de una tarea.
@@ -39,6 +39,32 @@ Cuando llega la hora, TTM avisa al propietario de la tarea. El recordatorio mues
 En ambos casos, llega **en unos diez segundos** de la hora programada, y siempre en el minuto correcto. TTM reparte los envíos para respetar los límites de Discord. Con las [Notificaciones push legibles](/docs/configuration/#readable-push-notifications) desactivadas, llega igualmente, sin el texto plano que hace legibles las vistas previas del teléfono.
 
 Un mensaje directo puede ser rechazado, y entonces TTM espera unas horas antes de volver a intentarlo con esa persona: consulta [Recordatorios por mensaje directo](/docs/known-limits/#reminders-by-direct-message).
+
+### Hecho y Posponer en el mensaje directo
+
+El mensaje directo permite al propietario actuar sobre la tarea sin abrir la lista. Bajo la tarea hay un botón **Hecho** y un menú **Posponer…**:
+
+- **Hecho** completa la tarea, como cuando la marcas en el canal: sus subtareas también se completan y el recordatorio se detiene. La lista se vuelve a dibujar. La notificación, el webhook y la línea del historial salen como con una marca, con tu nombre.
+- **Posponer…** mueve el recordatorio a 15 minutos, 1 hora, 3 horas o 1 día desde el momento en que eliges. La fecha nueva aparece en la lista y el recordatorio nuevo llega con su propio Hecho y Posponer.
+
+Después, el mensaje conserva su enlace a la lista. Tras **Posponer…** dice cuándo vuelve el recordatorio; tras **Hecho** TTM lo confirma en un mensaje aparte, con un enlace a la lista.
+
+Qué recordatorios los tienen:
+
+- **Un recordatorio único a una persona:** Hecho y Posponer.
+- **Un recordatorio repetido:** solo Hecho, que detiene la serie. Posponer movería una sola ocurrencia, y el recordatorio de la tarea no puede guardarla.
+- **Un recordatorio a un rol:** no cambia nada. En el canal todos verían los comandos y el primero que hiciera clic decidiría por todo el rol.
+- **Un mensaje directo enviado antes de la 2.9.0** conserva solo el enlace.
+
+A veces no cambia nada, y TTM te dice por qué:
+
+- **La tarea ya no está.** Se eliminó, o se reescribió toda la lista, por ejemplo con **Actualización en bloque**, que da a cada tarea una identidad nueva. Abre la lista desde el enlace y marca la tarea allí.
+- **La tarea ya no es tuya.** Alguien se la dio a otra persona.
+- **La lista está abierta en la Activity.** Inténtalo de nuevo cuando se cierre, o hazlo allí: los comandos siguen.
+- **El recordatorio cambió después del mensaje.** Posponer no sobrescribe la fecha que eligió otra persona.
+- **La tarea ya estaba hecha.** El mensaje lo dice.
+
+Los permisos del canal del servidor y los límites de tu plan se aplican igual que en el canal.
 
 ### ¿No quieres recordatorios por mensaje directo?
 

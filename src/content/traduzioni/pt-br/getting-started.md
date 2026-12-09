@@ -1,7 +1,7 @@
 ---
 title: "Primeiros passos"
 description: "Convide o bot, crie uma lista, depois marque uma tarefa e defina um lembrete — no canal ou na Activity."
-fonte: e7a439b39622
+fonte: e987ca1578ba
 ---
 
 O Team Tasks Manager (TTM) permite que sua equipe compartilhe e gerencie tarefas **sem sair do Discord**. Esta página leva você do zero a uma lista funcionando: criá-la, marcar uma tarefa, definir um lembrete.
@@ -40,6 +40,8 @@ As regras:
 - **Uma linha que começa com `-` é uma tarefa.**
 - **Espaços antes do traço fazem dela uma subtarefa** da tarefa de cima. Uma tarefa com subtarefas vira um **grupo**.
 - O título pode ter até **90 caracteres**, a lista cerca de **4000 caracteres** e **50 tarefas**, subtarefas incluídas: veja [Limites conhecidos](/docs/known-limits/).
+
+Já tem a lista em uma mensagem? Clique com o botão direito nela, abra **Apps** e escolha **Criar lista da mensagem**: o formulário abre já preenchido. Veja [Da mensagem à tarefa](/docs/from-a-message/).
 
 Envie o formulário e a lista aparece no canal. Aqui está a mesma lista depois de alguns passos. A primeira tarefa está marcada, *Preparar as chaves* tem um proprietário e *Transmitir a final* tem um lembrete.
 

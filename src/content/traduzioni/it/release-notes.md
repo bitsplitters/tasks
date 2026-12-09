@@ -1,10 +1,19 @@
 ---
 title: Note di rilascio
 description: Le novità di Team Tasks Manager, dalla più recente.
-fonte: 6e70e29dea3e
+fonte: 8e6c5510246c
 ---
 
 Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voce rimanda alla pagina che lo spiega.
+
+## 2.9.0 — Da un messaggio a un task
+
+Released 2026-12-09
+
+- **Aggiungi a una lista** — fai clic destro su un messaggio, o tienilo premuto sul telefono, poi apri **App** e scegli **Aggiungi a una lista**: il messaggio diventa un task in fondo a una lista del canale, col link per tornarci. Con più liste nel canale TTM chiede quale. Vedi [Aggiungere a una lista](/docs/from-a-message/#add-to-a-list).
+- **Crea nuova lista da messaggio** — dallo stesso menu si apre la form di creazione di `/crea-lista`, già compilata col messaggio: la prima riga diventa il titolo, le altre i task, le voci rientrate i subtask. Correggi quello che serve, poi salva. Vedi [Nuova lista da messaggio](/docs/from-a-message/#new-list-from-message).
+- **Fatto e Rimanda nel promemoria** — il messaggio diretto di un promemoria ha due comandi. **Fatto** completa il task come la spunta nel canale. **Rimanda di…** sposta il promemoria di 15 minuti, 1 ora, 3 ore o 1 giorno. Un promemoria ricorrente ha solo **Fatto**, che ferma la serie; un promemoria a un ruolo non cambia. Vedi [Fatto e Rimanda nel messaggio diretto](/docs/reminders/#done-and-snooze-in-the-direct-message).
+- **L'Activity si apre prima** — dalla seconda volta sullo stesso dispositivo l'Activity riusa per 7 giorni l'accesso a Discord della volta prima. La lista compare subito, senza aspettare il messaggio nel canale: sul telefono circa un secondo invece di cinque. I nomi che TTM non ricorda arrivano un attimo dopo. Vedi [Apri una lista nell'Activity](/docs/activity/#open-a-list-in-the-activity).
 
 ## 2.8.0 — Ricorda un task con un trillo
 

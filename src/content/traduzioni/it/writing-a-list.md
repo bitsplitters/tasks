@@ -1,7 +1,7 @@
 ---
 title: Modificare una lista a mano
 description: Modifica una lista scrivendo il suo testo, per cambiare molte cose insieme o incollare una lista da un'altra parte. Per tutto il resto usa i pulsanti, che sono più semplici e non fanno sbagliare.
-fonte: 67a318b551e0
+fonte: e6c52dedcf02
 ---
 
 Questa pagina è per quando preferisci cambiare tu il testo di una lista, in **Aggiornamento in blocco** nel canale o in **Modifica la lista** nell'Activity.
@@ -9,6 +9,8 @@ Questa pagina è per quando preferisci cambiare tu il testo di una lista, in **A
 I pulsanti fanno le stesse cose senza errori: **Proprietario**, **Tag**, **Promemoria** e **Webhook** scrivono i codici per te e TTM li controlla mentre procedi. Usa prima quelli. Il testo serve per molte modifiche insieme o per una lista che copi da un'altra parte.
 
 Il trattino e gli spazi che fanno task e subtask sono in [Crea la tua prima lista](/docs/getting-started/#2-create-your-first-list). Lo stesso testo è in `/crea-lista`, in **Nuova lista** nell'Activity e nel file che ti dà **Download**.
+
+Hai già il testo in un messaggio? Trasformalo in una lista dal menu **App** del messaggio, con **Crea nuova lista da messaggio**: vedi [Dal messaggio al task](/docs/from-a-message/#new-list-from-message).
 
 Nella form **Contenuto** del pannello del task nell'Activity, proprietario, tag, promemoria e webhook hanno i loro pulsanti: la form toglie un proprietario, un promemoria o un webhook che scrivi e te lo dice.
 

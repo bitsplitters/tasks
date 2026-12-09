@@ -1,10 +1,19 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: 6e70e29dea3e
+fonte: 8e6c5510246c
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
+
+## 2.9.0 — Aus einer Nachricht eine Aufgabe
+
+Released 2026-12-09
+
+- **Zu einer Liste hinzufügen** — klicke eine Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, öffne **Apps** und wähle **Zu einer Liste hinzufügen**: Die Nachricht wird eine Aufgabe am Ende einer Liste des Kanals, mit einem Link zurück. Gibt es mehrere Listen im Kanal, fragt TTM, welche. Siehe [Zu einer Liste hinzufügen](/docs/from-a-message/#add-to-a-list).
+- **Neue Liste aus Nachricht** — im selben Menü öffnet sich das Erstellungsformular von `/liste-erstellen`, ausgefüllt mit der Nachricht: Die erste Zeile wird der Titel, die anderen Zeilen werden Aufgaben, eingerückte Punkte Unteraufgaben. Korrigiere, was nötig ist, und speichere. Siehe [Neue Liste aus Nachricht](/docs/from-a-message/#new-list-from-message).
+- **Erledigt und Verschieben in der Erinnerung** — die Direktnachricht einer Erinnerung hat **Erledigt**, das die Aufgabe abschließt wie das Abhaken im Kanal, und **Verschieben um…**, das die Erinnerung um 15 Minuten, 1 Stunde, 3 Stunden oder 1 Tag verschiebt. Eine wiederkehrende Erinnerung hat nur **Erledigt**, das die Serie beendet; eine Erinnerung an eine Rolle ändert sich nicht. Siehe [Erledigt und Verschieben in der Direktnachricht](/docs/reminders/#done-and-snooze-in-the-direct-message).
+- **Die Activity öffnet schneller** — ab dem zweiten Mal auf demselben Gerät nutzt die Activity 7 Tage lang deine Discord-Anmeldung vom letzten Mal. Die Liste erscheint sofort, ohne auf die Nachricht im Kanal zu warten: auf dem Handy etwa eine Sekunde statt fünf. Namen, die TTM nicht kennt, kommen einen Moment später. Siehe [Eine Liste in der Activity öffnen](/docs/activity/#open-a-list-in-the-activity).
 
 ## 2.8.0 — Mit einem Klick anstupsen
 

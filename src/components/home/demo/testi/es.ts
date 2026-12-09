@@ -187,4 +187,12 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.lock.mine': '{0} Estás cambiando la tarea {1}: Editar, Limpiar y Reabrir todo esperan a que la guardes o cierres su panel.',
   'news.voce.stato.daleggere': '● Sin leer',
   'news.voce.stato.letta': '✓ Leída',
+  'addtolist.name': 'Añadir a una lista',
+  'addtolist.log': '> *he añadido la siguiente tarea desde un mensaje:*',
+  'addtolist.log.push': '{0}: he añadido una tarea desde un mensaje..',
+  'listfrommessage.name': 'Crear lista desde mensaje',
+  'tasklist.modal.create.title': 'Crea tu lista de tareas',
+  'tasklist.modal.create.txt.title.label': 'Título de la lista',
+  'tasklist.modal.create.txt.list.label': 'Lista de tareas',
+  'tasklist.modal.names.legend.rules.create': 'Personas: añádelas con los botones **Propietario** y **Etiqueta** cuando la lista exista. [Cómo escribir la lista](https://tasks.bitsplitters.app/es/docs/writing-a-list/#people-roles-and-channels-by-name)',
 });

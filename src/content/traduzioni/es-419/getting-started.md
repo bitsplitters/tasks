@@ -1,7 +1,7 @@
 ---
 title: "Primeros pasos"
 description: "Invita al bot, crea una lista, marca una tarea y pon un recordatorio, en el canal o en la Activity."
-fonte: e7a439b39622
+fonte: e987ca1578ba
 ---
 
 Team Tasks Manager (TTM) permite que tu equipo comparta y administre tareas **sin salir de Discord**. Esta página te lleva de cero a una lista funcionando: crearla, marcar una tarea, poner un recordatorio.
@@ -40,6 +40,8 @@ Las reglas:
 - **Una línea que empieza con `-` es una tarea.**
 - **Los espacios antes del guion la convierten en subtarea** de la tarea de arriba. Una tarea con subtareas se convierte en un **grupo**.
 - El título puede tener hasta **90 caracteres**, la lista unos **4000 caracteres** y **50 tareas**, subtareas incluidas: consulta [Límites conocidos](/docs/known-limits/).
+
+¿Ya tienes la lista en un mensaje? Haz clic con el botón derecho en él, abre **Aplicaciones** y elige **Crear lista desde mensaje**: el formulario se abre ya rellenado. Consulta [Del mensaje a la tarea](/docs/from-a-message/).
 
 Envía el formulario y la lista aparece en el canal. Aquí tienes la misma lista después de unos pasos. La primera tarea está marcada, *Preparar las llaves* tiene propietario y *Transmitir la final* tiene un recordatorio.
 
