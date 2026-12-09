@@ -1,7 +1,7 @@
 ---
 title: Lista de listas
 description: "Uma mensagem que reúne listas de tarefas do servidor, até de outros canais, com quanto está feito em cada uma."
-fonte: 9bf074d4d671
+fonte: a2d826367aa3
 ---
 
 Uma equipe com muitas listas acaba perdendo elas de vista: cada uma vive no seu canal, e ninguém vê o quadro inteiro. Uma **lista de listas** é uma mensagem que reúne elas, sozinhas ou em grupos, com quanto está feito em cada uma. Cada linha leva você à lista dela com um clique. Na [Activity](/docs/activity-lists-of-lists/) você organiza ela arrastando as linhas.
@@ -39,20 +39,7 @@ Sprint 12
 - [Ideias](📋7)
 ```
 
-Aqui **Sprint 12** é um grupo com duas listas, e **Ideias** é uma lista sozinha. Quando o servidor tem mais listas do que cabem em **Listas não usadas**, a última linha diz quantas faltam: adicione essas pelo link. A mesma lista pode estar em várias listas de listas.
-
-### Quando não salva
-
-O TTM não salva nada e aponta cada problema com a linha dele. A mensagem devolve o seu texto, com as linhas erradas marcadas, para você não perder nada:
-
-- um grupo sem listas embaixo;
-- um grupo recuado: grupos não ficam um dentro do outro;
-- uma lista recuada sem um grupo em cima;
-- uma linha que não é uma lista deste servidor, ou que é uma lista de listas;
-- a mesma lista duas vezes;
-- nenhuma lista, ou mais de **40**;
-- um nome de grupo com mais de 90 caracteres;
-- uma mensagem longa demais mesmo com os títulos encurtados: veja [Limites conhecidos](/docs/known-limits/#lists-of-lists).
+Aqui **Sprint 12** é um grupo com duas listas, e **Ideias** é uma lista sozinha. A mesma lista pode estar em várias listas de listas.
 
 ## O que a mensagem mostra
 
@@ -73,7 +60,7 @@ O ícone mostra quanto da lista está feito:
 | 80–90% | <img class="inline-ic" src="/icons/battery_80.png" alt="" /> <img class="inline-ic" src="/icons/battery_90.png" alt="" /> verde |
 | Tudo | <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> <span>caixa marcada</span> |
 
-O ícone arredonda para baixo: uma lista em 99% mostra 90%, e uma lista com pelo menos uma tarefa feita mostra pelo menos 10%. Um grupo soma as tarefas das listas dele, então a caixa dele só fica marcada quando todas estão completas.
+Um grupo soma as tarefas das listas dele, então a caixa dele só fica marcada quando todas estão completas.
 
 A barra embaixo conta as tarefas feitas de todas as listas em relação ao total. A última linha diz quando a mensagem foi desenhada, como *Atualizada há 5 minutos*.
 
@@ -83,7 +70,7 @@ No canal, uma lista de listas mostra as listas como estavam quando ela foi desen
 
 Na Activity, ao contrário, ela se atualiza sozinha: veja [Ela se atualiza sozinha](/docs/activity-lists-of-lists/#it-updates-by-itself).
 
-A mensagem também é redesenhada quando é criada, quando alguém salva **Editar** e com **Regenerar** em `/config lists`. Uma lista excluída perde a linha dela, e um grupo que fica sem listas some.
+A mensagem também é redesenhada quando é criada, quando alguém salva **Editar** e com **Regenerar** em `/config lists`.
 
 ## Os botões
 
@@ -94,29 +81,49 @@ A mensagem também é redesenhada quando é criada, quando alguém salva **Edita
 | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Atualizar** | Redesenha a mensagem com as listas como estão agora, títulos e progresso. Não muda nada, então qualquer pessoa que vê a mensagem pode apertar. |
 | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mais** | O Guia e as novidades, e depois **Desbloquear** e **Excluir** quando cabem. |
 
-### Editar e o bloqueio
+Uma lista de listas é editada por uma pessoa por vez, no canal ou na Activity. Até essa pessoa terminar, os outros não podem editá-la.
 
-Enquanto alguém está com o formulário de **Editar** aberto, **Editar** e **Activity** ficam apagados para os outros, como embaixo de uma lista de tarefas. **Atualizar** e **Mais** continuam acesos. Se o formulário foi fechado sem salvar, qualquer pessoa pode acender **Editar** de novo com **Desbloquear**, em **Mais**.
-
-Se a lista de listas mudou nesse meio-tempo, o TTM não salva o seu formulário: a mensagem mostra a lista de listas como ela está agora. Abra **Editar** de novo e refaça as suas mudanças a partir dali.
-
-Quem pode editar uma lista de tarefas no canal pode editar também uma lista de listas, conforme as [permissões](/docs/configuration/#sync-permissions) do servidor.
-
-### Excluir<img class="inline-ic" src="/icons/delete.png" alt="" />
-
-**Excluir**, em **Mais**, pede uma confirmação e depois tira a mensagem e a lista de listas. Precisa de *Gerenciar mensagens*, como numa lista de tarefas. As listas reunidas ficam intactas nos seus canais.
-
-Excluir a mensagem na mão não é a mesma coisa: a lista de listas continua no TTM. [`/config lists`](/docs/config-lists/) pode trazer ela de volta com **Regenerar**, ou excluí-la.
+**Excluir**, em **Mais**, pede uma confirmação e depois tira a mensagem e a lista de listas. As listas reunidas ficam intactas nos seus canais.
 
 ## Em /config lists
 
-As listas de listas vêm primeiro em `/config lists`, por título, com **📋 lista de listas** ao lado do canal. **Regenerar** publica a mensagem de novo no fim do canal dela, desenhada a partir do TTM, e tira a antiga se ela ainda existir. **Excluir** funciona como numa lista de tarefas, sozinha ou com outras. Uma lista de listas não pode ser selada, então o botão dela pula **Selar**.
+As listas de listas vêm primeiro em `/config lists`, por título, com **📋 lista de listas** ao lado do canal. **Regenerar** publica a mensagem de novo no fim do canal dela, desenhada a partir do TTM, e tira a antiga se ela ainda existir. **Excluir** funciona como numa lista de tarefas, sozinha ou com outras.
 
-## Se o banco de dados estiver inacessível
+## Limites e casos particulares
+
+### Quando não salva
+
+O TTM não salva nada e aponta cada problema com a linha dele. A mensagem devolve o seu texto, com as linhas erradas marcadas, para você não perder nada:
+
+- um grupo sem listas embaixo;
+- um grupo recuado: grupos não ficam um dentro do outro;
+- uma lista recuada sem um grupo em cima;
+- uma linha que não é uma lista deste servidor, ou que é uma lista de listas;
+- a mesma lista duas vezes;
+- nenhuma lista, ou mais de **40**;
+- um nome de grupo com mais de 90 caracteres;
+- uma mensagem longa demais mesmo com os títulos encurtados: veja [Limites conhecidos](/docs/known-limits/#lists-of-lists).
+
+### As linhas e a mensagem
+
+- Quando o servidor tem mais listas do que cabem em **Listas não usadas**, a última linha diz quantas faltam: adicione essas pelo link.
+- O ícone arredonda para baixo: uma lista em 99% mostra 90%, e uma lista com pelo menos uma tarefa feita mostra pelo menos 10%.
+- Quando a mensagem é redesenhada, uma lista excluída perde a linha dela, e um grupo que fica sem listas some.
+- Uma lista de listas não pode ser selada: em `/config lists` o botão dela pula **Selar**.
+
+### Editar e excluir
+
+- Se o formulário de **Editar** foi fechado sem salvar, qualquer pessoa pode acender **Editar** de novo com **Desbloquear**, em **Mais**.
+- Se a lista de listas mudou enquanto o seu formulário estava aberto, o TTM não salva o formulário: a mensagem mostra a lista de listas como ela está agora. Abra **Editar** de novo e refaça as suas mudanças a partir dali.
+- Quem pode editar uma lista de tarefas no canal pode editar também uma lista de listas, conforme as [permissões](/docs/configuration/#sync-permissions) do servidor.
+- **Excluir** precisa de *Gerenciar mensagens*, como numa lista de tarefas.
+- Excluir a mensagem na mão não é o mesmo que **Excluir**: a lista de listas continua no TTM. [`/config lists`](/docs/config-lists/) pode trazer ela de volta com **Regenerar**, ou excluí-la.
+
+### Se o banco de dados estiver inacessível
 
 O TTM se recusa a criar, editar ou atualizar uma lista de listas e diz por quê: a lista de listas e o progresso das listas dela ficam no banco de dados. Tente de novo em alguns minutos. A mensagem continua no canal como estava.
 
-## Premium
+### Premium
 
 O TTM está **totalmente desbloqueado durante a beta**, então isso ainda não vale. Depois da beta, no plano Free, você não pode criar nem editar uma lista de listas, nem abri-la na Activity. As que você tem continuam: você ainda pode ver, seguir os links, atualizar e excluir.
 

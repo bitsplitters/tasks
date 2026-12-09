@@ -1,7 +1,7 @@
 ---
 title: Liste von Listen
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: 9bf074d4d671
+fonte: a2d826367aa3
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](/docs/activity-lists-of-lists/) ordnest du sie an, indem du die Zeilen ziehst.
@@ -39,20 +39,7 @@ Sprint 12
 - [Ideen](📋7)
 ```
 
-Hier ist **Sprint 12** eine Gruppe mit zwei Listen, und **Ideen** ist eine Liste für sich. Hat der Server mehr Listen, als in **Nicht verwendete Listen** passen, sagt die letzte Zeile, wie viele fehlen: Füge sie über ihren Link hinzu. Dieselbe Liste kann in mehreren Listen von Listen stehen.
-
-### Wenn nicht gespeichert wird
-
-TTM speichert nichts und nennt jedes Problem mit seiner Zeile. Die Nachricht gibt dir deinen Text zurück, mit den falschen Zeilen markiert, damit er nicht verloren geht:
-
-- eine Gruppe ohne Listen darunter;
-- eine eingerückte Gruppe: Gruppen stehen nicht ineinander;
-- eine eingerückte Liste ohne Gruppe darüber;
-- eine Zeile, die keine Liste dieses Servers ist oder die eine Liste von Listen ist;
-- dieselbe Liste zweimal;
-- gar keine Liste oder mehr als **40**;
-- ein Gruppenname mit mehr als 90 Zeichen;
-- eine Nachricht, die selbst mit gekürzten Titeln zu lang wäre: siehe [Bekannte Grenzen](/docs/known-limits/#lists-of-lists).
+Hier ist **Sprint 12** eine Gruppe mit zwei Listen, und **Ideen** ist eine Liste für sich. Dieselbe Liste kann in mehreren Listen von Listen stehen.
 
 ## Was die Nachricht zeigt
 
@@ -73,7 +60,7 @@ Das Symbol zeigt, wie viel von der Liste erledigt ist:
 | 80–90 % | <img class="inline-ic" src="/icons/battery_80.png" alt="" /> <img class="inline-ic" src="/icons/battery_90.png" alt="" /> grün |
 | Alles | <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> <span>abgehaktes Kästchen</span> |
 
-Das Symbol rundet ab: Eine Liste bei 99 % zeigt 90 %, und eine Liste mit mindestens einer erledigten Aufgabe zeigt mindestens 10 %. Eine Gruppe zählt die Aufgaben ihrer Listen zusammen, deshalb ist ihr Kästchen nur abgehakt, wenn alle fertig sind.
+Eine Gruppe zählt die Aufgaben ihrer Listen zusammen, deshalb ist ihr Kästchen nur abgehakt, wenn alle fertig sind.
 
 Der Balken unten zählt die erledigten Aufgaben aller Listen gegen ihre Gesamtzahl. Die letzte Zeile sagt, wann die Nachricht gezeichnet wurde, etwa *Aktualisiert vor 5 Minuten*.
 
@@ -83,7 +70,7 @@ Im Kanal zeigt eine Liste von Listen die Listen so, wie sie beim Zeichnen waren.
 
 In der Activity dagegen aktualisiert sie sich von selbst: siehe [Sie aktualisiert sich von selbst](/docs/activity-lists-of-lists/#it-updates-by-itself).
 
-Die Nachricht wird auch neu gezeichnet, wenn sie entsteht, wenn jemand **Bearbeiten** speichert und mit **Regenerieren** in `/config lists`. Eine gelöschte Liste verliert ihre Zeile, und eine Gruppe ohne Listen verschwindet.
+Die Nachricht wird auch neu gezeichnet, wenn sie entsteht, wenn jemand **Bearbeiten** speichert und mit **Regenerieren** in `/config lists`.
 
 ## Die Buttons
 
@@ -94,29 +81,49 @@ Die Nachricht wird auch neu gezeichnet, wenn sie entsteht, wenn jemand **Bearbei
 | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Aktualisieren** | Zeichnet die Nachricht mit den Listen neu, wie sie jetzt sind, Titel und Fortschritt. Er ändert nichts, deshalb kann ihn jeder drücken, der die Nachricht sieht. |
 | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mehr** | Die Anleitung und die News, dann **Entsperren** und **Löschen**, wenn sie passen. |
 
-### Bearbeiten und die Sperre
+Eine Liste von Listen bearbeitet immer nur eine Person, im Kanal oder in der Activity. Bis diese Person fertig ist, können die anderen die Liste nicht bearbeiten.
 
-Solange jemand das Formular von **Bearbeiten** offen hat, sind **Bearbeiten** und **Activity** für die anderen aus, wie unter einer Aufgabenliste. **Aktualisieren** und **Mehr** bleiben an. Wurde das Formular ohne Speichern geschlossen, kann jeder **Bearbeiten** mit **Entsperren** in **Mehr** wieder einschalten.
-
-Hat sich die Liste von Listen inzwischen geändert, speichert TTM dein Formular nicht: Die Nachricht zeigt die Liste von Listen so, wie sie jetzt ist. Öffne **Bearbeiten** noch einmal und mach deine Änderungen von dort aus neu.
-
-Wer im Kanal eine Aufgabenliste bearbeiten darf, darf auch eine Liste von Listen bearbeiten, nach den [Berechtigungen](/docs/configuration/#sync-permissions) des Servers.
-
-### Löschen<img class="inline-ic" src="/icons/delete.png" alt="" />
-
-**Löschen** in **Mehr** fragt nach einer Bestätigung und entfernt dann die Nachricht und die Liste von Listen. Dafür brauchst du *Nachrichten verwalten*, wie bei einer Aufgabenliste. Die gesammelten Listen bleiben unverändert in ihren Kanälen.
-
-Die Nachricht von Hand zu löschen ist nicht dasselbe: Die Liste von Listen bleibt in TTM. [`/config lists`](/docs/config-lists/) kann sie mit **Regenerieren** zurückholen oder sie löschen.
+**Löschen** in **Mehr** fragt nach einer Bestätigung und entfernt dann die Nachricht und die Liste von Listen. Die gesammelten Listen bleiben unverändert in ihren Kanälen.
 
 ## In /config lists
 
-Listen von Listen stehen in `/config lists` zuerst, nach Titel, mit **📋 Liste von Listen** neben ihrem Kanal. **Regenerieren** veröffentlicht die Nachricht neu am Ende ihres Kanals, aus TTM gezeichnet, und entfernt die alte, wenn es sie noch gibt. **Löschen** funktioniert wie bei einer Aufgabenliste, allein oder mit anderen. Eine Liste von Listen kann man nicht versiegeln, deshalb überspringt ihr Button **Versiegeln**.
+Listen von Listen stehen in `/config lists` zuerst, nach Titel, mit **📋 Liste von Listen** neben ihrem Kanal. **Regenerieren** veröffentlicht die Nachricht neu am Ende ihres Kanals, aus TTM gezeichnet, und entfernt die alte, wenn es sie noch gibt. **Löschen** funktioniert wie bei einer Aufgabenliste, allein oder mit anderen.
 
-## Wenn die Datenbank nicht erreichbar ist
+## Grenzen und Sonderfälle
+
+### Wenn nicht gespeichert wird
+
+TTM speichert nichts und nennt jedes Problem mit seiner Zeile. Die Nachricht gibt dir deinen Text zurück, mit den falschen Zeilen markiert, damit er nicht verloren geht:
+
+- eine Gruppe ohne Listen darunter;
+- eine eingerückte Gruppe: Gruppen stehen nicht ineinander;
+- eine eingerückte Liste ohne Gruppe darüber;
+- eine Zeile, die keine Liste dieses Servers ist oder die eine Liste von Listen ist;
+- dieselbe Liste zweimal;
+- gar keine Liste oder mehr als **40**;
+- ein Gruppenname mit mehr als 90 Zeichen;
+- eine Nachricht, die selbst mit gekürzten Titeln zu lang wäre: siehe [Bekannte Grenzen](/docs/known-limits/#lists-of-lists).
+
+### Die Zeilen und die Nachricht
+
+- Hat der Server mehr Listen, als in **Nicht verwendete Listen** passen, sagt die letzte Zeile, wie viele fehlen: Füge sie über ihren Link hinzu.
+- Das Symbol rundet ab: Eine Liste bei 99 % zeigt 90 %, und eine Liste mit mindestens einer erledigten Aufgabe zeigt mindestens 10 %.
+- Wird die Nachricht neu gezeichnet, verliert eine gelöschte Liste ihre Zeile, und eine Gruppe ohne Listen verschwindet.
+- Eine Liste von Listen kann man nicht versiegeln: In `/config lists` überspringt ihr Button **Versiegeln**.
+
+### Bearbeiten und Löschen
+
+- Wurde das Formular von **Bearbeiten** ohne Speichern geschlossen, kann jeder **Bearbeiten** mit **Entsperren** in **Mehr** wieder einschalten.
+- Hat sich die Liste von Listen geändert, während dein Formular offen war, speichert TTM es nicht: Die Nachricht zeigt die Liste von Listen so, wie sie jetzt ist. Öffne **Bearbeiten** noch einmal und mach deine Änderungen von dort aus neu.
+- Wer im Kanal eine Aufgabenliste bearbeiten darf, darf auch eine Liste von Listen bearbeiten, nach den [Berechtigungen](/docs/configuration/#sync-permissions) des Servers.
+- Für **Löschen** brauchst du *Nachrichten verwalten*, wie bei einer Aufgabenliste.
+- Die Nachricht von Hand zu löschen ist nicht dasselbe wie **Löschen**: Die Liste von Listen bleibt in TTM. [`/config lists`](/docs/config-lists/) kann sie mit **Regenerieren** zurückholen oder sie löschen.
+
+### Wenn die Datenbank nicht erreichbar ist
 
 TTM lehnt es ab, eine Liste von Listen zu erstellen, zu bearbeiten oder zu aktualisieren, und sagt warum: Die Liste von Listen und der Fortschritt ihrer Listen liegen in der Datenbank. Versuch es in ein paar Minuten noch einmal. Die Nachricht bleibt im Kanal, wie sie war.
 
-## Premium
+### Premium
 
 TTM ist **während der Beta komplett freigeschaltet**, deshalb gilt das noch nicht. Nach der Beta kannst du im Free-Tarif keine Liste von Listen erstellen, bearbeiten oder in der Activity öffnen. Die, die du hast, bleiben: Du kannst sie weiter ansehen, ihren Links folgen, sie aktualisieren und löschen.
 

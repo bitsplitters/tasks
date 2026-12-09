@@ -42,20 +42,7 @@ Sprint 12
 - [Ideas](📋7)
 ```
 
-Here **Sprint 12** is a group with two lists, and **Ideas** is a list on its own. When the server has more lists than **Unused lists** can hold, its last line says how many are missing: add those by their link. The same list can be in several lists of lists.
-
-### When it doesn't save
-
-TTM saves nothing and lists every problem with its line. The message gives you back your text, with the wrong lines marked, so you don't lose it:
-
-- a group without lists under it;
-- an indented group: groups don't go inside each other;
-- an indented list without a group above it;
-- a line that isn't a list of this server, or that is a list of lists;
-- the same list twice;
-- no list at all, or more than **40**;
-- a group name longer than 90 characters;
-- a message too long even with the titles shortened: see [Known limits](/docs/known-limits/#lists-of-lists).
+Here **Sprint 12** is a group with two lists, and **Ideas** is a list on its own. The same list can be in several lists of lists.
 
 ## What the message shows
 
@@ -76,7 +63,7 @@ The icon shows how much of the list is done:
 | 80–90% | <img class="inline-ic" src="/icons/battery_80.png" alt="" /> <img class="inline-ic" src="/icons/battery_90.png" alt="" /> green |
 | All | <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> <span>ticked box</span> |
 
-The icon rounds down: a list at 99% shows 90%, and a list with at least one task done shows at least 10%. A group adds up the tasks of its lists, so its box is ticked only when all of them are complete.
+A group adds up the tasks of its lists, so its box is ticked only when all of them are complete.
 
 The bar at the bottom counts the done tasks of every list against their total. The last line says when the message was drawn, as *Updated 5 minutes ago*.
 
@@ -86,7 +73,7 @@ In the channel, a list of lists shows the lists as they were when it was drawn. 
 
 In the Activity it does update by itself: see [It updates by itself](/docs/activity-lists-of-lists/#it-updates-by-itself).
 
-The message is also redrawn when it is created, when someone saves **Edit**, and by **Regenerate** in `/config lists`. A list that was deleted loses its line, and a group left without lists disappears.
+The message is also redrawn when it is created, when someone saves **Edit**, and by **Regenerate** in `/config lists`.
 
 ## The buttons
 
@@ -97,29 +84,49 @@ The message is also redrawn when it is created, when someone saves **Edit**, and
 | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Refresh** | Redraws the message with the lists as they are now, titles and progress. It changes nothing, so anyone who sees the message can press it. |
 | <img class="inline-ic" src="/icons/other.png" alt="" /> | **More** | The Guide and the news, then **Unlock** and **Delete** when they apply. |
 
-### Edit and the lock
+One person at a time edits a list of lists, in the channel or in the Activity. Until they finish, the others can't edit it.
 
-While someone has the form of **Edit** open, **Edit** and **Activity** are off for the others, as under a task list. **Refresh** and **More** stay on. If the form was closed without saving, anyone can turn **Edit** back on with **Unlock**, in **More**.
-
-If the list of lists changed in the meantime, TTM doesn't save your form: the message shows the list of lists as it is now. Open **Edit** again and redo your changes from there.
-
-Whoever can edit a task list in the channel can edit a list of lists, by the server's [permissions](/docs/configuration/#sync-permissions).
-
-### Delete<img class="inline-ic" src="/icons/delete.png" alt="" />
-
-**Delete**, in **More**, asks for a confirmation, then removes the message and the list of lists. It needs *Manage Messages*, as for a task list. The lists it gathers stay untouched in their channels.
-
-Deleting the message by hand is not the same: the list of lists stays in TTM, and [`/config lists`](/docs/config-lists/) can bring it back with **Regenerate**, or delete it.
+**Delete**, in **More**, asks for a confirmation, then removes the message and the list of lists. The lists it gathers stay untouched in their channels.
 
 ## In /config lists
 
-Lists of lists come first in `/config lists`, by title, with **📋 list of lists** next to their channel. **Regenerate** posts the message again at the bottom of its channel, drawn from TTM, and removes the old one if it is still there. **Delete** works as for a task list, alone or with others. A list of lists can't be sealed, so its button skips **Seal**.
+Lists of lists come first in `/config lists`, by title, with **📋 list of lists** next to their channel. **Regenerate** posts the message again at the bottom of its channel, drawn from TTM, and removes the old one if it is still there. **Delete** works as for a task list, alone or with others.
 
-## If the database is unreachable
+## Limits and special cases
+
+### When it doesn't save
+
+TTM saves nothing and lists every problem with its line. The message gives you back your text, with the wrong lines marked, so you don't lose it:
+
+- a group without lists under it;
+- an indented group: groups don't go inside each other;
+- an indented list without a group above it;
+- a line that isn't a list of this server, or that is a list of lists;
+- the same list twice;
+- no list at all, or more than **40**;
+- a group name longer than 90 characters;
+- a message too long even with the titles shortened: see [Known limits](/docs/known-limits/#lists-of-lists).
+
+### The lines and the message
+
+- When the server has more lists than **Unused lists** can hold, its last line says how many are missing: add those by their link.
+- The icon rounds down: a list at 99% shows 90%, and a list with at least one task done shows at least 10%.
+- When the message is redrawn, a list that was deleted loses its line, and a group left without lists disappears.
+- A list of lists can't be sealed: in `/config lists` its button skips **Seal**.
+
+### Editing and deleting
+
+- If the **Edit** form was closed without saving, anyone can turn **Edit** back on with **Unlock**, in **More**.
+- If the list of lists changed while your form was open, TTM doesn't save it: the message shows the list of lists as it is now. Open **Edit** again and redo your changes from there.
+- Whoever can edit a task list in the channel can edit a list of lists, by the server's [permissions](/docs/configuration/#sync-permissions).
+- **Delete** needs *Manage Messages*, as for a task list.
+- Deleting the message by hand is not the same as **Delete**: the list of lists stays in TTM, and [`/config lists`](/docs/config-lists/) can bring it back with **Regenerate**, or delete it.
+
+### If the database is unreachable
 
 TTM refuses to create, edit or refresh a list of lists, and says why: the list of lists and the progress of its lists are kept in the database. Try again in a few minutes. The message stays in the channel as it was.
 
-## Premium
+### Premium
 
 TTM is **fully unlocked during the beta**, so this doesn't apply yet. After the beta, on the Free plan, you can't create or edit a list of lists, nor open it in the Activity. The ones you have stay: you can still look at them, follow their links, refresh them and delete them.
 

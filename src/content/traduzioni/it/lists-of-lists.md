@@ -1,7 +1,7 @@
 ---
 title: Lista di liste
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: 9bf074d4d671
+fonte: a2d826367aa3
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](/docs/activity-lists-of-lists/) la disponi trascinando le righe.
@@ -39,20 +39,7 @@ Sprint 12
 - [Idee](📋7)
 ```
 
-Qui **Sprint 12** è un gruppo con due liste e **Idee** è una lista da sola. Quando il server ha più liste di quante ne stiano in **Liste non usate**, la sua ultima riga dice quante ne mancano: aggiungile col loro link. La stessa lista può stare in più liste di liste.
-
-### Quando non si salva
-
-TTM non salva niente ed elenca ogni problema con la sua riga. Il messaggio ti restituisce il testo, con le righe sbagliate segnate, così non lo perdi:
-
-- un gruppo senza liste sotto;
-- un gruppo rientrato: i gruppi non stanno uno dentro l'altro;
-- una lista rientrata senza un gruppo sopra;
-- una riga che non è una lista di questo server, o che è una lista di liste;
-- la stessa lista due volte;
-- nessuna lista, o più di **40**;
-- il nome di un gruppo più lungo di 90 caratteri;
-- un messaggio troppo lungo anche coi titoli accorciati: vedi [Limiti noti](/docs/known-limits/#lists-of-lists).
+Qui **Sprint 12** è un gruppo con due liste e **Idee** è una lista da sola. La stessa lista può stare in più liste di liste.
 
 ## Cosa mostra il messaggio
 
@@ -73,7 +60,7 @@ L'icona dice quanto è fatto della lista:
 | 80–90% | <img class="inline-ic" src="/icons/battery_80.png" alt="" /> <img class="inline-ic" src="/icons/battery_90.png" alt="" /> verde |
 | Tutto | <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> <span>casella spuntata</span> |
 
-L'icona arrotonda per difetto: una lista al 99% mostra il 90% e una lista con almeno un task fatto mostra almeno il 10%. Un gruppo somma i task delle sue liste, quindi la sua casella è spuntata solo quando sono tutte complete.
+Un gruppo somma i task delle sue liste, quindi la sua casella è spuntata solo quando sono tutte complete.
 
 La barra in fondo conta i task fatti di tutte le liste sul loro totale. L'ultima riga dice quando il messaggio è stato disegnato, come *Aggiornata 5 minuti fa*.
 
@@ -83,7 +70,7 @@ Nel canale, una lista di liste mostra le liste com'erano quando è stata disegna
 
 Nell'Activity invece si aggiorna da sola: vedi [Si aggiorna da sola](/docs/activity-lists-of-lists/#it-updates-by-itself).
 
-Il messaggio si ridisegna anche quando nasce, quando qualcuno salva **Modifica** e con **Rigenera** in `/config lists`. Una lista eliminata perde la sua riga; un gruppo rimasto senza liste sparisce.
+Il messaggio si ridisegna anche quando nasce, quando qualcuno salva **Modifica** e con **Rigenera** in `/config lists`.
 
 ## I pulsanti
 
@@ -94,29 +81,49 @@ Il messaggio si ridisegna anche quando nasce, quando qualcuno salva **Modifica**
 | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Aggiorna** | Ridisegna il messaggio con le liste come sono adesso, titoli e avanzamento. Non cambia niente, quindi lo può premere chiunque veda il messaggio. |
 | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Altro** | La Guida e le novità, poi **Sblocca** ed **Elimina** quando servono. |
 
-### Modifica e il blocco
+Una lista di liste la modifica una persona alla volta, nel canale o nell'Activity. Finché non ha finito, gli altri non possono modificarla.
 
-Mentre qualcuno ha aperta la form di **Modifica**, **Modifica** e **Activity** sono spenti per gli altri, come sotto una lista di task. **Aggiorna** e **Altro** restano accesi. Se la form si è chiusa senza salvare, chiunque può riaccendere **Modifica** con **Sblocca**, in **Altro**.
-
-Se nel frattempo la lista di liste è cambiata, TTM non salva la tua form: il messaggio mostra la lista di liste com'è adesso. Riapri **Modifica** e rifai le tue modifiche da lì.
-
-Chi può modificare una lista di task nel canale può modificare anche una lista di liste, secondo i [permessi](/docs/configuration/#sync-permissions) del server.
-
-### Elimina<img class="inline-ic" src="/icons/delete.png" alt="" />
-
-**Elimina**, in **Altro**, chiede una conferma, poi toglie il messaggio e la lista di liste. Serve *Gestisci messaggi*, come per una lista di task. Le liste raccolte restano intatte nei loro canali.
-
-Eliminare il messaggio a mano non è la stessa cosa: la lista di liste resta in TTM. [`/config lists`](/docs/config-lists/) può riportarla con **Rigenera**, oppure eliminarla.
+**Elimina**, in **Altro**, chiede una conferma, poi toglie il messaggio e la lista di liste. Le liste raccolte restano intatte nei loro canali.
 
 ## In /config lists
 
-Le liste di liste vengono prima in `/config lists`, per titolo, con **📋 lista di liste** accanto al canale. **Rigenera** ripubblica il messaggio in fondo al suo canale, disegnato da TTM, poi toglie quello vecchio se c'è ancora. **Elimina** funziona come per una lista di task, da sola o con altre. Una lista di liste non si sigilla, quindi il suo pulsante salta **Sigilla**.
+Le liste di liste vengono prima in `/config lists`, per titolo, con **📋 lista di liste** accanto al canale. **Rigenera** ripubblica il messaggio in fondo al suo canale, disegnato da TTM, poi toglie quello vecchio se c'è ancora. **Elimina** funziona come per una lista di task, da sola o con altre.
 
-## Se il database non è raggiungibile
+## Limiti e casi particolari
+
+### Quando non si salva
+
+TTM non salva niente ed elenca ogni problema con la sua riga. Il messaggio ti restituisce il testo, con le righe sbagliate segnate, così non lo perdi:
+
+- un gruppo senza liste sotto;
+- un gruppo rientrato: i gruppi non stanno uno dentro l'altro;
+- una lista rientrata senza un gruppo sopra;
+- una riga che non è una lista di questo server, o che è una lista di liste;
+- la stessa lista due volte;
+- nessuna lista, o più di **40**;
+- il nome di un gruppo più lungo di 90 caratteri;
+- un messaggio troppo lungo anche coi titoli accorciati: vedi [Limiti noti](/docs/known-limits/#lists-of-lists).
+
+### Le righe e il messaggio
+
+- Quando il server ha più liste di quante ne stiano in **Liste non usate**, la sua ultima riga dice quante ne mancano: aggiungile col loro link.
+- L'icona arrotonda per difetto: una lista al 99% mostra il 90% e una lista con almeno un task fatto mostra almeno il 10%.
+- Quando il messaggio si ridisegna, una lista eliminata perde la sua riga; un gruppo rimasto senza liste sparisce.
+- Una lista di liste non si sigilla: in `/config lists` il suo pulsante salta **Sigilla**.
+
+### Modificare ed eliminare
+
+- Se la form di **Modifica** si è chiusa senza salvare, chiunque può riaccendere **Modifica** con **Sblocca**, in **Altro**.
+- Se la lista di liste è cambiata mentre la tua form era aperta, TTM non la salva: il messaggio mostra la lista di liste com'è adesso. Riapri **Modifica** e rifai le tue modifiche da lì.
+- Chi può modificare una lista di task nel canale può modificare anche una lista di liste, secondo i [permessi](/docs/configuration/#sync-permissions) del server.
+- Per **Elimina** serve *Gestisci messaggi*, come per una lista di task.
+- Eliminare il messaggio a mano non è come **Elimina**: la lista di liste resta in TTM. [`/config lists`](/docs/config-lists/) può riportarla con **Rigenera**, oppure eliminarla.
+
+### Se il database non è raggiungibile
 
 TTM rifiuta di creare, modificare o aggiornare una lista di liste e dice perché: la lista di liste e l'avanzamento delle sue liste stanno nel database. Riprova fra qualche minuto. Il messaggio resta nel canale com'era.
 
-## Premium
+### Premium
 
 TTM è **completamente sbloccato durante la beta**, quindi questo non vale ancora. Dopo la beta, col piano Free, non puoi creare né modificare una lista di liste, né aprirla nell'Activity. Quelle che hai restano: puoi ancora guardarle, seguire i loro link, aggiornarle ed eliminarle.
 

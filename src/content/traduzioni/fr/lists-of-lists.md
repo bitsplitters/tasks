@@ -1,7 +1,7 @@
 ---
 title: Liste de listes
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: 9bf074d4d671
+fonte: a2d826367aa3
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](/docs/activity-lists-of-lists/), tu l'organises en faisant glisser les lignes.
@@ -39,20 +39,7 @@ Sprint 12
 - [Idées](📋7)
 ```
 
-Ici, **Sprint 12** est un groupe de deux listes, et **Idées** est une liste seule. Quand le serveur a plus de listes que **Listes inutilisées** ne peut en contenir, sa dernière ligne dit combien il en manque : ajoute-les par leur lien. Une même liste peut être dans plusieurs listes de listes.
-
-### Quand rien n'est enregistré
-
-TTM n'enregistre rien et indique chaque problème avec sa ligne. Le message te rend ton texte, avec les lignes fautives marquées, pour que tu ne le perdes pas :
-
-- un groupe sans listes en dessous ;
-- un groupe en retrait : les groupes ne vont pas les uns dans les autres ;
-- une liste en retrait sans groupe au-dessus ;
-- une ligne qui n'est pas une liste de ce serveur, ou qui est une liste de listes ;
-- la même liste deux fois ;
-- aucune liste, ou plus de **40** ;
-- un nom de groupe de plus de 90 caractères ;
-- un message trop long même avec les titres raccourcis : voir [Limites connues](/docs/known-limits/#lists-of-lists).
+Ici, **Sprint 12** est un groupe de deux listes, et **Idées** est une liste seule. Une même liste peut être dans plusieurs listes de listes.
 
 ## Ce que montre le message
 
@@ -73,7 +60,7 @@ L'icône montre ce qui est fait dans la liste :
 | 80–90 % | <img class="inline-ic" src="/icons/battery_80.png" alt="" /> <img class="inline-ic" src="/icons/battery_90.png" alt="" /> vert |
 | Tout | <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> <span>case cochée</span> |
 
-L'icône arrondit vers le bas : une liste à 99 % montre 90 %, et une liste avec au moins une tâche faite montre au moins 10 %. Un groupe additionne les tâches de ses listes, donc sa case n'est cochée que quand elles sont toutes terminées.
+Un groupe additionne les tâches de ses listes, donc sa case n'est cochée que quand elles sont toutes terminées.
 
 La barre du bas compte les tâches faites de toutes les listes par rapport à leur total. La dernière ligne dit quand le message a été dessiné, par exemple *Mise à jour il y a 5 minutes*.
 
@@ -83,7 +70,7 @@ Dans le salon, une liste de listes montre les listes telles qu'elles étaient qu
 
 Dans l'Activity, en revanche, elle se met à jour toute seule : voir [Elle se met à jour toute seule](/docs/activity-lists-of-lists/#it-updates-by-itself).
 
-Le message est aussi redessiné à sa création, quand quelqu'un enregistre **Modifier**, et avec **Régénérer** dans `/config lists`. Une liste supprimée perd sa ligne, et un groupe resté sans listes disparaît.
+Le message est aussi redessiné à sa création, quand quelqu'un enregistre **Modifier**, et avec **Régénérer** dans `/config lists`.
 
 ## Les boutons
 
@@ -94,29 +81,49 @@ Le message est aussi redessiné à sa création, quand quelqu'un enregistre **Mo
 | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Actualiser** | Redessine le message avec les listes telles qu'elles sont maintenant, titres et avancement. Il ne change rien, donc toute personne qui voit le message peut appuyer dessus. |
 | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Autre** | Le Guide et les nouveautés, puis **Déverrouiller** et **Supprimer** quand ils s'appliquent. |
 
-### Modifier et le verrou
+Une seule personne à la fois modifie une liste de listes, dans le salon ou dans l'Activity. Tant qu'elle n'a pas fini, les autres ne peuvent pas la modifier.
 
-Tant que quelqu'un a le formulaire de **Modifier** ouvert, **Modifier** et **Activity** sont éteints pour les autres, comme sous une liste de tâches. **Actualiser** et **Autre** restent allumés. Si le formulaire a été fermé sans enregistrer, n'importe qui peut rallumer **Modifier** avec **Déverrouiller**, dans **Autre**.
-
-Si la liste de listes a changé entre-temps, TTM n'enregistre pas ton formulaire : le message montre la liste de listes telle qu'elle est maintenant. Rouvre **Modifier** et refais tes changements à partir de là.
-
-Qui peut modifier une liste de tâches dans le salon peut aussi modifier une liste de listes, selon les [permissions](/docs/configuration/#sync-permissions) du serveur.
-
-### Supprimer<img class="inline-ic" src="/icons/delete.png" alt="" />
-
-**Supprimer**, dans **Autre**, demande une confirmation, puis retire le message et la liste de listes. Il faut *Gérer les messages*, comme pour une liste de tâches. Les listes rassemblées restent intactes dans leurs salons.
-
-Supprimer le message à la main, ce n'est pas pareil : la liste de listes reste dans TTM. [`/config lists`](/docs/config-lists/) peut la faire revenir avec **Régénérer**, ou la supprimer.
+**Supprimer**, dans **Autre**, demande une confirmation, puis retire le message et la liste de listes. Les listes rassemblées restent intactes dans leurs salons.
 
 ## Dans /config lists
 
-Les listes de listes viennent en premier dans `/config lists`, par titre, avec **📋 liste de listes** à côté de leur salon. **Régénérer** republie le message en bas de son salon, dessiné depuis TTM, et retire l'ancien s'il existe encore. **Supprimer** marche comme pour une liste de tâches, seule ou avec d'autres. Une liste de listes ne se scelle pas, donc son bouton saute **Sceller**.
+Les listes de listes viennent en premier dans `/config lists`, par titre, avec **📋 liste de listes** à côté de leur salon. **Régénérer** republie le message en bas de son salon, dessiné depuis TTM, et retire l'ancien s'il existe encore. **Supprimer** marche comme pour une liste de tâches, seule ou avec d'autres.
 
-## Si la base de données est injoignable
+## Limites et cas particuliers
+
+### Quand rien n'est enregistré
+
+TTM n'enregistre rien et indique chaque problème avec sa ligne. Le message te rend ton texte, avec les lignes fautives marquées, pour que tu ne le perdes pas :
+
+- un groupe sans listes en dessous ;
+- un groupe en retrait : les groupes ne vont pas les uns dans les autres ;
+- une liste en retrait sans groupe au-dessus ;
+- une ligne qui n'est pas une liste de ce serveur, ou qui est une liste de listes ;
+- la même liste deux fois ;
+- aucune liste, ou plus de **40** ;
+- un nom de groupe de plus de 90 caractères ;
+- un message trop long même avec les titres raccourcis : voir [Limites connues](/docs/known-limits/#lists-of-lists).
+
+### Les lignes et le message
+
+- Quand le serveur a plus de listes que **Listes inutilisées** ne peut en contenir, sa dernière ligne dit combien il en manque : ajoute-les par leur lien.
+- L'icône arrondit vers le bas : une liste à 99 % montre 90 %, et une liste avec au moins une tâche faite montre au moins 10 %.
+- Quand le message est redessiné, une liste supprimée perd sa ligne, et un groupe resté sans listes disparaît.
+- Une liste de listes ne se scelle pas : dans `/config lists`, son bouton saute **Sceller**.
+
+### Modifier et supprimer
+
+- Si le formulaire de **Modifier** a été fermé sans enregistrer, n'importe qui peut rallumer **Modifier** avec **Déverrouiller**, dans **Autre**.
+- Si la liste de listes a changé pendant que ton formulaire était ouvert, TTM ne l'enregistre pas : le message montre la liste de listes telle qu'elle est maintenant. Rouvre **Modifier** et refais tes changements à partir de là.
+- Qui peut modifier une liste de tâches dans le salon peut aussi modifier une liste de listes, selon les [permissions](/docs/configuration/#sync-permissions) du serveur.
+- Pour **Supprimer**, il faut *Gérer les messages*, comme pour une liste de tâches.
+- Supprimer le message à la main, ce n'est pas pareil que **Supprimer** : la liste de listes reste dans TTM. [`/config lists`](/docs/config-lists/) peut la faire revenir avec **Régénérer**, ou la supprimer.
+
+### Si la base de données est injoignable
 
 TTM refuse de créer, modifier ou actualiser une liste de listes, et dit pourquoi : la liste de listes et l'avancement de ses listes sont dans la base de données. Réessaie dans quelques minutes. Le message reste dans le salon tel qu'il était.
 
-## Premium
+### Premium
 
 TTM est **entièrement débloqué pendant la bêta**, donc cela ne s'applique pas encore. Après la bêta, avec l'offre Free, tu ne peux ni créer ni modifier une liste de listes, ni l'ouvrir dans l'Activity. Celles que tu as restent : tu peux toujours les regarder, suivre leurs liens, les actualiser et les supprimer.
 
