@@ -2,6 +2,7 @@
 title: List actions
 description: Clean, Reopen all, Clone, Download, Seal and Delete — what each does to the whole list, and where you find it.
 group: Features
+icons: [other]
 order: 4
 ---
 
@@ -9,16 +10,16 @@ These actions work on the **whole list**, never on a single task. Two of them ex
 
 | Action | In the channel | In the Activity |
 | :--- | :---: | :---: |
-| [Clean](#clean) | yes | yes |
-| [Reopen all](#reopen-all) | yes | yes |
-| [Clone](#clone) | yes | — |
-| [Download](#download) | yes | — |
-| [Seal](#seal) | yes, and in `/config lists` | only from `/config lists` |
-| [Delete](#delete) | yes, and in `/config lists` | only from `/config lists` |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> [Clean](#clean) | yes | yes |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> [Reopen all](#reopen-all) | yes | yes |
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> [Clone](#clone) | yes | — |
+| <img class="inline-ic" src="/icons/download.png" alt="" /> [Download](#download) | yes | — |
+| <img class="inline-ic" src="/icons/seal.png" alt="" /> [Seal](#seal) | yes, and in `/config lists` | only from `/config lists` |
+| <img class="inline-ic" src="/icons/delete.png" alt="" /> [Delete](#delete) | yes, and in `/config lists` | only from `/config lists` |
 
 <div class="howto" id="how-to-do-it"><div class="howto-t">How to do it</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />In the channel</span><span class="howto-d">The first row under the list, and More for Actions (Unlock, Clone, Download, Seal, Delete) and Info (Guide, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In the Activity</span><span class="howto-d">Clean the list and Reopen all, at the top of the list.</span></a></div></div>
 
-## Clean
+## Clean<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clean">
   <img alt="The list with two tasks ticked, 1 Book the voice channels and 2.1 Collect the sign-ups. The pointer is on Clean list, the third button under the list. Then the window to confirm, Clean the list: Remove the 2 completed tasks of Saturday tournament?" />
@@ -33,7 +34,7 @@ In the channel, if your server's configuration allows it, the notification in th
 - **No task completed**: there is nothing to remove, and the bot says so at once.
 - **Every task completed**: Clean refuses, because a list can't be empty. Untick at least one task, or remove the whole list with [Delete](#delete), in the channel.
 
-## Reopen all
+## Reopen all<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-reopen">
   <img alt="Every task of the list is ticked and the green bar is full; Stream the final also has a reminder. The pointer is on Reopen all, the fourth button under the list. Then the question only you can see: Reopen the 6 completed tasks of Saturday tournament? Under it, three buttons: Reopen; New date, which also moves the reminders; Cancel." />
@@ -51,7 +52,7 @@ First, the bot asks you to choose:
 
 Reopening fires the **reopening webhooks** of the tasks it reopens, and it ignores owners: anyone who can edit the list can reopen it.
 
-## Clone
+## Clone<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
   <img alt="The pointer on Clone, the first of the Actions in the panel that More opens. Then, under the list, the controls of the copy. The menu asks In which channel do you want to recreate this list? Below it: the button that clones, off until you pick a channel; the box for the ticks, empty; the bell for the reminders, on; then Back. So the clone starts with every task to do and keeps the reminders." />
@@ -71,7 +72,7 @@ A clone is a new list: it needs a free place, and it can't have more tasks than 
 
 Only in the channel, even while the list is locked.
 
-## Download
+## Download<img class="inline-ic" src="/icons/download.png" alt="" />
 
 **Download** gives you a `.txt` file of the list, written as explained in [Editing a list by hand](/docs/writing-a-list/) and sent **only to you**. The file keeps Discord's codes in place of the names: see [The codes behind the names](/docs/writing-a-list/#the-codes-behind-the-names).
 
@@ -81,7 +82,7 @@ A Discord message is capped at 2000 characters, so Download never posts the list
 
 Only in the channel.
 
-## Seal
+## Seal<img class="inline-ic" src="/icons/seal.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-seal">
   <img alt="The pointer on Seal, the green button among the Actions. Then the finished list, with every task ticked, without buttons or menus, marked Sealed list at the bottom." />
@@ -93,7 +94,7 @@ Sealing can't be undone, and the bot asks you to confirm first. If you may want 
 
 In the channel, from **More**, sealing needs *Manage messages* on the channel, and a list that someone is editing can't be sealed. From [`/config lists`](/docs/config-lists/) the `/config` permissions apply, and an admin can seal even a list in the Activity: it goes back to the channel first.
 
-## Delete
+## Delete<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-delete">
   <img alt="The pointer on Delete, the red button, the last of the Actions. Then the short receipt that takes the list's place in the channel, with Sam's name: I deleted the list Saturday tournament." />

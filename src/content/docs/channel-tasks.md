@@ -26,13 +26,13 @@ While a button is blue or red, the selector says what will happen, for example *
 
 Until you've picked a task this way once, turning **Nudge** or **Reminder** blue or red sends you a message only you can see. It says which task to pick and what pressing the button again does. Once you've picked a task with a second-row button on, the message stops, on every server.
 
-| Button | <span class="c-blue">Blue (edit)</span> | <span class="c-red">Red (delete)</span> |
-| :--- | :--- | :--- |
-| [**Nudge**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Remind the owner of the task now, with a mention in the channel. | — |
-| [**Owner**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Set or change the owner: one person or one role. With [Premium](/docs/premium/), several people too. | Remove the owner, and its reminder too. |
-| [**Tag**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Set the users and roles to notify, several at once. | Remove every tag on the task. |
-| [**Reminder**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Add or edit a reminder. | Remove the reminder. |
-| [**Webhook**](#webhook) <img class="inline-ic" src="/icons/api.png" alt="" /> <a class="premium-tag" href="/docs/premium/" title="Unlocked for every server during the beta">Premium</a> | Link a webhook to the task. | Remove the webhook from the task. |
+|  | Button | <span class="c-blue">Blue (edit)</span> | <span class="c-red">Red (delete)</span> |
+| :---: | :--- | :--- | :--- |
+| <img class="inline-ic" src="/icons/nudge.png" alt="" /> | [**Nudge**](#nudge) | Remind the owner of the task now, with a mention in the channel. | — |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | [**Owner**](#owner) | Set or change the owner: one person or one role. With [Premium](/docs/premium/), several people too. | Remove the owner, and its reminder too. |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | [**Tag**](#tag) | Set the users and roles to notify, several at once. | Remove every tag on the task. |
+| <img class="inline-ic" src="/icons/alertW.png" alt="" /> | [**Reminder**](#reminder) | Add or edit a reminder. | Remove the reminder. |
+| <img class="inline-ic" src="/icons/api.png" alt="" /> | [**Webhook**](#webhook) <a class="premium-tag" href="/docs/premium/" title="Unlocked for every server during the beta">Premium</a> | Link a webhook to the task. | Remove the webhook from the task. |
 
 With **Owner**, **Tag**, **Reminder** or **Webhook** red, the selector lists only the tasks that have something to remove: an owner, tags, a reminder or a webhook. A task made only of tags isn't listed, since without them it would have no text.
 

@@ -1,7 +1,7 @@
 ---
 title: "Editar una tarea en el canal"
 description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: 23998c11546d
+fonte: 605f75a2726e
 ---
 
 La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -24,13 +24,13 @@ Mientras un botón está azul o rojo, el selector dice qué va a pasar, por ejem
 
 Hasta que hayas elegido una tarea así una vez, poner **Zumbido** o **Recordatorio** en azul o en rojo te envía un mensaje que solo ves tú. Dice qué tarea elegir y qué hace volver a presionar el botón. Cuando ya elegiste una tarea con un botón de la segunda fila encendido, el mensaje deja de salir, en todos los servidores.
 
-| Botón | <span class="c-blue">Azul (editar)</span> | <span class="c-red">Rojo (eliminar)</span> |
-| :--- | :--- | :--- |
-| [**Zumbido**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Le recuerda al instante la tarea a su propietario, con una mención en el canal. | — |
-| [**Propietario**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Fija o cambia el propietario: una persona o un rol. Con [Premium](/docs/premium/), también varias personas. | Quita el propietario, y su recordatorio también. |
-| [**Etiqueta**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Fija los usuarios y roles a los que avisar, varios a la vez. | Quita todas las etiquetas de la tarea. |
-| [**Recordatorio**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Agrega o edita un recordatorio. | Quita el recordatorio. |
-| [**Webhook**](#webhook) <img class="inline-ic" src="/icons/api.png" alt="" /> <a class="premium-tag" href="/docs/premium/" title="Desbloqueado para todos los servidores durante la beta">Premium</a> | Vincula un webhook a la tarea. | Quita el webhook de la tarea. |
+|  | Botón | <span class="c-blue">Azul (editar)</span> | <span class="c-red">Rojo (eliminar)</span> |
+| :---: | :--- | :--- | :--- |
+| <img class="inline-ic" src="/icons/nudge.png" alt="" /> | [**Zumbido**](#nudge) | Le recuerda al instante la tarea a su propietario, con una mención en el canal. | — |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | [**Propietario**](#owner) | Fija o cambia el propietario: una persona o un rol. Con [Premium](/docs/premium/), también varias personas. | Quita el propietario, y su recordatorio también. |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | [**Etiqueta**](#tag) | Fija los usuarios y roles a los que avisar, varios a la vez. | Quita todas las etiquetas de la tarea. |
+| <img class="inline-ic" src="/icons/alertW.png" alt="" /> | [**Recordatorio**](#reminder) | Agrega o edita un recordatorio. | Quita el recordatorio. |
+| <img class="inline-ic" src="/icons/api.png" alt="" /> | [**Webhook**](#webhook) <a class="premium-tag" href="/docs/premium/" title="Desbloqueado para todos los servidores durante la beta">Premium</a> | Vincula un webhook a la tarea. | Quita el webhook de la tarea. |
 
 Con **Propietario**, **Etiqueta**, **Recordatorio** o **Webhook** en rojo, el selector muestra solo las tareas que tienen algo que quitar: un propietario, etiquetas, un recordatorio o un webhook. Una tarea hecha solo de etiquetas no aparece, porque sin ellas se quedaría sin texto.
 

@@ -2,6 +2,7 @@
 title: Reminders
 description: Attach a schedule to a task so TTM pings its owner on time — who gets it, time zones, repetitions.
 group: Features
+icons: [alertW]
 order: 3
 ---
 

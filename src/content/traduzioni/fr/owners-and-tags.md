@@ -1,7 +1,7 @@
 ---
 title: "Propriétaires et tags"
 description: "À qui appartient une tâche, qui elle mentionne, et les rôles que TTM crée quand plusieurs personnes possèdent une tâche."
-fonte: 51c2d2c0fb2f
+fonte: 1da5b869d217
 ---
 
 Une tâche peut avoir un **propriétaire** et plusieurs **tags**. Le propriétaire est celui ou celle à qui la tâche appartient : la personne qui peut la cocher et qui reçoit son rappel. Les tags sont les utilisateurs et les rôles mentionnés sur la tâche, par exemple les personnes à prévenir quand elle est terminée.

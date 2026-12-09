@@ -1,7 +1,7 @@
 ---
 title: "Proprietários e tags"
 description: "A quem uma tarefa pertence, quem ela menciona e os cargos que o TTM cria quando várias pessoas são donas de uma tarefa."
-fonte: 51c2d2c0fb2f
+fonte: 1da5b869d217
 ---
 
 Uma tarefa pode ter um **proprietário** e várias **tags**. O proprietário é a quem a tarefa pertence: quem pode marcá-la e quem recebe o lembrete dela. As tags são os usuários e cargos mencionados na tarefa, por exemplo as pessoas a avisar quando ela for concluída.

@@ -1,7 +1,7 @@
 ---
 title: "Modifier une tâche dans le salon"
 description: "La deuxième rangée de boutons sous la liste — Wizz, Propriétaire, Tag, Rappel et Webhook — avec leurs formulaires et leurs menus."
-fonte: 23998c11546d
+fonte: 605f75a2726e
 ---
 
 La deuxième rangée sous la liste agit sur **une seule tâche à la fois** : un Wizz à son propriétaire, son propriétaire, ses tags, son rappel et son webhook. Cette page montre où cliquer. Ce que fait chaque fonctionnalité, et ses règles : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -24,13 +24,13 @@ Tant qu'un bouton est bleu ou rouge, le menu dit ce qui va se passer, par exempl
 
 Tant que tu n'as pas choisi une tâche de cette façon au moins une fois, passer **Wizz** ou **Rappel** en bleu ou en rouge t'envoie un message que toi seul peux voir. Il dit quelle tâche choisir et ce que fait un nouvel appui sur le bouton. Dès que tu as choisi une tâche avec un bouton de la deuxième rangée allumé, le message s'arrête, sur tous les serveurs.
 
-| Bouton | <span class="c-blue">Bleu (modification)</span> | <span class="c-red">Rouge (suppression)</span> |
-| :--- | :--- | :--- |
-| [**Wizz**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Rappelle tout de suite la tâche à son propriétaire, avec une mention dans le salon. | — |
-| [**Propriétaire**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Définit ou change le propriétaire : une personne ou un rôle. Avec [Premium](/docs/premium/), plusieurs personnes aussi. | Retire le propriétaire, et son rappel aussi. |
-| [**Tag**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Définit les membres et les rôles à prévenir, plusieurs à la fois. | Retire tous les tags de la tâche. |
-| [**Rappel**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Ajoute ou modifie un rappel. | Retire le rappel. |
-| [**Webhook**](#webhook) <img class="inline-ic" src="/icons/api.png" alt="" /> <a class="premium-tag" href="/docs/premium/" title="Débloquée pour tous les serveurs pendant la bêta">Premium</a> | Lie un webhook à la tâche. | Retire le webhook de la tâche. |
+|  | Bouton | <span class="c-blue">Bleu (modification)</span> | <span class="c-red">Rouge (suppression)</span> |
+| :---: | :--- | :--- | :--- |
+| <img class="inline-ic" src="/icons/nudge.png" alt="" /> | [**Wizz**](#nudge) | Rappelle tout de suite la tâche à son propriétaire, avec une mention dans le salon. | — |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | [**Propriétaire**](#owner) | Définit ou change le propriétaire : une personne ou un rôle. Avec [Premium](/docs/premium/), plusieurs personnes aussi. | Retire le propriétaire, et son rappel aussi. |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | [**Tag**](#tag) | Définit les membres et les rôles à prévenir, plusieurs à la fois. | Retire tous les tags de la tâche. |
+| <img class="inline-ic" src="/icons/alertW.png" alt="" /> | [**Rappel**](#reminder) | Ajoute ou modifie un rappel. | Retire le rappel. |
+| <img class="inline-ic" src="/icons/api.png" alt="" /> | [**Webhook**](#webhook) <a class="premium-tag" href="/docs/premium/" title="Débloquée pour tous les serveurs pendant la bêta">Premium</a> | Lie un webhook à la tâche. | Retire le webhook de la tâche. |
 
 Avec **Propriétaire**, **Tag**, **Rappel** ou **Webhook** en rouge, le menu ne liste que les tâches qui ont quelque chose à retirer : un propriétaire, des tags, un rappel ou un webhook. Une tâche faite uniquement de tags n'est pas listée, puisque sans eux elle n'aurait plus de texte.
 

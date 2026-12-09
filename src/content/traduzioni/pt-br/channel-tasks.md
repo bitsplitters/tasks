@@ -1,7 +1,7 @@
 ---
 title: "Editando uma tarefa no canal"
 description: "A segunda linha de botões sob a lista — Chamar a atenção, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
-fonte: 23998c11546d
+fonte: 605f75a2726e
 ---
 
 A segunda linha sob a lista age sobre **uma tarefa por vez**: uma chamada de atenção ao proprietário, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -24,13 +24,13 @@ Enquanto um botão está azul ou vermelho, o seletor diz o que vai acontecer, po
 
 Até você escolher uma tarefa desse jeito uma vez, deixar **Chamar a atenção** ou **Lembrete** azul ou vermelho envia uma mensagem que só você vê. Ela diz qual tarefa escolher e o que acontece se você apertar o botão de novo. Depois que você escolhe uma tarefa com um botão da segunda linha ligado, a mensagem para de aparecer, em todos os servidores.
 
-| Botão | <span class="c-blue">Azul (edição)</span> | <span class="c-red">Vermelho (exclusão)</span> |
-| :--- | :--- | :--- |
-| [**Chamar a atenção**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Lembra na hora a tarefa ao proprietário, com uma menção no canal. | — |
-| [**Proprietário**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Define ou muda o proprietário: uma pessoa ou um cargo. Com o [Premium](/docs/premium/), também várias pessoas. | Remove o proprietário e também o lembrete dele. |
-| [**Tag**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Define os usuários e cargos a avisar, vários de uma vez. | Remove todas as tags da tarefa. |
-| [**Lembrete**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Adiciona ou edita um lembrete. | Remove o lembrete. |
-| [**Webhook**](#webhook) <img class="inline-ic" src="/icons/api.png" alt="" /> <a class="premium-tag" href="/docs/premium/" title="Liberado para todos os servidores durante a beta">Premium</a> | Vincula um webhook à tarefa. | Remove o webhook da tarefa. |
+|  | Botão | <span class="c-blue">Azul (edição)</span> | <span class="c-red">Vermelho (exclusão)</span> |
+| :---: | :--- | :--- | :--- |
+| <img class="inline-ic" src="/icons/nudge.png" alt="" /> | [**Chamar a atenção**](#nudge) | Lembra na hora a tarefa ao proprietário, com uma menção no canal. | — |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | [**Proprietário**](#owner) | Define ou muda o proprietário: uma pessoa ou um cargo. Com o [Premium](/docs/premium/), também várias pessoas. | Remove o proprietário e também o lembrete dele. |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | [**Tag**](#tag) | Define os usuários e cargos a avisar, vários de uma vez. | Remove todas as tags da tarefa. |
+| <img class="inline-ic" src="/icons/alertW.png" alt="" /> | [**Lembrete**](#reminder) | Adiciona ou edita um lembrete. | Remove o lembrete. |
+| <img class="inline-ic" src="/icons/api.png" alt="" /> | [**Webhook**](#webhook) <a class="premium-tag" href="/docs/premium/" title="Liberado para todos os servidores durante a beta">Premium</a> | Vincula um webhook à tarefa. | Remove o webhook da tarefa. |
 
 Com **Proprietário**, **Tag**, **Lembrete** ou **Webhook** em vermelho, o seletor lista só as tarefas que têm algo a remover: um proprietário, tags, um lembrete ou um webhook. Uma tarefa feita só de tags não aparece, porque sem elas ficaria sem texto.
 

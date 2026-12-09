@@ -1,7 +1,7 @@
 ---
 title: "Webhooks"
 description: "Dispara una llamada HTTP cuando una tarea se completa o se reabre: conecta TTM con lo que quieras."
-fonte: ad4c602d630a
+fonte: 012a7e797425
 ---
 
 Los webhooks permiten que una tarea hable con el mundo exterior. Vincula uno a una tarea: cuando esa tarea se **completa** o se **reabre**, TTM envía una solicitud HTTP. Puede ir a un sistema de CI, a un chat, a una automatización de hojas de cálculo o a cualquier otra cosa que acepte una llamada.

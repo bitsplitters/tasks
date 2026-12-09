@@ -1,7 +1,7 @@
 ---
 title: "Webhooks"
 description: "Löse einen HTTP-Aufruf aus, wenn eine Aufgabe erledigt oder wieder geöffnet wird — verbinde TTM mit allem."
-fonte: ad4c602d630a
+fonte: 012a7e797425
 ---
 
 Mit Webhooks kann eine Aufgabe mit der Außenwelt sprechen. Verknüpfe einen mit einer Aufgabe: Wenn diese Aufgabe **erledigt** oder **wieder geöffnet** wird, sendet TTM eine HTTP-Anfrage. Sie kann an ein CI-System gehen, an einen Chat, an eine Tabellenautomatisierung oder an alles andere, was einen Aufruf annimmt.

@@ -29,6 +29,9 @@ const docs = defineCollection({
     // Una pagina che presenta per intero una funzione Premium (/config webhook): l'etichetta Premium accanto al titolo,
     // nel menu e nell'indice. Le funzioni Premium dentro una pagina lo dicono nel testo (2026-11-23).
     premium: z.boolean().optional(),
+    // Le icone del bot accanto al titolo della pagina (i nomi dei file in public/icons, senza .png): la pagina di una
+    // funzione mostra l'immagine che chi legge vede sul pulsante (2026-12-09). Come Premium, viene dalla pagina inglese.
+    icons: z.array(z.string()).optional(),
   }),
 });
 

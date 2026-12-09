@@ -1,23 +1,23 @@
 ---
 title: Azioni sulla lista
 description: Pulisci, Riapri tutti, Clona, Download, Sigilla ed Elimina — cosa fa ognuna all'intera lista e dove la trovi.
-fonte: 8d7687bfa6ba
+fonte: 7717f367686e
 ---
 
 Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esistono in entrambi i posti; le altre solo nel canale.
 
 | Azione | Nel canale | Nell'Activity |
 | :--- | :---: | :---: |
-| [Pulisci](#clean) | sì | sì |
-| [Riapri tutti](#reopen-all) | sì | sì |
-| [Clona](#clone) | sì | — |
-| [Download](#download) | sì | — |
-| [Sigilla](#seal) | sì e in `/config lists` | solo da `/config lists` |
-| [Elimina](#delete) | sì e in `/config lists` | solo da `/config lists` |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> [Pulisci](#clean) | sì | sì |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> [Riapri tutti](#reopen-all) | sì | sì |
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> [Clona](#clone) | sì | — |
+| <img class="inline-ic" src="/icons/download.png" alt="" /> [Download](#download) | sì | — |
+| <img class="inline-ic" src="/icons/seal.png" alt="" /> [Sigilla](#seal) | sì e in `/config lists` | solo da `/config lists` |
+| <img class="inline-ic" src="/icons/delete.png" alt="" /> [Elimina](#delete) | sì e in `/config lists` | solo da `/config lists` |
 
 <div class="howto" id="how-to-do-it"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">La prima riga sotto la lista e Altro per le Azioni (Sblocca, Clona, Download, Sigilla, Elimina) e le Info (Guida, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Pulisci la lista e Riapri tutti, in alto nella lista.</span></a></div></div>
 
-## Pulisci
+## Pulisci<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clean">
   <img alt="La lista con due task spuntati, 1 Prenotare i canali vocali e 2.1 Raccogliere le iscrizioni. Il puntatore è su Pulisci lista, il terzo pulsante sotto la lista. Poi la finestra di conferma, Pulisci la lista: Tolgo i 2 task completati di Torneo del sabato?" />
@@ -32,7 +32,7 @@ Nel canale, se la configurazione del tuo server lo prevede, la notifica nel cana
 - **Nessun task completato**: non c'è niente da togliere e il bot lo dice subito.
 - **Ogni task completato**: Pulisci rifiuta, perché una lista non può essere vuota. Togli la spunta ad almeno un task, oppure elimina l'intera lista con [Elimina](#delete), nel canale.
 
-## Riapri tutti
+## Riapri tutti<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-reopen">
   <img alt="Tutti i task della lista sono spuntati e la barra verde è piena; Trasmettere la finale ha anche un promemoria. Il puntatore è su Riapri tutti, il quarto pulsante sotto la lista. Poi la domanda che vedi solo tu: Riapro i 6 task completati di Torneo del sabato? Sotto ci sono tre pulsanti: Riapri; Nuova data, che sposta anche i promemoria; Annulla." />
@@ -50,7 +50,7 @@ Prima, il bot ti chiede di scegliere:
 
 Riaprire fa partire i **webhook di riapertura** dei task che riapre e ignora i proprietari: chiunque può modificare la lista può riaprirla.
 
-## Clona
+## Clona<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
   <img alt="Il puntatore su Clona, la prima delle Azioni nel pannello aperto da Altro. Poi, sotto la lista, i comandi della copia. Il menu chiede In quale canale vuoi ricreare questa lista? Sotto ci sono il pulsante che clona, spento finché non scegli un canale; la casella delle spunte, vuota; la campanella dei promemoria, accesa; infine Indietro. Così la copia riparte con tutti i task da fare e mantiene i promemoria." />
@@ -70,7 +70,7 @@ Una copia è una lista nuova: le serve un posto libero e non può avere più tas
 
 Solo nel canale, anche quando la lista è bloccata.
 
-## Download
+## Download<img class="inline-ic" src="/icons/download.png" alt="" />
 
 **Download** ti dà un file `.txt` della lista, scritto come spiegato in [Modificare una lista a mano](/docs/writing-a-list/) e inviato **solo a te**. Il file mantiene i codici di Discord al posto dei nomi: vedi [I codici dietro i nomi](/docs/writing-a-list/#the-codes-behind-the-names).
 
@@ -80,7 +80,7 @@ Un messaggio di Discord è limitato a 2000 caratteri, quindi Download non pubbli
 
 Solo nel canale.
 
-## Sigilla
+## Sigilla<img class="inline-ic" src="/icons/seal.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-seal">
   <img alt="Il puntatore su Sigilla, il pulsante verde fra le Azioni. Poi la lista finita, con tutti i task spuntati, senza pulsanti né menu. In fondo c'è la scritta Lista sigillata." />
@@ -92,7 +92,7 @@ Sigillare non si può annullare e il bot ti chiede prima di confermare. Se pensi
 
 Nel canale, da **Altro**, sigillare richiede *Gestisci messaggi* sul canale e una lista che qualcuno sta modificando non si può sigillare. Da [`/config lists`](/docs/config-lists/) valgono i permessi di `/config` e un admin può sigillare anche una lista nell'Activity: prima torna nel canale.
 
-## Elimina
+## Elimina<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-delete">
   <img alt="Il puntatore su Elimina, il pulsante rosso, l'ultima delle Azioni. Poi la breve ricevuta che prende il posto della lista nel canale, col nome di Sam: ho eliminato la lista Torneo del sabato." />

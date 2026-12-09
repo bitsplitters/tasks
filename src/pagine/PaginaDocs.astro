@@ -99,7 +99,7 @@ const posto = data.place ?? null;
         {/* Una pagina non ancora tradotta: l'inglese fa da riserva (src/lib/docs-lingua.ts), e lo si dice. */}
         {pagina.riserva && <p class="callout" lang={lingua} data-pagefind-ignore>{testo('riserva')}</p>}
         {/* L'etichetta Premium resta fuori dall'indice di Pagefind: i risultati della ricerca hanno il titolo della pagina. */}
-        <h1>{data.title}{data.premium && <> <a class="premium-tag" href={percorso(lingua, '/docs/premium/')} title={t(lingua, 'comune.premium.titolo')} lang={pagina.riserva ? lingua : undefined} data-pagefind-ignore>Premium</a></>}</h1>
+        <h1>{data.title}{data.icons?.map((i) => <img class="inline-ic" src={`/icons/${i}.png`} alt="" />)}{data.premium && <> <a class="premium-tag" href={percorso(lingua, '/docs/premium/')} title={t(lingua, 'comune.premium.titolo')} lang={pagina.riserva ? lingua : undefined} data-pagefind-ignore>Premium</a></>}</h1>
         {data.description && <p class="subtitle">{data.description}</p>}
         <Content />
       </article>

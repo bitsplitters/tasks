@@ -1,7 +1,7 @@
 ---
 title: La lista nel canale
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede mentre qualcuno la modifica."
-fonte: 67f3021ec3e9
+fonte: 6f6cfa256da3
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -44,15 +44,15 @@ Spuntare o togliere la spunta a un gruppo fa lo stesso ai suoi subtask. Completa
 
 Questi pulsanti non toccano mai un singolo task: agiscono sull'**intera lista**. Che cosa fa ogni azione, nei due posti: [Azioni sulla lista](/docs/list-actions/).
 
-| Pulsante | Che cosa fa |
-| :--- | :--- |
-| **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> | Apre la lista nell'Activity, una finestra dentro Discord dove ci lavorate insieme. Vedi [L'Activity](/docs/activity/). |
-| **Aggiornamento in blocco** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Modifica il titolo e l'intera lista come testo, in un unico modulo. Per il proprietario, i tag, il promemoria o il webhook di un solo task usa la [seconda riga](#row-2--acts-on-a-single-task). Vedi [Aggiornamento in blocco](#bulk-update). |
-| **Pulisci lista** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Rimuove ogni task completato, dopo una conferma. |
-| **Riapri tutti** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Riporta da fare ogni task completato. Puoi anche spostare i loro promemoria a una nuova data. |
-| **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> | Apre un pannello con le azioni che ti servono meno spesso, in due sezioni: **Info** (l'ultima novità e la guida dentro Discord) e **Azioni** (clonare, scaricare, sigillare o eliminare la lista). Quando la lista è bloccata, la sblocchi da qui. Finché il server ha una novità non aperta, **Altro** è animato: vedi [Che cosa c'è in Altro](#whats-inside-more). |
+|  | Pulsante | Che cosa fa |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Apre la lista nell'Activity, una finestra dentro Discord dove ci lavorate insieme. Vedi [L'Activity](/docs/activity/). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Aggiornamento<br>in blocco** | Modifica il titolo e l'intera lista come testo, in un unico modulo. Per il proprietario, i tag, il promemoria o il webhook di un solo task usa la [seconda riga](#row-2--acts-on-a-single-task). Vedi [Aggiornamento in blocco](#bulk-update). |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Pulisci lista** | Rimuove ogni task completato, dopo una conferma. |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Riapri tutti** | Riporta da fare ogni task completato. Puoi anche spostare i loro promemoria a una nuova data. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Altro** | Apre un pannello con le azioni che ti servono meno spesso, in due sezioni: **Info** (l'ultima novità e la guida dentro Discord) e **Azioni** (clonare, scaricare, sigillare o eliminare la lista). Quando la lista è bloccata, la sblocchi da qui. Finché il server ha una novità non aperta, **Altro** è animato: vedi [Che cosa c'è in Altro](#whats-inside-more). |
 
-### Aggiornamento in blocco
+### Aggiornamento in blocco<img class="inline-ic" src="/icons/edit.png" alt="" />
 
 **Aggiornamento in blocco** apre un modulo con il titolo e l'intera lista come testo: una riga per task, nel formato spiegato in [Modificare una lista a mano](/docs/writing-a-list/). Cambia ciò che ti serve e invia.
 
@@ -62,11 +62,11 @@ Questi pulsanti non toccano mai un singolo task: agiscono sull'**intera lista**.
 
 Se la lista è cambiata mentre la modificavi, TTM ti chiede che cosa fare prima di salvare: vedi [Quando la lista cambia mentre la modifichi](#when-the-list-changes-while-you-edit-it). Se il testo non si può salvare, TTM te lo mostra di nuovo con tutti i problemi: vedi [Quando il testo non si può salvare](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
-### Pulisci lista
+### Pulisci lista<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 Una finestra di conferma ti dice quanti task se ne vanno e che cosa se ne va con loro. Inviala per confermare, oppure chiudi la finestra per annullare. Che cosa rimuove Pulisci e che cosa conserva: [Pulisci](/docs/list-actions/#clean).
 
-### Riapri tutti
+### Riapri tutti<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 Il bot ti chiede in un messaggio che solo tu puoi vedere: **Riapri**, **Nuova data** oppure **Annulla**. **Nuova data** apre la finestra della data, la stessa di un [promemoria](/docs/channel-tasks/#reminder): scegli la data a cui si sposta il primo promemoria. Che cosa cambia Riapri tutti: [Riapri tutti](/docs/list-actions/#reopen-all).
 
@@ -82,16 +82,20 @@ Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno 
 
 **Info**
 
-- **News** <img class="inline-ic" src="/icons/news.png" alt="" />: l'ultima novità su TTM, in cima. Una riga dice se **tu** l'hai letta (*Da leggere* o *Letta*); sotto ci sono il titolo in grassetto e la prima frase del testo seguita da «…». Non c'è se non ci sono novità. **News** è <span class="c-blue">blu</span> e animata finché non leggi la novità, poi <span class="c-grey">grigia</span> con l'icona ferma. Premila per leggerla in un messaggio che vedi solo tu, come con [`/news`](/docs/commands/#news): per te risulta letta e il server smette di ricevere l'avviso (vedi [Notifica news](/docs/configuration/#news-notification)). La novità successiva ti riporta a *Da leggere*.
-- **Guida** <img class="inline-ic" src="/icons/doc.png" alt="" />: la guida rapida dentro Discord, con un link che torna a questa documentazione.
+|  | Pulsante | Che cosa fa |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | L'ultima novità su TTM, in cima. Una riga dice se **tu** l'hai letta (*Da leggere* o *Letta*); sotto ci sono il titolo in grassetto e la prima frase del testo seguita da «…». Non c'è se non ci sono novità. **News** è <span class="c-blue">blu</span> e animata finché non leggi la novità, poi <span class="c-grey">grigia</span> con l'icona ferma. Premila per leggerla in un messaggio che vedi solo tu, come con [`/news`](/docs/commands/#news): per te risulta letta e il server smette di ricevere l'avviso (vedi [Notifica news](/docs/configuration/#news-notification)). La novità successiva ti riporta a *Da leggere*. |
+| <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Guida** | La guida rapida dentro Discord, con un link che torna a questa documentazione. |
 
 **Azioni**
 
-- **Sblocca** <img class="inline-ic" src="/icons/unlock.png" alt="" />: solo mentre la lista è bloccata. Mostra chi la sta modificando e riaccende i pulsanti della lista per tutti. Vedi [Quando la lista è bloccata](#when-the-list-is-locked).
-- **Clona** <img class="inline-ic" src="/icons/clone.png" alt="" />: clona la lista in un altro canale, anche mentre la lista è bloccata. Vedi [Opzioni di clonazione](#clone-options).
-- **Download** <img class="inline-ic" src="/icons/download.png" alt="" />: un file `.txt` della lista, inviato **solo a te**. Vedi [Download](/docs/list-actions/#download).
-- **Sigilla** <img class="inline-ic" src="/icons/seal.png" alt="" />: conserva nel canale una lista finita come resoconto, senza pulsanti né menu. Vedi [Sigilla](/docs/list-actions/#seal).
-- **Elimina** <img class="inline-ic" src="/icons/delete.png" alt="" />: elimina la lista **in modo definitivo**. Vedi [Elimina](/docs/list-actions/#delete).
+|  | Pulsante | Che cosa fa |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Sblocca** | Solo mentre la lista è bloccata. Mostra chi la sta modificando e riaccende i pulsanti della lista per tutti. Vedi [Quando la lista è bloccata](#when-the-list-is-locked). |
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clona** | Clona la lista in un altro canale, anche mentre la lista è bloccata. Vedi [Opzioni di clonazione](#clone-options). |
+| <img class="inline-ic" src="/icons/download.png" alt="" /> | **Download** | Un file `.txt` della lista, inviato **solo a te**. Vedi [Download](/docs/list-actions/#download). |
+| <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Sigilla** | Conserva nel canale una lista finita come resoconto, senza pulsanti né menu. Vedi [Sigilla](/docs/list-actions/#seal). |
+| <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Elimina** | Elimina la lista **in modo definitivo**. Vedi [Elimina](/docs/list-actions/#delete). |
 
 Il piè di pagina del pannello non porta la riga sulle novità non lette: la novità è già in cima.
 

@@ -46,15 +46,15 @@ Ticking or unticking a group does the same to its subtasks. Completing all its s
 
 These buttons never touch a single task: they act on the **entire list**. What each action does, in both places: [List actions](/docs/list-actions/).
 
-| Button | What it does |
-| :--- | :--- |
-| **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> | Open the list in the Activity, a window inside Discord where you work on it together. See [The Activity](/docs/activity/). |
-| **Bulk update** <img class="inline-ic" src="/icons/edit.png" alt="" /> | Edit the title and the whole list as text, in one form. For the owner, tags, reminder or webhook of a single task, use the [second row](#row-2--acts-on-a-single-task). See [Bulk update](#bulk-update). |
-| **Clean list** <img class="inline-ic" src="/icons/clean.png" alt="" /> | Remove every completed task, after a confirmation. |
-| **Reopen all** <img class="inline-ic" src="/icons/reopen.png" alt="" /> | Bring every completed task back to to-do. You can also move their reminders to a new date. |
-| **More** <img class="inline-ic" src="/icons/other.png" alt="" /> | Open a panel with the actions you need less often, in two sections: **Info** (the latest news and the in-Discord guide) and **Actions** (clone, download, seal or delete the list). When the list is locked, you unlock it here. While the server has news nobody has opened, **More** is animated: see [What's inside More](#whats-inside-more). |
+|  | Button | What it does |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Open the list in the Activity, a window inside Discord where you work on it together. See [The Activity](/docs/activity/). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Bulk<br>update** | Edit the title and the whole list as text, in one form. For the owner, tags, reminder or webhook of a single task, use the [second row](#row-2--acts-on-a-single-task). See [Bulk update](#bulk-update). |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Clean list** | Remove every completed task, after a confirmation. |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Reopen all** | Bring every completed task back to to-do. You can also move their reminders to a new date. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **More** | Open a panel with the actions you need less often, in two sections: **Info** (the latest news and the in-Discord guide) and **Actions** (clone, download, seal or delete the list). When the list is locked, you unlock it here. While the server has news nobody has opened, **More** is animated: see [What's inside More](#whats-inside-more). |
 
-### Bulk update
+### Bulk update<img class="inline-ic" src="/icons/edit.png" alt="" />
 
 **Bulk update** opens a form with the title and the whole list as text: one line per task, in the format explained in [Editing a list by hand](/docs/writing-a-list/). Change what you need and submit.
 
@@ -64,11 +64,11 @@ These buttons never touch a single task: they act on the **entire list**. What e
 
 If the list changed while you were editing, TTM asks you what to do before it saves: see [When the list changes while you edit it](#when-the-list-changes-while-you-edit-it). If the text can't be saved, TTM shows it back with every problem: see [When the text can't be saved](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
-### Clean list
+### Clean list<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 A confirmation window tells you how many tasks will go, and what goes with them. Submit it to confirm, or close the window to cancel. What Clean removes and what it keeps: [Clean](/docs/list-actions/#clean).
 
-### Reopen all
+### Reopen all<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 The bot asks you in a message that only you can see: **Reopen**, **New date** or **Cancel**. **New date** opens the **When** window, the same as a [reminder](/docs/channel-tasks/#reminder): pick the date the first reminder moves to. What Reopen all changes: [Reopen all](/docs/list-actions/#reopen-all).
 
@@ -84,16 +84,20 @@ Discord allows five buttons per row, so the actions you need less often sit in a
 
 **Info**
 
-- **News** <img class="inline-ic" src="/icons/news.png" alt="" /> — the latest news about TTM, at the top. A line says whether **you** have read it, *Unread* or *Read*, and under it come the title in bold and the first sentence of the text, followed by «…». It isn't there when there's no news. **News** is <span class="c-blue">blue</span> and animated until you read the news, and <span class="c-grey">grey</span> with a still icon after. Press it to read the news in a message only you can see, the same as [`/news`](/docs/commands/#news): it counts as read for you, and the server stops being reminded of it (see [News notification](/docs/configuration/#news-notification)). The next piece of news puts you back at *Unread*.
-- **Guide** <img class="inline-ic" src="/icons/doc.png" alt="" /> — the quick in-Discord guide, with a link back to this documentation.
+|  | Button | What it does |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | The latest news about TTM, at the top. A line says whether **you** have read it, *Unread* or *Read*, and under it come the title in bold and the first sentence of the text, followed by «…». It isn't there when there's no news. **News** is <span class="c-blue">blue</span> and animated until you read the news, and <span class="c-grey">grey</span> with a still icon after. Press it to read the news in a message only you can see, the same as [`/news`](/docs/commands/#news): it counts as read for you, and the server stops being reminded of it (see [News notification](/docs/configuration/#news-notification)). The next piece of news puts you back at *Unread*. |
+| <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Guide** | The quick in-Discord guide, with a link back to this documentation. |
 
 **Actions**
 
-- **Unlock** <img class="inline-ic" src="/icons/unlock.png" alt="" /> — only while the list is locked. It shows who is editing, and turns the list's buttons back on for everyone. See [When the list is locked](#when-the-list-is-locked).
-- **Clone** <img class="inline-ic" src="/icons/clone.png" alt="" /> — clone the list into another channel, even while the list is locked. See [Clone options](#clone-options).
-- **Download** <img class="inline-ic" src="/icons/download.png" alt="" /> — a `.txt` file of the list, sent **only to you**. See [Download](/docs/list-actions/#download).
-- **Seal** <img class="inline-ic" src="/icons/seal.png" alt="" /> — keeps a finished list in the channel as a record, without buttons or menus. See [Seal](/docs/list-actions/#seal).
-- **Delete** <img class="inline-ic" src="/icons/delete.png" alt="" /> — deletes the list **permanently**. See [Delete](/docs/list-actions/#delete).
+|  | Button | What it does |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Unlock** | Only while the list is locked. It shows who is editing, and turns the list's buttons back on for everyone. See [When the list is locked](#when-the-list-is-locked). |
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clone** | Clone the list into another channel, even while the list is locked. See [Clone options](#clone-options). |
+| <img class="inline-ic" src="/icons/download.png" alt="" /> | **Download** | A `.txt` file of the list, sent **only to you**. See [Download](/docs/list-actions/#download). |
+| <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Seal** | Keeps a finished list in the channel as a record, without buttons or menus. See [Seal](/docs/list-actions/#seal). |
+| <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Delete** | Deletes the list **permanently**. See [Delete](/docs/list-actions/#delete). |
 
 The panel's footer doesn't carry the line about unread news: the news is already at the top.
 

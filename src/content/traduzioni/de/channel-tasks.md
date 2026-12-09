@@ -1,7 +1,7 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
 description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: 23998c11546d
+fonte: 605f75a2726e
 ---
 
 Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -24,13 +24,13 @@ Solange ein Button blau oder rot ist, sagt das Menü, was passieren wird, zum Be
 
 Bis du auf diese Weise einmal eine Aufgabe gewählt hast, schickt dir **Anstupser** oder **Erinnerung** auf blau oder rot eine Nachricht, die nur du siehst. Sie sagt, welche Aufgabe du wählen sollst und was ein erneutes Drücken des Buttons bewirkt. Hast du einmal bei eingeschaltetem Button der zweiten Reihe eine Aufgabe gewählt, hört die Nachricht auf, auf jedem Server.
 
-| Button | <span class="c-blue">Blau (bearbeiten)</span> | <span class="c-red">Rot (löschen)</span> |
-| :--- | :--- | :--- |
-| [**Anstupser**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Den Besitzer sofort an die Aufgabe erinnern, mit einer Erwähnung im Kanal. | — |
-| [**Besitzer**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Den Besitzer festlegen oder ändern: eine Person oder eine Rolle. Mit [Premium](/docs/premium/) auch mehrere Personen. | Den Besitzer entfernen, und seine Erinnerung auch. |
-| [**Tag**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Die Benutzer und Rollen festlegen, die benachrichtigt werden, mehrere auf einmal. | Alle Tags der Aufgabe entfernen. |
-| [**Erinnerung**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Eine Erinnerung hinzufügen oder bearbeiten. | Die Erinnerung entfernen. |
-| [**Webhook**](#webhook) <img class="inline-ic" src="/icons/api.png" alt="" /> <a class="premium-tag" href="/docs/premium/" title="Während der Beta für jeden Server freigeschaltet">Premium</a> | Einen Webhook mit der Aufgabe verknüpfen. | Den Webhook von der Aufgabe lösen. |
+|  | Button | <span class="c-blue">Blau (bearbeiten)</span> | <span class="c-red">Rot (löschen)</span> |
+| :---: | :--- | :--- | :--- |
+| <img class="inline-ic" src="/icons/nudge.png" alt="" /> | [**Anstupser**](#nudge) | Den Besitzer sofort an die Aufgabe erinnern, mit einer Erwähnung im Kanal. | — |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | [**Besitzer**](#owner) | Den Besitzer festlegen oder ändern: eine Person oder eine Rolle. Mit [Premium](/docs/premium/) auch mehrere Personen. | Den Besitzer entfernen, und seine Erinnerung auch. |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | [**Tag**](#tag) | Die Benutzer und Rollen festlegen, die benachrichtigt werden, mehrere auf einmal. | Alle Tags der Aufgabe entfernen. |
+| <img class="inline-ic" src="/icons/alertW.png" alt="" /> | [**Erinnerung**](#reminder) | Eine Erinnerung hinzufügen oder bearbeiten. | Die Erinnerung entfernen. |
+| <img class="inline-ic" src="/icons/api.png" alt="" /> | [**Webhook**](#webhook) <a class="premium-tag" href="/docs/premium/" title="Während der Beta für jeden Server freigeschaltet">Premium</a> | Einen Webhook mit der Aufgabe verknüpfen. | Den Webhook von der Aufgabe lösen. |
 
 Ist **Besitzer**, **Tag**, **Erinnerung** oder **Webhook** rot, listet das Menü nur die Aufgaben, die etwas zum Entfernen haben: einen Besitzer, Tags, eine Erinnerung oder einen Webhook. Eine Aufgabe, die nur aus Tags besteht, wird nicht gelistet, da sie ohne sie keinen Text hätte.
 

@@ -1,23 +1,23 @@
 ---
 title: "Listenaktionen"
 description: "Bereinigen, Alle wieder öffnen, Klonen, Herunterladen, Versiegeln und Löschen — was jede Aktion mit der ganzen Liste macht und wo du sie findest."
-fonte: 8d7687bfa6ba
+fonte: 7717f367686e
 ---
 
 Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zwei gibt es an beiden Orten, die anderen nur im Kanal.
 
 | Aktion | Im Kanal | In der Activity |
 | :--- | :---: | :---: |
-| [Bereinigen](#clean) | ja | ja |
-| [Alle wieder öffnen](#reopen-all) | ja | ja |
-| [Klonen](#clone) | ja | — |
-| [Herunterladen](#download) | ja | — |
-| [Versiegeln](#seal) | ja, und in `/config lists` | nur über `/config lists` |
-| [Löschen](#delete) | ja, und in `/config lists` | nur über `/config lists` |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> [Bereinigen](#clean) | ja | ja |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> [Alle wieder öffnen](#reopen-all) | ja | ja |
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> [Klonen](#clone) | ja | — |
+| <img class="inline-ic" src="/icons/download.png" alt="" /> [Herunterladen](#download) | ja | — |
+| <img class="inline-ic" src="/icons/seal.png" alt="" /> [Versiegeln](#seal) | ja, und in `/config lists` | nur über `/config lists` |
+| <img class="inline-ic" src="/icons/delete.png" alt="" /> [Löschen](#delete) | ja, und in `/config lists` | nur über `/config lists` |
 
 <div class="howto" id="how-to-do-it"><div class="howto-t">So geht's</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Im Kanal</span><span class="howto-d">Die erste Reihe unter der Liste, und Mehr für Aktionen (Entsperren, Klonen, Herunterladen, Versiegeln, Löschen) und Infos (Anleitung, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In der Activity</span><span class="howto-d">Liste bereinigen und Alle wieder öffnen, oben in der Liste.</span></a></div></div>
 
-## Bereinigen
+## Bereinigen<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clean">
   <img alt="Die Liste mit zwei abgehakten Aufgaben, 1 Die Sprachkanäle buchen und 2.1 Die Anmeldungen sammeln. Der Zeiger steht auf Liste bereinigen, dem dritten Button unter der Liste. Dann das Fenster zur Bestätigung, Liste bereinigen: Soll ich die 2 erledigten Aufgaben aus Samstagsturnier entfernen?" />
@@ -32,7 +32,7 @@ Im Kanal zeigt die Benachrichtigung im Kanal der Liste oder in ihrem Thread die 
 - **Keine Aufgabe erledigt**: Es gibt nichts zu entfernen, und der Bot sagt es sofort.
 - **Jede Aufgabe erledigt**: Bereinigen lehnt ab, denn eine Liste darf nicht leer sein. Nimm bei mindestens einer Aufgabe den Haken weg, oder entferne die ganze Liste mit [Löschen](#delete), im Kanal.
 
-## Alle wieder öffnen
+## Alle wieder öffnen<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-reopen">
   <img alt="Alle Aufgaben der Liste sind abgehakt und der grüne Balken ist voll; Das Finale streamen hat außerdem eine Erinnerung. Der Zeiger steht auf Alle wieder öffnen, dem vierten Button unter der Liste. Dann die Frage, die nur du siehst: Die 6 erledigten Aufgaben von Samstagsturnier wieder öffnen? Darunter drei Buttons: Wieder öffnen; Neues Datum, das auch die Erinnerungen verschiebt; Abbrechen." />
@@ -50,7 +50,7 @@ Zuerst bittet dich der Bot, zu wählen:
 
 Das Wiedereröffnen löst die **Webhooks für die Wiedereröffnung** der Aufgaben aus, die es wieder öffnet, und ignoriert die Besitzer: Wer die Liste bearbeiten darf, darf sie wieder öffnen.
 
-## Klonen
+## Klonen<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
   <img alt="Der Zeiger auf Klonen, der ersten der Aktionen in dem Panel, das Mehr öffnet. Dann, unter der Liste, die Steuerung der Kopie. Das Menü fragt In welchem Kanal möchtest du diese Liste neu erstellen? Darunter: der Button zum Klonen, deaktiviert, bis du einen Kanal wählst; das Kästchen für die Haken, leer; die Glocke für die Erinnerungen, an; zuletzt Zurück. Der Klon beginnt also mit allen Aufgaben offen und behält die Erinnerungen." />
@@ -70,7 +70,7 @@ Ein Klon ist eine neue Liste: Er braucht einen freien Platz und darf nicht mehr 
 
 Nur im Kanal, auch wenn die Liste gesperrt ist.
 
-## Herunterladen
+## Herunterladen<img class="inline-ic" src="/icons/download.png" alt="" />
 
 **Herunterladen** gibt dir eine `.txt`-Datei der Liste, geschrieben wie in [Eine Liste von Hand bearbeiten](/docs/writing-a-list/) erklärt, und **nur an dich** gesendet. Die Datei behält die Codes von Discord anstelle der Namen: siehe [Die Codes hinter den Namen](/docs/writing-a-list/#the-codes-behind-the-names).
 
@@ -80,7 +80,7 @@ Eine Discord-Nachricht ist auf 2000 Zeichen begrenzt, deshalb veröffentlicht He
 
 Nur im Kanal.
 
-## Versiegeln
+## Versiegeln<img class="inline-ic" src="/icons/seal.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-seal">
   <img alt="Der Zeiger auf Versiegeln, dem grünen Button unter den Aktionen. Dann die fertige Liste mit allen Aufgaben abgehakt, ohne Buttons und Menüs, unten mit der Kennzeichnung Versiegelte Liste." />
@@ -92,7 +92,7 @@ Das Versiegeln lässt sich nicht rückgängig machen, und der Bot bittet dich vo
 
 Im Kanal, über **Mehr**, braucht das Versiegeln die Berechtigung *Nachrichten verwalten* im Kanal, und eine Liste, die gerade jemand bearbeitet, lässt sich nicht versiegeln. Über [`/config lists`](/docs/config-lists/) gelten die Berechtigungen von `/config`, und ein Admin kann auch eine Liste in der Activity versiegeln: Sie geht vorher zurück in den Kanal.
 
-## Löschen
+## Löschen<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-delete">
   <img alt="Der Zeiger auf Löschen, dem roten Button, der letzten der Aktionen. Dann die kurze Quittung, die im Kanal an die Stelle der Liste tritt, mit dem Namen von Sam: ich habe die Liste Samstagsturnier gelöscht." />

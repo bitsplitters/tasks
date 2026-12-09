@@ -1,7 +1,7 @@
 ---
 title: Modificare un task nel canale
 description: La seconda riga di pulsanti sotto la lista — Trillo, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
-fonte: 23998c11546d
+fonte: 605f75a2726e
 ---
 
 La seconda riga sotto la lista agisce su **un task alla volta**: un trillo al suo proprietario, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
@@ -24,13 +24,13 @@ Finché un pulsante è blu o rosso, il menu dice cosa succederà, per esempio *M
 
 Finché non hai scelto un task in questo modo almeno una volta, portare **Trillo** o **Promemoria** su blu o su rosso ti manda un messaggio che vedi solo tu. Ti dice quale task scegliere e cosa fa premere di nuovo il pulsante. Dopo che hai scelto un task con un pulsante della seconda riga acceso, il messaggio non compare più, su qualsiasi server.
 
-| Pulsante | <span class="c-blue">Blu (modifica)</span> | <span class="c-red">Rosso (eliminazione)</span> |
-| :--- | :--- | :--- |
-| [**Trillo**](#nudge) <img class="inline-ic" src="/icons/nudge.png" alt="" /> | Ricorda subito il task al suo proprietario, con una menzione nel canale. | — |
-| [**Proprietario**](#owner) <img class="inline-ic" src="/icons/owner.png" alt="" /> | Imposta o cambia il proprietario: una persona o un ruolo. Con [Premium](/docs/premium/) anche più persone. | Toglie il proprietario e anche il suo promemoria. |
-| [**Tag**](#tag) <img class="inline-ic" src="/icons/tag.png" alt="" /> | Imposta gli utenti e i ruoli da avvisare, anche più d'uno insieme. | Toglie tutti i tag dal task. |
-| [**Promemoria**](#reminder) <img class="inline-ic" src="/icons/alertW.png" alt="" /> | Aggiunge o modifica un promemoria. | Toglie il promemoria. |
-| [**Webhook**](#webhook) <img class="inline-ic" src="/icons/api.png" alt="" /> <a class="premium-tag" href="/docs/premium/" title="Sbloccato per ogni server durante la beta">Premium</a> | Collega un webhook al task. | Toglie il webhook dal task. |
+|  | Pulsante | <span class="c-blue">Blu (modifica)</span> | <span class="c-red">Rosso (eliminazione)</span> |
+| :---: | :--- | :--- | :--- |
+| <img class="inline-ic" src="/icons/nudge.png" alt="" /> | [**Trillo**](#nudge) | Ricorda subito il task al suo proprietario, con una menzione nel canale. | — |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | [**Proprietario**](#owner) | Imposta o cambia il proprietario: una persona o un ruolo. Con [Premium](/docs/premium/) anche più persone. | Toglie il proprietario e anche il suo promemoria. |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | [**Tag**](#tag) | Imposta gli utenti e i ruoli da avvisare, anche più d'uno insieme. | Toglie tutti i tag dal task. |
+| <img class="inline-ic" src="/icons/alertW.png" alt="" /> | [**Promemoria**](#reminder) | Aggiunge o modifica un promemoria. | Toglie il promemoria. |
+| <img class="inline-ic" src="/icons/api.png" alt="" /> | [**Webhook**](#webhook) <a class="premium-tag" href="/docs/premium/" title="Sbloccato per ogni server durante la beta">Premium</a> | Collega un webhook al task. | Toglie il webhook dal task. |
 
 Con **Proprietario**, **Tag**, **Promemoria** o **Webhook** su rosso, il menu elenca solo i task che hanno qualcosa da togliere: un proprietario, dei tag, un promemoria o un webhook. Un task fatto solo di tag non compare, perché senza tag non avrebbe più testo.
 

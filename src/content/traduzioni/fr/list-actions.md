@@ -1,23 +1,23 @@
 ---
 title: "Actions sur la liste"
 description: "Nettoyer, Tout rouvrir, Cloner, Télécharger, Sceller et Supprimer : ce que chacune fait à la liste entière, et où la trouver."
-fonte: 8d7687bfa6ba
+fonte: 7717f367686e
 ---
 
 Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deux existent aux deux endroits ; les autres seulement dans le salon.
 
 | Action | Dans le salon | Dans l'Activity |
 | :--- | :---: | :---: |
-| [Nettoyer](#clean) | oui | oui |
-| [Tout rouvrir](#reopen-all) | oui | oui |
-| [Cloner](#clone) | oui | — |
-| [Télécharger](#download) | oui | — |
-| [Sceller](#seal) | oui, et dans `/config lists` | seulement depuis `/config lists` |
-| [Supprimer](#delete) | oui, et dans `/config lists` | seulement depuis `/config lists` |
+| <img class="inline-ic" src="/icons/clean.png" alt="" /> [Nettoyer](#clean) | oui | oui |
+| <img class="inline-ic" src="/icons/reopen.png" alt="" /> [Tout rouvrir](#reopen-all) | oui | oui |
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> [Cloner](#clone) | oui | — |
+| <img class="inline-ic" src="/icons/download.png" alt="" /> [Télécharger](#download) | oui | — |
+| <img class="inline-ic" src="/icons/seal.png" alt="" /> [Sceller](#seal) | oui, et dans `/config lists` | seulement depuis `/config lists` |
+| <img class="inline-ic" src="/icons/delete.png" alt="" /> [Supprimer](#delete) | oui, et dans `/config lists` | seulement depuis `/config lists` |
 
 <div class="howto" id="how-to-do-it"><div class="howto-t">Comment faire</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Dans le salon</span><span class="howto-d">La première rangée sous la liste, et Autre pour les Actions (Déverrouiller, Cloner, Télécharger, Sceller, Supprimer) et les Infos (Guide, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Dans l'Activity</span><span class="howto-d">Nettoyer la liste et Tout rouvrir, en haut de la liste.</span></a></div></div>
 
-## Nettoyer
+## Nettoyer<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clean">
   <img alt="La liste avec deux tâches cochées, 1 Réserver les salons vocaux et 2.1 Recueillir les inscriptions. Le pointeur est sur Nettoyer la liste, le troisième bouton sous la liste. Puis la fenêtre de confirmation, Nettoyer la liste : Enlever les 2 tâches terminées de Tournoi du samedi ?" />
@@ -32,7 +32,7 @@ Dans le salon, si la configuration de ton serveur le permet, la notification dan
 - **Aucune tâche terminée** : il n'y a rien à enlever, et le bot te le dit tout de suite.
 - **Toutes les tâches terminées** : Nettoyer refuse, car une liste ne peut pas être vide. Décoche au moins une tâche, ou supprime la liste entière avec [Supprimer](#delete), dans le salon.
 
-## Tout rouvrir
+## Tout rouvrir<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-reopen">
   <img alt="Toutes les tâches de la liste sont cochées et la barre verte est pleine ; Diffuser la finale a aussi un rappel. Le pointeur est sur Tout rouvrir, le quatrième bouton sous la liste. Puis la question que toi seul peux voir : Rouvrir les 6 tâches terminées de Tournoi du samedi ? Dessous, trois boutons : Rouvrir ; Nouvelle date, qui déplace aussi les rappels ; Annuler." />
@@ -50,7 +50,7 @@ D'abord, le bot te demande de choisir :
 
 Rouvrir déclenche les **webhooks de réouverture** des tâches qu'il rouvre, et ignore les propriétaires : toute personne qui peut modifier la liste peut la rouvrir.
 
-## Cloner
+## Cloner<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
   <img alt="Le pointeur sur Cloner, la première des Actions dans le panneau qu'ouvre Autre. Puis, sous la liste, les commandes de la copie. Le menu demande Dans quel salon veux-tu recréer cette liste ? Dessous : le bouton qui clone, éteint tant que tu n'as pas choisi de salon ; la case des coches, vide ; la cloche des rappels, allumée ; enfin Retour. Le clone repart donc avec toutes les tâches à faire et garde les rappels." />
@@ -70,7 +70,7 @@ Un clone est une nouvelle liste : il lui faut une place libre, et il ne peut pa
 
 Seulement dans le salon, même quand la liste est verrouillée.
 
-## Télécharger
+## Télécharger<img class="inline-ic" src="/icons/download.png" alt="" />
 
 **Télécharger** te donne un fichier `.txt` de la liste, écrit comme expliqué dans [Modifier une liste à la main](/docs/writing-a-list/) et envoyé **à toi seul**. Le fichier garde les codes de Discord à la place des noms : voir [Les codes derrière les noms](/docs/writing-a-list/#the-codes-behind-the-names).
 
@@ -80,7 +80,7 @@ Un message Discord est limité à 2000 caractères, donc Télécharger ne publie
 
 Seulement dans le salon.
 
-## Sceller
+## Sceller<img class="inline-ic" src="/icons/seal.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-seal">
   <img alt="Le pointeur sur Sceller, le bouton vert parmi les Actions. Puis la liste terminée, toutes ses tâches cochées, sans boutons ni menus, marquée Liste scellée en bas." />
@@ -92,7 +92,7 @@ Sceller ne s'annule pas, et le bot te demande d'abord de confirmer. Si tu penses
 
 Dans le salon, depuis **Autre**, sceller demande *Gérer les messages* sur le salon, et une liste que quelqu'un est en train de modifier ne peut pas être scellée. Depuis [`/config lists`](/docs/config-lists/), ce sont les permissions de `/config` qui comptent, et un administrateur peut sceller même une liste dans l'Activity : elle revient d'abord dans le salon.
 
-## Supprimer
+## Supprimer<img class="inline-ic" src="/icons/delete.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-delete">
   <img alt="Le pointeur sur Supprimer, le bouton rouge, la dernière des Actions. Puis le bref reçu qui prend la place de la liste dans le salon, avec le nom de Sam : j'ai supprimé la liste Tournoi du samedi." />
