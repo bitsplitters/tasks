@@ -1,39 +1,104 @@
 ---
 title: "Lista de listas en la Activity"
 description: "Ordena una lista de listas arrastrando sus líneas, o crea una desde el inicio del canal."
-fonte: 6063d7308648
+fonte: 52256cf967c9
 ---
 
-En la Activity ordenas una [lista de listas](/docs/lists-of-lists/) sin escribir: arrastras sus líneas a su sitio. Para leerla basta con el mensaje del canal.
+Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** las reúne en un solo sitio, sueltas o en grupos, con cuánto está hecho en cada una. En la Activity la ordenas sin escribir: arrastras sus líneas a su sitio. Para leerla basta con el mensaje del canal: consulta [Lista de listas en el canal](/docs/lists-of-lists/).
 
-Una lista de listas la edita una sola persona cada vez, en el canal o en la Activity. Los demás la ven, siempre al día, hasta que vuelve a estar libre.
+Es una función Premium: consulta [Premium](#premium) al final.
 
 ## Cómo entrar
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo la lista de listas — la Activity se abre directamente en ella.
-- **El inicio del canal** — las listas de listas tienen su propia parte, encima de las listas de tareas. Toca una y luego **Editar**.
-- **Entrar en la Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo una lista de listas que alguien está ordenando — la sigues en solo lectura hasta que termine.
+<picture class="screen-steps" data-schermata="activity-lol-open">
+  <img alt="El inicio de #scrims en la Activity: Nueva lista y luego Ahora en la Activity con Torneo del sábado, 0/6. Debajo, Listas de listas, con Eventos, 8/19, y el puntero sobre ella. Después, Listas de tareas, con Liga mensual, 3/8, y Premios y patrocinadores, 5/5. Luego la página de Eventos: Inicio arriba a la izquierda, y a la derecha News, Invitar y Ajustes. Bajo el título, el grupo Torneos en negrita, con sus dos listas con sangría debajo, Torneo del sábado y Liga mensual, y luego Premios y patrocinadores sola, pequeña y gris porque está completa. Cada lista termina con una pequeña ↗. Debajo, la barra y el botón azul Editar." />
+</picture>
+
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo la lista de listas en el canal — la Activity se abre directamente en ella, en el editor si nadie la está editando.
+- **El inicio del canal** — las listas de listas tienen su propia parte, **Listas de listas**, encima de las listas de tareas. Cada una muestra su título, su icono y las tareas hechas de todas sus listas. Toca una para verla, con **Editar** debajo.
+- **Entrar en la Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo una lista de listas que alguien está ordenando — entras y la sigues en solo lectura hasta que termine.
 
 El inicio solo muestra las listas de su canal: una lista de listas es la forma de ver las listas de todo el servidor desde un solo canal.
 
+## Qué muestra la página
+
+Las mismas líneas que el mensaje del canal. Cada línea es una lista: un icono que muestra cuánto está hecho, su título y luego una pequeña ↗ que te lleva a su mensaje, aunque esté en otro canal. Una lista de otro canal lleva el nombre del canal después de su título. Un grupo es su nombre en negrita, con sus listas con sangría debajo y un icono que las suma.
+
+Con [Tareas y listas completadas atenuadas](/docs/configuration/#completed-tasks-and-lists-dimmed) activado, una lista completa se ve pequeña y gris, como una tarea completada. La barra de abajo cuenta las tareas hechas de todas las listas frente a su total. Los iconos son los del canal: consulta [Qué muestra el mensaje](/docs/lists-of-lists/#what-the-message-shows).
+
+## Editarla
+
+<picture class="screen-steps" data-schermata="activity-lol-edit">
+  <img alt="La página de Eventos con el puntero sobre Editar. Luego el editor: el campo Título con Eventos y después una fila por línea, cada una con los seis puntos de su asa a la izquierda y × a la derecha. Torneos, con su nombre en negrita, luego Torneo del sábado y Liga mensual con sangría debajo, y después Premios y patrocinadores. Abajo, dos botones grises con un icono, una carpeta con un más y una hoja con un más, y luego Cancelar y Guardar, que está apagado." />
+</picture>
+
+**Editar** convierte la página en el editor. Una sola persona cada vez ordena una lista de listas, en el canal o en la Activity: los demás la ven en solo lectura, siempre al día, hasta que vuelve a estar libre. **Guardar** redibuja el mensaje del canal; **Cancelar** lo deja como estaba.
+
 ## Ordenarla
 
-- **Arrastra** una línea por su asa, a la izquierda, o usa ↑ y ↓ con el teclado. Un grupo se lleva sus listas consigo. Una lista que sueltas bajo el nombre de un grupo entra en el grupo.
-- **Añade** una lista desde **Listas sin usar**, al lado de las líneas o, en el móvil, con el botón de abajo. Busca por título o canal y arrástrala a su sitio, o pulsa **+**.
-- El botón con una **carpeta y un más** añade un grupo.
-- **×** quita una línea.
+- **El título** es el campo de arriba.
+- **Arrastra** una línea por su asa, a la izquierda, con el ratón o con el dedo. Con el teclado, pon el foco en el asa y usa ↑ y ↓. Una línea muestra dónde cae, con sangría cuando la lista entra en un grupo.
+- **Un grupo se lleva sus listas consigo.** Una lista que sueltas bajo el nombre de un grupo entra en el grupo; al final de un grupo, muévela a la izquierda para sacarla.
+- **×** quita una línea. Una lista vuelve a las sin usar; un grupo deja sus listas fuera de los grupos.
 
-El título es el campo de arriba. **Guardar** redibuja el mensaje del canal. Sigue apagado mientras no se cumpla alguna regla de [Cuando no se guarda](/docs/lists-of-lists/#when-it-doesnt-save).
+Los dos botones con un icono siguen a la vista abajo con **Cancelar** y **Guardar** mientras las líneas se desplazan. **Guardar** sigue apagado mientras nada cambie, y mientras alguna regla de [Cuando no se guarda](/docs/lists-of-lists/#when-it-doesnt-save) no se cumpla.
+
+### Añadir una lista
+
+<picture class="screen-steps" data-schermata="activity-lol-add">
+  <img alt="El editor de Eventos con el puntero sobre el botón con una hoja y un más. Luego el mismo editor, oscurecido, con una hoja sobre su parte de abajo: LISTAS SIN USAR, con × para cerrarla, el campo Buscar por título o canal y luego Lista de prueba y Borrador, cada una con · #staff después de su título, su asa a la izquierda y + a la derecha." />
+</picture>
+
+**Listas sin usar** reúne las listas de tareas del servidor que todavía no están en la lista de listas. En una ventana ancha se queda al lado de las líneas; en el móvil se abre en una hoja, desde el botón con una **hoja y un más**. Busca por título o canal y arrastra la lista a su sitio, o pulsa **+** para ponerla al final.
+
+### Añadir un grupo
+
+<picture class="screen-steps" data-schermata="activity-lol-group">
+  <img alt="El editor de Eventos con el puntero sobre el botón con una carpeta y un más. Luego el mismo editor con una línea nueva abajo: una casilla vacía, el campo Nombre del grupo con el borde rojo y × a la derecha. Debajo: Un grupo necesita al menos una lista: arrastra una debajo de su nombre o quita el grupo. Guardar está apagado." />
+</picture>
+
+El botón con una **carpeta y un más** añade un grupo al final y abre su nombre. Mientras no haya una lista debajo, su línea dice por qué **Guardar** sigue apagado: arrastra una lista debajo de su nombre o quita el grupo.
 
 ## Crear una desde el inicio
 
-**Nueva lista**, en el inicio del canal, y luego **Lista de listas**: tienes el mismo editor, vacío, con las listas del servidor. **Crear** la añade al canal de la Activity.
+<picture class="screen-steps" data-schermata="activity-lol-create">
+  <img alt="El diálogo Nueva lista: Tipo de lista, con Lista de tareas en azul y Lista de listas en gris, y el puntero sobre Lista de listas. Debajo, Título de la lista, vacío, y Lista de tareas, con tres líneas de ejemplo. Luego el mismo diálogo con Lista de listas en azul: Título de la lista, vacío, y Todavía no hay ninguna lista. Añade la primera desde Listas sin usar. Abajo, los botones de la carpeta y de la hoja, Cancelar y Crear, que está apagado." />
+</picture>
+
+**Nueva lista**, en el inicio del canal, pide primero el **Tipo de lista**: **Lista de tareas** o **Lista de listas**. Para una lista de listas tienes el título y el mismo editor, vacío, con los dos botones abajo. Añade las listas y pulsa **Crear**: la lista de listas nace en el canal de la Activity, y la página pasa a ella.
 
 ## Se actualiza sola
 
-Mientras la Activity está abierta, las líneas siguen a sus listas: iconos y títulos cambian cuando las listas se marcan o se renombran. El mensaje del canal espera a **Actualizar**: consulta [No se actualiza sola](/docs/lists-of-lists/#it-doesnt-update-by-itself).
+Mientras la Activity está abierta, las líneas siguen a sus listas: iconos y títulos cambian cuando las listas se marcan o se renombran, en el editor, en la página y en el inicio. El orden que elegiste nunca cambia. Una lista eliminada mientras tanto sale de las líneas, y la franja de arriba la nombra.
 
-## Adónde ir después
+El mensaje del canal espera a **Actualizar**: consulta [No se actualiza sola](/docs/lists-of-lists/#it-doesnt-update-by-itself).
 
-- [Lista de listas](/docs/lists-of-lists/): crear una en el canal, cómo se escriben las líneas y qué muestra el mensaje.
-- [La Activity](/docs/activity/): el inicio del canal y cómo una lista vuelve al canal.
+## Límites y casos particulares
+
+### Quién la está editando
+
+Quien abre una lista de listas libre desde **Activity** bajo su mensaje, o pulsa **Editar**, se la queda. Los demás ven sus líneas en solo lectura, con *Marco la está editando* debajo. Mientras tanto, el mensaje del canal mantiene sus líneas y enlaces, con solo **Entrar en la Activity** debajo, y su última línea dice *En edición en la Activity: Marco*. Una lista de listas que se está editando en el canal se ve en el inicio, pero no se abre.
+
+Cuando la lista de listas vuelve a estar libre, **Editar** se enciende para todos los que la miran: el primero que lo pulsa se la queda. El turno termina con **Guardar** o **Cancelar**, tras 30 segundos sin tocar nada (a los 20 llega un aviso), o cuando la conexión se cae y no vuelve en 30 segundos. Este bloqueo no tiene **Desbloquear**: termina solo. Quien termina se queda en la lista de listas, e **Inicio** <img class="inline-ic" src="/icons/home.png" alt="" /> vuelve al inicio.
+
+### Líneas y títulos
+
+- Una línea nunca se parte en dos: en una pantalla estrecha, un título largo termina en «…», y la ↗ que lo sigue sigue a la vista.
+- La ↗ sale de la Activity: Discord pregunta antes de abrir el mensaje.
+- El título y el nombre de un grupo admiten hasta 90 caracteres.
+- La lista de listas admite hasta **40** listas. La misma lista puede estar en varias listas de listas.
+
+### Si la base de datos no está disponible
+
+En la Activity, una lista de listas no se abre ni se puede crear. Un editor ya abierto se queda como está, sin actualizaciones, y no puede guardar hasta que vuelva la base de datos.
+
+### Premium
+
+TTM está **totalmente desbloqueado durante la beta**, así que esto todavía no se aplica. Después de la beta, en el plan Free, no puedes crear ni editar una lista de listas, ni abrirla en la Activity. Las que tienes se quedan en el canal: puedes seguir viéndolas, seguir sus enlaces, actualizarlas y eliminarlas.
+
+Una lista de listas no ocupa ninguna plaza de tu plan, y mostrar una lista no cuenta como trabajar en ella: consulta [Cómo funcionan las tres plazas](/docs/premium/#how-the-three-places-work).
+
+## A dónde ir después
+
+- [Lista de listas en el canal](/docs/lists-of-lists/) — crear una con un comando, cómo se escriben las líneas, qué muestra el mensaje.
+- [La Activity](/docs/activity/) — cómo entrar, el inicio del canal y la vuelta al canal.

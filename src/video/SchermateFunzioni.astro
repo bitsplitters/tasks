@@ -258,32 +258,46 @@ const ROTELLA = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy=
   'stroke="currentColor" stroke-width="3.2" stroke-dasharray="2.98 2.99" transform="rotate(-11.25 10 10)" />' +
   '<circle cx="10" cy="10" r="4.6" fill="none" stroke="currentColor" stroke-width="3.6" /></svg>';
 
+/** News, Invita e la rotella insieme (.top-buttons), in cima alla home e alle pagine dell'Activity. */
+const TASTI_IN_CIMA = '<div class="sc-atbtns"><button type="button" class="sc-abtn sc-newsbtn"><img ' +
+  'src="/icons/news.png" alt=""></button><button type="button" class="sc-abtn"><img src="/icons/invite.png" alt="">' +
+  `</button><button type="button" class="sc-abtn sc-gear">${ROTELLA}</button></div>`;
+
+/** La finestra di Discord con la pagina dell'Activity, come in ActivityScene.astro; `sopra` va sopra la pagina. */
+function finestraDellActivity(pagina: string, sopra = ''): string {
+  return '<div class="sc-win" data-open><div class="sc-winbar" aria-hidden="true"><img src="/icons/ttm-avatar.png" ' +
+    'alt=""><span>Team Tasks Manager</span><span class="sc-winx">&times;</span></div>' +
+    `<div class="sc-apage"><div class="sc-apage-in">${pagina}</div></div>${sopra}</div>`;
+}
+
+/** Una riga della home: la batteria, il titolo e i task fatti su tutti. */
+interface RigaDellaHome { titolo: string; fatti: number; totale: number }
+
 /**
  * La home del canale nella finestra di Discord (Home.tsx, ListsSection.tsx): il canale per titolo, col simbolo come lo
  * manda il bot, e News, Invita e la rotella; New list; i gruppi, ogni riga con la batteria, il titolo e i task fatti su
- * tutti. Un task e un subtask contano una casella ciascuno (QuadroDellaHome.Avanzamento).
+ * tutti. Un task e un subtask contano una casella ciascuno (QuadroDellaHome.Avanzamento). Con delle liste di liste, la
+ * loro parte sta sopra le liste di task, che cambiano titolo (activity.home.tasklists).
  */
-function htmlDellaHome(): string {
+function htmlDellaHome(listeDiListe: readonly RigaDellaHome[] = []): string {
   const nellActivity = {
     titolo: lista.titolo, fatti: lista.tasks.filter((t) => t.fatto).length, totale: lista.tasks.length,
   };
-  const riga = (r: { titolo: string; fatti: number; totale: number }) =>
-    `<li><button type="button" class="sf-hriga"><img class="sf-hbatt" src="/icons/${batteria(r.fatti, r.totale)}.png" ` +
-    `alt=""><span class="sf-hmain"><span class="sf-htit">${escape(r.titolo)}</span></span>` +
-    `<span class="sf-hfine">${r.fatti}/${r.totale}</span></button></li>`;
-  const gruppo = (chiave: string, righe: readonly { titolo: string; fatti: number; totale: number }[]) =>
+  const riga = (r: RigaDellaHome, k?: string) =>
+    `<li><button type="button" class="sf-hriga"${k ? ` data-k="${k}"` : ''}><img class="sf-hbatt" ` +
+    `src="/icons/${batteria(r.fatti, r.totale)}.png" alt=""><span class="sf-hmain"><span class="sf-htit">` +
+    `${escape(r.titolo)}</span></span><span class="sf-hfine">${r.fatti}/${r.totale}</span></button></li>`;
+  const gruppo = (chiave: string, righe: readonly RigaDellaHome[], k?: string) =>
     `<section class="sf-hsez"><p class="sf-hgruppo">${escape(testo(chiave))}</p>` +
-    `<ul class="sf-hrighe">${righe.map(riga).join('')}</ul></section>`;
-  return '<div class="sc-win" data-open><div class="sc-winbar" aria-hidden="true"><img src="/icons/ttm-avatar.png" ' +
-    'alt=""><span>Team Tasks Manager</span><span class="sc-winx">&times;</span></div>' +
-    '<div class="sc-apage"><div class="sc-apage-in"><div class="sf-hcorpo">' +
+    `<ul class="sf-hrighe">${righe.map((r, i) => riga(r, k && `${k}-${i}`)).join('')}</ul></section>`;
+  const conListeDiListe = listeDiListe.length > 0;
+  return finestraDellActivity('<div class="sf-hcorpo">' +
     `<div class="sf-htesta"><p class="sf-htitolo">#${escape(NOME_DEL_CANALE)}</p><div class="sf-hstrum">` +
-    '<div class="sc-atbtns"><button type="button" class="sc-abtn sc-newsbtn"><img src="/icons/news.png" alt=""></button>' +
-    '<button type="button" class="sc-abtn"><img src="/icons/invite.png" alt=""></button>' +
-    `<button type="button" class="sc-abtn sc-gear">${ROTELLA}</button></div></div></div>` +
-    `<div class="sf-hazioni"><button type="button" class="sc-abtn sc-blue">${escape(testo('activity.home.new'))}</button>` +
-    '</div>' + gruppo('activity.home.sessions', [nellActivity]) + gruppo('activity.home.lists', ALTRE_LISTE[lingua]) +
-    '</div></div></div></div>';
+    `${TASTI_IN_CIMA}</div></div><div class="sf-hazioni"><button type="button" class="sc-abtn sc-blue" ` +
+    `data-k="h-new">${escape(testo('activity.home.new'))}</button></div>` +
+    gruppo('activity.home.sessions', [nellActivity]) +
+    (conListeDiListe ? gruppo('activity.home.lols', listeDiListe, 'h-lol') : '') +
+    gruppo(conListeDiListe ? 'activity.home.tasklists' : 'activity.home.lists', ALTRE_LISTE[lingua]) + '</div>');
 }
 
 /**
@@ -430,6 +444,175 @@ const messaggioDellaListaDiListe = htmlDellaListaDiListe(statoIniziale(lista), L
   },
   { ...ALTRE_LISTE[lingua][1], id: listeDelServer[2].id },
 ], ADESSO - 5 * 60);
+
+/*
+ * List of lists in the Activity: Events, la stessa del messaggio nel canale, col gruppo Tournaments e i premi. Le sue
+ * liste sono nel canale dell'Activity, quindi senza il canale dopo il titolo; le non usate sono le due di prova di
+ * #staff, col canale. «Completed tasks and lists dimmed» è acceso, com'è di partenza: i premi, finiti, piccoli e grigi
+ * (lol.css, data-dim).
+ */
+interface ListaDellaLdl { titolo: string; fatti: number; totale: number; canale?: string }
+type VoceDellaLdl = ListaDellaLdl | { gruppo: string; liste: readonly ListaDellaLdl[] };
+
+const vociDellaLdl: readonly VoceDellaLdl[] = [
+  {
+    gruppo: LISTA_DI_LISTE[lingua][1],
+    liste: [
+      { titolo: lista.titolo, fatti: lista.tasks.filter((t) => t.fatto).length, totale: lista.tasks.length },
+      ALTRE_LISTE[lingua][0],
+    ],
+  },
+  ALTRE_LISTE[lingua][1],
+];
+const nonUsateDellaLdl: readonly ListaDellaLdl[] = [
+  { titolo: LISTE_DI_PROVA[lingua][0], fatti: 0, totale: 3, canale: 'staff' },
+  { titolo: LISTE_DI_PROVA[lingua][1], fatti: 0, totale: 2, canale: 'staff' },
+];
+const sommaDelleListe = (liste: readonly ListaDellaLdl[]) => ({
+  fatti: liste.reduce((s, l) => s + l.fatti, 0), totale: liste.reduce((s, l) => s + l.totale, 0),
+});
+const contoDellaLdl = sommaDelleListe(vociDellaLdl.flatMap((v) => ('gruppo' in v ? v.liste : [v])));
+/** Events nella home del canale: il titolo e i task fatti di tutte le sue liste (ListsSection.tsx). */
+const ldlNellaHome: RigaDellaHome = { titolo: LISTA_DI_LISTE[lingua][0], ...contoDellaLdl };
+
+const completa = (c: { fatti: number; totale: number }) => c.totale > 0 && c.fatti === c.totale;
+const batteriaDellaRiga = (c: { fatti: number; totale: number }) =>
+  `<img class="sf-lbatt" src="/icons/${batteria(c.fatti, c.totale)}.png" alt="" />`;
+/**
+ * Il titolo di una lista (ListTitle.tsx): il testo, che non va a capo; ↗ col link al messaggio, salvo fra le non usate
+ * (UnusedPanel); il canale, se è un altro.
+ */
+const titoloDellaLista = (l: ListaDellaLdl, vai = true) => `<span class="sf-ltitolo"><span class="sf-ltesto">` +
+  `${escape(l.titolo)}</span>${vai ? '<span class="sf-lvai" aria-hidden="true">↗</span>' : ''}` +
+  `${l.canale ? `<span class="sf-lcanale">#${escape(l.canale)}</span>` : ''}</span>`;
+
+/** In cima alle pagine dell'Activity: Home a sinistra; News, Invita e la rotella a destra (ListOfListsPage.tsx). */
+const CIMA_DELLA_PAGINA = '<div class="sc-atop"><button type="button" class="sc-abtn"><img src="/icons/home.png" ' +
+  `alt="" /></button><div class="sc-atools">${TASTI_IN_CIMA}</div></div>`;
+
+/**
+ * La pagina della lista di liste senza il turno (ListOfListsPage.tsx, ReadOnly): le righe come nel canale, il gruppo
+ * con la batteria delle sue liste e il nome in grassetto, la barra; sotto, Edit, acceso perché nessuno la sta cambiando.
+ */
+function htmlDellaLdlInLettura(): string {
+  const riga = (c: { fatti: number; totale: number }, corpo: string, rientrata: boolean) =>
+    `<li class="sf-lrriga"${rientrata ? ' data-rientrata' : ''}${completa(c) ? ' data-attenuata' : ''}>` +
+    `${batteriaDellaRiga(c)}${corpo}</li>`;
+  const righe = vociDellaLdl.flatMap((v) => ('gruppo' in v
+    ? [riga(sommaDelleListe(v.liste), `<strong class="sf-lgruppo">${escape(v.gruppo)}</strong>`, false),
+      ...v.liste.map((l) => riga(l, titoloDellaLista(l), true))]
+    : [riga(v, titoloDellaLista(v), false)]));
+  const pct = Math.round((contoDellaLdl.fatti * 100) / contoDellaLdl.totale);
+  return finestraDellActivity(`${CIMA_DELLA_PAGINA}<div class="sc-embed sc-aembed"><p class="sc-title">` +
+    `${escape(LISTA_DI_LISTE[lingua][0])}</p><ul class="sf-lrighe">${righe.join('')}</ul>` +
+    `<div class="sc-bar" style="--pct: ${pct}%"><div class="sc-bar-fill"></div></div></div>` +
+    '<div class="sf-lfila"><button type="button" class="sc-abtn sc-blue" data-k="l-edit">' +
+    `${escape(testo('activity.lol.edit'))}</button></div>`);
+}
+
+/** La maniglia di una riga (LayoutEditor.tsx): sei punti, il solo posto da cui parte il trascinamento. */
+const MANIGLIA = '<svg viewBox="0 0 10 16" width="10" height="16" aria-hidden="true">' +
+  [3, 8, 13].flatMap((y) => [2.5, 7.5].map((x) => `<circle cx="${x}" cy="${y}" r="1.5" />`)).join('') + '</svg>';
+
+let maschere = 0;
+/**
+ * Il disegno di un pulsante delle aggiunte col più in basso a destra (AddIcons.tsx, WithPlus): la maschera scava il
+ * posto del più. Le maschere hanno un id unico nella pagina, che disegna ogni scena due volte.
+ */
+function conIlPiu(disegno: (id: string) => string): string {
+  const id = `sf-piu-${++maschere}`;
+  const piu = 'd="M16 13.4 V18.6 M13.4 16 H18.6" stroke-linecap="round"';
+  return '<svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor" aria-hidden="true"><defs>' +
+    `<mask id="${id}" maskUnits="userSpaceOnUse"><rect width="20" height="20" fill="white" /><path ${piu} ` +
+    `stroke="black" stroke-width="4.6" /></mask></defs><g mask="url(#${id})">${disegno(id)}</g>` +
+    `<path ${piu} stroke="currentColor" stroke-width="2" /></svg>`;
+}
+/** Add a group: una cartella col più (AddGroupIcon). */
+const iconaDelGruppo = () => conIlPiu(() => '<path d="M1.5 4.6 A1.6 1.6 0 0 1 3.1 3 H7.2 L9 4.8 H16.4 A1.6 1.6 0 0 1 ' +
+  '18 6.4 V15.4 A1.6 1.6 0 0 1 16.4 17 H3.1 A1.6 1.6 0 0 1 1.5 15.4 Z" />');
+/** Add a list: un foglio con le righe e il più (AddListIcon). */
+const iconaDellaLista = () => conIlPiu((id) => `<mask id="${id}-r" maskUnits="userSpaceOnUse"><rect width="20" ` +
+  'height="20" fill="white" /><path d="M6 7 H14 M6 10.5 H14 M6 14 H10.5" stroke="black" stroke-width="1.7" ' +
+  `stroke-linecap="round" /></mask><rect x="3" y="2" width="14" height="16.5" rx="2" mask="url(#${id}-r)" />`);
+
+/**
+ * Una riga dell'editor (LayoutEditor.tsx): la maniglia, la batteria, il titolo o il nome del gruppo, × per toglierla, o
+ * + fra le non usate; sotto, il problema che ferma Save.
+ */
+function rigaDellEditor(c: { fatti: number; totale: number }, corpo: string, nome: string,
+  o: { rientrata?: boolean; aggiungi?: boolean; problema?: string } = {}): string {
+  const fine = o.aggiungi ? testo('activity.lol.add', nome) : testo('activity.lol.remove', nome);
+  return `<li class="sf-leriga"${o.rientrata ? ' data-rientrata' : ''}${completa(c) ? ' data-attenuata' : ''}>` +
+    '<div class="sf-lelinea"><button type="button" class="sf-lmaniglia" ' +
+    `aria-label="${escape(testo('activity.lol.handle', nome))}">${MANIGLIA}</button>${batteriaDellaRiga(c)}${corpo}` +
+    `<button type="button" class="sf-licona" aria-label="${escape(fine)}">${o.aggiungi ? '+' : '&times;'}</button>` +
+    `</div>${o.problema ? `<p class="sf-lproblema">${escape(o.problema)}</p>` : ''}</li>`;
+}
+/** Il nome di un gruppo: in grassetto come nel canale, un campo che si vede solo col mouse e col focus. */
+const nomeDelGruppo = (nome: string, vuoto = false) => `<input type="text" class="sf-lnome" tabindex="-1" ` +
+  `value="${escape(nome)}" placeholder="${escape(testo('activity.lol.group.name'))}"${vuoto ? ' data-invalido' : ''} />`;
+
+/** I due pulsanti delle aggiunte, a sinistra di Cancel e Save; `rialzati` nel dialogo, dove il grigio è quello rialzato. */
+const aggiunte = (rialzati: boolean) => {
+  const classe = `sc-abtn${rialzati ? ' sc-raised' : ''}`;
+  return `<div class="sf-laggiunte"><button type="button" class="${classe}" data-k="l-gruppo" ` +
+    `aria-label="${escape(testo('activity.lol.group.add'))}">${iconaDelGruppo()}</button><button type="button" ` +
+    `class="${classe}" data-k="l-lista" aria-label="${escape(testo('activity.lol.unused.open'))}">` +
+    `${iconaDellaLista()}</button></div>`;
+};
+
+/**
+ * La pagina col turno (ListOfListsPage.tsx, Editor), larga quanto un telefono: il titolo, le righe, le due aggiunte con
+ * Cancel e Save, spento finché non cambia niente. `gruppoNuovo` è il gruppo appena aggiunto, col nome da scrivere e
+ * senza liste; `foglio` apre sopra la pagina le liste non usate, dal fondo, con la ricerca.
+ */
+function htmlDellEditorDellaLdl(o: { gruppoNuovo?: boolean; foglio?: boolean } = {}): string {
+  const righe = vociDellaLdl.flatMap((v) => ('gruppo' in v
+    ? [rigaDellEditor(sommaDelleListe(v.liste), nomeDelGruppo(v.gruppo), v.gruppo),
+      ...v.liste.map((l) => rigaDellEditor(l, titoloDellaLista(l), l.titolo, { rientrata: true }))]
+    : [rigaDellEditor(v, titoloDellaLista(v), v.titolo)]));
+  if (o.gruppoNuovo) {
+    righe.push(rigaDellEditor({ fatti: 0, totale: 0 }, nomeDelGruppo('', true), testo('activity.lol.group.name'),
+      { problema: testo('activity.lol.group.empty') }));
+  }
+  const foglio = '<div class="sf-lfoglio"><section class="sf-lnonusate"><div class="sf-lntesta"><p class="sf-lntitolo">' +
+    `${escape(testo('activity.lol.unused'))}</p><button type="button" class="ui-dlgx" ` +
+    `aria-label="${escape(testo('activity.dialog.close'))}">&times;</button></div><input type="search" class="sc-pin" ` +
+    `tabindex="-1" placeholder="${escape(testo('activity.lol.search'))}" /><ul class="sf-lerighe">` +
+    nonUsateDellaLdl.map((l) => rigaDellEditor(l, titoloDellaLista(l, false), l.titolo, { aggiungi: true })).join('') +
+    '</ul></section></div>';
+  return finestraDellActivity(`${CIMA_DELLA_PAGINA}<div class="sf-ledit"><div class="sc-field"><span class="sc-flabel">` +
+    `${escape(testo('activity.lol.title'))}</span><input type="text" class="sc-pin" tabindex="-1" ` +
+    `value="${escape(LISTA_DI_LISTE[lingua][0])}" /></div><ul class="sf-lerighe">${righe.join('')}</ul>` +
+    `<div class="sf-lazioni">${aggiunte(false)}<button type="button" class="sc-abtn">` +
+    `${escape(testo('activity.dialog.cancel'))}</button><button type="button" class="sc-abtn sc-blue" disabled>` +
+    `${escape(testo('activity.panel.save'))}</button></div></div>`, o.foglio ? foglio : '');
+}
+
+/**
+ * New list dalla home (CreateDialog.tsx), appena aperto: il tipo, il titolo vuoto e, per una lista di task, il campo
+ * del testo con le due righe del bot; per una lista di liste lo stesso editor, vuoto, con le due aggiunte nel fondo.
+ * Create resta spento finché il titolo e le righe non ci sono.
+ */
+function dialogoDellaCreazione(tipo: 'tasks' | 'lists'): Scena {
+  const c = contestoDelCanale(statoIniziale(lista));
+  const scelta = (t: 'tasks' | 'lists') => `<button type="button" class="sc-abtn ${t === tipo ? 'sc-blue' : 'sc-raised'}" ` +
+    `data-k="c-${t}" aria-pressed="${t === tipo}">${escape(testo(`activity.create.kind.${t}`))}</button>`;
+  const campo = (chiave: string, controllo: string) =>
+    `<div class="sc-field"><span class="sc-flabel">${escape(testo(chiave))}</span>${controllo}</div>`;
+  const corpo = campo('activity.create.kind', `<div class="sf-lfila">${scelta('tasks')}${scelta('lists')}</div>`) +
+    campo('tasklist.modal.create.txt.title.label', '<input type="text" class="sc-pin" tabindex="-1" />') +
+    (tipo === 'tasks'
+      ? campo('tasklist.modal.create.txt.list.label', '<textarea class="sc-pin ui-edittesto" tabindex="-1" ' +
+        `placeholder="${escape(testo('tasklist.modal.create.txt.list.placeholder'))}"></textarea>`) +
+        `<div class="ui-dlgtesto"><div>${markdown(testo('activity.create.syntax'), c)}</div>` +
+        `<div>${markdown(`-# ${testo('tasklist.modal.names.legend.rules.create')}`, c)}</div></div>`
+      : `<div class="sf-lvuota">${markdown(testo('activity.lol.empty'), c)}</div>`);
+  const piede = (tipo === 'lists' ? aggiunte(true) : '') +
+    `<button type="button" class="sc-abtn sc-raised">${escape(testo('activity.dialog.cancel'))}</button>` +
+    `<button type="button" class="sc-abtn sc-blue" disabled>${escape(testo('activity.create.confirm'))}</button>`;
+  return dialogo({ titolo: testo('activity.home.new'), corpo, piede, largo: true });
+}
 
 /*
  * Editing a list by hand › Putting it together: la riga della pagina nella modale di Bulk update, poi il task che ne
@@ -656,6 +839,42 @@ const COMPOSIZIONI: Composizione[] = [
     nome: 'activity-home',
     a: pulsanteDellaPagina(lista, 'home'),
     b: { tipo: 'html', classe: 'sf-home', html: htmlDellaHome() },
+    copre: 'puntatore',
+  },
+  {
+    // List of lists in the Activity › Ways in: Events fra le liste di liste della home → la sua pagina, in lettura,
+    // con Edit sotto.
+    nome: 'activity-lol-open',
+    a: { tipo: 'html', classe: 'sf-home', html: htmlDellaHome([ldlNellaHome]), punta: '[data-k="h-lol-0"]', modo: 'testo' },
+    b: { tipo: 'html', classe: 'sf-home', html: htmlDellaLdlInLettura() },
+    copre: 'puntatore',
+  },
+  {
+    // Edit → l'editor: il titolo, le righe con le maniglie, le due aggiunte, Cancel e Save spento.
+    nome: 'activity-lol-edit',
+    a: { tipo: 'html', classe: 'sf-home', html: htmlDellaLdlInLettura(), punta: '[data-k="l-edit"]', modo: 'testo' },
+    b: { tipo: 'html', classe: 'sf-home', html: htmlDellEditorDellaLdl() },
+    copre: 'puntatore',
+  },
+  {
+    // Add a list → le liste non usate, dal fondo, con la ricerca e il + di ognuna.
+    nome: 'activity-lol-add',
+    a: { tipo: 'html', classe: 'sf-home', html: htmlDellEditorDellaLdl(), punta: '[data-k="l-lista"]', modo: 'icona' },
+    b: { tipo: 'html', classe: 'sf-home sf-lconfoglio', html: htmlDellEditorDellaLdl({ foglio: true }) },
+    copre: 'puntatore',
+  },
+  {
+    // Add a group → il gruppo in fondo, col nome da scrivere e il motivo per cui Save resta spento.
+    nome: 'activity-lol-group',
+    a: { tipo: 'html', classe: 'sf-home', html: htmlDellEditorDellaLdl(), punta: '[data-k="l-gruppo"]', modo: 'icona' },
+    b: { tipo: 'html', classe: 'sf-home', html: htmlDellEditorDellaLdl({ gruppoNuovo: true }) },
+    copre: 'puntatore',
+  },
+  {
+    // New list dalla home: il tipo, con List of lists sotto il puntatore → lo stesso editor, vuoto, nel dialogo.
+    nome: 'activity-lol-create',
+    a: { ...dialogoDellaCreazione('tasks'), punta: '[data-k="c-lists"]', modo: 'testo' },
+    b: dialogoDellaCreazione('lists'),
     copre: 'puntatore',
   },
   {
@@ -1111,6 +1330,69 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
         flex: none; min-width: 40px; color: var(--dc-text-muted); font-size: 13px; font-variant-numeric: tabular-nums;
         text-align: right;
       }
+      /* La lista di liste nell'Activity (lol.css, tema scuro): le righe in lettura, l'editor, le non usate in un foglio
+         dal fondo, il dialogo di New list. Una riga non va mai a capo: il titolo lungo finisce coi puntini, ↗ e il
+         canale restano. Completa, è piccola e grigia; la batteria tiene la sua misura. */
+      .sf-lbatt { flex: none; width: 1.375em; height: 1.375em; }
+      .sf-ltitolo { display: flex; flex: 1; align-items: baseline; min-width: 0; }
+      .sf-ltesto { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+      .sf-lvai { flex: none; margin-left: 2px; padding: 0 4px; color: #00a8fc; }
+      .sf-lcanale {
+        flex: none; max-width: 50%; margin-left: .35em; overflow: hidden; color: var(--dc-text-muted); font-size: .9em;
+        white-space: nowrap; text-overflow: ellipsis;
+      }
+      .sf-lcanale::before { content: '·\00a0'; }
+      .sf-lrighe { display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 0; list-style: none; }
+      .sf-lrriga { display: flex; align-items: flex-start; gap: 6px; line-height: 1.375em; }
+      .sf-lrriga[data-rientrata] { padding-left: 24px; }
+      .sf-lgruppo {
+        flex: 1; min-width: 0; overflow: hidden; color: var(--dc-text-title); white-space: nowrap; text-overflow: ellipsis;
+      }
+      [data-attenuata] :is(.sf-ltitolo, .sf-lgruppo, .sf-lnome) { color: var(--dc-text-muted); font-size: 13px; }
+      .sf-lfila { display: flex; flex-wrap: wrap; gap: 8px; }
+      .sf-ledit { display: flex; flex-direction: column; gap: 12px; }
+      .sf-lerighe { display: flex; flex-direction: column; gap: 4px; margin: 0; padding: 0; list-style: none; }
+      .sf-leriga { display: flex; flex-direction: column; gap: 4px; border-radius: 8px; background: var(--dc-bg-embed); }
+      .sf-leriga[data-rientrata] { margin-left: 24px; }
+      .sf-lelinea { display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 4px 4px 0; }
+      .sf-lmaniglia {
+        display: flex; flex: none; align-items: center; justify-content: center; width: 28px; min-height: 36px;
+        padding: 0; border: 0; border-radius: 6px; background: transparent; color: var(--dc-text-faint);
+      }
+      .sf-lmaniglia svg { fill: currentColor; }
+      .sf-licona {
+        flex: none; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 6px; background: transparent;
+        color: var(--dc-text-muted); font: inherit; font-size: 20px; line-height: 32px; text-align: center;
+      }
+      .sf-lnome {
+        flex: 1; min-width: 0; padding: 5px 8px; border: 1px solid transparent; border-radius: 6px;
+        background: transparent; color: var(--dc-text-title); font: inherit; font-weight: 700;
+      }
+      .sf-lnome::placeholder { color: var(--dc-text-faint); }
+      /* Il gruppo appena aggiunto: il nome a fuoco, vuoto, col bordo rosso finché non ha liste (aria-invalid). */
+      .sf-lnome[data-invalido] { border-color: var(--dc-red); background: var(--dc-bg-input); }
+      .sf-lproblema { margin: 0; padding: 0 12px 8px 36px; color: var(--dc-text-muted); font-size: 13px; line-height: 1.35; }
+      .sf-lazioni { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; padding: 10px 0; }
+      .sf-laggiunte { display: flex; gap: 8px; margin-right: auto; }
+      .sf-laggiunte .sc-abtn { min-width: 44px; padding: 0 12px; }
+      /* Le non usate sul telefono: un foglio dal fondo sopra la pagina, sotto la barra della finestra. La finestra
+         alta abbastanza da lasciare l'editor in vista sopra il foglio. */
+      .sf-lconfoglio .sc-win { min-height: 680px; }
+      .sf-lfoglio {
+        position: absolute; top: 40px; right: 0; bottom: 0; left: 0; z-index: 9; display: flex; flex-direction: column;
+        justify-content: flex-end; background: rgba(0, 0, 0, .7);
+      }
+      .sf-lnonusate {
+        display: flex; flex-direction: column; gap: 8px; padding: 12px 16px 16px; border-radius: 12px 12px 0 0;
+        background: var(--dc-bg-embed);
+      }
+      .sf-lntesta { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+      .sf-lntitolo {
+        margin: 0; color: var(--dc-text-muted); font-size: 12px; font-weight: 600; letter-spacing: .02em;
+        text-transform: uppercase;
+      }
+      .sf-lvuota { margin: 0 0 8px; color: var(--dc-text-muted); line-height: 1.375; }
+      .sf-dialogo .ui-dlgpiede .sf-laggiunte { margin-right: auto; }
       /* Le impostazioni (SettingsDialog.css, ZoneSetting, Field.css .select, Switch.css): i gruppi come i titoli della
          home, il fuso con da dove viene, i menu del dispositivo chiusi, l'interruttore spento. */
       .sf-gruppo { margin-top: 4px; }

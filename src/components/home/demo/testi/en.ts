@@ -461,4 +461,27 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'listoflists.modal.lists.placeholder': 'Move the lines of the lists here, from the field below',
   'listoflists.modal.unused.label': "Unused lists (this field isn't saved)",
   'listoflists.updated.line': '-# Updated {0}.',
+  // La lista di liste nell'Activity (le immagini del sito): la home con le liste di liste sopra quelle di task, la
+  // pagina in lettura con Edit, l'editor coi due pulsanti in fondo e il foglio delle non usate, il gruppo nuovo
+  // senza liste e il dialogo di New list con la scelta del tipo
+  'activity.home.lols': 'Lists of lists',
+  'activity.home.tasklists': 'Task lists',
+  'activity.lol.edit': 'Edit',
+  'activity.lol.title': 'Title',
+  'activity.lol.unused': 'Unused lists',
+  'activity.lol.unused.open': 'Add a list',
+  'activity.lol.search': 'Search by title or channel',
+  'activity.lol.group.add': 'Add a group',
+  'activity.lol.group.name': 'Group name',
+  'activity.lol.group.empty': 'A group needs at least one list: drag one under its name, or remove the group.',
+  'activity.lol.empty': '**There are no lists yet.** Add the first one from **Unused lists**.',
+  'activity.lol.handle': 'Move {0}',
+  'activity.lol.remove': 'Remove {0}',
+  'activity.lol.add': 'Add {0}',
+  'activity.create.kind': 'List type',
+  'activity.create.kind.tasks': 'Task list',
+  'activity.create.kind.lists': 'List of lists',
+  'activity.create.confirm': 'Create',
+  'activity.create.syntax': '-# Each line starting with `-` is a task. Add spaces before the `-` to create a subtask.',
+  'tasklist.modal.create.txt.list.placeholder': '- first task\n- second task\n- third task',
 });
