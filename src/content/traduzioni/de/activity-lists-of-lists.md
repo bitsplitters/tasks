@@ -1,7 +1,7 @@
 ---
 title: "Liste von Listen in der Activity"
 description: "Ordne eine Liste von Listen an, indem du ihre Zeilen ziehst, oder erstelle eine auf der Startseite des Kanals."
-fonte: 52256cf967c9
+fonte: ecd56719dd1f
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** sammelt sie an einem Ort, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. In der Activity ordnest du sie an, ohne zu schreiben: Du ziehst ihre Zeilen an ihren Platz. Zum Lesen reicht die Nachricht im Kanal: siehe [Liste von Listen im Kanal](/docs/lists-of-lists/).

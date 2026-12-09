@@ -1,7 +1,7 @@
 ---
 title: "Liste de listes dans l'Activity"
 description: "Organise une liste de listes en faisant glisser ses lignes, ou crées-en une depuis l'accueil du salon."
-fonte: 52256cf967c9
+fonte: ecd56719dd1f
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** les rassemble en un seul endroit, seules ou en groupes, avec l'avancement de chacune. Dans l'Activity, tu l'organises sans rien écrire : tu fais glisser ses lignes à leur place. Pour la lire, le message du salon suffit : voir [Liste de listes dans le salon](/docs/lists-of-lists/).

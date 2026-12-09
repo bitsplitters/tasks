@@ -1,7 +1,7 @@
 ---
 title: "Lista de listas en la Activity"
 description: "Ordena una lista de listas arrastrando sus líneas, o crea una desde el inicio del canal."
-fonte: 52256cf967c9
+fonte: ecd56719dd1f
 ---
 
 Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** las reúne en un solo lugar, sueltas o en grupos, con cuánto está hecho en cada una. En la Activity la ordenas sin escribir: arrastras sus líneas a su lugar. Para leerla basta con el mensaje del canal: consulta [Lista de listas en el canal](/docs/lists-of-lists/).

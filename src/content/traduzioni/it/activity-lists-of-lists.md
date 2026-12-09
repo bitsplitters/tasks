@@ -1,7 +1,7 @@
 ---
 title: Lista di liste nell'Activity
 description: Disponi una lista di liste trascinando le sue righe, oppure creane una dalla home del canale.
-fonte: 52256cf967c9
+fonte: ecd56719dd1f
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** le raccoglie in un posto solo, da sole o in gruppi, con quanto è fatto in ognuna. Nell'Activity la disponi senza scrivere: trascini le righe al loro posto. Per leggerla basta il messaggio nel canale: vedi [Lista di liste nel canale](/docs/lists-of-lists/).

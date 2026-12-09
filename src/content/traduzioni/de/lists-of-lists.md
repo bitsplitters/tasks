@@ -1,7 +1,7 @@
 ---
 title: "Liste von Listen im Kanal"
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: c43ea4bd6aa0
+fonte: 0261578cc97b
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](/docs/activity-lists-of-lists/) ordnest du sie an, indem du die Zeilen ziehst.

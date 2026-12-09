@@ -5,6 +5,7 @@ group: In the channel
 icons: [task_list]
 place: channel
 order: 4
+premium: true
 ---
 
 A team with many lists loses sight of them: each one lives in its own channel, and nobody sees the whole picture. A **list of lists** is one message that gathers them, alone or in groups, with how much of each is done. Each line takes you to its list in one click. In the [Activity](/docs/activity-lists-of-lists/) you arrange it by dragging the lines.
