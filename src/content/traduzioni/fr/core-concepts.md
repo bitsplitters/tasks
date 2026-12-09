@@ -1,7 +1,7 @@
 ---
 title: "Concepts de base"
 description: "Une liste à deux endroits, le vocabulaire de TTM (tâches, groupes, propriétaires, tags, rappels) et les permissions qu'il demande."
-fonte: 0017bed6afe2
+fonte: 2ee34f970045
 ---
 
 Quelques termes reviennent dans toute l'app. Apprends-les une fois et le reste devient clair.
@@ -62,7 +62,7 @@ Dans le salon, tu coches ou décoches une tâche dans le [menu de cochage](/docs
 
 Toute autre personne reçoit un refus que seule elle voit, et rien ne change. La règle vaut aussi pour les sous-tâches : tu ne peux pas cocher ou décocher un groupe si cela change une sous-tâche qui appartient à quelqu'un d'autre. Toute personne qui peut utiliser la liste peut cocher une tâche sans propriétaire.
 
-## Propriétaire ou tag<img class="inline-ic" src="/icons/owner.png" alt="" /><img class="inline-ic" src="/icons/tag.png" alt="" />
+## Propriétaire<img class="inline-ic" src="/icons/owner.png" alt="" /> ou tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 Les deux se ressemblent mais font des choses différentes :
 

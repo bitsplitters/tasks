@@ -1,7 +1,7 @@
 ---
 title: "Grundbegriffe"
 description: "Eine Liste an zwei Orten, das Vokabular von TTM (Aufgaben, Gruppen, Besitzer, Tags, Erinnerungen) und die Berechtigungen, die es anfragt."
-fonte: 0017bed6afe2
+fonte: 2ee34f970045
 ---
 
 Ein paar Begriffe tauchen in der ganzen App auf. Lerne sie einmal, und alles andere fügt sich zusammen.
@@ -62,7 +62,7 @@ Im Kanal hakst du eine Aufgabe im [Abhak-Menü](/docs/the-task-list/#the-check-s
 
 Alle anderen bekommen eine Ablehnung, die nur sie sehen, und nichts ändert sich. Die Regel gilt auch für Unteraufgaben: Du kannst eine Gruppe nicht abhaken oder wieder öffnen, wenn sich dabei eine Unteraufgabe ändert, die jemand anderem gehört. Eine Aufgabe ohne Besitzer kann jede Person abhaken, die die Liste benutzen darf.
 
-## Besitzer oder Tag<img class="inline-ic" src="/icons/owner.png" alt="" /><img class="inline-ic" src="/icons/tag.png" alt="" />
+## Besitzer<img class="inline-ic" src="/icons/owner.png" alt="" /> oder Tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 Sie sehen ähnlich aus, haben aber unterschiedliche Aufgaben:
 

@@ -1,7 +1,7 @@
 ---
 title: Lavorare su una lista nell'Activity
 description: Le caselle, la prima riga, il pannello di un task (Trillo, Contenuto, Proprietario, Tag, Promemoria e Webhook) e chi sta modificando che cosa.
-fonte: ca493f6ed684
+fonte: c354edae2b8f
 ---
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
@@ -141,7 +141,7 @@ Una riga sotto il testo spiega come aggiungere qualcuno di nuovo e rimanda a [Mo
 
 La lista è bloccata per gli altri dal momento in cui si apre finché non salvi o annulli: **Annulla**, la ✕ e un tocco fuori la sbloccano. Si chiude da sola dopo 30 secondi senza attività. Se il testo non si può salvare, i problemi compaiono sotto: vedi [Quando il testo non si può salvare](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
-## Pulisci la lista e Riapri tutti<img class="inline-ic" src="/icons/clean.png" alt="" /><img class="inline-ic" src="/icons/reopen.png" alt="" />
+## Pulisci la lista<img class="inline-ic" src="/icons/clean.png" alt="" /> e Riapri tutti<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
   <img alt="La lista con due task spuntati, 1 Prenotare i canali vocali e 2.1 Raccogliere le iscrizioni. Il puntatore è su Pulisci la lista, il terzo pulsante della prima riga. Poi la finestra Pulisci la lista: Tolgo i 2 task completati di Torneo del sabato? Sotto: Nel riepilogo di fine sessione resta quanti task hai tolto. In fondo ci sono Annulla e Pulisci, in rosso." />

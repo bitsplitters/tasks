@@ -1,7 +1,7 @@
 ---
 title: "Trabalhando em uma lista na Activity"
 description: "As caixas, a primeira linha, o painel de uma tarefa (Chamar a atenção, Conteúdo, Proprietário, Tag, Lembrete e Webhook) e quem está editando o quê."
-fonte: ca493f6ed684
+fonte: c354edae2b8f
 ---
 
 Dentro da Activity, a lista é uma página própria: uma caixa na frente de cada tarefa, uma linha de botões no alto e um painel para cada tarefa. As regras são as do canal: proprietários, configurações do servidor, limites do plano. O que cada recurso faz: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/), [Ações da lista](/docs/list-actions/).
@@ -141,7 +141,7 @@ Uma linha embaixo do texto diz como adicionar alguém novo e leva a [Editando um
 
 A lista fica bloqueada para os outros desde o momento em que abre até você salvar ou cancelar: **Cancelar**, o ✕ e um toque fora a desbloqueiam. Ela fecha sozinha depois de 30 segundos sem atividade. Se o texto não pode ser salvo, os problemas aparecem embaixo dele: veja [Quando o texto não pode ser salvo](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
-## Limpar a lista e Reabrir tudo<img class="inline-ic" src="/icons/clean.png" alt="" /><img class="inline-ic" src="/icons/reopen.png" alt="" />
+## Limpar a lista<img class="inline-ic" src="/icons/clean.png" alt="" /> e Reabrir tudo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
   <img alt="A lista com duas tarefas marcadas, 1 Reservar os canais de voz e 2.1 Coletar as inscrições. O ponteiro está em Limpar a lista, o terceiro botão da primeira linha. Depois a janela Limpar a lista: Removo as 2 tarefas concluídas de Torneio de sábado? Embaixo: O resumo do fim da sessão mostra quantas tarefas você removeu. No fim, Cancelar e Limpar, em vermelho." />

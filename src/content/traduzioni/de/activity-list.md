@@ -1,7 +1,7 @@
 ---
 title: "An einer Liste in der Activity arbeiten"
 description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser, Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
-fonte: ca493f6ed684
+fonte: c354edae2b8f
 ---
 
 In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
@@ -141,7 +141,7 @@ Eine Zeile unter dem Text sagt, wie man jemand Neuen hinzufügt, und verlinkt au
 
 Die Liste ist für die anderen gesperrt, ab dem Moment, in dem sie sich öffnet, bis du speicherst oder abbrichst: **Abbrechen**, das ✕ und ein Tippen außerhalb entsperren sie. Das Fenster schließt sich von selbst nach 30 Sekunden ohne Aktivität. Lässt sich der Text nicht speichern, erscheinen die Probleme darunter: Siehe [Wenn der Text sich nicht speichern lässt](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
-## Liste bereinigen und Alle wieder öffnen<img class="inline-ic" src="/icons/clean.png" alt="" /><img class="inline-ic" src="/icons/reopen.png" alt="" />
+## Liste bereinigen<img class="inline-ic" src="/icons/clean.png" alt="" /> und Alle wieder öffnen<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
   <img alt="Die Liste mit zwei abgehakten Aufgaben, 1 Die Sprachkanäle buchen und 2.1 Die Anmeldungen sammeln. Der Zeiger steht auf Liste bereinigen, dem dritten Button der ersten Reihe. Dann das Fenster Liste bereinigen: Soll ich die 2 erledigten Aufgaben aus Samstagsturnier entfernen? Darunter: In der Zusammenfassung am Ende der Sitzung steht, wie viele Aufgaben du entfernt hast. Unten Abbrechen und Bereinigen, in Rot." />

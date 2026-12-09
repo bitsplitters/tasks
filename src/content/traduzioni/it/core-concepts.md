@@ -1,7 +1,7 @@
 ---
 title: Concetti di base
 description: Una lista in due posti, il vocabolario di TTM (task, gruppi, proprietari, tag, promemoria) e i permessi che chiede.
-fonte: 0017bed6afe2
+fonte: 2ee34f970045
 ---
 
 Alcuni termini ricorrono in tutta l'app. Imparali una volta e il resto va a posto da solo.
@@ -62,7 +62,7 @@ Nel canale spunti o despunti un task nel [menu di spunta](/docs/the-task-list/#t
 
 Chiunque altro riceve un rifiuto che vede solo lui e non cambia nulla. La regola vale anche per i subtask: non puoi spuntare o despuntare un gruppo se questo cambia un subtask che appartiene a qualcun altro. Chiunque possa usare la lista può spuntare un task senza proprietario.
 
-## Proprietario o tag<img class="inline-ic" src="/icons/owner.png" alt="" /><img class="inline-ic" src="/icons/tag.png" alt="" />
+## Proprietario<img class="inline-ic" src="/icons/owner.png" alt="" /> o tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 Sembrano simili ma hanno compiti diversi:
 

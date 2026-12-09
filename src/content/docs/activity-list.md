@@ -143,7 +143,7 @@ A line under the text says how to add someone new, and links to [Editing a list 
 
 The list is locked for the others from the moment it opens until you save or cancel: **Cancel**, the ✕ and a tap outside unlock it. It closes by itself after 30 seconds without activity. If the text can't be saved, the problems show under it: see [When the text can't be saved](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
-## Clean the list and Reopen all<img class="inline-ic" src="/icons/clean.png" alt="" /><img class="inline-ic" src="/icons/reopen.png" alt="" />
+## Clean the list<img class="inline-ic" src="/icons/clean.png" alt="" /> and Reopen all<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
   <img alt="The list with two tasks ticked, 1 Book the voice channels and 2.1 Collect the sign-ups. The pointer is on Clean the list, the third button of the first row. Then the window Clean the list: Remove the 2 completed tasks of Saturday tournament? Under it: The summary at the end of the session records how many tasks you removed. At the bottom, Cancel and Clean, in red." />

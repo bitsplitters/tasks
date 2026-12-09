@@ -1,7 +1,7 @@
 ---
 title: "Conceitos básicos"
 description: "Uma lista em dois lugares, o vocabulário do TTM — tarefas, grupos, proprietários, tags, lembretes — e as permissões que ele pede."
-fonte: 0017bed6afe2
+fonte: 2ee34f970045
 ---
 
 Alguns termos aparecem em todo o app. Aprenda-os uma vez e o resto se encaixa.
@@ -62,7 +62,7 @@ No canal você marca ou desmarca uma tarefa no [seletor de marcação](/docs/the
 
 Qualquer outra pessoa recebe uma recusa que só ela vê, e nada muda. A regra vale também para subtarefas: você não pode marcar nem desmarcar um grupo se isso mudar uma subtarefa que pertence a outra pessoa. Qualquer pessoa que possa usar a lista pode marcar uma tarefa sem proprietário.
 
-## Proprietário vs. tag<img class="inline-ic" src="/icons/owner.png" alt="" /><img class="inline-ic" src="/icons/tag.png" alt="" />
+## Proprietário<img class="inline-ic" src="/icons/owner.png" alt="" /> vs. tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 Parecem iguais, mas têm funções diferentes:
 

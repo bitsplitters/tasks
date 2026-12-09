@@ -63,7 +63,7 @@ In the channel you tick or untick a task in the [check selector](/docs/the-task-
 
 Anyone else gets a refusal that only they see, and nothing changes. The rule covers subtasks too: you can't tick or untick a group if that changes a subtask that belongs to someone else. Anyone who can use the list can tick a task without an owner.
 
-## Owner vs. tag<img class="inline-ic" src="/icons/owner.png" alt="" /><img class="inline-ic" src="/icons/tag.png" alt="" />
+## Owner<img class="inline-ic" src="/icons/owner.png" alt="" /> vs. tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 These look similar but do different jobs:
 
