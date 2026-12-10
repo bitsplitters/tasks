@@ -1,7 +1,7 @@
 ---
 title: "Die Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: 65d9df36c111
+fonte: 841686c31343
 ---
 
 Probiere den Activity-Modus: flüssiger und frei von den Grenzen der Textkanäle, ideal für längere oder gemeinsame Arbeitssitzungen.
@@ -59,7 +59,7 @@ Wenn du vom **App-Launcher** oder aus einem **Sprachanruf** startest (siehe [Vie
 
 Der Button **Startseite** <img class="inline-ic" src="/icons/home.png" alt="" /> oben links in jeder Liste bringt dich dorthin zurück.
 
-Oben rechts, hier und in jeder Liste, öffnet **News** <img class="inline-ic" src="/icons/news.png" alt="" /> die letzte Neuigkeit von TTM. Solange du sie nicht gelesen hast, läuft ein Komet um den Button. Ist auf dem Gerät «Bewegung reduzieren» aktiv, bleibt der Rand erleuchtet und steht still.
+Oben rechts, hier und in jeder Liste, öffnet **News** <img class="inline-ic" src="/icons/news.png" alt="" /> die letzte Neuigkeit von TTM. Solange du sie nicht gelesen hast, läuft ein Komet um den Button. Ist auf dem Gerät «Bewegung reduzieren» aktiv, bleibt der Rand erleuchtet und steht still. Unter der Neuigkeit öffnet **Discord-Server** unseren Support-Server.
 
 ## Zurück in den Kanal
 

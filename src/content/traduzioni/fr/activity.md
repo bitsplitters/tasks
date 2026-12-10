@@ -1,7 +1,7 @@
 ---
 title: "L'Activity"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 65d9df36c111
+fonte: 841686c31343
 ---
 
 Essaie le mode Activity : plus fluide et libéré des limites des salons textuels, idéal pour les sessions de travail longues ou collaboratives.
@@ -59,7 +59,7 @@ Quand tu pars du **Lanceur d'applications** ou d'un **appel vocal** (voir [Quatr
 
 Le bouton **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" />, en haut à gauche de chaque liste, te ramène là.
 
-En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM. Tant que tu ne l'as pas lue, une comète tourne autour du bouton. Avec le réglage « réduire les animations » de l'appareil, la bordure reste allumée et immobile.
+En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM. Tant que tu ne l'as pas lue, une comète tourne autour du bouton. Avec le réglage « réduire les animations » de l'appareil, la bordure reste allumée et immobile. Sous la nouveauté, **Serveur Discord** ouvre notre serveur d'assistance.
 
 ## Retour dans le salon
 
