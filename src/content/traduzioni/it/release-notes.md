@@ -28,7 +28,7 @@ Released 2026-12-01
 
 ### Bug risolti
 
-- **Le date di Discord non spariscono più** — una data di Discord incollata nel testo di un task, per esempio `<t:1765213200:F>`, diventa la data scritta col fuso di chi salva invece di sparire. Succede anche in un file importato con `/create-list`. Vedi [Link ed emoji per nome](/docs/writing-a-list/#links-and-emoji-by-name).
+- **Le date di Discord non spariscono più** — una data di Discord incollata nel testo di un task, per esempio `<t:1765213200:F>`, diventa la data scritta col fuso di chi salva invece di sparire. Succede anche in un file importato con `/crea-lista`. Vedi [Link ed emoji per nome](/docs/writing-a-list/#links-and-emoji-by-name).
 
 ## 2.7.0 — Taggarti con un click
 

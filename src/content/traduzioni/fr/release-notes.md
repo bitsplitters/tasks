@@ -28,7 +28,7 @@ Released 2026-12-01
 
 ### Bugs corrigés
 
-- **Les dates Discord ne disparaissent plus** — une date Discord collée dans le texte d'une tâche, par exemple `<t:1765213200:F>`, devient la date écrite avec le fuseau de la personne qui enregistre, au lieu de disparaître. C'est pareil dans un fichier importé avec `/create-list`. Voir [Liens et emojis par leur nom](/docs/writing-a-list/#links-and-emoji-by-name).
+- **Les dates Discord ne disparaissent plus** — une date Discord collée dans le texte d'une tâche, par exemple `<t:1765213200:F>`, devient la date écrite avec le fuseau de la personne qui enregistre, au lieu de disparaître. C'est pareil dans un fichier importé avec `/creer-liste`. Voir [Liens et emojis par leur nom](/docs/writing-a-list/#links-and-emoji-by-name).
 
 ## 2.7.0 — T'ajouter aux tags en un clic
 

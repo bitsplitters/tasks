@@ -28,7 +28,7 @@ Released 2026-12-01
 
 ### Behobene Fehler
 
-- **Discord-Daten verschwinden nicht mehr** — ein Discord-Datum im Text einer Aufgabe, etwa `<t:1765213200:F>`, wird zum geschriebenen Datum mit der Zeitzone dessen, der speichert, statt zu verschwinden. Das gilt auch für eine mit `/create-list` importierte Datei. Siehe [Links und Emojis per Name](/docs/writing-a-list/#links-and-emoji-by-name).
+- **Discord-Daten verschwinden nicht mehr** — ein Discord-Datum im Text einer Aufgabe, etwa `<t:1765213200:F>`, wird zum geschriebenen Datum mit der Zeitzone dessen, der speichert, statt zu verschwinden. Das gilt auch für eine mit `/liste-erstellen` importierte Datei. Siehe [Links und Emojis per Name](/docs/writing-a-list/#links-and-emoji-by-name).
 
 ## 2.7.0 — Mit einem Klick dabei
 

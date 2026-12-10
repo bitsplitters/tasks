@@ -23,10 +23,10 @@ Dieser Button lädt Team Tasks Manager auf deinen Server ein. Behalte die Berech
 Tippe `/` in das Nachrichtenfeld und wähle den Befehl, oder fang an, seinen Namen zu tippen:
 
 ```
-/create-list
+/liste-erstellen
 ```
 
-Ist dein Discord in einer anderen Sprache, hat der Befehl einen übersetzten Namen: Auf Deutsch heißt er `/liste-erstellen`. Alle Namen stehen in der [Befehlsreferenz](/docs/commands/#command-names-in-your-language).
+Ist dein Discord in einer anderen Sprache, hat der Befehl einen übersetzten Namen: Auf Englisch heißt er `/create-list`. Alle Namen stehen in der [Befehlsreferenz](/docs/commands/#command-names-in-your-language).
 
 TTM antwortet mit einer kurzen Erklärung, wie man eine Liste schreibt, und einem Button **Erstelle deine Liste**.
 

@@ -28,7 +28,7 @@ Released 2026-12-01
 
 ### Bugs corrigidos
 
-- **As datas do Discord não somem mais** — uma data do Discord colada no texto de uma tarefa, como `<t:1765213200:F>`, vira a data escrita com o fuso horário de quem salva, em vez de sumir. O mesmo vale para um arquivo importado com `/create-list`. Veja [Links e emojis pelo nome](/docs/writing-a-list/#links-and-emoji-by-name).
+- **As datas do Discord não somem mais** — uma data do Discord colada no texto de uma tarefa, como `<t:1765213200:F>`, vira a data escrita com o fuso horário de quem salva, em vez de sumir. O mesmo vale para um arquivo importado com `/criar-lista`. Veja [Links e emojis pelo nome](/docs/writing-a-list/#links-and-emoji-by-name).
 
 ## 2.7.0 — Entre nas tags com um clique
 

@@ -28,7 +28,7 @@ Released 2026-12-01
 
 ### Errores corregidos
 
-- **Las fechas de Discord ya no desaparecen** — una fecha de Discord pegada en el texto de una tarea, como `<t:1765213200:F>`, se convierte en la fecha escrita con la zona horaria de quien guarda, en vez de desaparecer. Pasa lo mismo en un archivo importado con `/create-list`. Consulta [Enlaces y emojis por nombre](/docs/writing-a-list/#links-and-emoji-by-name).
+- **Las fechas de Discord ya no desaparecen** — una fecha de Discord pegada en el texto de una tarea, como `<t:1765213200:F>`, se convierte en la fecha escrita con la zona horaria de quien guarda, en vez de desaparecer. Pasa lo mismo en un archivo importado con `/crear-lista`. Consulta [Enlaces y emojis por nombre](/docs/writing-a-list/#links-and-emoji-by-name).
 
 ## 2.7.0 — Agrégate con un clic
 
