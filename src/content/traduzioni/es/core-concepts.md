@@ -1,7 +1,7 @@
 ---
 title: "Conceptos básicos"
 description: "Una lista en dos lugares, el vocabulario de TTM (tareas, grupos, propietarios, etiquetas, recordatorios) y los permisos que pide."
-fonte: b5aa43a976cc
+fonte: da86f4eb1974
 ---
 
 Unos cuantos términos aparecen por toda la app. Apréndelos una vez y todo lo demás encaja.
@@ -81,7 +81,7 @@ Lo predeterminado es un solo aviso, y con el plan Free es el único tipo. Los re
 
 ## Notificaciones e historial
 
-Cuando se crea una lista, o se marca o desmarca una tarea, TTM puede publicar una notificación y, si lo activas, registrar cada acción en un **hilo del historial** dedicado. La notificación de una lista nueva puede mencionar a los propietarios de sus tareas, para que se enteren.
+Cuando se crea una lista, o se marca o desmarca una tarea, TTM puede publicar una notificación y, si lo activas, registrar cada acción en un **hilo del historial** dedicado, junto a la lista o en un canal que elijas. La notificación de una lista nueva puede mencionar a los propietarios de sus tareas, para que se enteren.
 
 Los cambios hechos en la Activity llegan como un único resumen, cuando la lista vuelve al canal. Cuánto ruido quieres depende por completo de ti: consulta [/config app](/docs/configuration/).
 
@@ -109,8 +109,8 @@ Cuando invitas al bot, Discord muestra los permisos que pide. Para qué sirve ca
 | Enviar mensajes | Publicar y actualizar la lista |
 | Insertar enlaces | Mostrar la lista como un embed enriquecido |
 | Gestionar mensajes | Borrar las notificaciones antiguas del propio bot, para que el canal siga siendo legible |
-| Crear hilos públicos | Crear el hilo opcional del historial, en canales de texto |
-| Gestionar webhooks | Escribir en el hilo del historial, en canales de texto |
+| Crear hilos públicos | Crear el hilo opcional del historial: en el canal de la lista, o en el canal del historial si has elegido uno |
+| Gestionar webhooks | Escribir en el hilo del historial, en el mismo canal |
 | Conectar | Publicar la lista en el chat de un canal de voz |
 | Adjuntar archivos | Ofrecer la descarga de la lista |
 | Leer el historial de mensajes | Mantener la lista sincronizada |
@@ -118,6 +118,8 @@ Cuando invitas al bot, Discord muestra los permisos que pide. Para qué sirve ca
 | Gestionar roles | Crear el rol que hace propietarias de una tarea a varias personas (Premium) |
 | Usar emojis externos | Mostrar los iconos propios del bot en botones y listas |
 
-**En un canal de voz** una lista vive en el chat del canal, que no tiene historial, y TTM necesita *Conectar* para publicar allí: consulta [Canales de voz](/docs/known-limits/#voice-channels).
+**Con un canal del historial**, o con el historial desactivado, los canales de las listas no necesitan *Crear hilos públicos* ni *Gestionar webhooks*: consulta [Seguimiento del historial](/docs/configuration/#history-tracking).
+
+**En un canal de voz** una lista vive en el chat del canal, que no tiene hilos, y TTM necesita *Conectar* para publicar allí: consulta [Canales de voz](/docs/known-limits/#voice-channels).
 
 <div class="callout"><div class="callout-t">Conviene saber</div>Puedes concederlos más tarde desde <em>Ajustes del servidor → Roles → Team Tasks Manager</em>, o por canal desde los ajustes de permisos del canal. <em>Gestionar roles</em> es la excepción: solo funciona en el rol del bot, no por canal.</div>

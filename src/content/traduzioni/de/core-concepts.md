@@ -1,7 +1,7 @@
 ---
 title: "Grundbegriffe"
 description: "Eine Liste an zwei Orten, das Vokabular von TTM (Aufgaben, Gruppen, Besitzer, Tags, Erinnerungen) und die Berechtigungen, die es anfragt."
-fonte: b5aa43a976cc
+fonte: da86f4eb1974
 ---
 
 Ein paar Begriffe tauchen in der ganzen App auf. Lerne sie einmal, und alles andere fügt sich zusammen.
@@ -81,7 +81,7 @@ Ein einzelner Ping ist der Standard, und im Free-Tarif ist er die einzige Art. W
 
 ## Benachrichtigungen und Verlauf
 
-Wenn eine Liste erstellt oder eine Aufgabe abgehakt oder wieder geöffnet wird, kann TTM eine Benachrichtigung posten und, wenn du es einschaltest, jede Aktion in einem eigenen **Verlaufs-Thread** festhalten. Die Benachrichtigung zu einer neuen Liste kann die Besitzer ihrer Aufgaben erwähnen, damit sie davon erfahren.
+Wenn eine Liste erstellt oder eine Aufgabe abgehakt oder wieder geöffnet wird, kann TTM eine Benachrichtigung posten und, wenn du es einschaltest, jede Aktion in einem eigenen **Verlaufs-Thread** festhalten, neben der Liste oder in einem Kanal deiner Wahl. Die Benachrichtigung zu einer neuen Liste kann die Besitzer ihrer Aufgaben erwähnen, damit sie davon erfahren.
 
 Änderungen in der Activity kommen als eine einzige Zusammenfassung, wenn die Liste in den Kanal zurückkehrt. Wie viele Benachrichtigungen du willst, entscheidest allein du: siehe [/config app](/docs/configuration/).
 
@@ -109,8 +109,8 @@ Wenn du den Bot einlädst, zeigt Discord die Berechtigungen, die er anfragt. Wof
 | Nachrichten senden | Die Liste posten und aktualisieren |
 | Links einbetten | Die Liste als Embed darstellen |
 | Nachrichten verwalten | Ältere Benachrichtigungen des Bots entfernen, damit der Kanal lesbar bleibt |
-| Öffentliche Threads erstellen | Den optionalen Verlaufs-Thread in Textkanälen erstellen |
-| Webhooks verwalten | In den Verlaufs-Thread schreiben, in Textkanälen |
+| Öffentliche Threads erstellen | Den optionalen Verlaufs-Thread erstellen: im Kanal der Liste oder im Verlaufskanal, wenn du einen gewählt hast |
+| Webhooks verwalten | In den Verlaufs-Thread schreiben, im selben Kanal |
 | Verbinden | Die Liste im Chat eines Sprachkanals posten |
 | Dateien anhängen | Den Download der Liste bereitstellen |
 | Nachrichtenverlauf lesen | Die Liste synchron halten |
@@ -118,6 +118,8 @@ Wenn du den Bot einlädst, zeigt Discord die Berechtigungen, die er anfragt. Wof
 | Rollen verwalten | Die Rolle erstellen, die mehrere Personen zum Besitzer einer Aufgabe macht (Premium) |
 | Externe Emojis verwenden | Die eigenen Icons des Bots auf Buttons und in Listen zeigen |
 
-**In einem Sprachkanal** lebt eine Liste im Chat des Kanals, der keinen Verlauf hat, und TTM braucht *Verbinden*, um dort zu posten: siehe [Sprachkanäle](/docs/known-limits/#voice-channels).
+**Mit einem Verlaufskanal** oder bei ausgeschaltetem Verlauf brauchen die Kanäle der Listen weder *Öffentliche Threads erstellen* noch *Webhooks verwalten*: siehe [Verlaufsverfolgung](/docs/configuration/#history-tracking).
+
+**In einem Sprachkanal** lebt eine Liste im Chat des Kanals, der keine Threads hat, und TTM braucht *Verbinden*, um dort zu posten: siehe [Sprachkanäle](/docs/known-limits/#voice-channels).
 
 <div class="callout"><div class="callout-t">Gut zu wissen</div>Du kannst sie später unter <em>Servereinstellungen → Rollen → Team Tasks Manager</em> gewähren oder pro Kanal in den Berechtigungseinstellungen des Kanals. <em>Rollen verwalten</em> ist die Ausnahme: Sie gilt nur für die Rolle des Bots, nicht pro Kanal.</div>

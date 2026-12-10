@@ -14,7 +14,7 @@ import { batteria, conOwner, statoDellaBarra } from './regole.ts';
 import type { Domanda, Esito } from './regole.ts';
 import { contestoDelCanale } from './righe.ts';
 import { avviso, emoji, testo, testoDellaDomanda, testoDi } from './testi.ts';
-import { riquadroAvviso } from './ui/comune.ts';
+import { CROCE, FRECCIA, riquadroAvviso } from './ui/comune.ts';
 import { htmlIconaDiNews } from '../scene-news.ts';
 
 /**
@@ -291,8 +291,58 @@ function intestazioneAzioni(stato: Stato): string {
  * troncate coi puntini se non ci stanno, come in Discord.
  */
 function menuChiuso(voci: string[]): string {
-  return `<div class="ui-cfgmenu"><span class="sc-sel ui-cfgsel"><span>${escape(voci.join(', '))}</span>` +
-    `<svg class="sc-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="${CHEV}" fill="currentColor" /></svg></span></div>`;
+  return `<div class="ui-cfgmenu">${campoDelMenu(voci)}</div>`;
+}
+
+/** Il campo di un menu a tendina: le voci scelte e la freccia, che il CSS gira quando il menu è aperto. */
+function campoDelMenu(voci: string[]): string {
+  return `<span class="sc-sel ui-cfgsel"><span>${escape(voci.join(', '))}</span>` +
+    `<svg class="sc-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="${CHEV}" fill="currentColor" /></svg></span>`;
+}
+
+/**
+ * Il gruppo della cronologia di /config app nelle immagini del sito (config-history-channel; spec della cronologia in
+ * un canale, §17.8, nel repo team-tasks-manager). Senza, è chiuso su «Accanto a ogni lista», com'è di partenza. Con
+ * `menu`, il menu del modo è aperto. Con `canale`, la terza voce è scelta (ConfigUI.gruppoDellaCronologia): la riga di
+ * chi vede il canale, che il bot scrive per nome (CanaliDelleListe.nome), e sotto il menu del modo quello dei canali.
+ */
+export type CronologiaDelPannello = { menu: true } | { canale: string };
+
+/** Le voci del menu del modo nell'ordine del bot (ConfigSlctLoggingMode.getOptions): accanto, in un canale, spenta. */
+const VOCI_DELLA_CRONOLOGIA = ['1', '2', '0'] as const;
+
+/**
+ * Il menu del modo aperto su «Accanto a ogni lista»: il campo col bordo blu e la freccia in su, sotto le voci, ognuna
+ * col nome e sotto la descrizione, su una riga coi puntini, come in Discord. Le voci sono `cfg-log-<valore>`.
+ */
+function menuDellaCronologiaAperto(): string {
+  const voci = VOCI_DELLA_CRONOLOGIA.map((v) => `<div class="ui-scvoce ui-condesc" data-k="cfg-log-${v}" role="option" ` +
+    `aria-selected="${v === '1'}"><span class="ui-scnome">${escape(testo(`config.slct.log.${v}`))}</span>` +
+    `<span class="ui-scdesc">${escape(testo(`config.slct.log.${v}.description`))}</span></div>`).join('');
+  return `<div class="ui-cfgmenu" data-aperto>${campoDelMenu([testo('config.slct.log.1')])}` +
+    `<div class="ui-scmenu" data-k="cfg-log-voci" role="listbox">${voci}</div></div>`;
+}
+
+/**
+ * Il menu dei canali della cronologia chiuso sul canale scelto (ConfigUI.menuDeiCanali): l'etichetta col cancelletto,
+ * il nome e la ×, come quelle del menu di menzioni (ui/menzioni.ts).
+ */
+function menuDeiCanali(canale: string): string {
+  return '<div class="ui-cfgmenu" data-k="cfg-log-canali"><div class="ui-mzcampo" data-pieno><span class="ui-mztag">' +
+    `<span class="ui-mzhash">#</span><span class="ui-mztn">${escape(canale)}</span><span class="ui-mztx">${CROCE}</span>` +
+    `</span>${FRECCIA}</div></div>`;
+}
+
+/** Il gruppo della cronologia (`cfg-history`): il titolo, la descrizione, la riga se c'è, i menu. */
+function gruppoDellaCronologia(stato: Stato, cronologia?: CronologiaDelPannello): string {
+  const testoDelGruppo = (riga?: string) => td([testo('config.group.history.title'), testo('config.group.history.desc'),
+    ...(riga ? [riga] : [])].join('\n'), stato);
+  let corpo = testoDelGruppo() + menuChiuso([testo('config.slct.log.1')]);
+  if (cronologia && 'canale' in cronologia) {
+    corpo = testoDelGruppo(testo('config.group.history.visible', `#${cronologia.canale}`)) +
+      menuChiuso([testo('config.slct.log.2')]) + menuDeiCanali(cronologia.canale);
+  } else if (cronologia) corpo = testoDelGruppo() + menuDellaCronologiaAperto();
+  return `<div data-k="cfg-history">${corpo}</div>`;
 }
 
 /** Il fuso predefinito del bot (DEFAULT_TIMEZONE in compose.yaml): finché il server lo usa, /config app lo dice. */
@@ -304,10 +354,10 @@ const FUSO_PREDEFINITO = 'Europe/Rome';
  * push leggibili, le menzioni degli owner nelle liste nuove e la notifica delle news; nell'aspetto i completati
  * attenuati; i ricorrenti spenti ma nel piano, perché i limiti dei piani sono spenti (ttm.monetization.gates-enabled).
  * `fuso` è quello del server con lo scarto di adesso, «Europe/Rome +01:00» (ConfigUI.etichettaDelFuso): se è il
- * predefinito del bot, sotto «Current» c'è la sua nota. La demo non lo mostra: lo usano le immagini del sito
- * (src/video/SchermateFunzioni.astro).
+ * predefinito del bot, sotto «Current» c'è la sua nota. `cronologia` cambia il gruppo della cronologia
+ * (CronologiaDelPannello). La demo non lo mostra: lo usano le immagini del sito (src/video/SchermateFunzioni.astro).
  */
-export function htmlDelPannelloDiConfig(stato: Stato, fuso: string): string {
+export function htmlDelPannelloDiConfig(stato: Stato, fuso: string, cronologia?: CronologiaDelPannello): string {
   const gruppo = (chiave: string, voci: string[], titolo = testo(`config.group.${chiave}.title`)) =>
     td(`${titolo}\n${testo(`config.group.${chiave}.desc`)}`, stato) + menuChiuso(voci);
   const conPulsante = (md: string, t: Tasto) => `<div class="ui-voce">${td(md, stato)}${htmlDelTasto(t)}</div>`;
@@ -321,7 +371,7 @@ export function htmlDelPannelloDiConfig(stato: Stato, fuso: string): string {
     conPulsante(`${testo('config.group.tips.title')}\n${testo('config.group.tips.desc')}`,
       { id: 'tips', stile: 'verde', nome: testo('config.btn.tips.on') }) + LINEA +
     gruppo('notification', [testo('config.slct.notification.0')]) + LINEA +
-    gruppo('history', [testo('config.slct.log.1')]) + LINEA +
+    gruppoDellaCronologia(stato, cronologia) + LINEA +
     gruppo('behavior', ['push', 'mentions', 'news'].map((v) => testo(`config.slct.behavior.${v}`))) + LINEA +
     gruppo('appearance', [testo('config.slct.appearance.dimdone')]) + LINEA +
     gruppo('recurring', [testo('config.slct.recurring.0')],

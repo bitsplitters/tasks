@@ -62,7 +62,7 @@ For a list you are done with but want to keep as a record. The list **stays in t
 - it frees its place on your plan;
 - it no longer appears in this panel, because its data leaves TTM.
 
-The activity timeline stays where it is. Sealing cannot be undone: if you may want to reuse the list, download it before you seal it.
+The activity timeline stays where it is, next to the list or in the [history channel](/docs/configuration/#history-tracking). Sealing cannot be undone: if you may want to reuse the list, download it before you seal it.
 
 It is the same sealing you get from **Seal** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list.
 

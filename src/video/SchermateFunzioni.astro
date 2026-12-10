@@ -23,7 +23,8 @@ import { escape, markdown, type Contesto } from '../components/home/demo/markdow
 import {
   htmlDellAvvisoDelWebhook, htmlDellaConfermaDelleListe, htmlDellaHomeDiHelp, htmlDellaLegenda, htmlDellaListaDiListe,
   htmlDellaRicevuta, htmlDelPannello,
-  htmlDelPannelloDelleListe, htmlDelPannelloDelleNews, htmlDelPannelloDiConfig, htmlDelPonte, type RigaDelleListe,
+  htmlDelPannelloDelleListe, htmlDelPannelloDelleNews, htmlDelPannelloDiConfig, htmlDelPonte,
+  type CronologiaDelPannello, type RigaDelleListe,
 } from '../components/home/demo/messaggi.ts';
 import {
   ADESSO, COACHES, LEO, MIA, NOME_DEL_CANALE, PROPOSTO, SAM, ZONA, dataDelCanale, statoIniziale, webhookDellaDemo,
@@ -87,6 +88,13 @@ interface Puntata { prepara?: string; punta?: string; modo?: 'testo' | 'icona' }
 interface Taglio { sopra?: true; sotto?: string }
 /** Il fumetto della pagina dell'Activity (Bubble.tsx) sopra l'elemento `su`, col testo già in HTML. */
 interface Bolla { html: string; su: string }
+/**
+ * La finestra su un pezzo HTML, che altrimenti si vede intero: da 44 px sopra l'elemento `da` a `sotto` px sotto
+ * l'elemento `a`, 56 se non si dice, coi lati sfumati come nell'Activity tagliata. Per un gruppo in mezzo a un
+ * pannello lungo. Con meno dei 48 px della sfumatura il lato di sotto resta netto: un menu aperto che finisce lì non
+ * lascia intravedere la frase che copre.
+ */
+interface Finestra { da: string; a: string; sotto?: number }
 type Scena =
   | ({
     tipo: 'canale'; lista: Lista; nellActivity?: true; spazi?: true; pieni?: true; soloLista?: true; contesto?: Contesto;
@@ -94,7 +102,7 @@ type Scena =
     bloccataDa?: string;
   } & Puntata)
   | ({ tipo: 'activity'; lista: Lista; taglio?: Taglio; bolla?: Bolla } & Puntata)
-  | ({ tipo: 'html'; html: string; classe: string } & Omit<Puntata, 'prepara'>);
+  | ({ tipo: 'html'; html: string; classe: string; finestra?: Finestra } & Omit<Puntata, 'prepara'>);
 
 /** La modale da sola, senza il velo: la scena è la modale. */
 const modale = (m: Modale): Scena => ({ tipo: 'html', classe: 'sf-modale', html: htmlDellaModale(m, 1) });
@@ -379,6 +387,20 @@ const LISTE_DI_PROVA: Record<Lingua, [prova: string, bozza: string]> = {
   'es-419': ['Lista de prueba', 'Borrador'],
   'pt-BR': ['Lista de teste', 'Rascunho'],
 };
+
+/**
+ * Il canale della cronologia di config-history-channel, col nome che gli darebbe un server di quella lingua: il bot lo
+ * scrive col cancelletto (CanaliDelleListe.nome).
+ */
+const CANALE_DELLA_CRONOLOGIA: Record<Lingua, string> = {
+  en: 'history', it: 'cronologia', de: 'verlauf', fr: 'historique', 'es-ES': 'historial', 'es-419': 'historial',
+  'pt-BR': 'histórico',
+};
+
+/** /config app in un effimero, col fuso della demo e il suo scarto di adesso: il pannello intero e la cronologia. */
+const pannelloDiConfig = (cronologia?: CronologiaDelPannello) => htmlDellEffimero(
+  htmlDelPannelloDiConfig(statoIniziale(lista), `${ZONA} ${scrittaDelloScarto(ZONA)}`, cronologia));
+
 const listeDelServer: RigaDelleListe[] = [
   { id: '1182001', titolo: lista.titolo, azione: 'rigenera' },
   { id: '1182002', titolo: ALTRE_LISTE[lingua][0].titolo, azione: 'riposo' },
@@ -926,6 +948,23 @@ const COMPOSIZIONI: Composizione[] = [
     copre: 'puntatore',
   },
   {
+    // /config app › History tracking: il menu del modo aperto, col puntatore su «In a channel of your choice» → il
+    // gruppo col canale scelto, la riga di chi lo vede e, sotto il menu del modo, quello dei canali. In mezzo c'è la
+    // scelta del canale nel menu che appare: la dice l'alt. Una finestra sul gruppo, che sta a metà del pannello.
+    nome: 'config-history-channel',
+    a: {
+      tipo: 'html', classe: 'sf-effimero', html: pannelloDiConfig({ menu: true }),
+      finestra: { da: '[data-k="cfg-history"]', a: '[data-k="cfg-log-voci"]', sotto: 8 },
+      punta: '[data-k="cfg-log-2"] .ui-scnome', modo: 'testo',
+    },
+    b: {
+      tipo: 'html', classe: 'sf-effimero', html: pannelloDiConfig({ canale: CANALE_DELLA_CRONOLOGIA[lingua] }),
+      finestra: { da: '[data-k="cfg-history"]', a: '[data-k="cfg-log-canali"]' },
+    },
+    // Sul telefono la seconda resta sotto il menu aperto: lo coprirebbe ogni px oltre gli 8 che ha sotto.
+    copre: 4,
+  },
+  {
     // Core concepts › One list, two places: la stessa lista nel canale e nell'Activity, affiancate. Non è un clic. Sul
     // telefono la seconda copre solo il margine della prima: i comandi sotto la lista sono il modo di usarla nel canale.
     nome: 'concepts-two-places',
@@ -1117,7 +1156,7 @@ const QUADRI: Quadro[] = [
     // /config app: il pannello di un server appena arrivato, col fuso della demo e il suo scarto di adesso.
     nome: 'config-app',
     classe: 'sf-effimero sf-largo',
-    html: htmlDellEffimero(htmlDelPannelloDiConfig(statoIniziale(lista), `${ZONA} ${scrittaDelloScarto(ZONA)}`)),
+    html: pannelloDiConfig(),
   },
   {
     // /help: la Home, con la news della 2.8.0 letta, come nelle altre schermate.
@@ -1272,6 +1311,8 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
         overflow: hidden; border: 1px solid var(--dc-border); background: var(--dc-bg-chat);
       }
       .sf-attivita .sf-tagliata .sc-win { border-color: transparent; border-radius: 0; }
+      /* Un pezzo HTML in una finestra (Finestra): la scena tiene la sua cornice e lo taglia dentro. */
+      .sf-comp .scene.sf-tagliata { overflow: hidden; }
       .sf-tagliata[data-sopra]::before, .sf-tagliata[data-sotto]::after {
         content: ''; position: absolute; left: 0; right: 0; z-index: 9; height: 48px; pointer-events: none;
       }
@@ -1463,7 +1504,10 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
             <div class="scene"><ActivityScene lista={s.lista} lingua={lingua} /></div>
           </div>
         ) : (
-          <div data-ruolo={ruolo} data-punta={s.punta} data-modo={s.modo}>
+          <div
+            data-ruolo={ruolo} data-punta={s.punta} data-modo={s.modo}
+            data-finestra={s.finestra ? JSON.stringify(s.finestra) : undefined}
+          >
             <div class={`scene ${s.classe}`} set:html={s.html} />
           </div>
         ))}
@@ -1647,6 +1691,30 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
         win.style.marginTop = `${-da}px`;
       }
 
+      /**
+       * La finestra su un pezzo HTML (Finestra): il pezzo sale dentro la scena, che resta alta quanto serve, coi lati
+       * sfumati dell'Activity tagliata. Prima del puntatore, che si misura dopo.
+       */
+      function finestra(s: HTMLElement) {
+        if (!s.dataset.finestra) return;
+        const { da, a, sotto: margine = 56 } = JSON.parse(s.dataset.finestra) as { da: string; a: string; sotto?: number };
+        const scena = s.querySelector<HTMLElement>('.scene')!;
+        const pezzo = scena.firstElementChild as HTMLElement;
+        const misura = (sel: string) => {
+          const el = scena.querySelector<HTMLElement>(sel);
+          if (!el) throw new Error(`manca ${sel}`);
+          return el.getBoundingClientRect();
+        };
+        scena.classList.add('sf-tagliata');
+        scena.toggleAttribute('data-sopra', true);
+        scena.toggleAttribute('data-sotto', margine >= 48);
+        const cima = pezzo.getBoundingClientRect().top;
+        const sopra = misura(da).top - cima - 44;
+        const sotto = misura(a).bottom - cima + margine;
+        scena.style.height = `${sotto - sopra}px`;
+        pezzo.style.marginTop = `${-sopra}px`;
+      }
+
       /** Il fumetto (Bolla) sopra il suo elemento, centrato su di lui e dentro la scena, con la punta verso di lui. */
       function bolla(s: HTMLElement) {
         if (!s.dataset.bolla) return;
@@ -1752,6 +1820,7 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
               accendiNelCanale(chan!, acceso, secondo as Colore);
             } else throw new Error(`stato sconosciuto: ${p}`);
           }
+          finestra(s);
           if (!s.dataset.punta) continue;
           const bersaglio = s.querySelector<HTMLElement>(s.dataset.punta);
           if (!bersaglio) throw new Error(`manca ${s.dataset.punta}`);

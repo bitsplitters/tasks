@@ -1,7 +1,7 @@
 ---
 title: Limiti noti
 description: "I tetti su liste, task, promemoria e altro: la maggior parte viene da Discord stesso e come lavorarci dentro."
-fonte: b6f65d96b0e5
+fonte: 6eeea00ec0c4
 ---
 
 Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte dei limiti qui sotto non è una scelta di TTM. Vengono da Discord stesso. Per esempio: quanto può essere lungo un messaggio, quanti menu stanno in un messaggio. Dove un limite è di Discord, lo diciamo.
@@ -95,11 +95,13 @@ di errore cita lo stesso numero che leggi qui.
 
 ## La cronologia delle attività
 
-Quando la cronologia è accesa, TTM pubblica ogni azione in un thread accanto alla lista, tramite un webhook di Discord.
+Quando la cronologia è accesa, TTM pubblica ogni azione nel thread della lista, tramite un webhook di Discord. Il thread sta accanto alla lista, o nel canale della cronologia scelto in [`/config app`](/docs/configuration/#history-tracking).
 
-Discord permette **15 webhook per canale**, quindi TTM crea **un webhook per canale** e lo riusa per ogni lista di quel canale. Il nome e l'immagine che vedi su ogni messaggio sono impostati per messaggio, quindi visivamente non cambia niente.
+Discord permette **15 webhook per canale**, quindi TTM crea **un webhook per canale** e lo riusa per ogni lista di quel canale. Con un canale della cronologia, un solo webhook lì serve tutte le liste del server. Il nome e l'immagine che vedi su ogni messaggio sono impostati per messaggio, quindi visivamente non cambia niente.
 
-Se un canale ha già raggiunto i 15 di Discord (a causa di altri bot o integrazioni), la cronologia di una nuova lista non può partire. Liberane uno in **Impostazioni del canale → Integrazioni → Webhook**.
+Se un canale ha già raggiunto i 15 di Discord (a causa di altri bot o integrazioni), la cronologia di una nuova lista non può partire. Liberane uno in **Impostazioni del canale → Integrazioni → Webhook**. Il canale della cronologia TTM lo controlla quando lo scegli.
+
+Quando la cronologia passa in un canale, i webhook che TTM aveva creato nei canali delle liste restano lì, inutilizzati: TTM li riusa se torni ad **Accanto a ogni lista**. Per toglierli, elimina *TTM timeline* da **Impostazioni del canale → Integrazioni → Webhook** di ogni canale.
 
 ## L'Activity
 
@@ -112,13 +114,13 @@ Per lavorare su una lista di un altro canale, vai in quel canale e premi **Activ
 
 ## Canali vocali
 
-Le liste funzionano anche nella chat di un canale vocale, con una differenza: lì non hanno la [cronologia delle attività](#the-activity-timeline). La cronologia è un thread accanto alla lista e Discord non permette i thread nei canali vocali.
+Le liste funzionano anche nella chat di un canale vocale, con una differenza: accanto a loro non c'è la [cronologia delle attività](#the-activity-timeline), perché Discord non permette i thread nei canali vocali. Per dare loro una cronologia, scegli un canale della cronologia in [`/config app`](/docs/configuration/#history-tracking): lì vanno i thread di tutte le liste, vocali compresi.
 
 Tutto il resto funziona come in un canale di testo: i pulsanti, le notifiche, i promemoria, l'[Activity](/docs/activity/), **Clona**, **Download**, **Sigilla** ed **Elimina**.
 
-Quando la cronologia è accesa in [`/config app`](/docs/configuration/#history-tracking), chi crea una lista in un canale vocale riceve un breve messaggio su questo, visibile solo a lui; la lista di prova del Tutorial lo salta. Se ti serve la cronologia, crea la lista in un canale di testo, oppure copiala lì con **Clona**.
+Quando la cronologia è accesa accanto a ogni lista, chi crea una lista in un canale vocale riceve un breve messaggio su questo, visibile solo a lui; la lista di prova del Tutorial lo salta. Se ti serve la cronologia, un amministratore può scegliere un canale della cronologia. Oppure crea la lista in un canale di testo, o copiala lì con **Clona**.
 
-In un canale vocale TTM non ha bisogno di *Creare thread pubblici* e *Gestisci webhook*, che servono solo alla cronologia. Gli serve invece *Connettersi*: senza, TTM non può scrivere nella chat del canale vocale.
+In un canale vocale TTM non ha bisogno di *Crea thread pubblici* e *Gestisci webhook*, che servono solo alla cronologia. Gli serve invece *Connettersi*: senza, TTM non può scrivere nella chat del canale vocale.
 
 Discord dà *Connettersi* a tutti di default; se il tuo server lo toglie su un canale vocale, concedilo a TTM lì, altrimenti `/crea-lista` ti dice che manca.
 

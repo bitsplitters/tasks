@@ -1,7 +1,7 @@
 ---
 title: "Bekannte Grenzen"
 description: "Die Obergrenzen für Listen, Aufgaben, Erinnerungen und mehr: Die meisten kommen von Discord selbst, und so arbeitest du damit."
-fonte: b6f65d96b0e5
+fonte: 6eeea00ec0c4
 ---
 
 Team Tasks Manager arbeitet komplett innerhalb von Discord, deshalb sind die meisten Grenzen unten nicht die Entscheidung von TTM. Sie kommen von Discord selbst. Zum Beispiel: wie lang eine Nachricht sein darf, wie viele Menüs in eine Nachricht passen. Wo eine Grenze von Discord kommt, sagen wir es dazu.
@@ -95,11 +95,13 @@ nennt dieselbe Zahl, die du hier liest.
 
 ## Der Aktivitätsverlauf
 
-Wenn der Verlauf eingeschaltet ist, postet TTM jede Aktion über einen Discord-Webhook in einen Thread neben der Liste.
+Wenn der Verlauf eingeschaltet ist, postet TTM jede Aktion über einen Discord-Webhook in den Thread der Liste. Der Thread liegt neben der Liste oder im Verlaufskanal, der in [`/config app`](/docs/configuration/#history-tracking) gewählt wurde.
 
-Discord erlaubt **15 Webhooks pro Kanal**, deshalb erstellt TTM **einen Webhook pro Kanal** und nutzt ihn für jede Liste in diesem Kanal weiter. Name und Bild, die du bei jeder Nachricht siehst, werden pro Nachricht gesetzt, optisch ändert sich also nichts.
+Discord erlaubt **15 Webhooks pro Kanal**, deshalb erstellt TTM **einen Webhook pro Kanal** und nutzt ihn für jede Liste in diesem Kanal weiter. Mit einem Verlaufskanal bedient ein einziger Webhook dort alle Listen des Servers. Name und Bild, die du bei jeder Nachricht siehst, werden pro Nachricht gesetzt, optisch ändert sich also nichts.
 
-Hat ein Kanal die 15 von Discord schon erreicht (wegen anderer Bots oder Integrationen), kann der Verlauf einer neuen Liste nicht starten. Gib einen frei unter **Kanal bearbeiten → Integrationen → Webhooks**.
+Hat ein Kanal die 15 von Discord schon erreicht (wegen anderer Bots oder Integrationen), kann der Verlauf einer neuen Liste nicht starten. Gib einen frei unter **Kanal bearbeiten → Integrationen → Webhooks**. Den Verlaufskanal prüft TTM, wenn du ihn wählst.
+
+Wenn der Verlauf in einen Kanal umzieht, bleiben die Webhooks, die TTM in den Kanälen der Listen erstellt hat, dort ungenutzt: TTM verwendet sie wieder, wenn du zu **Neben jeder Liste** zurückkehrst. Um sie zu entfernen, lösche *TTM timeline* unter **Kanal bearbeiten → Integrationen → Webhooks** in jedem Kanal.
 
 ## Die Activity
 
@@ -112,11 +114,11 @@ Um an einer Liste aus einem anderen Kanal zu arbeiten, geh in diesen Kanal und d
 
 ## Sprachkanäle
 
-Listen funktionieren auch im Chat eines Sprachkanals, mit einem Unterschied: Dort haben sie keinen [Aktivitätsverlauf](#the-activity-timeline). Der Verlauf ist ein Thread neben der Liste, und Discord erlaubt in Sprachkanälen keine Threads.
+Listen funktionieren auch im Chat eines Sprachkanals, mit einem Unterschied: Neben ihnen gibt es keinen [Aktivitätsverlauf](#the-activity-timeline), weil Discord in Sprachkanälen keine Threads erlaubt. Um ihnen einen Verlauf zu geben, wähle einen Verlaufskanal in [`/config app`](/docs/configuration/#history-tracking): Dorthin gehen die Threads aller Listen, Sprachkanäle eingeschlossen.
 
 Alles andere funktioniert wie in einem Textkanal: die Buttons, Benachrichtigungen, Erinnerungen, die [Activity](/docs/activity/), **Klonen**, **Herunterladen**, **Versiegeln** und **Löschen**.
 
-Ist der Verlauf in [`/config app`](/docs/configuration/#history-tracking) eingeschaltet, bekommt jede Person, die eine Liste in einem Sprachkanal erstellt, eine kurze Nachricht dazu, die nur sie sehen kann; die Übungsliste des Tutorials überspringt sie. Wenn du den Verlauf brauchst, erstelle die Liste in einem Textkanal oder kopiere sie mit **Klonen** dorthin.
+Ist der Verlauf neben jeder Liste eingeschaltet, bekommt jede Person, die eine Liste in einem Sprachkanal erstellt, eine kurze Nachricht dazu, die nur sie sehen kann; die Übungsliste des Tutorials überspringt sie. Wenn du den Verlauf brauchst, kann ein Admin einen Verlaufskanal wählen. Oder erstelle die Liste in einem Textkanal oder kopiere sie mit **Klonen** dorthin.
 
 In einem Sprachkanal braucht TTM weder *Öffentliche Threads erstellen* noch *Webhooks verwalten*, die nur dem Verlauf dienen. Stattdessen braucht es *Verbinden*: Ohne diese Berechtigung kann TTM nicht im Chat des Sprachkanals schreiben.
 

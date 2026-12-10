@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Veja todas as listas do servidor, sele ou exclua as que você já terminou, ou traga de volta uma cuja mensagem foi excluída por engano."
-fonte: 3a0532e9e7d6
+fonte: eb60506fb4a2
 ---
 
 Execute o comando:
@@ -60,7 +60,7 @@ Para uma lista que você já terminou, mas quer guardar como registro. A lista *
 - ela libera a vaga dela no seu plano;
 - ela não aparece mais neste painel, porque os dados dela saem do TTM.
 
-A timeline de atividades fica onde está. Selar não pode ser desfeito: se você pode querer reutilizar a lista, baixe-a antes de selá-la.
+A timeline de atividades fica onde está, ao lado da lista ou no [canal do histórico](/docs/configuration/#history-tracking). Selar não pode ser desfeito: se você pode querer reutilizar a lista, baixe-a antes de selá-la.
 
 É a mesma selagem que você obtém com **Selar** no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista.
 

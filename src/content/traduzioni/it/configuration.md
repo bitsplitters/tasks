@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: 1a421d3579ff
+fonte: 8ffe5401f6f0
 ---
 
 Esegui il comando:
@@ -13,7 +13,7 @@ Esegui il comando:
 TTM apre un pannello privato con un riepilogo delle tue impostazioni attuali: prima il pulsante **Suggerimenti**, poi cinque menu a tendina e altri due pulsanti. Niente qui è definitivo — cambialo ogni volta che le esigenze del tuo team cambiano.
 
 <picture class="screen-steps" data-schermata="config-app">
-  <img alt="Il pannello privato di /config app, come su un server che ha appena aggiunto TTM: Configurazione, poi Suggerimenti con Attivi in verde. Sotto, Modalità notifica su Elimina tutte le notifiche tranne l'ultima, Tracciamento cronologia su Tracciamento notifiche attivato, Comportamento con Notifiche push leggibili, Menziona i proprietari nelle liste nuove e Notifica news, Aspetto delle liste con Task e liste completati in secondo piano, Promemoria ricorrenti, con l'emoji Premium, su Ricorrenti disattivati. In fondo Fuso orario, Attuale: Europe/Rome +01:00, col pulsante Fuso orario; poi Sincronizza permessi con Carica permessi." />
+  <img alt="Il pannello privato di /config app, come su un server che ha appena aggiunto TTM: Configurazione, poi Suggerimenti con Attivi in verde. Sotto, Modalità notifica su Elimina tutte le notifiche tranne l'ultima, Tracciamento cronologia su Accanto a ogni lista, Comportamento con Notifiche push leggibili, Menziona i proprietari nelle liste nuove e Notifica news, Aspetto delle liste con Task e liste completati in secondo piano, Promemoria ricorrenti, con l'emoji Premium, su Ricorrenti disattivati. In fondo Fuso orario, Attuale: Europe/Rome +01:00, col pulsante Fuso orario; poi Sincronizza permessi con Carica permessi." />
 </picture>
 
 Le impostazioni valgono per le liste nel canale e nell'[Activity](/docs/activity/) allo stesso modo. Dove una conta in un solo posto, o funziona in modo diverso nei due, la sua sezione lo dice.
@@ -27,7 +27,7 @@ I suggerimenti aiutano chi è nuovo in TTM, in quattro posti:
 - quando qualcuno esegue `/crea-lista`, una breve spiegazione su come scrivere una lista e un invito a provare la modalità Activity, con i pulsanti **Crea la tua lista** e **Tutorial**: la lista nuova prende il posto della spiegazione;
 - sotto ogni lista nel canale, una piccola riga che rimanda alla guida in Discord: *Non sai cosa fanno i pulsanti? Altro → Guida*, con un link a [La lista nel canale](/docs/the-task-list/);
 - sotto la lista nell'Activity, una riga che dice dove toccare: *Non sai da dove partire? Tocca una casella per spuntare un task, il suo testo per il resto.* Vedi [Lavorare su una lista nell'Activity](/docs/activity-list/);
-- in una lista nuova, la prima notifica nel canale finisce con una breve spiegazione: perché TTM pubblica le notifiche, cos'è il thread della cronologia e dove si impostano. Compare una volta per lista: vedi [Quando una lista viene creata](#when-a-list-is-created).
+- in una lista nuova, la prima notifica nel canale finisce con una breve spiegazione: perché TTM pubblica le notifiche, dove sta la cronologia e dove si impostano. Compare una volta per lista: vedi [Quando una lista viene creata](#when-a-list-is-created).
 
 Attivi di default: comodi mentre il team impara i pulsanti, facili da spegnere quando tutti li conoscono. Con i suggerimenti nascosti:
 
@@ -60,13 +60,29 @@ Una clonazione la pubblica nel canale nuovo e il canale della lista originale ri
 
 Con [Menziona i proprietari nelle liste nuove](#mention-owners-in-new-lists) attivo, la notifica menziona i proprietari dei task, quindi Discord li avvisa. Una lista creata nell'Activity li menziona nel riepilogo che la segue quando torna nel canale.
 
-Con i [Suggerimenti](#tips) attivi, la prima notifica di una lista nuova finisce con una spiegazione: perché TTM pubblica le notifiche e, con il tracciamento della cronologia attivo, cos'è il thread.
+Con i [Suggerimenti](#tips) attivi, la prima notifica di una lista nuova finisce con una spiegazione: perché TTM pubblica le notifiche e, con il tracciamento della cronologia attivo, dove sta la cronologia.
 
 Compare una volta per lista e solo se suggerimenti e notifiche erano entrambi attivi quando la lista è stata creata: un team che ne ha spento uno sa già come muoversi. Le liste create prima che arrivasse questa spiegazione non la mostrano.
 
 ## Tracciamento cronologia
 
-Quando è attivo, **ogni azione sulle tue liste viene registrata in un thread dedicato** e ottieni una traccia di chi ha fatto cosa e quando. Attivo di default. Il thread parte con la lista: la sua prima riga dice chi l'ha creata.
+Un thread per lista registra **ogni azione fatta sulla lista**: chi ha fatto cosa e quando. Il thread parte con la lista: la sua prima riga dice chi l'ha creata. Il menu a tendina sceglie dove vanno i thread:
+
+| Opzione | Dove vanno i thread |
+| :--- | :--- |
+| Accanto a ogni lista | Nel canale della lista. È la scelta predefinita. |
+| In un canale a scelta | Tutti in un canale testuale, vocali compresi. |
+| Disattivata | Da nessuna parte: le azioni sulle liste non vengono registrate. |
+
+Per usare un canale scegli **In un canale a scelta**, poi indica il canale nel menu che compare sotto. Finché non lo indichi non cambia niente. TTM controlla subito il canale: se lì non può aprire i thread, ti dice cosa manca e l'impostazione resta com'era.
+
+<picture class="screen-steps" data-schermata="config-history-channel">
+  <img alt="Il gruppo Tracciamento cronologia del pannello di /config app, col menu aperto su tre voci, ognuna con una riga sotto: Accanto a ogni lista, in grassetto, Un thread nel canale della lista, non nei vocali; In un canale a scelta, I thread di tutte le liste in un canale solo, vocali compresi, col puntatore sopra; Disattivata, Le azioni sulle liste non vengono registrate. Poi lo stesso gruppo, scelta la voce e indicato #cronologia nel menu che compare sotto: l'avviso Chi vede #cronologia vede la cronologia di tutte le liste, anche di quelle nei canali che non può aprire, il menu su In un canale a scelta e sotto il menu dei canali su #cronologia." />
+</picture>
+
+**Chi vede il canale della cronologia vede la cronologia di tutte le liste**, anche di quelle nei canali che non può aprire. Il pannello lo ricorda nel gruppo della cronologia: scegli un canale che vedono solo le persone giuste.
+
+Ogni lista si sposta alla sua prima azione. Apre il suo thread nel posto nuovo, col link al thread di prima, che resta dov'era. Nel canale della cronologia il thread porta il nome della lista e del suo canale. La sua prima riga ha il link alla lista. Tornare ad **Accanto a ogni lista** funziona allo stesso modo.
 
 ## Comportamento
 
@@ -154,7 +170,15 @@ Di default, solo i membri con il permesso *Gestisci server* possono usare `/conf
 
 ### Cronologia e canali vocali
 
-Le liste nei canali vocali non hanno un thread della cronologia, perché Discord non permette i thread lì: vedi [Canali vocali](/docs/known-limits/#voice-channels). Una sessione nell'Activity va nel thread per intero, una riga per modifica, quando la lista torna nel canale.
+Con **Accanto a ogni lista** le liste nei canali vocali non hanno un thread della cronologia, perché Discord non permette i thread lì: vedi [Canali vocali](/docs/known-limits/#voice-channels). Con un canale della cronologia ce l'hanno, come tutte le altre liste. Una sessione nell'Activity va nel thread per intero, una riga per modifica, quando la lista torna nel canale.
+
+### Il canale della cronologia
+
+Quando lo scegli, TTM controlla lì i suoi permessi: *Visualizza canale*, *Crea thread pubblici* e *Gestisci webhook*. Gli serve anche uno dei webhook del canale: Discord ne permette 15 per canale. I canali delle liste non hanno più bisogno dei due permessi dei thread: vedi [I permessi che chiede TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
+
+Se poi il canale viene cancellato, o TTM perde lì un permesso, le azioni sulle liste continuano a funzionare ma non vengono registrate. La cronologia non torna da sola accanto alle liste: un amministratore sceglie un altro canale, o sistema il permesso. Fino ad allora il gruppo della cronologia nel pannello dice cosa manca. TTM pubblica anche un avviso nel canale della cronologia, al massimo una volta l'ora; quando lì non può scrivere, lo dice a chi agisce su una lista, in un messaggio visibile solo a lui. Le azioni perse nel frattempo non si recuperano.
+
+**Sigilla** ed **Elimina** scrivono la loro ultima riga nel thread della lista, dovunque sia: non lo spostano.
 
 ### Menzioni nelle liste nuove
 

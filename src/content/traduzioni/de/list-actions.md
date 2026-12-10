@@ -1,7 +1,7 @@
 ---
 title: "Listenaktionen"
 description: "Bereinigen, Alle wieder öffnen, Klonen, Herunterladen, Versiegeln und Löschen — was jede Aktion mit der ganzen Liste macht und wo du sie findest."
-fonte: 0d754bb04ea0
+fonte: 55ea8dd35dc5
 ---
 
 Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zwei gibt es an beiden Orten, die anderen nur im Kanal.
@@ -99,7 +99,7 @@ Das Löschen lässt sich nicht rückgängig machen, und der Bot bittet dich vorh
 
 ### Klonen: Sonderfälle
 
-- Ein Klon in einem Sprachkanal hat keinen Aktivitätsverlauf: siehe [Sprachkanäle](/docs/known-limits/#voice-channels).
+- Ein Klon in einem Sprachkanal hat nur dann einen Aktivitätsverlauf, wenn dein Server einen Verlaufskanal gewählt hat: siehe [Sprachkanäle](/docs/known-limits/#voice-channels).
 - Ein Klon bekommt neue Erinnerungen, deshalb kann eine wiederkehrende Erinnerung abgelehnt werden: siehe [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders-and-the-plan).
 - Der Klon veröffentlicht seine eigene Benachrichtigung im neuen Kanal und kann die Besitzer seiner Aufgaben erwähnen: siehe [Wenn eine Liste erstellt wird](/docs/configuration/#when-a-list-is-created). Der Kanal der ursprünglichen Liste bekommt die übliche Benachrichtigung über den Klon, ohne Erwähnungen.
 - Ein Klon ist eine neue Liste: Er braucht einen freien Platz und darf nicht mehr Aufgaben haben, als dein Tarif erlaubt. Siehe [Was Premium freischaltet](/docs/premium/).

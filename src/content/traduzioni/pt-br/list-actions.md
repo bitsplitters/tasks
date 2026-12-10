@@ -1,7 +1,7 @@
 ---
 title: "Ações da lista"
 description: "Limpar, Reabrir tudo, Clonar, Download, Selar e Excluir: o que cada uma faz com a lista inteira e onde encontrá-la."
-fonte: 0d754bb04ea0
+fonte: 55ea8dd35dc5
 ---
 
 Estas ações agem sobre a **lista inteira**, nunca sobre uma única tarefa. Duas existem nos dois lugares; as outras, só no canal.
@@ -99,7 +99,7 @@ Excluir não pode ser desfeito, e o bot pede que você confirme antes.
 
 ### Clonar: casos particulares
 
-- Um clone em um canal de voz não tem a timeline de atividades: veja [Canais de voz](/docs/known-limits/#voice-channels).
+- Um clone em um canal de voz só tem a timeline de atividades se o seu servidor escolheu um canal do histórico: veja [Canais de voz](/docs/known-limits/#voice-channels).
 - Um clone recebe lembretes novos, então um lembrete recorrente pode ser recusado: veja [Lembretes repetidos](/docs/reminders/#repeating-reminders-and-the-plan).
 - O clone publica a própria notificação no canal novo e pode mencionar os proprietários das tarefas dele: veja [Quando uma lista é criada](/docs/configuration/#when-a-list-is-created). O canal da lista original recebe a notificação de sempre sobre o clone, sem menções.
 - Um clone é uma lista nova: precisa de uma vaga livre e não pode ter mais tarefas do que o seu plano permite. Veja [O que o Premium desbloqueia](/docs/premium/).

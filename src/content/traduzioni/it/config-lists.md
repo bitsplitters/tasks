@@ -1,7 +1,7 @@
 ---
 title: /config lists
 description: Guarda tutte le liste del server, sigilla o elimina quelle che hai finito, oppure recupera una lista il cui messaggio è stato eliminato per errore.
-fonte: 3a0532e9e7d6
+fonte: eb60506fb4a2
 ---
 
 Esegui il comando:
@@ -60,7 +60,7 @@ Per una lista che hai finito ma vuoi conservare come resoconto. La lista **resta
 - libera il suo posto nel tuo piano;
 - non compare più in questo pannello, perché i suoi dati lasciano TTM.
 
-La cronologia delle attività resta dov'è. Sigillare non si può annullare: se pensi di riusare la lista, scaricala prima di sigillarla.
+La cronologia delle attività resta dov'è, accanto alla lista o nel [canale della cronologia](/docs/configuration/#history-tracking). Sigillare non si può annullare: se pensi di riusare la lista, scaricala prima di sigillarla.
 
 È la stessa sigillatura che ottieni con **Sigilla** nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista.
 

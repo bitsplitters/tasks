@@ -101,7 +101,7 @@ Deleting can't be undone, and the bot asks you to confirm first.
 
 ### Clone: special cases
 
-- A clone in a voice channel has no activity timeline: see [Voice channels](/docs/known-limits/#voice-channels).
+- A clone in a voice channel has an activity timeline only if your server chose a history channel: see [Voice channels](/docs/known-limits/#voice-channels).
 - A clone gets new reminders, so a recurring reminder can be refused: see [Repeating reminders](/docs/reminders/#repeating-reminders-and-the-plan).
 - The clone posts its own notification in the new channel, and it can mention the owners of its tasks: see [When a list is created](/docs/configuration/#when-a-list-is-created). The channel of the original list gets the usual notification of the clone, without mentions.
 - A clone is a new list: it needs a free place, and it can't have more tasks than your plan allows. See [What Premium unlocks](/docs/premium/).

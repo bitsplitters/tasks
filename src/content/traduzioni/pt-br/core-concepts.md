@@ -1,7 +1,7 @@
 ---
 title: "Conceitos básicos"
 description: "Uma lista em dois lugares, o vocabulário do TTM — tarefas, grupos, proprietários, tags, lembretes — e as permissões que ele pede."
-fonte: b5aa43a976cc
+fonte: da86f4eb1974
 ---
 
 Alguns termos aparecem em todo o app. Aprenda-os uma vez e o resto se encaixa.
@@ -81,7 +81,7 @@ Um único aviso é o padrão, e no plano Free é o único tipo. Os lembretes rec
 
 ## Notificações e histórico
 
-Quando uma lista é criada, ou uma tarefa é marcada ou desmarcada, o TTM pode publicar uma notificação e — se você ativar — registrar cada ação em um **tópico de histórico** dedicado. A notificação de uma lista nova pode mencionar os proprietários das tarefas, para que eles saibam dela.
+Quando uma lista é criada, ou uma tarefa é marcada ou desmarcada, o TTM pode publicar uma notificação e — se você ativar — registrar cada ação em um **tópico de histórico** dedicado, ao lado da lista ou em um canal à sua escolha. A notificação de uma lista nova pode mencionar os proprietários das tarefas, para que eles saibam dela.
 
 As mudanças feitas na Activity chegam como um único resumo, quando a lista volta para o canal. Quanto barulho você quer é inteiramente escolha sua: veja [/config app](/docs/configuration/).
 
@@ -109,8 +109,8 @@ Quando você convida o bot, o Discord mostra as permissões que ele pede. Para q
 | Enviar mensagens | Publicar e atualizar a lista |
 | Incorporar links | Mostrar a lista como um embed rico |
 | Gerenciar mensagens | Limpar as notificações antigas do próprio bot, para o canal continuar legível |
-| Criar tópicos públicos | Criar o tópico opcional da timeline, em canais de texto |
-| Gerenciar webhooks | Escrever no tópico da timeline, em canais de texto |
+| Criar tópicos públicos | Criar o tópico opcional da timeline: no canal da lista, ou no canal do histórico se você escolheu um |
+| Gerenciar webhooks | Escrever no tópico da timeline, no mesmo canal |
 | Conectar | Publicar a lista no chat de um canal de voz |
 | Anexar arquivos | Fornecer o download da lista |
 | Ler o histórico de mensagens | Manter a lista sincronizada |
@@ -118,6 +118,8 @@ Quando você convida o bot, o Discord mostra as permissões que ele pede. Para q
 | Gerenciar cargos | Criar o cargo que torna várias pessoas proprietárias de uma tarefa (Premium) |
 | Usar emojis externos | Mostrar os ícones do próprio bot em botões e listas |
 
-**Em um canal de voz** a lista vive no chat do canal, que não tem timeline, e o TTM precisa de *Conectar* para publicar lá: veja [Canais de voz](/docs/known-limits/#voice-channels).
+**Com um canal do histórico**, ou com o histórico desativado, os canais das listas não precisam de *Criar tópicos públicos* nem de *Gerenciar webhooks*: veja [Rastreamento do histórico](/docs/configuration/#history-tracking).
+
+**Em um canal de voz** a lista vive no chat do canal, que não tem tópicos, e o TTM precisa de *Conectar* para publicar lá: veja [Canais de voz](/docs/known-limits/#voice-channels).
 
 <div class="callout"><div class="callout-t">Bom saber</div>Você pode conceder essas permissões depois, em <em>Configurações do servidor → Cargos → Team Tasks Manager</em>, ou por canal, nas configurações de permissão do canal. <em>Gerenciar cargos</em> é a exceção: funciona só no cargo do bot, não por canal.</div>

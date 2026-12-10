@@ -14,7 +14,7 @@ Run the command:
 TTM opens a private panel with a summary of your current settings: the **Tips** button first, then five dropdowns and two more buttons. Nothing here is permanent — change it whenever your team's needs change.
 
 <picture class="screen-steps" data-schermata="config-app">
-  <img alt="TTM's private panel for /config app, as on a server that has just added TTM: Configuration, then Tips with On in green. Under it, Notification mode on Delete all notifications except the last one, History tracking on Notification tracking enabled, Behavior with Readable push notifications, Mention owners in new lists and News notification, List appearance with Completed tasks and lists dimmed, Recurring reminders, with the Premium emoji, on Recurring off. At the bottom, Time zone, Current: Europe/Rome +01:00, with the Time zone button, and Sync permissions with Load Permissions." />
+  <img alt="TTM's private panel for /config app, as on a server that has just added TTM: Configuration, then Tips with On in green. Under it, Notification mode on Delete all notifications except the last one, History tracking on Next to each list, Behavior with Readable push notifications, Mention owners in new lists and News notification, List appearance with Completed tasks and lists dimmed, Recurring reminders, with the Premium emoji, on Recurring off. At the bottom, Time zone, Current: Europe/Rome +01:00, with the Time zone button, and Sync permissions with Load Permissions." />
 </picture>
 
 The settings apply to the lists in the channel and in the [Activity](/docs/activity/) alike. Where one counts in a single place, or works differently in the two, its section says so.
@@ -28,7 +28,7 @@ Tips are help for whoever is new to TTM, in four places:
 - when someone runs `/create-list`, a short explanation of how to write a list and an invite to try Activity mode, with the **Create your list** and **Tutorial** buttons: the new list takes the place of the explanation;
 - under every list in the channel, a small line that points to the guide in Discord: *Not sure what the buttons do? More → Guide*, with a link to [The list in the channel](/docs/the-task-list/);
 - under the list in the Activity, a line that says where to tap: *Not sure where to start? Tap a box to tick a task, tap its text for the rest.* See [Working on a list in the Activity](/docs/activity-list/);
-- in a new list, the first notification in the channel ends with a short explanation: why TTM posts notifications, what the history thread is, and where to set them up. It appears once per list: see [When a list is created](#when-a-list-is-created).
+- in a new list, the first notification in the channel ends with a short explanation: why TTM posts notifications, where the history is kept, and where to set them up. It appears once per list: see [When a list is created](#when-a-list-is-created).
 
 On by default: handy while the team is learning the buttons, easy to switch off once everyone knows them. With tips hidden:
 
@@ -61,13 +61,29 @@ A clone posts it in the new channel, and the channel of the original list gets t
 
 With [Mention owners in new lists](#mention-owners-in-new-lists) on, the notification mentions the owners of the tasks, so Discord notifies them. A list created in the Activity mentions them in the summary that follows it back to the channel.
 
-With [Tips](#tips) on, the first notification of a new list ends with an explanation: why TTM posts notifications and, with history tracking on, what the thread is.
+With [Tips](#tips) on, the first notification of a new list ends with an explanation: why TTM posts notifications and, with history tracking on, where the history is kept.
 
 It appears once per list, and only if tips and notifications were both on when the list was created: a team that switched one of them off already knows its way around. Lists created before this explanation came don't show it.
 
 ## History tracking
 
-When enabled, **every action on your lists is recorded in a dedicated thread**, giving you an audit trail of who did what and when. On by default. The thread starts with the list: its first line says who created it.
+A thread for each list records **every action taken on the list**: who did what, and when. The thread starts with the list: its first line says who created it. The dropdown sets where the threads go:
+
+| Option | Where the threads go |
+| :--- | :--- |
+| Next to each list | In the list's channel. The default. |
+| In a channel of your choice | All in one text channel, voice channels included. |
+| Off | Nowhere: actions on lists aren't recorded. |
+
+To use a channel, choose **In a channel of your choice**, then pick the channel in the menu that appears under it. Until you pick one, nothing changes. TTM checks the channel at once: if it can't open threads there, it tells you what's missing, and the setting stays as it was.
+
+<picture class="screen-steps" data-schermata="config-history-channel">
+  <img alt="The History tracking group of TTM's panel for /config app, its menu open on three options, each with a line under it: Next to each list, in bold, A thread in the list's channel, not in voice channels; In a channel of your choice, The threads of all lists in one channel, voice channels included, with the pointer on it; Off, Actions on lists aren't recorded. Then the same group, once the option is chosen and #history picked in the menu that appears under it: the warning Whoever sees #history sees the history of every list, including lists in channels they can't open, the menu on In a channel of your choice and, under it, the channel menu on #history." />
+</picture>
+
+**Whoever sees the history channel sees the history of every list**, including lists in channels they can't open. The panel says so in the history group: pick a channel that only the right people can see.
+
+Each list moves at its next action. It opens its thread in the new place, with a link to its earlier thread, which stays where it was. In the history channel, the thread is named after the list and its channel, and its first line links to the list. Going back to **Next to each list** works the same way.
 
 ## Behavior
 
@@ -155,7 +171,15 @@ By default, only members with the *Manage Server* permission can use `/config ap
 
 ### History and voice channels
 
-Lists in voice channels have no history thread, because Discord doesn't allow threads there: see [Voice channels](/docs/known-limits/#voice-channels). A session in the Activity goes in the thread in full, one line per change, when the list goes back to the channel.
+With **Next to each list**, lists in voice channels have no history thread, because Discord doesn't allow threads there: see [Voice channels](/docs/known-limits/#voice-channels). With a history channel they have one, like every other list. A session in the Activity goes in the thread in full, one line per change, when the list goes back to the channel.
+
+### The history channel
+
+When you choose it, TTM checks its permissions there: *View channel*, *Create public threads* and *Manage webhooks*. It also needs one of the channel's webhooks, and Discord allows 15 per channel. The lists' channels no longer need the two permissions of the threads: see [The permissions TTM asks for](/docs/core-concepts/#the-permissions-ttm-asks-for).
+
+If the channel is deleted later, or TTM loses a permission there, the actions on the lists keep working, but they aren't recorded. The history doesn't go back next to the lists by itself: an administrator chooses another channel, or fixes the permission. Until then, the history group of the panel says what's missing. TTM also posts a warning in the history channel, at most once an hour; when it can't post there, it tells whoever acts on a list, in a message only they can see. The actions missed meanwhile aren't recovered.
+
+**Seal** and **Delete** write their last line in the list's thread, wherever it is: they don't move it.
 
 ### Mentions in new lists
 

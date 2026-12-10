@@ -1,7 +1,7 @@
 ---
 title: "Concepts de base"
 description: "Une liste à deux endroits, le vocabulaire de TTM (tâches, groupes, propriétaires, tags, rappels) et les permissions qu'il demande."
-fonte: b5aa43a976cc
+fonte: da86f4eb1974
 ---
 
 Quelques termes reviennent dans toute l'app. Apprends-les une fois et le reste devient clair.
@@ -81,7 +81,7 @@ Par défaut, un rappel ne sonne qu'une fois, et avec l'offre Free c'est le seul 
 
 ## Notifications et historique
 
-Quand une liste est créée, ou qu'une tâche est cochée ou décochée, TTM peut publier une notification et, si tu l'actives, enregistrer chaque action dans un **fil d'historique** dédié. La notification d'une nouvelle liste peut mentionner les propriétaires de ses tâches, pour qu'ils l'apprennent.
+Quand une liste est créée, ou qu'une tâche est cochée ou décochée, TTM peut publier une notification et, si tu l'actives, enregistrer chaque action dans un **fil d'historique** dédié, à côté de la liste ou dans un salon de ton choix. La notification d'une nouvelle liste peut mentionner les propriétaires de ses tâches, pour qu'ils l'apprennent.
 
 Les changements faits dans l'Activity arrivent sous forme d'un seul récapitulatif, quand la liste retourne dans le salon. Le niveau de bruit que tu veux dépend entièrement de toi : voir [/config app](/docs/configuration/).
 
@@ -109,8 +109,8 @@ Quand tu invites le bot, Discord affiche les permissions qu'il demande. Voici à
 | Envoyer des messages | Publier et mettre à jour la liste |
 | Intégrer des liens | Afficher la liste sous forme d'embed |
 | Gérer les messages | Effacer les anciennes notifications du bot, pour que le salon reste lisible |
-| Créer des fils publics | Créer le fil de timeline facultatif, dans les salons textuels |
-| Gérer les webhooks | Écrire dans le fil de timeline, dans les salons textuels |
+| Créer des fils publics | Créer le fil de timeline facultatif : dans le salon de la liste, ou dans le salon de l'historique si tu en as choisi un |
+| Gérer les webhooks | Écrire dans le fil de timeline, dans le même salon |
 | Se connecter | Publier la liste dans le chat d'un salon vocal |
 | Joindre des fichiers | Fournir le téléchargement de la liste |
 | Lire l'historique des messages | Garder la liste synchronisée |
@@ -118,6 +118,8 @@ Quand tu invites le bot, Discord affiche les permissions qu'il demande. Voici à
 | Gérer les rôles | Créer le rôle qui fait de plusieurs personnes le propriétaire d'une tâche (Premium) |
 | Utiliser des émojis externes | Afficher les icônes du bot sur les boutons et les listes |
 
-**Dans un salon vocal**, une liste vit dans le chat du salon, qui n'a pas de timeline, et TTM a besoin de *Se connecter* pour y publier : voir [Salons vocaux](/docs/known-limits/#voice-channels).
+**Avec un salon de l'historique**, ou avec l'historique désactivé, les salons des listes n'ont pas besoin de *Créer des fils publics* ni de *Gérer les webhooks* : voir [Suivi de l'historique](/docs/configuration/#history-tracking).
+
+**Dans un salon vocal**, une liste vit dans le chat du salon, qui n'a pas de fils, et TTM a besoin de *Se connecter* pour y publier : voir [Salons vocaux](/docs/known-limits/#voice-channels).
 
 <div class="callout"><div class="callout-t">Bon à savoir</div>Tu peux les accorder plus tard depuis <em>Paramètres du serveur → Rôles → Team Tasks Manager</em>, ou salon par salon depuis les paramètres de permissions du salon. <em>Gérer les rôles</em> fait exception : elle ne marche que sur le rôle du bot, pas salon par salon.</div>

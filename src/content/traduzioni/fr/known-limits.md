@@ -1,7 +1,7 @@
 ---
 title: "Limites connues"
 description: "Les plafonds sur les listes, les tâches, les rappels et le reste : la plupart viennent de Discord lui-même, et comment travailler avec."
-fonte: b6f65d96b0e5
+fonte: 6eeea00ec0c4
 ---
 
 Team Tasks Manager travaille entièrement dans Discord, donc la plupart des limites ci-dessous ne sont pas un choix de TTM. Elles viennent de Discord lui-même. Par exemple : la longueur maximale d'un message, le nombre de menus qui tiennent dans un message. Quand une limite est celle de Discord, on le dit.
@@ -95,11 +95,13 @@ d'erreur cite le même nombre que tu lis ici.
 
 ## La timeline de l'activité
 
-Quand la timeline est activée, TTM publie chaque action dans un fil à côté de la liste, via un webhook de Discord.
+Quand la timeline est activée, TTM publie chaque action dans le fil de la liste, via un webhook de Discord. Le fil est à côté de la liste, ou dans le salon de l'historique choisi dans [`/config app`](/docs/configuration/#history-tracking).
 
-Discord autorise **15 webhooks par salon**, donc TTM crée **un webhook par salon** et le réutilise pour chaque liste de ce salon. Le nom et l'image que tu vois sur chaque message sont définis message par message, donc rien ne change visuellement.
+Discord autorise **15 webhooks par salon**, donc TTM crée **un webhook par salon** et le réutilise pour chaque liste de ce salon. Avec un salon de l'historique, un seul webhook y sert toutes les listes du serveur. Le nom et l'image que tu vois sur chaque message sont définis message par message, donc rien ne change visuellement.
 
-Si un salon a déjà atteint les 15 de Discord (à cause d'autres bots ou intégrations), la timeline d'une nouvelle liste ne peut pas démarrer. Libères-en un dans **Paramètres du salon → Intégrations → Webhooks**.
+Si un salon a déjà atteint les 15 de Discord (à cause d'autres bots ou intégrations), la timeline d'une nouvelle liste ne peut pas démarrer. Libères-en un dans **Paramètres du salon → Intégrations → Webhooks**. TTM vérifie le salon de l'historique quand tu le choisis.
+
+Quand l'historique passe dans un salon, les webhooks que TTM avait créés dans les salons des listes y restent, inutilisés : TTM les réutilise si tu reviens à **À côté de chaque liste**. Pour les retirer, supprime *TTM timeline* dans **Paramètres du salon → Intégrations → Webhooks** de chaque salon.
 
 ## L'Activity
 
@@ -112,11 +114,11 @@ Pour travailler sur une liste d'un autre salon, va dans ce salon et appuie sur *
 
 ## Salons vocaux
 
-Les listes fonctionnent aussi dans le chat d'un salon vocal, avec une différence : là, elles n'ont pas de [timeline de l'activité](#the-activity-timeline). La timeline est un fil à côté de la liste, et Discord n'autorise pas les fils dans les salons vocaux.
+Les listes fonctionnent aussi dans le chat d'un salon vocal, avec une différence : à côté d'elles, il n'y a pas de [timeline de l'activité](#the-activity-timeline), parce que Discord n'autorise pas les fils dans les salons vocaux. Pour leur donner une timeline, choisis un salon de l'historique dans [`/config app`](/docs/configuration/#history-tracking) : les fils de toutes les listes y vont, salons vocaux compris.
 
 Tout le reste fonctionne comme dans un salon textuel : les boutons, les notifications, les rappels, l'[Activity](/docs/activity/), **Cloner**, **Télécharger**, **Sceller** et **Supprimer**.
 
-Quand la timeline est activée dans [`/config app`](/docs/configuration/#history-tracking), la personne qui crée une liste dans un salon vocal reçoit un court message à ce sujet, visible d'elle seule ; la liste d'essai du Tutoriel l'ignore. Si tu as besoin de la timeline, crée la liste dans un salon textuel, ou copie-la là avec **Cloner**.
+Quand la timeline est activée à côté de chaque liste, la personne qui crée une liste dans un salon vocal reçoit un court message à ce sujet, visible d'elle seule ; la liste d'essai du Tutoriel l'ignore. Si tu as besoin de la timeline, un administrateur peut choisir un salon de l'historique. Ou crée la liste dans un salon textuel, ou copie-la là avec **Cloner**.
 
 Dans un salon vocal, TTM n'a pas besoin de *Créer des fils publics* ni de *Gérer les webhooks*, qui ne servent qu'à la timeline. Il lui faut *Se connecter* à la place : sans elle, TTM ne peut pas écrire dans le chat du salon vocal.
 

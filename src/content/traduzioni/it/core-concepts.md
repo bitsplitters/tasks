@@ -1,7 +1,7 @@
 ---
 title: Concetti di base
 description: Una lista in due posti, il vocabolario di TTM (task, gruppi, proprietari, tag, promemoria) e i permessi che chiede.
-fonte: b5aa43a976cc
+fonte: da86f4eb1974
 ---
 
 Alcuni termini ricorrono in tutta l'app. Imparali una volta e il resto va a posto da solo.
@@ -81,7 +81,7 @@ Di default il promemoria suona una volta sola e nel piano Free è l'unico tipo. 
 
 ## Notifiche e cronologia
 
-Quando una lista viene creata, o un task viene spuntato o despuntato, TTM può pubblicare una notifica e, se lo attivi, registrare ogni azione in un **thread della cronologia** dedicato. La notifica di una lista nuova può menzionare i proprietari dei suoi task, così lo vengono a sapere.
+Quando una lista viene creata, o un task viene spuntato o despuntato, TTM può pubblicare una notifica e, se lo attivi, registrare ogni azione in un **thread della cronologia** dedicato, accanto alla lista o in un canale a tua scelta. La notifica di una lista nuova può menzionare i proprietari dei suoi task, così lo vengono a sapere.
 
 Le modifiche fatte nell'Activity arrivano in un unico riepilogo, quando la lista torna nel canale. Quanto rumore vuoi è del tutto una tua scelta: vedi [/config app](/docs/configuration/).
 
@@ -109,8 +109,8 @@ Quando inviti il bot, Discord mostra i permessi che chiede. Ecco a che cosa serv
 | Inviare messaggi | Pubblicare e aggiornare la lista |
 | Incorporare link | Mostrare la lista come embed |
 | Gestisci messaggi | Cancellare le vecchie notifiche del bot, così il canale resta leggibile |
-| Creare thread pubblici | Creare il thread della cronologia facoltativo, nei canali di testo |
-| Gestisci webhook | Scrivere nel thread della cronologia, nei canali di testo |
+| Creare thread pubblici | Creare il thread della cronologia facoltativo: nel canale della lista, o nel canale della cronologia se ne hai scelto uno |
+| Gestisci webhook | Scrivere nel thread della cronologia, nello stesso canale |
 | Connettersi | Pubblicare la lista nella chat di un canale vocale |
 | Allegare file | Fornire il download della lista |
 | Leggere la cronologia dei messaggi | Tenere la lista sincronizzata |
@@ -118,6 +118,8 @@ Quando inviti il bot, Discord mostra i permessi che chiede. Ecco a che cosa serv
 | Gestisci ruoli | Creare il ruolo che rende proprietarie di un task più persone (Premium) |
 | Usare emoji esterne | Mostrare le icone del bot su pulsanti e liste |
 
-**In un canale vocale** una lista vive nella chat del canale, che non ha una cronologia. Per scriverci TTM ha bisogno di *Connettersi*: vedi [Canali vocali](/docs/known-limits/#voice-channels).
+**Con un canale della cronologia**, o con la cronologia spenta, i canali delle liste non hanno bisogno di *Crea thread pubblici* e *Gestisci webhook*: vedi [Tracciamento cronologia](/docs/configuration/#history-tracking).
+
+**In un canale vocale** una lista vive nella chat del canale, che non ha thread. Per scriverci TTM ha bisogno di *Connettersi*: vedi [Canali vocali](/docs/known-limits/#voice-channels).
 
 <div class="callout"><div class="callout-t">Da sapere</div>Puoi concederli anche dopo da <em>Impostazioni del server → Ruoli → Team Tasks Manager</em>, oppure per singolo canale dalle impostazioni dei permessi del canale. <em>Gestisci ruoli</em> fa eccezione: vale solo sul ruolo del bot, non per canale.</div>

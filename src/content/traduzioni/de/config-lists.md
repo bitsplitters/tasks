@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Sieh jede Liste des Servers, versiegle oder lösche die, mit denen du fertig bist, oder hole eine zurück, deren Nachricht versehentlich gelöscht wurde."
-fonte: 3a0532e9e7d6
+fonte: eb60506fb4a2
 ---
 
 Führe den Befehl aus:
@@ -60,7 +60,7 @@ Für eine Liste, mit der du fertig bist, die du aber als Protokoll behalten will
 - sie gibt ihren Platz in deinem Tarif frei;
 - sie erscheint nicht mehr in diesem Panel, weil ihre Daten TTM verlassen.
 
-Der Aktivitätsverlauf bleibt, wo er ist. Das Versiegeln lässt sich nicht rückgängig machen: Wenn du die Liste vielleicht wiederverwenden willst, lade sie vor dem Versiegeln herunter.
+Der Aktivitätsverlauf bleibt, wo er ist: neben der Liste oder im [Verlaufskanal](/docs/configuration/#history-tracking). Das Versiegeln lässt sich nicht rückgängig machen: Wenn du die Liste vielleicht wiederverwenden willst, lade sie vor dem Versiegeln herunter.
 
 Es ist dasselbe Versiegeln wie über **Versiegeln** im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste.
 

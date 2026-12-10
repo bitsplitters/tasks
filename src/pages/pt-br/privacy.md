@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "Política de Privacidade"
 description: "Quais dados o bot do Discord Team Tasks Manager coleta, por quê e como são tratados."
-updated: "Última atualização: 1º de dezembro de 2026"
-fonte: b6e0795b120e
+updated: "Última atualização: 14 de dezembro de 2026"
+fonte: 50305b231f60
 ---
 
 Esta Política de Privacidade explica quais dados o bot **Team Tasks Manager** (“TTM”) coleta e como os tratamos. Ela vale para o uso do bot no Discord, Activity incluída (veja [A Activity](#a-activity)), para o nosso servidor da comunidade no Discord (veja [Nosso servidor da comunidade](#nosso-servidor-da-comunidade)) e para os nossos sites (veja [Nossos sites](#nossos-sites)). Para saber dos seus direitos segundo a lei de proteção de dados da UE, veja também a nossa [página do GDPR](/pt-br/gdpr/).
@@ -67,7 +67,7 @@ Os dados são mantidos enquanto o bot estiver presente e em uso no seu servidor.
 
 **Você pode excluir uma lista sozinho**, sem nos pedir: o botão **Excluir lista** no painel *Mais* da lista, ou `/config lists` quando a mensagem da lista não existe mais. A exclusão é imediata e permanente, e leva junto as tarefas, os proprietários, as tags, os lembretes e o histórico de atividade da lista.
 
-**Selar lista**, no mesmo painel, também remove os dados da lista do TTM, mas deixa a mensagem dela — e o seu tópico de timeline — no canal como mensagens comuns do Discord, sob o controle do seu servidor. Os cargos que o TTM criou para essa lista também ficam, e o TTM os esquece.
+**Selar lista**, no mesmo painel, também remove os dados da lista do TTM, mas deixa a mensagem dela no canal e o seu tópico de timeline onde está (ao lado da lista, ou no canal do histórico do servidor), como mensagens comuns do Discord, sob o controle do seu servidor. Os cargos que o TTM criou para essa lista também ficam, e o TTM os esquece.
 
 **Um cargo que o TTM criou** é esquecido — o registro dele e as pessoas a quem foi dado — assim que nenhuma lista o usa mais, como proprietário ou como tag: se o cargo ainda está como o TTM o deixou (o mesmo nome, nenhuma permissão, o mesmo número de membros), o TTM também o exclui do servidor; caso contrário, deixa-o ao seu servidor. O TTM também esquece os cargos de uma lista quando você a sela, e todos eles quando o bot é removido do servidor.
 

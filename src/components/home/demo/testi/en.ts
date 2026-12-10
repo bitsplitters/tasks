@@ -368,9 +368,17 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     'Choose how many notifications the bot leaves in the channel when the lists are used.',
   'config.slct.notification.0': 'Delete all notifications except the last one',
   'config.group.history.title': '### 📜 History tracking',
-  'config.group.history.desc':
-    'Track all list actions in a dedicated thread. Not for lists in voice channels: Discord doesn\'t allow threads there.',
-  'config.slct.log.1': 'Notification tracking enabled',
+  'config.group.history.desc': 'A thread for each list records every action taken on the list.',
+  'config.slct.log.1': 'Next to each list',
+  // Le altre due voci, con le descrizioni, e la riga di chi vede il canale: il menu aperto e il canale scelto
+  // dell'immagine config-history-channel (src/video/SchermateFunzioni.astro).
+  'config.slct.log.2': 'In a channel of your choice',
+  'config.slct.log.0': 'Off',
+  'config.slct.log.1.description': 'A thread in the list\'s channel, not in voice channels',
+  'config.slct.log.2.description': 'The threads of all lists in one channel, voice channels included',
+  'config.slct.log.0.description': 'Actions on lists aren\'t recorded',
+  'config.group.history.visible':
+    '-# ⚠️ Whoever sees {0} sees the history of every list, including lists in channels they can\'t open.',
   'config.group.behavior.title': '### 🎯 Behavior',
   'config.group.behavior.desc': 'What TTM does when someone acts on a list.',
   'config.slct.behavior.push': 'Readable push notifications',

@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "Politique de confidentialité"
 description: "Quelles données le bot Discord Team Tasks Manager collecte, pourquoi, et comment elles sont traitées."
-updated: "Dernière mise à jour : 1er décembre 2026"
-fonte: b6e0795b120e
+updated: "Dernière mise à jour : 14 décembre 2026"
+fonte: 50305b231f60
 ---
 
 Cette Politique de confidentialité explique quelles données le bot **Team Tasks Manager** (« TTM ») collecte et comment nous les traitons. Elle s'applique à l'utilisation du bot sur Discord, Activity comprise (voir [L'Activity](#lactivity)), à notre serveur communautaire Discord (voir [Notre serveur communautaire](#notre-serveur-communautaire)) et à nos sites web (voir [Nos sites web](#nos-sites-web)). Pour tes droits au titre de la législation européenne sur la protection des données, consulte aussi notre [page RGPD](/fr/gdpr/).
@@ -67,7 +67,7 @@ Les données sont conservées tant que le bot est présent et utilisé dans ton 
 
 **Tu peux supprimer toi-même une liste**, sans nous le demander : le bouton **Supprimer la liste** dans le panneau *Autre* de la liste, ou `/config lists` quand le message de la liste n'est plus là. La suppression est immédiate et définitive, et elle emporte avec elle les tâches, propriétaires, tags, rappels et l'historique d'activité de la liste.
 
-**Sceller la liste**, dans le même panneau, supprime aussi les données de la liste de TTM, mais laisse son message — et son fil de timeline — dans le salon comme de simples messages Discord, sous le contrôle de ton serveur. Les rôles que TTM a créés pour cette liste restent aussi, et TTM les oublie.
+**Sceller la liste**, dans le même panneau, supprime aussi les données de la liste de TTM, mais laisse son message dans le salon et son fil de timeline où il est (à côté de la liste, ou dans le salon de l'historique du serveur), comme de simples messages Discord, sous le contrôle de ton serveur. Les rôles que TTM a créés pour cette liste restent aussi, et TTM les oublie.
 
 **Un rôle créé par TTM** est oublié — son enregistrement et les personnes à qui il a été donné — dès qu'aucune liste ne l'utilise plus, comme propriétaire ou comme tag : si le rôle est encore tel que TTM l'a laissé (même nom, aucune permission, même nombre de membres), TTM le supprime aussi du serveur ; sinon il le laisse à ton serveur. TTM oublie aussi les rôles d'une liste quand tu la scelles, et tous quand le bot est retiré du serveur.
 

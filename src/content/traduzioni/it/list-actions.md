@@ -1,7 +1,7 @@
 ---
 title: Azioni sulla lista
 description: Pulisci, Riapri tutti, Clona, Download, Sigilla ed Elimina — cosa fa ognuna all'intera lista e dove la trovi.
-fonte: 0d754bb04ea0
+fonte: 55ea8dd35dc5
 ---
 
 Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esistono in entrambi i posti; le altre solo nel canale.
@@ -99,7 +99,7 @@ Eliminare non si può annullare e il bot ti chiede prima di confermare.
 
 ### Clona: casi particolari
 
-- Una copia in un canale vocale non ha la cronologia delle attività: vedi [Canali vocali](/docs/known-limits/#voice-channels).
+- Una copia in un canale vocale ha la cronologia delle attività solo se il tuo server ha scelto un canale della cronologia: vedi [Canali vocali](/docs/known-limits/#voice-channels).
 - Una copia riceve promemoria nuovi, quindi un promemoria ricorrente può essere rifiutato: vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders-and-the-plan).
 - La copia pubblica la propria notifica nel canale nuovo e può menzionare i proprietari dei suoi task: vedi [Quando una lista viene creata](/docs/configuration/#when-a-list-is-created). Il canale della lista originale riceve la solita notifica della copia, senza menzioni.
 - Una copia è una lista nuova: le serve un posto libero e non può avere più task di quanti ne consente il tuo piano. Vedi [Cosa sblocca Premium](/docs/premium/).

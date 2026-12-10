@@ -1,7 +1,7 @@
 ---
 title: "Acciones sobre la lista"
 description: "Limpiar, Reabrir todo, Clonar, Descargar, Sellar y Eliminar: qué hace cada una con la lista entera y dónde la encuentras."
-fonte: 0d754bb04ea0
+fonte: 55ea8dd35dc5
 ---
 
 Estas acciones trabajan sobre la **lista entera**, nunca sobre una sola tarea. Dos existen en los dos sitios; las demás, solo en el canal.
@@ -99,7 +99,7 @@ Eliminar no se puede deshacer, y el bot te pide confirmación antes.
 
 ### Clonar: casos particulares
 
-- Un clon en un canal de voz no tiene historial de actividad: consulta [Canales de voz](/docs/known-limits/#voice-channels).
+- Un clon en un canal de voz solo tiene historial de actividad si tu servidor ha elegido un canal del historial: consulta [Canales de voz](/docs/known-limits/#voice-channels).
 - Un clon recibe recordatorios nuevos, así que un recordatorio recurrente puede ser rechazado: consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders-and-the-plan).
 - El clon publica su propia notificación en el canal nuevo y puede mencionar a los propietarios de sus tareas: consulta [Cuando se crea una lista](/docs/configuration/#when-a-list-is-created). El canal de la lista original recibe la notificación habitual del clon, sin menciones.
 - Un clon es una lista nueva: necesita una plaza libre y no puede tener más tareas de las que permite tu plan. Consulta [Qué desbloquea Premium](/docs/premium/).

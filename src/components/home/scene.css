@@ -457,8 +457,21 @@ textarea.ui-minput {
 .ui-sezione { margin-bottom: calc(4 * var(--u)); }
 /* Il pannello di /config app (demo/messaggi.ts, htmlDelPannelloDiConfig): il menu sotto il testo del suo gruppo, con
    la scelta nel colore del testo; lo spazio invisibile grande prima della chiusura (Separator.createInvisible). */
-.ui-cfgmenu { margin-top: calc(8 * var(--u)); }
+.ui-cfgmenu { position: relative; margin-top: calc(8 * var(--u)); }
 .ui-cfgsel { color: var(--dc-text); }
+/* Il menu del modo della cronologia aperto (config-history-channel): sotto il campo, come in un pannello scorso a metà
+   schermo. Ogni voce ha il nome e sotto la descrizione, una riga ciascuno coi puntini; la scelta in grassetto, la sua
+   descrizione no. Il menu dei canali chiuso sul canale scelto ha l'etichetta col cancelletto. */
+.ui-cfgmenu[data-aperto] .ui-cfgsel { border-color: var(--dc-blurple); box-shadow: 0 0 0 1px var(--dc-blurple); }
+.ui-cfgmenu[data-aperto] .sc-chev { transform: rotate(180deg); }
+.ui-cfgmenu .ui-scmenu { top: calc(100% + 9 * var(--u)); bottom: auto; max-height: none; }
+.ui-cfgmenu .ui-scvoce:is(.is-hover, :has(.is-hover)) { background: var(--dc-bg-option-hover); }
+.ui-condesc { flex-direction: column; align-items: stretch; justify-content: center; gap: calc(2 * var(--u)); }
+.ui-scnome, .ui-scdesc { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ui-scdesc {
+  font-size: calc(14 * var(--u)); line-height: calc(18 * var(--u)); font-weight: 400; color: var(--dc-text-muted);
+}
+.ui-mzhash { flex: none; font-size: calc(16 * var(--u)); font-weight: 500; line-height: 1; color: var(--dc-text-muted); }
 .ui-linea.ui-invisibile { background: transparent; }
 /* Il pannello di /config lists (demo/messaggi.ts, htmlDelPannelloDelleListe): nessun divisore, fra due componenti lo
    spazio del contenitore di Components V2. */

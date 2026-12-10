@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: 1a421d3579ff
+fonte: 8ffe5401f6f0
 ---
 
 Lance la commande :
@@ -13,7 +13,7 @@ Lance la commande :
 TTM ouvre un panneau privé avec un résumé de tes réglages actuels : d'abord le bouton **Astuces**, puis cinq menus déroulants et deux autres boutons. Rien ici n'est définitif : modifie les réglages quand les besoins de ton équipe changent.
 
 <picture class="screen-steps" data-schermata="config-app">
-  <img alt="Le panneau privé de /config app, comme sur un serveur qui vient d'ajouter TTM : Configuration, puis Astuces avec Activées en vert. Dessous, Mode de notification sur Supprimer toutes les notifications sauf la dernière, Suivi de l'historique sur Suivi des notifications activé, Comportement avec Notifications push lisibles, Mentionner les propriétaires dans les nouvelles listes et Notification des nouveautés, Apparence des listes avec Tâches et listes terminées estompées, Rappels récurrents, avec l'emoji Premium, sur Récurrents désactivés. En bas, Fuseau horaire, Actuel : Europe/Rome +01:00, avec le bouton Fuseau horaire, et Synchroniser les permissions avec Charger les permissions." />
+  <img alt="Le panneau privé de /config app, comme sur un serveur qui vient d'ajouter TTM : Configuration, puis Astuces avec Activées en vert. Dessous, Mode de notification sur Supprimer toutes les notifications sauf la dernière, Suivi de l'historique sur À côté de chaque liste, Comportement avec Notifications push lisibles, Mentionner les propriétaires dans les nouvelles listes et Notification des nouveautés, Apparence des listes avec Tâches et listes terminées estompées, Rappels récurrents, avec l'emoji Premium, sur Récurrents désactivés. En bas, Fuseau horaire, Actuel : Europe/Rome +01:00, avec le bouton Fuseau horaire, et Synchroniser les permissions avec Charger les permissions." />
 </picture>
 
 Les réglages s'appliquent aux listes du salon comme à celles de l'[Activity](/docs/activity/). Quand l'un d'eux ne compte qu'à un seul endroit, ou fonctionne différemment dans les deux, sa section le dit.
@@ -27,7 +27,7 @@ Les astuces sont une aide pour qui découvre TTM, à quatre endroits :
 - quand quelqu'un lance `/creer-liste`, une courte explication sur la façon d'écrire une liste et une invitation à essayer le mode Activity, avec les boutons **Crée ta liste** et **Tutoriel** : la nouvelle liste prend la place de l'explication ;
 - sous chaque liste du salon, une petite ligne qui renvoie au guide dans Discord : *Tu ne sais pas à quoi servent les boutons ? Autre → Guide*, avec un lien vers [La liste dans le salon](/docs/the-task-list/) ;
 - sous la liste dans l'Activity, une ligne qui dit où toucher : *Tu ne sais pas par où commencer ? Touche une case pour cocher une tâche, son texte pour le reste.* Voir [Travailler sur une liste dans l'Activity](/docs/activity-list/) ;
-- dans une nouvelle liste, la première notification dans le salon se termine par une courte explication : pourquoi TTM publie des notifications, ce qu'est le fil de l'historique et où les configurer. Elle apparaît une seule fois par liste : voir [Quand une liste est créée](#when-a-list-is-created).
+- dans une nouvelle liste, la première notification dans le salon se termine par une courte explication : pourquoi TTM publie des notifications, où se trouve l'historique et où les configurer. Elle apparaît une seule fois par liste : voir [Quand une liste est créée](#when-a-list-is-created).
 
 Activées par défaut : pratiques tant que l'équipe apprend les boutons, faciles à désactiver quand tout le monde les connaît. Avec les astuces masquées :
 
@@ -60,13 +60,29 @@ Un clone la publie dans le nouveau salon, et le salon de la liste d'origine reç
 
 Avec [Mentionner les propriétaires dans les nouvelles listes](#mention-owners-in-new-lists) activé, la notification mentionne les propriétaires des tâches, et Discord les prévient. Une liste créée dans l'Activity les mentionne dans le récapitulatif qui la suit dans le salon.
 
-Avec les [Astuces](#tips) activées, la première notification d'une nouvelle liste se termine par une explication : pourquoi TTM publie des notifications et, si le suivi de l'historique est activé, ce qu'est le fil.
+Avec les [Astuces](#tips) activées, la première notification d'une nouvelle liste se termine par une explication : pourquoi TTM publie des notifications et, si le suivi de l'historique est activé, où se trouve l'historique.
 
 Elle apparaît une seule fois par liste, et seulement si les astuces et les notifications étaient toutes les deux activées à la création de la liste : une équipe qui en a désactivé une s'y retrouve déjà. Les listes créées avant l'arrivée de cette explication ne l'affichent pas.
 
 ## Suivi de l'historique
 
-Quand il est activé, **chaque action sur tes listes est enregistrée dans un fil dédié**, ce qui te donne une piste d'audit de qui a fait quoi et quand. Activé par défaut. Le fil commence avec la liste : sa première ligne dit qui l'a créée.
+Un fil par liste enregistre **chaque action faite sur la liste** : qui a fait quoi, et quand. Le fil commence avec la liste : sa première ligne dit qui l'a créée. Le menu déroulant choisit où vont les fils :
+
+| Option | Où vont les fils |
+| :--- | :--- |
+| À côté de chaque liste | Dans le salon de la liste. Le choix par défaut. |
+| Dans un salon au choix | Tous dans un seul salon textuel, salons vocaux compris. |
+| Désactivé | Nulle part : les actions sur les listes ne sont pas enregistrées. |
+
+Pour utiliser un salon, choisis **Dans un salon au choix**, puis le salon dans le menu qui apparaît en dessous. Tant que tu n'en choisis pas, rien ne change. TTM vérifie le salon tout de suite : s'il ne peut pas y ouvrir de fils, il te dit ce qui manque, et le réglage reste comme il était.
+
+<picture class="screen-steps" data-schermata="config-history-channel">
+  <img alt="Le groupe Suivi de l'historique du panneau de /config app, son menu ouvert sur trois options, chacune avec une ligne en dessous : À côté de chaque liste, en gras, Un fil dans le salon de la liste, pas dans les salons vocaux ; Dans un salon au choix, Les fils de toutes les listes dans un seul salon, salons vocaux compris, avec le pointeur dessus ; Désactivé, Les actions sur les listes ne sont pas enregistrées. Puis le même groupe, une fois l'option choisie et #historique sélectionné dans le menu qui apparaît en dessous : l'avertissement Qui voit #historique voit l'historique de toutes les listes, même de celles qui sont dans des salons qu'il ne peut pas ouvrir, le menu sur Dans un salon au choix et, en dessous, le menu des salons sur #historique." />
+</picture>
+
+**Qui voit le salon de l'historique voit l'historique de toutes les listes**, même de celles qui sont dans des salons qu'il ne peut pas ouvrir. Le panneau le rappelle dans le groupe de l'historique : choisis un salon que seules les bonnes personnes voient.
+
+Chaque liste se déplace à sa prochaine action. Elle ouvre son fil au nouvel endroit, avec un lien vers son fil précédent, qui reste où il était. Dans le salon de l'historique, le fil porte le nom de la liste et de son salon, et sa première ligne renvoie à la liste. Revenir à **À côté de chaque liste** fonctionne de la même façon.
 
 ## Comportement
 
@@ -154,7 +170,15 @@ Par défaut, seuls les membres qui ont la permission *Gérer le serveur* peuvent
 
 ### Historique et salons vocaux
 
-Les listes dans les salons vocaux n'ont pas de fil d'historique, parce que Discord n'y autorise pas les fils : voir [Salons vocaux](/docs/known-limits/#voice-channels). Une session dans l'Activity entre en entier dans le fil, une ligne par modification, quand la liste revient dans le salon.
+Avec **À côté de chaque liste**, les listes dans les salons vocaux n'ont pas de fil d'historique, parce que Discord n'y autorise pas les fils : voir [Salons vocaux](/docs/known-limits/#voice-channels). Avec un salon de l'historique, elles en ont un, comme toutes les autres listes. Une session dans l'Activity entre en entier dans le fil, une ligne par modification, quand la liste revient dans le salon.
+
+### Le salon de l'historique
+
+Quand tu le choisis, TTM y vérifie ses permissions : *Voir le salon*, *Créer des fils publics* et *Gérer les webhooks*. Il lui faut aussi un des webhooks du salon : Discord en autorise 15 par salon. Les salons des listes n'ont plus besoin des deux permissions des fils : voir [Les permissions que TTM demande](/docs/core-concepts/#the-permissions-ttm-asks-for).
+
+Si le salon est supprimé plus tard, ou si TTM y perd une permission, les actions sur les listes continuent de fonctionner, mais elles ne sont pas enregistrées. L'historique ne revient pas tout seul à côté des listes : un administrateur choisit un autre salon, ou rétablit la permission. D'ici là, le groupe de l'historique du panneau dit ce qui manque. TTM publie aussi un avertissement dans le salon de l'historique, au plus une fois par heure ; quand il ne peut pas y écrire, il le dit à la personne qui agit sur une liste, dans un message visible d'elle seule. Les actions manquées entre-temps ne sont pas récupérées.
+
+**Sceller** et **Supprimer** écrivent leur dernière ligne dans le fil de la liste, où qu'il soit : ils ne le déplacent pas.
 
 ### Mentions dans les nouvelles listes
 

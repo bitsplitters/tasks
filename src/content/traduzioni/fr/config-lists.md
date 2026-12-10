@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Vois toutes les listes du serveur, scelle ou supprime celles dont tu as fini, ou ramène celle dont le message a été supprimé par erreur."
-fonte: 3a0532e9e7d6
+fonte: eb60506fb4a2
 ---
 
 Lance la commande :
@@ -60,7 +60,7 @@ Pour une liste dont tu as fini mais que tu veux garder comme compte rendu. La li
 - elle libère sa place dans ton offre ;
 - elle n'apparaît plus dans ce panneau, car ses données quittent TTM.
 
-La timeline de l'activité reste où elle est. Sceller est irréversible : si tu penses pouvoir réutiliser la liste, télécharge-la avant de la sceller.
+La timeline de l'activité reste où elle est, à côté de la liste ou dans le [salon de l'historique](/docs/configuration/#history-tracking). Sceller est irréversible : si tu penses pouvoir réutiliser la liste, télécharge-la avant de la sceller.
 
 C'est le même scellement que celui de **Sceller** dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste.
 

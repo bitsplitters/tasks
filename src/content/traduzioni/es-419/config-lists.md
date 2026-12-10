@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Consulta todas las listas del servidor, sella o elimina las que ya terminaste, o recupera una cuyo mensaje se borró por error."
-fonte: 3a0532e9e7d6
+fonte: eb60506fb4a2
 ---
 
 Ejecuta el comando:
@@ -60,7 +60,7 @@ Para una lista que ya terminaste pero quieres conservar como registro. La lista 
 - libera su lugar en tu plan;
 - ya no aparece en este panel, porque sus datos salen de TTM.
 
-El historial de actividad se queda donde está. Sellar no se puede deshacer: si es posible que quieras reutilizar la lista, descárgala antes de sellarla.
+El historial de actividad se queda donde está, junto a la lista o en el [canal del historial](/docs/configuration/#history-tracking). Sellar no se puede deshacer: si es posible que quieras reutilizar la lista, descárgala antes de sellarla.
 
 Es el mismo sellado que obtienes con **Sellar** en el panel **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> de una lista.
 

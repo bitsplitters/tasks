@@ -82,7 +82,7 @@ One ping is the default, and on the Free plan it is the only kind. Repeating rem
 
 ## Notifications & history
 
-When a list is created, or a task is ticked or unticked, TTM can post a notification and — if you enable it — record every action in a dedicated **history thread**. A new list's notification can mention the owners of its tasks, so they hear about it.
+When a list is created, or a task is ticked or unticked, TTM can post a notification and — if you enable it — record every action in a dedicated **history thread**, next to the list or in a channel you choose. A new list's notification can mention the owners of its tasks, so they hear about it.
 
 Changes made in the Activity arrive as one summary, when the list goes back to the channel. How much noise you want is entirely up to you: see [/config app](/docs/configuration/).
 
@@ -110,8 +110,8 @@ When you invite the bot, Discord shows the permissions it asks for. This is what
 | Send messages | Post and update the list |
 | Embed links | Render the list as a rich embed |
 | Manage messages | Clear the bot's own older notifications, so the channel stays readable |
-| Create public threads | Create the optional timeline thread, in text channels |
-| Manage webhooks | Write into the timeline thread, in text channels |
+| Create public threads | Create the optional timeline thread: in the list's channel, or in the history channel if you chose one |
+| Manage webhooks | Write into the timeline thread, in the same channel |
 | Connect | Post the list in the chat of a voice channel |
 | Attach files | Provide the list download |
 | Read message history | Keep the list in sync |
@@ -119,6 +119,8 @@ When you invite the bot, Discord shows the permissions it asks for. This is what
 | Manage roles | Create the role that makes several people the owner of a task (Premium) |
 | Use external emojis | Show the bot's own icons on buttons and lists |
 
-**In a voice channel** a list lives in the channel's chat, which has no timeline, and TTM needs *Connect* to post there: see [Voice channels](/docs/known-limits/#voice-channels).
+**With a history channel**, or with the history off, the lists' channels don't need *Create public threads* and *Manage webhooks*: see [History tracking](/docs/configuration/#history-tracking).
+
+**In a voice channel** a list lives in the channel's chat, which has no threads, and TTM needs *Connect* to post there: see [Voice channels](/docs/known-limits/#voice-channels).
 
 <div class="callout"><div class="callout-t">Good to know</div>You can grant these later from <em>Server Settings → Roles → Team Tasks Manager</em>, or per channel from the channel's permission settings. <em>Manage roles</em> is the exception: it works only on the bot's role, not per channel.</div>

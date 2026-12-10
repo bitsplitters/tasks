@@ -1,7 +1,7 @@
 ---
 title: "Actions sur la liste"
 description: "Nettoyer, Tout rouvrir, Cloner, Télécharger, Sceller et Supprimer : ce que chacune fait à la liste entière, et où la trouver."
-fonte: 0d754bb04ea0
+fonte: 55ea8dd35dc5
 ---
 
 Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deux existent aux deux endroits ; les autres seulement dans le salon.
@@ -99,7 +99,7 @@ Supprimer ne s'annule pas, et le bot te demande d'abord de confirmer.
 
 ### Cloner : cas particuliers
 
-- Un clone dans un salon vocal n'a pas de timeline de l'activité : voir [Salons vocaux](/docs/known-limits/#voice-channels).
+- Un clone dans un salon vocal n'a une timeline de l'activité que si ton serveur a choisi un salon de l'historique : voir [Salons vocaux](/docs/known-limits/#voice-channels).
 - Un clone reçoit de nouveaux rappels, donc un rappel récurrent peut être refusé : voir [Rappels répétés](/docs/reminders/#repeating-reminders-and-the-plan).
 - Le clone publie sa propre notification dans le nouveau salon, et peut mentionner les propriétaires de ses tâches : voir [Quand une liste est créée](/docs/configuration/#when-a-list-is-created). Le salon de la liste d'origine reçoit la notification habituelle du clone, sans mentions.
 - Un clone est une nouvelle liste : il lui faut une place libre, et il ne peut pas avoir plus de tâches que ton offre ne le permet. Voir [Ce que Premium débloque](/docs/premium/).
