@@ -1,6 +1,6 @@
 // Os textos da documentação em português do Brasil: as chaves de src/i18n/testi/en/docs.ts. `fonte` é a impressão
 // digital do inglês traduzido (npm run traduzioni -- --firma).
-export const fonte = '9c3ddc506cca';
+export const fonte = 'd8f070e07715';
 
 export const testi = {
   titolo: 'Documentação',

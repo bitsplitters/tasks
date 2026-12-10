@@ -1,6 +1,6 @@
 // I testi della documentazione in italiano: le chiavi di src/i18n/testi/en/docs.ts. `fonte` è l'impronta dell'inglese
 // tradotto (npm run traduzioni -- --firma).
-export const fonte = '9c3ddc506cca';
+export const fonte = 'd8f070e07715';
 
 export const testi = {
   titolo: 'Documentazione',

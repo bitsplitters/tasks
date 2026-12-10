@@ -1,6 +1,6 @@
 // Die Texte der Dokumentation auf Deutsch: die Schlüssel von src/i18n/testi/en/docs.ts. `fonte` ist der Fingerabdruck
 // des übersetzten Englisch (npm run traduzioni -- --firma).
-export const fonte = '9c3ddc506cca';
+export const fonte = 'd8f070e07715';
 
 export const testi = {
   titolo: 'Dokumentation',

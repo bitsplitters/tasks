@@ -1,5 +1,5 @@
 // Los textos de la documentación en español de España: las claves de src/i18n/testi/en/docs.ts.
-export const fonte = '9c3ddc506cca';
+export const fonte = 'd8f070e07715';
 
 export const testi = {
   titolo: 'Documentación',

@@ -1,5 +1,5 @@
 // Les textes de la documentation en français : les clés de src/i18n/testi/en/docs.ts.
-export const fonte = '9c3ddc506cca';
+export const fonte = 'd8f070e07715';
 
 export const testi = {
   titolo: 'Documentation',
