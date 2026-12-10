@@ -10,7 +10,7 @@ Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voc
 
 Released 2026-12-09
 
-- **Aggiungi a una lista** — fai clic destro su un messaggio, o tienilo premuto sul telefono, poi apri **App** e scegli **Aggiungi a una lista**: il messaggio diventa un task in fondo a una lista del canale, col link per tornarci. Con più liste nel canale TTM chiede quale. Vedi [Aggiungere a una lista](/docs/from-a-message/#add-to-a-list).
+- **Aggiungi a una lista** — fai click destro su un messaggio, o tienilo premuto sul telefono, poi apri **App** e scegli **Aggiungi a una lista**: il messaggio diventa un task in fondo a una lista del canale, col link per tornarci. Con più liste nel canale TTM chiede quale. Vedi [Aggiungere a una lista](/docs/from-a-message/#add-to-a-list).
 - **Crea nuova lista da messaggio** — dallo stesso menu si apre la form di creazione di `/crea-lista`, già compilata col messaggio: la prima riga diventa il titolo, le altre i task, le voci rientrate i subtask. Correggi quello che serve, poi salva. Vedi [Nuova lista da messaggio](/docs/from-a-message/#new-list-from-message).
 - **Fatto e Rimanda nel promemoria** — il messaggio diretto di un promemoria ha due comandi. **Fatto** completa il task come la spunta nel canale. **Rimanda di…** sposta il promemoria di 15 minuti, 1 ora, 3 ore o 1 giorno. Un promemoria ricorrente ha solo **Fatto**, che ferma la serie; un promemoria a un ruolo non cambia. Vedi [Fatto e Rimanda nel messaggio diretto](/docs/reminders/#done-and-snooze-in-the-direct-message).
 - **L'Activity si apre prima** — dalla seconda volta sullo stesso dispositivo l'Activity riusa per 7 giorni l'accesso a Discord della volta prima. La lista compare subito, senza aspettare il messaggio nel canale: sul telefono circa un secondo invece di cinque. I nomi che TTM non ricorda arrivano un attimo dopo. Vedi [Apri una lista nell'Activity](/docs/activity/#open-a-list-in-the-activity).
@@ -30,11 +30,11 @@ Released 2026-12-01
 
 - **Le date di Discord non spariscono più** — una data di Discord incollata nel testo di un task, per esempio `<t:1765213200:F>`, diventa la data scritta col fuso di chi salva invece di sparire. Succede anche in un file importato con `/create-list`. Vedi [Link ed emoji per nome](/docs/writing-a-list/#links-and-emoji-by-name).
 
-## 2.7.0 — Taggarti con un clic
+## 2.7.0 — Taggarti con un click
 
 Released 2026-11-27
 
-- **Taggarti con un clic** — nel canale clicca **Tag** finché diventa blu, poi scegli un task senza scegliere nessuno: il tuo tag entra fra i suoi, dopo quelli che ha già. Su un task che ha già il tuo tag la stessa scelta lo toglie: solo il tuo, gli altri restano. Prima il menu vuoto veniva rifiutato. Il canale mostra cosa hai fatto senza menzionarti. Con [Mantieni lo stato dopo la selezione](/docs/configuration/#keep-the-state-after-a-selection) acceso, un task scelto col menu vuoto carica i suoi tag nel menu, come prima. Vedi [Tag](/docs/channel-tasks/#tag).
+- **Taggarti con un click** — nel canale clicca **Tag** finché diventa blu, poi scegli un task senza scegliere nessuno: il tuo tag entra fra i suoi, dopo quelli che ha già. Su un task che ha già il tuo tag la stessa scelta lo toglie: solo il tuo, gli altri restano. Prima il menu vuoto veniva rifiutato. Il canale mostra cosa hai fatto senza menzionarti. Con [Mantieni lo stato dopo la selezione](/docs/configuration/#keep-the-state-after-a-selection) acceso, un task scelto col menu vuoto carica i suoi tag nel menu, come prima. Vedi [Tag](/docs/channel-tasks/#tag).
 - **Nell'Activity Tag aggiunge te** — premi **Tag** su un task che non ha il tuo tag: il tuo nome è già aggiunto dopo gli altri, quindi **Salva** ti tagga. Per taggare invece qualcun altro, tocca il suo nome: prende il posto del tuo. Se intanto qualcuno cambia i tag, **Salva** aggiunge il tuo ai tag nuovi. Vedi [Tag](/docs/activity-list/#tag).
 - **Chiedi chi c'è** — scrivi una domanda come un task, per esempio *Chi c'è per un 1v1 stasera?*, poi aggiungi il tuo tag. Chi c'è spunta il task: la notifica della spunta ti menziona. Vedi [Chiedi chi c'è](/docs/tips/#ask-whos-in).
 
