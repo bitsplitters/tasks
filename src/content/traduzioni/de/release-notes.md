@@ -1,10 +1,20 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: 8e6c5510246c
+fonte: 05a982d6d392
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
+
+## 2.10.0 — Alle Listen auf einen Blick
+
+Released 2026-12-14
+
+- **Liste von Listen** (Premium) — eine einzige Nachricht sammelt Aufgabenlisten des Servers, auch aus anderen Kanälen, einzeln oder in Gruppen. Führe `/liste-erstellen` mit **`typ`** auf **Liste von Listen** aus und verschiebe die Listen, die du willst, aus **Nicht verwendete Listen** nach **Die Liste von Listen**. Jede Zeile zeigt, wie viel von ihrer Liste erledigt ist, von Rot bis Grün, und ihr ↗ bringt dich mit einem Klick zur Liste. Eine fertige Liste wird klein und grau, wie eine erledigte Aufgabe. **Aktualisieren** zeichnet die Nachricht mit den Listen neu, wie sie jetzt sind; mit **Bearbeiten** ändert sie immer nur eine Person. Siehe [Liste von Listen im Kanal](/docs/lists-of-lists/).
+- **Liste von Listen in der Activity** — **Activity** unter der Nachricht öffnet sie in der Activity, wo du sie anordnest, ohne zu schreiben: Du ziehst ihre Zeilen an ihren Platz. Dort aktualisiert sie sich von selbst, während sich ihre Listen ändern. **Neue Liste** auf der Startseite des Kanals erstellt eine von Grund auf, und die Startseite zeigt die Listen von Listen in einem eigenen Teil, über den Aufgabenlisten. Siehe [Liste von Listen in der Activity](/docs/activity-lists-of-lists/).
+- **Listen von Listen in /config lists** — sie stehen zuerst, nach Titel. **Regenerieren** veröffentlicht die Nachricht neu am Ende ihres Kanals; **Löschen** funktioniert wie bei einer Aufgabenliste. Siehe [In /config lists](/docs/lists-of-lists/#in-config-lists).
+- **Verlauf in einem Kanal deiner Wahl** — in `/config app` hat **Verlaufsverfolgung** eine neue Option, **In einem Kanal deiner Wahl**: Die Threads aller Listen gehen in den Kanal, den du wählst, und auch Listen in Sprachkanälen bekommen endlich ihren Verlauf. Jede Liste zieht bei ihrer nächsten Aktion dorthin um, mit einem Link zu ihrem früheren Thread. Wer diesen Kanal sieht, sieht den Verlauf aller Listen: Wähle einen, den nur die richtigen Leute sehen. Siehe [Verlaufsverfolgung](/docs/configuration/#history-tracking).
+- **Discord-Server in der Neuigkeit der Activity** — das Fenster der Neuigkeit in der Activity hat unten links **Discord-Server**, denselben Button wie unter der Neuigkeit von `/news`: Er öffnet unseren Support-Server. Siehe [Die Startseite des Kanals](/docs/activity/#the-home-of-the-channel).
 
 ## 2.9.0 — Aus einer Nachricht eine Aufgabe
 
