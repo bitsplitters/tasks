@@ -9,6 +9,16 @@ releases: true
 
 Every change you can see in Discord is listed here, newest first. Each entry links to the page that explains it.
 
+## 2.10.0 — All your lists at a glance
+
+Released 2026-12-14
+
+- **List of lists** (Premium) — one message gathers task lists of the server, even from other channels, alone or in groups. Run `/create-list` with **`type`** set to **List of lists**, then move the lists you want from **Unused lists** to **The list of lists**. Each line shows how much of its list is done, from red to green, and its ↗ takes you to the list in one click. A complete list turns small and grey, as a completed task does. **Refresh** redraws the message with the lists as they are now; **Edit** changes it, one person at a time. See [List of lists in the channel](/docs/lists-of-lists/).
+- **List of lists in the Activity** — **Activity**, under the message, opens it in the Activity, where you arrange it without writing: you drag its lines into place. There it updates by itself while its lists change. **New list**, in the home of the channel, creates one from scratch, and the home shows the lists of lists in their own part, above the task lists. See [List of lists in the Activity](/docs/activity-lists-of-lists/).
+- **Lists of lists in /config lists** — they come first, by title. **Regenerate** posts the message again at the bottom of its channel; **Delete** works as for a task list. See [In /config lists](/docs/lists-of-lists/#in-config-lists).
+- **History in a channel of your choice** — in `/config app`, **History tracking** has a new option, **In a channel of your choice**: the history threads of all lists go to the channel you pick, and lists in voice channels finally get theirs. Each list moves there at its next action, with a link to its earlier thread. Whoever sees that channel sees the history of every list, so pick one that only the right people see. See [History tracking](/docs/configuration/#history-tracking).
+- **Discord server in the Activity news** — the news window of the Activity has **Discord server** at the bottom left, the same button as under the news of `/news`: it opens our support server. See [The home of the channel](/docs/activity/#the-home-of-the-channel).
+
 ## 2.9.0 — From a message to a task
 
 Released 2026-12-09

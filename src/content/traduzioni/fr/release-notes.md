@@ -1,10 +1,20 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: 8e6c5510246c
+fonte: 05a982d6d392
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
+
+## 2.10.0 — Toutes tes listes en un coup d'œil
+
+Released 2026-12-14
+
+- **Liste de listes** (Premium) — un seul message rassemble des listes de tâches du serveur, même d'autres salons, seules ou en groupes. Lance `/creer-liste` avec **`type`** sur **Liste de listes**, puis déplace les listes que tu veux de **Listes inutilisées** vers **La liste de listes**. Chaque ligne montre l'avancement de sa liste, du rouge au vert, et sa ↗ t'amène à la liste en un clic. Une liste terminée devient petite et grise, comme une tâche terminée. **Actualiser** redessine le message avec les listes telles qu'elles sont maintenant ; **Modifier** la change, une seule personne à la fois. Voir [Liste de listes dans le salon](/docs/lists-of-lists/).
+- **Liste de listes dans l'Activity** — **Activity**, sous le message, l'ouvre dans l'Activity, où tu l'organises sans rien écrire : tu fais glisser ses lignes à leur place. Là, elle se met à jour toute seule pendant que ses listes changent. **Nouvelle liste**, dans l'accueil du salon, en crée une de zéro, et l'accueil montre les listes de listes dans une partie à elles, au-dessus des listes de tâches. Voir [Liste de listes dans l'Activity](/docs/activity-lists-of-lists/).
+- **Listes de listes dans /config lists** — elles viennent en premier, par titre. **Régénérer** republie le message en bas de son salon ; **Supprimer** marche comme pour une liste de tâches. Voir [Dans /config lists](/docs/lists-of-lists/#in-config-lists).
+- **L'historique dans un salon au choix** — dans `/config app`, **Suivi de l'historique** a une nouvelle option, **Dans un salon au choix** : les fils de l'historique de toutes les listes vont dans le salon que tu choisis, et les listes des salons vocaux ont enfin le leur. Chaque liste s'y déplace à sa prochaine action, avec un lien vers son fil précédent. Qui voit ce salon voit l'historique de toutes les listes : choisis-en un que seules les bonnes personnes voient. Voir [Suivi de l'historique](/docs/configuration/#history-tracking).
+- **Serveur Discord dans la nouveauté de l'Activity** — la fenêtre de la nouveauté dans l'Activity a **Serveur Discord** en bas à gauche, le même bouton que sous la nouveauté de `/news` : il ouvre notre serveur d'assistance. Voir [L'accueil du salon](/docs/activity/#the-home-of-the-channel).
 
 ## 2.9.0 — D'un message à une tâche
 

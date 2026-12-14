@@ -1,10 +1,20 @@
 ---
 title: Note di rilascio
 description: Le novità di Team Tasks Manager, dalla più recente.
-fonte: 8e6c5510246c
+fonte: 05a982d6d392
 ---
 
 Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voce rimanda alla pagina che lo spiega.
+
+## 2.10.0 — Tutte le liste a colpo d'occhio
+
+Released 2026-12-14
+
+- **Lista di liste** (Premium) — un messaggio solo raccoglie liste di task del server, anche di altri canali, da sole o in gruppi. Lancia `/crea-lista` con **`tipo`** su **Lista di liste**, poi sposta le liste che vuoi da **Liste non usate** a **La lista di liste**. Ogni riga mostra quanto è fatto della sua lista, dal rosso al verde; la sua ↗ ti porta alla lista con un click. Una lista completa diventa piccola e grigia, come un task completato. **Aggiorna** ridisegna il messaggio con le liste come sono adesso; **Modifica** la cambia, una persona alla volta. Vedi [Lista di liste nel canale](/docs/lists-of-lists/).
+- **Lista di liste nell'Activity** — **Activity**, sotto il messaggio, la apre nell'Activity, dove la disponi senza scrivere: trascini le righe al loro posto. Lì si aggiorna da sola mentre le sue liste cambiano. **Nuova lista**, nella home del canale, ne crea una da zero; la home mostra le liste di liste in una parte loro, sopra le liste di task. Vedi [Lista di liste nell'Activity](/docs/activity-lists-of-lists/).
+- **Liste di liste in /config lists** — vengono prima, per titolo. **Rigenera** ripubblica il messaggio in fondo al suo canale; **Elimina** funziona come per una lista di task. Vedi [In /config lists](/docs/lists-of-lists/#in-config-lists).
+- **Cronologia in un canale a scelta** — in `/config app`, **Tracciamento cronologia** ha un'opzione nuova, **In un canale a scelta**: i thread della cronologia di tutte le liste vanno nel canale che indichi. Anche le liste nei canali vocali finalmente hanno la loro. Ogni lista si sposta lì alla sua prossima azione, col link al thread di prima. Chi vede quel canale vede la cronologia di tutte le liste: scegline uno che vedono solo le persone giuste. Vedi [Tracciamento cronologia](/docs/configuration/#history-tracking).
+- **Server Discord nella news dell'Activity** — la finestra della news nell'Activity ha **Server Discord** in basso a sinistra, lo stesso pulsante che sta sotto la news di `/news`: apre il nostro server di supporto. Vedi [La home del canale](/docs/activity/#the-home-of-the-channel).
 
 ## 2.9.0 — Da un messaggio a un task
 

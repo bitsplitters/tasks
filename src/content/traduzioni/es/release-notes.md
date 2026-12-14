@@ -1,10 +1,20 @@
 ---
 title: "Notas de la versión"
 description: "Las novedades de Team Tasks Manager, de la más reciente a la más antigua."
-fonte: 8e6c5510246c
+fonte: 05a982d6d392
 ---
 
 Aquí está cada cambio que ves en Discord, del más reciente al más antiguo. Cada entrada enlaza a la página que lo explica.
+
+## 2.10.0 — Todas tus listas de un vistazo
+
+Released 2026-12-14
+
+- **Lista de listas** (Premium) — un solo mensaje reúne listas de tareas del servidor, también de otros canales, sueltas o en grupos. Usa `/crear-lista` con **`tipo`** en **Lista de listas** y mueve las listas que quieras de **Listas sin usar** a **La lista de listas**. Cada línea muestra cuánto está hecho de su lista, del rojo al verde, y su ↗ te lleva a la lista con un clic. Una lista completa se ve pequeña y gris, como una tarea completada. **Actualizar** vuelve a dibujar el mensaje con las listas como están ahora; **Editar** la cambia, una sola persona cada vez. Consulta [Lista de listas en el canal](/docs/lists-of-lists/).
+- **Lista de listas en la Activity** — **Activity**, bajo el mensaje, la abre en la Activity, donde la ordenas sin escribir: arrastras sus líneas a su sitio. Allí se actualiza sola mientras cambian sus listas. **Nueva lista**, en el inicio del canal, crea una desde cero, y el inicio muestra las listas de listas en su propia parte, encima de las listas de tareas. Consulta [Lista de listas en la Activity](/docs/activity-lists-of-lists/).
+- **Listas de listas en /config lists** — van primero, por título. **Regenerar** vuelve a publicar el mensaje al final de su canal; **Eliminar** funciona como en una lista de tareas. Consulta [En /config lists](/docs/lists-of-lists/#in-config-lists).
+- **Historial en un canal que elijas** — en `/config app`, **Seguimiento del historial** tiene una opción nueva, **En un canal que elijas**: los hilos del historial de todas las listas van al canal que elijas, y las listas de los canales de voz por fin tienen el suyo. Cada lista se mueve allí en su siguiente acción, con un enlace a su hilo anterior. Quien ve ese canal ve el historial de todas las listas: elige uno que solo vean las personas adecuadas. Consulta [Seguimiento del historial](/docs/configuration/#history-tracking).
+- **Servidor de Discord en la novedad de la Activity** — la ventana de la novedad en la Activity tiene **Servidor de Discord** abajo a la izquierda, el mismo botón que hay bajo la novedad de `/news`: abre nuestro servidor de soporte. Consulta [El inicio del canal](/docs/activity/#the-home-of-the-channel).
 
 ## 2.9.0 — De un mensaje a una tarea
 
