@@ -58,7 +58,7 @@ settings:
   - setting: Notifiche push leggibili
     choice: Attivo
     why: "Sam legge i promemoria sul telefono. La push mostra il task, non una card vuota."
-  - setting: Task completati in secondo piano
+  - setting: Task e liste completati in secondo piano
     choice: Attivo
     why: "Venerdì la maggior parte della lista è fatta. I task spuntati sbiadiscono e la première risalta."
 week:
@@ -82,7 +82,7 @@ week:
   - at: 2026-12-12T18:00
     text: "La première inizia. Mia spunta «Pubblicare il video» e il webhook posta il link in #annunci."
     card: { kind: webhook, webhook: Nuovo video, task: "9", by: "11869044175621001" }
-fonte: ef4a937f2aeb
+fonte: 39e4a4e8b088
 ---
 
 ## La prossima volta

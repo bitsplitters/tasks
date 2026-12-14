@@ -1,7 +1,7 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: e6c52dedcf02
+fonte: db9e612e428a
 ---
 
 Cette page est pour quand tu préfères modifier toi-même le texte d'une liste, dans **Mise à jour groupée** dans le salon ou dans **Modifier la liste** dans l'Activity.
@@ -53,8 +53,6 @@ Dans le formulaire **Contenu** du panneau d'une tâche dans l'Activity, le propr
 - **Des espaces avant le tiret en font une sous-tâche** de la tâche au-dessus. Une tâche qui a des sous-tâches devient un **groupe**.
 - **La première ligne ne peut pas être une sous-tâche.**
 - **La case vient après le tiret** : `[]` pour une tâche à faire, `[X]` pour une tâche terminée. Change-la pour cocher ou décocher la tâche. Une nouvelle ligne sans case est une tâche à faire.
-- **Le titre** peut faire jusqu'à 90 caractères.
-- **La liste** peut faire jusqu'à environ 4000 caractères et 50 tâches, sous-tâches comprises. Après la bêta, l'offre Free autorise 20 tâches : voir [Ce que Premium débloque](/docs/premium/).
 
 ## Personnes, rôles et salons par leur nom
 
@@ -162,13 +160,13 @@ Un lien peut aussi pointer vers **une autre liste** : fais un clic droit sur so
 
 Une tâche peut afficher l'emoji d'un bouton de la liste, comme le font les leçons du [Tutoriel](/docs/getting-started/#2-create-your-first-list). Dans le texte, chacun de ces emoji s'affiche sous la forme d'un nom court :
 
-| Nom | Dans le texte | Bouton |
-| :--- | :---: | :--- |
-| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Propriétaire** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
-| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Contenu** <img class="inline-ic" src="/icons/task.png" alt="" /> dans le panneau d'une tâche de l'Activity |
-| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> |
-| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
+| Nom | Dans le texte |  | Bouton |
+| :--- | :---: | :---: | :--- |
+| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Propriétaire** |
+| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | <img class="inline-ic" src="/icons/alertW.png" alt="" /> | **Rappel** |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | <img class="inline-ic" src="/icons/task.png" alt="" /> | **Contenu** dans le panneau d'une tâche de l'Activity |
+| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Autre** |
+| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** |
 
 Laisse un nom où il est et l'emoji reste. Écris-en un toi-même, en minuscules, et la liste affiche l'emoji du bouton : pratique quand une tâche dit sur quel bouton appuyer. Tout autre mot entre deux-points reste tel que tu l'as écrit.
 
@@ -224,7 +222,7 @@ Une date Discord dans le texte, comme `<t:1765213200:F>`, n'est pas un rappel : 
 
 `1d` et `24h` ne sont pas la même chose lors d'un changement d'heure : `1d` garde la même heure de la journée, `24h` est exact et peut se décaler d'une heure. Voir [Les champs de la répétition](/docs/reminders/#the-repetition-fields).
 
-Les règles sont celles du formulaire de rappel, y compris le nombre de rappels qui peuvent attendre en même temps : voir [Limites connues](/docs/known-limits/). Là où de nouveaux rappels récurrents ne peuvent pas être créés, un triplet avec des répétitions supérieures à `0` n'est accepté que pour un rappel que la liste avait déjà, dans les limites de [Rappels répétés](/docs/reminders/#repeating-reminders).
+Les règles sont celles du formulaire de rappel, y compris le nombre de rappels qui peuvent attendre en même temps : voir [Limites connues](/docs/known-limits/). Là où de nouveaux rappels récurrents ne peuvent pas être créés, un triplet avec des répétitions supérieures à `0` n'est accepté que pour un rappel que la liste avait déjà, dans les limites de [Rappels répétés](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Ces rappels ne peuvent pas être enregistrés**, et le message nomme la tâche à corriger :
 
@@ -277,19 +275,30 @@ Un code reste dans le texte dans quelques cas :
 
 ## Tout assembler
 
+<picture class="screen-steps" data-schermata="writing-together">
+  <img alt="Le formulaire de Mise à jour groupée, Modifie ta liste d'activités. Le titre de la liste est Version 2.0. La liste contient une ligne écrite à la main : @Ava avec les deux-points, la tâche, le salon #versions, le rôle @Modérateurs et un lien vers le responsable de la version. Sous le champ, les notes sur les nouvelles personnes et sur la fermeture du formulaire. Le pointeur est sur Envoyer. Puis la liste qui en sort, Version 2.0, avec la tâche 1 : au début le nom du propriétaire @Ava, #versions et @Modérateurs comme mentions, le responsable de la version comme lien." />
+</picture>
+
 Une seule tâche peut combiner tout cela :
 
 ```
 - @Ava: Relire les notes de version dans #versions, prévenir @Modérateurs à la fin — questions à [le responsable de la version](mailto:release@example.com)
 ```
 
-## Quand le texte ne peut pas être enregistré
+## Limites et cas particuliers
+
+### Titre et taille de la liste
+
+- **Le titre** peut faire jusqu'à 90 caractères.
+- **La liste** peut faire jusqu'à environ 4000 caractères et 50 tâches, sous-tâches comprises. Après la bêta, l'offre Free autorise 20 tâches : voir [Ce que Premium débloque](/docs/premium/).
+
+### Quand le texte ne peut pas être enregistré
 
 Si TTM ne peut pas lire une ligne, il te renvoie ton texte avec une **flèche** sur chaque ligne fautive, d'une ligne sans tiret à un rappel mal écrit. Le message dit quoi écrire, et renvoie vers la partie de cette page qui l'explique.
 
 Sinon, **un seul message liste tous les problèmes d'un coup**, un par paragraphe : une liste trop longue, un rappel au-dessus d'une limite ou sans propriétaire. Corrige-les tous et enregistre de nouveau.
 
-Un rappel dont toutes les alertes sont passées n'empêche pas l'enregistrement : il reste sur sa tâche. Voir [Lire un rappel sur la tâche](/docs/reminders/#reading-a-reminder-on-the-task).
+Un rappel dont toutes les alertes sont passées n'empêche pas l'enregistrement : il reste sur sa tâche. Voir [Lire un rappel sur la tâche](/docs/reminders/#past-reminders).
 
 Deux autres cas n'enregistrent rien, et TTM te le dit :
 

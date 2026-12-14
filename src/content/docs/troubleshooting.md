@@ -29,7 +29,7 @@ Check these points, in this order:
 
 ### I pressed Cancel and the list stays locked
 
-TTM locks a list while someone edits it, and closing the form with **Cancel** or the ✕ doesn't unlock it, because Discord doesn't tell the bot. Anyone can unlock it: open **More** under the list and press **Unlock list** <img class="inline-ic" src="/icons/unlock.png" alt="" />. See [When the list is locked](/docs/the-task-list/#when-the-list-is-locked).
+TTM locks a list while someone edits it, and closing the form with **Cancel** or the ✕ doesn't unlock it, because Discord doesn't tell the bot. Anyone can unlock it: open **More** under the list and press **Unlock** <img class="inline-ic" src="/icons/unlock.png" alt="" />. See [When the list is locked](/docs/the-task-list/#when-the-list-is-locked).
 
 ### My tags or owner didn't save
 
@@ -67,6 +67,10 @@ Check these points, in this order:
 - **The bot says *I can't see the Activity yet*.** Your Discord app may not support the Activity. Update it, or try another device.
 
 See [When the list doesn't open](/docs/activity/#when-the-list-doesnt-open).
+
+### A list from another channel isn't in the home
+
+The Activity's home shows only the lists of the channel you opened it from. To work on that list, go to its channel and press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> under the list. Why: see [Known limits](/docs/known-limits/#the-activity).
 
 ### The list shows only Join the Activity
 
@@ -134,7 +138,7 @@ During the beta there is no limit on lists. After it, the Free plan lets you wor
 
 ### Who can seal or delete a list?
 
-In the **More** panel of a list, only members with *Manage messages* on the channel see **Seal list** and **Delete list**. In `/config lists`, the rule of `/config` applies: by default, members with *Manage Server*. See [What's inside More](/docs/the-task-list/#whats-inside-more) and [Who can open /config](/docs/config/#who-can-open-config).
+In the **More** panel of a list, only members with *Manage messages* on the channel see **Seal** and **Delete**. In `/config lists`, the rule of `/config` applies: by default, members with *Manage Server*. See [What's inside More](/docs/the-task-list/#whats-inside-more) and [Who can open /config](/docs/config/#who-can-open-config).
 
 ### I can't find the `/config` command
 

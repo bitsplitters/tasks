@@ -1,12 +1,16 @@
 ---
 title: Concetti di base
 description: Una lista in due posti, il vocabolario di TTM (task, gruppi, proprietari, tag, promemoria) e i permessi che chiede.
-fonte: 193335652dfb
+fonte: da86f4eb1974
 ---
 
 Alcuni termini ricorrono in tutta l'app. Imparali una volta e il resto va a posto da solo.
 
 ## Una lista, due posti
+
+<picture class="screen-steps" data-schermata="concepts-two-places">
+  <img alt="La stessa lista nei due posti. Prima Torneo del sabato nel suo messaggio nel canale, col menu Spunta task e due righe di pulsanti sotto. Poi la finestra dell'Activity con la stessa lista e gli stessi task: una casella da toccare per ognuno, in alto le due persone nella lista, sotto la lista i suoi pulsanti." />
+</picture>
 
 Una lista vive in un messaggio in un canale di Discord, dove tutti la trovano. L'**Activity** apre la stessa lista in una finestra dentro Discord, dove più persone ci lavorano insieme e vedono ogni modifica in tempo reale. È la stessa lista, non una copia.
 
@@ -24,6 +28,10 @@ Alcune azioni esistono solo nel canale: Clona, Download, Sigilla, Elimina, Sbloc
 
 ## Task, subtask e gruppi
 
+<picture class="screen-steps" data-schermata="concepts-text-to-list">
+  <img alt="La form Crea la tua lista attività, compilata con un task per riga. Ogni riga inizia con un trattino. Raccogliere le iscrizioni e Distribuire le squadre hanno degli spazi prima del trattino. Il puntatore è su Invia. Poi la lista che ne esce, Torneo del sabato: Prenotare i canali vocali è il task 1, Preparare i tabelloni è il gruppo 2, coi subtask 2.1 Raccogliere le iscrizioni e 2.2 Distribuire le squadre. Pubblicare il regolamento e Trasmettere la finale sono i task 3 e 4." />
+</picture>
+
 | Termine | Che cos'è |
 | :--- | :--- |
 | **Task** | Una singola attività, né un subtask né un gruppo. |
@@ -38,8 +46,10 @@ I gruppi si comportano come un'unità: spuntare un gruppo spunta anche i suoi su
 
 Ogni task è **aperto** oppure **completato**, come mostra la sua casella:
 
-- **Aperto** <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> — ancora da fare.
-- **Completato** <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> — fatto.
+|  | Stato | Significato |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> | **Aperto** | Ancora da fare. |
+| <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> | **Completato** | Fatto. |
 
 Nel canale spunti o despunti un task nel [menu di spunta](/docs/the-task-list/#the-check-selector), il menu sotto la lista. Nell'Activity tocchi la sua [casella](/docs/activity-list/#tick-a-task). Completare o riaprire un task può far partire notifiche e webhook.
 
@@ -52,16 +62,18 @@ Nel canale spunti o despunti un task nel [menu di spunta](/docs/the-task-list/#t
 
 Chiunque altro riceve un rifiuto che vede solo lui e non cambia nulla. La regola vale anche per i subtask: non puoi spuntare o despuntare un gruppo se questo cambia un subtask che appartiene a qualcun altro. Chiunque possa usare la lista può spuntare un task senza proprietario.
 
-## Proprietario o tag
+## Proprietario<img class="inline-ic" src="/icons/owner.png" alt="" /> o tag<img class="inline-ic" src="/icons/tag.png" alt="" />
 
 Sembrano simili ma hanno compiti diversi:
 
-- **Proprietario** <img class="inline-ic" src="/icons/owner.png" alt="" /> — la persona o il ruolo *responsabile* del task. Un task ha un solo proprietario e con Premium può essere composto da più persone: TTM crea un ruolo per loro (vedi [I ruoli che crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates)).
-- **Tag** <img class="inline-ic" src="/icons/tag.png" alt="" /> — uno o più utenti o ruoli *menzionati* sul task, per esempio le persone da avvisare quando viene completato.
+|  | Nome | Significato |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Proprietario** | La persona o il ruolo *responsabile* del task. Un task ha un solo proprietario e con Premium può essere composto da più persone: TTM crea un ruolo per loro (vedi [I ruoli che crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates)). |
+| <img class="inline-ic" src="/icons/tag.png" alt="" /> | **Tag** | Uno o più utenti o ruoli *menzionati* sul task, per esempio le persone da avvisare quando viene completato. |
 
 Le regole di entrambi: [Proprietari e tag](/docs/owners-and-tags/).
 
-## Promemoria
+## Promemoria<img class="inline-ic" src="/icons/alertW.png" alt="" />
 
 Un **promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" /> collega a un task una pianificazione: una data, un'ora e un fuso orario. Quando scade, TTM ricorda il **proprietario** del task, così nessuno deve controllare di continuo. Una persona riceve un messaggio diretto e un ruolo riceve una menzione nel canale della lista.
 
@@ -69,11 +81,13 @@ Di default il promemoria suona una volta sola e nel piano Free è l'unico tipo. 
 
 ## Notifiche e cronologia
 
-Quando una lista viene creata, o un task viene spuntato o despuntato, TTM può pubblicare una notifica e, se lo attivi, registrare ogni azione in un **thread della cronologia** dedicato. La notifica di una lista nuova può menzionare i proprietari dei suoi task, così lo vengono a sapere.
+Quando una lista viene creata, o un task viene spuntato o despuntato, TTM può pubblicare una notifica e, se lo attivi, registrare ogni azione in un **thread della cronologia** dedicato, accanto alla lista o in un canale a tua scelta. La notifica di una lista nuova può menzionare i proprietari dei suoi task, così lo vengono a sapere.
 
 Le modifiche fatte nell'Activity arrivano in un unico riepilogo, quando la lista torna nel canale. Quanto rumore vuoi è del tutto una tua scelta: vedi [/config app](/docs/configuration/).
 
-## Chi può usare liste e comandi
+## Limiti e casi particolari
+
+### Chi può usare liste e comandi
 
 Di default i comandi dell'app seguono le regole di visibilità di Discord (Impostazioni del server → Integrazioni). Pulsanti e liste restano invece usabili da chiunque, a meno che tu non **sincronizzi i permessi**: da quel momento la lista diventa di sola lettura per chi non è autorizzato, nel canale e nell'Activity. Anche questo sta in [/config app](/docs/configuration/#sync-permissions).
 
@@ -85,7 +99,7 @@ Alcune azioni hanno una regola propria:
 - sigillare o eliminare una lista dal suo pannello *Altro*, nel canale, richiede *Gestisci messaggi* sul canale. Da `/config lists` valgono i permessi di `/config`;
 - aprire una lista nell'Activity richiede il permesso di Discord *Usare le attività* sul canale: vedi [Quando la lista non si apre](/docs/activity/#when-the-list-doesnt-open).
 
-## I permessi che chiede TTM
+### I permessi che chiede TTM
 
 Quando inviti il bot, Discord mostra i permessi che chiede. Ecco a che cosa serve ciascuno:
 
@@ -95,8 +109,8 @@ Quando inviti il bot, Discord mostra i permessi che chiede. Ecco a che cosa serv
 | Inviare messaggi | Pubblicare e aggiornare la lista |
 | Incorporare link | Mostrare la lista come embed |
 | Gestisci messaggi | Cancellare le vecchie notifiche del bot, così il canale resta leggibile |
-| Creare thread pubblici | Creare il thread della cronologia facoltativo, nei canali di testo |
-| Gestisci webhook | Scrivere nel thread della cronologia, nei canali di testo |
+| Creare thread pubblici | Creare il thread della cronologia facoltativo: nel canale della lista, o nel canale della cronologia se ne hai scelto uno |
+| Gestisci webhook | Scrivere nel thread della cronologia, nello stesso canale |
 | Connettersi | Pubblicare la lista nella chat di un canale vocale |
 | Allegare file | Fornire il download della lista |
 | Leggere la cronologia dei messaggi | Tenere la lista sincronizzata |
@@ -104,6 +118,8 @@ Quando inviti il bot, Discord mostra i permessi che chiede. Ecco a che cosa serv
 | Gestisci ruoli | Creare il ruolo che rende proprietarie di un task più persone (Premium) |
 | Usare emoji esterne | Mostrare le icone del bot su pulsanti e liste |
 
-**In un canale vocale** una lista vive nella chat del canale, che non ha una cronologia. Per scriverci TTM ha bisogno di *Connettersi*: vedi [Canali vocali](/docs/known-limits/#voice-channels).
+**Con un canale della cronologia**, o con la cronologia spenta, i canali delle liste non hanno bisogno di *Crea thread pubblici* e *Gestisci webhook*: vedi [Tracciamento cronologia](/docs/configuration/#history-tracking).
+
+**In un canale vocale** una lista vive nella chat del canale, che non ha thread. Per scriverci TTM ha bisogno di *Connettersi*: vedi [Canali vocali](/docs/known-limits/#voice-channels).
 
 <div class="callout"><div class="callout-t">Da sapere</div>Puoi concederli anche dopo da <em>Impostazioni del server → Ruoli → Team Tasks Manager</em>, oppure per singolo canale dalle impostazioni dei permessi del canale. <em>Gestisci ruoli</em> fa eccezione: vale solo sul ruolo del bot, non per canale.</div>

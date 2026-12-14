@@ -1,7 +1,7 @@
 ---
 title: Proprietari e tag
 description: A chi appartiene un task, chi menziona e i ruoli che crea TTM quando un task ha più proprietari.
-fonte: be4b89e1b11a
+fonte: 3f588843a0ee
 ---
 
 Un task può avere un **proprietario** e più **tag**. Il proprietario è la persona a cui il task appartiene: chi può spuntarlo e chi riceve il suo promemoria. I tag sono gli utenti e i ruoli menzionati sul task, per esempio le persone da avvisare quando viene completato.
@@ -12,13 +12,15 @@ Imposti entrambi con i pulsanti **Proprietario** <img class="inline-ic" src="/ic
 
 ## Proprietario: una persona, un ruolo o più persone
 
+<picture class="screen-steps" data-schermata="channel-owner">
+  <img alt="Proprietario, il secondo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti è scelto Leo. Il menu di spunta aperto sopra dice Prendi o assegna un task: il puntatore è su 3 Pubblicare il regolamento. Poi la lista, dove Pubblicare il regolamento comincia con @Leo, il suo proprietario." />
+</picture>
+
 Il proprietario è chi possiede un task: chi può spuntarlo e chi riceve il suo promemoria. Può essere:
 
 - **Una persona** — possiede il task e il suo promemoria la raggiunge con un messaggio diretto.
 - **Un ruolo** — tutti quelli che hanno quel ruolo possiedono il task e ognuno di loro può spuntarlo. Il suo promemoria è un messaggio nel canale della lista che menziona il ruolo.
 - **Più persone** — TTM crea un ruolo per loro e lo rende il proprietario. È una funzione [Premium](/docs/premium/).
-
-Non puoi mischiare persone e ruoli e puoi scegliere al massimo un ruolo: un task ha un solo proprietario.
 
 **Un task di più persone** funziona come un task che ha per proprietario un ruolo. Il ruolo si chiama TTM1, TTM2 e così via e ce l'hanno solo le persone che hai scelto. Per crearlo TTM ha bisogno del permesso *Gestisci ruoli*: vedi [I ruoli che crea TTM](#the-roles-ttm-creates).
 
@@ -34,17 +36,28 @@ Come il promemoria raggiunge una persona o un ruolo: vedi [Come arriva il promem
 
 ## Tag
 
-Un tag è un utente o un ruolo menzionato sul task. Un task può avere **fino a 25 tag**, persone e ruoli insieme. I tag non cambiano chi può spuntare il task: dicono chi dovrebbe saperlo.
+<picture class="screen-steps" data-schermata="channel-tag">
+  <img alt="Tag, il terzo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti sono scelti Mia e il ruolo Coach. Il menu di spunta aperto sopra dice Taggati o scegli i tag: il puntatore è su 4 Trasmettere la finale. Poi la lista, dove Trasmettere la finale finisce con @Coach e @Mia." />
+</picture>
+
+Un tag è un utente o un ruolo menzionato sul task. I tag non cambiano chi può spuntare il task: dicono chi dovrebbe saperlo.
 
 Una nuova scelta di tag **sostituisce** la vecchia: il task viene taggato esattamente con le persone e i ruoli che hai scelto. Per aggiungere qualcuno, mantieni gli altri nella tua scelta. Togliere i tag li toglie tutti insieme.
 
 Come li scegli cambia un po' fra i due posti. Nel canale un'impostazione del server decide se sovrascrivi i tag o li modifichi dal vivo: vedi [Tag](/docs/channel-tasks/#tag). Nell'Activity parti sempre dai tag che il task ha adesso: vedi [Tag](/docs/activity-list/#tag).
 
-**Taggarti** è un clic in tutti e due i posti: gli altri tag restano come sono. Nel canale, **Tag** blu e il task, col menu vuoto: una seconda volta sullo stesso task toglie il tuo tag. Nell'Activity, **Tag** e **Salva**: il tuo nome è già aggiunto.
+**Taggarti** è un click in tutti e due i posti: gli altri tag restano come sono. Nel canale, **Tag** blu e il task, col menu vuoto: una seconda volta sullo stesso task toglie il tuo tag. Nell'Activity, **Tag** e **Salva**: il tuo nome è già aggiunto.
 
 Nel testo di una lista un tag è `@` e il nome, come `@Ava` e il proprietario è lo stesso nome seguito da due punti, `@Ava:`: vedi [Modificare una lista a mano](/docs/writing-a-list/#owners-the-mention-with-a-colon).
 
-## I ruoli che crea TTM
+## Limiti e casi particolari
+
+### Le scelte di proprietario e tag
+
+- Non puoi mischiare persone e ruoli e puoi scegliere al massimo un ruolo: un task ha un solo proprietario.
+- Un task può avere **fino a 25 tag**, persone e ruoli insieme.
+
+### I ruoli che crea TTM
 
 Questa parte è per chi gestisce il server: cosa fa TTM con i ruoli che crea per i task di più persone, cosa gli serve e quando li elimina.
 
@@ -54,7 +67,7 @@ Quando dai un task a più persone, TTM:
 - assegna il ruolo alle persone che hai scelto, una alla volta;
 - rende il ruolo il proprietario del task.
 
-### Che cosa gli serve
+#### Che cosa gli serve
 
 Al bot serve il permesso *Gestisci ruoli* e il link d'invito lo include. Senza, TTM non crea né elimina ruoli. In un server che ha aggiunto il bot prima, un amministratore potrebbe dover concederlo al ruolo del bot. Fallo in *Impostazioni del server → Ruoli*, non su un canale.
 
@@ -64,7 +77,7 @@ Un server può avere al massimo **250 ruoli**: è un limite di Discord. Quando i
 
 Assegnare il ruolo richiede anche tempo. Discord permette a un bot di farlo dieci volte ogni dieci secondi, quindi 25 persone richiedono circa venti secondi. Con più di dieci persone, TTM ti dice quanto ci vorrà.
 
-### Quando TTM crea un nuovo ruolo
+#### Quando TTM crea un nuovo ruolo
 
 **TTM non cambia mai un ruolo dopo averlo creato.**
 
@@ -72,7 +85,7 @@ Assegnare il ruolo richiede anche tempo. Discord permette a un bot di farlo diec
 - Scegliere esattamente le stesse persone del proprietario attuale non cambia nulla.
 - Nel canale, con **Mantieni lo stato dopo la selezione** attivo, la stessa selezione su più task di fila riusa il ruolo creato per il primo task.
 
-### Quando un ruolo smette di essere di TTM
+#### Quando un ruolo smette di essere di TTM
 
 TTM ricorda i ruoli che crea e le persone a cui li ha assegnati. Un ruolo resta di TTM solo finché ha l'aspetto in cui TTM lo ha lasciato:
 
@@ -88,7 +101,7 @@ Quindi, per tenere un ruolo per il tuo server, **rinominalo**. Poi puoi usarlo d
 
 TTM vede *quanti* membri ha un ruolo, ma non *chi* sono. Quindi se scambi un membro con un altro, TTM non se ne accorge: continua a mostrare le persone a cui ha assegnato il ruolo.
 
-### Quando TTM elimina un ruolo
+#### Quando TTM elimina un ruolo
 
 TTM elimina un ruolo che ha creato, anche dal server, quando sono vere entrambe queste condizioni:
 

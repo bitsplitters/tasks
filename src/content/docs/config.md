@@ -2,6 +2,7 @@
 title: /config
 description: The command for whoever runs TTM on a server — three panels for settings, lists and webhooks, and who can open them.
 group: Configuration
+icons: [config]
 order: 0.5
 ---
 

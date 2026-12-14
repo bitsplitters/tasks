@@ -1,7 +1,7 @@
 ---
 title: FAQ
 description: Domande frequenti — risposte rapide ai problemi più comuni, ognuna con il link alla pagina che la spiega per intero.
-fonte: a72339b9982f
+fonte: f17b733b50c9
 ---
 
 Trova qui sotto il problema che hai. Ogni risposta è breve e rimanda alla pagina che la spiega per intero. I problemi della lista sono divisi per luogo: [nel canale](#in-the-channel) e [nell'Activity](#in-the-activity).
@@ -28,7 +28,7 @@ Controlla questi punti, in quest'ordine:
 
 ### Ho premuto Annulla e la lista resta bloccata
 
-TTM blocca una lista mentre qualcuno la modifica e chiudere la finestra con **Annulla** o con la ✕ non la sblocca, perché Discord non lo dice al bot. Chiunque può sbloccarla: apri **Altro** sotto la lista e premi **Sblocca lista** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
+TTM blocca una lista mentre qualcuno la modifica e chiudere la finestra con **Annulla** o con la ✕ non la sblocca, perché Discord non lo dice al bot. Chiunque può sbloccarla: apri **Altro** sotto la lista e premi **Sblocca** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
 
 ### I miei tag o il mio proprietario non si sono salvati
 
@@ -66,6 +66,10 @@ Controlla questi punti, in quest'ordine:
 - **Il bot dice *Non vedo ancora l'Activity*.** La tua app Discord potrebbe non supportare l'Activity. Aggiornala oppure prova un altro dispositivo.
 
 Vedi [Quando la lista non si apre](/docs/activity/#when-the-list-doesnt-open).
+
+### Una lista di un altro canale non è nella home
+
+La home dell'Activity mostra solo le liste del canale da cui l'hai aperta. Per lavorare su quella lista, vai nel suo canale e premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sotto la lista. Il perché: vedi [Limiti noti](/docs/known-limits/#the-activity).
 
 ### La lista mostra solo Entra nell'Activity
 
@@ -133,7 +137,7 @@ Durante la beta non c'è nessun limite alle liste. Dopo, il piano Free ti lascia
 
 ### Chi può sigillare o eliminare una lista?
 
-Nel pannello **Altro** di una lista, **Sigilla lista** ed **Elimina lista** li vedono solo i membri con *Gestisci messaggi* sul canale. In `/config lists` vale la regola di `/config`: di default, i membri con *Gestisci server*. Vedi [Cosa c'è dentro Altro](/docs/the-task-list/#whats-inside-more) e [Chi può aprire /config](/docs/config/#who-can-open-config).
+Nel pannello **Altro** di una lista, **Sigilla** ed **Elimina** li vedono solo i membri con *Gestisci messaggi* sul canale. In `/config lists` vale la regola di `/config`: di default, i membri con *Gestisci server*. Vedi [Cosa c'è dentro Altro](/docs/the-task-list/#whats-inside-more) e [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 ### Non trovo il comando `/config`
 

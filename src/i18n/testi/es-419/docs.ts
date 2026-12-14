@@ -1,5 +1,5 @@
 // Los textos de la documentación en español de América Latina: las claves de src/i18n/testi/en/docs.ts.
-export const fonte = '9c3ddc506cca';
+export const fonte = 'd8f070e07715';
 
 export const testi = {
   titolo: 'Documentación',
@@ -11,6 +11,7 @@ export const testi = {
   'menu.apri': 'Abrir el menú de la documentación',
   'menu.pulsante': 'Documentación',
   'menu.chiudi': 'Cerrar el menú',
+  'menu.sezioni': 'En esta página',
   'riserva': 'Esta página aún no está traducida: aquí la tienes en inglés.',
   // El botón de copiar de los bloques de código: la etiqueta y el aviso tras el clic.
   'copia': 'Copiar',

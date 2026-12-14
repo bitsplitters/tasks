@@ -1,7 +1,7 @@
 ---
 title: "Límites conocidos"
 description: "Los topes de listas, tareas, recordatorios y más: la mayoría vienen de Discord, y cómo trabajar dentro de ellos."
-fonte: abe38a403ccc
+fonte: 6eeea00ec0c4
 ---
 
 Team Tasks Manager funciona por completo dentro de Discord, así que la mayoría de los límites de abajo no son una decisión de TTM. Vienen de Discord. Por ejemplo: cuánto puede durar un mensaje, cuántos menús caben en un mensaje. Cuando un límite es de Discord, lo decimos.
@@ -24,6 +24,19 @@ Te envía un archivo `.txt` solo a ti, en un mensaje que solo tú puedes ver. Es
 
 **Eliminar el mensaje no es lo mismo que eliminar la lista.** La lista conserva su lugar y sus recordatorios siguen llegando: consulta [Qué pasa con una cuarta lista](/docs/premium/#what-happens-to-a-fourth-list).
 
+## Listas de listas
+
+| Límite | Valor | Por qué |
+| :--- | :--- | :--- |
+| Listas en una lista de listas | **40** | Un mensaje de Discord admite 6000 caracteres. Cada línea gasta unos 120 antes de su título: el icono y el enlace al mensaje de la lista. |
+| Títulos en una lista de listas | Acortados con «…» cuando hace falta | Para que 40 listas quepan siempre en el mensaje. |
+
+**Los títulos largos se acortan, los cortos se quedan enteros.** TTM busca la longitud más grande que cabe y acorta solo los títulos más largos que ella, terminándolos con «…». La propia lista conserva su título entero.
+
+TTM rechaza una lista de listas solo si no cabría ni con cada título reducido a 6 caracteres, algo que requiere muchos nombres de grupo largos. El mensaje dice por cuántos caracteres se pasa.
+
+**No se actualiza sola.** En el canal, una lista de listas muestra las listas como estaban cuando se dibujó, hasta que alguien presiona **Actualizar**: consulta [No se actualiza sola](/docs/lists-of-lists/#it-doesnt-update-by-itself).
+
 ## Recordatorios
 
 | Límite | Valor | Por qué |
@@ -33,7 +46,7 @@ Te envía un archivo `.txt` solo a ti, en un mensaje que solo tú puedes ver. Es
 | Qué tan pronto puede enviarse un recordatorio | **5 minutos** a partir de ahora | La fecha de inicio debe estar al menos cinco minutos en el futuro, para que el planificador tenga tiempo de tomarlo. |
 | Qué tan puntual es un recordatorio | alrededor de **10 segundos** | Los recordatorios que vencen a la vez se reparten en un máximo de diez segundos, para respetar los límites de Discord. El recordatorio llega igualmente en el minuto correcto. |
 
-Las repeticiones solo se ofrecen con un plan que incluye recordatorios recurrentes, y solo cuando **Recurrentes activados** está seleccionado en [/config app](/docs/configuration/#recurring-reminders). Por defecto cada recordatorio es un evento único. Los recordatorios recurrentes que ya tienes siguen enviándose en cualquier caso: consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders).
+Las repeticiones solo se ofrecen con un plan que incluye recordatorios recurrentes, y solo cuando **Recurrentes activados** está seleccionado en [/config app](/docs/configuration/#recurring-reminders). Por defecto cada recordatorio es un evento único. Los recordatorios recurrentes que ya tienes siguen enviándose en cualquier caso: consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders-and-the-plan).
 
 ### Recordatorios por mensaje directo
 
@@ -82,19 +95,30 @@ de error cita el mismo número que lees aquí.
 
 ## El historial de actividad
 
-Cuando el historial está activado, TTM publica cada acción en un hilo junto a la lista, mediante un webhook de Discord.
+Cuando el historial está activado, TTM publica cada acción en el hilo de la lista, mediante un webhook de Discord. El hilo está junto a la lista, o en el canal del historial elegido en [`/config app`](/docs/configuration/#history-tracking).
 
-Discord permite **15 webhooks por canal**, así que TTM crea **un webhook por canal** y lo reutiliza para todas las listas de ese canal. El nombre y la imagen que ves en cada mensaje se establecen por mensaje, así que visualmente no cambia nada.
+Discord permite **15 webhooks por canal**, así que TTM crea **un webhook por canal** y lo reutiliza para todas las listas de ese canal. Con un canal del historial, un solo webhook allí sirve a todas las listas del servidor. El nombre y la imagen que ves en cada mensaje se establecen por mensaje, así que visualmente no cambia nada.
 
-Si un canal ya llegó a los 15 de Discord (por otros bots o integraciones), el historial de una lista nueva no puede empezar. Libera uno en **Configuración del canal → Integraciones → Webhooks**.
+Si un canal ya llegó a los 15 de Discord (por otros bots o integraciones), el historial de una lista nueva no puede empezar. Libera uno en **Configuración del canal → Integraciones → Webhooks**. TTM comprueba el canal del historial cuando lo eliges.
+
+Cuando el historial pasa a un canal, los webhooks que TTM había creado en los canales de las listas se quedan allí, sin usar: TTM los reutiliza si vuelves a **Junto a cada lista**. Para quitarlos, borra *TTM timeline* en **Configuración del canal → Integraciones → Webhooks** de cada canal.
+
+## La Activity
+
+La Activity siempre se abre desde un canal, y su inicio muestra solo las listas de ese canal. Dos reglas, ambas de Discord, dejan fuera las listas de otros canales:
+
+- **Cada canal tiene su propia Activity.** Discord inicia una Activity distinta en cada canal y no puede llevarte de una a otra. **Entrar a la Activity** bajo una lista abre siempre la Activity del canal de esa lista.
+- **Los permisos van canal por canal.** Quien está en la Activity de un canal puede no tener permiso para ver otro canal. Los permisos de TTM y los [permisos sincronizados](/docs/configuration/#sync-permissions) en `/config app` también cambian de un canal a otro.
+
+Para trabajar en una lista de otro canal, ve a ese canal y presiona **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> bajo la lista. Para ver todas las listas del servidor en un solo lugar, usa una [lista de listas](/docs/lists-of-lists/).
 
 ## Canales de voz
 
-Las listas también funcionan en el chat de un canal de voz, con una diferencia: allí no tienen [historial de actividad](#the-activity-timeline). El historial es un hilo junto a la lista, y Discord no permite hilos en los canales de voz.
+Las listas también funcionan en el chat de un canal de voz, con una diferencia: junto a ellas no hay [historial de actividad](#the-activity-timeline), porque Discord no permite hilos en los canales de voz. Para darles un historial, elige un canal del historial en [`/config app`](/docs/configuration/#history-tracking): allí van los hilos de todas las listas, canales de voz incluidos.
 
-Todo lo demás funciona como en un canal de texto: los botones, las notificaciones, los recordatorios, la [Activity](/docs/activity/), **Clonar lista**, **Descargar**, **Sellar lista** y **Eliminar lista**.
+Todo lo demás funciona como en un canal de texto: los botones, las notificaciones, los recordatorios, la [Activity](/docs/activity/), **Clonar**, **Descargar**, **Sellar** y **Eliminar**.
 
-Cuando el historial está activado en [`/config app`](/docs/configuration/#history-tracking), quien crea una lista en un canal de voz recibe un breve mensaje al respecto, visible solo para esa persona; la lista de práctica del Tutorial se lo salta. Si necesitas el historial, crea la lista en un canal de texto, o cópiala allí con **Clonar lista**.
+Cuando el historial está activado junto a cada lista, quien crea una lista en un canal de voz recibe un breve mensaje al respecto, visible solo para esa persona; la lista de práctica del Tutorial se lo salta. Si necesitas el historial, un administrador puede elegir un canal del historial. O crea la lista en un canal de texto, o cópiala allí con **Clonar**.
 
 En un canal de voz TTM no necesita *Crear hilos públicos* ni *Gestionar webhooks*, que solo sirven para el historial. En cambio necesita *Conectar*: sin él, TTM no puede escribir en el chat del canal de voz.
 

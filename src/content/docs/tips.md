@@ -25,7 +25,7 @@ If your team already knows where to press, hide the **Tips** in [/config app](/d
 
 <p class="place-pill"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />In the channel</p>
 
-Running the same list in several channels? **Clone list** <img class="inline-ic" src="/icons/clone.png" alt="" />, in the **More** panel of the list, copies it in one step — and lets you decide whether to carry over selections and reminders.
+Running the same list in several channels? **Clone** <img class="inline-ic" src="/icons/clone.png" alt="" />, in the **More** panel of the list, copies it in one step — and lets you decide whether to carry over selections and reminders.
 
 ## Apply one action to many tasks
 

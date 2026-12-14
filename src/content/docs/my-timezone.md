@@ -2,6 +2,7 @@
 title: /my timezone
 description: Your time zone, chosen once — TTM proposes it whenever you pick a date, in every server, in the channel and in the Activity.
 group: For you
+icons: [timeZone]
 order: 1
 ---
 
@@ -10,6 +11,10 @@ Every time you pick a date for a reminder, TTM proposes a time zone. With `/my t
 So everyone on the team thinks in their own local time. The command works in servers only, needs no permission, and its panel is visible only to you.
 
 ## The panel
+
+<picture class="screen-steps" data-schermata="my-timezone">
+  <img alt="The panel of /my timezone, only for you: Your time zone, Current: Europe/Rome · 18:04, and It's the server's time zone. Choose yours: TTM will always propose it, in every server and in the Activity. Under it, Find it on the Time Zone Picker, then press Choose and paste it, and the Choose button, with the pointer on it. Then the form Your time zone, with the field Time zone at: timezones.bitsplitters.app already holding Europe/Rome, and Cancel and Submit." />
+</picture>
 
 `/my timezone` shows your current zone and where it comes from:
 

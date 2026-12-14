@@ -71,7 +71,7 @@ webhooks:
 
       Das Ereignis ist nur der Abschluss: Wenn die Aufgabe versehentlich wieder geöffnet wird, startet das keinen zweiten Build.
 settings:
-  - setting: Erledigte Aufgaben abgedunkelt
+  - setting: Erledigte Aufgaben und Listen abgedunkelt
     choice: An
     why: "Die erledigten Teile eines Meilensteins verblassen, und was übrig ist, sticht heraus."
   - setting: Abstand um Gruppen
@@ -94,7 +94,7 @@ week:
   - at: 2026-12-12T12:00
     text: "Die Erinnerung an die Trailer-Musik erreicht Ava per Direktnachricht, nicht Sam: Eine Erinnerung folgt dem Besitzer ihrer Aufgabe."
     card: { kind: reminder, task: "2.1" }
-fonte: e78bad9b590a
+fonte: 8fe2b78951d1
 ---
 
 ## Beim nächsten Mal

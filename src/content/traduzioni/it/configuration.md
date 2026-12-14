@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: b6df924ef1ee
+fonte: 8ffe5401f6f0
 ---
 
 Esegui il comando:
@@ -12,7 +12,9 @@ Esegui il comando:
 
 TTM apre un pannello privato con un riepilogo delle tue impostazioni attuali: prima il pulsante **Suggerimenti**, poi cinque menu a tendina e altri due pulsanti. Niente qui è definitivo — cambialo ogni volta che le esigenze del tuo team cambiano.
 
-Di default, solo i membri con il permesso *Gestisci server* possono usare `/config app`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
+<picture class="screen-steps" data-schermata="config-app">
+  <img alt="Il pannello privato di /config app, come su un server che ha appena aggiunto TTM: Configurazione, poi Suggerimenti con Attivi in verde. Sotto, Modalità notifica su Elimina tutte le notifiche tranne l'ultima, Tracciamento cronologia su Accanto a ogni lista, Comportamento con Notifiche push leggibili, Menziona i proprietari nelle liste nuove e Notifica news, Aspetto delle liste con Task e liste completati in secondo piano, Promemoria ricorrenti, con l'emoji Premium, su Ricorrenti disattivati. In fondo Fuso orario, Attuale: Europe/Rome +01:00, col pulsante Fuso orario; poi Sincronizza permessi con Carica permessi." />
+</picture>
 
 Le impostazioni valgono per le liste nel canale e nell'[Activity](/docs/activity/) allo stesso modo. Dove una conta in un solo posto, o funziona in modo diverso nei due, la sua sezione lo dice.
 
@@ -25,7 +27,7 @@ I suggerimenti aiutano chi è nuovo in TTM, in quattro posti:
 - quando qualcuno esegue `/crea-lista`, una breve spiegazione su come scrivere una lista e un invito a provare la modalità Activity, con i pulsanti **Crea la tua lista** e **Tutorial**: la lista nuova prende il posto della spiegazione;
 - sotto ogni lista nel canale, una piccola riga che rimanda alla guida in Discord: *Non sai cosa fanno i pulsanti? Altro → Guida*, con un link a [La lista nel canale](/docs/the-task-list/);
 - sotto la lista nell'Activity, una riga che dice dove toccare: *Non sai da dove partire? Tocca una casella per spuntare un task, il suo testo per il resto.* Vedi [Lavorare su una lista nell'Activity](/docs/activity-list/);
-- in una lista nuova, la prima notifica nel canale finisce con una breve spiegazione: perché TTM pubblica le notifiche, cos'è il thread della cronologia e dove si impostano. Compare una volta per lista: vedi [Quando una lista viene creata](#when-a-list-is-created).
+- in una lista nuova, la prima notifica nel canale finisce con una breve spiegazione: perché TTM pubblica le notifiche, dove sta la cronologia e dove si impostano. Compare una volta per lista: vedi [Quando una lista viene creata](#when-a-list-is-created).
 
 Attivi di default: comodi mentre il team impara i pulsanti, facili da spegnere quando tutti li conoscono. Con i suggerimenti nascosti:
 
@@ -58,15 +60,29 @@ Una clonazione la pubblica nel canale nuovo e il canale della lista originale ri
 
 Con [Menziona i proprietari nelle liste nuove](#mention-owners-in-new-lists) attivo, la notifica menziona i proprietari dei task, quindi Discord li avvisa. Una lista creata nell'Activity li menziona nel riepilogo che la segue quando torna nel canale.
 
-Con i [Suggerimenti](#tips) attivi, la prima notifica di una lista nuova finisce con una spiegazione: perché TTM pubblica le notifiche e, con il tracciamento della cronologia attivo, cos'è il thread.
+Con i [Suggerimenti](#tips) attivi, la prima notifica di una lista nuova finisce con una spiegazione: perché TTM pubblica le notifiche e, con il tracciamento della cronologia attivo, dove sta la cronologia.
 
 Compare una volta per lista e solo se suggerimenti e notifiche erano entrambi attivi quando la lista è stata creata: un team che ne ha spento uno sa già come muoversi. Le liste create prima che arrivasse questa spiegazione non la mostrano.
 
 ## Tracciamento cronologia
 
-Quando è attivo, **ogni azione sulle tue liste viene registrata in un thread dedicato** e ottieni una traccia di chi ha fatto cosa e quando. Attivo di default. Il thread parte con la lista: la sua prima riga dice chi l'ha creata.
+Un thread per lista registra **ogni azione fatta sulla lista**: chi ha fatto cosa e quando. Il thread parte con la lista: la sua prima riga dice chi l'ha creata. Il menu a tendina sceglie dove vanno i thread:
 
-Le liste nei canali vocali non hanno un thread della cronologia, perché Discord non permette i thread lì: vedi [Canali vocali](/docs/known-limits/#voice-channels). Una sessione nell'Activity va nel thread per intero, una riga per modifica, quando la lista torna nel canale.
+| Opzione | Dove vanno i thread |
+| :--- | :--- |
+| Accanto a ogni lista | Nel canale della lista. È la scelta predefinita. |
+| In un canale a scelta | Tutti in un canale testuale, vocali compresi. |
+| Disattivata | Da nessuna parte: le azioni sulle liste non vengono registrate. |
+
+Per usare un canale scegli **In un canale a scelta**, poi indica il canale nel menu che compare sotto. Finché non lo indichi non cambia niente. TTM controlla subito il canale: se lì non può aprire i thread, ti dice cosa manca e l'impostazione resta com'era.
+
+<picture class="screen-steps" data-schermata="config-history-channel">
+  <img alt="Il gruppo Tracciamento cronologia del pannello di /config app, col menu aperto su tre voci, ognuna con una riga sotto: Accanto a ogni lista, in grassetto, Un thread nel canale della lista, non nei vocali; In un canale a scelta, I thread di tutte le liste in un canale solo, vocali compresi, col puntatore sopra; Disattivata, Le azioni sulle liste non vengono registrate. Poi lo stesso gruppo, scelta la voce e indicato #cronologia nel menu che compare sotto: l'avviso Chi vede #cronologia vede la cronologia di tutte le liste, anche di quelle nei canali che non può aprire, il menu su In un canale a scelta e sotto il menu dei canali su #cronologia." />
+</picture>
+
+**Chi vede il canale della cronologia vede la cronologia di tutte le liste**, anche di quelle nei canali che non può aprire. Il pannello lo ricorda nel gruppo della cronologia: scegli un canale che vedono solo le persone giuste.
+
+Ogni lista si sposta alla sua prima azione. Apre il suo thread nel posto nuovo, col link al thread di prima, che resta dov'era. Nel canale della cronologia il thread porta il nome della lista e del suo canale. La sua prima riga ha il link alla lista. Tornare ad **Accanto a ogni lista** funziona allo stesso modo.
 
 ## Comportamento
 
@@ -92,8 +108,6 @@ Nell'Activity il pannello di un task funziona sempre allo stesso modo: dopo un'a
 
 Quando qualcuno crea, importa o clona una lista, la sua prima notifica menziona i proprietari dei suoi task: persone e ruoli, ciascuno una volta, nell'ordine della lista. Le menzioni stanno nel testo semplice della notifica, quindi Discord avvisa i proprietari.
 
-Chi ha creato la lista non viene menzionato: lo sa già. Non viene menzionato nemmeno @everyone, anche quando è proprietario di un task: una lista nuova non avvisa tutto il server.
-
 Attiva di default, anche sui server che hanno aggiunto TTM prima che arrivasse questa opzione. Una lista creata dentro una sessione dell'Activity menziona i suoi proprietari nel riepilogo, quando torna nel canale. Vedi [Quando una lista viene creata](#when-a-list-is-created).
 
 ### Notifica news
@@ -104,13 +118,17 @@ Attiva di default, anche sui server che hanno aggiunto TTM prima che arrivasse q
 
 ## Aspetto delle liste
 
-Un menu a tendina con due opzioni: **Task completati in secondo piano** e **Spazi tra i gruppi**. Decidono come si vedono i task nelle liste. Spunta quelle che vuoi attive: entrambe, una o nessuna. Una lista già in un canale recepisce la modifica al suo prossimo aggiornamento, per esempio quando qualcuno spunta un task.
+<picture class="screen-steps" data-schermata="config-appearance">
+  <img alt="La stessa lista due volte. A sinistra senza le due opzioni: i task completati, Prenotare i canali vocali e Raccogliere le iscrizioni, sono come gli altri e i task si susseguono senza righe vuote. A destra con tutte e due: i due task completati sono più piccoli e in grigio; una riga vuota sopra e una sotto staccano Preparare i tabelloni e i suoi subtask." />
+</picture>
+
+Un menu a tendina con due opzioni: **Task e liste completati in secondo piano** e **Spazi tra i gruppi**. Decidono come si vedono i task nelle liste. Spunta quelle che vuoi attive: entrambe, una o nessuna. Una lista già in un canale recepisce la modifica al suo prossimo aggiornamento, per esempio quando qualcuno spunta un task.
 
 Entrambe cambiano la lista nel canale. Nell'Activity ognuno imposta il proprio aspetto con l'ingranaggio: vedi [Le tue impostazioni](/docs/activity/#your-settings).
 
-### Task completati in secondo piano
+### Task e liste completati in secondo piano
 
-Mostra ogni task completato nel testo più piccolo e grigio di Discord, così quello che resta da fare risalta. Attiva di default; spegnila per mostrare i task completati come tutti gli altri. Una lista recepisce la modifica al suo prossimo aggiornamento.
+Mostra ogni task completato nel testo più piccolo e grigio di Discord, così quello che resta da fare risalta. Attiva di default; spegnila per mostrare i task completati come tutti gli altri. Una lista recepisce la modifica al suo prossimo aggiornamento. In una [lista di liste](/docs/lists-of-lists/) fa lo stesso con ogni lista completata e con un gruppo che ha tutte le liste completate: la batteria resta grande, nel canale e nell'Activity. Nel canale anche il titolo diventa grigio.
 
 ### Spazi tra i gruppi
 
@@ -126,11 +144,7 @@ Spenti di default. Quando sono spenti, ogni promemoria è un **evento singolo**:
 
 **Attivali** per sbloccare **ripetizioni e intervalli**. Nel canale, la creazione di un promemoria usa allora il flusso in due passaggi: una [scheda riepilogo](/docs/channel-tasks/#the-summary-card) più una finestra di ripetizione. Nell'Activity, i menu della ripetizione si aggiungono alla data nel [pannello del promemoria](/docs/activity-list/#reminder). Vedi [I campi della ripetizione](/docs/reminders/#the-repetition-fields).
 
-I promemoria ricorrenti sono una funzione [Premium](/docs/premium/). Sul piano Free questo menu a tendina è mostrato ma spento e la sua nota lo dice. La tua scelta non va persa: su Premium il menu a tendina torna impostato come l'avevi lasciato.
-
-L'emoji Premium nel titolo del gruppo compare su ogni server, Premium compreso: segnala una funzione Premium, non una funzione assente.
-
-Un promemoria che è *già* ricorrente continua a scattare anche con l'interruttore spento, o sul piano Free. Cosa puoi ancora cambiare: vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders).
+I promemoria ricorrenti sono una funzione [Premium](#premium): vedi Premium in fondo.
 
 ## Fuso orario
 
@@ -147,3 +161,33 @@ Definisci le regole in *Impostazioni del server → Integrazioni → Team Tasks 
 <div class="callout"><div class="callout-t">I webhook hanno un comando tutto loro</div>I webhook non si configurano da questo pannello: usa <a href="/docs/config-webhook/"><code>/config webhook</code></a>. Che cosa fanno: vedi <a href="/docs/webhooks/">Webhook</a>.</div>
 
 <div class="callout"><div class="callout-t">Cerchi le tue liste?</div>Questo pannello contiene le <em>impostazioni</em> — come si comporta il bot. Per vedere le liste che ha questo server e per eliminarne, sigillarne o rigenerarne una, usa <code>/config lists</code>: vedi <a href="/docs/config-lists/">/config lists</a>.</div>
+
+## Limiti e casi particolari
+
+### Chi può aprirlo
+
+Di default, solo i membri con il permesso *Gestisci server* possono usare `/config app`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
+
+### Cronologia e canali vocali
+
+Con **Accanto a ogni lista** le liste nei canali vocali non hanno un thread della cronologia, perché Discord non permette i thread lì: vedi [Canali vocali](/docs/known-limits/#voice-channels). Con un canale della cronologia ce l'hanno, come tutte le altre liste. Una sessione nell'Activity va nel thread per intero, una riga per modifica, quando la lista torna nel canale.
+
+### Il canale della cronologia
+
+Quando lo scegli, TTM controlla lì i suoi permessi: *Visualizza canale*, *Crea thread pubblici* e *Gestisci webhook*. Gli serve anche uno dei webhook del canale: Discord ne permette 15 per canale. I canali delle liste non hanno più bisogno dei due permessi dei thread: vedi [I permessi che chiede TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
+
+Se poi il canale viene cancellato, o TTM perde lì un permesso, le azioni sulle liste continuano a funzionare ma non vengono registrate. La cronologia non torna da sola accanto alle liste: un amministratore sceglie un altro canale, o sistema il permesso. Fino ad allora il gruppo della cronologia nel pannello dice cosa manca. TTM pubblica anche un avviso nel canale della cronologia, al massimo una volta l'ora; quando lì non può scrivere, lo dice a chi agisce su una lista, in un messaggio visibile solo a lui. Le azioni perse nel frattempo non si recuperano.
+
+**Sigilla** ed **Elimina** scrivono la loro ultima riga nel thread della lista, dovunque sia: non lo spostano.
+
+### Menzioni nelle liste nuove
+
+Chi ha creato la lista non viene menzionato: lo sa già. Non viene menzionato nemmeno @everyone, anche quando è proprietario di un task: una lista nuova non avvisa tutto il server.
+
+### Premium
+
+I promemoria ricorrenti sono una funzione [Premium](/docs/premium/). Sul piano Free questo menu a tendina è mostrato ma spento e la sua nota lo dice. La tua scelta non va persa: su Premium il menu a tendina torna impostato come l'avevi lasciato.
+
+L'emoji Premium nel titolo del gruppo compare su ogni server, Premium compreso: segnala una funzione Premium, non una funzione assente.
+
+Un promemoria che è *già* ricorrente continua a scattare anche con l'interruttore spento, o sul piano Free. Cosa puoi ancora cambiare: vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders-and-the-plan).

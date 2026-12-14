@@ -1,6 +1,6 @@
 // Los textos de la página de planes en español de América Latina: las claves de src/i18n/testi/en/premium.ts. Los
 // importes son textos: en español latinoamericano el símbolo del euro va antes de la cifra.
-export const fonte = '58d30f90f911';
+export const fonte = '454121ce7d14';
 
 export const testi = {
   'pagina.titolo': 'Planes y precios',
@@ -42,6 +42,7 @@ export const testi = {
   'premium.4': 'Recordatorios recurrentes, hasta 50 veces',
   'premium.5': 'Tareas para varias personas, con un rol creado para ellas',
   'premium.6': 'Hasta 25 webhooks',
+  'premium.7': 'Listas de listas: todas las listas en un mensaje',
   'premium.incluso': 'Activo ahora en todos los servidores, durante toda la beta',
   'fine.iva':
     '<strong>Los precios no incluyen IVA.</strong> El IVA depende del país desde el que compras: en la UE va del 17% al 27%. Así, el precio sin IVA es el mismo para todos, y el proceso de pago agrega la tasa de tu país, en tu moneda, antes de que pagues. Discord gestiona los pagos de las apps del mismo modo: <a class="h-link" href="https://support-dev.discord.com/hc/en-us/articles/23810643331735-Premium-Apps-Required-Support-for-Monetizing-Apps" target="_blank" rel="noopener noreferrer">todos los impuestos los paga el comprador<span class="sr-only"> (se abre en una pestaña nueva)</span></a>.',

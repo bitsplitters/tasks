@@ -21,7 +21,7 @@ Above a Free limit you can't add more, but nothing already there is deleted or h
 
 **Active reminders — 10 → unlimited.** The limit counts reminders *waiting at the same time*, not reminders per day. A reminder stops counting after its last ping or when you remove it, and a repeating one counts once.
 
-**Repetitions per reminder — single only → up to 50.** On the Free plan every reminder fires once. On Premium a reminder can arrive up to 50 times in total, the first included, if an admin turns on **Recurring reminders** in [/config app](/docs/configuration/#recurring-reminders). Recurring reminders you already have keep firing on the Free plan: see [Reminders](/docs/reminders/#repeating-reminders).
+**Repetitions per reminder — single only → up to 50.** On the Free plan every reminder fires once. On Premium a reminder can arrive up to 50 times in total, the first included, if an admin turns on **Recurring reminders** in [/config app](/docs/configuration/#recurring-reminders). Recurring reminders you already have keep firing on the Free plan: see [Reminders](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **People per owner — 1 → up to 25 \*.** On the Free plan a task's owner is one person or one role. On Premium it can be up to 25 people, who share a role that TTM creates: see [The roles TTM creates](/docs/owners-and-tags/#the-roles-ttm-creates).
 
@@ -30,6 +30,8 @@ It is Premium because each person costs a Discord request. Discord limits the re
 **Webhooks — no new ones → up to 25 \*.** A webhook lets a completed task send an HTTP call to anything you run: a deploy, a spreadsheet, a ticket system. It is the main thing Premium adds. See [Webhooks](/docs/webhooks/).
 
 On the Free plan you can't create new webhooks, but the ones created during the beta stay: see [What a beta list keeps](/docs/beta/#what-a-beta-list-keeps).
+
+**Lists of lists — none → unlimited.** A list of lists is one message that gathers the server's lists, even from other channels, with how much of each is done. On the Free plan you can't create or edit one, but the ones you have stay: you can look at them, refresh them and delete them. See [List of lists in the channel](/docs/lists-of-lists/#premium).
 
 ## How the three places work
 
@@ -53,11 +55,11 @@ Lists created during the beta are the exception: their tasks can still be ticked
 
 When all three places are taken, TTM refuses to create, clone or import another list. It also refuses to work on a list that isn't in use. The bot tells you how to free a place:
 
-- **Seal list**, in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list you're done with. The list stays in the channel as a record, without buttons.
-- **Delete list**, in the same panel. It removes the list permanently.
+- **Seal**, in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list you're done with. The list stays in the channel as a record, without buttons.
+- **Delete**, in the same panel. It removes the list permanently.
 - [`/config lists`](/docs/config-lists/), which marks the lists in use and can seal or delete several at once.
 
-Deleting a list's message by hand frees nothing: the list stays in TTM with its place, and its reminders keep arriving. Use **Delete list** instead. If the message is already gone, `/config lists` can delete what's left, or regenerate the list.
+Deleting a list's message by hand frees nothing: the list stays in TTM with its place, and its reminders keep arriving. Use **Delete** instead. If the message is already gone, `/config lists` can delete what's left, or regenerate the list.
 
 ## Questions?
 

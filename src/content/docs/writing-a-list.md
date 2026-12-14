@@ -54,8 +54,6 @@ In the **Content** form of the task panel in the Activity, owner, tags, reminder
 - **Spaces before the dash make it a subtask** of the task above. A task with subtasks becomes a **group**.
 - **The first line can't be a subtask.**
 - **The box comes after the dash**: `[]` for a task to do, `[X]` for a completed one. Change it to tick or untick the task. A new line without a box is a task to do.
-- **The title** can be up to 90 characters.
-- **The list** can be up to about 4000 characters and 50 tasks, subtasks included. After the beta, the Free plan allows 20 tasks: see [What Premium unlocks](/docs/premium/).
 
 ## People, roles and channels by name
 
@@ -163,13 +161,13 @@ A link can also point to **another list**: right-click its message → **Copy Me
 
 A task can show the emoji of a list button, as the lessons of the [Tutorial](/docs/getting-started/#2-create-your-first-list) do. In the text, each of these emoji shows as a short name:
 
-| Name | In the text | Button |
-| :--- | :---: | :--- |
-| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Owner** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
-| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Reminder** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Content** <img class="inline-ic" src="/icons/task.png" alt="" /> in the Activity's task panel |
-| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **More** <img class="inline-ic" src="/icons/other.png" alt="" /> |
-| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
+| Name | In the text |  | Button |
+| :--- | :---: | :---: | :--- |
+| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Owner** |
+| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | <img class="inline-ic" src="/icons/alertW.png" alt="" /> | **Reminder** |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | <img class="inline-ic" src="/icons/task.png" alt="" /> | **Content** in the Activity's task panel |
+| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | <img class="inline-ic" src="/icons/other.png" alt="" /> | **More** |
+| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** |
 
 Leave a name where it is and the emoji stays. Write one yourself, in lowercase, and the list shows the button's emoji: handy when a task says which button to press. Any other word between colons stays as you wrote it.
 
@@ -225,7 +223,7 @@ A Discord date in the text, such as `<t:1765213200:F>`, isn't a reminder: it bec
 
 `1d` and `24h` are not the same across a daylight-saving change: `1d` keeps the same time of day, `24h` is exact and can shift by an hour. See [The repetition fields](/docs/reminders/#the-repetition-fields).
 
-The rules are those of the reminder form, including how many reminders can wait at a time: see [Known limits](/docs/known-limits/). Where new recurring reminders can't be created, a triplet with repetitions above `0` is accepted only for a reminder the list already had, within the limits of [Repeating reminders](/docs/reminders/#repeating-reminders).
+The rules are those of the reminder form, including how many reminders can wait at a time: see [Known limits](/docs/known-limits/). Where new recurring reminders can't be created, a triplet with repetitions above `0` is accepted only for a reminder the list already had, within the limits of [Repeating reminders](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **These reminders can't be saved**, and the message names the task to fix:
 
@@ -278,19 +276,30 @@ A code stays in the text in a few cases:
 
 ## Putting it together
 
+<picture class="screen-steps" data-schermata="writing-together">
+  <img alt="The Bulk update form, Edit your activities list. The list title is Release 2.0. The list holds one line written by hand: @Ava and a colon, the task, the #releases channel, the @Moderators role and a link to the release owner. Under the field, the notes on new people and on closing the form. The pointer is on Submit. Then the list that comes out, Release 2.0, with task 1: the owner's name @Ava at the start, #releases and @Moderators as mentions, the release owner as a link." />
+</picture>
+
 A single task can combine all of these:
 
 ```
 - @Ava: Review the release notes in #releases, ping @Moderators when done — questions to [the release owner](mailto:release@example.com)
 ```
 
-## When the text can't be saved
+## Limits and special cases
+
+### Title and list size
+
+- **The title** can be up to 90 characters.
+- **The list** can be up to about 4000 characters and 50 tasks, subtasks included. After the beta, the Free plan allows 20 tasks: see [What Premium unlocks](/docs/premium/).
+
+### When the text can't be saved
 
 If TTM can't read a line, it shows your text back with an **arrow** on each wrong line, from a line without a dash to a reminder written badly. The message says what to write, and links to the part of this page that explains it.
 
 Otherwise, **one message lists every problem at once**, one per paragraph: a list that's too long, a reminder over a limit or without an owner. Fix them all and save again.
 
-A reminder whose alerts are all in the past doesn't stop the save: it stays on its task. See [Reading a reminder on the task](/docs/reminders/#reading-a-reminder-on-the-task).
+A reminder whose alerts are all in the past doesn't stop the save: it stays on its task. See [Reading a reminder on the task](/docs/reminders/#past-reminders).
 
 Two more cases save nothing, and TTM tells you:
 

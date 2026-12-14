@@ -1,6 +1,6 @@
 // Die Texte der Seite mit den Tarifen auf Deutsch: die Schlüssel von src/i18n/testi/en/premium.ts. Die Links in den
 // Texten mit Markup kommen als Platzhalter ({community}, {note} …). Die Beträge sind Texte.
-export const fonte = '58d30f90f911';
+export const fonte = '454121ce7d14';
 
 export const testi = {
   'pagina.titolo': 'Tarife und Preise',
@@ -42,6 +42,7 @@ export const testi = {
   'premium.4': 'Wiederkehrende Erinnerungen, bis zu 50-mal',
   'premium.5': 'Aufgaben für mehrere Personen, mit einer eigens erstellten Rolle',
   'premium.6': 'Bis zu 25 Webhooks',
+  'premium.7': 'Listen von Listen: alle Listen in einer Nachricht',
   'premium.incluso': 'Jetzt auf jedem Server aktiv, für die ganze Beta',
   'fine.iva':
     '<strong>Die Preise verstehen sich vor der MwSt.</strong> Die MwSt. hängt vom Land ab, aus dem du kaufst: In der EU liegt sie zwischen 17 % und 27 %. Der Preis vor MwSt. ist also für alle gleich, und beim Bezahlvorgang wird der Satz deines Landes in deiner Währung hinzugefügt, bevor du zahlst. Discord handhabt Zahlungen für Apps genauso: <a class="h-link" href="https://support-dev.discord.com/hc/en-us/articles/23810643331735-Premium-Apps-Required-Support-for-Monetizing-Apps" target="_blank" rel="noopener noreferrer">Alle Steuern trägt der Käufer<span class="sr-only"> (öffnet in einem neuen Tab)</span></a>.',

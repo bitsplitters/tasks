@@ -1,7 +1,7 @@
 ---
 title: "Qué desbloquea Premium"
 description: "Qué agrega el plan de pago al Free y qué cambia cada límite en el día a día."
-fonte: 99b154c841ca
+fonte: 318a664b92a7
 ---
 
 TTM está **totalmente desbloqueado durante la beta**, así que por ahora nada de esta página se aplica. Describe el plan Free y lo que Premium quitará cuando termine la beta. Lo que le pasa a tu servidor cuando termina la beta está en [Cómo funciona la beta](/docs/beta/).
@@ -20,7 +20,7 @@ Por encima de un límite de Free no puedes agregar más, pero nada de lo que ya 
 
 **Recordatorios activos — 10 → ilimitados.** El límite cuenta los recordatorios *que esperan al mismo tiempo*, no los recordatorios por día. Un recordatorio deja de contar después de su último aviso o cuando lo quitas, y uno repetido cuenta una sola vez.
 
-**Repeticiones por recordatorio — solo una → hasta 50.** En el plan Free cada recordatorio se envía una vez. En Premium un recordatorio puede llegar hasta 50 veces en total, la primera incluida, si un administrador activa **Recordatorios recurrentes** en [/config app](/docs/configuration/#recurring-reminders). Los recordatorios recurrentes que ya tienes siguen saltando en el plan Free: consulta [Recordatorios](/docs/reminders/#repeating-reminders).
+**Repeticiones por recordatorio — solo una → hasta 50.** En el plan Free cada recordatorio se envía una vez. En Premium un recordatorio puede llegar hasta 50 veces en total, la primera incluida, si un administrador activa **Recordatorios recurrentes** en [/config app](/docs/configuration/#recurring-reminders). Los recordatorios recurrentes que ya tienes siguen saltando en el plan Free: consulta [Recordatorios](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Personas por propietario — 1 → hasta 25 \*.** En el plan Free el propietario de una tarea es una persona o un rol. En Premium pueden ser hasta 25 personas, que comparten un rol creado por TTM: consulta [Los roles que crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates).
 
@@ -29,6 +29,8 @@ Es Premium porque cada persona cuesta una solicitud a Discord. Discord limita la
 **Webhooks — ninguno nuevo → hasta 25 \*.** Un webhook permite que una tarea completada envíe una llamada HTTP a cualquier cosa que ejecutes: un despliegue, una hoja de cálculo, un sistema de tickets. Es lo principal que agrega Premium. Consulta [Webhooks](/docs/webhooks/).
 
 En el plan Free no puedes crear webhooks nuevos, pero los creados durante la beta se quedan: consulta [Qué conserva una lista de la beta](/docs/beta/#what-a-beta-list-keeps).
+
+**Listas de listas — ninguna → ilimitadas.** Una lista de listas es un mensaje que reúne las listas del servidor, también de otros canales, con cuánto está hecho en cada una. En el plan Free no puedes crear ni editar ninguna, pero las que tienes se quedan: puedes verlas, actualizarlas y eliminarlas. Consulta [Lista de listas en el canal](/docs/lists-of-lists/#premium).
 
 ## Cómo funcionan los tres lugares
 
@@ -52,11 +54,11 @@ Las listas creadas durante la beta son la excepción: sus tareas todavía se pue
 
 Cuando los tres lugares están ocupados, TTM se niega a crear, clonar o importar otra lista. También se niega a trabajar en una lista que no está en uso. El bot te dice cómo liberar un lugar:
 
-- **Sellar lista**, en el panel **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> de una lista con la que ya terminaste. La lista se queda en el canal como registro, sin botones.
-- **Eliminar lista**, en el mismo panel. Quita la lista de forma permanente.
+- **Sellar**, en el panel **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> de una lista con la que ya terminaste. La lista se queda en el canal como registro, sin botones.
+- **Eliminar**, en el mismo panel. Quita la lista de forma permanente.
 - [`/config lists`](/docs/config-lists/), que marca las listas en uso y puede sellar o eliminar varias a la vez.
 
-Borrar a mano el mensaje de una lista no libera nada: la lista se queda en TTM con su lugar y sus recordatorios siguen llegando. Usa **Eliminar lista** en su lugar. Si el mensaje ya no existe, `/config lists` puede eliminar lo que queda o regenerar la lista.
+Borrar a mano el mensaje de una lista no libera nada: la lista se queda en TTM con su lugar y sus recordatorios siguen llegando. Usa **Eliminar** en su lugar. Si el mensaje ya no existe, `/config lists` puede eliminar lo que queda o regenerar la lista.
 
 ## ¿Preguntas?
 

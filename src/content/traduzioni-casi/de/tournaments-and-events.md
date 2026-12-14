@@ -104,7 +104,7 @@ fonte: b260b9b17faa
 
 ## Beim nächsten Mal
 
-Am Sonntag öffnet Mia **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> und drückt **Liste klonen**: derselbe Kanal, ohne die Haken und ohne die Erinnerungen. Mit der **Sammelbearbeitung** ändert sie den Titel in Saturday Cup #13, den Link zum Turnierbaum und die Matches und entfernt `{{winner=Team Nova}}`. Dann gibt sie die Daten des nächsten Samstags mit **Erinnerung** ein. Der Klon erwähnt @Schiedsrichter und TTM1 in seiner ersten Benachrichtigung. Siehe [Klonen](/docs/list-actions/#clone).
+Am Sonntag öffnet Mia **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> und drückt **Klonen**: derselbe Kanal, ohne die Haken und ohne die Erinnerungen. Mit der **Sammelbearbeitung** ändert sie den Titel in Saturday Cup #13, den Link zum Turnierbaum und die Matches und entfernt `{{winner=Team Nova}}`. Dann gibt sie die Daten des nächsten Samstags mit **Erinnerung** ein. Der Klon erwähnt @Schiedsrichter und TTM1 in seiner ersten Benachrichtigung. Siehe [Klonen](/docs/list-actions/#clone).
 
 Der Cup der letzten Woche bleibt als Protokoll. Um seinen Platz freizugeben, kann Mia ihn **versiegeln**, ebenfalls unter **Mehr**: Die Nachricht bleibt, ohne Buttons.
 

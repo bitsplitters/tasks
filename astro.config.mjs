@@ -8,6 +8,7 @@ import rehypeNoteDiRilascio from './src/lib/rehype-note-di-rilascio.mjs';
 import rehypeLinkEsterni from './src/lib/rehype-link-esterni.mjs';
 import rehypeLinkDellaLingua from './src/lib/rehype-link-della-lingua.mjs';
 import rehypeAncoreInglesi from './src/lib/rehype-ancore-inglesi.mjs';
+import rehypeSchermate from './src/lib/rehype-schermate.mjs';
 import { LINGUE_PUBBLICATE } from './src/i18n/lingue.ts';
 import { raccogli, riga } from './src/lib/traduzioni.mjs';
 
@@ -42,10 +43,10 @@ function rehypeNoTranslateCode() {
 
 // Le pagine da cui si registrano i video (spec 2026-11-15-home-video-e-demo-design.md, §7.1, e
 // 2026-11-17-video-activity-esplora-design.md, §8, nel repo team-tasks-manager): i video della home e quello di
-// Esplora sull'Activity; con loro quelle delle schermate della lista di Getting started e di From a message. Esistono solo con `astro dev`:
-// injectRoute le aggiunge quando il comando è dev, e così `astro build` non le conosce e `dist` non le contiene. Non
-// sono pagine del sito: disegnano le scene per scripts/registra-video.cjs, scripts/schermate-lista.cjs e
-// scripts/schermate-messaggio.cjs.
+// Esplora sull'Activity; con loro quelle delle immagini del sito: la lista di Getting started, From a message e le altre
+// funzionalità (2026-12-08-immagini-delle-funzionalita-design.md). Esistono solo con `astro dev`: injectRoute le aggiunge
+// quando il comando è dev, e così `astro build` non le conosce e `dist` non le contiene. Non sono pagine del sito:
+// disegnano le scene per scripts/registra-video.cjs e scripts/schermate.cjs.
 const registrazioneVideo = {
   name: 'registrazione-video',
   hooks: {
@@ -56,6 +57,7 @@ const registrazioneVideo = {
       injectRoute({ pattern: '/registrazione-esplora', entrypoint: pagina('RegistrazioneEsplora') });
       injectRoute({ pattern: '/schermate-lista/[...lingua]', entrypoint: pagina('Schermate') });
       injectRoute({ pattern: '/schermate-messaggio/[...lingua]', entrypoint: pagina('SchermateMessaggio') });
+      injectRoute({ pattern: '/schermate-funzioni/[...lingua]', entrypoint: pagina('SchermateFunzioni') });
     },
   },
 };
@@ -150,6 +152,9 @@ export default defineConfig({
     processor: unified({
       rehypePlugins: [
         rehypeNoTranslateCode,
+        // Le immagini delle funzionalità: il Markdown scrive il nome e l'alt, qui i file della lingua e le misure
+        // (src/lib/rehype-schermate.mjs).
+        rehypeSchermate,
         // Le traduzioni (spec 2026-11-19-sito-multilingua-design.md, §4.5 e §8, nel repo team-tasks-manager): i link
         // interni prendono il prefisso della lingua, i titoli gli id della pagina inglese. Lavorano solo sui file di
         // src/content/traduzioni*/; le ancore vanno date prima che le note di rilascio spostino i titoli.

@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Preguntas frecuentes: respuestas rápidas a los problemas más comunes, cada una con un enlace a la página que lo explica por completo."
-fonte: a72339b9982f
+fonte: f17b733b50c9
 ---
 
 Busca abajo el problema que tienes. Cada respuesta es breve y te lleva a la página que lo explica por completo. Los problemas de la lista están divididos por lugar: [en el canal](#in-the-channel) y [en la Activity](#in-the-activity).
@@ -28,7 +28,7 @@ Revisa estos puntos, por orden:
 
 ### He pulsado Cancelar y la lista sigue bloqueada
 
-TTM bloquea una lista mientras alguien la edita, y cerrar el formulario con **Cancelar** o con la ✕ no la desbloquea, porque Discord no se lo comunica al bot. Cualquiera puede desbloquearla: abre **Más** bajo la lista y pulsa **Desbloquear lista** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+TTM bloquea una lista mientras alguien la edita, y cerrar el formulario con **Cancelar** o con la ✕ no la desbloquea, porque Discord no se lo comunica al bot. Cualquiera puede desbloquearla: abre **Más** bajo la lista y pulsa **Desbloquear** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
 
 ### Mis etiquetas o mi propietario no se han guardado
 
@@ -66,6 +66,10 @@ Revisa estos puntos, por orden:
 - **El bot dice *Todavía no veo la Activity*.** Puede que tu app de Discord no admita la Activity. Actualízala o prueba con otro dispositivo.
 
 Consulta [Cuando la lista no se abre](/docs/activity/#when-the-list-doesnt-open).
+
+### Una lista de otro canal no está en el inicio
+
+El inicio de la Activity muestra solo las listas del canal desde el que la has abierto. Para trabajar en esa lista, ve a su canal y pulsa **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> bajo la lista. Por qué: consulta [Límites conocidos](/docs/known-limits/#the-activity).
 
 ### La lista solo muestra Entrar en la Activity
 
@@ -133,7 +137,7 @@ Durante la beta no hay ningún límite de listas. Después, el plan Free te perm
 
 ### ¿Quién puede sellar o eliminar una lista?
 
-En el panel **Más** de una lista, **Sellar lista** y **Eliminar lista** solo los ven los miembros con *Gestionar mensajes* en el canal. En `/config lists` se aplica la regla de `/config`: por defecto, los miembros con *Gestionar servidor*. Consulta [Qué hay dentro de Más](/docs/the-task-list/#whats-inside-more) y [Quién puede abrir /config](/docs/config/#who-can-open-config).
+En el panel **Más** de una lista, **Sellar** y **Eliminar** solo los ven los miembros con *Gestionar mensajes* en el canal. En `/config lists` se aplica la regla de `/config`: por defecto, los miembros con *Gestionar servidor*. Consulta [Qué hay dentro de Más](/docs/the-task-list/#whats-inside-more) y [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 ### No encuentro el comando `/config`
 

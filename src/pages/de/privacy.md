@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "Datenschutzerklärung"
 description: "Welche Daten der Discord-Bot Team Tasks Manager erhebt, warum und wie sie behandelt werden."
-updated: "Zuletzt aktualisiert: 1. Dezember 2026"
-fonte: b6e0795b120e
+updated: "Zuletzt aktualisiert: 14. Dezember 2026"
+fonte: 50305b231f60
 ---
 
 Diese Datenschutzerklärung erklärt, welche Daten der Bot **Team Tasks Manager** („TTM“) erhebt und wie wir sie behandeln. Sie gilt für die Nutzung des Bots auf Discord, die Activity eingeschlossen (siehe [Die Activity](#die-activity)), für unseren Discord-Community-Server (siehe [Unser Community-Server](#unser-community-server)) und für unsere Websites (siehe [Unsere Websites](#unsere-websites)). Zu deinen Rechten nach dem Datenschutzrecht der EU siehe auch unsere [DSGVO-Seite](/de/gdpr/).
@@ -67,7 +67,7 @@ Die Daten werden gespeichert, solange der Bot in deinem Server vorhanden ist und
 
 **Eine einzelne Liste kannst du selbst löschen**, ohne uns zu fragen: mit dem Button **Liste löschen** im Panel *Mehr* der Liste oder mit `/config lists`, wenn die Nachricht der Liste nicht mehr da ist. Das Löschen ist sofort und endgültig und nimmt die Aufgaben, Besitzer, Tags, Erinnerungen und den Aktivitätsverlauf der Liste mit.
 
-**Liste versiegeln**, im selben Panel, entfernt die Daten der Liste ebenfalls aus TTM, lässt aber ihre Nachricht — und ihren Verlaufs-Thread — als gewöhnliche Discord-Nachrichten im Kanal, unter der Kontrolle deines Servers. Auch die Rollen, die TTM für diese Liste erstellt hat, bleiben, und TTM vergisst sie.
+**Liste versiegeln**, im selben Panel, entfernt die Daten der Liste ebenfalls aus TTM, lässt aber ihre Nachricht im Kanal und ihren Verlaufs-Thread, wo er ist (neben der Liste oder im Verlaufskanal des Servers), als gewöhnliche Discord-Nachrichten, unter der Kontrolle deines Servers. Auch die Rollen, die TTM für diese Liste erstellt hat, bleiben, und TTM vergisst sie.
 
 **Eine Rolle, die TTM erstellt hat**, wird vergessen — ihre Aufzeichnung und die Personen, denen sie gegeben wurde —, sobald keine Liste sie mehr nutzt, weder als Besitzer noch als Tag: Wenn die Rolle noch so ist, wie TTM sie hinterlassen hat (derselbe Name, keine Berechtigungen, dieselbe Zahl von Mitgliedern), löscht TTM sie auch aus dem Server; sonst überlässt es sie deinem Server. TTM vergisst auch die Rollen einer Liste, wenn du sie versiegelst, und alle, wenn der Bot vom Server entfernt wird.
 

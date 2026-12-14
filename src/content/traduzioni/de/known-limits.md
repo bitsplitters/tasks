@@ -1,7 +1,7 @@
 ---
 title: "Bekannte Grenzen"
 description: "Die Obergrenzen für Listen, Aufgaben, Erinnerungen und mehr: Die meisten kommen von Discord selbst, und so arbeitest du damit."
-fonte: abe38a403ccc
+fonte: 6eeea00ec0c4
 ---
 
 Team Tasks Manager arbeitet komplett innerhalb von Discord, deshalb sind die meisten Grenzen unten nicht die Entscheidung von TTM. Sie kommen von Discord selbst. Zum Beispiel: wie lang eine Nachricht sein darf, wie viele Menüs in eine Nachricht passen. Wo eine Grenze von Discord kommt, sagen wir es dazu.
@@ -24,6 +24,19 @@ Es schickt dir eine `.txt`-Datei, nur dir, in einer Nachricht, die nur du sehen 
 
 **Die Nachricht zu löschen ist nicht dasselbe, wie die Liste zu löschen.** Die Liste behält ihren Platz, und ihre Erinnerungen kommen weiter an: siehe [Was mit einer vierten Liste passiert](/docs/premium/#what-happens-to-a-fourth-list).
 
+## Listen von Listen
+
+| Grenze | Wert | Warum |
+| :--- | :--- | :--- |
+| Listen in einer Liste von Listen | **40** | Eine Discord-Nachricht fasst 6000 Zeichen. Jede Zeile verbraucht davon etwa 120 vor ihrem Titel: das Symbol und den Link zur Nachricht der Liste. |
+| Titel in einer Liste von Listen | Bei Bedarf mit «…» gekürzt | Damit 40 Listen immer in die Nachricht passen. |
+
+**Lange Titel werden gekürzt, kurze bleiben ganz.** TTM sucht die größte Länge, die passt, und kürzt nur die Titel, die länger sind, mit «…» am Ende. Die Liste selbst behält ihren ganzen Titel.
+
+TTM lehnt eine Liste von Listen nur ab, wenn sie nicht einmal mit jedem Titel auf 6 Zeichen passen würde, und dafür braucht es viele lange Gruppennamen. Die Nachricht sagt, um wie viele Zeichen es zu viel ist.
+
+**Sie aktualisiert sich nicht von selbst.** Im Kanal zeigt eine Liste von Listen die Listen so, wie sie beim Zeichnen waren, bis jemand **Aktualisieren** drückt: siehe [Sie aktualisiert sich nicht von selbst](/docs/lists-of-lists/#it-doesnt-update-by-itself).
+
 ## Erinnerungen
 
 | Grenze | Wert | Warum |
@@ -33,7 +46,7 @@ Es schickt dir eine `.txt`-Datei, nur dir, in einer Nachricht, die nur du sehen 
 | Wie bald eine Erinnerung ausgelöst werden kann | **5 Minuten** ab jetzt | Das Startdatum muss mindestens fünf Minuten in der Zukunft liegen, damit der Scheduler Zeit hat, sie aufzunehmen. |
 | Wie pünktlich eine Erinnerung ist | innerhalb von etwa **10 Sekunden** | Gleichzeitig fällige Erinnerungen werden auf bis zu zehn Sekunden verteilt, um innerhalb der Rate-Limits von Discord zu bleiben. Die Erinnerung kommt trotzdem in der richtigen Minute an. |
 
-Wiederholungen gibt es nur in einem Tarif, der wiederkehrende Erinnerungen enthält, und nur, wenn **Wiederkehrende Erinnerungen** in [/config app](/docs/configuration/#recurring-reminders) eingeschaltet ist. Standardmäßig ist jede Erinnerung ein Einzelereignis. Wiederkehrende Erinnerungen, die du schon hast, werden in jedem Fall weiter ausgelöst: siehe [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders).
+Wiederholungen gibt es nur in einem Tarif, der wiederkehrende Erinnerungen enthält, und nur, wenn **Wiederkehrende Erinnerungen** in [/config app](/docs/configuration/#recurring-reminders) eingeschaltet ist. Standardmäßig ist jede Erinnerung ein Einzelereignis. Wiederkehrende Erinnerungen, die du schon hast, werden in jedem Fall weiter ausgelöst: siehe [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders-and-the-plan).
 
 ### Erinnerungen per Direktnachricht
 
@@ -82,19 +95,30 @@ nennt dieselbe Zahl, die du hier liest.
 
 ## Der Aktivitätsverlauf
 
-Wenn der Verlauf eingeschaltet ist, postet TTM jede Aktion über einen Discord-Webhook in einen Thread neben der Liste.
+Wenn der Verlauf eingeschaltet ist, postet TTM jede Aktion über einen Discord-Webhook in den Thread der Liste. Der Thread liegt neben der Liste oder im Verlaufskanal, der in [`/config app`](/docs/configuration/#history-tracking) gewählt wurde.
 
-Discord erlaubt **15 Webhooks pro Kanal**, deshalb erstellt TTM **einen Webhook pro Kanal** und nutzt ihn für jede Liste in diesem Kanal weiter. Name und Bild, die du bei jeder Nachricht siehst, werden pro Nachricht gesetzt, optisch ändert sich also nichts.
+Discord erlaubt **15 Webhooks pro Kanal**, deshalb erstellt TTM **einen Webhook pro Kanal** und nutzt ihn für jede Liste in diesem Kanal weiter. Mit einem Verlaufskanal bedient ein einziger Webhook dort alle Listen des Servers. Name und Bild, die du bei jeder Nachricht siehst, werden pro Nachricht gesetzt, optisch ändert sich also nichts.
 
-Hat ein Kanal die 15 von Discord schon erreicht (wegen anderer Bots oder Integrationen), kann der Verlauf einer neuen Liste nicht starten. Gib einen frei unter **Kanal bearbeiten → Integrationen → Webhooks**.
+Hat ein Kanal die 15 von Discord schon erreicht (wegen anderer Bots oder Integrationen), kann der Verlauf einer neuen Liste nicht starten. Gib einen frei unter **Kanal bearbeiten → Integrationen → Webhooks**. Den Verlaufskanal prüft TTM, wenn du ihn wählst.
+
+Wenn der Verlauf in einen Kanal umzieht, bleiben die Webhooks, die TTM in den Kanälen der Listen erstellt hat, dort ungenutzt: TTM verwendet sie wieder, wenn du zu **Neben jeder Liste** zurückkehrst. Um sie zu entfernen, lösche *TTM timeline* unter **Kanal bearbeiten → Integrationen → Webhooks** in jedem Kanal.
+
+## Die Activity
+
+Die Activity öffnet sich immer aus einem Kanal, und ihre Startseite zeigt nur die Listen dieses Kanals. Zwei Regeln, beide von Discord, halten die Listen anderer Kanäle draußen:
+
+- **Jeder Kanal hat seine eigene Activity.** Discord startet in jedem Kanal eine eigene Activity und kann dich nicht von einer in die andere bringen. **Activity beitreten** unter einer Liste öffnet immer die Activity des Kanals dieser Liste.
+- **Berechtigungen gelten Kanal für Kanal.** Wer in der Activity eines Kanals ist, darf einen anderen Kanal vielleicht nicht sehen. Auch die Berechtigungen von TTM und die [synchronisierten Berechtigungen](/docs/configuration/#sync-permissions) in `/config app` ändern sich von Kanal zu Kanal.
+
+Um an einer Liste aus einem anderen Kanal zu arbeiten, geh in diesen Kanal und drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> unter der Liste. Um alle Listen des Servers an einem Ort zu sehen, nutze eine [Liste von Listen](/docs/lists-of-lists/).
 
 ## Sprachkanäle
 
-Listen funktionieren auch im Chat eines Sprachkanals, mit einem Unterschied: Dort haben sie keinen [Aktivitätsverlauf](#the-activity-timeline). Der Verlauf ist ein Thread neben der Liste, und Discord erlaubt in Sprachkanälen keine Threads.
+Listen funktionieren auch im Chat eines Sprachkanals, mit einem Unterschied: Neben ihnen gibt es keinen [Aktivitätsverlauf](#the-activity-timeline), weil Discord in Sprachkanälen keine Threads erlaubt. Um ihnen einen Verlauf zu geben, wähle einen Verlaufskanal in [`/config app`](/docs/configuration/#history-tracking): Dorthin gehen die Threads aller Listen, Sprachkanäle eingeschlossen.
 
-Alles andere funktioniert wie in einem Textkanal: die Buttons, Benachrichtigungen, Erinnerungen, die [Activity](/docs/activity/), **Liste klonen**, **Herunterladen**, **Liste versiegeln** und **Liste löschen**.
+Alles andere funktioniert wie in einem Textkanal: die Buttons, Benachrichtigungen, Erinnerungen, die [Activity](/docs/activity/), **Klonen**, **Herunterladen**, **Versiegeln** und **Löschen**.
 
-Ist der Verlauf in [`/config app`](/docs/configuration/#history-tracking) eingeschaltet, bekommt jede Person, die eine Liste in einem Sprachkanal erstellt, eine kurze Nachricht dazu, die nur sie sehen kann; die Übungsliste des Tutorials überspringt sie. Wenn du den Verlauf brauchst, erstelle die Liste in einem Textkanal oder kopiere sie mit **Liste klonen** dorthin.
+Ist der Verlauf neben jeder Liste eingeschaltet, bekommt jede Person, die eine Liste in einem Sprachkanal erstellt, eine kurze Nachricht dazu, die nur sie sehen kann; die Übungsliste des Tutorials überspringt sie. Wenn du den Verlauf brauchst, kann ein Admin einen Verlaufskanal wählen. Oder erstelle die Liste in einem Textkanal oder kopiere sie mit **Klonen** dorthin.
 
 In einem Sprachkanal braucht TTM weder *Öffentliche Threads erstellen* noch *Webhooks verwalten*, die nur dem Verlauf dienen. Stattdessen braucht es *Verbinden*: Ohne diese Berechtigung kann TTM nicht im Chat des Sprachkanals schreiben.
 

@@ -23,26 +23,21 @@ The App Launcher and the voice call open the home of the channel, with all its l
 
 ## Open a list in the Activity
 
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="The list in the channel, with the pointer on Activity, the first button under it. Then the Activity window with the same list: a box to tap for each task, the two people in the list at the top and, under the list, its buttons and the reminder to leave with Exit." />
+</picture>
+
 Press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, the first button of the [first row](/docs/the-task-list/#row-1--acts-on-the-whole-list), in a text channel or in the chat of a voice channel. An older list gets the button the first time it changes.
 
-If the window doesn't connect within 30 seconds, TTM warns you and the list stays in the channel.
-
-### When the list doesn't open
-
-The button follows the rules of the rest of the list, such as the [permissions synced](/docs/configuration/#sync-permissions) in `/config app`. TTM also refuses, in a message only you can see:
-
-- without Discord's *Use Activities* permission on the channel, which an administrator grants in the channel's *Permissions*;
-- while the database isn't responding;
-- while someone is editing the list in the channel: see [When the list is locked](/docs/the-task-list/#when-the-list-is-locked);
-- when your plan has no free place: see [How the three places work](/docs/premium/#how-the-three-places-work).
-
 ## Join the others
+
+<picture class="screen-steps" data-schermata="activity-join">
+  <img alt="The list in the channel while it is in the Activity: the last line says This list is being worked on in the Activity, and under the list there is only Join the Activity, with the pointer on it. Then the Activity window with the same list: at the top, 2 people in this list, Sam (you) and Mia, who was already inside." />
+</picture>
 
 While a list is in the Activity, its message keeps a single button, **Join the Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, and the last line says <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *This list is being worked on in the Activity*. Discord's **Join**, on the profile of someone inside, works too. Nothing changes the list from the channel meanwhile.
 
 To bring someone in, press **Invite** <img class="inline-ic" src="/icons/invite.png" alt="" />, at the top right of the home and of every list. Discord opens its own window, where you pick friends or a channel to send the invite to.
-
-It needs Discord's *Create Invite* permission on the channel: without it, TTM tells you so on the button, and how an administrator grants it.
 
 ## Your status on Discord
 
@@ -52,19 +47,27 @@ Discord asks you first, in the window where you let TTM know who you are. If you
 
 ## The home of the channel
 
+<picture class="screen-steps" data-schermata="activity-home">
+  <img alt="The list in the Activity, with the pointer on Home, at the top left. Then the home of the channel, with #scrims as its title, News, Invite and the gear at the top right, and New list under the title. Under Now in the Activity, Saturday tournament with 0/6; under In the channel, Monthly league with 3/8 and Prizes and sponsors with its box ticked and 5/5." />
+</picture>
+
 When you start from the **App Launcher** or from a **voice call** (see [Four ways in](#four-ways-in)), TTM opens the home of the channel, with the channel's name as its title. Threads, forum posts, announcement channels and stages are left out. The home has three parts:
 
-- **New list**, under the title — a title and the tasks, written as in [Create your first list](/docs/getting-started/#2-create-your-first-list), created here and already in the Activity.
+- **New list**, under the title — a task list or a [list of lists](/docs/activity-lists-of-lists/#create-one-from-the-home). A task list is a title and the tasks, written as in [Create your first list](/docs/getting-started/#2-create-your-first-list), created here and already in the Activity.
 
   The summary that follows it back to the channel starts with its creation, and can mention the owners of its tasks: see [When a list is created](/docs/configuration/#when-a-list-is-created). Files are imported with `/create-list`, in the channel.
 - **Now in the Activity** — the lists already open, and who is editing them. Tap one to join.
-- **In the channel** — the other lists, newest first. Tap one to read it, then **Bring into the Activity**, which waits while someone edits it in the channel.
+- **In the channel** — the lists, newest first. When the channel has lists of lists, this part splits in two: **Lists of lists** first, by title, then **Task lists**. Every line shows how much is done, with the icon at the start and the tasks done at the end. Tap a list to read it, then **Bring into the Activity**, which waits while someone edits it in the channel. A list of lists opens read-only, with **Edit** to arrange it: see [List of lists in the Activity](/docs/activity-lists-of-lists/).
 
 The **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> button, at the top left of every list, takes you back there.
 
-At the top right, here and on every list, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> opens the latest news from TTM. Until you have read it, a comet runs around the button. With the device's «reduce motion» setting on, the border stays lit and still.
+At the top right, here and on every list, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> opens the latest news from TTM. Until you have read it, a comet runs around the button. With the device's «reduce motion» setting on, the border stays lit and still. Under the news, **Discord server** opens our support server.
 
 ## Back to the channel
+
+<picture class="screen-steps" data-schermata="activity-exit">
+  <img alt="The list in the Activity, with 2 people in this list at the top and the pointer on Exit, the last button of the first row. Then the window Exit the Activity: Someone else is working on the list with you. You can leave on your own and let the others carry on, or bring the list back to the channel for everyone. Under it, what stays in the channel: Clone, Download, Seal, Delete, Unlock and the import from a file. At the bottom, Bring back to the channel for everyone and, in blue, Leave on your own." />
+</picture>
 
 **Exit** brings the list back when you are alone. With others, you choose:
 
@@ -81,19 +84,45 @@ Then a **summary** follows, one line per change with who made it: in the channel
 
 An admin can still **Delete**, **Seal** or **Regenerate** a list in the Activity from [`/config lists`](/docs/config-lists/). Delete removes it for the people inside too; Seal brings it back to the channel first.
 
-## When the database isn't responding
-
-No list enters the Activity, and the home hides **New list**. A list already in it turns read-only until the database is back, and a strip offers to bring it back to the channel.
-
 ## Your settings
+
+<picture class="screen-steps" data-schermata="activity-settings">
+  <img alt="The list in the Activity, with the pointer on the gear, at the top right. Then the window Settings. Under For you, everywhere, Time zone is set to Rome, UTC+1, with Chosen by you: it applies in the channel and in every server too, and Remove my time zone next to it. Under On this device, Text size and Theme are on Match Discord, Spaced rows is off, then Only for you, on this device. At the bottom, Close." />
+</picture>
 
 The gear at the top right has two groups. Under **For you, everywhere**, **Time zone** is your time zone, the same as [/my timezone](/docs/my-timezone/): TTM proposes it in the channel and in every server too, and **Remove my time zone** forgets it.
 
 Under **On this device**, **Text size**, **Theme** and **Spaced rows**, more room to tap on a phone, apply only to you, on that device.
 
+## Limits and special cases
+
+### When the list doesn't open
+
+If the window doesn't connect within 30 seconds, TTM warns you and the list stays in the channel.
+
+The button follows the rules of the rest of the list, such as the [permissions synced](/docs/configuration/#sync-permissions) in `/config app`. TTM also refuses, in a message only you can see:
+
+- without Discord's *Use Activities* permission on the channel, which an administrator grants in the channel's *Permissions*;
+- while the database isn't responding;
+- while someone is editing the list in the channel: see [When the list is locked](/docs/the-task-list/#when-the-list-is-locked);
+- when your plan has no free place: see [How the three places work](/docs/premium/#how-the-three-places-work).
+
+### Inviting others
+
+It needs Discord's *Create Invite* permission on the channel: without it, TTM tells you so on the button, and how an administrator grants it.
+
+### Which lists the home shows
+
+The home shows only this channel's lists, never those of other channels: see [Known limits](/docs/known-limits/#the-activity).
+
+### When the database isn't responding
+
+No list enters the Activity, and the home hides **New list**. A list already in it turns read-only until the database is back, and a strip offers to bring it back to the channel.
+
 ## Where to go next
 
 - [Working on a list in the Activity](/docs/activity-list/) — the boxes, the panel of a task, and who is editing what.
+- [List of lists in the Activity](/docs/activity-lists-of-lists/) — arrange a list of lists by dragging its lines.
 - [The list in the channel](/docs/the-task-list/) — every button under the list, in the channel.
 - [What Premium unlocks](/docs/premium/) — the places on your plan, and what the paid plan adds.
 - [FAQ](/docs/troubleshooting/#in-the-activity) — quick answers to the most common problems.

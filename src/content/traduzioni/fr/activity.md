@@ -1,7 +1,7 @@
 ---
 title: "L'Activity"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 49d70da7336d
+fonte: 841686c31343
 ---
 
 Essaie le mode Activity : plus fluide et libéré des limites des salons textuels, idéal pour les sessions de travail longues ou collaboratives.
@@ -21,26 +21,21 @@ Le Lanceur d'applications et l'appel vocal ouvrent l'accueil du salon, avec tout
 
 ## Ouvrir une liste dans l'Activity
 
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="La liste dans le salon, avec le pointeur sur Activity, le premier bouton en dessous. Puis la fenêtre de l'Activity avec la même liste : une case à toucher pour chaque tâche, les deux personnes dans la liste en haut et, sous la liste, ses boutons et le rappel de sortir avec Quitter." />
+</picture>
+
 Appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, le premier bouton de la [première rangée](/docs/the-task-list/#row-1--acts-on-the-whole-list), dans un salon textuel ou dans le chat d'un salon vocal. Une liste plus ancienne reçoit le bouton la première fois qu'elle change.
 
-Si la fenêtre ne se connecte pas en 30 secondes, TTM te prévient et la liste reste dans le salon.
-
-### Quand la liste ne s'ouvre pas
-
-Le bouton suit les règles du reste de la liste, comme les [permissions synchronisées](/docs/configuration/#sync-permissions) dans `/config app`. TTM refuse aussi, dans un message que toi seul peux voir :
-
-- sans la permission Discord *Utiliser les Activités* sur le salon, qu'un administrateur accorde dans les *Permissions* du salon ;
-- tant que la base de données ne répond pas ;
-- tant que quelqu'un modifie la liste dans le salon : voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked) ;
-- quand ton offre n'a plus de place libre : voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work).
-
 ## Rejoindre les autres
+
+<picture class="screen-steps" data-schermata="activity-join">
+  <img alt="La liste dans le salon pendant qu'elle est dans l'Activity : la dernière ligne dit On travaille sur cette liste dans l'Activity, et sous la liste il n'y a que Rejoindre l'Activity, avec le pointeur dessus. Puis la fenêtre de l'Activity avec la même liste : en haut, 2 personnes dans cette liste, Sam (toi) et Mia, qui était déjà dedans." />
+</picture>
 
 Tant qu'une liste est dans l'Activity, son message garde un seul bouton, **Rejoindre l'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, et la dernière ligne dit <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *On travaille sur cette liste dans l'Activity.* Le **Rejoindre** de Discord, dans le profil d'une personne qui est dedans, marche aussi. Rien ne change la liste depuis le salon pendant ce temps.
 
 Pour faire entrer quelqu'un, appuie sur **Inviter** <img class="inline-ic" src="/icons/invite.png" alt="" />, en haut à droite de l'accueil et de chaque liste. Discord ouvre sa propre fenêtre, où tu choisis des amis ou un salon à qui envoyer l'invitation.
-
-Il faut la permission Discord *Créer une invitation* sur le salon : sans elle, TTM te le dit sur le bouton, et t'explique comment un administrateur l'accorde.
 
 ## Ton statut sur Discord
 
@@ -50,19 +45,27 @@ Discord te le demande d'abord, dans la fenêtre où tu fais savoir à TTM qui tu
 
 ## L'accueil du salon
 
+<picture class="screen-steps" data-schermata="activity-home">
+  <img alt="La liste dans l'Activity, avec le pointeur sur Accueil, en haut à gauche. Puis l'accueil du salon, avec #scrims pour titre, News, Inviter et l'engrenage en haut à droite, et Nouvelle liste sous le titre. Sous En ce moment dans l'Activity, Tournoi du samedi avec 0/6 ; sous Dans le salon, Ligue mensuelle avec 3/8 et Lots et sponsors avec sa case cochée et 5/5." />
+</picture>
+
 Quand tu pars du **Lanceur d'applications** ou d'un **appel vocal** (voir [Quatre façons d'entrer](#four-ways-in)), TTM ouvre l'accueil du salon, avec le nom du salon pour titre. Les fils, les posts de forum, les salons d'annonces et les salons Stage sont exclus. L'accueil a trois parties :
 
-- **Nouvelle liste**, sous le titre : un titre et les tâches, écrits comme dans [Crée ta première liste](/docs/getting-started/#2-create-your-first-list), créée ici et déjà dans l'Activity.
+- **Nouvelle liste**, sous le titre : une liste de tâches ou une [liste de listes](/docs/activity-lists-of-lists/#create-one-from-the-home). Une liste de tâches, c'est un titre et les tâches, écrits comme dans [Crée ta première liste](/docs/getting-started/#2-create-your-first-list), créée ici et déjà dans l'Activity.
 
   Le récapitulatif qui la suit dans le salon commence par sa création, et peut mentionner les propriétaires de ses tâches : voir [Quand une liste est créée](/docs/configuration/#when-a-list-is-created). Les fichiers s'importent avec `/creer-liste`, dans le salon.
 - **En ce moment dans l'Activity** : les listes déjà ouvertes, et qui est en train de les modifier. Touches-en une pour la rejoindre.
-- **Dans le salon** : les autres listes, les plus récentes d'abord. Touches-en une pour la lire, puis **Emmener dans l'Activity**, qui attend tant que quelqu'un la modifie dans le salon.
+- **Dans le salon** : les listes, les plus récentes d'abord. Quand le salon a des listes de listes, cette partie se divise en deux : d'abord **Listes de listes**, par titre, puis **Listes de tâches**. Chaque ligne montre ce qui est fait, avec l'icône au début et les tâches faites à la fin. Touche une liste pour la lire, puis **Emmener dans l'Activity**, qui attend tant que quelqu'un la modifie dans le salon. Une liste de listes s'ouvre en lecture seule, avec **Modifier** pour l'organiser : voir [Liste de listes dans l'Activity](/docs/activity-lists-of-lists/).
 
 Le bouton **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" />, en haut à gauche de chaque liste, te ramène là.
 
-En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM. Tant que tu ne l'as pas lue, une comète tourne autour du bouton. Avec le réglage « réduire les animations » de l'appareil, la bordure reste allumée et immobile.
+En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM. Tant que tu ne l'as pas lue, une comète tourne autour du bouton. Avec le réglage « réduire les animations » de l'appareil, la bordure reste allumée et immobile. Sous la nouveauté, **Serveur Discord** ouvre notre serveur d'assistance.
 
 ## Retour dans le salon
+
+<picture class="screen-steps" data-schermata="activity-exit">
+  <img alt="La liste dans l'Activity, avec 2 personnes dans cette liste en haut et le pointeur sur Quitter, le dernier bouton de la première rangée. Puis la fenêtre Quitter l'Activity : Une autre personne travaille sur la liste avec toi. Tu peux sortir de ton côté et laisser les autres continuer, ou ramener la liste dans le salon pour tout le monde. Dessous, ce qui reste dans le salon : Cloner, Télécharger, Sceller, Supprimer, Déverrouiller et l'import depuis un fichier. En bas, Ramener dans le salon pour tous et, en bleu, Partir sans les autres." />
+</picture>
 
 **Quitter** ramène la liste quand tu es seul. Avec d'autres personnes, tu choisis :
 
@@ -79,19 +82,45 @@ Ensuite, un **récapitulatif** suit, une ligne par changement avec la personne q
 
 Un administrateur peut quand même **Supprimer**, **Sceller** ou **Régénérer** une liste dans l'Activity depuis [`/config lists`](/docs/config-lists/). Supprimer la retire aussi pour les personnes qui sont dedans ; Sceller la ramène d'abord dans le salon.
 
-## Quand la base de données ne répond pas
-
-Aucune liste n'entre dans l'Activity, et l'accueil masque **Nouvelle liste**. Une liste qui y est déjà passe en lecture seule jusqu'au retour de la base de données, et un bandeau propose de la ramener dans le salon.
-
 ## Tes réglages
+
+<picture class="screen-steps" data-schermata="activity-settings">
+  <img alt="La liste dans l'Activity, avec le pointeur sur l'engrenage, en haut à droite. Puis la fenêtre Paramètres. Sous Pour toi, partout, Fuseau horaire est sur le fuseau de Rome, UTC+1, avec Choisi par toi : il vaut aussi dans le salon et sur tous les serveurs, et Retirer mon fuseau à côté. Sous Sur cet appareil, Taille du texte et Thème sont sur Comme Discord, Lignes espacées est désactivé, puis Seulement pour toi, sur cet appareil. En bas, Fermer." />
+</picture>
 
 L'engrenage en haut à droite a deux groupes. Sous **Pour toi, partout**, **Fuseau horaire** est ton fuseau horaire, le même que [/my timezone](/docs/my-timezone/) : TTM le propose dans le salon et sur tous les serveurs aussi, et **Retirer mon fuseau** l'oublie.
 
 Sous **Sur cet appareil**, **Taille du texte**, **Thème** et **Lignes espacées**, plus de place pour toucher sur un téléphone, ne s'appliquent qu'à toi, sur cet appareil.
 
+## Limites et cas particuliers
+
+### Quand la liste ne s'ouvre pas
+
+Si la fenêtre ne se connecte pas en 30 secondes, TTM te prévient et la liste reste dans le salon.
+
+Le bouton suit les règles du reste de la liste, comme les [permissions synchronisées](/docs/configuration/#sync-permissions) dans `/config app`. TTM refuse aussi, dans un message que toi seul peux voir :
+
+- sans la permission Discord *Utiliser les Activités* sur le salon, qu'un administrateur accorde dans les *Permissions* du salon ;
+- tant que la base de données ne répond pas ;
+- tant que quelqu'un modifie la liste dans le salon : voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked) ;
+- quand ton offre n'a plus de place libre : voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work).
+
+### Inviter d'autres personnes
+
+Il faut la permission Discord *Créer une invitation* sur le salon : sans elle, TTM te le dit sur le bouton, et t'explique comment un administrateur l'accorde.
+
+### Quelles listes l'accueil montre
+
+L'accueil ne montre que les listes de ce salon, jamais celles des autres : voir [Limites connues](/docs/known-limits/#the-activity).
+
+### Quand la base de données ne répond pas
+
+Aucune liste n'entre dans l'Activity, et l'accueil masque **Nouvelle liste**. Une liste qui y est déjà passe en lecture seule jusqu'au retour de la base de données, et un bandeau propose de la ramener dans le salon.
+
 ## Pour aller plus loin
 
 - [Travailler sur une liste dans l'Activity](/docs/activity-list/) : les cases, le panneau d'une tâche, et qui modifie quoi.
+- [Liste de listes dans l'Activity](/docs/activity-lists-of-lists/) : organiser une liste de listes en faisant glisser ses lignes.
 - [La liste dans le salon](/docs/the-task-list/) : chaque bouton sous la liste, dans le salon.
 - [Ce que Premium débloque](/docs/premium/) : les places de ton offre, et ce qu'ajoute l'offre payante.
 - [FAQ](/docs/troubleshooting/#in-the-activity) : des réponses rapides aux problèmes les plus courants.

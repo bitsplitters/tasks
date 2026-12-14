@@ -1,7 +1,7 @@
 ---
 title: "La Activity"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 49d70da7336d
+fonte: 841686c31343
 ---
 
 Prueba el modo Activity: más fluido y libre de los límites de los canales de texto, ideal para sesiones de trabajo largas o colaborativas.
@@ -21,26 +21,21 @@ El Lanzador de aplicaciones y la llamada de voz abren el inicio del canal, con t
 
 ## Abrir una lista en la Activity
 
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="La lista en el canal, con el puntero sobre Activity, el primer botón debajo de ella. Luego la ventana de la Activity con la misma lista: una casilla para tocar en cada tarea, arriba las dos personas que están en la lista y, bajo la lista, sus botones y el aviso de salir con Salir." />
+</picture>
+
 Pulsa **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, el primer botón de la [primera fila](/docs/the-task-list/#row-1--acts-on-the-whole-list), en un canal de texto o en el chat de un canal de voz. Una lista más antigua recibe el botón la primera vez que cambia.
 
-Si la ventana no conecta en 30 segundos, TTM te avisa y la lista se queda en el canal.
-
-### Cuando la lista no se abre
-
-El botón sigue las reglas del resto de la lista, como los [permisos sincronizados](/docs/configuration/#sync-permissions) en `/config app`. TTM también la rechaza, en un mensaje que solo ves tú:
-
-- sin el permiso *Usar actividades* de Discord en el canal, que un administrador concede en los *Permisos* del canal;
-- mientras la base de datos no responde;
-- mientras alguien está editando la lista en el canal: consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked);
-- cuando tu plan no tiene ninguna plaza libre: consulta [Cómo funcionan las tres plazas](/docs/premium/#how-the-three-places-work).
-
 ## Únete a los demás
+
+<picture class="screen-steps" data-schermata="activity-join">
+  <img alt="La lista en el canal mientras está en la Activity: la última línea dice Se está trabajando en esta lista en la Activity, y bajo la lista solo queda Entrar en la Activity, con el puntero encima. Luego la ventana de la Activity con la misma lista: arriba, 2 personas en esta lista, Sam (tú) y Mia, que ya estaba dentro." />
+</picture>
 
 Mientras una lista está en la Activity, su mensaje conserva un único botón, **Entrar en la Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, y la última línea dice <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Se está trabajando en esta lista en la Activity*. El **Unirse** de Discord, en el perfil de alguien que está dentro, también funciona. Mientras tanto, nada cambia la lista desde el canal.
 
 Para traer a alguien, pulsa **Invitar** <img class="inline-ic" src="/icons/invite.png" alt="" />, arriba a la derecha del inicio y de cada lista. Discord abre su propia ventana, donde eliges amigos o un canal al que enviar la invitación.
-
-Necesita el permiso *Crear invitación* de Discord en el canal: sin él, TTM te lo dice en el botón, y cómo lo concede un administrador.
 
 ## Tu estado en Discord
 
@@ -50,19 +45,27 @@ Discord te lo pregunta antes, en la ventana donde dejas que TTM sepa quién eres
 
 ## El inicio del canal
 
+<picture class="screen-steps" data-schermata="activity-home">
+  <img alt="La lista en la Activity, con el puntero sobre Inicio, arriba a la izquierda. Luego el inicio del canal, con #scrims como título, News, Invitar y la rueda dentada arriba a la derecha, y Nueva lista bajo el título. En Ahora en la Activity está Torneo del sábado con 0/6; en En el canal, Liga mensual con 3/8 y Premios y patrocinadores con la casilla marcada y 5/5." />
+</picture>
+
 Cuando empiezas desde el **Lanzador de aplicaciones** o desde una **llamada de voz** (consulta [Cuatro formas de entrar](#four-ways-in)), TTM abre el inicio del canal, con el nombre del canal como título. Los hilos, las publicaciones de foros, los canales de anuncios y los de escenario quedan fuera. El inicio tiene tres partes:
 
-- **Nueva lista**, bajo el título: un título y las tareas, escritos como en [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list), que se crea aquí y ya está en la Activity.
+- **Nueva lista**, bajo el título: una lista de tareas o una [lista de listas](/docs/activity-lists-of-lists/#create-one-from-the-home). Una lista de tareas es un título y las tareas, escritos como en [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list), que se crea aquí y ya está en la Activity.
 
   El resumen que la acompaña de vuelta al canal empieza por su creación, y puede mencionar a los propietarios de sus tareas: consulta [Cuando se crea una lista](/docs/configuration/#when-a-list-is-created). Los archivos se importan con `/crear-lista`, en el canal.
 - **Ahora en la Activity**: las listas ya abiertas y quién las está editando. Toca una para unirte.
-- **En el canal**: las demás listas, las más recientes primero. Toca una para leerla y luego **Llevar a la Activity**, que espera mientras alguien la edita en el canal.
+- **En el canal**: las listas, las más recientes primero. Cuando el canal tiene listas de listas, esta parte se divide en dos: primero **Listas de listas**, por título, y luego **Listas de tareas**. Cada línea muestra cuánto está hecho, con el icono al principio y las tareas hechas al final. Toca una lista para leerla y luego **Llevar a la Activity**, que espera mientras alguien la edita en el canal. Una lista de listas se abre en solo lectura, con **Editar** para ordenarla: consulta [Lista de listas en la Activity](/docs/activity-lists-of-lists/).
 
 El botón **Inicio** <img class="inline-ic" src="/icons/home.png" alt="" />, arriba a la izquierda de cada lista, te lleva de vuelta allí.
 
-Arriba a la derecha, aquí y en cada lista, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre la última novedad de TTM. Mientras no la hayas leído, un cometa gira alrededor del botón. Con «reducir movimiento» activado en el dispositivo, el borde queda encendido y quieto.
+Arriba a la derecha, aquí y en cada lista, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre la última novedad de TTM. Mientras no la hayas leído, un cometa gira alrededor del botón. Con «reducir movimiento» activado en el dispositivo, el borde queda encendido y quieto. Bajo la novedad, **Servidor de Discord** abre nuestro servidor de soporte.
 
 ## Volver al canal
+
+<picture class="screen-steps" data-schermata="activity-exit">
+  <img alt="La lista en la Activity, con 2 personas en esta lista arriba y el puntero sobre Salir, el último botón de la primera fila. Luego la ventana Salir de la Activity: Otra persona está trabajando contigo en la lista. Puedes salir por tu cuenta y dejar que los demás sigan, o devolver la lista al canal para todos. Debajo, lo que se queda en el canal: Clonar, Descargar, Sellar, Eliminar, Desbloquear y la importación desde un archivo. Abajo, Devolver al canal para todos y, en azul, Salir sin los demás." />
+</picture>
 
 **Salir** devuelve la lista cuando estás solo. Si hay más gente, eliges:
 
@@ -79,19 +82,45 @@ Después llega un **resumen**, una línea por cambio con quién lo hizo: en el c
 
 Un admin aún puede **Eliminar**, **Sellar** o **Regenerar** una lista en la Activity desde [`/config lists`](/docs/config-lists/). Eliminar la quita también para las personas que están dentro; Sellar la devuelve primero al canal.
 
-## Cuando la base de datos no responde
-
-Ninguna lista entra en la Activity, y el inicio oculta **Nueva lista**. Una lista que ya está dentro pasa a ser de solo lectura hasta que la base de datos vuelva, y una franja ofrece devolverla al canal.
-
 ## Tus ajustes
+
+<picture class="screen-steps" data-schermata="activity-settings">
+  <img alt="La lista en la Activity, con el puntero sobre la rueda dentada, arriba a la derecha. Luego la ventana Ajustes. En Para ti, en todas partes, Zona horaria está en la zona de Roma, UTC+1, con Elegida por ti: vale también en el canal y en todos los servidores, y al lado Quitar mi zona horaria. En En este dispositivo, Tamaño del texto y Tema están en Igual que Discord, Filas espaciadas está desactivado, y luego Solo para ti, en este dispositivo. Abajo, Cerrar." />
+</picture>
 
 La rueda dentada arriba a la derecha tiene dos grupos. En **Para ti, en todas partes**, **Zona horaria** es tu zona horaria, la misma que en [/my timezone](/docs/my-timezone/): TTM la propone en el canal y también en todos los servidores, y **Quitar mi zona horaria** la olvida.
 
 En **En este dispositivo**, **Tamaño del texto**, **Tema** y **Filas espaciadas**, más espacio para tocar en un móvil, se aplican solo a ti, en ese dispositivo.
 
+## Límites y casos particulares
+
+### Cuando la lista no se abre
+
+Si la ventana no conecta en 30 segundos, TTM te avisa y la lista se queda en el canal.
+
+El botón sigue las reglas del resto de la lista, como los [permisos sincronizados](/docs/configuration/#sync-permissions) en `/config app`. TTM también la rechaza, en un mensaje que solo ves tú:
+
+- sin el permiso *Usar actividades* de Discord en el canal, que un administrador concede en los *Permisos* del canal;
+- mientras la base de datos no responde;
+- mientras alguien está editando la lista en el canal: consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked);
+- cuando tu plan no tiene ninguna plaza libre: consulta [Cómo funcionan las tres plazas](/docs/premium/#how-the-three-places-work).
+
+### Invitar a otras personas
+
+Necesita el permiso *Crear invitación* de Discord en el canal: sin él, TTM te lo dice en el botón, y cómo lo concede un administrador.
+
+### Qué listas muestra el inicio
+
+El inicio muestra solo las listas de este canal, nunca las de otros: consulta [Límites conocidos](/docs/known-limits/#the-activity).
+
+### Cuando la base de datos no responde
+
+Ninguna lista entra en la Activity, y el inicio oculta **Nueva lista**. Una lista que ya está dentro pasa a ser de solo lectura hasta que la base de datos vuelva, y una franja ofrece devolverla al canal.
+
 ## Adónde ir después
 
 - [Trabajar con una lista en la Activity](/docs/activity-list/): las casillas, el panel de una tarea y quién está editando qué.
+- [Lista de listas en la Activity](/docs/activity-lists-of-lists/): ordenar una lista de listas arrastrando sus líneas.
 - [La lista en el canal](/docs/the-task-list/): cada botón bajo la lista, en el canal.
 - [Qué desbloquea Premium](/docs/premium/): las plazas de tu plan y lo que añade el plan de pago.
 - [FAQ](/docs/troubleshooting/#in-the-activity): respuestas rápidas a los problemas más comunes.

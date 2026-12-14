@@ -1,7 +1,7 @@
 ---
 title: Limiti noti
 description: "I tetti su liste, task, promemoria e altro: la maggior parte viene da Discord stesso e come lavorarci dentro."
-fonte: abe38a403ccc
+fonte: 6eeea00ec0c4
 ---
 
 Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte dei limiti qui sotto non è una scelta di TTM. Vengono da Discord stesso. Per esempio: quanto può essere lungo un messaggio, quanti menu stanno in un messaggio. Dove un limite è di Discord, lo diciamo.
@@ -24,6 +24,19 @@ Ti invia un file `.txt`, solo a te, in un messaggio che solo tu puoi vedere. È 
 
 **Eliminare il messaggio non equivale a eliminare la lista.** La lista tiene il suo posto e i suoi promemoria continuano ad arrivare: vedi [Cosa succede a una quarta lista](/docs/premium/#what-happens-to-a-fourth-list).
 
+## Liste di liste
+
+| Limite | Valore | Perché |
+| :--- | :--- | :--- |
+| Liste in una lista di liste | **40** | Un messaggio di Discord tiene 6000 caratteri. Ogni riga ne spende circa 120 prima del titolo: l'icona e il link al messaggio della lista. |
+| Titoli in una lista di liste | Accorciati con «…» quando serve | Perché 40 liste stiano sempre nel messaggio. |
+
+**I titoli lunghi si accorciano, quelli corti restano interi.** TTM trova la lunghezza più grande che ci sta e accorcia solo i titoli più lunghi di lei, chiudendoli con «…». La lista stessa tiene il suo titolo intero.
+
+TTM rifiuta una lista di liste solo se non ci starebbe nemmeno con ogni titolo ridotto a 6 caratteri: servono molti nomi di gruppo lunghi. Il messaggio dice di quanti caratteri sfora.
+
+**Non si aggiorna da sola.** Nel canale, una lista di liste mostra le liste com'erano quando è stata disegnata, finché qualcuno non preme **Aggiorna**: vedi [Non si aggiorna da sola](/docs/lists-of-lists/#it-doesnt-update-by-itself).
+
 ## Promemoria
 
 | Limite | Valore | Perché |
@@ -33,7 +46,7 @@ Ti invia un file `.txt`, solo a te, in un messaggio che solo tu puoi vedere. È 
 | Quanto presto può scattare un promemoria | **5 minuti** da adesso | La data di inizio deve essere almeno cinque minuti nel futuro, così lo scheduler ha il tempo di prenderlo in carico. |
 | Quanto è puntuale un promemoria | entro circa **10 secondi** | I promemoria in scadenza insieme vengono distribuiti su un massimo di dieci secondi, per restare nei limiti di Discord. Il promemoria arriva comunque nel minuto giusto. |
 
-Le ripetizioni sono offerte solo con un piano che include i promemoria ricorrenti e solo quando **Promemoria ricorrenti** è acceso in [/config app](/docs/configuration/#recurring-reminders). Di base ogni promemoria è un evento singolo. I promemoria ricorrenti che hai già continuano a scattare in ogni caso: vedi [Promemoria ricorrenti](/docs/reminders/#repeating-reminders).
+Le ripetizioni sono offerte solo con un piano che include i promemoria ricorrenti e solo quando **Promemoria ricorrenti** è acceso in [/config app](/docs/configuration/#recurring-reminders). Di base ogni promemoria è un evento singolo. I promemoria ricorrenti che hai già continuano a scattare in ogni caso: vedi [Promemoria ricorrenti](/docs/reminders/#repeating-reminders-and-the-plan).
 
 ### Promemoria con messaggio diretto
 
@@ -82,21 +95,32 @@ di errore cita lo stesso numero che leggi qui.
 
 ## La cronologia delle attività
 
-Quando la cronologia è accesa, TTM pubblica ogni azione in un thread accanto alla lista, tramite un webhook di Discord.
+Quando la cronologia è accesa, TTM pubblica ogni azione nel thread della lista, tramite un webhook di Discord. Il thread sta accanto alla lista, o nel canale della cronologia scelto in [`/config app`](/docs/configuration/#history-tracking).
 
-Discord permette **15 webhook per canale**, quindi TTM crea **un webhook per canale** e lo riusa per ogni lista di quel canale. Il nome e l'immagine che vedi su ogni messaggio sono impostati per messaggio, quindi visivamente non cambia niente.
+Discord permette **15 webhook per canale**, quindi TTM crea **un webhook per canale** e lo riusa per ogni lista di quel canale. Con un canale della cronologia, un solo webhook lì serve tutte le liste del server. Il nome e l'immagine che vedi su ogni messaggio sono impostati per messaggio, quindi visivamente non cambia niente.
 
-Se un canale ha già raggiunto i 15 di Discord (a causa di altri bot o integrazioni), la cronologia di una nuova lista non può partire. Liberane uno in **Impostazioni del canale → Integrazioni → Webhook**.
+Se un canale ha già raggiunto i 15 di Discord (a causa di altri bot o integrazioni), la cronologia di una nuova lista non può partire. Liberane uno in **Impostazioni del canale → Integrazioni → Webhook**. Il canale della cronologia TTM lo controlla quando lo scegli.
+
+Quando la cronologia passa in un canale, i webhook che TTM aveva creato nei canali delle liste restano lì, inutilizzati: TTM li riusa se torni ad **Accanto a ogni lista**. Per toglierli, elimina *TTM timeline* da **Impostazioni del canale → Integrazioni → Webhook** di ogni canale.
+
+## L'Activity
+
+L'Activity si apre sempre da un canale e la sua home mostra solo le liste di quel canale. Due regole, entrambe di Discord, tengono fuori le liste degli altri canali:
+
+- **Ogni canale ha la sua Activity.** Discord avvia un'Activity separata in ogni canale e non può spostarti dall'una all'altra. **Entra nell'Activity** sotto una lista apre sempre l'Activity del canale di quella lista.
+- **I permessi valgono canale per canale.** Chi è nell'Activity di un canale può non avere il permesso di vedere un altro canale. Anche i permessi di TTM e i [permessi sincronizzati](/docs/configuration/#sync-permissions) in `/config app` cambiano da canale a canale.
+
+Per lavorare su una lista di un altro canale, vai in quel canale e premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> sotto la lista. Per vedere tutte le liste del server in un posto solo, usa una [lista di liste](/docs/lists-of-lists/).
 
 ## Canali vocali
 
-Le liste funzionano anche nella chat di un canale vocale, con una differenza: lì non hanno la [cronologia delle attività](#the-activity-timeline). La cronologia è un thread accanto alla lista e Discord non permette i thread nei canali vocali.
+Le liste funzionano anche nella chat di un canale vocale, con una differenza: accanto a loro non c'è la [cronologia delle attività](#the-activity-timeline), perché Discord non permette i thread nei canali vocali. Per dare loro una cronologia, scegli un canale della cronologia in [`/config app`](/docs/configuration/#history-tracking): lì vanno i thread di tutte le liste, vocali compresi.
 
-Tutto il resto funziona come in un canale di testo: i pulsanti, le notifiche, i promemoria, l'[Activity](/docs/activity/), **Clona lista**, **Download**, **Sigilla lista** ed **Elimina lista**.
+Tutto il resto funziona come in un canale di testo: i pulsanti, le notifiche, i promemoria, l'[Activity](/docs/activity/), **Clona**, **Download**, **Sigilla** ed **Elimina**.
 
-Quando la cronologia è accesa in [`/config app`](/docs/configuration/#history-tracking), chi crea una lista in un canale vocale riceve un breve messaggio su questo, visibile solo a lui; la lista di prova del Tutorial lo salta. Se ti serve la cronologia, crea la lista in un canale di testo, oppure copiala lì con **Clona lista**.
+Quando la cronologia è accesa accanto a ogni lista, chi crea una lista in un canale vocale riceve un breve messaggio su questo, visibile solo a lui; la lista di prova del Tutorial lo salta. Se ti serve la cronologia, un amministratore può scegliere un canale della cronologia. Oppure crea la lista in un canale di testo, o copiala lì con **Clona**.
 
-In un canale vocale TTM non ha bisogno di *Creare thread pubblici* e *Gestisci webhook*, che servono solo alla cronologia. Gli serve invece *Connettersi*: senza, TTM non può scrivere nella chat del canale vocale.
+In un canale vocale TTM non ha bisogno di *Crea thread pubblici* e *Gestisci webhook*, che servono solo alla cronologia. Gli serve invece *Connettersi*: senza, TTM non può scrivere nella chat del canale vocale.
 
 Discord dà *Connettersi* a tutti di default; se il tuo server lo toglie su un canale vocale, concedilo a TTM lì, altrimenti `/crea-lista` ti dice che manca.
 

@@ -104,9 +104,9 @@ fonte: b260b9b17faa
 
 ## La próxima vez
 
-El domingo, Mia abre **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> y pulsa **Clonar lista**: el mismo canal, sin las marcas y sin los recordatorios. Con **Actualización en bloque** cambia el título a Saturday Cup #13, el enlace del cuadro y las partidas, y luego quita `{{winner=Team Nova}}`. Después da las fechas del próximo sábado con **Recordatorio**. El clon menciona a @Árbitros y a TTM1 en su primera notificación. Consulta [Clonar](/docs/list-actions/#clone).
+El domingo, Mia abre **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> y pulsa **Clonar**: el mismo canal, sin las marcas y sin los recordatorios. Con **Actualización en bloque** cambia el título a Saturday Cup #13, el enlace del cuadro y las partidas, y luego quita `{{winner=Team Nova}}`. Después da las fechas del próximo sábado con **Recordatorio**. El clon menciona a @Árbitros y a TTM1 en su primera notificación. Consulta [Clonar](/docs/list-actions/#clone).
 
-La copa de la semana pasada se queda como registro. Para liberar su plaza, Mia puede **Sellar lista**, también en **Más**: el mensaje se queda, sin botones.
+La copa de la semana pasada se queda como registro. Para liberar su plaza, Mia puede **Sellar**, también en **Más**: el mensaje se queda, sin botones.
 
 ## Lo que TTM no hace aquí
 

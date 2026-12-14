@@ -1,16 +1,18 @@
 ---
 title: "/config webhook"
 description: "Crea los webhooks de tu servidor: la llamada HTTP, los tokens que puede llevar y las direcciones que TTM acepta."
-fonte: d05440cda658
+fonte: 8b7b5eabf11c
 ---
 
 `/config webhook` crea los webhooks de tu servidor: la llamada HTTP que envía una tarea cuando se completa o se reabre. Qué hace un webhook y cómo vincularlo a una tarea: consulta [Webhooks](/docs/webhooks/).
 
-Por defecto, solo los miembros con el permiso *Administrar servidor* pueden usar `/config webhook`, como el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
-
-Los webhooks son **Premium**, desbloqueados para todos los servidores durante la beta. Después de la beta, en el plan Free los webhooks que ya tienes se quedan y todavía puedes modificarlos o eliminarlos, pero no puedes crear otros nuevos: consulta [Qué conserva una lista de la beta](/docs/beta/#what-a-beta-list-keeps).
+Los webhooks son una función [Premium](#premium): consulta Premium al final.
 
 ## Crear un webhook
+
+<picture class="screen-steps" data-schermata="config-webhook">
+  <img alt="El campo de mensaje de Discord con /config webhook y la opción acción por completar. Encima, sus valores: ver, crear, editar y eliminar. El puntero está sobre crear. Luego, con un nombre en webhook y el comando enviado, el formulario Configurar acción del Webhook con cuatro campos, completado como el ejemplo más abajo: Método HTTP POST, URL https://example.com/hooks/ttm, Headers Content-Type: application/json y un Body en JSON." />
+</picture>
 
 ```
 /config webhook
@@ -39,8 +41,6 @@ Un webhook es en realidad un **par de acciones**, una para la finalización y ot
 | **ver** | Muestra ambas. |
 | **editar** | Rellena el formulario con la acción de finalización y sobrescribe ambas. |
 | **eliminar** | Quita el webhook por completo, con todas sus acciones. |
-
-Cada servidor puede tener hasta **25** webhooks. ¿Llegaste al tope? Elimina uno que ya no uses: TTM los enumera todos en el error.
 
 Un webhook nuevo todavía no está vinculado a ninguna tarea: consulta [Asociar un webhook a una tarea](/docs/webhooks/#associating-a-webhook-with-a-task).
 
@@ -81,7 +81,21 @@ Body:
 }
 ```
 
-## Seguridad
+## Límites y casos particulares
+
+### Quién puede abrirlo
+
+Por defecto, solo los miembros con el permiso *Administrar servidor* pueden usar `/config webhook`, como el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
+
+### Premium
+
+Los webhooks son **Premium**, desbloqueados para todos los servidores durante la beta. Después de la beta, en el plan Free los webhooks que ya tienes se quedan y todavía puedes modificarlos o eliminarlos, pero no puedes crear otros nuevos: consulta [Qué conserva una lista de la beta](/docs/beta/#what-a-beta-list-keeps).
+
+### Número de webhooks
+
+Cada servidor puede tener hasta **25** webhooks. ¿Llegaste al tope? Elimina uno que ya no uses: TTM los enumera todos en el error.
+
+### Seguridad
 
 Por la seguridad de todos, TTM solo acepta **URL `https` públicas**. Los destinos internos o no enrutables (`localhost`, rangos de IP privadas, direcciones link-local) están bloqueados.
 

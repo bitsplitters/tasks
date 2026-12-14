@@ -58,7 +58,7 @@ settings:
   - setting: Notifications push lisibles
     choice: Activé
     why: "Sam lit les rappels sur son téléphone. La notification push montre la tâche, pas une carte vide."
-  - setting: Tâches terminées estompées
+  - setting: Tâches et listes terminées estompées
     choice: Activé
     why: "Vendredi, la plus grande partie de la liste est faite. Les tâches cochées s'estompent, et la première ressort."
 week:
@@ -82,12 +82,12 @@ week:
   - at: 2026-12-12T18:00
     text: "La première commence. Mia coche « Publier la vidéo », et le webhook publie le lien dans #annonces."
     card: { kind: webhook, webhook: Nouvelle vidéo, task: "9", by: "11869044175621001" }
-fonte: ef4a937f2aeb
+fonte: 39e4a4e8b088
 ---
 
 ## La prochaine fois
 
-Après cette vidéo, Mia ouvre **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> et appuie sur **Cloner la liste** : le même salon, sans les cases cochées et sans les rappels. Avec **Mise à jour groupée**, elle change le titre, les tâches et les liens, et retire le `{{video=…}}` de l'ancienne vidéo. Ensuite, elle donne les nouvelles dates avec **Rappel**. Voir [Cloner](/docs/list-actions/#clone).
+Après cette vidéo, Mia ouvre **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> et appuie sur **Cloner** : le même salon, sans les cases cochées et sans les rappels. Avec **Mise à jour groupée**, elle change le titre, les tâches et les liens, et retire le `{{video=…}}` de l'ancienne vidéo. Ensuite, elle donne les nouvelles dates avec **Rappel**. Voir [Cloner](/docs/list-actions/#clone).
 
 Le clone garde TTM1 comme propriétaire de « Révision finale », donc le rôle reste même si Mia supprime l'ancienne liste : TTM ne le supprime que lorsqu'aucune liste ne l'utilise plus.
 

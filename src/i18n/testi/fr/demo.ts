@@ -10,7 +10,7 @@ export const testi = {
   'tooltip.reopen': 'Remet à faire toutes les tâches terminées.',
   'tooltip.more': 'La dernière nouveauté et le guide de chaque bouton, puis cloner, télécharger, sceller ou supprimer la liste.',
   // La deuxième ligne et le panneau de l'Activity
-  'tooltip.nudge': 'Rappelle sa tâche à son propriétaire : un message dans le salon le mentionne, la liste ne change pas.',
+  'tooltip.nudge': 'Rappelle sa tâche à son propriétaire : un message dans le salon le mentionne, la liste ne change pas.',
   'tooltip.content': 'Modifier ou supprimer une tâche.',
   'tooltip.owner': 'Donne un propriétaire à une tâche : une personne, un rôle, ou plusieurs personnes.',
   'tooltip.tag': 'Choisis qui est prévenu quand la tâche est terminée.',

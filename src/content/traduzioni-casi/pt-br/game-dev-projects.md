@@ -71,7 +71,7 @@ webhooks:
 
       O evento é só a conclusão: reabrir a tarefa por engano não inicia uma segunda build.
 settings:
-  - setting: Tarefas concluídas atenuadas
+  - setting: Tarefas e listas concluídas atenuadas
     choice: Ativado
     why: "As partes prontas de um marco esmaecem, e o que resta se destaca."
   - setting: Espaço entre grupos
@@ -94,7 +94,7 @@ week:
   - at: 2026-12-12T12:00
     text: "O lembrete da música do trailer chega à Ava por mensagem direta, não ao Sam: um lembrete acompanha o proprietário da tarefa."
     card: { kind: reminder, task: "2.1" }
-fonte: e78bad9b590a
+fonte: 8fe2b78951d1
 ---
 
 ## Na próxima vez

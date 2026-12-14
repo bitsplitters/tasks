@@ -1,7 +1,7 @@
 ---
 title: Trucchi e consigli
 description: Piccole abitudini che rendono TTM più veloce e più silenzioso, nel canale e nell'Activity.
-fonte: 901e2ac519ca
+fonte: 5ac1f953e64f
 ---
 
 La maggior parte funziona ovunque sia la lista. Quelli che esistono in un solo posto lo dicono sotto il titolo.
@@ -24,7 +24,7 @@ Se il tuo team sa già dove premere, nascondi i **Suggerimenti** in [/config app
 
 <p class="place-pill"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</p>
 
-Gestisci la stessa lista in più canali? **Clona lista** <img class="inline-ic" src="/icons/clone.png" alt="" />, nel pannello **Altro** della lista, la copia in un solo passaggio e ti lascia decidere se portare con te le spunte e i promemoria.
+Gestisci la stessa lista in più canali? **Clona** <img class="inline-ic" src="/icons/clone.png" alt="" />, nel pannello **Altro** della lista, la copia in un solo passaggio e ti lascia decidere se portare con te le spunte e i promemoria.
 
 ## Applica un'azione a più task
 

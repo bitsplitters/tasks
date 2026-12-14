@@ -335,7 +335,7 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
     }, pulsante);
   }
 
-  /** Unlock list (TaskListBtnListUnlock): la lista sbloccata coi pulsanti grigi, il pannello di nuovo con l'esito. */
+  /** Unlock (TaskListBtnListUnlock): la lista sbloccata coi pulsanti grigi, il pannello di nuovo con l'esito. */
   function sblocca(): void {
     condiviso.cambia({ ...stato(), bloccata: false });
     spegni();

@@ -1,7 +1,7 @@
 ---
 title: "O que o Premium desbloqueia"
 description: "O que o plano pago acrescenta ao Free e o que cada limite muda no dia a dia."
-fonte: 99b154c841ca
+fonte: 318a664b92a7
 ---
 
 O TTM está **totalmente desbloqueado durante a beta**, então nada desta página vale ainda. Ela descreve o plano Free e o que o Premium vai liberar quando a beta terminar. O que acontece com o seu servidor quando a beta termina está em [Como a beta funciona](/docs/beta/).
@@ -20,7 +20,7 @@ Acima de um limite do Free você não pode adicionar mais, mas nada do que já e
 
 **Lembretes ativos — 10 → ilimitados.** O limite conta os lembretes *aguardando ao mesmo tempo*, não os lembretes por dia. Um lembrete deixa de contar depois do último aviso ou quando você o remove, e um recorrente conta uma vez só.
 
-**Repetições por lembrete — só único → até 50.** No plano Free todo lembrete dispara uma vez. No Premium um lembrete pode chegar até 50 vezes no total, a primeira incluída, se um admin ativar **Lembretes recorrentes** em [/config app](/docs/configuration/#recurring-reminders). Os lembretes recorrentes que você já tem continuam disparando no plano Free: veja [Lembretes](/docs/reminders/#repeating-reminders).
+**Repetições por lembrete — só único → até 50.** No plano Free todo lembrete dispara uma vez. No Premium um lembrete pode chegar até 50 vezes no total, a primeira incluída, se um admin ativar **Lembretes recorrentes** em [/config app](/docs/configuration/#recurring-reminders). Os lembretes recorrentes que você já tem continuam disparando no plano Free: veja [Lembretes](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Pessoas por proprietário — 1 → até 25 \*.** No plano Free o proprietário de uma tarefa é uma pessoa ou um cargo. No Premium podem ser até 25 pessoas, que compartilham um cargo criado pelo TTM: veja [Os cargos que o TTM cria](/docs/owners-and-tags/#the-roles-ttm-creates).
 
@@ -29,6 +29,8 @@ Acima de um limite do Free você não pode adicionar mais, mas nada do que já e
 **Webhooks — nenhum novo → até 25 \*.** Um webhook permite que uma tarefa concluída envie uma chamada HTTP para qualquer coisa que você mantenha: um deploy, uma planilha, um sistema de tickets. É a principal novidade que o Premium traz. Veja [Webhooks](/docs/webhooks/).
 
 No plano Free você não pode criar webhooks novos, mas os criados durante a beta continuam: veja [O que uma lista da beta mantém](/docs/beta/#what-a-beta-list-keeps).
+
+**Listas de listas — nenhuma → ilimitadas.** Uma lista de listas é uma mensagem que reúne as listas do servidor, até de outros canais, com quanto está feito em cada uma. No plano Free você não pode criar nem editar nenhuma, mas as que você tem continuam: você pode ver, atualizar e excluir. Veja [Lista de listas no canal](/docs/lists-of-lists/#premium).
 
 ## Como funcionam as três vagas
 
@@ -52,11 +54,11 @@ As listas criadas durante a beta são a exceção: as tarefas delas ainda podem 
 
 Quando as três vagas estão ocupadas, o TTM se recusa a criar, clonar ou importar outra lista. Ele também se recusa a trabalhar em uma lista que não está em uso. O bot diz como liberar uma vaga:
 
-- **Selar lista**, no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista que você já concluiu. A lista fica no canal como registro, sem botões.
-- **Excluir lista**, no mesmo painel. Ela remove a lista definitivamente.
+- **Selar**, no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista que você já concluiu. A lista fica no canal como registro, sem botões.
+- **Excluir**, no mesmo painel. Ela remove a lista definitivamente.
 - [`/config lists`](/docs/config-lists/), que marca as listas em uso e pode selar ou excluir várias de uma vez.
 
-Apagar à mão a mensagem de uma lista não libera nada: a lista continua no TTM com a vaga dela, e os lembretes dela continuam chegando. Use **Excluir lista**. Se a mensagem já sumiu, `/config lists` pode excluir o que sobrou ou regenerar a lista.
+Apagar à mão a mensagem de uma lista não libera nada: a lista continua no TTM com a vaga dela, e os lembretes dela continuam chegando. Use **Excluir**. Se a mensagem já sumiu, `/config lists` pode excluir o que sobrou ou regenerar a lista.
 
 ## Dúvidas?
 

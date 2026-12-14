@@ -1,6 +1,6 @@
 // Die Texte der Dokumentation auf Deutsch: die Schlüssel von src/i18n/testi/en/docs.ts. `fonte` ist der Fingerabdruck
 // des übersetzten Englisch (npm run traduzioni -- --firma).
-export const fonte = '9c3ddc506cca';
+export const fonte = 'd8f070e07715';
 
 export const testi = {
   titolo: 'Dokumentation',
@@ -12,6 +12,7 @@ export const testi = {
   'menu.apri': 'Dokumentationsmenü öffnen',
   'menu.pulsante': 'Dokumentation',
   'menu.chiudi': 'Menü schließen',
+  'menu.sezioni': 'Auf dieser Seite',
   'riserva': 'Diese Seite ist noch nicht übersetzt: hier ist sie auf Englisch.',
   // Der Kopier-Button an den Codeblöcken: die Beschriftung und die Ansage nach dem Klick.
   'copia': 'Kopieren',

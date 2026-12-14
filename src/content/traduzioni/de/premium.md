@@ -1,7 +1,7 @@
 ---
 title: "Was Premium freischaltet"
 description: "Was der kostenpflichtige Tarif zu Free hinzufügt und was jede Grenze im Alltag ändert."
-fonte: 99b154c841ca
+fonte: 318a664b92a7
 ---
 
 TTM ist **während der Beta komplett freigeschaltet**, deshalb gilt von dieser Seite noch nichts. Sie beschreibt den Free-Tarif und was Premium aufhebt, sobald die Beta endet. Was mit deinem Server passiert, wenn die Beta endet, steht in [So funktioniert die Beta](/docs/beta/).
@@ -20,7 +20,7 @@ TTM ist **während der Beta komplett freigeschaltet**, deshalb gilt von dieser S
 
 **Aktive Erinnerungen — 10 → unbegrenzt.** Die Grenze zählt die Erinnerungen, die *gleichzeitig warten*, nicht die Erinnerungen pro Tag. Eine Erinnerung zählt nicht mehr, wenn sie zum letzten Mal ausgelöst hat oder du sie entfernst, und eine wiederkehrende zählt einmal.
 
-**Wiederholungen pro Erinnerung — nur einmalig → bis zu 50.** Im Free-Tarif löst jede Erinnerung einmal aus. Mit Premium kann eine Erinnerung insgesamt bis zu 50 Mal ankommen, die erste mitgezählt, wenn ein Admin **Wiederkehrende Erinnerungen** in [/config app](/docs/configuration/#recurring-reminders) einschaltet. Wiederkehrende Erinnerungen, die du schon hast, lösen im Free-Tarif weiter aus: siehe [Erinnerungen](/docs/reminders/#repeating-reminders).
+**Wiederholungen pro Erinnerung — nur einmalig → bis zu 50.** Im Free-Tarif löst jede Erinnerung einmal aus. Mit Premium kann eine Erinnerung insgesamt bis zu 50 Mal ankommen, die erste mitgezählt, wenn ein Admin **Wiederkehrende Erinnerungen** in [/config app](/docs/configuration/#recurring-reminders) einschaltet. Wiederkehrende Erinnerungen, die du schon hast, lösen im Free-Tarif weiter aus: siehe [Erinnerungen](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Personen pro Besitzer — 1 → bis zu 25 \*.** Im Free-Tarif ist der Besitzer einer Aufgabe eine Person oder eine Rolle. Mit Premium können es bis zu 25 Personen sein, die sich eine Rolle teilen, die TTM erstellt: siehe [Die Rollen, die TTM erstellt](/docs/owners-and-tags/#the-roles-ttm-creates).
 
@@ -29,6 +29,8 @@ Es ist Premium, weil jede Person eine Anfrage an Discord kostet. Discord begrenz
 **Webhooks — keine neuen → bis zu 25 \*.** Ein Webhook lässt eine erledigte Aufgabe einen HTTP-Aufruf an alles senden, was du betreibst: ein Deployment, eine Tabelle, ein Ticketsystem. Es ist das Wichtigste, was Premium hinzufügt. Siehe [Webhooks](/docs/webhooks/).
 
 Im Free-Tarif kannst du keine neuen Webhooks erstellen, aber die während der Beta erstellten bleiben: siehe [Was eine Beta-Liste behält](/docs/beta/#what-a-beta-list-keeps).
+
+**Listen von Listen — keine → unbegrenzt.** Eine Liste von Listen ist eine Nachricht, die die Listen des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste. Im Free-Tarif kannst du keine erstellen oder bearbeiten, aber die, die du hast, bleiben: Du kannst sie ansehen, aktualisieren und löschen. Siehe [Liste von Listen im Kanal](/docs/lists-of-lists/#premium).
 
 ## So funktionieren die drei Plätze
 
@@ -52,11 +54,11 @@ Listen, die während der Beta erstellt wurden, sind eine Ausnahme: Ihre Aufgaben
 
 Wenn alle drei Plätze belegt sind, lehnt TTM es ab, eine weitere Liste zu erstellen, zu klonen oder zu importieren. Es lehnt auch ab, an einer Liste zu arbeiten, die nicht in Gebrauch ist. Der Bot sagt dir, wie du einen Platz freimachst:
 
-- **Liste versiegeln**, im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste, mit der du fertig bist. Die Liste bleibt als Protokoll im Kanal, ohne Buttons.
-- **Liste löschen**, im selben Panel. Es entfernt die Liste endgültig.
+- **Versiegeln**, im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste, mit der du fertig bist. Die Liste bleibt als Protokoll im Kanal, ohne Buttons.
+- **Löschen**, im selben Panel. Es entfernt die Liste endgültig.
 - [`/config lists`](/docs/config-lists/), das die genutzten Listen markiert und mehrere auf einmal versiegeln oder löschen kann.
 
-Die Nachricht einer Liste von Hand zu löschen gibt nichts frei: Die Liste bleibt mit ihrem Platz in TTM, und ihre Erinnerungen kommen weiter an. Nutze stattdessen **Liste löschen**. Wenn die Nachricht schon weg ist, kann `/config lists` den Rest löschen oder die Liste neu erstellen.
+Die Nachricht einer Liste von Hand zu löschen gibt nichts frei: Die Liste bleibt mit ihrem Platz in TTM, und ihre Erinnerungen kommen weiter an. Nutze stattdessen **Löschen**. Wenn die Nachricht schon weg ist, kann `/config lists` den Rest löschen oder die Liste neu erstellen.
 
 ## Fragen?
 

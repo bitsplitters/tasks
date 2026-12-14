@@ -81,8 +81,8 @@ Button/feature icons live in `public/icons/`: they are the bot's emoji. One rule
 - Places are not functions: the *In the channel* and *In the Activity* badges (`place-ic`, `place-pill`) keep their
   own style.
 - A white icon that is missing here comes from `team-tasks-manager/selfhost/emoji/`, where the bot's emoji are.
-- In the light theme the white icons darken by themselves (`--icon-filter`); the blue ones (`*_blue.png`) and the
-  checkboxes don't, because they show what Discord displays.
+- In the light theme the white icons darken by themselves (`--icon-filter`); the blue ones (`*_blue.png`), the
+  checkboxes and the batteries of the list of lists (`battery_*.png`) don't, because they show what Discord displays.
 
 ### Colors
 The site has a dark theme, the default for everyone, and a light one chosen with the switch in the header (decided

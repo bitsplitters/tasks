@@ -58,7 +58,7 @@ settings:
   - setting: Notificações push legíveis
     choice: Ativado
     why: "O Sam lê os lembretes no celular. A notificação push mostra a tarefa, não um cartão vazio."
-  - setting: Tarefas concluídas atenuadas
+  - setting: Tarefas e listas concluídas atenuadas
     choice: Ativado
     why: "Na sexta, a maior parte da lista já está pronta. As tarefas marcadas ficam esmaecidas e a estreia se destaca."
 week:
@@ -82,12 +82,12 @@ week:
   - at: 2026-12-12T18:00
     text: "A estreia começa. A Mia marca “Publicar o vídeo”, e o webhook publica o link em #anúncios."
     card: { kind: webhook, webhook: Vídeo novo, task: "9", by: "11869044175621001" }
-fonte: ef4a937f2aeb
+fonte: 39e4a4e8b088
 ---
 
 ## Na próxima vez
 
-Depois deste vídeo, a Mia abre **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> e clica em **Clonar lista**: o mesmo canal, sem as marcações e sem os lembretes. Com **Atualização em bloco** ela muda o título, as tarefas e os links, e remove o `{{video=…}}` do vídeo antigo. Depois dá as datas novas com **Lembrete**. Veja [Clonar](/docs/list-actions/#clone).
+Depois deste vídeo, a Mia abre **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> e clica em **Clonar**: o mesmo canal, sem as marcações e sem os lembretes. Com **Atualização em bloco** ela muda o título, as tarefas e os links, e remove o `{{video=…}}` do vídeo antigo. Depois dá as datas novas com **Lembrete**. Veja [Clonar](/docs/list-actions/#clone).
 
 O clone mantém o TTM1 como proprietário de “Revisão final”, então o cargo continua mesmo que a Mia exclua a lista antiga: o TTM só o exclui quando nenhuma lista o usa mais.
 

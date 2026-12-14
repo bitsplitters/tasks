@@ -1,7 +1,7 @@
 ---
 title: "Referencia de comandos"
 description: "Todos los comandos de barra en un solo lugar, con la página que los explica. La mayor parte de TTM vive en botones, no en comandos."
-fonte: fd16dde877da
+fonte: 6d08b97fcf8d
 ---
 
 TTM mantiene los comandos al mínimo: una vez creada una lista, lo haces todo con botones y menús. Para ejecutar un comando, escribe `/` en el cuadro de mensajes y elígelo. También puedes abrir el **Lanzador de aplicaciones** en la barra de mensajes y elegir **Team Tasks Manager** en *Aplicaciones en este servidor*.
@@ -10,7 +10,7 @@ Si tu Discord está en otro idioma, algunos nombres están traducidos: consulta 
 
 | Comando | Para qué sirve | Dónde se explica |
 | :--- | :--- | :--- |
-| `/crear-lista` | Crear una lista, o reconstruir una a partir de un archivo | [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list); el archivo [más abajo](#create-list) |
+| `/crear-lista` | Crear una lista o una lista de listas, o reconstruir una lista a partir de un archivo | [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list); sus opciones [más abajo](#create-list) |
 | `/config` | Los tres comandos para quien se encarga de TTM en el servidor | [/config](/docs/config/) |
 | `/config app` | Los ajustes del servidor: notificaciones, historial, consejos, recordatorios, zona horaria, permisos | [/config app](/docs/configuration/) |
 | `/config lists` | Todas las listas del servidor: regenerar, sellar o eliminar varias a la vez | [/config lists](/docs/config-lists/) |
@@ -25,34 +25,31 @@ Si tu Discord está en otro idioma, algunos nombres están traducidos: consulta 
 
 ## `/crear-lista`
 
-Para crear una lista desde cero, consulta [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list). Esta sección trata de la única opción del comando, **`archivo`**, que puedes omitir.
+Para crear una lista desde cero, consulta [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list). Esta sección trata de las dos opciones del comando, que puedes omitir: **`tipo`** y **`archivo`**.
 
-Adjunta el archivo `.txt` que te da **Descargar** en una lista. Lleva el nombre de la lista y puede venir de otro servidor. TTM reconstruye entonces la lista a partir del archivo en lugar de abrir el formulario de creación.
+**`tipo`** elige qué crear: **Lista de tareas**, la de siempre, o **Lista de listas**, un mensaje que reúne las listas del servidor. Consulta [Lista de listas en el canal](/docs/lists-of-lists/). Una lista de listas no puede venir de un archivo, así que TTM rechaza **Lista de listas** junto con `archivo`.
+
+Con **`archivo`**, adjunta el archivo `.txt` que te da **Descargar** en una lista. Lleva el nombre de la lista y puede venir de otro servidor. TTM reconstruye entonces la lista a partir del archivo en lugar de abrir el formulario de creación.
 
 La lista vuelve con sus tareas y su estado, propietarios, etiquetas, recordatorios y webhooks. Como cualquier lista nueva, necesita una plaza libre en tu plan (consulta [Cómo funcionan las tres plazas](/docs/premium/#how-the-three-places-work)).
-
-TTM rechaza un archivo de inmediato si no es un `.txt` o si pesa más de **64 KB**. Si no, TTM lee el archivo. Si algo no encaja, TTM no crea nada y enumera todos los problemas en un solo mensaje, cada uno con su línea o su tarea:
-
-- **El formato**: el archivo no es texto UTF-8, o no empieza por `#!ttm/1`. Falta el título.
-
-  Una línea no es una tarea, o un recordatorio está escrito en meses (`M`) o está mal escrito. Un webhook está vinculado a una tarea sin texto, la lista empieza por una subtarea, o no hay tareas.
-- **El tamaño**: la lista es demasiado larga para un mensaje, o tiene más tareas de las que caben en una lista o de las que permite tu plan.
-- **Los recordatorios**: un recordatorio no tiene propietario, no tiene fecha y una distancia de cero, o se repite más veces de las que permite tu plan. Un recordatorio recurrente se rechaza donde no se pueden crear nuevos (consulta [Recordatorios](/docs/reminders/#repeating-reminders)). Habría demasiados recordatorios en espera a la vez.
-- **Este servidor**: un rol, un canal o un webhook del archivo no existe aquí, o un usuario del archivo no es miembro.
-
-Los recordatorios cuyos avisos están todos en el pasado no son un problema: vuelven en sus tareas y no envían nada más.
 
 → Consulta [Reutiliza una lista en cualquier sitio](/docs/tips/#reuse-a-list-anywhere).
 
 ## `/help`
 
+<picture class="screen-steps" data-schermata="command-help">
+  <img alt="El panel de /help, que solo ves tú, en el inicio: el título TEAM TASKS MANAGER, una invitación a darle un impulso a tu equipo, luego Empezar, Configuración, Premium y Quiénes somos, cada uno con su icono azul y una línea. Al final, la última novedad, 2.8.0 — Un zumbido en un clic: Leída encima del título, la primera frase debajo y, al lado, el botón News gris. Bajo el panel, los cinco botones con sus iconos: Inicio está atenuado, porque es la pantalla que se ve." />
+</picture>
+
 Este comando es tu punto de partida dentro de Discord. Abre un panel con cinco botones:
 
-- **Inicio** <img class="inline-ic" src="/icons/home.png" alt="" />: un resumen de la app.
-- **Empezar** <img class="inline-ic" src="/icons/start.png" alt="" />: un inicio rápido, con un enlace a esta documentación.
-- **Configuración** <img class="inline-ic" src="/icons/config.png" alt="" />: para qué sirven `/config app`, `/config lists` y `/config webhook`.
-- **Premium** <img class="inline-ic" src="/icons/premium.png" alt="" />: cómo será el plan de pago cuando termine la beta, límites gratuitos incluidos.
-- **Quiénes somos** <img class="inline-ic" src="/icons/aboutus.png" alt="" />: quién construye TTM.
+|  | Botón | Qué hace |
+| :---: | :--- | :--- |
+| <img class="inline-ic" src="/icons/home.png" alt="" /> | **Inicio** | Un resumen de la app. |
+| <img class="inline-ic" src="/icons/start.png" alt="" /> | **Empezar** | Un inicio rápido, con un enlace a esta documentación. |
+| <img class="inline-ic" src="/icons/config.png" alt="" /> | **Configuración** | Para qué sirven `/config app`, `/config lists` y `/config webhook`. |
+| <img class="inline-ic" src="/icons/premium.png" alt="" /> | **Premium** | Cómo será el plan de pago cuando termine la beta, límites gratuitos incluidos. |
+| <img class="inline-ic" src="/icons/aboutus.png" alt="" /> | **Quiénes somos** | Quién construye TTM. |
 
 En el inicio, al final, la entrada **News** muestra la última novedad, con su título y su primera frase, cuando hay una. Encima, una línea dice si **tú** la has leído, *Sin leer* o *Leída*, y **News** está azul y animado hasta que la lees, gris con el icono quieto después. Es el mismo bloque que en [Más](/docs/the-task-list/#whats-inside-more). Púlsala para abrirla como con [`/news`](#news).
 
@@ -66,15 +63,15 @@ La tarjeta es visible para todos en el canal, así que puedes ejecutarla donde l
 
 ## `/news`
 
+<picture class="screen-steps" data-schermata="command-news">
+  <img alt="El mensaje de /news, que solo ves tú, con la novedad de la 2.8.0: la imagen de la versión, el título 2.8.0 — Un zumbido en un clic, la fecha debajo, 1 de diciembre de 2026, luego el texto en secciones breves. Bajo el texto, los botones Servidor de Discord y Notas de la versión, con la flecha de los enlaces que salen de Discord. Bajo el mensaje, Anterior y Siguiente." />
+</picture>
+
 Las últimas novedades de Team Tasks Manager, en tu idioma: qué hay de nuevo en el bot y cómo usarlo. Las novedades se abren en un mensaje que solo ves tú, con su fecha bajo el título. También puedes abrirla desde **Más → News**, bajo una lista, y desde el final del inicio de `/help`.
 
 Bajo el texto, **Servidor de Discord** abre nuestro servidor de soporte y **Notas de la versión** abre esa versión en la página de [Notas de la versión](/docs/release-notes/). Cuando hay novedades más antiguas o más recientes, los botones **Anterior** y **Siguiente** te llevan a ellas.
 
 Si retrocedes, encuentras todas las versiones desde la primera, la 1.0.0, cada una con el día en que salió. Funciona solo en servidores y no necesita ningún permiso.
-
-Cuando hay novedades que nadie de tu servidor ha leído aún, la última línea de los paneles del bot lo dice, en lugar del pie habitual: en `/help` (salvo su inicio), la Guía, `/config app` y la explicación que muestra `/crear-lista`. **Más** y el inicio de `/help` no llevan la línea: la novedad ya está ahí, con tu *Sin leer* o *Leída*.
-
-En cuanto alguien del servidor abre `/news`, la línea desaparece para todos. Un servidor que añade TTM después de una novedad no recibe la línea: la novedad está en `/news`.
 
 ## Desde un mensaje
 
@@ -89,16 +86,16 @@ Dos comandos no se escriben: están en el menú de un mensaje. Haz clic con el b
 
 Discord muestra cada comando en el idioma de tu app de Discord, y en inglés para un idioma al que TTM no está traducido. `/config app`, `/config lists`, `/config webhook` (con su opción `webhook`), `/my timezone`, `/beta`, `/help`, `/invite` y `/news` tienen el mismo nombre en todas partes.
 
-| Idioma | `/create-list` | su opción `file` | opciones de `/config webhook` |
+| Idioma | `/create-list` | sus opciones | opciones de `/config webhook` |
 | :--- | :--- | :--- | :--- |
-| Inglés, y cualquier otro idioma | `/create-list` | `file` | `action` · `trigger` |
-| Italiano | `/crea-lista` | `file` | `azione` · `evento` |
-| Español | `/crear-lista` | `archivo` | `acción` · `evento` |
-| Português (Brasil) | `/criar-lista` | `arquivo` | `ação` · `evento` |
-| Français | `/creer-liste` | `fichier` | `action` · `événement` |
-| Deutsch | `/liste-erstellen` | `datei` | `aktion` · `ereignis` |
+| Inglés, y cualquier otro idioma | `/create-list` | `type` · `file` | `action` · `trigger` |
+| Italiano | `/crea-lista` | `tipo` · `file` | `azione` · `evento` |
+| Español | `/crear-lista` | `tipo` · `archivo` | `acción` · `evento` |
+| Português (Brasil) | `/criar-lista` | `tipo` · `arquivo` | `ação` · `evento` |
+| Français | `/creer-liste` | `type` · `fichier` | `action` · `événement` |
+| Deutsch | `/liste-erstellen` | `typ` · `datei` | `aktion` · `ereignis` |
 
-Los valores que se eligen dentro de las opciones (ver, crear, editar, eliminar; finalización, reapertura) también aparecen en tu idioma.
+Los valores que se eligen dentro de las opciones (lista de tareas, lista de listas; ver, crear, editar, eliminar; finalización, reapertura) también aparecen en tu idioma.
 
 Los dos comandos del menú de un mensaje también están traducidos:
 
@@ -110,3 +107,24 @@ Los dos comandos del menú de un mensaje también están traducidos:
 | Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
 | Français | **Ajouter à une liste** | **Créer une liste du message** |
 | Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |
+
+## Límites y casos particulares
+
+### Archivos que TTM rechaza
+
+TTM rechaza un archivo de inmediato si no es un `.txt` o si pesa más de **64 KB**. Si no, TTM lee el archivo. Si algo no encaja, TTM no crea nada y enumera todos los problemas en un solo mensaje, cada uno con su línea o su tarea:
+
+- **El formato**: el archivo no es texto UTF-8, o no empieza por `#!ttm/1`. Falta el título.
+
+  Una línea no es una tarea, o un recordatorio está escrito en meses (`M`) o está mal escrito. Un webhook está vinculado a una tarea sin texto, la lista empieza por una subtarea, o no hay tareas.
+- **El tamaño**: la lista es demasiado larga para un mensaje, o tiene más tareas de las que caben en una lista o de las que permite tu plan.
+- **Los recordatorios**: un recordatorio no tiene propietario, no tiene fecha y una distancia de cero, o se repite más veces de las que permite tu plan. Un recordatorio recurrente se rechaza donde no se pueden crear nuevos (consulta [Recordatorios](/docs/reminders/#repeating-reminders-and-the-plan)). Habría demasiados recordatorios en espera a la vez.
+- **Este servidor**: un rol, un canal o un webhook del archivo no existe aquí, o un usuario del archivo no es miembro.
+
+Los recordatorios cuyos avisos están todos en el pasado no son un problema: vuelven en sus tareas y no envían nada más.
+
+### La línea de novedades sin leer
+
+Cuando hay novedades que nadie de tu servidor ha leído aún, la última línea de los paneles del bot lo dice, en lugar del pie habitual: en `/help` (salvo su inicio), la Guía, `/config app` y la explicación que muestra `/crear-lista`. **Más** y el inicio de `/help` no llevan la línea: la novedad ya está ahí, con tu *Sin leer* o *Leída*.
+
+En cuanto alguien del servidor abre `/news`, la línea desaparece para todos. Un servidor que añade TTM después de una novedad no recibe la línea: la novedad está en `/news`.

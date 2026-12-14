@@ -1,7 +1,7 @@
 ---
 title: "/config"
 description: "El comando para quien administra TTM en un servidor: tres paneles (configuración, listas y webhooks) y quién puede abrirlos."
-fonte: 2d6f9fe746d2
+fonte: 63c9efc755e4
 ---
 
 `/config` es el comando para quien se ocupa de TTM en tu servidor. Tiene tres subcomandos, cada uno con su función:

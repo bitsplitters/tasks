@@ -1,7 +1,7 @@
 ---
 title: "Como a beta funciona"
 description: "Todos os recursos estão desbloqueados durante a beta, e mesmo depois você nunca perde o que construiu."
-fonte: 84125ff8589f
+fonte: 7e967ce35d18
 ---
 
 O Team Tasks Manager está em **beta aberta**. Todos os recursos estão desbloqueados, para todos os servidores, durante toda a beta: listas, lembretes, webhooks e tudo o mais. Não há período de teste, nem cartão de crédito para informar, nem botão bloqueado.
@@ -25,7 +25,7 @@ No plano Free um servidor tem [três vagas para listas](/docs/premium/#how-the-t
 - **fica no canal como está.** Os lembretes dela continuam chegando, e você ainda pode baixá-la ali.
 - **deixa você marcar ou desmarcar as tarefas dela**, sem contar no limite de três listas. Os webhooks dela ficam em silêncio até a lista ocupar uma vaga.
 - **ocupa uma vaga para qualquer outro trabalho**, como uma atualização em bloco, Limpar lista, proprietários ou lembretes. Sem uma vaga livre, esse trabalho é recusado: veja [O que acontece com a quarta lista](/docs/premium/#what-happens-to-a-fourth-list).
-- **mantém os lembretes recorrentes disparando.** [Lembretes](/docs/reminders/#repeating-reminders) explica o que você ainda pode mudar.
+- **mantém os lembretes recorrentes disparando.** [Lembretes](/docs/reminders/#repeating-reminders-and-the-plan) explica o que você ainda pode mudar.
 
 Uma lista com mais de vinte tarefas mantém todas elas. No plano Free, a **Atualização em bloco** só pode salvá-la de novo com vinte tarefas ou menos. Você ainda pode editar ou remover uma única tarefa: como qualquer outro trabalho, isso ocupa uma vaga.
 

@@ -1,5 +1,5 @@
 // Les textes de la documentation en français : les clés de src/i18n/testi/en/docs.ts.
-export const fonte = '9c3ddc506cca';
+export const fonte = 'd8f070e07715';
 
 export const testi = {
   titolo: 'Documentation',
@@ -11,6 +11,7 @@ export const testi = {
   'menu.apri': 'Ouvrir le menu de la documentation',
   'menu.pulsante': 'Documentation',
   'menu.chiudi': 'Fermer le menu',
+  'menu.sezioni': 'Sur cette page',
   'riserva': 'Cette page n’est pas encore traduite : la voici en anglais.',
   // Le bouton de copie sur les blocs de code : l'étiquette et l'annonce après le clic.
   'copia': 'Copier',

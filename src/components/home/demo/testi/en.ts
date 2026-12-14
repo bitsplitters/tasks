@@ -56,7 +56,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     'Someone new: add them using the **Owner** and **Tag** buttons. [How to write the list]' +
     '(https://tasks.bitsplitters.app/docs/writing-a-list/#people-roles-and-channels-by-name)',
   'tasklist.slct.task.last.error':
-    'It is not possible to delete the last remaining task. To delete the list, use **Delete list** in **More**.',
+    'It is not possible to delete the last remaining task. To delete the list, use **Delete** in **More**.',
   // Il promemoria
   'tasklist.modal.alert.title': 'Set reminder for task {0}',
   'tasklist.modal.alert.timezone': 'Time zone at: timezones.bitsplitters.app',
@@ -87,9 +87,11 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.edit.title': 'Edit your activities list',
   'tasklist.modal.edit.txt.title.label': 'List title',
   'tasklist.modal.edit.txt.list.label': 'List of activities',
+  'tasklist.modal.lock.hint':
+    '-# Closing this form with *Cancel* or ✕ leaves the list locked: unlock it from **More → Unlock**.',
   'tasklist.btn.clean.noselection': 'No tasks selected.',
   'tasklist.btn.clean.emptylist':
-    'Unable to proceed! Please deselect at least one task, or delete the list with **Delete list**.',
+    'Unable to proceed! Please deselect at least one task, or delete the list with **Delete**.',
   'tasklist.modal.clean.title': 'Clean the list',
   'tasklist.modal.clean.question':
     '{0} {1, plural, one {Remove the only completed task of **{2}**?} other {Remove the # completed tasks of ' +
@@ -141,7 +143,8 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   // More
   'tasklist.btn.other.section.info': 'Info',
   'tasklist.btn.other.section.actions': 'Actions',
-  'tasklist.btn.other.listunlock': 'Unlock list',
+  'tasklist.btn.other.section.actions.of': 'on the list **{0}**',
+  'tasklist.btn.other.listunlock': 'Unlock',
   'tasklist.btn.listunlock.desc.who':
     '{0} is editing the list: its buttons are off. If they closed without saving, turn it back on for everyone here.',
   'tasklist.btn.listunlock.done': 'List unlocked: its buttons work again.',
@@ -149,16 +152,16 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     '-# Not sure what the buttons do? {0} More → {1} Guide · [Full docs](https://tasks.bitsplitters.app/docs/the-task-list/)',
   'tasklist.btn.other.guide': 'Guide',
   'tasklist.btn.other.guide.desc': 'How every button of the list works, in short.',
-  'tasklist.btn.other.clone': 'Clone list',
+  'tasklist.btn.other.clone': 'Clone',
   'tasklist.btn.clone.desc':
     'Copies the list into another channel: you pick the channel from the menu that appears under the list.',
   'tasklist.btn.other.download': 'Download',
   'tasklist.btn.download.desc': 'Downloads the list as a .txt file, which you can import again with /create-list.',
-  'tasklist.btn.other.seal': 'Seal list',
+  'tasklist.btn.other.seal': 'Seal',
   'tasklist.btn.seal.desc':
     'The list stays in the channel as a record, without buttons; it leaves the database and frees its slot.',
-  'tasklist.btn.other.delete': 'Delete list',
-  'tasklist.btn.delete.desc': 'Deletes the list and its reminders.',
+  'tasklist.btn.other.delete': 'Delete',
+  'tasklist.btn.delete.desc': 'Deletes the list **{0}** and its reminders.',
   'embed.footer.text': 'Team Tasks Manager is in beta. What does it mean? /beta',
   // I nomi dei pulsanti della lista (la Guida, tasklist.guide.card.*): le scene e i tooltip
   'tasklist.guide.card.activity': 'Activity',
@@ -284,6 +287,26 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     '{0} All the tasks are completed: cleaning would leave the list empty. To delete a list, use the channel.',
   'activity.lock.mine':
     '{0} You are changing task {1}: Edit, Clean and Reopen all wait until you save or close its panel.',
+  // Il fumetto sulla casella di un task che un altro sta cambiando: l'immagine di Who is editing what
+  // (src/video/SchermateFunzioni.astro).
+  'activity.lock.task': '{0} {1} is editing this task now: try again when they are done.',
+  // La home del canale e le impostazioni della rotella: le immagini di The Activity (src/video/SchermateFunzioni.astro).
+  'activity.home.new': 'New list',
+  'activity.home.sessions': 'Now in the Activity',
+  'activity.home.lists': 'In the channel',
+  'activity.settings.title': 'Settings',
+  'activity.settings.group.everywhere': 'For you, everywhere',
+  'activity.settings.zone': 'Time zone',
+  'activity.settings.zone.origin.chosen': 'Chosen by you: it applies in the channel and in every server too.',
+  'activity.settings.zone.remove': 'Remove my time zone',
+  'activity.settings.group.device': 'On this device',
+  'activity.settings.size': 'Text size',
+  'activity.settings.size.discord': 'Match Discord',
+  'activity.settings.theme': 'Theme',
+  'activity.settings.theme.discord': 'Match Discord',
+  'activity.settings.spaced': 'Spaced rows',
+  'activity.settings.spaced.description': 'More room around each task, easier to tap on a phone.',
+  'activity.settings.note': '-# Only for you, on this device.',
   'news.voce.stato.daleggere': '● Unread',
   'news.voce.stato.letta': '✓ Read',
   // Dal messaggio al task (2.9.0): le schermate di From a message (src/video/SchermateMessaggio.astro)
@@ -298,4 +321,175 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.names.legend.rules.create':
     'People: add them using the **Owner** and **Tag** buttons once the list exists. [How to write the list]' +
     '(https://tasks.bitsplitters.app/docs/writing-a-list/#people-roles-and-channels-by-name)',
+  // /create-list: la legenda, l'invito all'Activity e i due pulsanti (le immagini del sito)
+  'tasklist.legend':
+    '## How to write your list\nEach line starting with `-` is a task. Add spaces before the `-` to create a ' +
+    'subtask.\n```\n- Do the shopping\n  - Buy milk\n  - Buy bread\n- Book the dentist\n```\n\n{2}Is this your ' +
+    'first list? Follow the **Tutorial** to quickly learn the main features of Team Tasks Manager. All the ' +
+    'information is always at hand in {1} **More** → {0} **Guide**.',
+  'tasklist.activity.try':
+    'Press {0} and try Activity mode: smoother and free from the limits of text channels, ideal for longer or ' +
+    'collaborative work sessions.',
+  'tasklist.btn.create': 'Create your list',
+  'tasklist.btn.tutorial': 'Tutorial',
+  // I comandi di TTM nel menu dei comandi di Discord (le immagini del sito): i nomi nella lingua di Discord
+  'beta.name': 'beta',
+  'beta.description': 'What being in beta means for you',
+  'tasklist.name': 'create-list',
+  'tasklist.description': 'Create and manage a new task list',
+  'help.name': 'help',
+  'help.description': 'Starting point',
+  'my.name': 'my',
+  'my.timezone.name': 'timezone',
+  'my.timezone.description': 'Your time zone, the same in every server',
+  'news.name': 'news',
+  'news.description': 'Read the latest Team Tasks Manager news',
+  // Il pannello di /my timezone e la sua modale (le immagini del sito)
+  'my.timezone.title': '### 🕐 Your time zone',
+  'my.timezone.current': 'Current: **{0}** · {1}',
+  'my.timezone.origin.language':
+    'From your Discord language. Choose it yourself: TTM will always propose it, in every server and in the Activity.',
+  'my.timezone.origin.server':
+    'It\'s the server\'s time zone. Choose yours: TTM will always propose it, in every server and in the Activity.',
+  'my.timezone.picker':
+    'Find it on the [Time Zone Picker](https://timezones.bitsplitters.app), then press **Choose** and paste it.',
+  'my.btn.zone': 'Choose',
+  'my.modal.zone.title': 'Your time zone',
+  // Il pannello di /config app (ConfigUI), coi valori di un server appena arrivato (le immagini del sito)
+  'config.header.title': '# Configuration',
+  'config.header.intro': 'Customize your experience by adjusting the following options:',
+  'config.group.tips.title': '### 💡 Tips',
+  'config.group.tips.desc':
+    'For newcomers: how to write a list before creating it and where to find the guide. In new lists, the first ' +
+    'notification explains what TTM does automatically.',
+  'config.btn.tips.on': 'On',
+  'config.group.notification.title': '### 🔔 Notification mode',
+  'config.group.notification.desc':
+    'Choose how many notifications the bot leaves in the channel when the lists are used.',
+  'config.slct.notification.0': 'Delete all notifications except the last one',
+  'config.group.history.title': '### 📜 History tracking',
+  'config.group.history.desc': 'A thread for each list records every action taken on the list.',
+  'config.slct.log.1': 'Next to each list',
+  // Le altre due voci, con le descrizioni, e la riga di chi vede il canale: il menu aperto e il canale scelto
+  // dell'immagine config-history-channel (src/video/SchermateFunzioni.astro).
+  'config.slct.log.2': 'In a channel of your choice',
+  'config.slct.log.0': 'Off',
+  'config.slct.log.1.description': 'A thread in the list\'s channel, not in voice channels',
+  'config.slct.log.2.description': 'The threads of all lists in one channel, voice channels included',
+  'config.slct.log.0.description': 'Actions on lists aren\'t recorded',
+  'config.group.history.visible':
+    '-# ⚠️ Whoever sees {0} sees the history of every list, including lists in channels they can\'t open.',
+  'config.group.behavior.title': '### 🎯 Behavior',
+  'config.group.behavior.desc': 'What TTM does when someone acts on a list.',
+  'config.slct.behavior.push': 'Readable push notifications',
+  'config.slct.behavior.mentions': 'Mention owners in new lists',
+  'config.slct.behavior.news': 'News notification',
+  'config.group.appearance.title': '### 🎨 List appearance',
+  'config.group.appearance.desc':
+    'How tasks look in lists. Lists already in a channel change at their next update, for example when someone ticks ' +
+    'a task.',
+  'config.slct.appearance.dimdone': 'Completed tasks and lists dimmed',
+  'config.group.recurring.title': '### 🔁 Recurring reminders {0}',
+  'config.group.recurring.desc':
+    'Let members set repetitions and interval on reminders. When off, every reminder is a single event (simpler to ' +
+    'create and edit).',
+  'config.slct.recurring.0': 'Recurring off',
+  'config.group.timezone.title': '### 🕐 Time zone',
+  'config.group.timezone.current': 'Current: **{0}**',
+  'config.group.timezone.default': 'This is the bot\'s default zone: pick your team\'s if it differs.',
+  'config.group.timezone.desc':
+    'Pick your team\'s zone on the [Time Zone Picker](https://timezones.bitsplitters.app), then click the button and ' +
+    'paste it.',
+  'config.btn.zone': 'Time zone',
+  'config.group.permissions.title': '### 🛡 Sync permissions',
+  'config.group.permissions.desc':
+    'Extend command permissions to the generated buttons/lists (read-only for non-enabled users).',
+  'config.btn.perms': 'Load Permissions',
+  'config.lists.header': '### Server lists\nOne button per list: grey no action, blue regenerates, green seals, red deletes.',
+  'config.lists.page': '-# Page {0} of {1}',
+  'config.lists.note': '-# The listed lists are not verified: being plain messages, they can be deleted without TTM noticing. Your choices are kept when you change page.',
+  'config.lists.btn.cancel': 'Cancel',
+  'config.lists.btn.apply': 'Apply',
+  'config.lists.modal.apply.title': 'Apply the changes',
+  'config.lists.modal.apply.question': 'Delete **{0}** {0, plural, one {list} other {lists}}, seal **{2}** and regenerate **{1}**?\n\nDeletion is permanent and takes tasks, owners, tags and reminders with it. Sealing leaves the message as a record without buttons and removes everything else. Regeneration publishes a new message with the same contents and keeps the activity timeline.',
+  'config.lists.modal.apply.group.delete': '**To delete ({0})**',
+  'config.lists.modal.apply.group.seal': '**To seal ({0})**',
+  'config.lists.modal.apply.group.regenerate': '**To regenerate ({0})**',
+  'config.lists.modal.apply.hint': '-# Submit to confirm, close this window to cancel.',
+  // Il messaggio diretto del promemoria, con Done e Snooze (le immagini del sito)
+  'reminder.dm.btn.done': 'Done',
+  'reminder.dm.slct.snooze': 'Snooze for…',
+  'reminder.dm.slct.snooze.15m': '15 minutes',
+  'reminder.dm.slct.snooze.1h': '1 hour',
+  'reminder.dm.slct.snooze.3h': '3 hours',
+  'reminder.dm.slct.snooze.1d': '1 day',
+  'reminder.dm.snoozed': '⏰ I\'ll remind you again {0}.',
+  // Le azioni sulla lista (le immagini del sito): il menu dei canali di Clone, la marcatura della lista sigillata, la
+  // ricevuta di Delete
+  'tasklist.slct.clone': 'In which channel do you want to recreate this list?',
+  'tasklist.seal.mark': 'Sealed list',
+  'tasklist.delete.receipt': '> {0}  *I deleted the list **{1}***',
+  // /config webhook (le immagini del sito): il comando con l'opzione action e le sue scelte, poi la modale di create
+  'config.name': 'config',
+  'webhook.name': 'webhook',
+  'webhook.opt.type.name': 'action',
+  'webhook.opt.type.description': 'manage webhooks by selecting the desired action',
+  'webhook.opt.type.view.name': 'view',
+  'webhook.opt.type.add.name': 'create',
+  'webhook.opt.type.edit.name': 'modify',
+  'webhook.opt.type.delete.name': 'delete',
+  'webhook.modal.title': 'Configure Webhook Action',
+  'webhook.modal.method': 'HTTP Method',
+  'webhook.modal.url': 'URL',
+  'webhook.modal.headers': 'Headers (one "Key: value" per line)',
+  'webhook.modal.body': 'Body (JSON)',
+  // /help e /news (le immagini del sito): il testo della Home, con le icone blu delle altre schermate al posto dei
+  // segnaposto, e i pulsanti del pannello della news
+  'help.btn.home.description': '## TEAM TASKS MANAGER\n\n> _**Give your team a boost!** Bring process control to 100% and give yourself some peace of mind thanks to the reminder function! These and many other features await you!_\n\n### {0} Get started\nRead the detailed guide and take advantage of all the features.\n\n### {1} Configuration\nCustomize your experience by configuring the bot as you prefer.\n\n### {2} Premium\nWhat the paid plan will look like after the beta. Today everything is unlocked.\n\n### {3} About us\nDiscover [Bitsplitters](https://bitsplitters.app), an independent software house.',
+  'news.btn.discord': 'Discord server',
+  'news.btn.notes': 'Release notes',
+  'news.btn.prev': 'Previous',
+  'news.btn.next': 'Next',
+  // La lista bloccata e il webhook fallito (le immagini del sito): la riga del blocco, che prende il posto dei Tips, e
+  // l'avviso nel canale con la frase di una delle sue cause
+  'tasklist.lock.line': '-# 🔒 {0} is editing this list. Stuck? {1} More → Unlock',
+  'tasklist.webhook.failed.error': 'The webhook **{0}** was not executed for task **{1}**:\n{2}\n\n**Error:**\n{3}\nThe list is up to date, but the external system was **not** notified.\nCheck the configuration with `/config webhook` → **modify**.',
+  'tasklist.webhook.failed.detail.http.notfound': "The address doesn't exist on the server (HTTP {0}): check the URL.",
+  // La lista di liste (le immagini del sito): l'opzione type di /create-list con le sue scelte, la modale della
+  // creazione e la riga in fondo al messaggio
+  'tasklist.opt.type.name': 'type',
+  'tasklist.opt.type.description': 'What to create: a task list, the usual one, or a list of lists',
+  'tasklist.opt.type.tasks': 'Task list',
+  'tasklist.opt.type.lists': 'List of lists',
+  'listoflists.modal.create.title': 'New list of lists',
+  'listoflists.modal.title.label': 'Title',
+  'listoflists.modal.title.placeholder': 'For example: Project Alpha',
+  'listoflists.modal.rules': 'Move the lines to order the lists. A line without a link is a group: the lists indented under it belong to it.\nTo add a list, take its line from **Unused lists**, or paste the link of its message (right-click the message → *Copy Message Link*).',
+  'listoflists.modal.lists.label': 'The list of lists',
+  'listoflists.modal.lists.placeholder': 'Move the lines of the lists here, from the field below',
+  'listoflists.modal.unused.label': "Unused lists (this field isn't saved)",
+  'listoflists.updated.line': '-# Updated {0}.',
+  // La lista di liste nell'Activity (le immagini del sito): la home con le liste di liste sopra quelle di task, la
+  // pagina in lettura con Edit, l'editor coi due pulsanti in fondo e il foglio delle non usate, il gruppo nuovo
+  // senza liste e il dialogo di New list con la scelta del tipo
+  'activity.home.lols': 'Lists of lists',
+  'activity.home.tasklists': 'Task lists',
+  'activity.lol.edit': 'Edit',
+  'activity.lol.title': 'Title',
+  'activity.lol.unused': 'Unused lists',
+  'activity.lol.unused.open': 'Add a list',
+  'activity.lol.search': 'Search by title or channel',
+  'activity.lol.group.add': 'Add a group',
+  'activity.lol.group.name': 'Group name',
+  'activity.lol.group.empty': 'A group needs at least one list: drag one under its name, or remove the group.',
+  'activity.lol.empty': '**There are no lists yet.** Add the first one from **Unused lists**.',
+  'activity.lol.handle': 'Move {0}',
+  'activity.lol.remove': 'Remove {0}',
+  'activity.lol.add': 'Add {0}',
+  'activity.create.kind': 'List type',
+  'activity.create.kind.tasks': 'Task list',
+  'activity.create.kind.lists': 'List of lists',
+  'activity.create.confirm': 'Create',
+  'activity.create.syntax': '-# Each line starting with `-` is a task. Add spaces before the `-` to create a subtask.',
+  'tasklist.modal.create.txt.list.placeholder': '- first task\n- second task\n- third task',
 });

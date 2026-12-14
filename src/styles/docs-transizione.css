@@ -1,0 +1,22 @@
+/* La transizione fra due pagine della documentazione (spec 2026-12-09-indice-delle-sezioni-design.md, §9, nel repo
+   team-tasks-manager): il menu si muove a fisarmonica, il resto della pagina cambia di colpo. Solo sul computer: sul
+   telefono il pannello si chiude al tocco. La importa solo PaginaDocs: una transizione vuole il consenso di tutte e due
+   le pagine, quindi l'indice e i casi d'uso non ne fanno. Dove il browser non conosce le transizioni fra documenti si
+   cambia pagina come prima. */
+@media (min-width: 821px) and (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+/* Il resto della pagina non è un pezzo della transizione: cambia di colpo, come senza. */
+:root { view-transition-name: none; }
+/* La barra e le righe del menu. I nomi li dà lo script della barra, solo durante la transizione. La barra fa da
+   cornice: le righe si muovono dentro di lei e ai suoi bordi si tagliano, così quelle che entrano dall'alto non passano
+   sull'intestazione. Dove i gruppi annidati non ci sono, lo script non dà il nome alle righe sopra la parte visibile. */
+.docs-side { view-transition-class: docs-riga; view-transition-group: contain; }
+.docs-side :is(#docs-search, .side-overview, .grp, .side-voce) { view-transition-class: docs-riga; }
+::view-transition-group-children(docs-barra) { overflow: clip; }
+::view-transition-group(.docs-riga),
+::view-transition-old(.docs-riga),
+::view-transition-new(.docs-riga) { animation-duration: .25s; animation-timing-function: ease; }
+/* Una riga che si accorcia o si allunga taglia quello che esce dalla sua altezza: il sottomenu che si chiude sparisce
+   dal basso, quello che si apre si scopre dall'alto. */
+::view-transition-image-pair(.docs-riga) { overflow: clip; }

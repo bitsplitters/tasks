@@ -71,7 +71,7 @@ webhooks:
 
       El evento es solo la finalización: reabrir la tarea por error no lanza una segunda build.
 settings:
-  - setting: Tareas completadas atenuadas
+  - setting: Tareas y listas completadas atenuadas
     choice: Activado
     why: "Las partes ya hechas de un hito se desvanecen y destaca lo que queda."
   - setting: Espacio entre grupos
@@ -94,7 +94,7 @@ week:
   - at: 2026-12-12T12:00
     text: "El recordatorio de la música del tráiler llega a Ava por mensaje directo, no a Sam: un recordatorio sigue al propietario de su tarea."
     card: { kind: reminder, task: "2.1" }
-fonte: e78bad9b590a
+fonte: 8fe2b78951d1
 ---
 
 ## La próxima vez

@@ -1,7 +1,7 @@
 ---
 title: "Editando uma lista à mão"
 description: "Edite uma lista escrevendo o texto dela, para mudar muitas coisas de uma vez ou colar uma lista de outro lugar. Para todo o resto, use os botões, que são mais simples e evitam erros."
-fonte: e6c52dedcf02
+fonte: db9e612e428a
 ---
 
 Esta página é para quando você prefere mudar o texto de uma lista por conta própria, em **Atualização em bloco** no canal ou em **Editar a lista** na Activity.
@@ -53,8 +53,6 @@ No formulário **Conteúdo** do painel de uma tarefa na Activity, proprietário,
 - **Espaços antes do traço fazem dela uma subtarefa** da tarefa acima. Uma tarefa com subtarefas vira um **grupo**.
 - **A primeira linha não pode ser uma subtarefa.**
 - **A caixa vem depois do traço**: `[]` para uma tarefa a fazer, `[X]` para uma concluída. Mude-a para marcar ou desmarcar a tarefa. Uma linha nova sem caixa é uma tarefa a fazer.
-- **O título** pode ter até 90 caracteres.
-- **A lista** pode ter até cerca de 4000 caracteres e 50 tarefas, subtarefas incluídas. Depois da beta, o plano Free permite 20 tarefas: veja [O que o Premium desbloqueia](/docs/premium/).
 
 ## Pessoas, cargos e canais pelo nome
 
@@ -162,13 +160,13 @@ Um link também pode apontar para **outra lista**: clique com o botão direito n
 
 Uma tarefa pode mostrar o emoji de um botão da lista, como fazem as lições do [Tutorial](/docs/getting-started/#2-create-your-first-list). No texto, cada um desses emojis aparece como um nome curto:
 
-| Nome | No texto | Botão |
-| :--- | :---: | :--- |
-| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Proprietário** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
-| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Conteúdo** <img class="inline-ic" src="/icons/task.png" alt="" /> no painel de uma tarefa da Activity |
-| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> |
-| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
+| Nome | No texto |  | Botão |
+| :--- | :---: | :---: | :--- |
+| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Proprietário** |
+| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | <img class="inline-ic" src="/icons/alertW.png" alt="" /> | **Lembrete** |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | <img class="inline-ic" src="/icons/task.png" alt="" /> | **Conteúdo** no painel de uma tarefa da Activity |
+| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mais** |
+| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** |
 
 Deixe um nome onde está e o emoji continua. Escreva um você mesmo, em minúsculas, e a lista mostra o emoji do botão: útil quando uma tarefa diz qual botão apertar. Qualquer outra palavra entre dois-pontos fica como você escreveu.
 
@@ -224,7 +222,7 @@ Uma data do Discord no texto, como `<t:1765213200:F>`, não é um lembrete: ela 
 
 `1d` e `24h` não são a mesma coisa quando muda o horário de verão: `1d` mantém a mesma hora do dia, `24h` é exato e pode deslocar uma hora. Veja [Os campos da repetição](/docs/reminders/#the-repetition-fields).
 
-As regras são as do formulário do lembrete, inclusive quantos lembretes podem esperar ao mesmo tempo: veja [Limites conhecidos](/docs/known-limits/). Onde não se podem criar lembretes recorrentes novos, um trio com repetições acima de `0` só é aceito para um lembrete que a lista já tinha, dentro dos limites de [Lembretes repetidos](/docs/reminders/#repeating-reminders).
+As regras são as do formulário do lembrete, inclusive quantos lembretes podem esperar ao mesmo tempo: veja [Limites conhecidos](/docs/known-limits/). Onde não se podem criar lembretes recorrentes novos, um trio com repetições acima de `0` só é aceito para um lembrete que a lista já tinha, dentro dos limites de [Lembretes repetidos](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Estes lembretes não podem ser salvos**, e a mensagem diz qual tarefa corrigir:
 
@@ -277,19 +275,30 @@ Um código continua no texto em alguns casos:
 
 ## Juntando tudo
 
+<picture class="screen-steps" data-schermata="writing-together">
+  <img alt="O formulário de Atualização em bloco, Edite sua lista de atividades. O título da lista é Versão 2.0. Na lista há uma linha escrita à mão: @Ava com os dois-pontos, a tarefa, o canal #lancamentos, o cargo @Moderadores e um link para o responsável pela versão. Abaixo do campo, as notas sobre pessoas novas e sobre fechar o formulário. O ponteiro está em Enviar. Depois a lista que sai, Versão 2.0, com a tarefa 1: no início o nome do proprietário @Ava, #lancamentos e @Moderadores como menções, o responsável pela versão como link." />
+</picture>
+
 Uma única tarefa pode combinar tudo isso:
 
 ```
 - @Ava: Revisar as notas de versão em #lancamentos, avisar @Moderadores quando terminar — dúvidas para [o responsável pela versão](mailto:release@example.com)
 ```
 
-## Quando o texto não pode ser salvo
+## Limites e casos particulares
+
+### Título e tamanho da lista
+
+- **O título** pode ter até 90 caracteres.
+- **A lista** pode ter até cerca de 4000 caracteres e 50 tarefas, subtarefas incluídas. Depois da beta, o plano Free permite 20 tarefas: veja [O que o Premium desbloqueia](/docs/premium/).
+
+### Quando o texto não pode ser salvo
 
 Se o TTM não consegue ler uma linha, ele mostra o seu texto de volta com uma **seta** em cada linha errada, de uma linha sem traço a um lembrete mal escrito. A mensagem diz o que escrever e leva à parte desta página que o explica.
 
 Fora isso, **uma mensagem lista todos os problemas de uma vez**, um por parágrafo: uma lista longa demais, um lembrete acima de um limite ou sem proprietário. Corrija todos e salve de novo.
 
-Um lembrete cujos avisos estão todos no passado não impede de salvar: ele continua na tarefa dele. Veja [Ler um lembrete na tarefa](/docs/reminders/#reading-a-reminder-on-the-task).
+Um lembrete cujos avisos estão todos no passado não impede de salvar: ele continua na tarefa dele. Veja [Ler um lembrete na tarefa](/docs/reminders/#past-reminders).
 
 Mais dois casos não salvam nada, e o TTM avisa:
 

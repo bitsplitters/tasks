@@ -1,7 +1,7 @@
 ---
 title: "Comment fonctionne la bêta"
 description: "Pendant la bêta, chaque fonctionnalité est débloquée, et même après, tu ne perds jamais ce que tu as construit."
-fonte: 84125ff8589f
+fonte: 7e967ce35d18
 ---
 
 Team Tasks Manager est en **bêta ouverte**. Chaque fonctionnalité est débloquée, pour chaque serveur, pendant toute la bêta : listes, rappels, webhooks et tout le reste. Il n'y a pas de période d'essai, pas de carte bancaire à saisir et pas de bouton verrouillé.
@@ -25,7 +25,7 @@ Avec l'offre Free, un serveur a [trois places pour les listes](/docs/premium/#ho
 - **reste dans le salon telle quelle.** Ses rappels continuent d'arriver, et tu peux encore l'y télécharger.
 - **te laisse cocher et décocher ses tâches**, sans compter dans la limite des trois listes. Ses webhooks restent muets tant que la liste n'a pas pris de place.
 - **prend une place pour toute autre opération**, comme une mise à jour groupée, Nettoyer la liste, les propriétaires ou les rappels. Sans place libre, cette opération est refusée : voir [Ce qui arrive à une quatrième liste](/docs/premium/#what-happens-to-a-fourth-list).
-- **garde ses rappels récurrents actifs.** [Rappels](/docs/reminders/#repeating-reminders) explique ce que tu peux encore changer.
+- **garde ses rappels récurrents actifs.** [Rappels](/docs/reminders/#repeating-reminders-and-the-plan) explique ce que tu peux encore changer.
 
 Une liste de plus de vingt tâches les garde toutes. Avec l'offre Free, **Mise à jour groupée** ne peut la sauvegarder de nouveau qu'avec vingt tâches ou moins. Tu peux encore modifier ou retirer une seule tâche : comme toute autre opération, elle prend une place.
 

@@ -1,7 +1,7 @@
 ---
 title: "Editar una lista a mano"
 description: "Edita una lista escribiendo su texto, para cambiar muchas cosas a la vez o pegar una lista de otro lugar. Para todo lo demás usa los botones, que son más sencillos y evitan errores."
-fonte: e6c52dedcf02
+fonte: db9e612e428a
 ---
 
 Esta página es para cuando prefieres cambiar tú el texto de una lista, en **Actualización en bloque** en el canal o en **Editar la lista** en la Activity.
@@ -53,8 +53,6 @@ En el formulario **Contenido** del panel de una tarea en la Activity, el propiet
 - **Los espacios antes del guion la convierten en una subtarea** de la tarea de arriba. Una tarea con subtareas se convierte en un **grupo**.
 - **La primera línea no puede ser una subtarea.**
 - **La casilla va después del guion**: `[]` para una tarea pendiente, `[X]` para una completada. Cámbiala para marcar o desmarcar la tarea. Una línea nueva sin casilla es una tarea pendiente.
-- **El título** puede tener hasta 90 caracteres.
-- **La lista** puede tener hasta unos 4000 caracteres y 50 tareas, subtareas incluidas. Tras la beta, el plan Free permite 20 tareas: consulta [Qué desbloquea Premium](/docs/premium/).
 
 ## Personas, roles y canales por su nombre
 
@@ -162,13 +160,13 @@ Un enlace también puede apuntar a **otra lista**: haz clic derecho en su mensaj
 
 Una tarea puede mostrar el emoji de un botón de la lista, como hacen las lecciones del [Tutorial](/docs/getting-started/#2-create-your-first-list). En el texto, cada uno de estos emoji se muestra como un nombre corto:
 
-| Nombre | En el texto | Botón |
-| :--- | :---: | :--- |
-| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Propietario** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
-| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Contenido** <img class="inline-ic" src="/icons/task.png" alt="" /> en el panel de una tarea de la Activity |
-| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> |
-| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
+| Nombre | En el texto |  | Botón |
+| :--- | :---: | :---: | :--- |
+| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Propietario** |
+| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | <img class="inline-ic" src="/icons/alertW.png" alt="" /> | **Recordatorio** |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | <img class="inline-ic" src="/icons/task.png" alt="" /> | **Contenido** en el panel de una tarea de la Activity |
+| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Más** |
+| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** |
 
 Deja un nombre donde está y el emoji se queda. Escribe uno tú, en minúsculas, y la lista muestra el emoji del botón: útil cuando una tarea dice qué botón presionar. Cualquier otra palabra entre dos puntos se queda como la escribiste.
 
@@ -224,7 +222,7 @@ Una fecha de Discord en el texto, como `<t:1765213200:F>`, no es un recordatorio
 
 `1d` y `24h` no son lo mismo con un cambio de horario: `1d` conserva la misma hora del día, `24h` es exacto y puede desplazarse una hora. Consulta [Los campos de repetición](/docs/reminders/#the-repetition-fields).
 
-Las reglas son las del formulario de recordatorio, incluido cuántos recordatorios pueden esperar a la vez: consulta [Límites conocidos](/docs/known-limits/). Donde no se pueden crear recordatorios recurrentes nuevos, un triplete con repeticiones superiores a `0` se acepta solo para un recordatorio que la lista ya tenía, dentro de los límites de [Recordatorios repetidos](/docs/reminders/#repeating-reminders).
+Las reglas son las del formulario de recordatorio, incluido cuántos recordatorios pueden esperar a la vez: consulta [Límites conocidos](/docs/known-limits/). Donde no se pueden crear recordatorios recurrentes nuevos, un triplete con repeticiones superiores a `0` se acepta solo para un recordatorio que la lista ya tenía, dentro de los límites de [Recordatorios repetidos](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Estos recordatorios no se pueden guardar**, y el mensaje nombra la tarea que hay que corregir:
 
@@ -277,19 +275,30 @@ Un código se queda en el texto en unos pocos casos:
 
 ## Todo junto
 
+<picture class="screen-steps" data-schermata="writing-together">
+  <img alt="El formulario de Actualización en bloque, Edita tu lista de actividades. El título de la lista es Versión 2.0. En la lista hay una línea escrita a mano: @Ava con los dos puntos, la tarea, el canal #lanzamientos, el rol @Moderadores y un enlace al responsable de la versión. Debajo del campo, las notas sobre las personas nuevas y sobre el cierre del formulario. El puntero está sobre Enviar. Luego la lista que sale, Versión 2.0, con la tarea 1: al principio el nombre del propietario @Ava, #lanzamientos y @Moderadores como menciones, el responsable de la versión como enlace." />
+</picture>
+
 Una sola tarea puede combinar todo esto:
 
 ```
 - @Ava: Revisar las notas de la versión en #lanzamientos, avisar a @Moderadores al terminar — preguntas a [el responsable de la versión](mailto:release@example.com)
 ```
 
-## Cuando el texto no se puede guardar
+## Límites y casos particulares
+
+### Título y tamaño de la lista
+
+- **El título** puede tener hasta 90 caracteres.
+- **La lista** puede tener hasta unos 4000 caracteres y 50 tareas, subtareas incluidas. Tras la beta, el plan Free permite 20 tareas: consulta [Qué desbloquea Premium](/docs/premium/).
+
+### Cuando el texto no se puede guardar
 
 Si TTM no puede leer una línea, te devuelve tu texto con una **flecha** en cada línea incorrecta, desde una línea sin guion hasta un recordatorio mal escrito. El mensaje dice qué escribir, y enlaza a la parte de esta página que lo explica.
 
 En los demás casos, **un solo mensaje lista todos los problemas a la vez**, uno por párrafo: una lista demasiado larga, un recordatorio que supera un límite o sin propietario. Corrígelos todos y guarda de nuevo.
 
-Un recordatorio cuyos avisos están todos en el pasado no impide guardar: se queda en su tarea. Consulta [Leer un recordatorio en la tarea](/docs/reminders/#reading-a-reminder-on-the-task).
+Un recordatorio cuyos avisos están todos en el pasado no impide guardar: se queda en su tarea. Consulta [Leer un recordatorio en la tarea](/docs/reminders/#past-reminders).
 
 Otros dos casos no guardan nada, y TTM te lo dice:
 

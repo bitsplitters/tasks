@@ -1,7 +1,7 @@
 ---
 title: Modificare una lista a mano
 description: Modifica una lista scrivendo il suo testo, per cambiare molte cose insieme o incollare una lista da un'altra parte. Per tutto il resto usa i pulsanti, che sono più semplici e non fanno sbagliare.
-fonte: e6c52dedcf02
+fonte: db9e612e428a
 ---
 
 Questa pagina è per quando preferisci cambiare tu il testo di una lista, in **Aggiornamento in blocco** nel canale o in **Modifica la lista** nell'Activity.
@@ -53,8 +53,6 @@ Nella form **Contenuto** del pannello del task nell'Activity, proprietario, tag,
 - **Gli spazi prima del trattino ne fanno un subtask** del task sopra. Un task con dei subtask diventa un **gruppo**.
 - **La prima riga non può essere un subtask.**
 - **La casella va dopo il trattino**: `[]` per un task da fare, `[X]` per uno completato. Cambiala per spuntare o togliere la spunta al task. Una riga nuova senza casella è un task da fare.
-- **Il titolo** può avere fino a 90 caratteri.
-- **La lista** può arrivare a circa 4000 caratteri e 50 task, subtask compresi. Dopo la beta il piano Free ammette 20 task: vedi [Cosa sblocca Premium](/docs/premium/).
 
 ## Persone, ruoli e canali per nome
 
@@ -162,13 +160,13 @@ Un link può anche puntare a **un'altra lista**: clicca con il tasto destro sul 
 
 Un task può mostrare l'emoji di un pulsante della lista, come fanno le lezioni del [Tutorial](/docs/getting-started/#2-create-your-first-list). Nel testo ognuna di queste emoji compare come un nome breve:
 
-| Nome | Nel testo | Pulsante |
-| :--- | :---: | :--- |
-| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Proprietario** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
-| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Contenuto** <img class="inline-ic" src="/icons/task.png" alt="" /> nel pannello del task dell'Activity |
-| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> |
-| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
+| Nome | Nel testo |  | Pulsante |
+| :--- | :---: | :---: | :--- |
+| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Proprietario** |
+| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | <img class="inline-ic" src="/icons/alertW.png" alt="" /> | **Promemoria** |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | <img class="inline-ic" src="/icons/task.png" alt="" /> | **Contenuto** nel pannello del task dell'Activity |
+| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Altro** |
+| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** |
 
 Lascia un nome dov'è e l'emoji resta. Scrivine uno tu in minuscolo e la lista mostra l'emoji del pulsante: comodo quando un task dice quale pulsante premere. Qualsiasi altra parola tra due punti resta come l'hai scritta.
 
@@ -224,7 +222,7 @@ Una data di Discord nel testo, come `<t:1765213200:F>`, non è un promemoria: di
 
 `1d` e `24h` non sono la stessa cosa quando cambia l'ora legale: `1d` mantiene la stessa ora del giorno, `24h` è esatto e può slittare di un'ora. Vedi [I campi della ripetizione](/docs/reminders/#the-repetition-fields).
 
-Valgono le regole della form del promemoria, compreso quanti promemoria possono essere in attesa insieme: vedi [Limiti noti](/docs/known-limits/). Dove non si possono creare nuovi promemoria ricorrenti, una tripletta con ripetizioni sopra `0` è accettata solo per un promemoria che la lista aveva già, nei limiti di [Promemoria ripetuti](/docs/reminders/#repeating-reminders).
+Valgono le regole della form del promemoria, compreso quanti promemoria possono essere in attesa insieme: vedi [Limiti noti](/docs/known-limits/). Dove non si possono creare nuovi promemoria ricorrenti, una tripletta con ripetizioni sopra `0` è accettata solo per un promemoria che la lista aveva già, nei limiti di [Promemoria ripetuti](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Questi promemoria non si possono salvare** e il messaggio indica il task da correggere:
 
@@ -277,19 +275,30 @@ Un codice resta nel testo in pochi casi:
 
 ## Mettere tutto insieme
 
+<picture class="screen-steps" data-schermata="writing-together">
+  <img alt="La form di Aggiornamento in blocco, Modifica la tua lista attività. Il titolo della lista è Rilascio 2.0. Nella lista c'è una riga scritta a mano: @Ava coi due punti, il task, il canale #rilasci, il ruolo @Moderatori e un link al responsabile del rilascio. Sotto il campo, le note sulle persone nuove e sulla chiusura della form. Il puntatore è su Invia. Poi la lista che ne esce, Rilascio 2.0, col task 1: all'inizio il nome del proprietario @Ava, #rilasci e @Moderatori come menzioni, il responsabile del rilascio come link." />
+</picture>
+
 Un singolo task può combinare tutto questo:
 
 ```
 - @Ava: Rivedere le note di rilascio in #rilasci, avvisare @Moderatori a lavoro finito — domande a [il responsabile del rilascio](mailto:release@example.com)
 ```
 
-## Quando il testo non si può salvare
+## Limiti e casi particolari
+
+### Titolo e lunghezza della lista
+
+- **Il titolo** può avere fino a 90 caratteri.
+- **La lista** può arrivare a circa 4000 caratteri e 50 task, subtask compresi. Dopo la beta il piano Free ammette 20 task: vedi [Cosa sblocca Premium](/docs/premium/).
+
+### Quando il testo non si può salvare
 
 Se TTM non riesce a leggere una riga, ti mostra di nuovo il testo con una **freccia** su ogni riga sbagliata, da una riga senza trattino a un promemoria scritto male. Il messaggio dice cosa scrivere e rimanda alla parte di questa pagina che lo spiega.
 
 Altrimenti **un solo messaggio elenca tutti i problemi insieme**, uno per paragrafo: una lista troppo lunga, un promemoria oltre un limite o senza proprietario. Correggili tutti e salva di nuovo.
 
-Un promemoria le cui notifiche sono tutte nel passato non ferma il salvataggio: resta sul suo task. Vedi [Leggere un promemoria sul task](/docs/reminders/#reading-a-reminder-on-the-task).
+Un promemoria le cui notifiche sono tutte nel passato non ferma il salvataggio: resta sul suo task. Vedi [Leggere un promemoria sul task](/docs/reminders/#past-reminders).
 
 Altri due casi non salvano nulla e TTM te lo dice:
 

@@ -71,7 +71,7 @@ webhooks:
 
       The trigger is the completion only: reopening the task by mistake doesn't start a second build.
 settings:
-  - setting: Completed tasks dimmed
+  - setting: Completed tasks and lists dimmed
     choice: On
     why: "The done parts of a milestone fade, and what's left stands out."
   - setting: Space around groups

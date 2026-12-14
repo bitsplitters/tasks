@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: e6c52dedcf02
+fonte: db9e612e428a
 ---
 
 Diese Seite ist für den Fall, dass du den Text einer Liste lieber selbst änderst, in **Sammelbearbeitung** im Kanal oder in **Liste bearbeiten** in der Activity.
@@ -53,8 +53,6 @@ Im Formular **Inhalt** des Aufgaben-Panels in der Activity haben Besitzer, Tags,
 - **Leerzeichen vor dem Strich machen sie zur Unteraufgabe** der Aufgabe darüber. Eine Aufgabe mit Unteraufgaben wird zu einer **Gruppe**.
 - **Die erste Zeile kann keine Unteraufgabe sein.**
 - **Das Kästchen steht nach dem Strich**: `[]` für eine offene Aufgabe, `[X]` für eine erledigte. Ändere es, um die Aufgabe abzuhaken oder den Haken zu entfernen. Eine neue Zeile ohne Kästchen ist eine offene Aufgabe.
-- **Der Titel** darf bis zu 90 Zeichen lang sein.
-- **Die Liste** darf bis zu etwa 4000 Zeichen und 50 Aufgaben haben, Unteraufgaben eingeschlossen. Nach der Beta erlaubt der Free-Tarif 20 Aufgaben: Siehe [Was Premium freischaltet](/docs/premium/).
 
 ## Personen, Rollen und Kanäle mit Namen
 
@@ -162,13 +160,13 @@ Ein Link kann auch auf **eine andere Liste** zeigen: Klicke mit rechts auf ihre 
 
 Eine Aufgabe kann das Emoji eines Listen-Buttons zeigen, wie es die Lektionen des [Tutorials](/docs/getting-started/#2-create-your-first-list) tun. Im Text erscheint jedes dieser Emoji als kurzer Name:
 
-| Name | Im Text | Button |
-| :--- | :---: | :--- |
-| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | **Besitzer** <img class="inline-ic" src="/icons/owner.png" alt="" /> |
-| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> |
-| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | **Inhalt** <img class="inline-ic" src="/icons/task.png" alt="" /> im Aufgaben-Panel der Activity |
-| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> |
-| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> |
+| Name | Im Text |  | Button |
+| :--- | :---: | :---: | :--- |
+| `:owner:` | <img class="inline-ic" src="/icons/owner_blue.png" alt="" /> | <img class="inline-ic" src="/icons/owner.png" alt="" /> | **Besitzer** |
+| `:reminder:` | <img class="inline-ic" src="/icons/alert_blue.png" alt="" /> | <img class="inline-ic" src="/icons/alertW.png" alt="" /> | **Erinnerung** |
+| `:content:` | <img class="inline-ic" src="/icons/task_blue.png" alt="" /> | <img class="inline-ic" src="/icons/task.png" alt="" /> | **Inhalt** im Aufgaben-Panel der Activity |
+| `:more:` | <img class="inline-ic" src="/icons/other_blue.png" alt="" /> | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mehr** |
+| `:activity:` | <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** |
 
 Lass einen Namen, wo er ist, und das Emoji bleibt. Schreibe selbst einen, in Kleinbuchstaben, und die Liste zeigt das Emoji des Buttons: praktisch, wenn eine Aufgabe sagt, welchen Button du drücken sollst. Jedes andere Wort zwischen Doppelpunkten bleibt, wie du es geschrieben hast.
 
@@ -224,7 +222,7 @@ Ein Discord-Datum im Text, wie `<t:1765213200:F>`, ist keine Erinnerung: Es wird
 
 `1d` und `24h` sind bei einem Zeitwechsel nicht dasselbe: `1d` behält dieselbe Uhrzeit, `24h` ist exakt und kann um eine Stunde verrutschen. Siehe [Die Wiederholungsfelder](/docs/reminders/#the-repetition-fields).
 
-Es gelten die Regeln des Erinnerungsformulars, auch dafür, wie viele Erinnerungen gleichzeitig warten dürfen: Siehe [Bekannte Grenzen](/docs/known-limits/). Wo keine neuen wiederkehrenden Erinnerungen erstellt werden können, wird ein Triplet mit Wiederholungen über `0` nur für eine Erinnerung akzeptiert, die die Liste schon hatte, innerhalb der Grenzen von [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders).
+Es gelten die Regeln des Erinnerungsformulars, auch dafür, wie viele Erinnerungen gleichzeitig warten dürfen: Siehe [Bekannte Grenzen](/docs/known-limits/). Wo keine neuen wiederkehrenden Erinnerungen erstellt werden können, wird ein Triplet mit Wiederholungen über `0` nur für eine Erinnerung akzeptiert, die die Liste schon hatte, innerhalb der Grenzen von [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Diese Erinnerungen lassen sich nicht speichern**, und die Nachricht nennt die Aufgabe, die du korrigieren musst:
 
@@ -277,19 +275,30 @@ In einigen Fällen bleibt ein Code im Text:
 
 ## Alles zusammen
 
+<picture class="screen-steps" data-schermata="writing-together">
+  <img alt="Das Formular der Sammelbearbeitung, Bearbeite deine Aufgabenliste. Der Titel der Liste ist Version 2.0. In der Liste steht eine von Hand geschriebene Zeile: @Ava mit Doppelpunkt, die Aufgabe, der Kanal #releases, die Rolle @Moderatoren und ein Link zum Verantwortlichen für die Version. Unter dem Feld die Hinweise zu neuen Personen und zum Schließen des Formulars. Der Zeiger ist auf Senden. Dann die Liste, die daraus entsteht, Version 2.0, mit der Aufgabe 1: am Anfang der Name des Besitzers @Ava, #releases und @Moderatoren als Erwähnungen, der Verantwortliche für die Version als Link." />
+</picture>
+
 Eine einzelne Aufgabe kann all das verbinden:
 
 ```
 - @Ava: Die Versionshinweise in #releases prüfen, @Moderatoren anpingen, wenn fertig — Fragen an [den Verantwortlichen für die Version](mailto:release@example.com)
 ```
 
-## Wenn der Text sich nicht speichern lässt
+## Grenzen und Sonderfälle
+
+### Titel und Länge der Liste
+
+- **Der Titel** darf bis zu 90 Zeichen lang sein.
+- **Die Liste** darf bis zu etwa 4000 Zeichen und 50 Aufgaben haben, Unteraufgaben eingeschlossen. Nach der Beta erlaubt der Free-Tarif 20 Aufgaben: Siehe [Was Premium freischaltet](/docs/premium/).
+
+### Wenn der Text sich nicht speichern lässt
 
 Kann TTM eine Zeile nicht lesen, zeigt es deinen Text zurück, mit einem **Pfeil** an jeder falschen Zeile, von einer Zeile ohne Strich bis zu einer schlecht geschriebenen Erinnerung. Die Nachricht sagt, was du schreiben sollst, und verlinkt auf den Teil dieser Seite, der es erklärt.
 
 Sonst **listet eine Nachricht jedes Problem auf einmal auf**, eines pro Absatz: eine zu lange Liste, eine Erinnerung über einer Grenze oder ohne Besitzer. Behebe sie alle und speichere erneut.
 
-Eine Erinnerung, deren Termine alle in der Vergangenheit liegen, stoppt das Speichern nicht: Sie bleibt an ihrer Aufgabe. Siehe [Eine Erinnerung an der Aufgabe lesen](/docs/reminders/#reading-a-reminder-on-the-task).
+Eine Erinnerung, deren Termine alle in der Vergangenheit liegen, stoppt das Speichern nicht: Sie bleibt an ihrer Aufgabe. Siehe [Eine Erinnerung an der Aufgabe lesen](/docs/reminders/#past-reminders).
 
 Zwei weitere Fälle speichern nichts, und TTM sagt es dir:
 

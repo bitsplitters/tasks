@@ -1,7 +1,7 @@
 ---
 title: "So funktioniert die Beta"
 description: "Während der Beta ist jede Funktion freigeschaltet — und auch danach verlierst du nie, was du aufgebaut hast."
-fonte: 84125ff8589f
+fonte: 7e967ce35d18
 ---
 
 Team Tasks Manager ist in der **offenen Beta**. Jede Funktion ist freigeschaltet, für jeden Server und für die gesamte Beta: Listen, Erinnerungen, Webhooks und alles andere. Es gibt keine Testphase, keine Kreditkarte, die du angeben musst, und keinen gesperrten Button.
@@ -25,7 +25,7 @@ Im Free-Tarif hat ein Server [drei Plätze für Listen](/docs/premium/#how-the-t
 - **bleibt im Kanal, wie sie ist.** Ihre Erinnerungen kommen weiter an, und du kannst sie dort weiterhin herunterladen.
 - **lässt dich ihre Aufgaben abhaken oder den Haken wegnehmen**, ohne für die Grenze von drei Listen zu zählen. Ihre Webhooks bleiben stumm, bis die Liste einen Platz belegt.
 - **belegt für jede andere Arbeit einen Platz**, etwa eine Sammelbearbeitung, Liste bereinigen, Besitzer oder Erinnerungen. Ohne freien Platz wird diese Arbeit abgelehnt: siehe [Was mit einer vierten Liste passiert](/docs/premium/#what-happens-to-a-fourth-list).
-- **lässt ihre wiederkehrenden Erinnerungen weiter auslösen.** [Erinnerungen](/docs/reminders/#repeating-reminders) erklärt, was du noch ändern kannst.
+- **lässt ihre wiederkehrenden Erinnerungen weiter auslösen.** [Erinnerungen](/docs/reminders/#repeating-reminders-and-the-plan) erklärt, was du noch ändern kannst.
 
 Eine Liste mit mehr als zwanzig Aufgaben behält alle. Im Free-Tarif kann die **Sammelbearbeitung** sie nur wieder speichern, wenn sie zwanzig Aufgaben oder weniger hat. Du kannst weiterhin eine einzelne Aufgabe bearbeiten oder entfernen: Wie jede andere Arbeit belegt das einen Platz.
 

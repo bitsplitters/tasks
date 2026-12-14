@@ -1,7 +1,7 @@
 ---
 title: "Trucos y consejos"
 description: "Pequeños hábitos que hacen TTM más rápido y más silencioso, en el canal y en la Activity."
-fonte: 901e2ac519ca
+fonte: 5ac1f953e64f
 ---
 
 La mayoría funcionan dondequiera que esté la lista. Los que existen en un solo lugar lo dicen debajo de su título.
@@ -24,7 +24,7 @@ Si tu equipo ya sabe dónde presionar, oculta los **Consejos** en [/config app](
 
 <p class="place-pill"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />En el canal</p>
 
-¿Llevas la misma lista en varios canales? **Clonar lista** <img class="inline-ic" src="/icons/clone.png" alt="" />, en el panel **Más** de la lista, la copia en un solo paso y te deja decidir si te llevas las marcas y los recordatorios.
+¿Llevas la misma lista en varios canales? **Clonar** <img class="inline-ic" src="/icons/clone.png" alt="" />, en el panel **Más** de la lista, la copia en un solo paso y te deja decidir si te llevas las marcas y los recordatorios.
 
 ## Aplica una acción a varias tareas
 

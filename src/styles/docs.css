@@ -41,6 +41,16 @@
 .docs-side a.active { color: var(--accent-text); background: color-mix(in srgb, var(--accent) 9%, transparent); font-weight: 600; }
 /* Overview, l'indice: la prima voce, staccata dalla ricerca che le sta sopra nelle pagine. */
 .docs-side .side-overview { margin-top: 1rem; }
+/* Le sezioni della pagina aperta, sotto la sua voce (spec 2026-12-09-indice-delle-sezioni-design.md, nel repo
+   team-tasks-manager): rientrate e più piccole, su una linea sottile. La sezione che si sta leggendo è ambra e accende
+   il suo tratto di linea: il bordo della voce copre quello dell'elenco. */
+.docs-side .side-sez { list-style: none; margin: .15rem 0 .45rem .9rem; padding: 0; border-left: 1px solid var(--line-2); }
+.docs-side .side-sez li { margin: 0; }
+.docs-side .side-sez a {
+  margin-left: -1px; border-left: 2px solid transparent; border-radius: 0 8px 8px 0;
+  padding: .3rem .7rem; font-size: .86rem; line-height: 1.35;
+}
+.docs-side .side-sez a[aria-current="location"] { color: var(--accent-text); border-left-color: var(--accent-text); font-weight: 600; }
 
 /* La ricerca (Pagefind). Il widget porta un CSS suo e si tematizza con le proprie variabili: si impostano quelle
    invece di sovrascrivere le sue classi, che sono dettagli interni e cambiano fra versioni. I risultati non hanno un
@@ -223,13 +233,23 @@
 .prose .inline-ic {
   width: 22px; height: 22px; margin: 0 2px; vertical-align: -5px; border-radius: 0 !important; object-fit: contain;
 }
-/* Nel tema chiaro le icone bianche delle funzioni si scuriscono (--icon-filter). Le emoji blu e le caselle
-   no: mostrano ciò che si vede in Discord (§5.3). */
-.prose .inline-ic:not([src$="_blue.png"]):not([src*="/checkbox"]) { filter: var(--icon-filter); }
-.prose td:has(> img.inline-ic:only-child) { text-align: center; }
+/* Nel tema chiaro le icone bianche delle funzioni si scuriscono (--icon-filter). Le emoji blu, le caselle e le
+   batterie della lista di liste no: mostrano ciò che si vede in Discord (§5.3). */
+.prose .inline-ic:not([src$="_blue.png"]):not([src*="/checkbox"]):not([src*="/battery"]) { filter: var(--icon-filter); }
+.prose td:has(> img.inline-ic:only-child) { text-align: center; vertical-align: middle; }
+/* Il nome accanto all'icona sta alla sua altezza, anche quando la descrizione occupa più righe. */
+.prose td:has(> img.inline-ic:only-child) + td { vertical-align: middle; }
+/* Da sola nella cella, un'icona con max-width: 100% si stringe a pochi pixel: la tabella calcola la colonna dal contenuto,
+   e il contenuto dalla colonna. La misura la dà la classe. */
+.prose td > img.inline-ic { max-width: none; }
+/* L'icona della funzione accanto al titolo che la spiega (Regenerate, Seal, Delete in /config lists): chi legge lega
+   la parola all'immagine che vede sul pulsante. Sta attaccata al testo nel Markdown, così l'ancora resta «seal» e non
+   «seal-»: lo spazio lo dà il margine. Nel titolo della pagina viene dal frontmatter (`icons`). */
+.prose :is(h1, h2, h3) > .inline-ic { width: 1.1em; height: 1.1em; margin: 0 0 0 .4em; vertical-align: -.16em; }
+.prose h1 > .inline-ic { width: .78em; height: .78em; margin-left: .3em; vertical-align: -.04em; }
 /* Nelle tabelle dei pulsanti il nome e la sua icona stanno su una riga: la colonna si allarga quanto serve, invece
    di lasciare l'icona da sola sulla riga sotto. Sono celle corte: il nome di un pulsante, non una frase. */
-.prose td:has(> img.inline-ic) { white-space: nowrap; }
+.prose td:has(> img.inline-ic), .prose td:has(> .premium-tag) { white-space: nowrap; }
 /* Una schermata di Discord: alla sua misura sul computer (la cattura è 1x, ingrandirla la sfoca), larga quanto lo
    schermo sul telefono, dove il <picture> serve la cattura ad alta densità. */
 .prose .screen { display: block; margin: 1.2rem 0; }
@@ -299,6 +319,11 @@
   .docs-menu-toggle:hover { color: var(--accent-text); }
   /* L'anello del fuoco dentro la barra: è larga quanto lo schermo, fuori il bordo lo taglierebbe. */
   .docs-menu-toggle:focus-visible { outline-offset: -3px; border-radius: 0; }
+  /* La sezione che si sta leggendo, dopo «Documentation» (spec 2026-12-09-indice-delle-sezioni-design.md, §5): su una
+     riga sola, coi «…» se non ci sta. «Documentation» non si accorcia mai. */
+  .docs-menu-toggle { white-space: nowrap; }
+  .docs-menu-sez { min-width: 0; overflow: hidden; text-overflow: ellipsis; font-weight: 500; color: var(--muted); }
+  .docs-menu-sez::before { content: '·'; margin-right: .6rem; }
   .d-search { margin-top: -1.5rem; }
   .docs-side {
     position: fixed; inset: 0; z-index: 100;
@@ -344,6 +369,8 @@
   }
   .docs-side .grp { margin-top: 1.7rem; padding-left: .6rem; font-size: .9rem; }
   .docs-side a { padding: .6rem; font-size: 1.05rem; }
+  /* Le righe delle sezioni alte quanto quelle delle pagine: si toccano col dito senza sbagliare. */
+  .docs-side .side-sez a { padding: .6rem .7rem; font-size: 1rem; line-height: 1.5; }
 }
 /* Col movimento ridotto il pannello compare e sparisce senza scorrere. */
 @media (max-width: 820px) and (prefers-reduced-motion: reduce) {

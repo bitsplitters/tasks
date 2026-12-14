@@ -1,6 +1,6 @@
 // Os textos da documentação em português do Brasil: as chaves de src/i18n/testi/en/docs.ts. `fonte` é a impressão
 // digital do inglês traduzido (npm run traduzioni -- --firma).
-export const fonte = '9c3ddc506cca';
+export const fonte = 'd8f070e07715';
 
 export const testi = {
   titolo: 'Documentação',
@@ -12,6 +12,7 @@ export const testi = {
   'menu.apri': 'Abrir o menu da documentação',
   'menu.pulsante': 'Documentação',
   'menu.chiudi': 'Fechar o menu',
+  'menu.sezioni': 'Nesta página',
   'riserva': 'Esta página ainda não foi traduzida: aqui está ela em inglês.',
   // O botão de copiar nos blocos de código: o rótulo e o aviso depois do clique.
   'copia': 'Copiar',

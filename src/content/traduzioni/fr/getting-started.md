@@ -1,7 +1,7 @@
 ---
 title: "Pour commencer"
 description: "Invite le bot, crée une liste, puis coche une tâche et définis un rappel, dans le salon ou dans l'Activity."
-fonte: e987ca1578ba
+fonte: 657f3c65a98a
 ---
 
 Team Tasks Manager (TTM) permet à ton équipe de partager et de gérer ses tâches **sans quitter Discord**. Cette page t'emmène de zéro à une liste qui marche : tu la crées, tu coches une tâche, tu définis un rappel.
@@ -16,6 +16,10 @@ Ce bouton invite Team Tasks Manager sur ton serveur. Garde les permissions qu'il
 
 ## 2. Crée ta première liste
 
+<picture class="screen-steps" data-schermata="create-list-command">
+  <img alt="Le menu des commandes de Discord, ouvert en tapant / dans la zone de message : sous Team Tasks Manager, le pointeur est sur /creer-liste, Crée et gère une nouvelle liste de tâches. Puis la réponse de TTM : Comment écrire ta liste, avec une liste d'exemple, une invitation à essayer l'Activity et un renvoi au Tutoriel et à Autre → Guide, puis deux boutons, Crée ta liste et Tutoriel." />
+</picture>
+
 Tape `/` dans la zone de message et choisis la commande, ou commence à taper son nom :
 
 ```
@@ -24,7 +28,13 @@ Tape `/` dans la zone de message et choisis la commande, ou commence à taper so
 
 Si ton Discord est dans une autre langue, la commande a un nom traduit : en anglais, c'est `/create-list`. Tous les noms sont dans la [Référence des commandes](/docs/commands/#command-names-in-your-language).
 
-TTM répond avec une courte explication de la façon d'écrire une liste et un bouton **Crée ta liste**. Clique dessus : un formulaire s'ouvre avec deux champs, le **titre de la liste** et la **liste des activités**. Écris une activité par ligne, chacune commençant par un tiret `-`. Par exemple, avec le titre *Tournoi du samedi* :
+TTM répond avec une courte explication de la façon d'écrire une liste et un bouton **Crée ta liste**.
+
+<picture class="screen-steps" data-schermata="create-list-form">
+  <img alt="Le bas de la réponse de TTM, avec le pointeur sur Crée ta liste. Puis le formulaire Crée ta liste d'activités, rempli avec l'exemple ci-dessous : le titre Tournoi du samedi et une tâche par ligne, chacune commençant par un tiret, avec Recueillir les inscriptions et Répartir les équipes en retrait, comme sous-tâches de Préparer les tableaux." />
+</picture>
+
+Clique dessus : un formulaire s'ouvre avec deux champs, le **titre de la liste** et la **liste des activités**. Écris une activité par ligne, chacune commençant par un tiret `-`. Par exemple, avec le titre *Tournoi du samedi* :
 
 ```
 - Réserver les salons vocaux
@@ -54,7 +64,7 @@ Tu préfères apprendre en faisant ? À côté de **Crée ta liste**, il y a un
 
 Fais les leçons dans l'ordre : chacune nomme un bouton avec son icône et te demande de faire quelque chose avec lui, du simple cochage jusqu'à l'ouverture dans l'Activity.
 
-La liste d'essai est une liste normale : quand tu as fini, supprime-la depuis **Autre** → **Supprimer la liste**.
+La liste d'essai est une liste normale : quand tu as fini, supprime-la depuis **Autre** → **Supprimer**.
 
 Maintenant, choisis où travailler dessus. La liste est la même dans les deux endroits, et elle est [à un seul endroit à la fois](/docs/core-concepts/#one-list-two-places).
 
@@ -62,13 +72,21 @@ Maintenant, choisis où travailler dessus. La liste est la même dans les deux e
 
 ### Cocher une tâche
 
-Sous la liste, il y a le **menu de cochage**, un menu déroulant qui affiche le titre de la liste, et deux rangées de boutons. Ouvre le menu et choisis une tâche : sa case passe de <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> à <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />, et la liste se met à jour pour tout le monde. Choisis-la de nouveau pour la rouvrir.
+<picture class="screen-steps" data-schermata="channel-tick">
+  <img alt="Le menu de cochage sous la liste, Cocher une tâche, est ouvert : le pointeur est sur 1 Réserver les salons vocaux. Puis la liste avec cette tâche cochée et grisée, et la barre verte qui commence à se remplir." />
+</picture>
+
+Sous la liste, il y a le **menu de cochage**, un menu déroulant qui indique *Cocher une tâche*, et deux rangées de boutons. Ouvre le menu et choisis une tâche : sa case passe de <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> à <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />, et la liste se met à jour pour tout le monde. Choisis-la de nouveau pour la rouvrir.
 
 Cocher un groupe coche aussi ses sous-tâches. Selon tes [réglages](/docs/configuration/), TTM peut aussi publier une courte notification sous la liste et enregistrer le changement dans un fil de timeline.
 
 <div class="callout"><div class="callout-t">Tu n'arrives pas à cocher une tâche ?</div>Chaque bouton de la deuxième rangée doit être <strong>éteint</strong> : si l'un est bleu ou rouge, choisir une tâche applique l'action de ce bouton à la place. Et une tâche qui a un propriétaire ne peut être cochée que par son propriétaire, et par toute personne qui a <em>Gérer les messages</em> sur le salon.</div>
 
 ### Définir un rappel
+
+<picture class="screen-steps" data-schermata="channel-reminder">
+  <img alt="Rappel, le quatrième bouton de la deuxième rangée, est bleu, et le menu de cochage ouvert au-dessus indique Modifier le rappel : le pointeur est sur 4 Diffuser la finale. Puis le formulaire Rappel pour la tâche 4, rempli pour dans dix minutes : jour, mois, année, heure et le fuseau horaire Europe/Rome." />
+</picture>
 
 Sur la deuxième rangée :
 
@@ -78,11 +96,15 @@ Sur la deuxième rangée :
 
 La tâche affiche l'heure, et le rappel arrive une seule fois. Le fuseau horaire du dernier champ est celui de ta langue Discord, ou celui du serveur : change-le si le tien est différent, et définis-le avec [/my timezone](/docs/my-timezone/) pour qu'il te soit toujours proposé.
 
-**Tu as fermé le formulaire avec ✕ ?** La liste reste verrouillée : ouvre **Autre** sous la liste et appuie sur **Déverrouiller la liste**. Voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked).
+**Tu as fermé le formulaire avec ✕ ?** La liste reste verrouillée : ouvre **Autre** sous la liste et appuie sur **Déverrouiller**. Voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked).
 
 Tous les boutons sous la liste : [La liste dans le salon](/docs/the-task-list/) et [Modifier une tâche dans le salon](/docs/channel-tasks/).
 
 ## <img class="place-ic is-activity" src="/icons/activity.png" alt="" />4. Dans l'Activity
+
+<picture class="screen-steps" data-schermata="activity-open">
+  <img alt="La liste dans le salon, avec le pointeur sur Activity, le premier bouton en dessous. Puis la fenêtre de l'Activity avec la même liste : une case à toucher pour chaque tâche, les deux personnes dans la liste en haut et, sous la liste, ses boutons et le rappel de sortir avec Quitter." />
+</picture>
 
 Dans l'Activity, tu travailles sur la liste dans une fenêtre à l'intérieur de Discord, avec des cases et des panneaux à la place des menus. Appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, le premier bouton sous la liste. Les autres personnes du salon peuvent t'y rejoindre. Tu peux aussi partir du Lanceur d'applications de Discord ou d'un appel vocal : voir [Quatre façons d'entrer](/docs/activity/#four-ways-in).
 
@@ -91,6 +113,10 @@ Dans l'Activity, tu travailles sur la liste dans une fenêtre à l'intérieur de
 Touche la case d'une tâche. La liste se met à jour pour tout le monde dans la fenêtre, et un groupe coche aussi ses sous-tâches.
 
 ### Définir un rappel
+
+<picture class="screen-steps" data-schermata="activity-task-reminder">
+  <img alt="La liste dans l'Activity, avec le pointeur sur le texte de la tâche 4, Diffuser la finale. Puis le panneau de cette tâche avec Rappel en bleu : une note indique qu'en enregistrant tu en deviens le propriétaire, puisque la tâche n'en a pas, puis la date et l'heure dans dix minutes, le fuseau horaire de Rome et Enregistrer." />
+</picture>
 
 Touche le texte d'une tâche pas encore cochée : son panneau s'ouvre. Touche une fois **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> : il devient **bleu**, et la date, l'heure et le fuseau horaire apparaissent, réglés sur dix minutes à partir de maintenant dans le fuseau horaire de ton appareil. Touche **Enregistrer**.
 

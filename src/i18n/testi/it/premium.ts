@@ -1,5 +1,5 @@
 // I testi della pagina dei piani in italiano: le stesse chiavi di src/i18n/testi/en/premium.ts.
-export const fonte = '58d30f90f911';
+export const fonte = '454121ce7d14';
 
 export const testi = {
   'pagina.titolo': 'Piani e prezzi',
@@ -41,6 +41,7 @@ export const testi = {
   'premium.4': 'Promemoria ricorrenti, fino a 50 volte',
   'premium.5': 'Task di più persone, con un ruolo creato in automatico',
   'premium.6': 'Fino a 25 webhook',
+  'premium.7': 'Liste di liste: tutte le liste in un messaggio',
   'premium.incluso': 'Attivo ora su ogni server, per tutta la beta',
   'fine.iva':
     '<strong>I prezzi sono IVA esclusa.</strong> L\'IVA dipende dal paese da cui compri: nell\'UE va dal 17% al 27%. Così il prezzo senza IVA è lo stesso per tutti: al pagamento si aggiunge l\'aliquota del tuo paese, nella tua valuta, prima che tu paghi. Discord gestisce allo stesso modo i pagamenti delle app: <a class="h-link" href="https://support-dev.discord.com/hc/en-us/articles/23810643331735-Premium-Apps-Required-Support-for-Monetizing-Apps" target="_blank" rel="noopener noreferrer">tutte le tasse sono a carico di chi compra<span class="sr-only"> (si apre in una nuova scheda)</span></a>.',
