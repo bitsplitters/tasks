@@ -6,14 +6,15 @@ import '../styles/docs.css';
 // Le pagine a sé fuori dalla documentazione: la guida (/guides/…) e il confronto (/compare/…), analisi SEO del 15/12,
 // raccomandazioni 3 e 5, nel repo team-tasks-manager. Sono Markdown in src/pages/<sottocartella>/ e, tradotte, in
 // src/pages/<prefisso>/<sottocartella>/, come le legali. `title` è l'H1; `seoTitle` il <title>, con le parole che si
-// cercano; `updated` la riga sotto l'H1, con la data in cui i fatti sono stati controllati.
+// cercano; `updated` la riga sotto l'H1, con la data in cui i fatti sono stati controllati. `confronto: true` accende la
+// seconda colonna delle tabelle, quella di TTM, come nel confronto della home (docs.css, `.prose-confronto`).
 const { frontmatter } = Astro.props;
 ---
 <Base title={frontmatter.seoTitle ?? frontmatter.title} description={frontmatter.description}>
   <VetrinaFont slot="head" />
   <main class="docs-main">
     <div class="legal-page article-page">
-      <article class="prose">
+      <article class:list={['prose', { 'prose-confronto': frontmatter.confronto }]}>
         <h1>{frontmatter.title}</h1>
         <p class="subtitle">{frontmatter.updated}</p>
         <slot />
