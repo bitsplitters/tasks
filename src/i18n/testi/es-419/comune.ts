@@ -1,11 +1,12 @@
 // Los textos comunes en español de América Latina: las claves de src/i18n/testi/en/comune.ts. `fonte` es la huella del
 // inglés traducido (npm run traduzioni -- --firma).
-export const fonte = 'd65eb2aee5b3';
+export const fonte = '801f9bafdd71';
 
 export const testi = {
   'nav.label': 'Sitio',
   'nav.docs': 'Docs',
   'nav.casi': 'Ejemplos',
+  'nav.confronto': 'Comparación',
   'nav.premium': 'Premium',
   'nav.beta': 'Beta',
   'nav.note': 'Cambios',

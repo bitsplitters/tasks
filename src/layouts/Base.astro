@@ -92,11 +92,14 @@ const REGOLE_PREFETCH = JSON.stringify({
   {/* La navigazione sta nella seconda riga, in parole, uguale sul telefono e sul desktop (utente, 2026-11-19). Niente
       «Help»: puntava alla risoluzione dei problemi, mentre chi cerca aiuto può voler scrivere allo staff, e il gruppo
       «Help & community» della documentazione ha l'una e l'altra cosa. Sul desktop la riga resta ferma sotto la prima;
-      sul telefono scorre via, e resta ferma solo la prima (global.css). */}
+      sul telefono scorre via, e resta ferma solo la prima (global.css). «Compare» porta al confronto con gli altri bot
+      (utente, 2026-12-15: «dovremmo renderlo più evidente»; analisi SEO del 15/12, raccomandazione 5, nel repo
+      team-tasks-manager): da ogni pagina, così lo trova anche Google. */}
   {!nonTrovata && (
     <nav class="site-nav" aria-label={tt('nav.label')}>
       <a href={percorso(lingua, '/docs/')}>{tt('nav.docs')}</a>
       <a href={percorso(lingua, '/use-cases/')}>{tt('nav.casi')}</a>
+      <a href={percorso(lingua, '/compare/discord-to-do-list-bots/')}>{tt('nav.confronto')}</a>
       <a href={percorso(lingua, '/premium/')}>{tt('nav.premium')}</a>
       <a href={percorso(lingua, '/beta/')}>{tt('nav.beta')}</a>
       <a href={percorso(lingua, '/docs/release-notes/')}>{tt('nav.note')}</a>

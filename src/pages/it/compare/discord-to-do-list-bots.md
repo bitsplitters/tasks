@@ -4,7 +4,7 @@ title: "I bot Discord per liste di cose da fare a confronto"
 seoTitle: "Bot Discord per to-do list a confronto (2026)"
 description: "Un confronto onesto tra i bot Discord per to-do list e task: Team Tasks Manager, Todo Bot, To-Do List Bot, Task Manager e Apollo, con le fonti."
 updated: "A cura del team che fa Team Tasks Manager. Ultimo controllo: 15 dicembre 2026."
-fonte: 6a00d0ccb115
+fonte: 77e598d0a433
 ---
 
 Facciamo noi Team Tasks Manager (TTM), quindi non siamo neutrali. Abbiamo scritto questa pagina per essere utili lo stesso: dice dove gli altri bot sono la scelta migliore e ogni affermazione su un altro bot ha una fonte pubblica e una data.
@@ -35,9 +35,25 @@ TTM è fatto per una checklist condivisa che vive in un canale, con proprietari,
 
 Note. Le righe di TTM vengono dalla nostra documentazione. Le righe degli altri bot vengono dalle loro pagine, lette il 15 dicembre 2026: todo-bot.com, la pagina di To-Do List Bot su app.xernerx.com, la pagina di Task Manager su top.gg e apollo.fyi. Le righe sull'Activity e sull'elenco dei membri vengono dai flag che ogni app dichiara a Discord, come li mostrava discord.watch il 18 novembre 2026. La lingua unica di Todo Bot e il suo limite di 13 task per lista vengono dai nostri appunti del 17 novembre 2026 e non sono stati riletti. TTM ha dei limiti di piano, elencati nelle pagine [Premium](/premium/) e [Limiti noti](/docs/known-limits/).
 
+## Facilità d'uso
+
+Qui Apollo non c'è: organizza eventi e non ha liste di task.
+
+| | TTM | Todo Bot | To-Do List Bot | Task Manager |
+|---|---|---|---|---|
+| Comandi per creare e usare una lista | Uno: `/crea-lista` | Uno: `/list` | `/list` e `/item`, con 12 sottocomandi | `/task`, con 23 sottocomandi |
+| Spuntare un task | Lo scegli nel menu sotto la lista | Un click sulla lista | `/item status` | `/task status` |
+| Aggiungere task a una lista | **Aggiornamento in blocco**: un modulo con una riga per task; oppure **Aggiungi a una lista** su un messaggio | **Add new item** sulla lista | `/item add`, oppure **Add to List** su un messaggio | `/task create` |
+| Nomi dei comandi nella tua lingua | Sì: `/crea-lista` in sei lingue | Non indicato | Non indicato; le risposte seguono la tua lingua | Non indicato; il bot parla più di 20 lingue |
+
+TTM e Todo Bot funzionano allo stesso modo: un comando crea la lista, poi il team fa click sulla lista stessa. To-Do List Bot e Task Manager funzionano a comandi: c'è più da imparare e tutto si fa scrivendo. Task Manager mostra i task anche su una bacheca web, fuori da Discord.
+
+Note. I comandi sono quelli che mostra la pagina di ogni app nell'App Directory di Discord, cioè i suoi cinque più usati, letti il 15 dicembre 2026. Come si spunta o si aggiunge un task viene da todo-bot.com, app.xernerx.com e dalla pagina di Task Manager su top.gg, lette lo stesso giorno; per TTM, da [La lista nel canale](/docs/the-task-list/) e dal [Riferimento dei comandi](/docs/commands/#command-names-in-your-language).
+
 ## Scegli TTM se…
 
 - la lista deve stare in un canale dove la vedono tutti e aggiornarsi quando qualcuno spunta una casella;
+- dopo `/crea-lista` il team lavora coi click e non ha comandi da imparare;
 - i task hanno bisogno di un proprietario e il proprietario deve ricevere un promemoria a un'ora precisa, con Fatto e Rimanda nel messaggio;
 - vuoi aprire la lista in una finestra dentro Discord e lavorarci dal vivo con il tuo team (l'Activity);
 - vuoi task con subtask, cloni di una lista tra più canali o una lista esportata in un file;

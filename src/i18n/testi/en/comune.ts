@@ -7,6 +7,7 @@ export const testi = {
   'nav.label': 'Site',
   'nav.docs': 'Docs',
   'nav.casi': 'Use cases',
+  'nav.confronto': 'Compare',
   'nav.premium': 'Premium',
   'nav.beta': 'Beta',
   'nav.note': 'Release notes',

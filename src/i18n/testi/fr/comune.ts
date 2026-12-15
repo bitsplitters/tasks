@@ -1,11 +1,12 @@
 // Les textes communs en français : les clés de src/i18n/testi/en/comune.ts. `fonte` est l'empreinte de l'anglais traduit
 // (npm run traduzioni -- --firma).
-export const fonte = 'd65eb2aee5b3';
+export const fonte = '801f9bafdd71';
 
 export const testi = {
   'nav.label': 'Site',
   'nav.docs': 'Docs',
   'nav.casi': 'Exemples',
+  'nav.confronto': 'Comparatif',
   'nav.premium': 'Premium',
   'nav.beta': 'Bêta',
   'nav.note': 'Versions',

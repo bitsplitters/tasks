@@ -1,11 +1,12 @@
 // I testi comuni in italiano: le chiavi di src/i18n/testi/en/comune.ts. `fonte` è l'impronta dell'inglese tradotto
 // (npm run traduzioni -- --firma).
-export const fonte = 'd65eb2aee5b3';
+export const fonte = '801f9bafdd71';
 
 export const testi = {
   'nav.label': 'Sito',
   'nav.docs': 'Docs',
   'nav.casi': "Casi d'uso",
+  'nav.confronto': 'Confronto',
   'nav.premium': 'Premium',
   'nav.beta': 'Beta',
   'nav.note': 'Novità',

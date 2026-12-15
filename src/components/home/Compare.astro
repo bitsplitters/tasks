@@ -73,6 +73,7 @@ const parti = (testo: string) => testo.split(/(\S+-\S+)/);
     </tbody>
   </table>
   {/* Il confronto con gli altri bot (analisi SEO del 15/12, raccomandazione 5, nel repo team-tasks-manager): questa
-      tabella mette TTM accanto a un'app esterna, quella pagina accanto agli altri bot di Discord. */}
-  <p class="h-more"><a class="h-link" href={percorso(Astro.props.lingua, '/compare/discord-to-do-list-bots/')}>{tt('confronto.altri')}</a></p>
+      tabella mette TTM accanto a un'app esterna, quella pagina accanto agli altri bot di Discord. Un pulsante e non un
+      link nel testo, perché si veda (utente, 2026-12-15: «i link esistenti sono ben nascosti»). */}
+  <p class="h-more"><a class="btn-ghost" href={percorso(Astro.props.lingua, '/compare/discord-to-do-list-bots/')}>{tt('confronto.altri')}</a></p>
 </section>

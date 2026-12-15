@@ -34,9 +34,25 @@ For a shared checklist that lives in a channel, with owners, reminders and a liv
 
 Notes. TTM rows come from our documentation. The other bots' rows come from their own pages, read on December 15, 2026: todo-bot.com, To-Do List Bot's page on app.xernerx.com, Task Manager's page on top.gg and apollo.fyi. The Activity and member-list rows come from the flags each app declares to Discord, as shown by discord.watch on November 18, 2026. Todo Bot's single language and its limit of 13 tasks per list come from our notes of November 17, 2026 and were not re-read. TTM has plan limits, listed on its [Premium](/premium/) and [Known limits](/docs/known-limits/) pages.
 
+## Ease of use
+
+Apollo is left out here: it plans events and has no task lists.
+
+| | TTM | Todo Bot | To-Do List Bot | Task Manager |
+|---|---|---|---|---|
+| Commands to create and use a list | One: `/create-list` | One: `/list` | `/list` and `/item`, with 12 subcommands | `/task`, with 23 subcommands |
+| Tick a task | Pick it in the menu under the list | A click on the list | `/item status` | `/task status` |
+| Add tasks to a list | **Bulk update**: a form with one line per task; or **Add to a list** on a message | **Add new item** on the list | `/item add`, or **Add to List** on a message | `/task create` |
+| Command names in your language | Yes: `/create-list` in six languages | Not stated | Not stated; replies follow your language | Not stated; the bot speaks 20+ languages |
+
+TTM and Todo Bot work the same way: one command makes the list, then the team clicks on the list itself. To-Do List Bot and Task Manager work through commands: there is more to learn, and everything can be typed. Task Manager also shows the tasks on a web board, outside Discord.
+
+Notes. The commands are the ones each app's page in Discord's App Directory shows, its five most used, read on December 15, 2026. How a task is ticked or added comes from todo-bot.com, app.xernerx.com and Task Manager's page on top.gg, read the same day; for TTM, from [The list in the channel](/docs/the-task-list/) and [Commands](/docs/commands/#command-names-in-your-language).
+
 ## Choose TTM if…
 
 - the list should sit in a channel where everyone sees it, and update when someone ticks a box;
+- after `/create-list`, the team works with clicks and has no commands to learn;
 - tasks need an owner, and the owner should get a reminder at a set time, with Done and Snooze in the message;
 - you want to open the list in a window inside Discord and work on it live with your team (the Activity);
 - you want tasks with subtasks, clones of a list across channels, or a list exported to a file;
