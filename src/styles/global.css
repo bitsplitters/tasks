@@ -63,7 +63,11 @@
    Altrimenti i link con `transition: color` arriverebbero al colore nuovo dopo il resto della pagina. */
 html.theme-switching *, html.theme-switching *::before, html.theme-switching *::after { transition: none !important; }
 * { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+html { -webkit-text-size-adjust: 100%; }
+/* Lo scorrimento morbido (ancore, scrollIntoView) solo per chi non ha chiesto meno animazioni al sistema: il movimento
+   di tutta la pagina è quello che dà più fastidio (guida «motion» di Modern Web Guidance). Gli altri saltano subito
+   al punto, come la demo della home (menoMovimento in home/demo/activity.ts). */
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body {
   margin: 0; background: var(--bg); color: var(--text);
   font-family: var(--sans); font-size: 16px; line-height: 1.65;

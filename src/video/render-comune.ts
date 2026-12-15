@@ -106,7 +106,7 @@ export function comeAtteso(esito: Esito, atteso: Stato, cosa: string): Stato {
 /** Prepara render(t) per la scena: la fotografa com'è, misura le fermate e la rimette com'era. */
 export async function motore(scena: HTMLElement, copione: Copione): Promise<(t: number) => Promise<void>> {
   const iniziale = scena.innerHTML;
-  const eventi = [...copione.eventi].sort((a, b) => a.t - b.t);
+  const eventi = copione.eventi.toSorted((a, b) => a.t - b.t);
   let applicati = 0;
   let ultimo = -Infinity;
 
@@ -143,7 +143,7 @@ export async function motore(scena: HTMLElement, copione: Copione): Promise<(t: 
   }
 
   const punti: Punto[] = [];
-  for (const f of [...copione.fermate].sort((a, b) => a.t - b.t)) {
+  for (const f of copione.fermate.toSorted((a, b) => a.t - b.t)) {
     await stato(f.t);
     const s = scena.getBoundingClientRect();
     if (!f.k) {
