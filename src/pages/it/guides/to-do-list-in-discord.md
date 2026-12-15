@@ -2,14 +2,14 @@
 layout: ../../../layouts/Articolo.astro
 title: "Come fare una to-do list su Discord"
 seoTitle: "Come fare una to-do list su Discord: 4 modi"
-description: "Quattro modi per tenere una lista di cose da fare in un server Discord: messaggio fissato, canale forum, thread o bot. Cosa non sa fare ognuno e come scegliere."
+description: "Quattro modi per tenere una to-do list in un server Discord: messaggio fissato, canale forum, thread o bot. Cosa non sa fare ognuno e come scegliere."
 updated: "Ultimo aggiornamento: 15 dicembre 2026"
 fonte: e3117cde2b56
 ---
 
 **Discord non ha una to-do list integrata.** Puoi tenerne una in un messaggio fissato, in un canale forum con un post per ogni task, in un thread, oppure con un bot che trasforma la tua lista in una checklist condivisa nel canale. I primi tre non richiedono di installare nulla, ma nessun altro può spuntare un task e nessuno riceve promemoria. Un bot può fare entrambe le cose.
 
-Questa pagina sta sul sito di Team Tasks Manager, il bot dell'opzione 4: lo facciamo noi, quindi leggi quella parte sapendo chi l'ha scritta.
+Team Tasks Manager, il bot dell'opzione 4, è il nostro: tienine conto quando leggi quella parte.
 
 ## 1. Un messaggio fissato
 
@@ -49,9 +49,9 @@ Un bot può pubblicare la lista come proprio messaggio e modificarla per tutti. 
 - **I promemoria arrivano in DM** al proprietario del task, nel giorno e all'ora che scegli: una volta sola oppure ricorrenti con Premium.
 - **L'Activity** apre la stessa lista in una finestra dentro Discord, dove più persone la modificano insieme e vedono ogni cambiamento dal vivo.
 
-TTM non legge i messaggi della chat e non chiede mai il permesso Amministratore: ecco [i permessi che chiede](/docs/core-concepts/#the-permissions-ttm-asks-for), uno per uno. Parla 7 lingue.
+TTM non legge i messaggi della chat e non chiede mai il permesso Amministratore: ecco [i permessi che chiede](/docs/core-concepts/#the-permissions-ttm-asks-for), uno per uno. È disponibile in sette lingue.
 
-Anche altri bot tengono liste, ognuno con la sua idea di cos'è una lista: abbiamo confrontato quelli che le persone usano di più in [I bot Discord per liste di cose da fare a confronto](/compare/discord-to-do-list-bots/).
+Esistono anche altri bot per le liste, ognuno con il suo approccio: abbiamo confrontato i più usati in [I bot Discord per to-do list a confronto](/compare/discord-to-do-list-bots/).
 
 ## Quale scegliere
 

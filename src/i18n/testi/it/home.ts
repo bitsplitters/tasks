@@ -4,7 +4,7 @@ export const fonte = '1ebf7ccb3a1b';
 export const testi = {
   'title': 'Team Tasks Manager — bot Discord per liste di task con promemoria',
   'description':
-    'Team Tasks Manager è un bot Discord per le liste di cose da fare: liste di task condivise nei tuoi canali, con proprietari, tag e promemoria in DM. Niente da imparare. Basta un click.',
+    'Team Tasks Manager è un bot Discord per le to-do list: liste di task condivise nei tuoi canali, con proprietari, tag e promemoria in DM. Niente da imparare. Basta un click.',
   'pitch':
     '## Team Tasks Manager\nCoordina il tuo team là dove parla già.\n- Checklist condivise nel canale\n- Task per persone o ruoli\n- Promemoria automatici',
   'anteprima.alt': 'Una lista di Team Tasks Manager in un canale Discord',

@@ -14,7 +14,11 @@ For a shared checklist that lives in a channel, with owners, reminders and a liv
 
 ## Comparison table
 
-"Yes" means the bot's own public pages say so. "Not stated" means they don't mention it, which is not proof it is missing. "Not checked" means we didn't look it up.
+How to read the table:
+
+- **Yes:** the bot's own public pages say so.
+- **Not stated:** its pages don't mention it, which is not proof it is missing.
+- **Not checked:** we didn't look it up.
 
 | Feature | TTM | Todo Bot | To-Do List Bot | Task Manager | Apollo |
 |---|---|---|---|---|---|
@@ -32,7 +36,14 @@ For a shared checklist that lives in a channel, with owners, reminders and a liv
 | Interface languages | 7 | English | Several | 20+ | Not stated |
 | Reads message text or the member list | No | No | Member list | Member list | Not checked |
 
-Notes. TTM rows come from our documentation. The other bots' rows come from their own pages, read on December 15, 2026: todo-bot.com, To-Do List Bot's page on app.xernerx.com, Task Manager's page on top.gg and apollo.fyi. The Activity and member-list rows come from the flags each app declares to Discord, as shown by discord.watch on November 18, 2026. Todo Bot's single language and its limit of 13 tasks per list come from our notes of November 17, 2026 and were not re-read. TTM has plan limits, listed on its [Premium](/premium/) and [Known limits](/docs/known-limits/) pages.
+Where the data comes from:
+
+- **TTM:** our documentation.
+- **The other bots:** their own pages, read on December 15, 2026 (todo-bot.com, To-Do List Bot's page on app.xernerx.com, Task Manager's page on top.gg, apollo.fyi).
+- **Activity and member list:** the flags each app declares to Discord, as shown by discord.watch on November 18, 2026.
+- **Todo Bot's language and its limit of 13 tasks:** our notes of November 17, 2026, not re-read.
+
+TTM's plan limits are on the [Premium](/premium/) and [Known limits](/docs/known-limits/) pages.
 
 ## Ease of use
 
@@ -47,7 +58,11 @@ Apollo is left out here: it plans events and has no task lists.
 
 TTM and Todo Bot work the same way: one command makes the list, then the team clicks on the list itself. To-Do List Bot and Task Manager work through commands: there is more to learn, and everything can be typed. Task Manager also shows the tasks on a web board, outside Discord.
 
-Notes. The commands are the ones each app's page in Discord's App Directory shows, its five most used, read on December 15, 2026. How a task is ticked or added comes from todo-bot.com, app.xernerx.com and Task Manager's page on top.gg, read the same day; for TTM, from [The list in the channel](/docs/the-task-list/) and [Commands](/docs/commands/#command-names-in-your-language).
+Where the data comes from:
+
+- **Commands:** the five most used that each app's page in Discord's App Directory shows, read on December 15, 2026.
+- **How a task is ticked or added:** todo-bot.com, app.xernerx.com and Task Manager's page on top.gg, read the same day.
+- **TTM:** [The list in the channel](/docs/the-task-list/) and [Commands](/docs/commands/#command-names-in-your-language).
 
 ## Choose TTM if…
 
@@ -59,7 +74,7 @@ Notes. The commands are the ones each app's page in Discord's App Directory show
 - you prefer a bot with no privileged intents: TTM doesn't read chat messages or the member list;
 - your team doesn't speak English first: the bot and the Activity come in seven languages.
 
-TTM is not the best pick if you want a personal list in your DMs, a calendar of events, or a kanban board. A list holds at most 50 tasks, subtasks included, and 4,000 characters ([Known limits](/docs/known-limits/)), so very large backlogs belong elsewhere.
+TTM is not the best pick if you want a personal list in your DMs, a calendar of events, or a kanban board. A list holds at most 50 tasks, subtasks included, and 4000 characters ([Known limits](/docs/known-limits/)), so very large backlogs belong elsewhere.
 
 ## Choose Todo Bot if…
 

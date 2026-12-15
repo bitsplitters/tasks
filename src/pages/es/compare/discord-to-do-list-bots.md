@@ -4,7 +4,7 @@ title: "Comparativa de bots de listas de tareas para Discord"
 seoTitle: "Mejores bots de lista de tareas para Discord (2026)"
 description: "Una comparación honesta de bots de Discord para listas de tareas: Team Tasks Manager, Todo Bot, To-Do List Bot, Task Manager y Apollo, con fuentes."
 updated: "Del equipo que hace Team Tasks Manager. Última revisión: 15 de diciembre de 2026."
-fonte: 77e598d0a433
+fonte: e8a276e2d016
 ---
 
 Hacemos Team Tasks Manager (TTM), así que no somos neutrales. Escribimos esta página para que sea útil de todos modos: indica dónde otros bots son la mejor opción, y cada afirmación sobre otro bot tiene una fuente pública y una fecha.
@@ -15,7 +15,11 @@ Para una lista compartida que vive en un canal, con propietarios, recordatorios 
 
 ## Tabla comparativa
 
-«Sí» significa que las páginas públicas del propio bot lo dicen. «No consta» significa que no lo mencionan, lo cual no prueba que falte. «No comprobado» significa que no lo hemos mirado.
+Cómo leer la tabla:
+
+- **Sí:** las páginas públicas del propio bot lo dicen.
+- **No consta:** no lo mencionan, lo cual no prueba que falte.
+- **No comprobado:** no lo hemos mirado.
 
 | Función | TTM | Todo Bot | To-Do List Bot | Task Manager | Apollo |
 |---|---|---|---|---|---|
@@ -33,7 +37,14 @@ Para una lista compartida que vive en un canal, con propietarios, recordatorios 
 | Idiomas de la interfaz | 7 | Inglés | Varios | Más de 20 | No consta |
 | Lee el texto de los mensajes o la lista de miembros | No | No | Lista de miembros | Lista de miembros | No comprobado |
 
-Notas. Las filas de TTM salen de nuestra documentación. Las filas de los demás bots salen de sus propias páginas, leídas el 15 de diciembre de 2026: todo-bot.com, la página de To-Do List Bot en app.xernerx.com, la de Task Manager en top.gg y apollo.fyi. Las filas de la Activity y de la lista de miembros salen de los indicadores que cada app declara a Discord, según los muestra discord.watch el 18 de noviembre de 2026. El único idioma de Todo Bot y su límite de 13 tareas por lista salen de nuestras notas del 17 de noviembre de 2026 y no se volvieron a leer. TTM tiene límites según el plan, indicados en sus páginas de [Premium](/premium/) y [Límites conocidos](/docs/known-limits/).
+De dónde salen los datos:
+
+- **TTM:** nuestra documentación.
+- **Los demás bots:** sus propias páginas, leídas el 15 de diciembre de 2026 (todo-bot.com, la página de To-Do List Bot en app.xernerx.com, la de Task Manager en top.gg y apollo.fyi).
+- **Activity y lista de miembros:** los indicadores que cada app declara a Discord, tal como los mostraba discord.watch el 18 de noviembre de 2026.
+- **Idioma y límite de 13 tareas de Todo Bot:** nuestras notas del 17 de noviembre de 2026, que no se volvieron a leer.
+
+TTM tiene límites según el plan, indicados en sus páginas de [Premium](/premium/) y [Límites conocidos](/docs/known-limits/).
 
 ## Facilidad de uso
 
@@ -48,7 +59,11 @@ Aquí no aparece Apollo: planifica eventos y no tiene listas de tareas.
 
 TTM y Todo Bot funcionan igual: un comando crea la lista y después el equipo hace clic en la propia lista. To-Do List Bot y Task Manager funcionan con comandos: hay más que aprender y todo se hace escribiendo. Task Manager también muestra las tareas en un tablero web, fuera de Discord.
 
-Notas. Los comandos son los que muestra la página de cada app en el App Directory de Discord, es decir, sus cinco más usados, leídos el 15 de diciembre de 2026. Cómo se marca o se añade una tarea sale de todo-bot.com, app.xernerx.com y la página de Task Manager en top.gg, leídas el mismo día; para TTM, de [La lista en el canal](/docs/the-task-list/) y de la [Referencia de comandos](/docs/commands/#command-names-in-your-language).
+De dónde salen los datos:
+
+- **Comandos:** los cinco más usados que muestra la página de cada app en el App Directory de Discord, leídos el 15 de diciembre de 2026.
+- **Cómo se marca o se añade una tarea:** todo-bot.com, app.xernerx.com y la página de Task Manager en top.gg, leídas el mismo día.
+- **TTM:** [La lista en el canal](/docs/the-task-list/) y la [Referencia de comandos](/docs/commands/#command-names-in-your-language).
 
 ## Elige TTM si…
 
@@ -60,7 +75,7 @@ Notas. Los comandos son los que muestra la página de cada app en el App Directo
 - prefieres un bot sin intents privilegiados: TTM no lee los mensajes del chat ni la lista de miembros;
 - tu equipo no habla inglés en primer lugar: el bot y la Activity vienen en siete idiomas.
 
-TTM no es la mejor opción si quieres una lista personal en tus mensajes directos, un calendario de eventos o un tablero kanban. Una lista tiene como máximo 50 tareas, subtareas incluidas, y 4.000 caracteres ([Límites conocidos](/docs/known-limits/)), así que los backlogs muy grandes son para otra herramienta.
+TTM no es la mejor opción si quieres una lista personal en tus mensajes directos, un calendario de eventos o un tablero kanban. Una lista tiene como máximo 50 tareas, subtareas incluidas, y 4000 caracteres ([Límites conocidos](/docs/known-limits/)), así que los backlogs muy grandes son para otra herramienta.
 
 ## Elige Todo Bot si…
 
