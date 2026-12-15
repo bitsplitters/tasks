@@ -1,7 +1,8 @@
 ---
 title: "Primeros pasos"
+seoTitle: "Añade un bot de lista de tareas a tu servidor de Discord"
 description: "Invita al bot, crea una lista, marca una tarea y pon un recordatorio, en el canal o en la Activity."
-fonte: 657f3c65a98a
+fonte: 6f8bdbc80994
 ---
 
 Team Tasks Manager (TTM) permite que tu equipo comparta y gestione tareas **sin salir de Discord**. Esta página te lleva de cero a una lista funcionando: crearla, marcar una tarea, poner un recordatorio.

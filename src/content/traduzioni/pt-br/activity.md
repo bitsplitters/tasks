@@ -1,7 +1,8 @@
 ---
 title: "A Activity"
+seoTitle: "Uma lista de tarefas como Activity do Discord"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: 841686c31343
+fonte: 2d343d8523ac
 ---
 
 Experimente o modo Activity: mais fluido e livre dos limites dos canais de texto, ideal para sessões de trabalho mais longas ou colaborativas.

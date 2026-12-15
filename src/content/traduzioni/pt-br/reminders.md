@@ -1,7 +1,8 @@
 ---
 title: "Lembretes"
+seoTitle: "Lembretes de tarefas no Discord: prazos e repetições"
 description: "Associe um horário a uma tarefa para o TTM avisar o proprietário na hora certa: quem recebe, fusos horários, repetições."
-fonte: 6b26278698b3
+fonte: 2aa3374b0080
 ---
 
 Um lembrete faz da tarefa algo que lembra *você*, em vez do contrário. Você o define uma vez, e o TTM cuida dos avisos. Você adiciona um com **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" />: no canal, na segunda linha embaixo da lista; na Activity, no painel de uma tarefa.

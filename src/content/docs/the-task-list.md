@@ -1,5 +1,6 @@
 ---
 title: The list in the channel
+seoTitle: "Discord Checklist Bot: The Shared Task List"
 description: The list's message in a Discord channel — the check selector, the first row of buttons, More, and what happens while someone edits it.
 group: In the channel
 place: channel

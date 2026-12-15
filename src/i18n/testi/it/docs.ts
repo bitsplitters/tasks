@@ -1,6 +1,6 @@
 // I testi della documentazione in italiano: le chiavi di src/i18n/testi/en/docs.ts. `fonte` è l'impronta dell'inglese
 // tradotto (npm run traduzioni -- --firma).
-export const fonte = 'd8f070e07715';
+export const fonte = 'a4c5bee3d9bf';
 
 export const testi = {
   titolo: 'Documentazione',
@@ -8,7 +8,7 @@ export const testi = {
   sottotitolo: 'Tutto quello che serve per usare Team Tasks Manager nel tuo server Discord.',
   sfoglia: 'Sfoglia la documentazione',
   panoramica: 'Panoramica',
-  'pagina.suffisso': '{titolo} — Documentazione di Team Tasks Manager',
+  'pagina.suffisso': '{titolo} — Team Tasks Manager',
   'menu.apri': 'Apri il menu della documentazione',
   'menu.pulsante': 'Documentazione',
   'menu.chiudi': 'Chiudi il menu',

@@ -1,7 +1,8 @@
 ---
 title: "Loslegen"
+seoTitle: "Einen To-do-Listen-Bot zu deinem Discord-Server hinzufügen"
 description: "Lade den Bot ein, erstelle eine Liste, hake dann eine Aufgabe ab und stelle eine Erinnerung ein, im Kanal oder in der Activity."
-fonte: 657f3c65a98a
+fonte: 6f8bdbc80994
 ---
 
 Team Tasks Manager (TTM) lässt dein Team Aufgaben teilen und verwalten, **ohne Discord zu verlassen**. Diese Seite führt dich von null zu einer funktionierenden Liste: erstellen, eine Aufgabe abhaken, eine Erinnerung einstellen.

@@ -9,7 +9,7 @@ export const testi = {
   sottotitolo: 'Everything you need to run Team Tasks Manager on your Discord server.',
   sfoglia: 'Browse the docs',
   panoramica: 'Overview',
-  'pagina.suffisso': '{titolo} — Team Tasks Manager docs',
+  'pagina.suffisso': '{titolo} — Team Tasks Manager',
   'menu.apri': 'Open documentation menu',
   'menu.pulsante': 'Documentation',
   'menu.chiudi': 'Close menu',

@@ -1,5 +1,6 @@
 ---
 title: Reminders
+seoTitle: "Discord Task Reminders: Deadlines and Repeats"
 description: Attach a schedule to a task so TTM pings its owner on time — who gets it, time zones, repetitions.
 group: Features
 icons: [alertW]

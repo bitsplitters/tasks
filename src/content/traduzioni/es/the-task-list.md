@@ -1,7 +1,8 @@
 ---
 title: "La lista en el canal"
+seoTitle: "Bot de checklist para Discord: la lista de tareas compartida"
 description: "El mensaje de la lista en un canal de Discord: el menú de marcado, la primera fila de botones, Más y qué pasa mientras alguien la edita."
-fonte: 7c56b53229c0
+fonte: ec57ee5a3d63
 ---
 
 Cuando una lista existe, TTM muestra un **menú de marcado** y **dos filas de botones** debajo. Casi nada aquí necesita un comando: basta con hacer clic. La primera fila actúa sobre toda la lista y se explica aquí. La segunda actúa sobre una sola tarea: consulta [Editar una tarea en el canal](/docs/channel-tasks/).

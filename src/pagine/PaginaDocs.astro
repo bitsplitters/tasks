@@ -63,7 +63,7 @@ const titoloConIcone: Array<string | { icona: string }> = data.icons?.length ===
   ? [parole[0], icona(data.icons[0]), ' ', parole.slice(1).join(' '), icona(data.icons[1])]
   : [data.title, ...(data.icons ?? []).map(icona)];
 ---
-<Base title={testo('pagina.suffisso', { titolo: data.title })} previewTitle={data.title} description={data.description} embed={docsCard(lingua, data.title, data.description, Astro.url.pathname)}>
+<Base title={testo('pagina.suffisso', { titolo: data.seoTitle ?? data.title })} previewTitle={data.title} description={data.description} embed={docsCard(lingua, data.title, data.description, Astro.url.pathname)}>
   <VetrinaFont slot="head" />
   {/* La prima immagine aspetta la barra laterale, col suo script in fondo: vedi sotto. */}
   <link slot="head" rel="expect" href="#docs-side" blocking="render" />
