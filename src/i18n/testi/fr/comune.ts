@@ -1,6 +1,6 @@
 // Les textes communs en français : les clés de src/i18n/testi/en/comune.ts. `fonte` est l'empreinte de l'anglais traduit
 // (npm run traduzioni -- --firma).
-export const fonte = 'f552d30498a5';
+export const fonte = 'd65eb2aee5b3';
 
 export const testi = {
   'nav.label': 'Site',
@@ -35,4 +35,8 @@ export const testi = {
   'premium.funzione': 'Fonctionnalité Premium : voir les offres',
   'note.altre': { one: '{n} autre', other: '{n} autres' },
   'note.modifiche': { one: '{n} modification', other: '{n} modifications' },
+  'nf.titolo': 'Page introuvable',
+  'nf.testo':
+    "Cette page n'existe pas ou a été déplacée. Cherche dans la documentation ou repars de l'une de ces pages.",
+  'nf.home': 'Accueil',
 } as const;

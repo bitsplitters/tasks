@@ -36,4 +36,8 @@ export const testi = {
   'premium.funzione': 'Premium feature: see the plans',
   'note.altre': { one: '{n} more', other: '{n} more' },
   'note.modifiche': { one: '{n} change', other: '{n} changes' },
+  'nf.titolo': 'Page not found',
+  'nf.testo':
+    "This page doesn't exist or has moved. Search the docs, or start again from one of these pages.",
+  'nf.home': 'Home',
 } as const;
