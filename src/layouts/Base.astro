@@ -27,6 +27,17 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
 // La stessa pagina nelle altre lingue pubblicate, per hreflang (§9): reciproci, più x-default sull'inglese.
 const multilingua = LINGUE_PUBBLICATE.length > 1;
 const alternate = (codice: Parameters<typeof equivalente>[1]) => new URL(equivalente(Astro.url.pathname, codice), Astro.site).href;
+// Il prefetch delle pagine del sito (guida «improve-next-page-load-performance» di Modern Web Guidance): quando il
+// puntatore si ferma su un link (eagerness moderate), Chrome ed Edge scaricano la pagina, che al click si apre subito.
+// Solo prefetch, non prerender, perché una pagina prerenderizzata esegue i suoi script: il contatore delle visite
+// rischierebbe di contarla anche se poi nessuno la apre. /invite porta fuori dal sito, su Discord. Gli altri browser
+// ignorano lo script.
+const REGOLE_PREFETCH = JSON.stringify({
+  prefetch: [{
+    where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/invite' } }, { not: { href_matches: '/invite/*' } }] },
+    eagerness: 'moderate',
+  }],
+});
 ---
 <!doctype html>
 <html lang={lingua}>
@@ -39,10 +50,15 @@ const alternate = (codice: Parameters<typeof equivalente>[1]) => new URL(equival
   {/* Il tema, prima del primo disegno (spec 2026-11-19-tema-chiaro-sito-design.md, §3.2, nel repo
       team-tasks-manager): lo scuro, tranne per chi ha scelto il chiaro con lo switch. Inline e in testa, perche'
       un modulo arriverebbe dopo il disegno col lampo del tema sbagliato. Il tema del dispositivo non conta. Senza
-      JavaScript data-theme manca e vale lo scuro di :root. */}
+      JavaScript data-theme manca e vale lo scuro di :root. Lo script copia il tema anche nel meta color-scheme, che
+      il browser legge prima del CSS: lo sfondo della pagina ancora vuota ha già il colore del tema, al posto del
+      bianco del browser (guida «dark-mode» di Modern Web Guidance). Poi comanda il color-scheme di global.css, che
+      dice la stessa cosa. */}
+  <meta name="color-scheme" content="dark" />
   <script is:inline>
     try { document.documentElement.dataset.theme = localStorage.getItem('theme') === 'light' ? 'light' : 'dark'; }
     catch { document.documentElement.dataset.theme = 'dark'; }
+    document.querySelector('meta[name="color-scheme"]').content = document.documentElement.dataset.theme;
   </script>
   <title>{title}</title>
   <link rel="canonical" href={canonical} />
@@ -52,6 +68,7 @@ const alternate = (codice: Parameters<typeof equivalente>[1]) => new URL(equival
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <script type="speculationrules" set:html={REGOLE_PREFETCH} />
   <slot name="head" />
 </head>
 <body>

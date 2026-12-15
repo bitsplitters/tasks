@@ -42,6 +42,9 @@ const [chiaro, scuro] = [t(lingua, 'comune.tema.chiaro'), t(lingua, 'comune.tema
     // Per un fotogramma niente transizioni (html.theme-switching in global.css): il cambio è netto.
     radice.classList.add('theme-switching');
     radice.dataset.theme = tema;
+    // Il meta color-scheme segue il tema, come fa lo script in testa (Base.astro).
+    const meta = document.querySelector<HTMLMetaElement>('meta[name="color-scheme"]');
+    if (meta) meta.content = tema;
     etichette();
     void getComputedStyle(radice).color; // gli stili nuovi si calcolano qui, ancora senza transizioni
     requestAnimationFrame(() => requestAnimationFrame(() => radice.classList.remove('theme-switching')));

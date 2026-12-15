@@ -48,9 +48,11 @@ const PASSI = [tt('video.passo1'), tt('video.passo2'), tt('video.passo3')];
         <div class="hv-box">
           <picture class="hv-still">
             <source media="(max-width: 599px)" srcset={`${cartella}/${v.k}-narrow.webp`} width="780" height="1040" />
+            {/* La prima è l'elemento più grande della home su desktop (l'LCP di Lighthouse, 15/12): fetchpriority high
+                la fa chiedere prima delle altre immagini (guida «optimize-image-priority» di Modern Web Guidance). */}
             <img
               src={`${cartella}/${v.k}-wide.webp`} alt="" width="1440" height="960"
-              loading={i === 0 ? 'eager' : 'lazy'} decoding="async"
+              loading={i === 0 ? 'eager' : 'lazy'} fetchpriority={i === 0 ? 'high' : undefined} decoding="async"
             />
           </picture>
           {/* Niente src né <source>: la sorgente la sceglie hero-video.ts quando serve, così arriva un video solo. */}
