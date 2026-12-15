@@ -11,6 +11,7 @@ import rehypeAncoreInglesi from './src/lib/rehype-ancore-inglesi.mjs';
 import rehypeSchermate from './src/lib/rehype-schermate.mjs';
 import { LINGUE_PUBBLICATE } from './src/i18n/lingue.ts';
 import { raccogli, riga } from './src/lib/traduzioni.mjs';
+import { dateDaGit, lastmodDi } from './src/lib/lastmod.mjs';
 
 // I link che portano FUORI dal sito si aprono in una scheda nuova; quelli interni no.
 //
@@ -97,6 +98,15 @@ const controlloTraduzioni = {
 // non ne porta, come faceva l'opzione `i18n` dell'integrazione. Non quell'opzione: @astrojs/sitemap 3.7 vuole i valori
 // dei locale di sole lettere e trattini, rifiuta `es-419` con un WARN e non scrive la sitemap (2026-11-24).
 const DIST = fileURLToPath(new URL('./dist/', import.meta.url));
+// Il lastmod di ogni URL che viene da un file di contenuto: la data del suo ultimo commit (src/lib/lastmod.mjs). Le
+// date si leggono una volta sola. In un clone superficiale non sono vere: la sitemap esce senza lastmod.
+const RADICE = fileURLToPath(new URL('./', import.meta.url));
+const DATE_DEI_FILE = dateDaGit(RADICE);
+const PREFISSI_PUBBLICATI = LINGUE_PUBBLICATE.map((l) => l.prefisso).filter(Boolean);
+function voceDellaSitemap(item) {
+  const lastmod = DATE_DEI_FILE && lastmodDi(new URL(item.url).pathname, PREFISSI_PUBBLICATI, DATE_DEI_FILE, RADICE);
+  return alternateDellaSitemap(lastmod ? { ...item, lastmod } : item);
+}
 function alternateDellaSitemap(item) {
   const { pathname } = new URL(item.url);
   const da = LINGUE_PUBBLICATE.find((l) => l.prefisso && l.prefisso === pathname.split('/')[1]);
@@ -130,7 +140,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       filter: (page) => new URL(page).pathname !== '/invite/',
-      serialize: alternateDellaSitemap,
+      serialize: voceDellaSitemap,
     }),
     registrazioneVideo,
     controlloTraduzioni,

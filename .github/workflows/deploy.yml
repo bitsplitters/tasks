@@ -19,6 +19,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+        # Tutta la storia, non l'ultimo commit: il lastmod della sitemap e' la data dell'ultimo commit di ogni pagina
+        # (src/lib/lastmod.mjs). In un clone superficiale ogni file avrebbe la data di quello solo.
+        with:
+          fetch-depth: 0
       # withastro/action@v6 e non v3: il tag v3 passa `node-version: "20"` di default, e Astro 7
       # pretende Node >=22.12 — la build morirebbe qui, dopo il push, cioe' nel punto peggiore per
       # un sito che si pubblica da solo. La v6 usa "24". Verificato leggendo gli action.yml dei due
