@@ -30,8 +30,10 @@ interface Props {
   aperta?: boolean;
   /** I Tips del server, accesi di default (ChannelScene). */
   tips?: boolean;
+  /** La news dell'ultima versione è già letta: More nasce fermo, senza la cometa (i video; ChannelScene). */
+  newsLetta?: boolean;
 }
-const { lista, lingua, aperta = true, tips: conTips = true } = Astro.props;
+const { lista, lingua, aperta = true, tips: conTips = true, newsLetta = false } = Astro.props;
 usaLingua(lingua);
 const inCima = inCimaActivity();
 const pct = avanzamento(lista);
@@ -47,7 +49,7 @@ const notaDiUscita = escape(testo('activity.exit.hint', '\u0000'))
   .replace('\u0000', `<img src="${icona('back')}" alt="" />`);
 ---
 <div class="sc-under" inert>
-  <ChannelScene lista={lista} lingua={lingua} inActivity={aperta} tips={conTips} />
+  <ChannelScene lista={lista} lingua={lingua} inActivity={aperta} tips={conTips} newsLetta={newsLetta} />
 </div>
 <div class="sc-shade" data-k="shade" aria-hidden="true"></div>
 <div class="sc-win" data-k="win" data-open={si(aperta)} data-save="off">
