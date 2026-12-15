@@ -3,6 +3,8 @@
  * Le funzionalità principali (spec 2026-11-15-home-video-e-demo-design.md, §6.2 e §8.4): sei voci con l'emoji del bot,
  * tre colonne sul computer, due sul tablet, una sul telefono. Webhooks porta l'etichetta «Premium», un link ai piani:
  * col piano Free non se ne creano di nuovi (premium.md). Nessun prezzo.
+ * Il titolo di ogni voce porta alla sua pagina della documentazione (15/12, analisi SEO): Google ha scansionato la home
+ * e quasi nient'altro, e i link da qui gli indicano le pagine che contano, col nome della funzione come testo.
  */
 import type { Lingua } from '../../i18n/lingue.ts';
 import { percorso } from '../../i18n/percorsi.ts';
@@ -15,15 +17,17 @@ const tt = traduttore(lingua, 'home');
 interface Voce {
   icona: string;
   chiave: string;
+  /** La pagina della documentazione, in inglese: `percorso` la porta nella lingua della home. */
+  pagina: string;
   premium?: boolean;
 }
 const VOCI: Voce[] = [
-  { icona: 'task_list', chiave: 'liste' },
-  { icona: 'owner', chiave: 'owner' },
-  { icona: 'alertW', chiave: 'promemoria' },
-  { icona: 'single_task', chiave: 'gruppi' },
-  { icona: 'doc', chiave: 'cronologia' },
-  { icona: 'api', chiave: 'webhook', premium: true },
+  { icona: 'task_list', chiave: 'liste', pagina: '/docs/the-task-list/' },
+  { icona: 'owner', chiave: 'owner', pagina: '/docs/owners-and-tags/' },
+  { icona: 'alertW', chiave: 'promemoria', pagina: '/docs/reminders/' },
+  { icona: 'single_task', chiave: 'gruppi', pagina: '/docs/core-concepts/' },
+  { icona: 'doc', chiave: 'cronologia', pagina: '/docs/configuration/' },
+  { icona: 'api', chiave: 'webhook', pagina: '/docs/webhooks/', premium: true },
 ];
 ---
 <section class="h-sec wrap" aria-labelledby="h-features-title">
@@ -34,7 +38,7 @@ const VOCI: Voce[] = [
         <img src={`/icons/${v.icona}.png`} alt="" width="32" height="32" />
         <div>
           <h3>
-            {tt(`funzioni.${v.chiave}.t`)}
+            <a class="h-feat-link" href={percorso(lingua, v.pagina)}>{tt(`funzioni.${v.chiave}.t`)}</a>
             {v.premium && (
               <a class="h-new h-premium" href={percorso(lingua, '/premium/')} aria-label={t(lingua, 'comune.premium.funzione')}>Premium</a>
             )}
