@@ -16,6 +16,7 @@
  * dopo ognuna: la seconda, corta, resta intera su una riga sua (richiesta dell'utente del 15/11).
  */
 import type { Lingua } from '../../i18n/lingue.ts';
+import { percorso } from '../../i18n/percorsi.ts';
 import { traduttore } from '../../i18n/t.ts';
 
 interface Props { lingua: Lingua; }
@@ -71,4 +72,7 @@ const parti = (testo: string) => testo.split(/(\S+-\S+)/);
       ))}
     </tbody>
   </table>
+  {/* Il confronto con gli altri bot (analisi SEO del 15/12, raccomandazione 5, nel repo team-tasks-manager): questa
+      tabella mette TTM accanto a un'app esterna, quella pagina accanto agli altri bot di Discord. */}
+  <p class="h-more"><a class="h-link" href={percorso(Astro.props.lingua, '/compare/discord-to-do-list-bots/')}>{tt('confronto.altri')}</a></p>
 </section>

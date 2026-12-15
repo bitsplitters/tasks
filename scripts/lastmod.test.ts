@@ -32,6 +32,12 @@ test('i file delle pagine: documentazione, casi d\'uso, pagine legali, in ogni l
   ]);
   assert.deepEqual(fileDellaPagina('/privacy/', PREFISSI), ['src/pages/privacy.md']);
   assert.deepEqual(fileDellaPagina('/fr/terms/', PREFISSI), ['src/pages/fr/terms.md']);
+  assert.deepEqual(fileDellaPagina('/compare/discord-to-do-list-bots/', PREFISSI), [
+    'src/pages/compare/discord-to-do-list-bots.md',
+  ]);
+  assert.deepEqual(fileDellaPagina('/es-419/guides/to-do-list-in-discord/', PREFISSI), [
+    'src/pages/es-419/guides/to-do-list-in-discord.md',
+  ]);
 });
 
 test('le pagine fatte di componenti non hanno un file', () => {

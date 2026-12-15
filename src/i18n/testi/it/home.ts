@@ -1,5 +1,5 @@
 // I testi della home in italiano: le stesse chiavi di src/i18n/testi/en/home.ts.
-export const fonte = 'bfbe78a147c3';
+export const fonte = '1ebf7ccb3a1b';
 
 export const testi = {
   'title': 'Team Tasks Manager — bot Discord per liste di task con promemoria',
@@ -33,6 +33,7 @@ export const testi = {
     "Chi prenota lo scrim? Quando si guarda il VOD? L'avete deciso nel canale un'ora fa e adesso è quaranta messaggi più su. Allora qualcuno apre un'altra app e metà del team non la apre mai. Ogni aggiornamento vuol dire uscire da Discord. E tenere allineati due posti diventa un lavoro a parte.",
   'problema.perche':
     "Abbiamo creato TTM perché ci siamo passati. Per questo non c'è una dashboard da visitare né un account da creare: tutto succede in Discord, coi pulsanti e i menu che il tuo team conosce già.",
+  'problema.guida': 'Come fare una to-do list su Discord: quattro modi',
 
   'pilastri.titolo': 'Così abbiamo messo il piano dentro la conversazione.',
   'pilastri.comando': '/crea-lista',
@@ -86,6 +87,7 @@ export const testi = {
   'confronto.5.voce': 'Per iniziare',
   'confronto.5.ttm': 'Aggiungi il bot e scrivi un comando.\nNessun account nuovo.',
   'confronto.5.altra': 'Iscrizioni per tutti e uno strumento nuovo da imparare.',
+  'confronto.altri': 'Come si posiziona TTM rispetto agli altri bot Discord per to-do list',
 
   'demo.titolo': 'Due modi di lavorare. Provali tutti e due.',
   'demo.intro': "L'interfaccia vera, proprio qui.",

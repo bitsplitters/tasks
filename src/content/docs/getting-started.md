@@ -1,7 +1,7 @@
 ---
 title: Getting started
 seoTitle: "Add a To-Do List Bot to Your Discord Server"
-description: Invite the bot, create a list, then tick a task and set a reminder — in the channel or in the Activity.
+description: Invite Team Tasks Manager to your Discord server, create a to-do list with /create-list, then tick a task and set a reminder, in the channel or in the Activity.
 group: Getting started
 order: 1
 ---

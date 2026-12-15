@@ -35,6 +35,7 @@ export const testi = {
     "Who's booking the scrim? When's the VOD review? It was settled in the channel an hour ago, and now it's forty messages up. So someone opens another app, and half the team never does. Every update means leaving Discord, and keeping two places in sync turns into a job of its own.",
   'problema.perche':
     "We built TTM because we lived it. That's why there's no dashboard to visit and no account to create: everything happens in Discord, with the buttons and menus your team already knows.",
+  'problema.guida': 'How to make a to-do list in Discord: four ways',
 
   'pilastri.titolo': 'So we put the plan inside the conversation.',
   'pilastri.comando': '/create-list',
@@ -87,6 +88,7 @@ export const testi = {
   'confronto.5.voce': 'Getting started',
   'confronto.5.ttm': 'Add the bot and type one command.\nNo new accounts.',
   'confronto.5.altra': 'Sign-ups for everyone, and a new tool to learn.',
+  'confronto.altri': 'How TTM compares with other Discord to-do list bots',
 
   'demo.titolo': 'Two ways to work. Try them both.',
   'demo.intro': 'The real interface, right here.',

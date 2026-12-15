@@ -146,3 +146,17 @@ test('una pagina legale in src/pages/it/: link nella lingua e link esterni nella
   assert.match(code, /href="\/it\/gdpr\/#diritti"/);
   assert.match(code, /<span class="sr-only"> \(si apre in una nuova scheda\)<\/span>/);
 });
+
+test('la guida e il confronto in src/pages/<prefisso>/guides/ e compare/: lingua e link della lingua', async () => {
+  const pagine = join(radice, 'pages');
+  mkdirSync(join(pagine, 'de', 'compare'), { recursive: true });
+  const de = join(pagine, 'de', 'compare', 'x.md');
+  writeFileSync(de, '---\ntitle: Vergleich\n---\n\nSiehe [Grenzen](/docs/known-limits/), [hinzufügen](/invite) und [Apollo](https://apollo.fyi/).\n');
+  assert.deepEqual(paginaTradotta(de), { lingua: 'de', prefisso: 'de', inglese: join(pagine, 'compare', 'x.md') });
+  assert.equal(paginaTradotta(join(pagine, 'compare', 'x.md')), null);
+  assert.equal(paginaTradotta(join(pagine, 'de', 'altro', 'x.md')), null);
+  const { code } = await rendi(de);
+  assert.match(code, /href="\/de\/docs\/known-limits\/"/);
+  assert.match(code, /href="\/invite"/);
+  assert.match(code, /<span class="sr-only"> \(/);
+});

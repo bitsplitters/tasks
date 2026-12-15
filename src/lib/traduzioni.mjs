@@ -7,7 +7,8 @@
 // - src/content/docs/<nome>.md        ↔ src/content/traduzioni/<prefisso>/<nome>.md
 // - src/content/use-cases/<nome>.md   ↔ src/content/traduzioni-casi/<prefisso>/<nome>.md
 // - src/pages/<nome>.md (le legali)   ↔ src/pages/<prefisso>/<nome>.md
-// - src/i18n/testi/en/<zona>.ts       ↔ src/i18n/testi/<prefisso>/<zona>.ts (index.ts escluso)
+// - src/pages/compare/<nome>.md       ↔ src/pages/<prefisso>/compare/<nome>.md (e così guides)
+// - src/i18n/testi/en/<zona>.ts      ↔ src/i18n/testi/<prefisso>/<zona>.ts (index.ts escluso)
 //
 // `rapporto` è puro: riceve i file letti e restituisce i problemi. `raccogli` legge il disco. Li usano l'integrazione
 // controllo-traduzioni di astro.config.mjs, scripts/traduzioni.mjs (npm run traduzioni) e scripts/traduzioni.test.ts.
@@ -16,12 +17,14 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { LINGUE } from '../i18n/lingue.ts';
+import { SOTTOCARTELLE } from './lingua-del-file.mjs';
 
 /** Le coppie di cartelle: `inglese` relativa alla radice, `tradotta(prefisso)` idem. */
 export const CARTELLE = [
   { nome: 'docs', inglese: 'src/content/docs', tradotta: (p) => `src/content/traduzioni/${p}`, tipo: 'pagina' },
   { nome: 'use-cases', inglese: 'src/content/use-cases', tradotta: (p) => `src/content/traduzioni-casi/${p}`, tipo: 'pagina' },
   { nome: 'legali', inglese: 'src/pages', tradotta: (p) => `src/pages/${p}`, tipo: 'pagina' },
+  ...SOTTOCARTELLE.map((s) => ({ nome: s, inglese: `src/pages/${s}`, tradotta: (p) => `src/pages/${p}/${s}`, tipo: 'pagina' })),
   { nome: 'testi', inglese: 'src/i18n/testi/en', tradotta: (p) => `src/i18n/testi/${p}`, tipo: 'modulo' },
 ];
 

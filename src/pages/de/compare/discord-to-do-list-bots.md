@@ -1,0 +1,90 @@
+---
+layout: ../../../layouts/Articolo.astro
+title: "Discord-To-do-Listen-Bots im Vergleich"
+seoTitle: "Beste Discord-To-do-Listen-Bots im Vergleich (2026)"
+description: "Ein ehrlicher Vergleich von Discord-Bots für To-do-Listen und Aufgaben: Team Tasks Manager, Todo Bot, To-Do List Bot, Task Manager und Apollo, mit Quellen."
+updated: "Vom Team, das Team Tasks Manager entwickelt. Zuletzt geprüft: 15. Dezember 2026."
+fonte: 6a00d0ccb115
+---
+
+Wir entwickeln Team Tasks Manager (TTM), also sind wir nicht neutral. Wir haben diese Seite trotzdem so geschrieben, dass sie nützt: Sie nennt, wo andere Bots die bessere Wahl sind, und jede Aussage über einen anderen Bot hat eine öffentliche Quelle und ein Datum.
+
+## Die kurze Antwort
+
+Für eine gemeinsame Checkliste, die in einem Kanal lebt, mit Besitzern, Erinnerungen und einem Live-Fenster innerhalb von Discord (einer Activity), ist TTM gemacht. Für eine schnelle Liste mit möglichst wenig Einrichtung reicht Todo Bot oder To-Do List Bot. Für ein vollständiges Projektboard in Discord lohnt sich ein Blick auf Task Manager. Für Termine mit Anmeldung nimm Apollo: Das ist ein Kalender-Bot, kein Aufgaben-Bot.
+
+## Vergleichstabelle
+
+„Ja“ heißt, dass die öffentlichen Seiten des Bots es selbst sagen. „Nicht angegeben“ heißt, dass sie es nicht erwähnen, was kein Beweis ist, dass es fehlt. „Nicht geprüft“ heißt, dass wir es nicht nachgesehen haben.
+
+| Funktion | TTM | Todo Bot | To-Do List Bot | Task Manager | Apollo |
+|---|---|---|---|---|---|
+| Gemeinsame Aufgabenliste in einem Kanal | Ja | Ja | Ja | Ja, als Board | Nicht angegeben |
+| Persönliche Liste | Nein | Teilweise: funktioniert in DMs | Ja | Nicht angegeben | Nicht angegeben |
+| Aufgabe einer Person oder Rolle zuweisen | Ja | Ja | Ja | Ja, an Mitglieder | Nicht angegeben |
+| Mehrere Besitzer bei einer Aufgabe | Ja, mit Premium | Ja (Teams) | Nicht angegeben | Nicht angegeben | Nicht angegeben |
+| Unteraufgaben und Aufgabengruppen | Ja | Nicht angegeben | Nicht angegeben | Projekte und Meilensteine | Nicht angegeben |
+| Erinnerungen an eine Aufgabe | Ja, per Direktnachricht | Nicht angegeben | Nicht angegeben | Ja, für Fristen | Ja, für Termine |
+| Wiederkehrende Erinnerungen | Premium | Nicht angegeben | Nicht angegeben | Wiederkehrende Aufgaben | Ja, für Termine |
+| Fenster innerhalb von Discord (Activity) | Ja | Nein | Nein | Nein | Nicht geprüft |
+| Kalender, Anmeldungen, RSVP | Nein | Nicht angegeben | Nicht angegeben | Nicht angegeben | Ja |
+| Kanban-Spalten | Nein | Nicht angegeben | Nicht angegeben | Ja, auch auf einem Web-Board | Nicht angegeben |
+| Webhook bei Änderung einer Aufgabe | Premium | Nicht angegeben | Nicht angegeben | Nicht angegeben | Nicht angegeben |
+| Sprachen der Oberfläche | 7 | Englisch | Mehrere | 20+ | Nicht angegeben |
+| Liest Nachrichtentext oder Mitgliederliste | Nein | Nein | Mitgliederliste | Mitgliederliste | Nicht geprüft |
+
+Anmerkungen. Die Zeilen zu TTM stammen aus unserer Dokumentation. Die Zeilen zu den anderen Bots stammen von ihren eigenen Seiten, gelesen am 15. Dezember 2026: todo-bot.com, die Seite von To-Do List Bot auf app.xernerx.com, die Seite von Task Manager auf top.gg und apollo.fyi. Die Zeilen zu Activity und Mitgliederliste stammen aus den Flags, die jede App Discord meldet, wie discord.watch sie am 18. November 2026 zeigte. Die einzige Sprache von Todo Bot und sein Limit von 13 Aufgaben pro Liste stammen aus unseren Notizen vom 17. November 2026 und wurden nicht neu gelesen. TTM hat Limits je nach Tarif, aufgelistet auf den Seiten [Premium](/premium/) und [Bekannte Grenzen](/docs/known-limits/).
+
+## Wähle TTM, wenn …
+
+- die Liste in einem Kanal stehen soll, wo alle sie sehen, und sich aktualisiert, sobald jemand ein Kästchen abhakt;
+- Aufgaben einen Besitzer brauchen, und der Besitzer zu einer festgelegten Zeit eine Erinnerung bekommen soll, mit Erledigt und Verschieben in der Nachricht;
+- du die Liste in einem Fenster innerhalb von Discord öffnen und live mit deinem Team daran arbeiten willst (die Activity);
+- du Aufgaben mit Unteraufgaben willst, Klone einer Liste in mehreren Kanälen oder eine in eine Datei exportierte Liste;
+- du einen Bot ohne privilegierte Intents bevorzugst: TTM liest weder Chatnachrichten noch die Mitgliederliste;
+- dein Team nicht zuerst Englisch spricht: Der Bot und die Activity gibt es in sieben Sprachen.
+
+TTM ist nicht die beste Wahl, wenn du eine persönliche Liste in deinen DMs willst, einen Terminkalender oder ein Kanban-Board. Eine Liste fasst höchstens 50 Aufgaben, Unteraufgaben eingeschlossen, und 4.000 Zeichen ([Bekannte Grenzen](/docs/known-limits/)), sehr große Backlogs gehören also woandershin.
+
+## Wähle Todo Bot, wenn …
+
+- du den einfachsten Start willst: ein Befehl, `/list`;
+- du eine ganze Liste oder einzelne Einträge Nutzern, Rollen oder Teams zuweisen und sehen willst, wer was erledigt hat;
+- du ihn auch in Direktnachrichten nutzen willst.
+
+Todo Bot kann weniger: Seine Seite erwähnt keine Erinnerungen, und unsere Notizen vom November 2026 fanden ein Limit von 13 Aufgaben pro Liste und eine Sprache.
+
+## Wähle To-Do List Bot, wenn …
+
+- du sowohl eine persönliche Liste willst, die dir über Server hinweg folgt, als auch Listen für den Server;
+- du Einträge Personen zuweisen musst, in einem Bot, der sich deiner Sprache oder der deines Servers anpasst.
+
+Seine öffentliche Seite führt Umsortieren und Prioritäten als „demnächst“ auf und erwähnt weder Erinnerungen noch Fälligkeitsdaten.
+
+## Wähle Task Manager, wenn …
+
+- du ein Projektboard in Discord brauchst: Spalten, Fristen mit Erinnerungen, wiederkehrende Aufgaben, Kommentare und Dateien, Projekte und Meilensteine;
+- du deine Aufgaben auch auf einem Web-Kanban-Board haben willst, außerhalb von Discord;
+- das Team mit einem größeren Befehlssatz zurechtkommt.
+
+Das ist mehr, als TTM für Projektarbeit bietet.
+
+## Wähle Apollo, wenn …
+
+- du Termine planst: Anmeldungen, Wartelisten, wiederkehrende Termine, Terminerinnerungen, Synchronisierung mit Google Kalender.
+
+Die Seite von Apollo erwähnt keine Aufgabenlisten.
+
+## Auch einen Blick wert
+
+KanbanCord bringt Kanban-Boards nach Discord, für Teams, die in Spalten denken statt in Checklisten. Es ist Open Source.
+
+## So haben wir verglichen
+
+- Wir haben am 15. Dezember 2026 die öffentliche Seite, die Dokumentation oder den Verzeichniseintrag jedes Bots gelesen, ohne Login und ohne private Daten. Wo eine Seite zu einer Funktion nichts sagt, steht in der Tabelle „Nicht angegeben“, nicht „Nein“.
+- Fakten, die wir nicht neu gelesen haben, sind markiert, mit dem Datum unserer früheren Notizen.
+- Wir haben Bots gewählt, denen man begegnet, wenn man in Discord nach To-do-Listen- und Aufgaben-Bots sucht, dazu einen Kalender-Bot, um zu zeigen, wo ein Aufgaben-Bot aufhört.
+- Serverzahlen lassen wir weg: Verzeichnisse zeigen Installationen, nicht Nutzung.
+- Wir aktualisieren diese Seite, wenn sich ein Bot ändert, und nehmen sie vom Netz, wenn sie veraltet. Einen Fehler entdeckt? [Sag es uns](/docs/community/), wir korrigieren ihn.
+
+Neu bei Listen in Discord? Beginne mit [To-do-Liste in Discord erstellen](/guides/to-do-list-in-discord/). Du willst TTM ausprobieren? [Füge es deinem Server hinzu](/invite) oder lies [Loslegen](/docs/getting-started/).

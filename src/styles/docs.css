@@ -295,6 +295,11 @@
 /* ── Le pagine legali ────────────────────────────────────────────────────────────────────────────────── */
 /* La colonna è il testo (36rem) più i margini di lato: così il testo sta al centro. */
 .legal-page { width: 100%; max-width: 41rem; margin: 0 auto; padding: 3rem clamp(1.25rem, 5vw, 2.5rem) 4rem; }
+/* La guida e il confronto (layouts/Articolo.astro): la colonna delle legali un po' più larga, perché le loro tabelle
+   hanno cinque o sei colonne. */
+.article-page { max-width: 47rem; }
+.article-page .prose table { font-size: .9rem; }
+.article-page .prose :is(th, td) { padding: .65rem .8rem; }
 
 /* ── Il telefono e il tablet ─────────────────────────────────────────────────────────────────────────── */
 .docs-menu-toggle { display: none; }

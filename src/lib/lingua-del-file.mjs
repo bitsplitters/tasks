@@ -1,13 +1,18 @@
 // La lingua di un file Markdown, dalla sua cartella (spec 2026-11-19-sito-multilingua-design.md, §4.5 e §8, nel repo
 // team-tasks-manager): le traduzioni stanno in src/content/traduzioni/<prefisso>/ (documentazione) e in
-// src/content/traduzioni-casi/<prefisso>/ (casi d'uso), le pagine legali in src/pages/<prefisso>/. Ogni altro file è
-// inglese. La usano i plugin rehype della lingua, delle ancore, delle note di rilascio e dei link esterni.
+// src/content/traduzioni-casi/<prefisso>/ (casi d'uso), le pagine legali in src/pages/<prefisso>/, la guida e il
+// confronto in src/pages/<prefisso>/guides/ e src/pages/<prefisso>/compare/. Ogni altro file è inglese. La usano i
+// plugin rehype della lingua, delle ancore, delle note di rilascio e dei link esterni.
 import { fileURLToPath } from 'node:url';
 import { linguaDelPrefisso } from '../i18n/lingue.ts';
 
 const CARTELLA = /([\\/])(traduzioni|traduzioni-casi)[\\/]([^\\/]+)[\\/]([^\\/]+)$/;
 const INGLESE = { traduzioni: 'docs', 'traduzioni-casi': 'use-cases' };
-const PAGINA = /([\\/])pages[\\/]([^\\/]+)[\\/]([^\\/]+\.md)$/;
+// Le pagine a sé fuori dalla documentazione (analisi SEO del 15/12, raccomandazioni 3 e 5, nel repo
+// team-tasks-manager) stanno in una sottocartella: src/pages/compare/<nome>.md in inglese,
+// src/pages/<prefisso>/compare/<nome>.md tradotta.
+export const SOTTOCARTELLE = ['compare', 'guides'];
+const PAGINA = new RegExp(`([\\\\/])pages[\\\\/]([^\\\\/]+)[\\\\/]((?:(?:${SOTTOCARTELLE.join('|')})[\\\\/])?[^\\\\/]+\\.md)$`);
 
 /** Il percorso su disco del file che il processore sta rendendo: Astro passa un URL file:. */
 export function percorsoDelFile(file) {

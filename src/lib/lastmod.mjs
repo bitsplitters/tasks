@@ -3,13 +3,15 @@
  * 15/12, raccomandazione 9, nel repo team-tasks-manager). Non la data della build: una data che cambia a ogni
  * pubblicazione Google impara a ignorarla, mentre una data vera fa ripassare prima dalle pagine cambiate.
  *
- * Solo le pagine che vengono da un file di contenuto: documentazione, casi d'uso e pagine legali, in ogni lingua. Le
+ * Solo le pagine che vengono da un file di contenuto: documentazione, casi d'uso, pagine legali, la guida e il
+ * confronto, in ogni lingua. Le
  * home, gli indici, Premium e la beta sono fatti di componenti e moduli di testo: una data presa da lì direbbe poco.
  * Restano senza `lastmod`, che è facoltativo.
  */
 import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
+import { SOTTOCARTELLE } from './lingua-del-file.mjs';
 
 /** Le cartelle da cui vengono le pagine con un file di contenuto. */
 export const CARTELLE = ['src/content', 'src/pages'];
@@ -58,6 +60,9 @@ export function fileDellaPagina(pathname, prefissi) {
   }
   if (parti.length === 1 && ['privacy', 'terms', 'gdpr', 'license'].includes(parti[0])) {
     return [prefisso ? `src/pages/${prefisso}/${parti[0]}.md` : `src/pages/${parti[0]}.md`];
+  }
+  if (parti.length === 2 && SOTTOCARTELLE.includes(parti[0])) {
+    return [prefisso ? `src/pages/${prefisso}/${parti[0]}/${parti[1]}.md` : `src/pages/${parti[0]}/${parti[1]}.md`];
   }
   return [];
 }
