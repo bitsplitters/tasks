@@ -1,11 +1,12 @@
 // Os textos comuns em português do Brasil: as chaves de src/i18n/testi/en/comune.ts. `fonte` é a impressão digital do
 // inglês traduzido (npm run traduzioni -- --firma).
-export const fonte = 'f552d30498a5';
+export const fonte = '801f9bafdd71';
 
 export const testi = {
   'nav.label': 'Site',
   'nav.docs': 'Docs',
   'nav.casi': 'Exemplos',
+  'nav.confronto': 'Comparativo',
   'nav.premium': 'Premium',
   'nav.beta': 'Beta',
   'nav.note': 'Versões',
@@ -35,4 +36,8 @@ export const testi = {
   'premium.funzione': 'Recurso Premium: veja os planos',
   'note.altre': { one: 'mais {n}', other: 'mais {n}' },
   'note.modifiche': { one: '{n} alteração', other: '{n} alterações' },
+  'nf.titolo': 'Página não encontrada',
+  'nf.testo':
+    'Esta página não existe ou mudou de endereço. Pesquise na documentação ou recomece por uma destas páginas.',
+  'nf.home': 'Início',
 } as const;

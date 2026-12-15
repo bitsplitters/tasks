@@ -1,5 +1,6 @@
 ---
 title: The Activity
+seoTitle: "A To-Do List Activity for Discord"
 description: Open a list in a window inside Discord, where your team works on it together and sees every change as it happens.
 group: In the Activity
 place: activity

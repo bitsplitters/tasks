@@ -1,7 +1,8 @@
 ---
 title: "Recordatorios"
+seoTitle: "Recordatorios de tareas en Discord: plazos y repeticiones"
 description: "Asocia un horario a una tarea para que TTM avise a su propietario a tiempo: quién lo recibe, zonas horarias, repeticiones."
-fonte: 6b26278698b3
+fonte: 2aa3374b0080
 ---
 
 Un recordatorio convierte una tarea en algo que te recuerda *a ti*, en lugar de al revés. Lo configuras una vez; TTM se encarga de los avisos. Se añade con **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" />: en el canal, en la segunda fila bajo la lista; en la Activity, en el panel de una tarea.

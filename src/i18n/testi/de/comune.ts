@@ -1,11 +1,12 @@
 // Die gemeinsamen Texte auf Deutsch: die Schlüssel von src/i18n/testi/en/comune.ts. `fonte` ist der Fingerabdruck
 // des übersetzten Englisch (npm run traduzioni -- --firma).
-export const fonte = 'f552d30498a5';
+export const fonte = '801f9bafdd71';
 
 export const testi = {
   'nav.label': 'Seite',
   'nav.docs': 'Docs',
   'nav.casi': 'Beispiele',
+  'nav.confronto': 'Vergleich',
   'nav.premium': 'Premium',
   'nav.beta': 'Beta',
   'nav.note': 'Neues',
@@ -35,4 +36,8 @@ export const testi = {
   'premium.funzione': 'Premium-Funktion: Tarife ansehen',
   'note.altre': { one: '{n} weitere', other: '{n} weitere' },
   'note.modifiche': { one: '{n} Änderung', other: '{n} Änderungen' },
+  'nf.titolo': 'Seite nicht gefunden',
+  'nf.testo':
+    'Diese Seite gibt es nicht oder sie wurde verschoben. Durchsuche die Dokumentation oder starte neu auf einer dieser Seiten.',
+  'nf.home': 'Startseite',
 } as const;

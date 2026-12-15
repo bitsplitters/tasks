@@ -1,7 +1,8 @@
 ---
 title: "Rappels"
+seoTitle: "Rappels de tâches sur Discord : échéances et répétitions"
 description: "Associe un horaire à une tâche pour que TTM prévienne son propriétaire à temps : qui le reçoit, les fuseaux horaires, les répétitions."
-fonte: 6b26278698b3
+fonte: 2aa3374b0080
 ---
 
 Un rappel fait d'une tâche quelque chose qui te rappelle *à toi*, et non l'inverse. Tu le définis une fois, et TTM s'occupe des alertes. Tu en ajoutes un avec **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> : dans le salon, dans la deuxième rangée sous la liste ; dans l'Activity, dans le panneau d'une tâche.

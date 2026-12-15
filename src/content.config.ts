@@ -32,6 +32,9 @@ const docs = defineCollection({
     // Le icone del bot accanto al titolo della pagina (i nomi dei file in public/icons, senza .png): la pagina di una
     // funzione mostra l'immagine che chi legge vede sul pulsante (2026-12-09). Come Premium, viene dalla pagina inglese.
     icons: z.array(z.string()).optional(),
+    // Il <title> della pagina, quando non basta il nome della funzione: le parole che la gente cerca, come nei casi
+    // d'uso (analisi SEO del 15/12, raccomandazione 2, nel repo team-tasks-manager). H1, menu e indice restano su `title`.
+    seoTitle: z.string().optional(),
   }),
 });
 
@@ -45,6 +48,8 @@ const traduzioni = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string().optional(),
+    // Il <title> nella lingua della traduzione, con le parole che si cercano in quella lingua (vedi `docs`).
+    seoTitle: z.string().optional(),
     fonte: z.string().optional(),
   }),
 });

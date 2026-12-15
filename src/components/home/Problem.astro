@@ -5,13 +5,18 @@
  * «Where does this site fit, then?». I testi in src/i18n/testi/<lingua>/home.ts.
  */
 import type { Lingua } from '../../i18n/lingue.ts';
+import { percorso } from '../../i18n/percorsi.ts';
 import { traduttore } from '../../i18n/t.ts';
 
 interface Props { lingua: Lingua; }
-const tt = traduttore(Astro.props.lingua, 'home');
+const { lingua } = Astro.props;
+const tt = traduttore(lingua, 'home');
 ---
 <section class="h-sec wrap h-problem" aria-labelledby="h-problem-title">
   <h2 id="h-problem-title">{tt('problema.titolo')}</h2>
   <p class="h-intro">{tt('problema.intro')}</p>
   <p class="h-why">{tt('problema.perche')}</p>
+  {/* La guida per chi cerca come tenere una lista su Discord (analisi SEO del 15/12, raccomandazione 3, nel repo
+      team-tasks-manager): la home è la pagina che Google ha già, e da qui la trova. */}
+  <p class="h-more"><a class="h-link" href={percorso(lingua, '/guides/to-do-list-in-discord/')}>{tt('problema.guida')}</a></p>
 </section>

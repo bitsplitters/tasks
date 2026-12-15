@@ -14,7 +14,7 @@ Oltre un limite del Free non puoi aggiungere altro, ma niente di ciò che c'è g
 
 \* **Un limite imposto da Discord, non da noi.** È lo stesso su ogni piano: Premium ti permette di *raggiungerlo*, mai di superarlo. Vedi [Limiti noti](/docs/known-limits/).
 
-**Liste in uso — 3 → illimitate.** Tre liste bastano a un piccolo team: una lista di cose da fare, una dei bug, una checklist per il prossimo evento. Raggiungi il limite quando ogni progetto, squadra o riunione vuole la sua lista.
+**Liste in uso — 3 → illimitate.** Tre liste bastano a un piccolo team: una to-do list, una per i bug, una checklist per il prossimo evento. Raggiungi il limite quando ogni progetto, squadra o riunione vuole la sua lista.
 
 **Task per lista — 20 → 50 \*.** Venti task fanno una checklist di lavoro e cinquanta un backlog. Nessun piano va oltre 50, perché un messaggio di Discord può contenere solo pochi menu: vedi [Limiti noti](/docs/known-limits/).
 

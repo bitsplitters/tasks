@@ -9,9 +9,13 @@ import { equivalente, linguaDi, percorso } from '../i18n/percorsi.ts';
 import { SCRIPT_RINVIO } from '../i18n/script-rinvio.ts';
 import { traduttore } from '../i18n/t.ts';
 // `previewTitle`: il titolo della scheda di anteprima, quando quello della pagina porta gia' il nome
-// del sito, che la scheda mostra a parte (og:site_name). `card` ed `embed`: vedi PreviewMeta.
-export interface Props { title: string; description?: string; card?: 'large' | 'small'; previewTitle?: string; embed?: Record<string, unknown>; }
-const { title, description, card, previewTitle, embed } = Astro.props;
+// del sito, che la scheda mostra a parte (og:site_name). `card` ed `embed`: vedi PreviewMeta. `nonTrovata`: la 404
+// (src/pages/404.astro), che GitHub Pages serve a ogni indirizzo inesistente. Niente canonical né hreflang, che
+// punterebbero a /404/ e alle sue copie mai esistite; niente rinvio alla lingua, che porterebbe a un'altra 404; noindex.
+// Niente selettore della lingua né riga di navigazione: sarebbero inglesi per tutti, mentre la pagina mostra gli
+// stessi link nella lingua di chi visita.
+export interface Props { title: string; description?: string; card?: 'large' | 'small'; previewTitle?: string; embed?: Record<string, unknown>; nonTrovata?: boolean; }
+const { title, description, card, previewTitle, embed, nonTrovata = false } = Astro.props;
 // La lingua della pagina viene dal suo indirizzo (spec 2026-11-19-sito-multilingua-design.md, §2, nel repo
 // team-tasks-manager): `/it/…` è italiano, senza prefisso inglese. Da lei la navigazione, il piè di pagina e i link.
 const lingua = linguaDi(Astro.url.pathname);
@@ -25,7 +29,7 @@ const legali = [
 // seconda copia della pagina. /invite non passa da qui: ha il suo canonical, sull'URL OAuth2.
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 // La stessa pagina nelle altre lingue pubblicate, per hreflang (§9): reciproci, più x-default sull'inglese.
-const multilingua = LINGUE_PUBBLICATE.length > 1;
+const multilingua = LINGUE_PUBBLICATE.length > 1 && !nonTrovata;
 const alternate = (codice: Parameters<typeof equivalente>[1]) => new URL(equivalente(Astro.url.pathname, codice), Astro.site).href;
 // Il prefetch delle pagine del sito (guida «improve-next-page-load-performance» di Modern Web Guidance): quando il
 // puntatore si ferma su un link (eagerness moderate), Chrome ed Edge scaricano la pagina, che al click si apre subito.
@@ -46,7 +50,7 @@ const REGOLE_PREFETCH = JSON.stringify({
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   {/* Il rinvio alla lingua di chi visita (§5), prima del tema e per lo stesso motivo: un modulo arriverebbe dopo il
       primo disegno. Con l'inglese solo non serve. */}
-  {TRADOTTE.length > 0 && <script is:inline set:html={SCRIPT_RINVIO} />}
+  {TRADOTTE.length > 0 && !nonTrovata && <script is:inline set:html={SCRIPT_RINVIO} />}
   {/* Il tema, prima del primo disegno (spec 2026-11-19-tema-chiaro-sito-design.md, §3.2, nel repo
       team-tasks-manager): lo scuro, tranne per chi ha scelto il chiaro con lo switch. Inline e in testa, perche'
       un modulo arriverebbe dopo il disegno col lampo del tema sbagliato. Il tema del dispositivo non conta. Senza
@@ -61,7 +65,7 @@ const REGOLE_PREFETCH = JSON.stringify({
     document.querySelector('meta[name="color-scheme"]').content = document.documentElement.dataset.theme;
   </script>
   <title>{title}</title>
-  <link rel="canonical" href={canonical} />
+  {nonTrovata ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
   {multilingua && LINGUE_PUBBLICATE.map((l) => <link rel="alternate" hreflang={l.codice} href={alternate(l.codice)} />)}
   {multilingua && <link rel="alternate" hreflang="x-default" href={alternate('en')} />}
   <PreviewMeta title={previewTitle ?? title} description={description} card={card} embed={embed} lingua={lingua} />
@@ -83,19 +87,24 @@ const REGOLE_PREFETCH = JSON.stringify({
         selettore della lingua (spec 2026-11-19-sito-multilingua-design.md, §6, nel repo team-tasks-manager). Sulla
         riga del marchio nient'altro, a ogni larghezza: lo switch non sta più nel menu della documentazione né nel
         pie' di pagina. */}
-    <div class="site-tools"><ThemeToggle lingua={lingua} /><Selettore lingua={lingua} /></div>
+    <div class="site-tools"><ThemeToggle lingua={lingua} />{!nonTrovata && <Selettore lingua={lingua} />}</div>
   </header>
   {/* La navigazione sta nella seconda riga, in parole, uguale sul telefono e sul desktop (utente, 2026-11-19). Niente
       «Help»: puntava alla risoluzione dei problemi, mentre chi cerca aiuto può voler scrivere allo staff, e il gruppo
       «Help & community» della documentazione ha l'una e l'altra cosa. Sul desktop la riga resta ferma sotto la prima;
-      sul telefono scorre via, e resta ferma solo la prima (global.css). */}
-  <nav class="site-nav" aria-label={tt('nav.label')}>
-    <a href={percorso(lingua, '/docs/')}>{tt('nav.docs')}</a>
-    <a href={percorso(lingua, '/use-cases/')}>{tt('nav.casi')}</a>
-    <a href={percorso(lingua, '/premium/')}>{tt('nav.premium')}</a>
-    <a href={percorso(lingua, '/beta/')}>{tt('nav.beta')}</a>
-    <a href={percorso(lingua, '/docs/release-notes/')}>{tt('nav.note')}</a>
-  </nav>
+      sul telefono scorre via, e resta ferma solo la prima (global.css). «Compare» porta al confronto con gli altri bot
+      (utente, 2026-12-15: «dovremmo renderlo più evidente»; analisi SEO del 15/12, raccomandazione 5, nel repo
+      team-tasks-manager): da ogni pagina, così lo trova anche Google. */}
+  {!nonTrovata && (
+    <nav class="site-nav" aria-label={tt('nav.label')}>
+      <a href={percorso(lingua, '/docs/')}>{tt('nav.docs')}</a>
+      <a href={percorso(lingua, '/use-cases/')}>{tt('nav.casi')}</a>
+      <a href={percorso(lingua, '/compare/discord-to-do-list-bots/')}>{tt('nav.confronto')}</a>
+      <a href={percorso(lingua, '/premium/')}>{tt('nav.premium')}</a>
+      <a href={percorso(lingua, '/beta/')}>{tt('nav.beta')}</a>
+      <a href={percorso(lingua, '/docs/release-notes/')}>{tt('nav.note')}</a>
+    </nav>
+  )}
   <slot />
   <footer class="site-foot">
     <div class="wrap foot-inner">

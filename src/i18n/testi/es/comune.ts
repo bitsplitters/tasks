@@ -1,11 +1,12 @@
 // Los textos comunes en español de España: las claves de src/i18n/testi/en/comune.ts. `fonte` es la huella del inglés
 // traducido (npm run traduzioni -- --firma).
-export const fonte = 'f552d30498a5';
+export const fonte = '801f9bafdd71';
 
 export const testi = {
   'nav.label': 'Sitio',
   'nav.docs': 'Docs',
   'nav.casi': 'Ejemplos',
+  'nav.confronto': 'Comparativa',
   'nav.premium': 'Premium',
   'nav.beta': 'Beta',
   'nav.note': 'Cambios',
@@ -35,4 +36,8 @@ export const testi = {
   'premium.funzione': 'Función Premium: consulta los planes',
   'note.altre': { one: '{n} más', other: '{n} más' },
   'note.modifiche': { one: '{n} cambio', other: '{n} cambios' },
+  'nf.titolo': 'Página no encontrada',
+  'nf.testo':
+    'Esta página no existe o se ha movido. Busca en la documentación o vuelve a empezar desde una de estas páginas.',
+  'nf.home': 'Inicio',
 } as const;

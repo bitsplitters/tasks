@@ -1,5 +1,6 @@
 ---
 title: Owners and tags
+seoTitle: "Assign Tasks on Discord: Owners and Tags"
 description: Who a task belongs to, who it mentions, and the roles TTM creates when several people own a task.
 group: Features
 icons: [owner, tag]
