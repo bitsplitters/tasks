@@ -1,7 +1,28 @@
 ---
-import PreviewMeta from '../components/PreviewMeta.astro';
-import Analytics from '../components/Analytics.astro';
-import { BANNER, PITCH, abs, bannerCard } from '../lib/preview-card';
+import PreviewMeta from '../../components/PreviewMeta.astro';
+import Analytics from '../../components/Analytics.astro';
+import { BANNER, PITCH, abs, bannerCard } from '../../lib/preview-card';
+
+// Un indirizzo d'invito per ogni canale in cui si parla di TTM (2026-12-15, decisione dell'utente): /invite/ per il sito
+// e per tutto il resto, /invite/<canale>/ nei testi scritti per quel canale (un commento su Reddit, la descrizione di un
+// video, una mail alla stampa). Le pagine sono identiche: cambia solo l'indirizzo, che il contatore delle visite registra
+// e che dice quale canale porta chi installa. Il sito di provenienza non basta: le app (Discord, Reddit, YouTube) aprono
+// il browser senza mandarlo, e Cloudflare non registra i parametri dell'indirizzo (`?src=`), solo il percorso. Un
+// canale nuovo è una riga qui sotto; chi c'è già non si toglie, perché i suoi link restano scritti dove sono stati
+// pubblicati. Gli indirizzi per canale non vanno nei pulsanti del sito: quelli portano a /invite/.
+// L'elenco sta dentro getStaticPaths perché Astro la esegue isolata: fuori vedrebbe solo gli import.
+export function getStaticPaths() {
+  const canali = [
+    'reddit', // commenti e post su Reddit
+    'youtube', // descrizioni dei video di TTM su YouTube
+    'creator', // video su Discord fatti da altri
+    'press', // podcast e testate
+    'devto', // articoli su dev.to
+    'jam', // game jam e hackathon
+    'template', // la descrizione del canale #tasks nei modelli di server di TTM
+  ];
+  return [undefined, ...canali].map((canale) => ({ params: { canale } }));
+}
 
 // L'invito del bot vive QUI e in nessun altro posto.
 //
