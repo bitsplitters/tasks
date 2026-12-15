@@ -39,8 +39,8 @@ How to read the table:
 Where the data comes from:
 
 - **TTM:** our documentation.
-- **The other bots:** their own pages, read on December 15, 2026 (todo-bot.com, To-Do List Bot's page on app.xernerx.com, Task Manager's page on top.gg, apollo.fyi).
-- **Activity and member list:** the flags each app declares to Discord, as shown by discord.watch on November 18, 2026.
+- **The other bots:** their own pages, read on December 15, 2026 ([todo-bot.com](https://www.todo-bot.com/), To-Do List Bot's page on [app.xernerx.com](https://app.xernerx.com/bots/todo), Task Manager's page on [top.gg](https://top.gg/bot/602460094940184587), [apollo.fyi](https://apollo.fyi/)).
+- **Activity and member list:** the flags each app declares to Discord, as shown by [discord.watch](https://discord.watch/) on November 18, 2026.
 - **Todo Bot's language and its limit of 13 tasks:** our notes of November 17, 2026, not re-read.
 
 TTM's plan limits are on the [Premium](/premium/) and [Known limits](/docs/known-limits/) pages.
@@ -60,8 +60,8 @@ TTM and Todo Bot work the same way: one command makes the list, then the team cl
 
 Where the data comes from:
 
-- **Commands:** the five most used that each app's page in Discord's App Directory shows, read on December 15, 2026.
-- **How a task is ticked or added:** todo-bot.com, app.xernerx.com and Task Manager's page on top.gg, read the same day.
+- **Commands:** the five most used that each app's page in Discord's App Directory shows ([TTM](https://discord.com/discovery/applications/1531611457152618516), [Todo Bot](https://discord.com/discovery/applications/1344124592616247409), [To-Do List Bot](https://discord.com/discovery/applications/782105629572464652), [Task Manager](https://discord.com/discovery/applications/602460094940184587)), read on December 15, 2026.
+- **How a task is ticked or added:** [todo-bot.com](https://www.todo-bot.com/), [app.xernerx.com](https://app.xernerx.com/bots/todo) and Task Manager's page on [top.gg](https://top.gg/bot/602460094940184587), read the same day.
 - **TTM:** [The list in the channel](/docs/the-task-list/) and [Commands](/docs/commands/#command-names-in-your-language).
 
 ## Choose TTM if…

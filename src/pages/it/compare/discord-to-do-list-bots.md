@@ -4,7 +4,7 @@ title: "I bot Discord per to-do list a confronto"
 seoTitle: "Bot Discord per to-do list a confronto (2026)"
 description: "Un confronto onesto tra i bot Discord per to-do list: Team Tasks Manager, Todo Bot, To-Do List Bot, Task Manager e Apollo, con la fonte di ogni dato."
 updated: "Ultimo aggiornamento: 15 dicembre 2026"
-fonte: e8a276e2d016
+fonte: c1cf76ed2479
 ---
 
 Team Tasks Manager (TTM) è il nostro bot, quindi questo confronto non può essere neutrale. Per renderlo comunque utile, ogni informazione sugli altri bot riporta la fonte pubblica e la data in cui l'abbiamo verificata. Dove un altro bot è la scelta migliore, lo diciamo.
@@ -40,8 +40,8 @@ Come leggere la tabella:
 Da dove vengono i dati:
 
 - **TTM:** la nostra documentazione.
-- **Gli altri bot:** le loro pagine, lette il 15 dicembre 2026 (todo-bot.com, la pagina di To-Do List Bot su app.xernerx.com, quella di Task Manager su top.gg, apollo.fyi).
-- **Activity ed elenco dei membri:** i flag che ogni app dichiara a Discord, come li mostrava discord.watch il 18 novembre 2026.
+- **Gli altri bot:** le loro pagine, lette il 15 dicembre 2026 ([todo-bot.com](https://www.todo-bot.com/), la pagina di To-Do List Bot su [app.xernerx.com](https://app.xernerx.com/bots/todo), quella di Task Manager su [top.gg](https://top.gg/bot/602460094940184587), [apollo.fyi](https://apollo.fyi/)).
+- **Activity ed elenco dei membri:** i flag che ogni app dichiara a Discord, come li mostrava [discord.watch](https://discord.watch/) il 18 novembre 2026.
 - **Lingua e limite di 13 task di Todo Bot:** i nostri appunti del 17 novembre 2026, non ricontrollati.
 
 I limiti dei piani di TTM sono nelle pagine [Premium](/premium/) e [Limiti noti](/docs/known-limits/).
@@ -61,8 +61,8 @@ TTM e Todo Bot funzionano allo stesso modo: con un comando crei la lista, poi il
 
 Da dove vengono i dati:
 
-- **Comandi:** i cinque più usati che la pagina di ogni app mostra nell'App Directory di Discord, letti il 15 dicembre 2026.
-- **Come si spunta e si aggiunge un task:** todo-bot.com, app.xernerx.com e la pagina di Task Manager su top.gg, lette lo stesso giorno.
+- **Comandi:** i cinque più usati che la pagina di ogni app mostra nell'App Directory di Discord ([TTM](https://discord.com/discovery/applications/1531611457152618516), [Todo Bot](https://discord.com/discovery/applications/1344124592616247409), [To-Do List Bot](https://discord.com/discovery/applications/782105629572464652), [Task Manager](https://discord.com/discovery/applications/602460094940184587)), letti il 15 dicembre 2026.
+- **Come si spunta e si aggiunge un task:** [todo-bot.com](https://www.todo-bot.com/), [app.xernerx.com](https://app.xernerx.com/bots/todo) e la pagina di Task Manager su [top.gg](https://top.gg/bot/602460094940184587), lette lo stesso giorno.
 - **TTM:** [La lista nel canale](/docs/the-task-list/) e [Riferimento dei comandi](/docs/commands/#command-names-in-your-language).
 
 ## Scegli TTM se…
