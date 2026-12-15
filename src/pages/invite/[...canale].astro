@@ -21,7 +21,6 @@ export function getStaticPaths() {
     'hashnode', // articoli su Hashnode
     'quarkus', // la storia d'uso su quarkus.io
     'jam', // game jam e hackathon
-    'discord-support', // risposte nei thread del supporto di Discord
   ];
   return [undefined, ...canali].map((canale) => ({ params: { canale } }));
 }
