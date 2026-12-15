@@ -29,6 +29,17 @@ jobs:
       # tag, non la documentazione: il ramo main dell'action dichiara gia' "24" da tempo, quindi
       # guardare li' fa concludere che anche v3 vada bene. Non va bene.
       - uses: withastro/action@v6
+      # Gli URL da segnalare a IndexNow dopo la pubblicazione (scripts/indexnow.mjs): la sitemap ancora online, quella
+      # di prima, contro quella appena costruita. Un errore qui non ferma la pubblicazione: si perde solo la
+      # segnalazione, mentre il crawler passa lo stesso. L'elenco va prima in un file, cosi' un errore a meta' non
+      # lascia in GITHUB_OUTPUT un valore senza il suo delimitatore di chiusura.
+      - id: indexnow
+        continue-on-error: true
+        run: |
+          node scripts/indexnow.mjs elenco https://tasks.bitsplitters.app/sitemap-0.xml dist/sitemap-0.xml > "$RUNNER_TEMP/indexnow.txt"
+          { echo 'urls<<FINE_URL'; cat "$RUNNER_TEMP/indexnow.txt"; echo 'FINE_URL'; } >> "$GITHUB_OUTPUT"
+    outputs:
+      urls: ${{ steps.indexnow.outputs.urls }}
   deploy:
     needs: build
     runs-on: ubuntu-latest
@@ -38,3 +49,15 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+  # A pubblicazione fatta, cosi' il file della chiave e le pagine nuove sono gia' online quando Bing li legge. Se
+  # IndexNow risponde male il job fallisce senza rendere rossa la pubblicazione (continue-on-error).
+  indexnow:
+    needs: [build, deploy]
+    if: needs.build.outputs.urls != ''
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v7
+      - run: node scripts/indexnow.mjs invia
+        env:
+          URLS: ${{ needs.build.outputs.urls }}
