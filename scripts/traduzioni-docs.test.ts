@@ -52,6 +52,7 @@ test('conPrefisso: le pagine prendono il prefisso, i file statici e /invite no',
   assert.equal(conPrefisso('/it/docs/', 'it'), '/it/docs/');
   assert.equal(conPrefisso('/invite', 'it'), '/invite');
   assert.equal(conPrefisso('/invite/', 'it'), '/invite/');
+  assert.equal(conPrefisso('/invite/reddit/', 'it'), '/invite/reddit/');
   assert.equal(conPrefisso('/icons/other.png', 'it'), '/icons/other.png');
   assert.equal(conPrefisso('/premium/premium-it.png', 'it'), '/premium/premium-it.png');
   assert.equal(conPrefisso('/video/home', 'it'), '/video/home');

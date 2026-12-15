@@ -4,7 +4,7 @@
 // - un percorso che finisce con un'estensione (`/icons/other.png`, `/premium/premium-it.png`);
 // - un percorso in una cartella di file statici (`/icons/`, `/screens/`, `/video/`, `/og/`, `/badges/`,
 //   `/premium/premium-`);
-// - /invite/, il passaggio verso Discord, che esiste solo in inglese.
+// - /invite/ e gli indirizzi per canale sotto (/invite/reddit/), il passaggio verso Discord, che esiste solo in inglese.
 // Anche i link dentro l'HTML scritto a mano (i riquadri `<div class="callout">`), che a questo punto della pipeline sono
 // ancora testo grezzo: rehype-raw li trasforma in elementi solo dopo i plugin.
 import { linguaDiUnFile, percorsoDelFile } from './lingua-del-file.mjs';
@@ -17,7 +17,7 @@ export function conPrefisso(href, prefisso) {
   const percorso = href.split(/[?#]/)[0];
   if (/\.[a-z0-9]+$/i.test(percorso)) return href;
   if (STATICHE.some((s) => percorso.startsWith(s))) return href;
-  if (percorso === '/invite' || percorso === '/invite/') return href;
+  if (percorso === '/invite' || percorso.startsWith('/invite/')) return href;
   if (percorso === `/${prefisso}` || percorso.startsWith(`/${prefisso}/`)) return href;
   return `/${prefisso}${href}`;
 }
