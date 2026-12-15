@@ -18,9 +18,8 @@ export function getStaticPaths() {
     'creator', // video su Discord fatti da altri
     'press', // podcast e testate
     'devto', // articoli su dev.to
-    'hashnode', // articoli su Hashnode
-    'quarkus', // la storia d'uso su quarkus.io
     'jam', // game jam e hackathon
+    'template', // la descrizione del canale #tasks nei modelli di server di TTM
   ];
   return [undefined, ...canali].map((canale) => ({ params: { canale } }));
 }
