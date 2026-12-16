@@ -1,7 +1,7 @@
 ---
 title: Von der Nachricht zur Aufgabe
 description: "Mach aus einer Nachricht eine Aufgabe einer Liste oder eine neue Liste, über das Apps-Menü der Nachricht."
-fonte: 63895a854f8b
+fonte: 125bfd8a518b
 ---
 
 Pläne beginnen oft im Chat: Jemand schreibt, was zu tun ist, und die Nachricht rutscht nach oben weg. TTM macht aus dieser Nachricht eine Aufgabe oder eine ganze Liste, ohne dass du sie von Hand abtippst. Klicke die Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, und öffne **Apps**: Dort findest du **Zu einer Liste hinzufügen** und **Neue Liste aus Nachricht**.
@@ -60,7 +60,8 @@ So wird das Formular ausgefüllt:
 
 TTM sagt dir warum, in einer Nachricht, die nur du siehst:
 
-- **Im Kanal gibt es keine Liste.** Erstelle eine mit `/liste-erstellen` oder nutze **Neue Liste aus Nachricht**. In einem Thread gibt es nie eine: Listen leben nicht in Threads.
+- **Im Kanal gibt es keine Liste.** Erstelle eine mit `/liste-erstellen` oder nutze **Neue Liste aus Nachricht**.
+- **Die Nachricht steht in einem Thread.** Listen leben in Textkanälen und im Chat der Sprachkanäle: Füge die Aufgabe über die Liste in ihrem Kanal hinzu.
 - **Die Nachricht hat keinen Text**, nur ein Bild, ein Embed oder einen Sticker.
 - **Die Nachricht ist eine TTM-Liste.** Eine Liste kann keine Aufgabe werden.
 - **Die Liste ist voll**: Für eine weitere Aufgabe ist kein Platz.

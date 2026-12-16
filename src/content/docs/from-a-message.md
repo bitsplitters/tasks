@@ -63,7 +63,8 @@ How the form is filled in:
 
 TTM tells you why, in a message only you can see:
 
-- **There's no list in the channel.** Create one with `/create-list`, or use **New list from message**. A thread never has one: lists don't live in threads.
+- **There's no list in the channel.** Create one with `/create-list`, or use **New list from message**.
+- **The message is in a thread.** Lists live in text channels and in the chat of voice channels: add the task from the list, in its channel.
 - **The message has no text**, only an image, an embed or a sticker.
 - **The message is a TTM list.** A list can't become a task.
 - **The list is full**: there's no room for another task.
