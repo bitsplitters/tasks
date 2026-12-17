@@ -96,7 +96,7 @@ Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno 
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Sigilla** | Conserva nel canale una lista finita come resoconto, senza pulsanti né menu. Vedi [Sigilla](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Elimina** | Elimina la lista **in modo definitivo**. Vedi [Elimina](/docs/list-actions/#delete). |
 
-Sigillare ed eliminare non si possono annullare e il bot ti chiede prima di confermare. Entrambe richiedono *Gestisci messaggi* sul canale: lo stesso permesso che ti permette di eliminare a mano il messaggio della lista.
+Sigillare ed eliminare non si possono annullare e il bot ti chiede prima di confermare. Entrambe richiedono *Gestire messaggi* sul canale: lo stesso permesso che ti permette di eliminare a mano il messaggio della lista.
 
 Senza, queste due voci non ci sono. Guida, Clona lista e Download ci sono per tutti e così Sblocca lista quando la lista è bloccata. News c'è per tutti, quando c'è una novità.
 
@@ -138,7 +138,7 @@ Salvare il modulo sblocca la lista. Chiuderlo con **Annulla** o con la ✕ no, p
 ### Spuntare i task
 
 - Una lista con più di 25 task ha due menu: ognuno mostra anche la posizione del suo ultimo task, per esempio *Spunta task · ...25*.
-- Un task con un proprietario può essere spuntato solo dal suo proprietario e da chi ha *Gestisci messaggi* sul canale: vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task). Un rifiuto arriva solo a chi ha scelto il task.
+- Un task con un proprietario può essere spuntato solo dal suo proprietario e da chi ha *Gestire messaggi* sul canale: vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task). Un rifiuto arriva solo a chi ha scelto il task.
 
 ### Il pannello Altro
 

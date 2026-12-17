@@ -110,6 +110,6 @@ Un messaggio di Discord è limitato a 2000 caratteri, quindi Download non pubbli
 
 ### Sigilla ed Elimina: i permessi
 
-- Nel canale, da **Altro**, sigillare richiede *Gestisci messaggi* sul canale e una lista che qualcuno sta modificando non si può sigillare. Da [`/config lists`](/docs/config-lists/) valgono i permessi di `/config` e un admin può sigillare anche una lista nell'Activity: prima torna nel canale.
+- Nel canale, da **Altro**, sigillare richiede *Gestire messaggi* sul canale e una lista che qualcuno sta modificando non si può sigillare. Da [`/config lists`](/docs/config-lists/) valgono i permessi di `/config` e un admin può sigillare anche una lista nell'Activity: prima torna nel canale.
 - I permessi di Elimina sono gli stessi di [Sigilla](#seal).
 - Da `/config lists`, eliminare una lista nell'Activity la toglie anche a chi ci sta dentro.

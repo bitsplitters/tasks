@@ -44,7 +44,7 @@ Avvia un thread da un messaggio e tieni lì i task del progetto e la discussione
 Un bot può pubblicare la lista come proprio messaggio e modificarla per tutti. Con [Team Tasks Manager](/docs/getting-started/):
 
 - **Scrivi la lista una volta sola.** Digita `/crea-lista`, poi i tuoi task, uno per riga: diventano una checklist nel canale. Gli spazi prima del trattino creano un subtask. Hai già la lista in un messaggio, fissato o no? Fai click destro sul messaggio, apri **App** e scegli **Crea nuova lista da messaggio**.
-- **Chiunque può spuntare un task** dal menu sotto la lista e il messaggio si aggiorna da solo. Un task con un proprietario lo spunta solo lui o chi ha *Gestisci messaggi*.
+- **Chiunque può spuntare un task** dal menu sotto la lista e il messaggio si aggiorna da solo. Un task con un proprietario lo spunta solo lui o chi ha *Gestire messaggi*.
 - **Ogni task può avere un proprietario**, una persona o un ruolo. Chiunque può prendere un task che non ne ha.
 - **I promemoria arrivano in DM** al proprietario del task, nel giorno e all'ora che scegli: una volta sola oppure ricorrenti con Premium.
 - **L'Activity** apre la stessa lista in una finestra dentro Discord, dove più persone la modificano insieme e vedono ogni cambiamento dal vivo.

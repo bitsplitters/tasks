@@ -16,7 +16,7 @@ Un promemoria trasforma un task in qualcosa che ricorda *a te* e non il contrari
 - **Solo un task ancora da fare può averne uno.** Completare un task ferma il suo promemoria: non c'è niente da ripulire dopo.
 - **Il promemoria va al proprietario del task**, con un messaggio diretto se il proprietario è una persona. Se il task non ha ancora un proprietario, **lo diventi tu** quando salvi il promemoria.
 
-  Da quel momento solo tu e chi ha *Gestisci messaggi* sul canale potete spuntare quel task. Per darlo a qualcun altro, imposta il proprietario prima o dopo aver creato il promemoria: vedi [Proprietari e tag](/docs/owners-and-tags/).
+  Da quel momento solo tu e chi ha *Gestire messaggi* sul canale potete spuntare quel task. Per darlo a qualcun altro, imposta il proprietario prima o dopo aver creato il promemoria: vedi [Proprietari e tag](/docs/owners-and-tags/).
 
 - **Togliere il proprietario toglie il promemoria**, perché non resta nessuno a riceverlo.
 

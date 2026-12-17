@@ -114,7 +114,7 @@ TTM non modera. Non ha ban, avvisi, registri dei casi o ticket: li gestiscono un
 
 ### Chi può spuntare un task di proprietà di un ruolo?
 
-Qualsiasi membro del ruolo e chi ha *Gestisci messaggi* sul canale. Tutti gli altri ricevono un rifiuto che vedono solo loro: vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
+Qualsiasi membro del ruolo e chi ha *Gestire messaggi* sul canale. Tutti gli altri ricevono un rifiuto che vedono solo loro: vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
 
 ### Un moderatore può ricevere il promemoria in messaggio diretto?
 

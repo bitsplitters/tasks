@@ -106,4 +106,4 @@ Il 14 marzo 2027 a Chicago l'orologio avanza di un'ora. Ava ha scelto **Giorni**
 
 ### Un raider può spuntare una prova?
 
-No: ogni prova appartiene a Leo. Un raider che ci prova riceve un rifiuto che vede solo lui. Gli ufficiali che gestiscono i messaggi del canale possono, con *Gestisci messaggi*. Vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
+No: ogni prova appartiene a Leo. Un raider che ci prova riceve un rifiuto che vede solo lui. Gli ufficiali che gestiscono i messaggi del canale possono, con *Gestire messaggi*. Vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).

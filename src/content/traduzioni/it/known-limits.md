@@ -61,7 +61,7 @@ Dopo un messaggio rifiutato, TTM se lo ricorda e non riprova con quella persona 
 Quando il proprietario di un task è un ruolo, il promemoria è un messaggio nel canale della lista che menziona il ruolo. Discord trasforma la menzione in una notifica solo in uno di questi casi:
 
 - il ruolo permette a chiunque di menzionarlo: in *Impostazioni del server → Ruoli*, il ruolo può essere menzionato con @ da chiunque;
-- il bot ha il permesso *Menzionare @everyone, @here e tutti i ruoli* nel canale della lista. Il link di invito lo concede.
+- il bot ha il permesso *Menziona @everyone, @here e tutti i ruoli* nel canale della lista. Il link di invito lo concede.
 
 Altrimenti il messaggio compare nel canale e nessuno riceve una notifica. TTM ti avvisa quando imposti un promemoria del genere. Ti avvisa anche quando rendi un ruolo del genere proprietario di un task con un promemoria.
 
@@ -120,9 +120,9 @@ Tutto il resto funziona come in un canale di testo: i pulsanti, le notifiche, i 
 
 Quando la cronologia è accesa accanto a ogni lista, chi crea una lista in un canale vocale riceve un breve messaggio su questo, visibile solo a lui; la lista di prova del Tutorial lo salta. Se ti serve la cronologia, un amministratore può scegliere un canale della cronologia. Oppure crea la lista in un canale di testo, o copiala lì con **Clona**.
 
-In un canale vocale TTM non ha bisogno di *Crea thread pubblici* e *Gestisci webhook*, che servono solo alla cronologia. Gli serve invece *Connettersi*: senza, TTM non può scrivere nella chat del canale vocale.
+In un canale vocale TTM non ha bisogno di *Crea thread pubblici* e *Gestire i webhook*, che servono solo alla cronologia. Gli serve invece *Collegarsi alla chat vocale*: senza, TTM non può scrivere nella chat del canale vocale.
 
-Discord dà *Connettersi* a tutti di default; se il tuo server lo toglie su un canale vocale, concedilo a TTM lì, altrimenti `/crea-lista` ti dice che manca.
+Discord dà *Collegarsi alla chat vocale* a tutti di default; se il tuo server lo toglie su un canale vocale, concedilo a TTM lì, altrimenti `/crea-lista` ti dice che manca.
 
 ---
 
