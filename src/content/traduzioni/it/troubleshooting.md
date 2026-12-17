@@ -19,7 +19,7 @@ Discord mostra ogni comando nella lingua della tua app Discord. In italiano il c
 Controlla questi punti, in quest'ordine:
 
 - **Un pulsante della seconda riga è blu o rosso.** Cliccalo finché è spento. Finché un pulsante è attivo, scegliere un task applica l'azione di quel pulsante. Vedi [Il menu di spunta](/docs/the-task-list/#the-check-selector).
-- **Il task ha un proprietario.** Possono spuntarlo solo il proprietario, i membri del ruolo proprietario e chi ha *Gestisci messaggi* sul canale. Vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
+- **Il task ha un proprietario.** Possono spuntarlo solo il proprietario, i membri del ruolo proprietario e chi ha *Gestire messaggi* sul canale. Vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
 - **Il menu è disattivato.** Qualcuno sta modificando la lista, quindi è bloccata: vedi [Ho premuto Annulla e la lista resta bloccata](#i-pressed-cancel-and-the-list-stays-locked) più sotto.
 - **Il bot dice *Non sei abilitato a usare questa funzione su questo server*.** Il tuo server ha sincronizzato i permessi e per te la lista è in sola lettura. Chiedi a un admin e vedi [Sincronizza permessi](/docs/configuration/#sync-permissions).
 - **La beta è finita e il tuo server è sul piano Free.** Quando tutti i posti del tuo piano sono occupati, una lista fuori da quei posti rifiuta la spunta.
@@ -48,7 +48,7 @@ Clicca **Proprietario** finché diventa blu. Nel menu sotto i pulsanti, con la s
 
 TTM crea un ruolo per quelle persone e lo imposta come proprietario. Nell'Activity, scegli le persone nel pannello del task: vedi [Proprietario](/docs/activity-list/#owner).
 
-È una funzione [Premium](/docs/premium/). Al bot serve il permesso *Gestisci ruoli*: un admin lo concede al ruolo del bot in *Impostazioni del server → Ruoli*, non su un canale. Vedi [Proprietario: una persona, un ruolo o più persone](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
+È una funzione [Premium](/docs/premium/). Al bot serve il permesso *Gestire i ruoli*: un admin lo concede al ruolo del bot in *Impostazioni del server → Ruoli*, non su un canale. Vedi [Proprietario: una persona, un ruolo o più persone](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
 ### Ho eliminato per sbaglio il messaggio della lista
 
@@ -62,7 +62,7 @@ Controlla questi punti, in quest'ordine:
 
 - **Il primo pulsante sotto la lista è ancora Clona lista.** La lista è stata pubblicata prima che arrivasse l'Activity: avrà il pulsante dell'Activity alla sua prossima modifica.
 - **Il pulsante dell'Activity è spento.** Qualcuno sta modificando la lista nel canale. Il pulsante si accende quando la lista viene sbloccata: vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
-- **Il bot dice che ti serve *Usa Activity*.** È un permesso di Discord sul canale e un amministratore del server te lo abilita in *Permessi* del canale.
+- **Il bot dice che ti serve *Usa attività*.** È un permesso di Discord sul canale e un amministratore del server te lo abilita in *Permessi* del canale.
 - **Il bot dice *Non vedo ancora l'Activity*.** La tua app Discord potrebbe non supportare l'Activity. Aggiornala oppure prova un altro dispositivo.
 
 Vedi [Quando la lista non si apre](/docs/activity/#when-the-list-doesnt-open).
@@ -137,11 +137,11 @@ Durante la beta non c'è nessun limite alle liste. Dopo, il piano Free ti lascia
 
 ### Chi può sigillare o eliminare una lista?
 
-Nel pannello **Altro** di una lista, **Sigilla** ed **Elimina** li vedono solo i membri con *Gestisci messaggi* sul canale. In `/config lists` vale la regola di `/config`: di default, i membri con *Gestisci server*. Vedi [Cosa c'è dentro Altro](/docs/the-task-list/#whats-inside-more) e [Chi può aprire /config](/docs/config/#who-can-open-config).
+Nel pannello **Altro** di una lista, **Sigilla** ed **Elimina** li vedono solo i membri con *Gestire messaggi* sul canale. In `/config lists` vale la regola di `/config`: di default, i membri con *Gestire Server*. Vedi [Cosa c'è dentro Altro](/docs/the-task-list/#whats-inside-more) e [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 ### Non trovo il comando `/config`
 
-Di default, solo i membri con il permesso *Gestisci server* vedono `/config`. Un admin può aprirlo al tuo ruolo in *Impostazioni del server → Integrazioni → Team Tasks Manager*. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
+Di default, solo i membri con il permesso *Gestire Server* vedono `/config`. Un admin può aprirlo al tuo ruolo in *Impostazioni del server → Integrazioni → Team Tasks Manager*. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 ### Il bot dice che manca un permesso
 

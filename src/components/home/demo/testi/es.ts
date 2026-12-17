@@ -13,7 +13,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.slct.nudge.self.warning': 'Esta tarea es tuya. Un zumbido sirve para recordarle una tarea a otra persona.',
   'tasklist.slct.nudge.wait.warning': '{0} ya ha recibido un zumbido en esta lista. Podrás enviar otro <t:{1}:R>.',
   'tasklist.slct.nudge.message': '{0}, un zumbido de **{1}** sobre esta tarea..',
-  'tasklist.slct.nudge.embed': '> {1}  *He enviado el zumbido a {2} sobre la siguiente tarea*\n\n{0}',
+  'tasklist.slct.nudge.embed': '> {1}  *he enviado el zumbido a {2} sobre la siguiente tarea*\n\n{0}',
   'config.slct.push.msg': '\n-# Notificación push',
   'tasklist.slct.tag.me': 'Elige una tarea en el menú de arriba para añadirte a sus etiquetas, o elige las etiquetas',
   'tasklist.slct.tag.me.full.error': 'Esta tarea ya tiene 25 etiquetas, el máximo. Para añadirte, primero hay que quitar a alguien.',

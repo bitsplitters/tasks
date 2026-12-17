@@ -13,7 +13,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.slct.nudge.self.warning': 'Cette tâche est à toi. Un Wizz sert à rappeler une tâche à quelqu\'un d\'autre.',
   'tasklist.slct.nudge.wait.warning': '{0} a déjà reçu un Wizz pour cette liste. Tu pourras en envoyer un autre <t:{1}:R>.',
   'tasklist.slct.nudge.message': '{0}, un Wizz de **{1}** à propos de cette tâche..',
-  'tasklist.slct.nudge.embed': '> {1}  *J\'ai envoyé le Wizz à {2} à propos de la tâche suivante*\n\n{0}',
+  'tasklist.slct.nudge.embed': '> {1}  *j\'ai envoyé le Wizz à {2} à propos de la tâche suivante*\n\n{0}',
   'config.slct.push.msg': '\n-# Notification push',
   'tasklist.slct.tag.me': 'Choisis une tâche dans le menu au-dessus pour t\'ajouter à ses tags, ou choisis les tags',
   'tasklist.slct.tag.me.full.error': 'Cette tâche a déjà 25 tags, le maximum. Pour t\'ajouter, il faut d\'abord en retirer un.',

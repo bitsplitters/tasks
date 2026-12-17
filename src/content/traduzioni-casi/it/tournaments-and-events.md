@@ -11,7 +11,7 @@ team:
   guild: Fragline
   zone: Europe/London
   people:
-    - { id: "11839044175621001", name: Mia, username: mia.fragline, color: "#f0b232", about: "Organizzatrice. Ha Gestisci messaggi nel canale dello staff." }
+    - { id: "11839044175621001", name: Mia, username: mia.fragline, color: "#f0b232", about: "Organizzatrice. Ha Gestire messaggi nel canale dello staff." }
     - { id: "11839044175621002", name: Leo, username: leo.casts, color: "#3ba55c", about: "Commentatore." }
     - { id: "11839044175621003", name: Sam, username: sam.casts, color: "#5865f2", about: "Commentatore." }
     - { id: "11839044175621004", name: Noa, username: noa.ref, color: "#e74c3c", about: "Arbitra." }
@@ -93,7 +93,7 @@ week:
   - at: 2026-12-12T14:40
     text: "Mia apre la lista con **Activity** <img class=\"inline-ic\" src=\"/icons/activity.png\" alt=\"\" />, il primo pulsante sotto di essa. Gli arbitri entrano con **Entra nell'Activity** e ognuno spunta la sua partita quando finisce. Zoe è in ritardo: dal pannello di «Partita C», Mia le assegna la partita."
   - at: 2026-12-12T15:35
-    text: "Noa finisce la Partita A e tocca la casella dell'intero «Turno 1». Un fumetto dice di no: spuntare il gruppo spunterebbe anche le partite di Kai e Zoe. Mia potrebbe, con *Gestisci messaggi* sul canale. Aspetta invece: quando Kai spunta la Partita D, l'ultima, il gruppo si spunta da solo."
+    text: "Noa finisce la Partita A e tocca la casella dell'intero «Turno 1». Un fumetto dice di no: spuntare il gruppo spunterebbe anche le partite di Kai e Zoe. Mia potrebbe, con *Gestire messaggi* sul canale. Aspetta invece: quando Kai spunta la Partita D, l'ultima, il gruppo si spunta da solo."
   - at: 2026-12-12T18:45
     text: "Il Team Nova vince la finale. Mia scrive `{{winner=Team Nova}}` in «Pubblicare i risultati» con **Contenuto**, poi spunta il task. Il webhook posta il vincitore in #annunci."
     card: { kind: webhook, webhook: Risultati, task: "8", by: "11839044175621001" }
@@ -116,7 +116,7 @@ TTM non gestisce i tabelloni, non tiene i punteggi e non fa il check-in delle sq
 
 ### Perché Noa non ha potuto spuntare il Turno 1?
 
-Un gruppo si porta dietro i suoi subtask. Spuntarlo avrebbe spuntato le partite di Kai e Zoe: possono farlo solo i loro proprietari, oppure chi ha *Gestisci messaggi* sul canale. Vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
+Un gruppo si porta dietro i suoi subtask. Spuntarlo avrebbe spuntato le partite di Kai e Zoe: possono farlo solo i loro proprietari, oppure chi ha *Gestire messaggi* sul canale. Vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
 
 ### E se nessuno spunta «Chiamare le squadre mancanti»?
 

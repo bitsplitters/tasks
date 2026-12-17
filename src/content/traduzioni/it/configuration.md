@@ -166,7 +166,7 @@ Definisci le regole in *Impostazioni del server → Integrazioni → Team Tasks 
 
 ### Chi può aprirlo
 
-Di default, solo i membri con il permesso *Gestisci server* possono usare `/config app`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
+Di default, solo i membri con il permesso *Gestire Server* possono usare `/config app`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 ### Cronologia e canali vocali
 
@@ -174,7 +174,7 @@ Con **Accanto a ogni lista** le liste nei canali vocali non hanno un thread dell
 
 ### Il canale della cronologia
 
-Quando lo scegli, TTM controlla lì i suoi permessi: *Visualizza canale*, *Crea thread pubblici* e *Gestisci webhook*. Gli serve anche uno dei webhook del canale: Discord ne permette 15 per canale. I canali delle liste non hanno più bisogno dei due permessi dei thread: vedi [I permessi che chiede TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
+Quando lo scegli, TTM controlla lì i suoi permessi: *Visualizzare il canale*, *Crea thread pubblici* e *Gestire i webhook*. Gli serve anche uno dei webhook del canale: Discord ne permette 15 per canale. I canali delle liste non hanno più bisogno dei due permessi dei thread: vedi [I permessi che chiede TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
 
 Se poi il canale viene cancellato, o TTM perde lì un permesso, le azioni sulle liste continuano a funzionare ma non vengono registrate. La cronologia non torna da sola accanto alle liste: un amministratore sceglie un altro canale, o sistema il permesso. Fino ad allora il gruppo della cronologia nel pannello dice cosa manca. TTM pubblica anche un avviso nel canale della cronologia, al massimo una volta l'ora; quando lì non può scrivere, lo dice a chi agisce su una lista, in un messaggio visibile solo a lui. Le azioni perse nel frattempo non si recuperano.
 

@@ -1,7 +1,7 @@
 ---
 title: Dal messaggio al task
 description: "Trasforma un messaggio in un task di una lista, o in una lista nuova, dal menu App del messaggio."
-fonte: 63895a854f8b
+fonte: 125bfd8a518b
 ---
 
 I piani spesso nascono nella chat: qualcuno scrive cosa c'è da fare e il messaggio scorre via. TTM trasforma quel messaggio in un task, o in un'intera lista, senza ricopiarlo a mano. Fai click destro sul messaggio, o tienilo premuto sul telefono, poi apri **App**: lì trovi **Aggiungi a una lista** e **Crea nuova lista da messaggio**.
@@ -60,7 +60,8 @@ Come viene compilata la form:
 
 TTM ti dice perché, in un messaggio che vedi solo tu:
 
-- **Nel canale non c'è nessuna lista.** Creane una con `/crea-lista`, oppure usa **Crea nuova lista da messaggio**. In un thread non ce n'è mai una: le liste non vivono nei thread.
+- **Nel canale non c'è nessuna lista.** Creane una con `/crea-lista`, oppure usa **Crea nuova lista da messaggio**.
+- **Il messaggio è in un thread.** Le liste vivono nei canali di testo e nella chat dei canali vocali: aggiungi il task dalla lista, nel suo canale.
 - **Il messaggio non ha testo**, solo un'immagine, un embed o uno sticker.
 - **Il messaggio è una lista di TTM.** Una lista non può diventare un task.
 - **La lista è piena**: non c'è spazio per un altro task.

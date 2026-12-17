@@ -82,7 +82,7 @@ Durante la beta non c'è nessun limite, quindi nessuna lista è segnata. Come un
 
 ### Chi può aprirlo
 
-Di base solo i membri con il permesso *Gestisci server* possono usare `/config lists`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
+Di base solo i membri con il permesso *Gestire Server* possono usare `/config lists`, come il resto di `/config`. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 ### Le scelte tra le pagine
 
