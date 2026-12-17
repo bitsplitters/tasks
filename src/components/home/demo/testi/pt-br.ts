@@ -13,7 +13,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.slct.nudge.self.warning': 'Esta tarefa é sua. A chamada de atenção serve para lembrar uma tarefa a outra pessoa.',
   'tasklist.slct.nudge.wait.warning': '{0} já recebeu uma chamada de atenção nesta lista. Você poderá mandar outra <t:{1}:R>.',
   'tasklist.slct.nudge.message': '{0}, uma chamada de atenção de **{1}** sobre esta tarefa..',
-  'tasklist.slct.nudge.embed': '> {1}  *Chamei a atenção de {2} sobre a seguinte tarefa*\n\n{0}',
+  'tasklist.slct.nudge.embed': '> {1}  *chamei a atenção de {2} sobre a seguinte tarefa*\n\n{0}',
   'config.slct.push.msg': '\n-# Notificação push',
   'tasklist.slct.tag.me': 'Escolha uma tarefa no menu acima para se adicionar às tags dela, ou escolha as tags',
   'tasklist.slct.tag.me.full.error': 'Esta tarefa já tem 25 tags, o máximo. Para se adicionar, primeiro é preciso remover alguém.',
