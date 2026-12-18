@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Häufige Fragen: schnelle Antworten auf die häufigsten Probleme, jeweils mit einem Link zur Seite, die sie ausführlich erklärt."
-fonte: f17b733b50c9
+fonte: e7380b1d85de
 ---
 
 Such dir unten das Problem heraus, das du hast. Jede Antwort ist kurz und verweist auf die Seite, die sie ausführlich erklärt. Die Probleme sind nach Ort aufgeteilt: [im Kanal](#in-the-channel) und [in der Activity](#in-the-activity).

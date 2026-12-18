@@ -1,7 +1,7 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
 description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: 76e661e20f87
+fonte: d2e2d2d841c2
 ---
 
 Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).

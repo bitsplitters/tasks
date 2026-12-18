@@ -1,7 +1,7 @@
 ---
 title: "Modifier une tâche dans le salon"
 description: "La deuxième rangée de boutons sous la liste — Wizz, Propriétaire, Tag, Rappel et Webhook — avec leurs formulaires et leurs menus."
-fonte: 76e661e20f87
+fonte: d2e2d2d841c2
 ---
 
 La deuxième rangée sous la liste agit sur **une seule tâche à la fois** : un Wizz à son propriétaire, son propriétaire, ses tags, son rappel et son webhook. Cette page montre où cliquer. Ce que fait chaque fonctionnalité, et ses règles : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -40,7 +40,7 @@ Après avoir utilisé **Wizz**, **Propriétaire**, **Tag** ou **Rappel**, le bou
 
 Le **bleu** rappelle tout de suite sa tâche à son propriétaire. Clique sur **Wizz** jusqu'à ce qu'il devienne bleu, puis choisis la tâche dans le menu de cochage, qui ne liste que les tâches avec un propriétaire et pas encore terminées. TTM envoie dans le salon un message qui mentionne le propriétaire, avec le texte de la tâche.
 
-C'est la voie rapide quand un rappel arriverait trop tard et qu'une mention écrite à la main ne dirait pas de quelle tâche tu parles. Cocher puis décocher la tâche pour la faire sonner modifierait la liste et sa timeline : un Wizz ne change rien dans la tâche.
+C'est la voie rapide quand un rappel arriverait trop tard et qu'une mention écrite à la main ne dirait pas de quelle tâche tu parles. Cocher puis décocher la tâche pour la faire sonner modifierait la liste et son historique : un Wizz ne change rien dans la tâche.
 
 **Qui est mentionné :** le propriétaire, qu'il s'agisse d'une personne, d'un rôle ou du rôle créé par TTM pour plusieurs personnes. Ton nom dans le message est du texte simple : il n'avertit personne.
 
@@ -147,7 +147,7 @@ Les webhooks eux-mêmes se créent avec [/config webhook](/docs/config-webhook/)
 - **Une tâche à toi** ne reçoit pas de Wizz : TTM te le dit. Un Wizz sert à rappeler quelque chose à quelqu'un d'autre. Si le propriétaire est un rôle dont tu fais partie, le Wizz part.
 - **Aucune tâche à rappeler :** le bouton reste gris et tu reçois une note. Un Wizz demande une tâche avec un propriétaire, pas encore terminée.
 - **Un rôle que personne ne peut mentionner** dans ce salon n'avertit personne, et TTM te dit comment y remédier.
-- **Le message suit le Mode de notification.** Comme les autres notifications, il est nettoyé selon le [Mode de notification](/docs/configuration/#notification-mode), mais pas tant que sa tâche est ouverte : il part quand la tâche est cochée ou supprimée, ou quand la liste est réécrite, par exemple avec Mise à jour groupée. Il part même avec *Notifications désactivées*, car le Wizz est l'action elle-même. Avec la timeline allumée, une ligne dans le fil de la liste dit qui a envoyé un Wizz à qui.
+- **Le message suit le Mode de notification.** Comme les autres notifications, il est nettoyé selon le [Mode de notification](/docs/configuration/#notification-mode), mais pas tant que sa tâche est ouverte : il part quand la tâche est cochée ou supprimée, ou quand la liste est réécrite, par exemple avec Mise à jour groupée. Il part même avec *Notifications désactivées*, car le Wizz est l'action elle-même. Avec l'historique activé, une ligne dans le fil de la liste dit qui a envoyé un Wizz à qui.
 - **Qui peut l'utiliser :** celui qui peut utiliser la deuxième rangée, avec les mêmes permissions.
 
 ### Règles du propriétaire

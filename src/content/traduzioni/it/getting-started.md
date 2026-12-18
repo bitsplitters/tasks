@@ -2,7 +2,7 @@
 title: Per iniziare
 seoTitle: "Aggiungi un bot per to-do list al tuo server Discord"
 description: Invita Team Tasks Manager nel tuo server Discord, crea una to-do list con /crea-lista, poi spunta un task e imposta un promemoria, nel canale o nell'Activity.
-fonte: b94339cf1320
+fonte: dcd21329dd58
 ---
 
 Team Tasks Manager (TTM) permette al tuo team di condividere e gestire i task **senza uscire da Discord**. Questa pagina ti porta da zero a una lista funzionante: la crei, spunti un task, imposti un promemoria.

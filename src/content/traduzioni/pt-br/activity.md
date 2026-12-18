@@ -2,7 +2,7 @@
 title: "A Activity"
 seoTitle: "Uma lista de tarefas como Activity do Discord"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: 2d343d8523ac
+fonte: 6b0aec395f74
 ---
 
 Experimente o modo Activity: mais fluido e livre dos limites dos canais de texto, ideal para sessões de trabalho mais longas ou colaborativas.
@@ -75,7 +75,7 @@ No canto superior direito, aqui e em cada lista, **News** <img class="inline-ic"
 
 A lista também volta 30 segundos depois que a última pessoa sai, inclusive fechando a janela ou bloqueando o celular. **Sair** e **Início** fazem isso na hora.
 
-Depois vem um **resumo**, uma linha por mudança com quem a fez: no canal como diz o seu [Modo de notificação](/docs/configuration/#notification-mode), e completo no tópico da [timeline de atividades](/docs/configuration/#history-tracking). Ele usa o idioma de quem levou a lista para a Activity.
+Depois vem um **resumo**, uma linha por mudança com quem a fez: no canal como diz o seu [Modo de notificação](/docs/configuration/#notification-mode), e completo no tópico do [histórico de atividades](/docs/configuration/#history-tracking). Ele usa o idioma de quem levou a lista para a Activity.
 
 ## O que fica no canal
 

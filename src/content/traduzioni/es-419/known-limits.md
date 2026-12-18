@@ -1,7 +1,7 @@
 ---
 title: "Límites conocidos"
 description: "Los topes de listas, tareas, recordatorios y más: la mayoría vienen de Discord, y cómo trabajar dentro de ellos."
-fonte: 6eeea00ec0c4
+fonte: a15276d097bb
 ---
 
 Team Tasks Manager funciona por completo dentro de Discord, así que la mayoría de los límites de abajo no son una decisión de TTM. Vienen de Discord. Por ejemplo: cuánto puede durar un mensaje, cuántos menús caben en un mensaje. Cuando un límite es de Discord, lo decimos.
@@ -114,7 +114,7 @@ Para trabajar en una lista de otro canal, ve a ese canal y presiona **Activity**
 
 ## Canales de voz
 
-Las listas también funcionan en el chat de un canal de voz, con una diferencia: junto a ellas no hay [historial de actividad](#the-activity-timeline), porque Discord no permite hilos en los canales de voz. Para darles un historial, elige un canal del historial en [`/config app`](/docs/configuration/#history-tracking): allí van los hilos de todas las listas, canales de voz incluidos.
+Las listas también funcionan en el chat de un canal de voz, con una diferencia: junto a ellas no hay [historial de actividad](#the-activity-history), porque Discord no permite hilos en los canales de voz. Para darles un historial, elige un canal del historial en [`/config app`](/docs/configuration/#history-tracking): allí van los hilos de todas las listas, canales de voz incluidos.
 
 Todo lo demás funciona como en un canal de texto: los botones, las notificaciones, los recordatorios, la [Activity](/docs/activity/), **Clonar**, **Descargar**, **Sellar** y **Eliminar**.
 
