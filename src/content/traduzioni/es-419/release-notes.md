@@ -1,10 +1,27 @@
 ---
 title: "Notas de la versión"
 description: "Las novedades de Team Tasks Manager, de la más reciente a la más antigua."
-fonte: 05a982d6d392
+fonte: 269fa6ad1d48
 ---
 
 Aquí está cada cambio que ves en Discord, del más reciente al más antiguo. Cada entrada enlaza a la página que lo explica.
+
+## 2.10.1 — La Activity y el canal, corregidos
+
+Released 2026-12-18
+
+- **La Activity abierta va a la lista** — con la Activity ya abierta en el canal, **Activity** bajo una lista, o **Entrar a la Activity**, lleva tu ventana a esa lista. Antes no cambiaba nada, y a los 30 segundos TTM decía que aún no veía la Activity. Consulta [Abrir una lista en la Activity](/docs/activity/#open-a-list-in-the-activity).
+- **Donde Discord no ofrece la Activity** — el mensaje de TTM te llega aunque Discord pierda la primera respuesta: antes solo veías el error de Discord sobre una interacción fallida. Consulta [Cuando la lista no se abre](/docs/activity/#when-the-list-doesnt-open).
+- **Dos cuentas en un mismo navegador** — en la Activity cada cuenta entra como sí misma. Con dos cuentas de Discord del mismo servidor en el mismo navegador, la segunda entraba como la primera y guardaba en su nombre. Consulta [Abrir una lista en la Activity](/docs/activity/#open-a-list-in-the-activity).
+- **El zumbido en la Activity, en tu propia tarea** — el botón está gris en una tarea tuya, también cuando estás entre las personas de un rol creado por TTM. Antes parecía encendido y solo el bot lo rechazaba. Consulta [Quién puede recibir un Zumbido](/docs/activity-list/#who-can-be-nudged).
+- **El zumbido con el estado mantenido** — con [Mantener el estado tras la selección](/docs/configuration/#keep-the-state-after-a-selection) activado, **Zumbido** sigue azul después de cada zumbido: puedes enviar otro enseguida a otra persona. Consulta [Zumbido](/docs/channel-tasks/#nudge).
+- **Un rol que nadie puede mencionar** — un zumbido a ese rol ya no inicia la espera de 30 minutos: en cuanto el rol se pueda mencionar, puedes enviarle otro enseguida. Consulta [Reglas del zumbido](/docs/channel-tasks/#nudge-rules).
+- **Una lista no se vacía por error** — **Actualización en bloque** guardada sin ninguna tarea da un aviso, te devuelve lo que habías escrito y desbloquea la lista. Antes la lista se guardaba vacía: recibías un error interno y desde entonces cada marca fallaba. Para eliminar una lista, usa **Más → Eliminar**. También en `/crear-lista` una lista necesita al menos una tarea. Consulta [Actualización en bloque](/docs/the-task-list/#bulk-update).
+- **El segundo Enviar guarda** — cuando Discord deja abierto el formulario de **Actualización en bloque** después de **Enviar**, porque la primera respuesta llegó tarde, un segundo **Enviar** guarda. Antes TTM decía que el formulario era demasiado antiguo. Consulta [Actualización en bloque](/docs/the-task-list/#bulk-update).
+- **Los formularios se abren limpios** — **Clonar**, la nueva fecha de **Reabrir todo** y el formulario del recordatorio muestran cada vez los valores de TTM. Discord volvía a poner lo que habías escrito en un formulario cerrado con **Cancelar**. Consulta [Clonar](/docs/list-actions/#clone).
+- **Títulos con una mención** — una lista con `@everyone`, `@here` o una mención en el título mantiene su enlace en las notificaciones, en el historial y en `/config lists`. Antes la línea mostraba los corchetes y la dirección.
+- **Un webhook nuevo conserva su nombre** — cuando creas un webhook con `/config webhook`, las sugerencias proponen el nombre que escribiste: Intro ya no lo cambia por un webhook existente. Consulta [Crear un webhook](/docs/config-webhook/#creating-a-webhook).
+- **El Tutorial termina con una lección que puedes hacer** — sin *Gestionar mensajes*, la última lección te invita a escribir tu propia lista, en lugar de pedirte que elimines la lista de práctica desde **Más**, donde **Eliminar** solo lo ve quien tiene el permiso. Consulta [Tutorial](/docs/getting-started/#2-create-your-first-list).
 
 ## 2.10.0 — Todas tus listas de un vistazo
 

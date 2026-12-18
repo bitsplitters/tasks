@@ -25,7 +25,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.btn.nudge.none.warning': "No task to nudge. A nudge goes to a task with an owner that isn't done yet.",
   'tasklist.slct.nudge.self.warning': 'This task is yours. A nudge reminds someone else of their task.',
   'tasklist.slct.nudge.wait.warning': '{0} already got a nudge for this list. You can send another one <t:{1}:R>.',
-  'tasklist.slct.nudge.message': '{0}, a nudge from **{1}** about this task..',
+  'tasklist.slct.nudge.message': '{0}, a nudge from **{1}** about this task…',
   'tasklist.slct.nudge.embed': '> {1}  *I sent the nudge to {2} about the following task*\n\n{0}',
   'config.slct.push.msg': '\n-# Push notification',
   // I tag
@@ -313,7 +313,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'addtolist.name': 'Add to a list',
   // L'aggiunta la dice la notifica nel canale (dall'8/12 niente conferma a chi agisce): la frase e il testo push
   'addtolist.log': '> *I added the following task from a message:*',
-  'addtolist.log.push': '{0}: I added a task from a message..',
+  'addtolist.log.push': '{0}: I added a task from a message…',
   'listfrommessage.name': 'New list from message',
   'tasklist.modal.create.title': 'Create your activities list',
   'tasklist.modal.create.txt.title.label': 'List Title',

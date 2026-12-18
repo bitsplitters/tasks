@@ -1,10 +1,27 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: 05a982d6d392
+fonte: 269fa6ad1d48
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
+
+## 2.10.1 — L'Activity et le salon, corrigés
+
+Released 2026-12-18
+
+- **L'Activity ouverte va à la liste** — quand l'Activity est déjà ouverte dans le salon, **Activity** sous une liste, ou **Rejoindre l'Activity**, amène ta fenêtre sur cette liste. Avant, rien ne changeait, et au bout de 30 secondes TTM disait ne pas encore voir l'Activity. Voir [Ouvrir une liste dans l'Activity](/docs/activity/#open-a-list-in-the-activity).
+- **Là où Discord ne propose pas l'Activity** — le message de TTM t'arrive même quand Discord perd la première réponse : avant, tu ne voyais que l'erreur de Discord sur une interaction échouée. Voir [Quand la liste ne s'ouvre pas](/docs/activity/#when-the-list-doesnt-open).
+- **Deux comptes dans un même navigateur** — dans l'Activity, chaque compte entre en tant que lui-même. Avec deux comptes Discord du même serveur dans le même navigateur, le second entrait comme le premier et enregistrait en son nom. Voir [Ouvrir une liste dans l'Activity](/docs/activity/#open-a-list-in-the-activity).
+- **Le Wizz dans l'Activity, sur ta propre tâche** — le bouton est gris sur une tâche à toi, même quand tu fais partie des personnes d'un rôle créé par TTM. Avant, il semblait actif et seul le bot refusait. Voir [Qui peut recevoir un Wizz](/docs/activity-list/#who-can-be-nudged).
+- **Le Wizz avec l'état conservé** — avec [Conserver l'état après la sélection](/docs/configuration/#keep-the-state-after-a-selection) activé, **Wizz** reste bleu après chaque Wizz : tu peux tout de suite en envoyer un à quelqu'un d'autre. Voir [Wizz](/docs/channel-tasks/#nudge).
+- **Un rôle que personne ne peut mentionner** — un Wizz à ce rôle ne lance plus l'attente de 30 minutes : dès que le rôle peut être mentionné, tu peux lui en renvoyer un tout de suite. Voir [Règles du Wizz](/docs/channel-tasks/#nudge-rules).
+- **Une liste ne se vide jamais par erreur** — **Mise à jour groupée** enregistrée sans aucune tâche donne un avertissement, te rend ce que tu avais écrit et déverrouille la liste. Avant, la liste était enregistrée vide : tu recevais une erreur interne, puis chaque coche échouait. Pour supprimer une liste, utilise **Autre → Supprimer**. Dans `/creer-liste` aussi, une liste demande au moins une tâche. Voir [Mise à jour groupée](/docs/the-task-list/#bulk-update).
+- **Le second Envoyer enregistre** — quand Discord laisse ouvert le formulaire de **Mise à jour groupée** après **Envoyer**, parce que la première réponse est arrivée en retard, un second **Envoyer** enregistre. Avant, TTM disait que le formulaire était trop ancien. Voir [Mise à jour groupée](/docs/the-task-list/#bulk-update).
+- **Les formulaires s'ouvrent à neuf** — **Cloner**, la nouvelle date de **Tout rouvrir** et le formulaire du rappel montrent à chaque fois les valeurs de TTM. Discord remettait ce que tu avais tapé dans un formulaire fermé avec **Annuler**. Voir [Cloner](/docs/list-actions/#clone).
+- **Titres avec une mention** — une liste avec `@everyone`, `@here` ou une mention dans son titre garde son lien dans les notifications, dans l'historique et dans `/config lists`. Avant, la ligne montrait les crochets et l'adresse.
+- **Un nouveau webhook garde son nom** — quand tu crées un webhook avec `/config webhook`, les suggestions proposent le nom que tu as tapé : Entrée ne le remplace plus par un webhook existant. Voir [Créer un webhook](/docs/config-webhook/#creating-a-webhook).
+- **Le Tutoriel finit par une leçon que tu peux faire** — sans *Gérer les messages*, la dernière leçon t'invite à écrire ta propre liste, au lieu de te demander de supprimer la liste d'entraînement depuis **Autre**, où seuls ceux qui ont la permission voient **Supprimer**. Voir [Tutoriel](/docs/getting-started/#2-create-your-first-list).
 
 ## 2.10.0 — Toutes tes listes en un coup d'œil
 

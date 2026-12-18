@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Questions fréquentes : des réponses rapides aux problèmes les plus courants, chacune avec un lien vers la page qui l'explique en entier."
-fonte: f17b733b50c9
+fonte: e7380b1d85de
 ---
 
 Trouve ci-dessous le problème que tu rencontres. Chaque réponse est courte et renvoie à la page qui l'explique en entier. Les problèmes de la liste sont répartis par endroit : [dans le salon](#in-the-channel) et [dans l'Activity](#in-the-activity).
@@ -52,7 +52,7 @@ C'est une fonctionnalité [Premium](/docs/premium/). Le bot a besoin de la permi
 
 ### J'ai supprimé le message de la liste par erreur
 
-Les données de la liste sont toujours dans TTM et ses rappels continuent d'arriver. Lance `/config lists` et appuie sur le bouton de cette liste jusqu'à ce qu'il soit bleu (**régénérer**). Appuie ensuite sur **Appliquer** et confirme. TTM publie à nouveau la liste dans son salon, avec le même contenu et la même timeline. Voir [Régénérer](/docs/config-lists/#regenerate).
+Les données de la liste sont toujours dans TTM et ses rappels continuent d'arriver. Lance `/config lists` et appuie sur le bouton de cette liste jusqu'à ce qu'il soit bleu (**régénérer**). Appuie ensuite sur **Appliquer** et confirme. TTM publie à nouveau la liste dans son salon, avec le même contenu et le même historique. Voir [Régénérer](/docs/config-lists/#regenerate).
 
 ## Dans l'Activity
 

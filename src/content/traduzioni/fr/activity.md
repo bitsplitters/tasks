@@ -2,7 +2,7 @@
 title: "L'Activity"
 seoTitle: "Une liste de tâches en Activity Discord"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 2d343d8523ac
+fonte: 9b24071569d3
 ---
 
 Essaie le mode Activity : plus fluide et libéré des limites des salons textuels, idéal pour les sessions de travail longues ou collaboratives.
@@ -27,6 +27,8 @@ Le Lanceur d'applications et l'appel vocal ouvrent l'accueil du salon, avec tout
 </picture>
 
 Appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, le premier bouton de la [première rangée](/docs/the-task-list/#row-1--acts-on-the-whole-list), dans un salon textuel ou dans le chat d'un salon vocal. Une liste plus ancienne reçoit le bouton la première fois qu'elle change.
+
+Si l'Activity est déjà ouverte dans ce salon, **Activity**, ou **Rejoindre l'Activity**, amène sur la liste la fenêtre que tu as ouverte. Une liste où tu étais seul retourne dans le salon, comme avec **Accueil**.
 
 ## Rejoindre les autres
 
@@ -75,7 +77,7 @@ En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src
 
 La liste retourne aussi 30 secondes après le départ de la dernière personne, y compris en fermant la fenêtre ou en verrouillant le téléphone. **Quitter** et **Accueil** le font tout de suite.
 
-Ensuite, un **récapitulatif** suit, une ligne par changement avec la personne qui l'a fait : dans le salon comme l'indique ton [Mode de notification](/docs/configuration/#notification-mode), et en entier dans le fil de la [timeline de l'activité](/docs/configuration/#history-tracking). Il utilise la langue de la personne qui a emmené la liste dans l'Activity.
+Ensuite, un **récapitulatif** suit, une ligne par changement avec la personne qui l'a fait : dans le salon comme l'indique ton [Mode de notification](/docs/configuration/#notification-mode), et en entier dans le fil de l'[historique d'activité](/docs/configuration/#history-tracking). Il utilise la langue de la personne qui a emmené la liste dans l'Activity.
 
 ## Ce qui reste dans le salon
 
@@ -103,6 +105,7 @@ Le bouton suit les règles du reste de la liste, comme les [permissions synchron
 
 - sans la permission Discord *Utiliser les Activités* sur le salon, qu'un administrateur accorde dans les *Permissions* du salon ;
 - tant que la base de données ne répond pas ;
+- là où Discord ne propose pas l'Activity dans ta région : la liste continue de marcher dans le salon ;
 - tant que quelqu'un modifie la liste dans le salon : voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked) ;
 - quand ton offre n'a plus de place libre : voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work).
 

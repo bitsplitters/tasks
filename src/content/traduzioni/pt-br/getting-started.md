@@ -2,7 +2,7 @@
 title: "Primeiros passos"
 seoTitle: "Adicione um bot de lista de tarefas ao seu servidor do Discord"
 description: "Convide o Team Tasks Manager ao seu servidor, crie uma lista com /criar-lista, depois marque uma tarefa e defina um lembrete, no canal ou na Activity."
-fonte: b94339cf1320
+fonte: dcd21329dd58
 ---
 
 O Team Tasks Manager (TTM) permite que sua equipe compartilhe e gerencie tarefas **sem sair do Discord**. Esta página leva você do zero a uma lista funcionando: criá-la, marcar uma tarefa, definir um lembrete.
@@ -13,7 +13,7 @@ O Team Tasks Manager (TTM) permite que sua equipe compartilhe e gerencie tarefas
 
 <p><a class="btn" href="/invite">Adicionar ao Discord</a></p>
 
-Esse botão convida o Team Tasks Manager para o seu servidor. Mantenha as permissões que ele pede: o TTM precisa delas para publicar listas, executar lembretes e escrever a timeline. Se você pular uma, o bot diz exatamente qual permissão está faltando quando precisar dela. Para que serve cada permissão: [As permissões que o TTM pede](/docs/core-concepts/#the-permissions-ttm-asks-for).
+Esse botão convida o Team Tasks Manager para o seu servidor. Mantenha as permissões que ele pede: o TTM precisa delas para publicar listas, executar lembretes e manter o histórico. Se você pular uma, o bot diz exatamente qual permissão está faltando quando precisar dela. Para que serve cada permissão: [As permissões que o TTM pede](/docs/core-concepts/#the-permissions-ttm-asks-for).
 
 ## 2. Crie sua primeira lista
 

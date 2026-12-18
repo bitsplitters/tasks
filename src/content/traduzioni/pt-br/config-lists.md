@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Veja todas as listas do servidor, sele ou exclua as que você já terminou, ou traga de volta uma cuja mensagem foi excluída por engano."
-fonte: eb60506fb4a2
+fonte: 8c08e8f26da9
 ---
 
 Execute o comando:
@@ -47,7 +47,7 @@ Publica a lista de novo, no canal original, com o mesmo conteúdo: tarefas, prop
 
 Três coisas que vale saber:
 
-- **a timeline de atividades acompanha a lista.** A mensagem nova reutiliza o mesmo tópico, então o histórico fica onde estava e nada fica órfão;
+- **o histórico de atividades acompanha a lista.** A mensagem nova reutiliza o mesmo tópico, então o histórico fica onde estava e nada fica órfão;
 - **a mensagem antiga é removida** se ainda existir. É de propósito: uma mensagem deixada para trás ainda tem botões funcionando. Apertá-los faria o bot reconstruir a lista uma segunda vez, deixando duas listas que se afastam uma da outra;
 - **regenerar conta como trabalhar na lista.** Uma lista que já ocupa uma das vagas do seu plano a mantém. Uma lista sem vaga precisa de uma livre, ou acaba no resumo entre as não realizadas.
 
@@ -60,7 +60,7 @@ Para uma lista que você já terminou, mas quer guardar como registro. A lista *
 - ela libera a vaga dela no seu plano;
 - ela não aparece mais neste painel, porque os dados dela saem do TTM.
 
-A timeline de atividades fica onde está, ao lado da lista ou no [canal do histórico](/docs/configuration/#history-tracking). Selar não pode ser desfeito: se você pode querer reutilizar a lista, baixe-a antes de selá-la.
+O histórico de atividades fica onde está, ao lado da lista ou no [canal do histórico](/docs/configuration/#history-tracking). Selar não pode ser desfeito: se você pode querer reutilizar a lista, baixe-a antes de selá-la.
 
 É a mesma selagem que você obtém com **Selar** no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista.
 

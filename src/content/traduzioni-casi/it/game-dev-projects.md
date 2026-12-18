@@ -117,4 +117,4 @@ No. Il webhook è stato creato con `evento:completamento`, quindi lo fa scattare
 
 ### Un tester può spuntare il playtest?
 
-Sì: il task appartiene a @Tester, quindi può spuntarlo qualsiasi membro del ruolo. Può farlo anche Ava, con *Gestisci messaggi* sul canale. Vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
+Sì: il task appartiene a @Tester, quindi può spuntarlo qualsiasi membro del ruolo. Può farlo anche Ava, con *Gestire messaggi* sul canale. Vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).

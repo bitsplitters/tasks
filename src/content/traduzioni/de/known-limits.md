@@ -1,7 +1,7 @@
 ---
 title: "Bekannte Grenzen"
 description: "Die Obergrenzen für Listen, Aufgaben, Erinnerungen und mehr: Die meisten kommen von Discord selbst, und so arbeitest du damit."
-fonte: 6eeea00ec0c4
+fonte: a15276d097bb
 ---
 
 Team Tasks Manager arbeitet komplett innerhalb von Discord, deshalb sind die meisten Grenzen unten nicht die Entscheidung von TTM. Sie kommen von Discord selbst. Zum Beispiel: wie lang eine Nachricht sein darf, wie viele Menüs in eine Nachricht passen. Wo eine Grenze von Discord kommt, sagen wir es dazu.
@@ -114,7 +114,7 @@ Um an einer Liste aus einem anderen Kanal zu arbeiten, geh in diesen Kanal und d
 
 ## Sprachkanäle
 
-Listen funktionieren auch im Chat eines Sprachkanals, mit einem Unterschied: Neben ihnen gibt es keinen [Aktivitätsverlauf](#the-activity-timeline), weil Discord in Sprachkanälen keine Threads erlaubt. Um ihnen einen Verlauf zu geben, wähle einen Verlaufskanal in [`/config app`](/docs/configuration/#history-tracking): Dorthin gehen die Threads aller Listen, Sprachkanäle eingeschlossen.
+Listen funktionieren auch im Chat eines Sprachkanals, mit einem Unterschied: Neben ihnen gibt es keinen [Aktivitätsverlauf](#the-activity-history), weil Discord in Sprachkanälen keine Threads erlaubt. Um ihnen einen Verlauf zu geben, wähle einen Verlaufskanal in [`/config app`](/docs/configuration/#history-tracking): Dorthin gehen die Threads aller Listen, Sprachkanäle eingeschlossen.
 
 Alles andere funktioniert wie in einem Textkanal: die Buttons, Benachrichtigungen, Erinnerungen, die [Activity](/docs/activity/), **Klonen**, **Herunterladen**, **Versiegeln** und **Löschen**.
 

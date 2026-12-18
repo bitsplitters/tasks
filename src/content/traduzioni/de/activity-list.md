@@ -1,7 +1,7 @@
 ---
 title: "An einer Liste in der Activity arbeiten"
 description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser, Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
-fonte: 1cb9a0df991a
+fonte: 05c84a8a9ecc
 ---
 
 In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
@@ -149,7 +149,7 @@ Wird ein Haken abgelehnt, sagt dir eine Sprechblase am Kästchen, warum: Eine Au
 
 ### Wer angestupst werden kann
 
-Er braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist: Ohne sagt das Panel es und schickt nichts. Eine Aufgabe von dir bekommt keinen Anstupser, denn er erinnert jemand anderen; dieselbe Person kann in einer Liste alle 30 Minuten einen bekommen, wie im Kanal: Siehe [Anstupser](/docs/channel-tasks/#nudge).
+Er braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist: Ohne sagt das Panel es und schickt nichts. Eine Aufgabe von dir bekommt keinen Anstupser, denn er erinnert jemand anderen: Dort ist der Button grau, auch wenn du zu den Personen einer Rolle gehörst, die TTM erstellt hat. Dieselbe Person kann in einer Liste alle 30 Minuten einen bekommen, wie im Kanal: Siehe [Anstupser](/docs/channel-tasks/#nudge).
 
 ### Premium
 

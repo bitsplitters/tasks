@@ -2,7 +2,7 @@
 title: "La Activity"
 seoTitle: "Una lista de tareas como Activity de Discord"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 2d343d8523ac
+fonte: 9b24071569d3
 ---
 
 Prueba el modo Activity: más fluido y libre de los límites de los canales de texto, ideal para sesiones de trabajo largas o colaborativas.
@@ -27,6 +27,8 @@ El Lanzador de aplicaciones y la llamada de voz abren el inicio del canal, con t
 </picture>
 
 Presiona **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, el primer botón de la [primera fila](/docs/the-task-list/#row-1--acts-on-the-whole-list), en un canal de texto o en el chat de un canal de voz. Una lista más antigua recibe el botón la primera vez que cambia.
+
+Si la Activity ya está abierta en ese canal, **Activity**, o **Entrar a la Activity**, lleva a la lista la ventana que tienes abierta. Una lista en la que estabas solo vuelve al canal, como con **Inicio**.
 
 ## Únete a los demás
 
@@ -103,6 +105,7 @@ El botón sigue las reglas del resto de la lista, como los [permisos sincronizad
 
 - sin el permiso *Usar actividades* de Discord en el canal, que un administrador concede en los *Permisos* del canal;
 - mientras la base de datos no responde;
+- donde Discord no ofrece la Activity en tu región: la lista sigue funcionando en el canal;
 - mientras alguien está editando la lista en el canal: consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked);
 - cuando tu plan no tiene ningún lugar libre: consulta [Cómo funcionan los tres lugares](/docs/premium/#how-the-three-places-work).
 

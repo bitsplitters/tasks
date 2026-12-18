@@ -9,6 +9,23 @@ releases: true
 
 Every change you can see in Discord is listed here, newest first. Each entry links to the page that explains it.
 
+## 2.10.1 — The Activity and the channel, fixed
+
+Released 2026-12-18
+
+- **The open Activity goes to the list** — when the Activity is already open in the channel, **Activity** under a list, or **Join the Activity**, takes your window to that list. Before, nothing changed, and after 30 seconds TTM said it couldn't see the Activity yet. See [Open a list in the Activity](/docs/activity/#open-a-list-in-the-activity).
+- **Where Discord doesn't offer the Activity** — TTM's message reaches you even when Discord drops the first reply: before, you only saw Discord's error about a failed interaction. See [When the list doesn't open](/docs/activity/#when-the-list-doesnt-open).
+- **Two accounts in one browser** — in the Activity each account enters as itself. With two Discord accounts of the same server in the same browser, the second entered as the first and saved in its name. See [Open a list in the Activity](/docs/activity/#open-a-list-in-the-activity).
+- **Nudge in the Activity, on your own task** — the button is grey on a task of yours, also when you are one of the people of a role TTM created. Before, it looked on and only the bot said no. See [Who can be nudged](/docs/activity-list/#who-can-be-nudged).
+- **Nudge with the state kept** — with [Keep the state after a selection](/docs/configuration/#keep-the-state-after-a-selection) on, **Nudge** stays blue after each nudge, so you can nudge someone else right away. See [Nudge](/docs/channel-tasks/#nudge).
+- **A role nobody can mention** — a nudge to it no longer starts the 30-minute wait: once the role can be mentioned, you can nudge it again right away. See [Nudge rules](/docs/channel-tasks/#nudge-rules).
+- **A list is never emptied by mistake** — **Bulk update** saved with no task left gives a warning, gives back what you wrote and unlocks the list. Before, the list was saved empty: you got an internal error, and every tick after it failed. To delete a list, use **More → Delete**. In `/create-list` too, a list needs at least one task. See [Bulk update](/docs/the-task-list/#bulk-update).
+- **The second Submit saves** — when Discord leaves the **Bulk update** form open after **Submit**, because the first reply came late, pressing **Submit** again saves. Before, TTM said the form was too old. See [Bulk update](/docs/the-task-list/#bulk-update).
+- **Forms open fresh** — **Clone**, the new date of **Reopen all** and the reminder form show TTM's values every time. Discord used to put back what you had typed in a form you closed with **Cancel**. See [Clone](/docs/list-actions/#clone).
+- **Titles with a mention** — a list with `@everyone`, `@here` or a mention in its title keeps its link in notifications, in the history and in `/config lists`. Before, the line showed brackets and the address.
+- **A new webhook keeps its name** — when you create a webhook with `/config webhook`, the suggestions offer the name you typed, so Enter no longer swaps it for an existing webhook. See [Creating a webhook](/docs/config-webhook/#creating-a-webhook).
+- **The Tutorial ends with a lesson you can do** — without *Manage Messages*, the last lesson invites you to write your own list, instead of asking you to delete the practice list from **More**, where only those with the permission see **Delete**. See [Tutorial](/docs/getting-started/#2-create-your-first-list).
+
 ## 2.10.0 — All your lists at a glance
 
 Released 2026-12-14

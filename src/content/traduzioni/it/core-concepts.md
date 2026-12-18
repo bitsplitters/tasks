@@ -58,7 +58,7 @@ Nel canale spunti o despunti un task nel [menu di spunta](/docs/the-task-list/#t
 **Un task con un proprietario possono spuntarlo o despuntarlo solo:**
 
 - il proprietario, o i membri del ruolo proprietario;
-- chi ha *Gestisci messaggi* sul canale.
+- chi ha *Gestire messaggi* sul canale.
 
 Chiunque altro riceve un rifiuto che vede solo lui e non cambia nulla. La regola vale anche per i subtask: non puoi spuntare o despuntare un gruppo se questo cambia un subtask che appartiene a qualcun altro. Chiunque possa usare la lista può spuntare un task senza proprietario.
 
@@ -91,12 +91,12 @@ Le modifiche fatte nell'Activity arrivano in un unico riepilogo, quando la lista
 
 Di default i comandi dell'app seguono le regole di visibilità di Discord (Impostazioni del server → Integrazioni). Pulsanti e liste restano invece usabili da chiunque, a meno che tu non **sincronizzi i permessi**: da quel momento la lista diventa di sola lettura per chi non è autorizzato, nel canale e nell'Activity. Anche questo sta in [/config app](/docs/configuration/#sync-permissions).
 
-`/config` ha una regola tutta sua: di default lo vedono solo i membri con *Gestisci server*. Un amministratore può cambiarlo in *Impostazioni del server → Integrazioni*. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
+`/config` ha una regola tutta sua: di default lo vedono solo i membri con *Gestire Server*. Un amministratore può cambiarlo in *Impostazioni del server → Integrazioni*. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 Alcune azioni hanno una regola propria:
 
-- un task con un proprietario può spuntarlo solo il proprietario, o chi ha *Gestisci messaggi*: vedi [Chi può spuntare un task](#who-can-tick-a-task);
-- sigillare o eliminare una lista dal suo pannello *Altro*, nel canale, richiede *Gestisci messaggi* sul canale. Da `/config lists` valgono i permessi di `/config`;
+- un task con un proprietario può spuntarlo solo il proprietario, o chi ha *Gestire messaggi*: vedi [Chi può spuntare un task](#who-can-tick-a-task);
+- sigillare o eliminare una lista dal suo pannello *Altro*, nel canale, richiede *Gestire messaggi* sul canale. Da `/config lists` valgono i permessi di `/config`;
 - aprire una lista nell'Activity richiede il permesso di Discord *Usare le attività* sul canale: vedi [Quando la lista non si apre](/docs/activity/#when-the-list-doesnt-open).
 
 ### I permessi che chiede TTM
@@ -106,20 +106,20 @@ Quando inviti il bot, Discord mostra i permessi che chiede. Ecco a che cosa serv
 | Permesso | Perché serve |
 | :--- | :--- |
 | Visualizzare il canale | Vedere il canale dove vive la lista |
-| Inviare messaggi | Pubblicare e aggiornare la lista |
-| Incorporare link | Mostrare la lista come embed |
-| Gestisci messaggi | Cancellare le vecchie notifiche del bot, così il canale resta leggibile |
-| Creare thread pubblici | Creare il thread della cronologia facoltativo: nel canale della lista, o nel canale della cronologia se ne hai scelto uno |
-| Gestisci webhook | Scrivere nel thread della cronologia, nello stesso canale |
-| Connettersi | Pubblicare la lista nella chat di un canale vocale |
-| Allegare file | Fornire il download della lista |
+| Inviare i messaggi | Pubblicare e aggiornare la lista |
+| Incorporare i link | Mostrare la lista come embed |
+| Gestire messaggi | Cancellare le vecchie notifiche del bot, così il canale resta leggibile |
+| Crea thread pubblici | Creare il thread della cronologia facoltativo: nel canale della lista, o nel canale della cronologia se ne hai scelto uno |
+| Gestire i webhook | Scrivere nel thread della cronologia, nello stesso canale |
+| Collegarsi alla chat vocale | Pubblicare la lista nella chat di un canale vocale |
+| Allegare i file | Fornire il download della lista |
 | Leggere la cronologia dei messaggi | Tenere la lista sincronizzata |
-| Menzionare tutti | Avvisare le persone che tagghi su un task e il ruolo proprietario di un task quando scade il suo promemoria |
-| Gestisci ruoli | Creare il ruolo che rende proprietarie di un task più persone (Premium) |
+| Menziona @everyone, @here e tutti i ruoli | Avvisare le persone che tagghi su un task e il ruolo proprietario di un task quando scade il suo promemoria |
+| Gestire i ruoli | Creare il ruolo che rende proprietarie di un task più persone (Premium) |
 | Usare emoji esterne | Mostrare le icone del bot su pulsanti e liste |
 
-**Con un canale della cronologia**, o con la cronologia spenta, i canali delle liste non hanno bisogno di *Crea thread pubblici* e *Gestisci webhook*: vedi [Tracciamento cronologia](/docs/configuration/#history-tracking).
+**Con un canale della cronologia**, o con la cronologia spenta, i canali delle liste non hanno bisogno di *Crea thread pubblici* e *Gestire i webhook*: vedi [Tracciamento cronologia](/docs/configuration/#history-tracking).
 
-**In un canale vocale** una lista vive nella chat del canale, che non ha thread. Per scriverci TTM ha bisogno di *Connettersi*: vedi [Canali vocali](/docs/known-limits/#voice-channels).
+**In un canale vocale** una lista vive nella chat del canale, che non ha thread. Per scriverci TTM ha bisogno di *Collegarsi alla chat vocale*: vedi [Canali vocali](/docs/known-limits/#voice-channels).
 
-<div class="callout"><div class="callout-t">Da sapere</div>Puoi concederli anche dopo da <em>Impostazioni del server → Ruoli → Team Tasks Manager</em>, oppure per singolo canale dalle impostazioni dei permessi del canale. <em>Gestisci ruoli</em> fa eccezione: vale solo sul ruolo del bot, non per canale.</div>
+<div class="callout"><div class="callout-t">Da sapere</div>Puoi concederli anche dopo da <em>Impostazioni del server → Ruoli → Team Tasks Manager</em>, oppure per singolo canale dalle impostazioni dei permessi del canale. <em>Gestire i ruoli</em> fa eccezione: vale solo sul ruolo del bot, non per canale.</div>

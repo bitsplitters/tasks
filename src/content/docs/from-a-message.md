@@ -30,7 +30,7 @@ The task is the text of the message:
 - **As it was written.** An `@name` typed by hand, a `#` or a date stay text: the task gets no owner and no reminder. Real mentions of people and roles become [tags](/docs/owners-and-tags/#tags), and nobody is notified.
 - **Discord dates written out.** A Discord date in the message, such as `<t:1765213200:F>`, becomes a written date in your time zone, so it doesn't vanish.
 
-The task has no owner and no reminder: add them with the [second row](/docs/channel-tasks/#the-second-row) under the list. The [notification](/docs/configuration/#notification-mode) goes out as for any change to the list, and with the timeline on, a line in the list's thread says who added a task from a message.
+The task has no owner and no reminder: add them with the [second row](/docs/channel-tasks/#the-second-row) under the list. The [notification](/docs/configuration/#notification-mode) goes out as for any change to the list, and with the history on, a line in the list's thread says who added a task from a message.
 
 ## New list from message<img class="inline-ic" src="/icons/task_list.png" alt="" />
 
@@ -63,7 +63,8 @@ How the form is filled in:
 
 TTM tells you why, in a message only you can see:
 
-- **There's no list in the channel.** Create one with `/create-list`, or use **New list from message**. A thread never has one: lists don't live in threads.
+- **There's no list in the channel.** Create one with `/create-list`, or use **New list from message**.
+- **The message is in a thread.** Lists live in text channels and in the chat of voice channels: add the task from the list, in its channel.
 - **The message has no text**, only an image, an embed or a sticker.
 - **The message is a TTM list.** A list can't become a task.
 - **The list is full**: there's no room for another task.

@@ -1,7 +1,7 @@
 ---
 title: Lavorare su una lista nell'Activity
 description: Le caselle, la prima riga, il pannello di un task (Trillo, Contenuto, Proprietario, Tag, Promemoria e Webhook) e chi sta modificando che cosa.
-fonte: 1cb9a0df991a
+fonte: 05c84a8a9ecc
 ---
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
@@ -145,11 +145,11 @@ Una riga sotto il testo spiega come aggiungere qualcuno di nuovo e rimanda a [Mo
 
 ### Quando una spunta viene rifiutata
 
-Quando una spunta viene rifiutata, un fumetto sulla casella ti dice perché: un task con un proprietario può essere spuntato solo dal suo proprietario e da chi ha *Gestisci messaggi* sul canale (vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task)). Su un task che qualcun altro sta modificando, il fumetto dice chi.
+Quando una spunta viene rifiutata, un fumetto sulla casella ti dice perché: un task con un proprietario può essere spuntato solo dal suo proprietario e da chi ha *Gestire messaggi* sul canale (vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task)). Su un task che qualcun altro sta modificando, il fumetto dice chi.
 
 ### Chi può ricevere un Trillo
 
-Serve un task con un proprietario, non ancora completato: senza, il pannello lo dice e non manda niente. Un task tuo non riceve un trillo, perché serve a ricordare qualcosa a qualcun altro; e la stessa persona può riceverne uno ogni 30 minuti in una lista, come nel canale: vedi [Trillo](/docs/channel-tasks/#nudge).
+Serve un task con un proprietario, non ancora completato: senza, il pannello lo dice e non manda niente. Un task tuo non riceve un trillo, perché serve a ricordare qualcosa a qualcun altro: lì il pulsante è grigio, anche quando sei fra le persone di un ruolo creato da TTM. La stessa persona può riceverne uno ogni 30 minuti in una lista, come nel canale: vedi [Trillo](/docs/channel-tasks/#nudge).
 
 ### Premium
 

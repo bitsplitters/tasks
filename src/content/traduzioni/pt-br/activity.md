@@ -2,7 +2,7 @@
 title: "A Activity"
 seoTitle: "Uma lista de tarefas como Activity do Discord"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: 2d343d8523ac
+fonte: 9b24071569d3
 ---
 
 Experimente o modo Activity: mais fluido e livre dos limites dos canais de texto, ideal para sessões de trabalho mais longas ou colaborativas.
@@ -27,6 +27,8 @@ O Iniciador de apps e a chamada de voz abrem o início do canal, com todas as li
 </picture>
 
 Aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, o primeiro botão da [primeira linha](/docs/the-task-list/#row-1--acts-on-the-whole-list), em um canal de texto ou no chat de um canal de voz. Uma lista mais antiga recebe o botão na primeira vez que muda.
+
+Se a Activity já está aberta nesse canal, **Activity**, ou **Entrar na Activity**, leva para a lista a janela que você tem aberta. Uma lista em que você estava sozinho volta para o canal, como com **Início**.
 
 ## Entrar com os outros
 
@@ -75,7 +77,7 @@ No canto superior direito, aqui e em cada lista, **News** <img class="inline-ic"
 
 A lista também volta 30 segundos depois que a última pessoa sai, inclusive fechando a janela ou bloqueando o celular. **Sair** e **Início** fazem isso na hora.
 
-Depois vem um **resumo**, uma linha por mudança com quem a fez: no canal como diz o seu [Modo de notificação](/docs/configuration/#notification-mode), e completo no tópico da [timeline de atividades](/docs/configuration/#history-tracking). Ele usa o idioma de quem levou a lista para a Activity.
+Depois vem um **resumo**, uma linha por mudança com quem a fez: no canal como diz o seu [Modo de notificação](/docs/configuration/#notification-mode), e completo no tópico do [histórico de atividades](/docs/configuration/#history-tracking). Ele usa o idioma de quem levou a lista para a Activity.
 
 ## O que fica no canal
 
@@ -103,6 +105,7 @@ O botão segue as regras do resto da lista, como as [permissões sincronizadas](
 
 - sem a permissão *Usar atividades* do Discord no canal, que um administrador concede em *Permissões* do canal;
 - enquanto o banco de dados não responde;
+- onde o Discord não oferece a Activity na sua região: a lista continua funcionando no canal;
 - enquanto alguém está editando a lista no canal: veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked);
 - quando o seu plano não tem uma vaga livre: veja [Como funcionam as três vagas](/docs/premium/#how-the-three-places-work).
 

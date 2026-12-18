@@ -116,7 +116,7 @@ TTM non salva niente ed elenca ogni problema con la sua riga. Il messaggio ti re
 - Se la form di **Modifica** si è chiusa senza salvare, chiunque può riaccendere **Modifica** con **Sblocca**, in **Altro**.
 - Se la lista di liste è cambiata mentre la tua form era aperta, TTM non la salva: il messaggio mostra la lista di liste com'è adesso. Riapri **Modifica** e rifai le tue modifiche da lì.
 - Chi può modificare una lista di task nel canale può modificare anche una lista di liste, secondo i [permessi](/docs/configuration/#sync-permissions) del server.
-- Per **Elimina** serve *Gestisci messaggi*, come per una lista di task.
+- Per **Elimina** serve *Gestire messaggi*, come per una lista di task.
 - Eliminare il messaggio a mano non è come **Elimina**: la lista di liste resta in TTM. [`/config lists`](/docs/config-lists/) può riportarla con **Rigenera**, oppure eliminarla.
 
 ### Se il database non è raggiungibile

@@ -1,7 +1,7 @@
 ---
 title: Limiti noti
 description: "I tetti su liste, task, promemoria e altro: la maggior parte viene da Discord stesso e come lavorarci dentro."
-fonte: 6eeea00ec0c4
+fonte: a15276d097bb
 ---
 
 Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte dei limiti qui sotto non è una scelta di TTM. Vengono da Discord stesso. Per esempio: quanto può essere lungo un messaggio, quanti menu stanno in un messaggio. Dove un limite è di Discord, lo diciamo.
@@ -61,7 +61,7 @@ Dopo un messaggio rifiutato, TTM se lo ricorda e non riprova con quella persona 
 Quando il proprietario di un task è un ruolo, il promemoria è un messaggio nel canale della lista che menziona il ruolo. Discord trasforma la menzione in una notifica solo in uno di questi casi:
 
 - il ruolo permette a chiunque di menzionarlo: in *Impostazioni del server → Ruoli*, il ruolo può essere menzionato con @ da chiunque;
-- il bot ha il permesso *Menzionare @everyone, @here e tutti i ruoli* nel canale della lista. Il link di invito lo concede.
+- il bot ha il permesso *Menziona @everyone, @here e tutti i ruoli* nel canale della lista. Il link di invito lo concede.
 
 Altrimenti il messaggio compare nel canale e nessuno riceve una notifica. TTM ti avvisa quando imposti un promemoria del genere. Ti avvisa anche quando rendi un ruolo del genere proprietario di un task con un promemoria.
 
@@ -114,15 +114,15 @@ Per lavorare su una lista di un altro canale, vai in quel canale e premi **Activ
 
 ## Canali vocali
 
-Le liste funzionano anche nella chat di un canale vocale, con una differenza: accanto a loro non c'è la [cronologia delle attività](#the-activity-timeline), perché Discord non permette i thread nei canali vocali. Per dare loro una cronologia, scegli un canale della cronologia in [`/config app`](/docs/configuration/#history-tracking): lì vanno i thread di tutte le liste, vocali compresi.
+Le liste funzionano anche nella chat di un canale vocale, con una differenza: accanto a loro non c'è la [cronologia delle attività](#the-activity-history), perché Discord non permette i thread nei canali vocali. Per dare loro una cronologia, scegli un canale della cronologia in [`/config app`](/docs/configuration/#history-tracking): lì vanno i thread di tutte le liste, vocali compresi.
 
 Tutto il resto funziona come in un canale di testo: i pulsanti, le notifiche, i promemoria, l'[Activity](/docs/activity/), **Clona**, **Download**, **Sigilla** ed **Elimina**.
 
 Quando la cronologia è accesa accanto a ogni lista, chi crea una lista in un canale vocale riceve un breve messaggio su questo, visibile solo a lui; la lista di prova del Tutorial lo salta. Se ti serve la cronologia, un amministratore può scegliere un canale della cronologia. Oppure crea la lista in un canale di testo, o copiala lì con **Clona**.
 
-In un canale vocale TTM non ha bisogno di *Crea thread pubblici* e *Gestisci webhook*, che servono solo alla cronologia. Gli serve invece *Connettersi*: senza, TTM non può scrivere nella chat del canale vocale.
+In un canale vocale TTM non ha bisogno di *Crea thread pubblici* e *Gestire i webhook*, che servono solo alla cronologia. Gli serve invece *Collegarsi alla chat vocale*: senza, TTM non può scrivere nella chat del canale vocale.
 
-Discord dà *Connettersi* a tutti di default; se il tuo server lo toglie su un canale vocale, concedilo a TTM lì, altrimenti `/crea-lista` ti dice che manca.
+Discord dà *Collegarsi alla chat vocale* a tutti di default; se il tuo server lo toglie su un canale vocale, concedilo a TTM lì, altrimenti `/crea-lista` ti dice che manca.
 
 ---
 

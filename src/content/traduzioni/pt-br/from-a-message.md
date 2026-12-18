@@ -1,7 +1,7 @@
 ---
 title: Da mensagem à tarefa
 description: "Transforme uma mensagem em uma tarefa de uma lista, ou em uma lista nova, pelo menu Apps da mensagem."
-fonte: 63895a854f8b
+fonte: d91c00022da6
 ---
 
 Os planos costumam começar no chat: alguém escreve o que precisa ser feito e a mensagem some para cima. O TTM transforma essa mensagem em uma tarefa, ou em uma lista inteira, sem copiar à mão. Clique com o botão direito na mensagem, ou mantenha-a pressionada no celular, e abra **Apps**: lá você encontra **Adicionar a uma lista** e **Criar lista da mensagem**.
@@ -27,7 +27,7 @@ A tarefa é o texto da mensagem:
 - **Como foi escrita.** Um `@nome` digitado à mão, um `#` ou uma data continuam sendo texto: a tarefa fica sem proprietário e sem lembrete. As menções reais de pessoas e cargos viram [tags](/docs/owners-and-tags/#tags) e ninguém é avisado.
 - **Datas do Discord por extenso.** Uma data do Discord na mensagem, como `<t:1765213200:F>`, vira uma data escrita no seu fuso horário, para não desaparecer.
 
-A tarefa não tem proprietário nem lembrete: adicione-os pela [segunda linha](/docs/channel-tasks/#the-second-row) sob a lista. A [notificação](/docs/configuration/#notification-mode) sai como em qualquer alteração da lista. Com a timeline ligada, uma linha no tópico da lista diz quem adicionou uma tarefa a partir de uma mensagem.
+A tarefa não tem proprietário nem lembrete: adicione-os pela [segunda linha](/docs/channel-tasks/#the-second-row) sob a lista. A [notificação](/docs/configuration/#notification-mode) sai como em qualquer alteração da lista. Com o histórico ligado, uma linha no tópico da lista diz quem adicionou uma tarefa a partir de uma mensagem.
 
 ## Criar lista da mensagem<img class="inline-ic" src="/icons/task_list.png" alt="" />
 
@@ -60,7 +60,8 @@ Como o formulário é preenchido:
 
 O TTM diz por quê, em uma mensagem que só você vê:
 
-- **Não há nenhuma lista no canal.** Crie uma com `/criar-lista`, ou use **Criar lista da mensagem**. Em um tópico nunca há uma: as listas não vivem em tópicos.
+- **Não há nenhuma lista no canal.** Crie uma com `/criar-lista`, ou use **Criar lista da mensagem**.
+- **A mensagem está em um tópico.** As listas vivem em canais de texto e no chat dos canais de voz: adicione a tarefa pela lista, no canal dela.
 - **A mensagem não tem texto**, só uma imagem, um embed ou um sticker.
 - **A mensagem é uma lista do TTM.** Uma lista não pode virar uma tarefa.
 - **A lista está cheia**: não há espaço para outra tarefa.

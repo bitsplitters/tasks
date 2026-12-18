@@ -1,7 +1,7 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
 description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: 76e661e20f87
+fonte: f84c0015e30e
 ---
 
 Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -146,7 +146,7 @@ Die Webhooks selbst werden mit [/config webhook](/docs/config-webhook/) von den 
 - **Ein Anstupser alle 30 Minuten** für dieselbe Person in derselben Liste, egal wer ihn schickt. Ist es zu früh, sagt TTM dir, wann du den nächsten schicken kannst. Die Wartezeit schützt die Person, die ihn bekommt, auch wenn du sie für mehrere Aufgaben hintereinander anstupsen willst.
 - **Eine Aufgabe von dir** bekommt keinen Anstupser: TTM sagt es dir. Ein Anstupser erinnert jemand anderen. Ist der Besitzer eine Rolle, zu der du gehörst, geht er raus.
 - **Keine Aufgabe zum Anstupsen:** Der Button bleibt grau, und du bekommst einen Hinweis. Ein Anstupser braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist.
-- **Eine Rolle, die niemand erwähnen kann**, benachrichtigt in diesem Kanal niemanden, und TTM sagt dir, wie du das behebst.
+- **Eine Rolle, die niemand erwähnen kann**, benachrichtigt in diesem Kanal niemanden, und TTM sagt dir, wie du das behebst. Dieser Anstupser startet nicht die 30-Minuten-Wartezeit: Sobald die Rolle erwähnt werden kann, kannst du gleich wieder anstupsen.
 - **Die Nachricht folgt dem Benachrichtigungsmodus.** Wie die anderen Benachrichtigungen wird sie nach dem [Benachrichtigungsmodus](/docs/configuration/#notification-mode) aufgeräumt, aber nicht, solange ihre Aufgabe offen ist: Sie verschwindet, wenn die Aufgabe abgehakt oder gelöscht wird oder die Liste neu geschrieben wird, zum Beispiel mit der Sammelbearbeitung. Sie geht auch mit *Deaktiviert* raus, denn der Anstupser ist die Aktion selbst. Bei eingeschaltetem Verlauf sagt eine Zeile im Thread der Liste, wer wen angestupst hat.
 - **Wer ihn nutzen kann:** wer die zweite Reihe nutzen kann, mit denselben Berechtigungen.
 

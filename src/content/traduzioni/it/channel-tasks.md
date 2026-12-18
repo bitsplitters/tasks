@@ -1,7 +1,7 @@
 ---
 title: Modificare un task nel canale
 description: La seconda riga di pulsanti sotto la lista — Trillo, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
-fonte: 76e661e20f87
+fonte: f84c0015e30e
 ---
 
 La seconda riga sotto la lista agisce su **un task alla volta**: un trillo al suo proprietario, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
@@ -146,7 +146,7 @@ I webhook si creano con [/config webhook](/docs/config-webhook/), da chi gestisc
 - **Un trillo ogni 30 minuti** per la stessa persona nella stessa lista, chiunque lo mandi. Se è troppo presto, TTM ti dice quando potrai mandarne un altro. L'attesa protegge chi riceve, anche quando mandi trilli per più task di fila alla stessa persona.
 - **Un task tuo** non riceve un trillo: TTM te lo dice. Un trillo serve a ricordare qualcosa a qualcun altro. Se il proprietario è un ruolo di cui fai parte, il trillo parte.
 - **Nessun task da ricordare:** il pulsante resta grigio e ricevi una nota. Un trillo vuole un task con un proprietario, non ancora completato.
-- **Un ruolo che nessuno può menzionare** in quel canale non avvisa nessuno: TTM ti dice come sistemarlo.
+- **Un ruolo che nessuno può menzionare** in quel canale non avvisa nessuno: TTM ti dice come sistemarlo. Quel trillo non fa partire l'attesa di 30 minuti: quando il ruolo si può menzionare, puoi mandarne subito un altro.
 - **Il messaggio segue la Modalità notifica.** Come le altre notifiche, la pulizia lo toglie secondo la [Modalità notifica](/docs/configuration/#notification-mode), ma non finché il suo task è aperto: va via quando il task si spunta o si cancella, o quando la lista è riscritta, per esempio con Aggiornamento in blocco. Parte anche con *Notifiche disabilitate*, perché il trillo è l'azione stessa. Con la cronologia accesa, una riga nel thread della lista dice chi ha mandato un trillo a chi.
 - **Chi può usarlo:** chi può usare la seconda riga, con gli stessi permessi.
 

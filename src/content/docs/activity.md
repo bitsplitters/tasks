@@ -30,6 +30,8 @@ The App Launcher and the voice call open the home of the channel, with all its l
 
 Press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, the first button of the [first row](/docs/the-task-list/#row-1--acts-on-the-whole-list), in a text channel or in the chat of a voice channel. An older list gets the button the first time it changes.
 
+If the Activity is already open in that channel, **Activity**, or **Join the Activity**, takes the window you have open to the list. A list you were in alone goes back to the channel, as with **Home**.
+
 ## Join the others
 
 <picture class="screen-steps" data-schermata="activity-join">
@@ -77,7 +79,7 @@ At the top right, here and on every list, **News** <img class="inline-ic" src="/
 
 The list also goes back 30 seconds after the last person leaves, closing the window or locking the phone included. **Exit** and **Home** do it at once.
 
-Then a **summary** follows, one line per change with who made it: in the channel as your [Notification mode](/docs/configuration/#notification-mode) says, and in full in the thread of the [activity timeline](/docs/configuration/#history-tracking). It uses the language of whoever brought the list into the Activity.
+Then a **summary** follows, one line per change with who made it: in the channel as your [Notification mode](/docs/configuration/#notification-mode) says, and in full in the thread of the [activity history](/docs/configuration/#history-tracking). It uses the language of whoever brought the list into the Activity.
 
 ## What stays in the channel
 
@@ -105,6 +107,7 @@ The button follows the rules of the rest of the list, such as the [permissions s
 
 - without Discord's *Use Activities* permission on the channel, which an administrator grants in the channel's *Permissions*;
 - while the database isn't responding;
+- where Discord doesn't offer the Activity in your region: the list keeps working in the channel;
 - while someone is editing the list in the channel: see [When the list is locked](/docs/the-task-list/#when-the-list-is-locked);
 - when your plan has no free place: see [How the three places work](/docs/premium/#how-the-three-places-work).
 

@@ -2,7 +2,7 @@
 title: "Die Activity"
 seoTitle: "Eine To-do-Liste als Discord-Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: 2d343d8523ac
+fonte: 9b24071569d3
 ---
 
 Probiere den Activity-Modus: flüssiger und frei von den Grenzen der Textkanäle, ideal für längere oder gemeinsame Arbeitssitzungen.
@@ -27,6 +27,8 @@ Der App-Launcher und der Sprachanruf öffnen die Startseite des Kanals mit allen
 </picture>
 
 Drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, den ersten Button der [ersten Reihe](/docs/the-task-list/#row-1--acts-on-the-whole-list), in einem Textkanal oder im Chat eines Sprachkanals. Eine ältere Liste bekommt den Button, sobald sie sich zum ersten Mal ändert.
+
+Ist die Activity in diesem Kanal schon offen, bringt **Activity** oder **Activity beitreten** das Fenster, das du offen hast, zur Liste. Eine Liste, in der du allein warst, geht in den Kanal zurück, wie mit **Startseite**.
 
 ## Den anderen beitreten
 
@@ -103,6 +105,7 @@ Der Button folgt den Regeln der restlichen Liste, etwa den [synchronisierten Ber
 
 - ohne die Discord-Berechtigung *Aktivitäten verwenden* im Kanal, die ein Administrator in den *Berechtigungen* des Kanals gewährt;
 - solange die Datenbank nicht antwortet;
+- wo Discord die Activity in deiner Region nicht anbietet: Die Liste funktioniert weiter im Kanal;
 - solange jemand die Liste im Kanal bearbeitet: siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked);
 - wenn dein Tarif keinen freien Platz hat: siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work).
 

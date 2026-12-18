@@ -49,7 +49,7 @@ Publishes the list again, in its original channel, with the same contents: tasks
 
 Three things worth knowing:
 
-- **the activity timeline follows the list.** The new message reuses the same thread, so the history stays where it was and nothing is orphaned;
+- **the activity history follows the list.** The new message reuses the same thread, so the history stays where it was and nothing is orphaned;
 - **the old message is removed** if it still exists. That's deliberate: a message left behind still has working buttons. Pressing them would make the bot rebuild the list a second time, leaving two lists that drift apart;
 - **regenerating counts as working on the list.** A list that already holds one of your plan's places keeps it. A list without a place needs a free one, or it ends up in the summary among the ones not done.
 
@@ -62,7 +62,7 @@ For a list you are done with but want to keep as a record. The list **stays in t
 - it frees its place on your plan;
 - it no longer appears in this panel, because its data leaves TTM.
 
-The activity timeline stays where it is, next to the list or in the [history channel](/docs/configuration/#history-tracking). Sealing cannot be undone: if you may want to reuse the list, download it before you seal it.
+The activity history stays where it is, next to the list or in the [history channel](/docs/configuration/#history-tracking). Sealing cannot be undone: if you may want to reuse the list, download it before you seal it.
 
 It is the same sealing you get from **Seal** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list.
 
