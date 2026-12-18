@@ -80,7 +80,7 @@ test('il messaggio nel canale: menzione e chi manda, la riga push, poi l\'embed 
   assert.equal(esito.tipo, 'fatto');
   if (esito.tipo !== 'fatto') return;
   const html = htmlDelTrillo(esito.stato, esito.stato.trilli[0]);
-  assert.match(html, /<span class="sc-mention">@Mia<\/span>, a nudge from <strong>Sam<\/strong> about this task\.\./);
+  assert.match(html, /<span class="sc-mention">@Mia<\/span>, a nudge from <strong>Sam<\/strong> about this task…/);
   assert.match(html, /<span class="sc-subtext">Push notification<\/span>/);
   assert.match(html, /<span class="sc-quote"><img class="sc-emoji" src="\/icons\/nudge_blue\.png" alt="">\s+<em>I sent the nudge to <span class="sc-mention">@Mia<\/span> about the following task<\/em><\/span>/);
   assert.match(html, /<div class="sc-row[^"]*" data-task="3">/);

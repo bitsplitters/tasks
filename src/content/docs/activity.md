@@ -77,7 +77,7 @@ At the top right, here and on every list, **News** <img class="inline-ic" src="/
 
 The list also goes back 30 seconds after the last person leaves, closing the window or locking the phone included. **Exit** and **Home** do it at once.
 
-Then a **summary** follows, one line per change with who made it: in the channel as your [Notification mode](/docs/configuration/#notification-mode) says, and in full in the thread of the [activity timeline](/docs/configuration/#history-tracking). It uses the language of whoever brought the list into the Activity.
+Then a **summary** follows, one line per change with who made it: in the channel as your [Notification mode](/docs/configuration/#notification-mode) says, and in full in the thread of the [activity history](/docs/configuration/#history-tracking). It uses the language of whoever brought the list into the Activity.
 
 ## What stays in the channel
 

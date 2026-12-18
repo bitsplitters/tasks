@@ -1,7 +1,7 @@
 ---
 title: "Limites conhecidos"
 description: "Os tetos de listas, tarefas, lembretes e mais: a maioria vem do próprio Discord, e como trabalhar dentro deles."
-fonte: 6eeea00ec0c4
+fonte: a15276d097bb
 ---
 
 O Team Tasks Manager funciona inteiramente dentro do Discord, então a maioria dos limites abaixo não é escolha do TTM. Eles vêm do próprio Discord. Por exemplo: o tamanho máximo de uma mensagem, quantos menus cabem em uma mensagem. Quando um limite é do Discord, nós dizemos.
@@ -93,13 +93,13 @@ Uma tarefa pode ter **até 25 tags**, os usuários ou cargos a avisar: 25 é o m
 junto com um marcador curto, e esses caracteres também contam: o TTM verifica 96 e avisa se você passar.
 A mensagem de erro cita o mesmo número que você lê aqui.
 
-## A timeline de atividades
+## O histórico de atividades
 
-Quando a timeline está ativada, o TTM publica cada ação no tópico da lista, por meio de um webhook do Discord. O tópico fica ao lado da lista, ou no canal do histórico escolhido em [`/config app`](/docs/configuration/#history-tracking).
+Quando o histórico está ativado, o TTM publica cada ação no tópico da lista, por meio de um webhook do Discord. O tópico fica ao lado da lista, ou no canal do histórico escolhido em [`/config app`](/docs/configuration/#history-tracking).
 
 O Discord permite **15 webhooks por canal**, então o TTM cria **um webhook por canal** e o reutiliza para todas as listas desse canal. Com um canal do histórico, um único webhook lá serve todas as listas do servidor. O nome e a imagem que você vê em cada mensagem são definidos por mensagem, então nada muda visualmente.
 
-Se um canal já atingiu os 15 do Discord (por causa de outros bots ou integrações), a timeline de uma lista nova não consegue começar. Libere um em **Configurações do canal → Integrações → Webhooks**. O TTM verifica o canal do histórico quando você o escolhe.
+Se um canal já atingiu os 15 do Discord (por causa de outros bots ou integrações), o histórico de uma lista nova não consegue começar. Libere um em **Configurações do canal → Integrações → Webhooks**. O TTM verifica o canal do histórico quando você o escolhe.
 
 Quando o histórico passa para um canal, os webhooks que o TTM tinha criado nos canais das listas ficam lá, sem uso: o TTM os reutiliza se você voltar para **Ao lado de cada lista**. Para removê-los, exclua *TTM timeline* em **Configurações do canal → Integrações → Webhooks** de cada canal.
 
@@ -114,13 +114,13 @@ Para trabalhar em uma lista de outro canal, vá até esse canal e aperte **Activ
 
 ## Canais de voz
 
-As listas funcionam também no chat de um canal de voz, com uma diferença: ao lado delas não há [timeline de atividades](#the-activity-timeline), porque o Discord não permite tópicos em canais de voz. Para dar a elas uma timeline, escolha um canal do histórico em [`/config app`](/docs/configuration/#history-tracking): os tópicos de todas as listas vão para lá, canais de voz incluídos.
+As listas funcionam também no chat de um canal de voz, com uma diferença: ao lado delas não há [histórico de atividades](#the-activity-history), porque o Discord não permite tópicos em canais de voz. Para dar a elas um histórico, escolha um canal do histórico em [`/config app`](/docs/configuration/#history-tracking): os tópicos de todas as listas vão para lá, canais de voz incluídos.
 
 Todo o resto funciona como em um canal de texto: os botões, as notificações, os lembretes, a [Activity](/docs/activity/), **Clonar**, **Download**, **Selar** e **Excluir**.
 
-Quando a timeline está ativada ao lado de cada lista, quem cria uma lista em um canal de voz recebe uma mensagem curta sobre isso, visível só para essa pessoa; a lista de prática do Tutorial não tem essa mensagem. Se você precisa da timeline, um administrador pode escolher um canal do histórico. Ou crie a lista em um canal de texto, ou copie-a para lá com **Clonar**.
+Quando o histórico está ativado ao lado de cada lista, quem cria uma lista em um canal de voz recebe uma mensagem curta sobre isso, visível só para essa pessoa; a lista de prática do Tutorial não tem essa mensagem. Se você precisa do histórico, um administrador pode escolher um canal do histórico. Ou crie a lista em um canal de texto, ou copie-a para lá com **Clonar**.
 
-Em um canal de voz o TTM não precisa de *Criar tópicos públicos* nem de *Gerenciar webhooks*, que só servem à timeline. Em vez disso, ele precisa de *Conectar*: sem ela, o TTM não consegue escrever no chat do canal de voz.
+Em um canal de voz o TTM não precisa de *Criar tópicos públicos* nem de *Gerenciar webhooks*, que só servem ao histórico. Em vez disso, ele precisa de *Conectar*: sem ela, o TTM não consegue escrever no chat do canal de voz.
 
 O Discord dá *Conectar* a todos por padrão; se o seu servidor a retira em um canal de voz, conceda-a ao TTM lá, ou o `/criar-lista` avisa que ela está faltando.
 

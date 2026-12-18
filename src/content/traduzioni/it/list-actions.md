@@ -1,7 +1,7 @@
 ---
 title: Azioni sulla lista
 description: Pulisci, Riapri tutti, Clona, Download, Sigilla ed Elimina — cosa fa ognuna all'intera lista e dove la trovi.
-fonte: 55ea8dd35dc5
+fonte: e57eed83a3ee
 ---
 
 Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esistono in entrambi i posti; le altre solo nel canale.

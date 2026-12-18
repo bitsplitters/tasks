@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Vois toutes les listes du serveur, scelle ou supprime celles dont tu as fini, ou ramène celle dont le message a été supprimé par erreur."
-fonte: eb60506fb4a2
+fonte: 8c08e8f26da9
 ---
 
 Lance la commande :
@@ -47,7 +47,7 @@ Publie de nouveau la liste, dans son salon d'origine, avec le même contenu : t
 
 Trois choses à savoir :
 
-- **la timeline de l'activité suit la liste.** Le nouveau message réutilise le même fil, donc l'historique reste où il était et rien n'est orphelin ;
+- **l'historique d'activité suit la liste.** Le nouveau message réutilise le même fil, donc l'historique reste où il était et rien n'est orphelin ;
 - **l'ancien message est supprimé** s'il existe encore. C'est voulu : un message laissé derrière a encore des boutons qui marchent. Appuyer dessus ferait reconstruire la liste une seconde fois par le bot, ce qui laisserait deux listes qui divergent ;
 - **régénérer compte comme travailler sur la liste.** Une liste qui occupe déjà l'une des places de ton offre la garde. Une liste sans place a besoin d'une place libre, sinon elle finit dans le récapitulatif parmi celles qui n'ont pas été traitées.
 
@@ -60,7 +60,7 @@ Pour une liste dont tu as fini mais que tu veux garder comme compte rendu. La li
 - elle libère sa place dans ton offre ;
 - elle n'apparaît plus dans ce panneau, car ses données quittent TTM.
 
-La timeline de l'activité reste où elle est, à côté de la liste ou dans le [salon de l'historique](/docs/configuration/#history-tracking). Sceller est irréversible : si tu penses pouvoir réutiliser la liste, télécharge-la avant de la sceller.
+L'historique d'activité reste où il est, à côté de la liste ou dans le [salon de l'historique](/docs/configuration/#history-tracking). Sceller est irréversible : si tu penses pouvoir réutiliser la liste, télécharge-la avant de la sceller.
 
 C'est le même scellement que celui de **Sceller** dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste.
 

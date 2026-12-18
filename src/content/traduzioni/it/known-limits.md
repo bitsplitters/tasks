@@ -1,7 +1,7 @@
 ---
 title: Limiti noti
 description: "I tetti su liste, task, promemoria e altro: la maggior parte viene da Discord stesso e come lavorarci dentro."
-fonte: 6eeea00ec0c4
+fonte: a15276d097bb
 ---
 
 Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte dei limiti qui sotto non è una scelta di TTM. Vengono da Discord stesso. Per esempio: quanto può essere lungo un messaggio, quanti menu stanno in un messaggio. Dove un limite è di Discord, lo diciamo.
@@ -114,7 +114,7 @@ Per lavorare su una lista di un altro canale, vai in quel canale e premi **Activ
 
 ## Canali vocali
 
-Le liste funzionano anche nella chat di un canale vocale, con una differenza: accanto a loro non c'è la [cronologia delle attività](#the-activity-timeline), perché Discord non permette i thread nei canali vocali. Per dare loro una cronologia, scegli un canale della cronologia in [`/config app`](/docs/configuration/#history-tracking): lì vanno i thread di tutte le liste, vocali compresi.
+Le liste funzionano anche nella chat di un canale vocale, con una differenza: accanto a loro non c'è la [cronologia delle attività](#the-activity-history), perché Discord non permette i thread nei canali vocali. Per dare loro una cronologia, scegli un canale della cronologia in [`/config app`](/docs/configuration/#history-tracking): lì vanno i thread di tutte le liste, vocali compresi.
 
 Tutto il resto funziona come in un canale di testo: i pulsanti, le notifiche, i promemoria, l'[Activity](/docs/activity/), **Clona**, **Download**, **Sigilla** ed **Elimina**.
 

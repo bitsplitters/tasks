@@ -182,7 +182,7 @@ test('le schede: il promemoria del ruolo nel canale, la notifica con la menzione
   assert.match(promemoria.html, /Staff week/);
   assert.equal(notifica.dove, 'In #staff, under the list');
   assert.match(notifica.html, /I assigned the owner to the following task/);
-  assert.match(notifica.html, /Ava: I assigned the owner to a task\.\. <span class="sc-mention">@Moderators/);
+  assert.match(notifica.html, /Ava: I assigned the owner to a task… <span class="sc-mention">@Moderators/);
   assert.equal(webhook.dove, 'In #staff, posted by the webhook');
   // {{task}} porta l'owner come codice di Discord: nel messaggio postato diventa la menzione del ruolo.
   assert.match(webhook.html, /No more spoilers — <span class="sc-mention">@Moderators<\/span>: Update the rules/);
@@ -202,8 +202,8 @@ test('un promemoria a una persona arriva in DM; chi prende un task da sé non si
   ];
   const [presa, dm] = e.week.map((m) => riproduzione(e, m)!);
   assert.equal(dm.dove, "In Leo's direct messages");
-  assert.match(presa.html, /Leo: I took a task\.\./);
-  assert.doesNotMatch(presa.html, /I took a task\.\. <span class="sc-mention">/);
+  assert.match(presa.html, /Leo: I took a task…/);
+  assert.doesNotMatch(presa.html, /I took a task… <span class="sc-mention">/);
   assert.equal(giornoEOra('2026-12-08T18:00', ZONA), 'Tuesday, 6:00 PM');
 });
 
@@ -214,7 +214,7 @@ test('in italiano le schede hanno le frasi del bundle, le date di un client ital
   assert.equal(promemoria.dove, 'In #staff, in risposta alla lista, con la menzione di @Moderators');
   assert.equal(notifica.dove, 'In #staff, sotto la lista');
   assert.match(notifica.html, /ho assegnato il proprietario al seguente task/);
-  assert.match(notifica.html, /Ava: ho assegnato il proprietario a un task\.\. <span class="sc-mention">@Moderators/);
+  assert.match(notifica.html, /Ava: ho assegnato il proprietario a un task… <span class="sc-mention">@Moderators/);
   assert.match(notifica.html, /Notifica push/);
   assert.equal(webhook.dove, 'In #staff, pubblicato dal webhook');
   assert.equal(dataDelTeam(1765206000, 'f', ZONA, 'it'), '8 dicembre 2025 15:00');

@@ -14,7 +14,7 @@ Team Tasks Manager (TTM) lets your team share and manage tasks **without leaving
 
 <p><a class="btn" href="/invite">Add to Discord</a></p>
 
-That button invites Team Tasks Manager to your server. Keep the permissions it asks for: TTM needs them to post lists, run reminders and write the timeline. If you skip one, the bot tells you exactly which permission is missing when it needs it. What each permission is for: [The permissions TTM asks for](/docs/core-concepts/#the-permissions-ttm-asks-for).
+That button invites Team Tasks Manager to your server. Keep the permissions it asks for: TTM needs them to post lists, run reminders and keep the history. If you skip one, the bot tells you exactly which permission is missing when it needs it. What each permission is for: [The permissions TTM asks for](/docs/core-concepts/#the-permissions-ttm-asks-for).
 
 ## 2. Create your first list
 

@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Perguntas frequentes: respostas rápidas para os problemas mais comuns, cada uma com um link para a página que a explica por completo."
-fonte: f17b733b50c9
+fonte: e7380b1d85de
 ---
 
 Encontre abaixo o problema que você está tendo. Cada resposta é curta e leva à página que a explica por completo. Os problemas da lista estão separados por lugar: [no canal](#in-the-channel) e [na Activity](#in-the-activity).

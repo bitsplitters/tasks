@@ -1,7 +1,7 @@
 ---
 title: Du message à la tâche
 description: "Transforme un message en tâche d'une liste, ou en nouvelle liste, depuis le menu Applications du message."
-fonte: 125bfd8a518b
+fonte: d91c00022da6
 ---
 
 Les plans naissent souvent dans le chat : quelqu'un écrit ce qu'il y a à faire et le message disparaît vers le haut. TTM transforme ce message en tâche, ou en liste entière, sans le recopier à la main. Fais un clic droit sur le message, ou appuie longuement dessus sur ton téléphone, puis ouvre **Applications** : tu y trouves **Ajouter à une liste** et **Créer une liste du message**.
@@ -27,7 +27,7 @@ La tâche est le texte du message :
 - **Comme elle a été écrite.** Un `@nom` tapé à la main, un `#` ou une date restent du texte : la tâche n'a ni propriétaire ni rappel. Les vraies mentions de personnes et de rôles deviennent des [tags](/docs/owners-and-tags/#tags) et personne n'est prévenu.
 - **Les dates Discord écrites en clair.** Une date Discord dans le message, comme `<t:1765213200:F>`, devient une date écrite dans ton fuseau horaire, pour ne pas disparaître.
 
-La tâche n'a ni propriétaire ni rappel : ajoute-les avec la [deuxième rangée](/docs/channel-tasks/#the-second-row) sous la liste. La [notification](/docs/configuration/#notification-mode) part comme pour toute modification de la liste. Avec la timeline allumée, une ligne dans le fil de la liste dit qui a ajouté une tâche depuis un message.
+La tâche n'a ni propriétaire ni rappel : ajoute-les avec la [deuxième rangée](/docs/channel-tasks/#the-second-row) sous la liste. La [notification](/docs/configuration/#notification-mode) part comme pour toute modification de la liste. Avec l'historique activé, une ligne dans le fil de la liste dit qui a ajouté une tâche depuis un message.
 
 ## Créer une liste du message<img class="inline-ic" src="/icons/task_list.png" alt="" />
 

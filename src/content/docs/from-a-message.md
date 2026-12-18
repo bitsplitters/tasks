@@ -30,7 +30,7 @@ The task is the text of the message:
 - **As it was written.** An `@name` typed by hand, a `#` or a date stay text: the task gets no owner and no reminder. Real mentions of people and roles become [tags](/docs/owners-and-tags/#tags), and nobody is notified.
 - **Discord dates written out.** A Discord date in the message, such as `<t:1765213200:F>`, becomes a written date in your time zone, so it doesn't vanish.
 
-The task has no owner and no reminder: add them with the [second row](/docs/channel-tasks/#the-second-row) under the list. The [notification](/docs/configuration/#notification-mode) goes out as for any change to the list, and with the timeline on, a line in the list's thread says who added a task from a message.
+The task has no owner and no reminder: add them with the [second row](/docs/channel-tasks/#the-second-row) under the list. The [notification](/docs/configuration/#notification-mode) goes out as for any change to the list, and with the history on, a line in the list's thread says who added a task from a message.
 
 ## New list from message<img class="inline-ic" src="/icons/task_list.png" alt="" />
 

@@ -94,13 +94,13 @@ A task can carry **up to 25 tags**, the users or roles to notify: 25 is Discord'
 short marker, and those characters count too: TTM checks 96 and says so if you go over. The error
 message quotes the same number you read here.
 
-## The activity timeline
+## The activity history
 
-When the timeline is on, TTM posts each action into the list's thread, through a Discord webhook. The thread is next to the list, or in the history channel chosen in [`/config app`](/docs/configuration/#history-tracking).
+When the history is on, TTM posts each action into the list's thread, through a Discord webhook. The thread is next to the list, or in the history channel chosen in [`/config app`](/docs/configuration/#history-tracking).
 
 Discord allows **15 webhooks per channel**, so TTM creates **one webhook per channel** and reuses it for every list in that channel. With a history channel, one webhook there serves every list of the server. The name and picture you see on each message are set per message, so nothing changes visually.
 
-If a channel has already reached Discord's 15 (because of other bots or integrations), the timeline for a new list can't start. Free one up in **Channel settings → Integrations → Webhooks**. TTM checks the history channel when you choose it.
+If a channel has already reached Discord's 15 (because of other bots or integrations), the history for a new list can't start. Free one up in **Channel settings → Integrations → Webhooks**. TTM checks the history channel when you choose it.
 
 When the history moves to a channel, the webhooks TTM created in the lists' channels stay there, unused: TTM reuses them if you go back to **Next to each list**. To remove them, delete *TTM timeline* in **Channel settings → Integrations → Webhooks** of each channel.
 
@@ -115,13 +115,13 @@ To work on a list from another channel, go to that channel and press **Activity*
 
 ## Voice channels
 
-Lists work in the chat of a voice channel too, with one difference: next to them there is no [activity timeline](#the-activity-timeline), because Discord doesn't allow threads in voice channels. To give them a timeline, choose a history channel in [`/config app`](/docs/configuration/#history-tracking): the threads of all lists go there, voice channels included.
+Lists work in the chat of a voice channel too, with one difference: next to them there is no [activity history](#the-activity-history), because Discord doesn't allow threads in voice channels. To give them a history, choose a history channel in [`/config app`](/docs/configuration/#history-tracking): the threads of all lists go there, voice channels included.
 
 Everything else works as in a text channel: the buttons, notifications, reminders, the [Activity](/docs/activity/), **Clone**, **Download**, **Seal** and **Delete**.
 
-When the timeline is on next to each list, whoever creates a list in a voice channel gets a short message about it, visible only to them; the Tutorial's practice list skips it. If you need the timeline, an administrator can choose a history channel. Or create the list in a text channel, or copy it there with **Clone**.
+When the history is on next to each list, whoever creates a list in a voice channel gets a short message about it, visible only to them; the Tutorial's practice list skips it. If you need the history, an administrator can choose a history channel. Or create the list in a text channel, or copy it there with **Clone**.
 
-In a voice channel TTM doesn't need *Create public threads* and *Manage webhooks*, which only serve the timeline. It needs *Connect* instead: without it, TTM can't post in the voice channel's chat.
+In a voice channel TTM doesn't need *Create public threads* and *Manage webhooks*, which only serve the history. It needs *Connect* instead: without it, TTM can't post in the voice channel's chat.
 
 Discord gives *Connect* to everyone by default; if your server takes it away on a voice channel, grant it to TTM there, or `/create-list` tells you it's missing.
 

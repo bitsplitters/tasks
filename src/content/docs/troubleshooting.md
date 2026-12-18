@@ -53,7 +53,7 @@ This is a [Premium](/docs/premium/) feature. The bot needs the *Manage Roles* pe
 
 ### I deleted the list message by mistake
 
-The data of the list is still in TTM, and its reminders keep arriving. Run `/config lists` and press the button of that list until it turns blue (**regenerate**). Then press **Apply** and confirm. TTM publishes the list again in its channel, with the same contents and the same timeline. See [Regenerate](/docs/config-lists/#regenerate).
+The data of the list is still in TTM, and its reminders keep arriving. Run `/config lists` and press the button of that list until it turns blue (**regenerate**). Then press **Apply** and confirm. TTM publishes the list again in its channel, with the same contents and the same history. See [Regenerate](/docs/config-lists/#regenerate).
 
 ## In the Activity
 
