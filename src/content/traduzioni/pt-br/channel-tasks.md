@@ -1,7 +1,7 @@
 ---
 title: "Editando uma tarefa no canal"
 description: "A segunda linha de botões sob a lista — Chamar a atenção, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
-fonte: d2e2d2d841c2
+fonte: f84c0015e30e
 ---
 
 A segunda linha sob a lista age sobre **uma tarefa por vez**: uma chamada de atenção ao proprietário, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -146,7 +146,7 @@ Os webhooks em si são criados com o [/config webhook](/docs/config-webhook/), p
 - **Uma chamada de atenção a cada 30 minutos** para a mesma pessoa na mesma lista, não importa quem a mande. Se for cedo demais, o TTM diz quando você poderá mandar outra. A espera protege quem recebe, mesmo quando você chama a atenção da mesma pessoa por várias tarefas seguidas.
 - **Uma tarefa sua** não recebe chamada de atenção: o TTM avisa. Ela serve para lembrar algo a outra pessoa. Se o proprietário é um cargo do qual você faz parte, a chamada sai.
 - **Nenhuma tarefa para chamar a atenção:** o botão fica cinza e você recebe uma nota. A chamada de atenção precisa de uma tarefa com proprietário que ainda não esteja concluída.
-- **Um cargo que ninguém pode mencionar** nesse canal não avisa ninguém, e o TTM diz como resolver.
+- **Um cargo que ninguém pode mencionar** nesse canal não avisa ninguém, e o TTM diz como resolver. Essa chamada não inicia a espera de 30 minutos: assim que o cargo puder ser mencionado, você pode chamar de novo na hora.
 - **A mensagem segue o Modo de notificação.** Como as outras notificações, ela é limpa conforme o [Modo de notificação](/docs/configuration/#notification-mode), mas não enquanto a tarefa dela estiver aberta: sai quando a tarefa é marcada ou apagada, ou quando a lista é reescrita, por exemplo com Atualização em bloco. Ela sai mesmo com *Desativado*, porque a chamada de atenção é a própria ação. Com o histórico ligado, uma linha no tópico da lista diz quem chamou a atenção de quem.
 - **Quem pode usar:** quem pode usar a segunda linha, com as mesmas permissões.
 

@@ -151,7 +151,7 @@ When a tick is refused, a bubble on the box tells you why: a task with an owner 
 
 ### Who can be nudged
 
-It needs a task with an owner, not done yet: with none, the panel says so and sends nothing. A task of yours gets no nudge, since it reminds someone else, and the same person can be nudged once every 30 minutes in a list, as in the channel: see [Nudge](/docs/channel-tasks/#nudge).
+It needs a task with an owner, not done yet: with none, the panel says so and sends nothing. A task of yours gets no nudge, since it reminds someone else: there the button is grey, also when you are one of the people of a role TTM created. The same person can be nudged once every 30 minutes in a list, as in the channel: see [Nudge](/docs/channel-tasks/#nudge).
 
 ### Premium
 
