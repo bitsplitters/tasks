@@ -1,10 +1,27 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: 05a982d6d392
+fonte: 269fa6ad1d48
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
+
+## 2.10.1 — A Activity e o canal, corrigidos
+
+Released 2026-12-18
+
+- **A Activity aberta vai para a lista** — com a Activity já aberta no canal, **Activity** sob uma lista, ou **Entrar na Activity**, leva a sua janela para essa lista. Antes nada mudava, e depois de 30 segundos o TTM dizia que ainda não via a Activity. Veja [Abrir uma lista na Activity](/docs/activity/#open-a-list-in-the-activity).
+- **Onde o Discord não oferece a Activity** — a mensagem do TTM chega até você mesmo quando o Discord perde a primeira resposta: antes você só via o erro do Discord sobre uma interação que falhou. Veja [Quando a lista não abre](/docs/activity/#when-the-list-doesnt-open).
+- **Duas contas no mesmo navegador** — na Activity cada conta entra como ela mesma. Com duas contas do Discord do mesmo servidor no mesmo navegador, a segunda entrava como a primeira e salvava no nome dela. Veja [Abrir uma lista na Activity](/docs/activity/#open-a-list-in-the-activity).
+- **Chamar a atenção na Activity, na sua própria tarefa** — o botão fica cinza numa tarefa sua, também quando você está entre as pessoas de um cargo criado pelo TTM. Antes ele parecia aceso e só o bot recusava. Veja [Quem pode ser chamado](/docs/activity-list/#who-can-be-nudged).
+- **Chamar a atenção com o estado mantido** — com [Manter o estado após a seleção](/docs/configuration/#keep-the-state-after-a-selection) ligado, **Chamar a atenção** continua azul depois de cada chamada: você pode chamar a atenção de outra pessoa na hora. Veja [Chamar a atenção](/docs/channel-tasks/#nudge).
+- **Um cargo que ninguém pode mencionar** — uma chamada de atenção para ele não inicia mais a espera de 30 minutos: assim que o cargo puder ser mencionado, você pode chamar de novo na hora. Veja [Regras da chamada de atenção](/docs/channel-tasks/#nudge-rules).
+- **Uma lista não se esvazia por engano** — **Atualização em bloco** salva sem nenhuma tarefa dá um aviso, devolve o que você escreveu e desbloqueia a lista. Antes a lista era salva vazia: você recebia um erro interno e daí em diante cada marcação falhava. Para excluir uma lista, use **Mais → Excluir**. Também em `/criar-lista` uma lista precisa de pelo menos uma tarefa. Veja [Atualização em bloco](/docs/the-task-list/#bulk-update).
+- **O segundo Enviar salva** — quando o Discord deixa aberto o formulário de **Atualização em bloco** depois de **Enviar**, porque a primeira resposta chegou tarde, um segundo **Enviar** salva. Antes o TTM dizia que o formulário era antigo demais. Veja [Atualização em bloco](/docs/the-task-list/#bulk-update).
+- **Os formulários abrem limpos** — **Clonar**, a nova data de **Reabrir tudo** e o formulário do lembrete mostram sempre os valores do TTM. O Discord recolocava o que você tinha digitado num formulário fechado com **Cancelar**. Veja [Clonar](/docs/list-actions/#clone).
+- **Títulos com uma menção** — uma lista com `@everyone`, `@here` ou uma menção no título mantém o link nas notificações, no histórico e no `/config lists`. Antes a linha mostrava os colchetes e o endereço.
+- **Um webhook novo mantém o nome** — quando você cria um webhook com `/config webhook`, as sugestões propõem o nome que você digitou: o Enter não o troca mais por um webhook existente. Veja [Criando um webhook](/docs/config-webhook/#creating-a-webhook).
+- **O Tutorial termina com uma lição que você consegue fazer** — sem *Gerenciar mensagens*, a última lição convida você a escrever a sua própria lista, em vez de pedir que exclua a lista de treino em **Mais**, onde só quem tem a permissão vê **Excluir**. Veja [Tutorial](/docs/getting-started/#2-create-your-first-list).
 
 ## 2.10.0 — Todas as suas listas num só olhar
 

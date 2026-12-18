@@ -2,7 +2,7 @@
 title: "L'Activity"
 seoTitle: "Une liste de tâches en Activity Discord"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 6b0aec395f74
+fonte: 9b24071569d3
 ---
 
 Essaie le mode Activity : plus fluide et libéré des limites des salons textuels, idéal pour les sessions de travail longues ou collaboratives.
@@ -27,6 +27,8 @@ Le Lanceur d'applications et l'appel vocal ouvrent l'accueil du salon, avec tout
 </picture>
 
 Appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, le premier bouton de la [première rangée](/docs/the-task-list/#row-1--acts-on-the-whole-list), dans un salon textuel ou dans le chat d'un salon vocal. Une liste plus ancienne reçoit le bouton la première fois qu'elle change.
+
+Si l'Activity est déjà ouverte dans ce salon, **Activity**, ou **Rejoindre l'Activity**, amène sur la liste la fenêtre que tu as ouverte. Une liste où tu étais seul retourne dans le salon, comme avec **Accueil**.
 
 ## Rejoindre les autres
 
@@ -103,6 +105,7 @@ Le bouton suit les règles du reste de la liste, comme les [permissions synchron
 
 - sans la permission Discord *Utiliser les Activités* sur le salon, qu'un administrateur accorde dans les *Permissions* du salon ;
 - tant que la base de données ne répond pas ;
+- là où Discord ne propose pas l'Activity dans ta région : la liste continue de marcher dans le salon ;
 - tant que quelqu'un modifie la liste dans le salon : voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked) ;
 - quand ton offre n'a plus de place libre : voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work).
 

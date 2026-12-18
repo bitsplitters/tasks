@@ -1,10 +1,27 @@
 ---
 title: Note di rilascio
 description: Le novità di Team Tasks Manager, dalla più recente.
-fonte: 05a982d6d392
+fonte: 269fa6ad1d48
 ---
 
 Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voce rimanda alla pagina che lo spiega.
+
+## 2.10.1 — L'Activity e il canale, corretti
+
+Released 2026-12-18
+
+- **L'Activity aperta va alla lista** — con l'Activity già aperta nel canale, **Activity** sotto una lista, o **Entra nell'Activity**, porta la tua finestra a quella lista. Prima non cambiava niente: dopo 30 secondi TTM diceva di non vedere ancora l'Activity. Vedi [Aprire una lista nell'Activity](/docs/activity/#open-a-list-in-the-activity).
+- **Dove Discord non offre l'Activity** — il messaggio di TTM ti arriva anche quando Discord perde la prima risposta: prima vedevi solo l'errore di Discord sull'interazione non riuscita. Vedi [Quando la lista non si apre](/docs/activity/#when-the-list-doesnt-open).
+- **Due account nello stesso browser** — nell'Activity ogni account entra come sé stesso. Con due account Discord dello stesso server nello stesso browser il secondo entrava come il primo e salvava a suo nome. Vedi [Aprire una lista nell'Activity](/docs/activity/#open-a-list-in-the-activity).
+- **Il Trillo nell'Activity, sul tuo task** — il pulsante è grigio su un task tuo, anche quando sei fra le persone di un ruolo creato da TTM. Prima sembrava acceso e rifiutava solo il bot. Vedi [Chi può ricevere un Trillo](/docs/activity-list/#who-can-be-nudged).
+- **Il Trillo con lo stato mantenuto** — con [Mantieni lo stato dopo la selezione](/docs/configuration/#keep-the-state-after-a-selection) acceso, **Trillo** resta blu dopo ogni trillo: puoi mandarne subito un altro a un'altra persona. Vedi [Trillo](/docs/channel-tasks/#nudge).
+- **Un ruolo che nessuno può menzionare** — un trillo a quel ruolo non fa più partire l'attesa di 30 minuti: quando il ruolo si può menzionare, puoi mandarne subito un altro. Vedi [Regole del trillo](/docs/channel-tasks/#nudge-rules).
+- **Una lista non si svuota per sbaglio** — **Aggiornamento in blocco** salvato senza nessun task dà un avviso, ti restituisce quello che avevi scritto e sblocca la lista. Prima la lista si salvava vuota: arrivava l'errore interno e da lì ogni spunta falliva. Per eliminare una lista usa **Altro → Elimina**. Anche in `/crea-lista` una lista vuole almeno un task. Vedi [Aggiornamento in blocco](/docs/the-task-list/#bulk-update).
+- **Il secondo Invia salva** — quando Discord lascia aperta la form di **Aggiornamento in blocco** dopo **Invia**, perché la prima risposta è arrivata tardi, un secondo **Invia** salva. Prima TTM diceva che la form era troppo vecchia. Vedi [Aggiornamento in blocco](/docs/the-task-list/#bulk-update).
+- **Le form si aprono pulite** — **Clona**, la nuova data di **Riapri tutti** e la form del promemoria mostrano ogni volta i valori di TTM. Discord rimetteva quello che avevi scritto in una form chiusa con **Annulla**. Vedi [Clona](/docs/list-actions/#clone).
+- **Titoli con una menzione** — una lista con `@everyone`, `@here` o una menzione nel titolo tiene il suo link nelle notifiche, nella cronologia e in `/config lists`. Prima la riga mostrava le parentesi e l'indirizzo.
+- **Un webhook nuovo tiene il suo nome** — quando crei un webhook con `/config webhook`, i suggerimenti propongono il nome che hai scritto: Invio non lo sostituisce più con un webhook esistente. Vedi [Creare un webhook](/docs/config-webhook/#creating-a-webhook).
+- **Il Tutorial finisce con una lezione che puoi fare** — senza *Gestire messaggi* l'ultima lezione ti invita a scrivere la tua lista, invece di chiederti di eliminare quella di prova da **Altro**, dove **Elimina** lo vede solo chi ha il permesso. Vedi [Tutorial](/docs/getting-started/#2-create-your-first-list).
 
 ## 2.10.0 — Tutte le liste a colpo d'occhio
 

@@ -1,10 +1,27 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: 05a982d6d392
+fonte: 269fa6ad1d48
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
+
+## 2.10.1 — Activity und Kanal, korrigiert
+
+Released 2026-12-18
+
+- **Die offene Activity geht zur Liste** — ist die Activity im Kanal schon offen, bringt **Activity** unter einer Liste oder **Activity beitreten** dein Fenster zu dieser Liste. Vorher änderte sich nichts, und nach 30 Sekunden sagte TTM, es sehe die Activity noch nicht. Siehe [Eine Liste in der Activity öffnen](/docs/activity/#open-a-list-in-the-activity).
+- **Wo Discord die Activity nicht anbietet** — die Nachricht von TTM erreicht dich auch dann, wenn Discord die erste Antwort verliert: Vorher sahst du nur den Fehler von Discord über eine fehlgeschlagene Interaktion. Siehe [Wenn sich die Liste nicht öffnet](/docs/activity/#when-the-list-doesnt-open).
+- **Zwei Konten in einem Browser** — in der Activity tritt jedes Konto als es selbst ein. Mit zwei Discord-Konten desselben Servers im selben Browser trat das zweite als das erste ein und speicherte in dessen Namen. Siehe [Eine Liste in der Activity öffnen](/docs/activity/#open-a-list-in-the-activity).
+- **Anstupser in der Activity, bei deiner eigenen Aufgabe** — der Button ist grau bei einer Aufgabe von dir, auch wenn du zu den Personen einer Rolle gehörst, die TTM erstellt hat. Vorher wirkte er aktiv, und nur der Bot lehnte ab. Siehe [Wer angestupst werden kann](/docs/activity-list/#who-can-be-nudged).
+- **Anstupser bei beibehaltenem Zustand** — mit eingeschaltetem [Zustand nach der Auswahl beibehalten](/docs/configuration/#keep-the-state-after-a-selection) bleibt **Anstupser** nach jedem Anstupser blau, sodass du gleich jemand anderen anstupsen kannst. Siehe [Anstupser](/docs/channel-tasks/#nudge).
+- **Eine Rolle, die niemand erwähnen kann** — ein Anstupser an sie startet nicht mehr die 30-Minuten-Wartezeit: Sobald die Rolle erwähnt werden kann, kannst du sie gleich wieder anstupsen. Siehe [Regeln für den Anstupser](/docs/channel-tasks/#nudge-rules).
+- **Eine Liste wird nie aus Versehen geleert** — **Sammelbearbeitung** ohne verbleibende Aufgabe gespeichert gibt eine Warnung, gibt dir zurück, was du geschrieben hast, und entsperrt die Liste. Vorher wurde die Liste leer gespeichert: Du bekamst einen internen Fehler, und danach schlug jedes Abhaken fehl. Um eine Liste zu löschen, nimm **Mehr → Löschen**. Auch in `/liste-erstellen` braucht eine Liste mindestens eine Aufgabe. Siehe [Sammelbearbeitung](/docs/the-task-list/#bulk-update).
+- **Das zweite Absenden speichert** — wenn Discord das Formular der **Sammelbearbeitung** nach **Absenden** offen lässt, weil die erste Antwort zu spät kam, speichert ein zweites **Absenden**. Vorher sagte TTM, das Formular sei zu alt. Siehe [Sammelbearbeitung](/docs/the-task-list/#bulk-update).
+- **Formulare öffnen sich frisch** — **Klonen**, das neue Datum von **Alle wieder öffnen** und das Formular der Erinnerung zeigen jedes Mal die Werte von TTM. Discord setzte wieder ein, was du in einem mit **Abbrechen** geschlossenen Formular getippt hattest. Siehe [Klonen](/docs/list-actions/#clone).
+- **Titel mit einer Erwähnung** — eine Liste mit `@everyone`, `@here` oder einer Erwähnung im Titel behält ihren Link in den Benachrichtigungen, im Verlauf und in `/config lists`. Vorher zeigte die Zeile Klammern und die Adresse.
+- **Ein neuer Webhook behält seinen Namen** — wenn du mit `/config webhook` einen Webhook erstellst, schlagen die Vorschläge den Namen vor, den du getippt hast: Enter ersetzt ihn nicht mehr durch einen vorhandenen Webhook. Siehe [Einen Webhook erstellen](/docs/config-webhook/#creating-a-webhook).
+- **Das Tutorial endet mit einer Lektion, die du machen kannst** — ohne *Nachrichten verwalten* lädt dich die letzte Lektion ein, deine eigene Liste zu schreiben, statt dich zu bitten, die Übungsliste über **Mehr** zu löschen, wo **Löschen** nur sieht, wer die Berechtigung hat. Siehe [Erste Schritte](/docs/getting-started/#2-create-your-first-list).
 
 ## 2.10.0 — Alle Listen auf einen Blick
 

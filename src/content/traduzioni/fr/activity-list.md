@@ -1,7 +1,7 @@
 ---
 title: "Travailler sur une liste dans l'Activity"
 description: "Les cases, la première rangée, le panneau d'une tâche (Wizz, Contenu, Propriétaire, Tag, Rappel et Webhook) et qui modifie quoi."
-fonte: 1cb9a0df991a
+fonte: 05c84a8a9ecc
 ---
 
 Dans l'Activity, la liste est une page à part : une case devant chaque tâche, une rangée de boutons en haut et un panneau pour chaque tâche. Les règles sont celles du salon : propriétaires, réglages du serveur, limites de l'offre. Ce que fait chaque fonctionnalité : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/), [Actions sur la liste](/docs/list-actions/).
@@ -149,7 +149,7 @@ Quand un cochage est refusé, une bulle sur la case t'en donne la raison : une 
 
 ### Qui peut recevoir un Wizz
 
-Il faut une tâche avec un propriétaire, pas encore terminée : sans cela, le panneau le dit et n'envoie rien. Une tâche à toi ne reçoit pas de Wizz, puisqu'il sert à rappeler quelque chose à quelqu'un d'autre ; et la même personne peut en recevoir un toutes les 30 minutes dans une liste, comme dans le salon : voir [Wizz](/docs/channel-tasks/#nudge).
+Il faut une tâche avec un propriétaire, pas encore terminée : sans cela, le panneau le dit et n'envoie rien. Une tâche à toi ne reçoit pas de Wizz, puisqu'il sert à rappeler quelque chose à quelqu'un d'autre : là, le bouton est gris, même quand tu fais partie des personnes d'un rôle créé par TTM. La même personne peut en recevoir un toutes les 30 minutes dans une liste, comme dans le salon : voir [Wizz](/docs/channel-tasks/#nudge).
 
 ### Premium
 

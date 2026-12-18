@@ -1,7 +1,7 @@
 ---
 title: "Editar una tarea en el canal"
 description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: d2e2d2d841c2
+fonte: f84c0015e30e
 ---
 
 La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -146,7 +146,7 @@ Los webhooks en sí se crean con [/config webhook](/docs/config-webhook/), por q
 - **Un zumbido cada 30 minutos** para la misma persona en la misma lista, lo envíe quien lo envíe. Si es demasiado pronto, TTM te dice cuándo podrás enviar otro. La espera protege a quien lo recibe, incluso cuando envías zumbidos por varias tareas seguidas a la misma persona.
 - **Una tarea tuya** no recibe zumbido: TTM te lo dice. Un zumbido sirve para recordarle algo a otra persona. Si el propietario es un rol del que formas parte, el zumbido sale.
 - **Ninguna tarea a la que enviar un zumbido:** el botón se queda gris y recibes una nota. Un zumbido necesita una tarea con propietario que aún no esté terminada.
-- **Un rol que nadie puede mencionar** en ese canal no avisa a nadie, y TTM te dice cómo arreglarlo.
+- **Un rol que nadie puede mencionar** en ese canal no avisa a nadie, y TTM te dice cómo arreglarlo. Ese zumbido no inicia la espera de 30 minutos: en cuanto el rol se pueda mencionar, puedes enviar otro enseguida.
 - **El mensaje sigue el Modo de notificación.** Como las demás notificaciones, se limpia según el [Modo de notificación](/docs/configuration/#notification-mode), pero no mientras su tarea siga abierta: se va cuando la tarea se marca o se borra, o cuando la lista se reescribe, por ejemplo con Actualización en bloque. Sale incluso con *Notificaciones desactivadas*, porque el zumbido es la acción misma. Con el historial activado, una línea en el hilo de la lista dice quién envió un zumbido a quién.
 - **Quién puede usarlo:** quien puede usar la segunda fila, con los mismos permisos.
 

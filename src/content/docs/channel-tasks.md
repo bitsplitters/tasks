@@ -149,7 +149,7 @@ The webhooks themselves are created with [/config webhook](/docs/config-webhook/
 - **One nudge every 30 minutes** for the same person in the same list, whoever sends it. If it's too early, TTM tells you when you can send another. The wait protects whoever receives the nudges, even when you nudge them for several tasks in a row.
 - **A task of yours** gets no nudge: TTM says so. A nudge is for reminding someone else. If the owner is a role you belong to, it goes out.
 - **No task to nudge:** the button stays grey and you get a note. A nudge needs a task with an owner, not done yet.
-- **A role nobody can mention** in that channel alerts nobody, and TTM tells you how to fix it.
+- **A role nobody can mention** in that channel alerts nobody, and TTM tells you how to fix it. That nudge doesn't start the 30-minute wait: once the role can be mentioned, you can nudge again right away.
 - **The message follows Notification mode.** Like the other notifications, it is cleaned up as your [Notification mode](/docs/configuration/#notification-mode) says, but not while its task is open: it goes when the task is ticked or deleted, or when the list is rewritten, for example with Bulk update. It goes out even with *Disabled*, because the nudge is the action itself. With the history on, a line in the list's thread says who nudged whom.
 - **Who can use it:** whoever can use the second row, with the same permissions.
 
