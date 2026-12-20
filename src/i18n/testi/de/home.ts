@@ -1,6 +1,6 @@
 // Die Texte der Startseite auf Deutsch: die Schlüssel von src/i18n/testi/en/home.ts. Ein `\n` in den Zeilen des
 // Vergleichs bricht nach dem Satz um (Compare.astro). Ein Text mit Markup wird mit set:html gerendert.
-export const fonte = '1ebf7ccb3a1b';
+export const fonte = '3d4524624116';
 
 export const testi = {
   'title': 'Team Tasks Manager — Discord-Bot für Aufgabenlisten mit Erinnerungen',

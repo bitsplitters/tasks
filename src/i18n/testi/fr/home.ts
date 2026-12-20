@@ -1,5 +1,5 @@
 // Les textes de la home en français : les mêmes clés que src/i18n/testi/en/home.ts.
-export const fonte = '1ebf7ccb3a1b';
+export const fonte = '3d4524624116';
 
 export const testi = {
   'title': 'Team Tasks Manager — bot Discord de listes de tâches avec rappels',
