@@ -1,7 +1,7 @@
 ---
 title: "Referência de comandos"
 description: "Todos os slash commands em um só lugar, com a página que explica cada um — a maior parte do TTM vive em botões, não em comandos."
-fonte: 6d08b97fcf8d
+fonte: e6a07c1866dc
 ---
 
 O TTM mantém os comandos no mínimo: depois que uma lista existe, você faz tudo com botões e menus. Para executar um comando, digite `/` na caixa de mensagem e escolha-o. Você também pode abrir o **Iniciador de apps** na barra de mensagens e escolher **Team Tasks Manager** em *Apps neste servidor*.
@@ -94,6 +94,7 @@ O Discord mostra cada comando no idioma do seu app do Discord, e em inglês para
 | Português (Brasil) | `/criar-lista` | `tipo` · `arquivo` | `ação` · `evento` |
 | Français | `/creer-liste` | `type` · `fichier` | `action` · `événement` |
 | Deutsch | `/liste-erstellen` | `typ` · `datei` | `aktion` · `ereignis` |
+| 日本語 | `/リスト作成` | `種類` · `ファイル` | `操作` · `トリガー` |
 
 As escolhas dentro das opções — lista de tarefas, lista de listas; ver, criar, editar, excluir; conclusão, reabertura — também aparecem no seu idioma.
 
@@ -107,6 +108,7 @@ Os dois comandos do menu de uma mensagem também são traduzidos:
 | Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
 | Français | **Ajouter à une liste** | **Créer une liste du message** |
 | Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |
+| 日本語 | **リストに追加** | **メッセージから新しいリスト** |
 
 ## Limites e casos particulares
 

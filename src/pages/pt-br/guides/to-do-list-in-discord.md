@@ -4,7 +4,7 @@ title: "Como fazer uma lista de tarefas no Discord"
 seoTitle: "Como fazer uma lista de tarefas no Discord: 4 jeitos"
 description: "Quatro jeitos de manter uma lista de tarefas no Discord (mensagem fixada, canal de fórum, tópicos ou um bot), o que cada um não faz e como escolher."
 updated: "Última atualização: 15 de dezembro de 2026"
-fonte: e3117cde2b56
+fonte: 79b4a326d4a8
 ---
 
 **O Discord não tem uma lista de tarefas própria.** Você pode mantê-la em uma mensagem fixada, em um canal de fórum com um post por tarefa, em um tópico, ou com um bot que transforma a sua lista em uma lista de verificação compartilhada no canal. Os três primeiros não exigem instalar nada, mas ninguém mais pode marcar uma tarefa, e ninguém recebe lembretes. Um bot faz as duas coisas.
@@ -49,7 +49,7 @@ Um bot pode publicar a lista como uma mensagem própria e alterá-la para todos.
 - **Os lembretes chegam por DM** ao proprietário da tarefa, no dia e na hora que você escolher: uma vez, ou de forma recorrente com o Premium.
 - **A Activity** abre a mesma lista em uma janela dentro do Discord, onde várias pessoas a editam juntas e veem cada mudança ao vivo.
 
-O TTM não lê as suas mensagens do chat e nunca pede Administrador: veja [as permissões que ele pede](/docs/core-concepts/#the-permissions-ttm-asks-for), uma por uma. Ele fala 7 idiomas.
+O TTM não lê as suas mensagens do chat e nunca pede Administrador: veja [as permissões que ele pede](/docs/core-concepts/#the-permissions-ttm-asks-for), uma por uma. Ele fala 8 idiomas.
 
 Outros bots também mantêm listas, cada um com a própria ideia do que é uma lista: comparamos os mais usados em [Bots de lista de tarefas do Discord comparados](/compare/discord-to-do-list-bots/).
 

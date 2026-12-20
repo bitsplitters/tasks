@@ -95,6 +95,7 @@ Discord shows each command in the language of your Discord app, and in English f
 | Português (Brasil) | `/criar-lista` | `tipo` · `arquivo` | `ação` · `evento` |
 | Français | `/creer-liste` | `type` · `fichier` | `action` · `événement` |
 | Deutsch | `/liste-erstellen` | `typ` · `datei` | `aktion` · `ereignis` |
+| 日本語 | `/リスト作成` | `種類` · `ファイル` | `操作` · `トリガー` |
 
 The choices inside the options — task list, list of lists; view, create, modify, delete; completion, reopen — appear in your language too.
 
@@ -108,6 +109,7 @@ The two commands in the menu of a message are translated too:
 | Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
 | Français | **Ajouter à une liste** | **Créer une liste du message** |
 | Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |
+| 日本語 | **リストに追加** | **メッセージから新しいリスト** |
 
 ## Limits and special cases
 

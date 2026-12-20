@@ -48,7 +48,7 @@ A bot can post the list as its own message and change it for everyone. With [Tea
 - **Reminders arrive by DM** to the task's owner, at the day and time you pick: once, or on repeat with Premium.
 - **The Activity** opens the same list in a window inside Discord, where several people edit it together and see every change live.
 
-TTM doesn't read your chat messages and never asks for Administrator: [the permissions it asks for](/docs/core-concepts/#the-permissions-ttm-asks-for), one by one. It speaks 7 languages.
+TTM doesn't read your chat messages and never asks for Administrator: [the permissions it asks for](/docs/core-concepts/#the-permissions-ttm-asks-for), one by one. It speaks 8 languages.
 
 Other bots keep lists too, each with its own idea of what a list is: we compared the ones people use most in [Discord to-do list bots compared](/compare/discord-to-do-list-bots/).
 
