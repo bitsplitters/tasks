@@ -1,10 +1,16 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: 269fa6ad1d48
+fonte: fefffb922517
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
+
+## 2.11.0 — TTM spricht jetzt Japanisch
+
+Released 2026-12-21
+
+- **Japanisch** — ist dein Discord auf Japanisch, dann auch TTM: Befehle, Buttons, Nachrichten und die Activity, ohne etwas einzustellen. Der Befehl zum Erstellen einer Liste heißt `/リスト作成`. Siehe [Befehlsnamen in deiner Sprache](/docs/commands/#command-names-in-your-language).
 
 ## 2.10.1 — Activity und Kanal, korrigiert
 
