@@ -1,0 +1,19 @@
+﻿#!ttm/1
+#! Une liste de tasks.bitsplitters.app : à importer avec /creer-liste, dans l'option fichier. Garder le tiret et les crochets au début de chaque ligne.
+## Nos objectifs 2027
+
+- [] Santé
+ - [] Bouger 30 minutes, trois fois par semaine
+ - [] Plus d'eau, moins de sodas
+ - [] Au lit avant minuit en semaine
+- [] Apprendre
+ - [] Lire un livre par mois
+ - [] Apprendre quelque chose de nouveau, 20 minutes par jour
+- [] Argent
+ - [] Mettre un peu de côté chaque mois
+ - [] Résilier les abonnements que personne n'utilise
+- [] Ensemble
+ - [] Une soirée jeux chaque mois
+ - [] Organiser un voyage en groupe
+ - [] Se voir en vrai au moins une fois
+- [] Le point du dimanche : qu'est-ce qui a avancé cette semaine ?

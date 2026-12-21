@@ -37,11 +37,15 @@ open; a link to another one opens it.
 ### Use cases
 `src/content/use-cases/*.md` are the pages under `/use-cases/`: each one follows a team through one week with TTM,
 from Monday 7 to Sunday 13 December 2026 (spec `2026-11-20-casi-d-uso-esempi-completi-design.md` in
-`team-tasks-manager`). They are examples, not templates: nothing is meant to be pasted as it is.
+`team-tasks-manager`). A page can tell another week with `weekOf`, the Monday it starts on: *New Year's goals* runs
+from 28 December 2026 to 3 January 2027. They are examples, not templates: nothing is meant to be pasted as it is.
+The one exception is the list of *New Year's goals*, which the page offers as a file to import with `/create-list`:
+`public/templates/` holds it in every language, written as **Download** writes a list (UTF-8 with a BOM, `#!ttm/1`
+on the first line), and each language's `list.text` starts from the same tasks. Change the file and the page together.
 
 The header carries `title` (the H1), `seoTitle` (the browser title), `name` (the short name in the index),
-`description`, `highlights` (what the case shows, for the index, the home and *Other use cases*), `intro` and `order`,
-then the data of the story:
+`description`, `highlights` (what the case shows, for the index, the home and *Other use cases*), `intro`, `order`
+and, for another week, `weekOf`, then the data of the story:
 
 - `team`: the server's name, the time zone, and the people, roles and channels, each with an id of 17 to 20 digits. A
   role with `ttm: true` is one that TTM created for an owner of several people, with its `members`.
@@ -62,8 +66,8 @@ The list is drawn at build time by the engine of the home's demo, so it looks as
 stops** when the bot would refuse the story: more than 20 tasks, 4000 characters or a title over 90; a line it can't
 read; a mention, owner or channel that isn't in the team; a reminder without an owner or with more than 49
 repetitions; a recurring reminder with *Recurring reminders* missing from `settings`; a `{{wb=…}}` naming a webhook
-the page doesn't have, or a body that isn't JSON once its tokens are replaced; a moment outside the week, out of order,
-or with a card on a task that doesn't fit it. The check is `src/lib/esempi/controllo.ts`, the tests are
+the page doesn't have, or a body that isn't JSON once its tokens are replaced; a `weekOf` that isn't a Monday; a
+moment outside the week, out of order, or with a card on a task that doesn't fit it. The check is `src/lib/esempi/controllo.ts`, the tests are
 `scripts/esempi.test.ts`. Write the ids as placeholders while drafting, then replace them: any 17-digit number works,
 as long as each one is used for one person, role or channel only.
 

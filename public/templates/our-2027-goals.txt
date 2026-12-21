@@ -1,0 +1,19 @@
+﻿#!ttm/1
+#! A list from tasks.bitsplitters.app: import it with /create-list, in its file option. Keep the dash and the brackets at the start of each line.
+## Our 2027 goals
+
+- [] Health
+ - [] Move 30 minutes, three times a week
+ - [] Drink more water, less soda
+ - [] Sleep before midnight on weeknights
+- [] Learning
+ - [] Read a book a month
+ - [] Learn something new, 20 minutes a day
+- [] Money
+ - [] Save a little every month
+ - [] Cancel the subscriptions nobody uses
+- [] Together
+ - [] A game night every month
+ - [] Plan a trip with the group
+ - [] Meet up in person at least once
+- [] Sunday check-in: what moved this week?

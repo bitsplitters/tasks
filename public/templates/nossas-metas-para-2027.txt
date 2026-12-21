@@ -1,0 +1,19 @@
+﻿#!ttm/1
+#! Uma lista de tasks.bitsplitters.app: importe com /criar-lista, na opção arquivo. Mantenha o traço e os colchetes no começo de cada linha.
+## Nossas metas para 2027
+
+- [] Saúde
+ - [] Fazer exercício 30 minutos, três vezes por semana
+ - [] Mais água, menos refrigerante
+ - [] Dormir antes da meia-noite durante a semana
+- [] Aprender
+ - [] Ler um livro por mês
+ - [] Aprender algo novo, 20 minutos por dia
+- [] Dinheiro
+ - [] Guardar um pouco todo mês
+ - [] Cancelar as assinaturas que ninguém usa
+- [] Juntos
+ - [] Uma noite de jogos todo mês
+ - [] Planejar uma viagem com o grupo
+ - [] Encontrar todo mundo pessoalmente pelo menos uma vez
+- [] Check-in de domingo: o que avançou nesta semana?
