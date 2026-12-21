@@ -1,7 +1,7 @@
 ---
 title: Riferimento dei comandi
 description: Tutti gli slash command in un posto solo, con la pagina che li spiega. Gran parte di TTM vive nei pulsanti, non nei comandi.
-fonte: 6d08b97fcf8d
+fonte: e6a07c1866dc
 ---
 
 TTM tiene i comandi al minimo: una volta creata una lista, fai tutto con pulsanti e menu. Per eseguire un comando, scrivi `/` nella casella dei messaggi e sceglilo. Puoi anche aprire l'**Avvio app** nella barra dei messaggi e scegliere **Team Tasks Manager** sotto *App su questo server*.
@@ -94,6 +94,7 @@ Discord mostra ogni comando nella lingua della tua app Discord e in inglese per 
 | Português (Brasil) | `/criar-lista` | `tipo` · `arquivo` | `ação` · `evento` |
 | Français | `/creer-liste` | `type` · `fichier` | `action` · `événement` |
 | Deutsch | `/liste-erstellen` | `typ` · `datei` | `aktion` · `ereignis` |
+| 日本語 | `/リスト作成` | `種類` · `ファイル` | `操作` · `トリガー` |
 
 Anche le scelte dentro le opzioni (lista di task, lista di liste; visualizza, crea, modifica, elimina; completamento, riapertura) compaiono nella tua lingua.
 
@@ -107,6 +108,7 @@ Anche i due comandi nel menu di un messaggio sono tradotti:
 | Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
 | Français | **Ajouter à une liste** | **Créer une liste du message** |
 | Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |
+| 日本語 | **リストに追加** | **メッセージから新しいリスト** |
 
 ## Limiti e casi particolari
 

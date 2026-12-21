@@ -1,7 +1,7 @@
 ---
 title: "Befehlsreferenz"
 description: "Jeder Slash-Befehl an einem Ort, mit der Seite, die ihn erklärt: Das meiste von TTM steckt in Buttons, nicht in Befehlen."
-fonte: 6d08b97fcf8d
+fonte: e6a07c1866dc
 ---
 
 TTM hält Befehle auf ein Minimum: Sobald eine Liste existiert, machst du alles mit Buttons und Menüs. Um einen Befehl auszuführen, tippe `/` in das Nachrichtenfeld und wähle ihn. Du kannst auch den **App-Launcher** in der Nachrichtenleiste öffnen und unter *Apps auf diesem Server* **Team Tasks Manager** wählen.
@@ -94,6 +94,7 @@ Discord zeigt jeden Befehl in der Sprache deiner Discord-App und auf Englisch f�
 | Português (Brasil) | `/criar-lista` | `tipo` · `arquivo` | `ação` · `evento` |
 | Français | `/creer-liste` | `type` · `fichier` | `action` · `événement` |
 | Deutsch | `/liste-erstellen` | `typ` · `datei` | `aktion` · `ereignis` |
+| 日本語 | `/リスト作成` | `種類` · `ファイル` | `操作` · `トリガー` |
 
 Auch die Auswahlmöglichkeiten innerhalb der Optionen (Aufgabenliste, Liste von Listen; ansehen, erstellen, bearbeiten, löschen; Abschluss, Wiedereröffnung) erscheinen in deiner Sprache.
 
@@ -107,6 +108,7 @@ Auch die beiden Befehle im Menü einer Nachricht sind übersetzt:
 | Português (Brasil) | **Adicionar a uma lista** | **Criar lista da mensagem** |
 | Français | **Ajouter à une liste** | **Créer une liste du message** |
 | Deutsch | **Zu einer Liste hinzufügen** | **Neue Liste aus Nachricht** |
+| 日本語 | **リストに追加** | **メッセージから新しいリスト** |
 
 ## Grenzen und Sonderfälle
 
