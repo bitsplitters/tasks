@@ -88,6 +88,8 @@ export interface Momento {
 }
 
 export interface Esempio {
+  /** Il lunedì della settimana raccontata, `2026-12-28`; senza, è quella dal 7 al 13 dicembre 2026. */
+  weekOf?: string;
   team: Team;
   list: {
     title: string;

@@ -217,6 +217,13 @@
 @media (min-width: 1040px) {
   .uc-cases { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+/* Un caso solo nell'ultima riga va al centro, largo come gli altri (come le schede della home). */
+@media (min-width: 720px) and (max-width: 1039px) {
+  .uc-cases > li:last-child:nth-child(2n+1) { grid-column: 1 / -1; justify-self: center; width: calc((100% - 2.5rem) / 2); }
+}
+@media (min-width: 1040px) {
+  .uc-cases > li:last-child:nth-child(3n+1) { grid-column: 2; }
+}
 .prose .uc-cases li { margin: 0; }
 .prose .uc-cases a {
   display: flex; flex-direction: column; gap: .45rem; height: 100%;

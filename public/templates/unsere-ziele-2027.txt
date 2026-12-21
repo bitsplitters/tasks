@@ -1,0 +1,19 @@
+﻿#!ttm/1
+#! Eine Liste von tasks.bitsplitters.app: importiere sie mit /liste-erstellen, in der Option datei. Lass den Strich und die Klammern am Anfang jeder Zeile stehen.
+## Unsere Ziele 2027
+
+- [] Gesundheit
+ - [] 30 Minuten Bewegung, dreimal pro Woche
+ - [] Mehr Wasser, weniger Limo
+ - [] Unter der Woche vor Mitternacht ins Bett
+- [] Lernen
+ - [] Ein Buch pro Monat lesen
+ - [] Etwas Neues lernen, 20 Minuten am Tag
+- [] Geld
+ - [] Jeden Monat etwas zurücklegen
+ - [] Abos kündigen, die niemand nutzt
+- [] Zusammen
+ - [] Jeden Monat ein Spieleabend
+ - [] Eine Reise mit der Gruppe planen
+ - [] Uns mindestens einmal persönlich treffen
+- [] Check-in am Sonntag: Was ist diese Woche vorangekommen?
