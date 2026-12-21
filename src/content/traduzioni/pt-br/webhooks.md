@@ -1,12 +1,14 @@
 ---
 title: "Webhooks"
 description: "Dispare uma chamada HTTP quando uma tarefa é concluída ou reaberta: conecte o TTM a qualquer coisa."
-fonte: 5fd0bdaecd08
+fonte: c035b4e06b1f
 ---
 
 Os webhooks permitem que uma tarefa fale com o mundo externo. Vincule um a uma tarefa: quando essa tarefa for **concluída** ou **reaberta**, o TTM envia uma requisição HTTP. Ela pode ir para um sistema de CI, um chat, uma automação de planilhas ou qualquer outra coisa que aceite uma chamada.
 
 Quem gerencia o servidor cria os webhooks com [/config webhook](/docs/config-webhook/): o endereço, o método, o que a chamada envia. Depois você os vincula às tarefas com o botão **Webhook**.
+
+No GitHub, [ttm-webhook-recipes](https://github.com/bitsplitters/ttm-webhook-recipes) tem oito receitas prontas, em inglês: GitHub Actions, Slack, n8n, ntfy e outras. Cada uma diz o que colar no /config webhook e o que preparar do outro lado.
 
 Os webhooks são um recurso [Premium](/docs/premium/).
 

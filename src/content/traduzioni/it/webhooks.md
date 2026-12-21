@@ -1,12 +1,14 @@
 ---
 title: Webhook
 description: "Fai partire una chiamata HTTP quando un task viene completato o riaperto: collega TTM a qualsiasi cosa."
-fonte: 5fd0bdaecd08
+fonte: c035b4e06b1f
 ---
 
 I webhook permettono a un task di parlare con il mondo esterno. Collegane uno a un task: quando quel task viene **completato** o **riaperto**, TTM invia una richiesta HTTP. Può andare a un sistema di CI, a una chat, a un'automazione di fogli di calcolo o a qualsiasi altra cosa che accetti una chiamata.
 
 Chi gestisce il server crea i webhook con [/config webhook](/docs/config-webhook/): l'indirizzo, il metodo, che cosa invia la chiamata. Poi li colleghi ai task con il pulsante **Webhook**.
+
+Su GitHub, [ttm-webhook-recipes](https://github.com/bitsplitters/ttm-webhook-recipes) ha otto ricette pronte, in inglese: GitHub Actions, Slack, n8n, ntfy e altre. Ognuna dice cosa incollare in /config webhook e cosa preparare dall'altra parte.
 
 I webhook sono una funzione [Premium](/docs/premium/).
 
