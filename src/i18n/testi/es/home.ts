@@ -1,6 +1,6 @@
 // Los textos de la home en español de España: las claves de src/i18n/testi/en/home.ts. Un `\n` en las filas de la
 // comparación va a una línea nueva después de la frase. Un texto con marcado se renderiza con set:html.
-export const fonte = '1ebf7ccb3a1b';
+export const fonte = '3d4524624116';
 
 export const testi = {
   'title': 'Team Tasks Manager — Bot de listas de tareas para Discord con recordatorios',

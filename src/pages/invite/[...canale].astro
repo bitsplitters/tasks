@@ -20,6 +20,8 @@ export function getStaticPaths() {
     'devto', // articoli su dev.to
     'jam', // game jam e hackathon
     'template', // la descrizione del canale #tasks nei modelli di server di TTM
+    'github', // il repository pubblico delle ricette dei webhook (bitsplitters/ttm-webhook-recipes)
+    'accede', // il tutorial di Accede Productions su YouTube
   ];
   return [undefined, ...canali].map((canale) => ({ params: { canale } }));
 }
