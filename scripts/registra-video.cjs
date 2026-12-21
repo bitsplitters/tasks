@@ -13,13 +13,17 @@
  *   node scripts/registra-video.cjs channel wide <cartella> 2.6 8.3  solo quei fotogrammi, in PNG
  *   node scripts/registra-video.cjs esplora <uscita.mp4>             il video di Esplora, muto
  *   node scripts/registra-video.cjs esplora <cartella> 4.9 11.5      solo quei fotogrammi, in PNG
+ *   node scripts/registra-video.cjs capodanno <uscita.mp4>           lo Short di Capodanno, muto
+ *   node scripts/registra-video.cjs capodanno <cartella> 6.5 20.1    solo quei fotogrammi, in PNG
  *
  * I video della home escono in public/video: {channel,activity}-{wide,narrow}.mp4 e, con lo stesso nome, il .webp
  * dell'ultimo fotogramma, l'immagine ferma di HeroVideo.astro (il suo <picture>), che resta anche senza JavaScript.
  * Con --lingua <codice> (una lingua pubblicata di src/i18n/lingue.ts, fuori dall'inglese) la pagina disegna testi e
  * lista in quella lingua, il browser la parla (i campi nativi di data e ora) e i file vanno in public/video/<prefisso>,
  * dove HeroVideo.astro li cerca per le pagine di quella lingua (spec 2026-11-19-sito-multilingua-design.md, §10).
- * Il video di Esplora non è del sito: va dove gli si dice, a 1920 × 1080 e CRF 16 come il primo video.
+ * Il video di Esplora non è del sito: va dove gli si dice, a 1920 × 1080 e CRF 16 come il primo video. Nemmeno lo
+ * Short di Capodanno (src/video/RegistrazioneCapodanno.astro): 1080 × 1920, CRF 16, in inglese o, con --lingua, in
+ * portoghese brasiliano e spagnolo d'America Latina, le lingue degli Shorts (src/video/capodanno-testi.ts).
  *
  * Quando rifarli: i video della home a ogni cambio dell'interfaccia del canale o dell'Activity che si vede nei video
  * (fino al 2026-11-20 lo diceva il tracker). Le date del promemoria vengono da src/components/home/demo/modello.ts
@@ -52,6 +56,7 @@ const CHROME = process.env.CHROME || 'C:/Program Files/Google/Chrome/Application
 const FFMPEG = process.env.FFMPEG || 'ffmpeg';
 const PAGINA = process.env.URL || 'http://127.0.0.1:4321/registrazione-video';
 const ESPLORA = new URL('/registrazione-esplora', PAGINA).href;
+const CAPODANNO = new URL('/registrazione-capodanno', PAGINA).href;
 // Le misure CSS della scena; i fotogrammi sono il doppio (deviceScaleFactor 2): 1440 × 960 e 780 × 1040.
 const MISURE = { wide: { width: 720, height: 480 }, narrow: { width: 390, height: 520 } };
 const MODI = ['channel', 'activity'];
@@ -88,7 +93,9 @@ function avviaFfmpeg(argomenti) {
 async function apri(browser, nome, indirizzo, viewport, scala) {
   const page = await browser.newPage({ viewport, deviceScaleFactor: scala, locale: LINGUA.locale });
   page.on('pageerror', (e) => console.error(`${nome}: ${e.message}`));
-  await page.goto(indirizzo);
+  // Una lingua che la pagina non ha è un 404: senza questo controllo si aspetterebbe PRONTA per un minuto.
+  const risposta = await page.goto(indirizzo);
+  if (!risposta || !risposta.ok()) throw new Error(`${nome}: ${indirizzo} risponde ${risposta?.status()}`);
   await page.waitForFunction(() => window.PRONTA === true || document.title.startsWith('ERRORE'), null,
     { timeout: 60000 });
   const titolo = await page.title();
@@ -105,6 +112,9 @@ const apriLaHome = (browser, modo, misura) =>
   apri(browser, `${modo}-${misura}`, `${PAGINA}${LINGUA.prefisso ? `/${LINGUA.prefisso}` : ''}?modo=${modo}&misura=${misura}`,
     MISURE[misura], 2);
 const apriEsplora = (browser) => apri(browser, 'esplora', ESPLORA, { width: 1920, height: 1080 }, 1);
+// 432 × 768 al fattore 2,5: 1080 × 1920.
+const apriCapodanno = (browser) => apri(browser, 'capodanno',
+  `${CAPODANNO}${LINGUA.prefisso ? `/${LINGUA.prefisso}` : ''}`, { width: 432, height: 768 }, 2.5);
 
 /** I fotogrammi da 0 a durata, in H.264 nel file mp4; restituisce quanti sono. */
 async function scriviIlVideo(nome, durata, fotogramma, mp4, crf) {
@@ -155,34 +165,39 @@ async function laHome(browser, modo, misura, cartella, istanti) {
   }
 }
 
-/** Il video di Esplora, muto, nel file mp4; o, con gli istanti, i loro fotogrammi nella cartella. */
-async function esplora(browser, uscita, istanti) {
-  const { page, durata, fotogramma } = await apriEsplora(browser);
+/**
+ * Un video fuori dal sito (Esplora, lo Short di Capodanno), muto, nel file mp4; o, con gli istanti, i loro fotogrammi
+ * nella cartella.
+ */
+async function fuoriDalSito(browser, nome, apertura, uscita, istanti) {
+  const { page, durata, fotogramma } = await apertura(browser);
   if (istanti.length > 0) {
     fs.mkdirSync(uscita, { recursive: true });
     for (const t of istanti) {
-      fs.writeFileSync(path.join(uscita, `esplora-t${t}.png`), await fotogramma(parseFloat(t)));
+      fs.writeFileSync(path.join(uscita, `${nome}-t${t}.png`), await fotogramma(parseFloat(t)));
     }
   } else {
-    if (!uscita.endsWith('.mp4')) throw new Error(`il video di Esplora va in un .mp4, non in ${uscita}`);
+    if (!uscita.endsWith('.mp4')) throw new Error(`il video ${nome} va in un .mp4, non in ${uscita}`);
     fs.mkdirSync(path.dirname(uscita), { recursive: true });
-    await scriviIlVideo('esplora', durata, fotogramma, uscita, process.env.CRF || '16');
-    process.stdout.write(`\resplora: ${durata} s, ${kb(uscita)} KB\n`);
+    await scriviIlVideo(nome, durata, fotogramma, uscita, process.env.CRF || '16');
+    process.stdout.write(`\r${nome}: ${durata} s, ${kb(uscita)} KB\n`);
   }
   await page.close();
 }
+
+const FUORI_DAL_SITO = { esplora: apriEsplora, capodanno: apriCapodanno };
 
 (async () => {
   const [modo, ...resto] = ARGOMENTI;
   if (modo === 'esplora' && LINGUA.codice !== 'en') throw new Error('il video di Esplora è solo in inglese');
   let lavoro;
-  if (modo === 'esplora') {
+  if (FUORI_DAL_SITO[modo]) {
     const [uscita, ...istanti] = resto;
-    if (!uscita) throw new Error('per Esplora: esplora <uscita.mp4>, oppure esplora <cartella> t…');
-    lavoro = (browser) => esplora(browser, uscita, istanti);
+    if (!uscita) throw new Error(`${modo} <uscita.mp4>, oppure ${modo} <cartella> t…`);
+    lavoro = (browser) => fuoriDalSito(browser, modo, FUORI_DAL_SITO[modo], uscita, istanti);
   } else {
     const [misura, cartella, ...istanti] = resto;
-    if (modo && !MODI.includes(modo)) throw new Error(`il modo è ${MODI.join(', ')} o esplora`);
+    if (modo && !MODI.includes(modo)) throw new Error(`il modo è ${MODI.join(', ')}, esplora o capodanno`);
     if (misura && !MISURE[misura]) throw new Error(`la misura è ${Object.keys(MISURE).join(' o ')}`);
     if (cartella && (!modo || !misura || istanti.length === 0)) {
       throw new Error('per i fotogrammi: modo misura cartella t…');
