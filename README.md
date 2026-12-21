@@ -137,6 +137,13 @@ SHA-256 of the English file with LF line endings. It sits in the frontmatter of 
 - **Each language has its own home videos and list screenshots**, made with `astro dev` running:
   `node scripts/registra-video.cjs --lingua <code>` writes `public/video/<prefix>/`, `node scripts/schermate-lista.cjs
   --lingua <code>` writes `public/screens/<prefix>/`. Without `--lingua`, the English ones.
+- **The video tutorial has one video for every language**, subtitled: `/videos/to-do-list-in-discord/` plays
+  `public/video/tutorial/`, the YouTube tutorial recorded with `node registra_tutorial.cjs --sito` in
+  `team-tasks-manager/docs/brand/tutorial/` (`docs/marketing/bozze/youtube-tutorial.md` there). Its captions are the
+  `tutorial` zone, which writes both the transcript on the page and the subtitles
+  (`/videos/to-do-list-in-discord/<prefix>.vtt`, `en.vtt` for English); their times are in `src/lib/tutorial.ts`,
+  copied from the `.srt` the script writes next to the video. A new recording updates the times, the length and the
+  file size there and in the `tutorial` zone.
 
 ## Local preview
 

@@ -4,7 +4,7 @@ title: "Cómo hacer una lista de tareas en Discord"
 seoTitle: "Cómo hacer una lista de tareas en Discord: 4 formas"
 description: "Cuatro formas de llevar una lista de tareas en un servidor de Discord (mensaje fijado, foro, hilos o un bot), qué no puede hacer cada una y cómo elegir."
 updated: "Última actualización: 15 de diciembre de 2026"
-fonte: 79b4a326d4a8
+fonte: cff4d5440c3a
 ---
 
 **Discord no tiene una lista de tareas integrada.** Puedes llevar una en un mensaje fijado, en un canal de foro con una publicación por tarea, en un hilo, o con un bot que convierta tu lista en una lista de verificación compartida en el canal. Las tres primeras no requieren instalar nada, pero nadie más puede marcar una tarea y a nadie le llega un recordatorio. Un bot puede hacer ambas cosas.
@@ -72,3 +72,5 @@ Si una persona lleva la lista y nadie necesita recordatorios, un mensaje fijado 
 3. Escribe un título y tus tareas, una por línea, cada una empezando con `-`, y envía.
 
 El recorrido completo, con recordatorios: [Primeros pasos](/docs/getting-started/).
+
+¿Prefieres un video? [El tutorial en video](/videos/to-do-list-in-discord/) muestra los mismos pasos en 84 segundos, incluida la Activity.

@@ -1,0 +1,40 @@
+/* La pagina del video tutorial (src/pagine/Tutorial.astro, spec 2026-12-21-pagina-video-tutorial-design.md, nel repo
+   team-tasks-manager), nella colonna delle pagine articolo di docs.css. */
+
+/* Il video, largo quanto la colonna. width e height del tag danno le proporzioni prima che arrivi il poster; il nero
+   è il fondo delle bande quando il lettore non è 16:9 (schermo intero su un telefono). */
+.t-video {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  margin: 0 0 1.25rem; border: 1px solid var(--line-2); border-radius: 12px; background: #000;
+}
+/* Il sottotitolo della pagina (durata, niente audio, lingue) sta più vicino al video di quanto stia al testo. */
+.prose .subtitle:has(+ .t-video) { margin-bottom: 1.5rem; }
+.t-azioni { margin: 0 0 1rem; }
+
+/* I capitoli: una riga per capitolo, il tempo in colonna. Tutta la riga è il link, così il bersaglio è grande anche
+   sul telefono. */
+.prose .t-capitoli { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 10px; }
+.prose .t-capitoli li { margin: 0; }
+.prose .t-capitoli li + li { border-top: 1px solid var(--line); }
+.prose .t-capitoli a {
+  display: flex; gap: 1rem; align-items: baseline; padding: .7rem 1rem;
+  color: var(--text-body); text-decoration: none;
+}
+.prose .t-capitoli li:first-child a { border-radius: 10px 10px 0 0; }
+.prose .t-capitoli li:last-child a { border-radius: 0 0 10px 10px; }
+.prose .t-capitoli a:hover { background: var(--surface); color: var(--text); }
+
+/* Il tempo: carattere a spaziatura fissa, perché i numeri stiano in colonna. */
+.t-tempo { flex: none; min-width: 2.6rem; font-family: var(--mono); font-size: .85rem; color: var(--accent-text); }
+
+/* La trascrizione: una didascalia per paragrafo, col tempo davanti. Larga quanto il testo delle pagine articolo:
+   docs.css ferma a 36rem solo i figli diretti di .prose, mentre questi stanno nella sezione. */
+.prose .t-trascrizione > :is(p, h2, h3) { max-width: 36rem; }
+.prose .t-nota { color: var(--muted); }
+.prose .t-cue { margin: 0 0 .9rem; }
+.prose a.t-tempo { display: inline-block; margin-right: .45rem; text-decoration: none; }
+.prose a.t-tempo:hover { text-decoration: underline; }
+
+/* In fondo la guida e YouTube, staccati dalla trascrizione. */
+.prose .t-fondo { margin: 1rem 0 0; }
+.prose .t-trascrizione + .t-fondo { margin-top: 3rem; }

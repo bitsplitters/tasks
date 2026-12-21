@@ -12,6 +12,7 @@ import { getCollection } from 'astro:content';
 import { LINGUE_PUBBLICATE } from '../i18n/lingue.ts';
 import { t } from '../i18n/t.ts';
 import { GRUPPI_DOCS } from '../lib/gruppi-docs';
+import { PERCORSO as VIDEO_TUTORIAL } from '../lib/tutorial';
 
 export const GET: APIRoute = async ({ site }) => {
   const abs = (pagina: string) => new URL(pagina, site).href;
@@ -40,6 +41,8 @@ export const GET: APIRoute = async ({ site }) => {
     ['./guides/*.md', './compare/*.md'], { eager: true },
   )).map(([file, m]) => voce(m.frontmatter.title, abs(`${file.slice(1, -3)}/`), m.frontmatter.description));
   righe.push('## Guides', '', ...articoli, '');
+  // La pagina del video tutorial (spec 2026-12-21-pagina-video-tutorial-design.md, §7, nel repo team-tasks-manager).
+  righe.push('## Videos', '', voce(t('en', 'tutorial.titolo'), abs(VIDEO_TUTORIAL), t('en', 'tutorial.descrizione')), '');
   righe.push('## Use cases', '', ...casi.map((c) => voce(c.data.title, abs(`/use-cases/${c.id}/`), c.data.description)), '');
   righe.push(
     '## Optional',
