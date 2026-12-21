@@ -40,7 +40,7 @@ const alternate = (codice: Parameters<typeof equivalente>[1]) => new URL(equival
 // puntatore si ferma su un link (eagerness moderate), Chrome ed Edge scaricano la pagina, che al click si apre subito.
 // Solo prefetch, non prerender, perché una pagina prerenderizzata esegue i suoi script: il contatore delle visite
 // rischierebbe di contarla anche se poi nessuno la apre. /invite porta fuori dal sito, su Discord. Fuori anche i tempi
-// della pagina del video (`data-t`): portano alla stessa pagina con ?t=, e lo script li ferma prima. Gli altri browser
+// della pagina del video (`data-t`): portano alla stessa pagina con ?t= e lo script li ferma prima. Gli altri browser
 // ignorano lo script.
 const REGOLE_PREFETCH = JSON.stringify({
   prefetch: [{

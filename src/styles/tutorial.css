@@ -28,7 +28,7 @@
 .t-tempo { flex: none; min-width: 2.6rem; font-family: var(--mono); font-size: .85rem; color: var(--accent-text); }
 
 /* La trascrizione: una didascalia per paragrafo, col tempo davanti. Larga quanto il testo delle pagine articolo:
-   docs.css ferma a 36rem solo i figli diretti di .prose, e questi stanno nella sezione. */
+   docs.css ferma a 36rem solo i figli diretti di .prose, mentre questi stanno nella sezione. */
 .prose .t-trascrizione > :is(p, h2, h3) { max-width: 36rem; }
 .prose .t-nota { color: var(--muted); }
 .prose .t-cue { margin: 0 0 .9rem; }

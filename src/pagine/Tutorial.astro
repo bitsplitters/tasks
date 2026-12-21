@@ -39,7 +39,8 @@ const capitoli = CAPITOLI.map((c) => ({ ...c, titolo: tt(`capitolo.${c.n}`) }));
 
 // Il VideoObject (§6 della spec): nella lingua della pagina, coi capitoli come Clip. Il loro `url` è quello che Google
 // dà ai momenti chiave: la pagina con ?t=, che lo script qui sotto legge. Niente embedUrl, il lettore è la pagina;
-// niente sameAs verso YouTube, il risultato video deve portare qui. `<` diventa < come nella home.
+// niente sameAs verso YouTube, il risultato video deve portare qui. Ogni `<` diventa la sua sequenza di escape Unicode,
+// come nella home.
 const JSON_LD = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'VideoObject',
@@ -58,8 +59,8 @@ const JSON_LD = JSON.stringify({
   })),
 }).replace(/</g, '\\u003c');
 
-// I tempi sono link alla pagina con ?t=: senza script ci portano comunque, e si aprono in una scheda nuova. Con lo
-// script portano il video a quel momento senza ricaricare la pagina.
+// I tempi sono link alla pagina con ?t=: senza script ci portano comunque (il video riparte dall'inizio). Con lo script
+// portano il video a quel momento senza ricaricare la pagina.
 const link = (href: string, testo: string, esterno = false) => esterno
   ? `<a href="${href}" target="_blank" rel="noopener noreferrer">${testo}<span class="sr-only">${tc('link.esterno')}</span></a>`
   : `<a href="${href}">${testo}</a>`;
@@ -69,8 +70,8 @@ const SCARICA = tt('video.scarica', { link: link(VIDEO.mp4, tt('video.scarica.li
 ---
 <Base title={tt('seo')} previewTitle={H1} description={DESCRIPTION} card="large" image={IMMAGINE} embed={EMBED}>
   <script is:inline slot="head" type="application/ld+json" set:html={JSON_LD} />
-  {/* Il poster è la prima cosa grande della pagina (LCP), e il browser lo scopre solo leggendo il <video>: si
-      precarica con la priorità alta (guida «optimize-preload-priority» di Modern Web Guidance). */}
+  {/* Il poster è la prima cosa grande della pagina (LCP): il browser lo scoprirebbe solo leggendo il <video>, quindi
+      si precarica con la priorità alta (guida «optimize-preload-priority» di Modern Web Guidance). */}
   <link slot="head" rel="preload" href={VIDEO.poster} as="image" type="image/webp" fetchpriority="high" />
   <VetrinaFont slot="head" />
   <main class="docs-main">
