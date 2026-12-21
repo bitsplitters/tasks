@@ -13,9 +13,14 @@ import { traduttore } from '../i18n/t.ts';
 // (src/pages/404.astro), che GitHub Pages serve a ogni indirizzo inesistente. Niente canonical né hreflang, che
 // punterebbero a /404/ e alle sue copie mai esistite; niente rinvio alla lingua, che porterebbe a un'altra 404; noindex.
 // Niente selettore della lingua né riga di navigazione: sarebbero inglesi per tutti, mentre la pagina mostra gli
-// stessi link nella lingua di chi visita.
-export interface Props { title: string; description?: string; card?: 'large' | 'small'; previewTitle?: string; embed?: Record<string, unknown>; nonTrovata?: boolean; }
-const { title, description, card, previewTitle, embed, nonTrovata = false } = Astro.props;
+// stessi link nella lingua di chi visita. `image`: l'immagine della scheda `large` al posto di og/ttm-card.png (la
+// pagina del video passa la sua miniatura).
+export interface Props {
+  title: string; description?: string; card?: 'large' | 'small'; previewTitle?: string;
+  image?: { path: string; width: number; height: number; alt: string }; embed?: Record<string, unknown>;
+  nonTrovata?: boolean;
+}
+const { title, description, card, previewTitle, image, embed, nonTrovata = false } = Astro.props;
 // La lingua della pagina viene dal suo indirizzo (spec 2026-11-19-sito-multilingua-design.md, §2, nel repo
 // team-tasks-manager): `/it/…` è italiano, senza prefisso inglese. Da lei la navigazione, il piè di pagina e i link.
 const lingua = linguaDi(Astro.url.pathname);
@@ -34,11 +39,17 @@ const alternate = (codice: Parameters<typeof equivalente>[1]) => new URL(equival
 // Il prefetch delle pagine del sito (guida «improve-next-page-load-performance» di Modern Web Guidance): quando il
 // puntatore si ferma su un link (eagerness moderate), Chrome ed Edge scaricano la pagina, che al click si apre subito.
 // Solo prefetch, non prerender, perché una pagina prerenderizzata esegue i suoi script: il contatore delle visite
-// rischierebbe di contarla anche se poi nessuno la apre. /invite porta fuori dal sito, su Discord. Gli altri browser
+// rischierebbe di contarla anche se poi nessuno la apre. /invite porta fuori dal sito, su Discord. Fuori anche i tempi
+// della pagina del video (`data-t`): portano alla stessa pagina con ?t= e lo script li ferma prima. Gli altri browser
 // ignorano lo script.
 const REGOLE_PREFETCH = JSON.stringify({
   prefetch: [{
-    where: { and: [{ href_matches: '/*' }, { not: { href_matches: '/invite' } }, { not: { href_matches: '/invite/*' } }] },
+    where: {
+      and: [
+        { href_matches: '/*' }, { not: { href_matches: '/invite' } }, { not: { href_matches: '/invite/*' } },
+        { not: { selector_matches: '[data-t]' } },
+      ],
+    },
     eagerness: 'moderate',
   }],
 });
@@ -68,7 +79,7 @@ const REGOLE_PREFETCH = JSON.stringify({
   {nonTrovata ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
   {multilingua && LINGUE_PUBBLICATE.map((l) => <link rel="alternate" hreflang={l.codice} href={alternate(l.codice)} />)}
   {multilingua && <link rel="alternate" hreflang="x-default" href={alternate('en')} />}
-  <PreviewMeta title={previewTitle ?? title} description={description} card={card} embed={embed} lingua={lingua} />
+  <PreviewMeta title={previewTitle ?? title} description={description} card={card} image={image} embed={embed} lingua={lingua} />
   <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />

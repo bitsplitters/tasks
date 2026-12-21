@@ -71,3 +71,5 @@ If one person keeps the list and nobody needs reminding, a pinned message is eno
 3. Write a title and your tasks, one per line, each starting with `-`, and submit.
 
 The whole walkthrough, with reminders: [Getting started](/docs/getting-started/).
+
+Prefer a video? [The video tutorial](/videos/to-do-list-in-discord/) shows the same steps in 84 seconds, the Activity included.
