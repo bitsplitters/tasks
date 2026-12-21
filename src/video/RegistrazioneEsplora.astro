@@ -4,27 +4,38 @@
  * §3 e §8, nel repo team-tasks-manager). Esiste solo con `astro dev` (l'integrazione registrazione-video in
  * astro.config.mjs): la build non la conosce.
  *
- *   /registrazione-esplora[?t=12.5]
+ *   /registrazione-esplora[/pt-br|/es-419][?t=12.5]
  *
  * 1920 × 1080, con la cornice del primo video e i suoi valori (team-tasks-manager/docs/brand/video_app_directory.html,
  * che resta com'è; il logo è lo stesso file di public/og/ttm-logo.png): l'apertura, le didascalie a sinistra, il
  * marchio in basso, la chiusura. A destra la scena dell'Activity della home, di 1050 × 700 (un --u di 1,24 px), col
  * cursore, il tocco e il cerchio di Mia (.esp-mia, lo muove render-esplora.ts). registrazione-esplora.ts prepara
  * render(t) e DURATA per scripts/registra-video.cjs; con ?t ferma la pagina su quell'istante.
+ *
+ * Il video di Esplora è per la scheda di Discord, in inglese. Le altre lingue (esplora-testi.ts) servono al tutorial
+ * per YouTube in portoghese e spagnolo, che ne prende la scena e le didascalie (registra_tutorial.cjs --lingua).
  */
 import '../components/home/scene.css';
 import ActivityScene from '../components/home/ActivityScene.astro';
 import { usaLingua } from '../components/home/demo/lingua.ts';
 import { listaDeiVideo } from '../components/home/demo/modello.ts';
+import { LINGUE_PUBBLICATE, type Lingua } from '../i18n/lingue.ts';
+import { TESTI } from './esplora-testi';
 
-// Il video di Esplora è per la scheda di Discord: in inglese.
-usaLingua('en');
+export function getStaticPaths() {
+  return LINGUE_PUBBLICATE.filter((l) => TESTI[l.codice])
+    .map((l) => ({ params: { lingua: l.prefisso || undefined }, props: { lingua: l.codice } }));
+}
+
+const { lingua } = Astro.props as { lingua: Lingua };
+const testi = TESTI[lingua]!;
+usaLingua(lingua);
 
 const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
 const LOGO = '/og/ttm-logo.png';
 ---
 <!doctype html>
-<html lang="en">
+<html lang={lingua}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -89,43 +100,25 @@ const LOGO = '/og/ttm-logo.png';
       <div class="esp-card" id="intro">
         <img class="esp-logo" src={LOGO} alt="" />
         <div class="esp-kicker">TEAM TASKS MANAGER</div>
-        <div class="esp-title">Work on it together,<br /><span class="esp-accent">right inside Discord.</span></div>
+        <div class="esp-title">{testi.apertura[0]}<br /><span class="esp-accent">{testi.apertura[1]}</span></div>
       </div>
 
       <div id="stage">
         <div class="esp-caps">
-          <div class="esp-cap" id="cap1">
-            <div class="esp-step">01 · OPEN</div>
-            <h2>Open the list<br /><span class="esp-accent">in the Activity.</span></h2>
-            <p>One click from the channel: the list opens in a <b>window right inside Discord</b>.</p>
-          </div>
-          <div class="esp-cap" id="cap2">
-            <div class="esp-step">02 · TOGETHER</div>
-            <h2>Work on it<br /><span class="esp-accent">together, live.</span></h2>
-            <p>Teammates join from the channel, and you see <b>their ticks</b> the moment they make them.</p>
-          </div>
-          <div class="esp-cap" id="cap3">
-            <div class="esp-step">03 · ASSIGN</div>
-            <h2>Tap a task.<br /><span class="esp-accent">Pick the owner.</span></h2>
-            <p>Every action for a task in one panel. <b>Whoever is in the Activity</b> comes first.</p>
-          </div>
-          <div class="esp-cap" id="cap4">
-            <div class="esp-step">04 · REMIND</div>
-            <h2>Date, time, time zone.<br /><span class="esp-accent">All in one place.</span></h2>
-            <p>The reminder starts <b>ten minutes from now</b>, in your time zone. Change what you need and save.</p>
-          </div>
-          <div class="esp-cap" id="cap5">
-            <div class="esp-step">05 · BACK</div>
-            <h2>Done?<br /><span class="esp-accent">Back to the channel.</span></h2>
-            <p><b>Exit</b> brings the list back to the channel for everyone, with every change in it.</p>
-          </div>
+          {testi.didascalie.map((d, i) => (
+            <div class="esp-cap" id={`cap${i + 1}`}>
+              <div class="esp-step">{d.passo}</div>
+              <h2>{d.titolo}<br /><span class="esp-accent">{d.accento}</span></h2>
+              <p set:html={d.testo} />
+            </div>
+          ))}
         </div>
         <div class="esp-brandmark"><img src={LOGO} alt="" />Team Tasks Manager</div>
         <div class="esp-scena" id="scena">
           <div class="sc-box esp-box">
             <div class="scene sc-rec">
               {/* Coi Tips spenti, come i video della home (Registrazione.astro). */}
-              <ActivityScene lista={listaDeiVideo()} lingua="en" aperta={false} tips={false} newsLetta />
+              <ActivityScene lista={listaDeiVideo()} lingua={lingua} aperta={false} tips={false} newsLetta />
               <svg class="sc-cursor" viewBox="0 0 24 24" aria-hidden="true"><path d={CURSORE} fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round" /></svg>
               <span class="sc-tap" aria-hidden="true"></span>
               <span class="esp-mia" aria-hidden="true"></span>
@@ -137,8 +130,8 @@ const LOGO = '/og/ttm-logo.png';
       <div class="esp-card" id="outro">
         <img class="esp-logo" src={LOGO} alt="" />
         <div class="esp-title" style="margin-top: 44px">Team Tasks Manager</div>
-        <div class="esp-cta">Open any list in the Activity</div>
-        <div class="esp-meta">Available in 8 languages</div>
+        <div class="esp-cta">{testi.chiusura.invito}</div>
+        <div class="esp-meta">{testi.chiusura.lingue}</div>
         <div class="esp-site">tasks.bitsplitters.app</div>
       </div>
     </div>

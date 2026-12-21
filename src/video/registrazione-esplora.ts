@@ -4,6 +4,7 @@
  * musica montata. scripts/registra-video.cjs aspetta PRONTA; con ?t la pagina resta ferma su quell'istante. Un
  * errore finisce nel titolo («ERRORE: …»), dove il registratore lo legge e si ferma.
  */
+import { linguaDellaPagina, usaLingua } from '../components/home/demo/lingua.ts';
 import { cornice } from './cornice-esplora';
 import { DURATA } from './esplora-tempi';
 import { motore } from './render-comune';
@@ -26,6 +27,8 @@ function controllaLeDidascalie(): void {
 }
 
 async function avvia(): Promise<void> {
+  // La lingua della pagina, come nei video della home (registrazione.ts): i testi della scena la leggono da qui.
+  usaLingua(linguaDellaPagina());
   await document.fonts.ready;
   await Promise.all([...document.images].map((i) => i.decode().catch(() => undefined)));
   controllaLeDidascalie();
