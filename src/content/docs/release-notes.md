@@ -9,6 +9,12 @@ releases: true
 
 Every change you can see in Discord is listed here, newest first. Each entry links to the page that explains it.
 
+## 2.11.0 — TTM now speaks Japanese
+
+Released 2026-12-21
+
+- **Japanese** — when your Discord is in Japanese, so is TTM: commands, buttons, messages and the Activity, with nothing to set. The command to create a list is `/リスト作成`. See [Command names in your language](/docs/commands/#command-names-in-your-language).
+
 ## 2.10.1 — The Activity and the channel, fixed
 
 Released 2026-12-18
