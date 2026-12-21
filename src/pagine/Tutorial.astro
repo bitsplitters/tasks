@@ -1,0 +1,155 @@
+---
+import Base from '../layouts/Base.astro';
+import VetrinaFont from '../components/VetrinaFont.astro';
+// docs.css dopo Base, che importa global.css, come nelle pagine articolo; tutorial.css per ultimo.
+import '../styles/docs.css';
+import '../styles/tutorial.css';
+import { abs, md, previewCard } from '../lib/preview-card';
+import { CAPITOLI, DURATA, PERCORSO, PUBBLICATO, VIDEO, YOUTUBE, durataIso, mss, tracce } from '../lib/tutorial';
+import type { Lingua } from '../i18n/lingue.ts';
+import { percorso } from '../i18n/percorsi.ts';
+import { traduttore } from '../i18n/t.ts';
+
+// La pagina del video tutorial (spec 2026-12-21-pagina-video-tutorial-design.md, nel repo team-tasks-manager), in una
+// lingua: la rendono src/pages/videos/to-do-list-in-discord/index.astro e la sua copia sotto [lingua]. È una «watch
+// page» per Google: il video è il contenuto principale e si carica senza aspettare un click, quindi è il file del sito
+// e non YouTube incorporato, che vorrebbe il consenso. Sotto, i capitoli e la trascrizione, cioè le didascalie del
+// video: gli stessi testi dei sottotitoli (src/lib/tutorial.ts). I testi in src/i18n/testi/<lingua>/tutorial.ts.
+interface Props { lingua: Lingua; }
+const { lingua } = Astro.props;
+const tt = traduttore(lingua, 'tutorial');
+const tc = traduttore(lingua, 'comune');
+
+const pagina = percorso(lingua, PERCORSO);
+const H1 = tt('titolo');
+const DESCRIPTION = tt('descrizione');
+// L'anteprima dei link: la miniatura del video, nella scheda Open Graph e in quella a componenti di Discord.
+const IMMAGINE = { path: VIDEO.miniatura, width: 1280, height: 720, alt: tt('anteprima.immagine') };
+const EMBED = previewCard(
+  `## [${md(H1)}](${abs(pagina)})\n${md(DESCRIPTION)}`,
+  [
+    { label: tt('anteprima.guarda'), url: abs(pagina) },
+    { label: tc('anteprima.aggiungi'), url: abs('/invite/') },
+  ],
+  { url: abs(VIDEO.miniatura), alt: IMMAGINE.alt },
+  lingua,
+);
+
+const capitoli = CAPITOLI.map((c) => ({ ...c, titolo: tt(`capitolo.${c.n}`) }));
+
+// Il VideoObject (§6 della spec): nella lingua della pagina, coi capitoli come Clip. Il loro `url` è quello che Google
+// dà ai momenti chiave: la pagina con ?t=, che lo script qui sotto legge. Niente embedUrl, il lettore è la pagina;
+// niente sameAs verso YouTube, il risultato video deve portare qui. `<` diventa < come nella home.
+const JSON_LD = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: tt('nome'),
+  description: DESCRIPTION,
+  thumbnailUrl: [abs(VIDEO.miniatura)],
+  uploadDate: PUBBLICATO,
+  duration: durataIso(DURATA),
+  contentUrl: abs(VIDEO.mp4),
+  hasPart: capitoli.map((c) => ({
+    '@type': 'Clip',
+    name: c.titolo,
+    startOffset: c.inizio,
+    endOffset: c.fine,
+    url: `${abs(pagina)}?t=${c.inizio}`,
+  })),
+}).replace(/</g, '\\u003c');
+
+// I tempi sono link alla pagina con ?t=: senza script ci portano comunque, e si aprono in una scheda nuova. Con lo
+// script portano il video a quel momento senza ricaricare la pagina.
+const link = (href: string, testo: string, esterno = false) => esterno
+  ? `<a href="${href}" target="_blank" rel="noopener noreferrer">${testo}<span class="sr-only">${tc('link.esterno')}</span></a>`
+  : `<a href="${href}">${testo}</a>`;
+const GUIDA = tt('guida', { link: link(percorso(lingua, '/guides/to-do-list-in-discord/'), tt('guida.link')) });
+const SU_YOUTUBE = tt('youtube', { link: link(YOUTUBE, 'YouTube', true) });
+const SCARICA = tt('video.scarica', { link: link(VIDEO.mp4, tt('video.scarica.link')) });
+---
+<Base title={tt('seo')} previewTitle={H1} description={DESCRIPTION} card="large" image={IMMAGINE} embed={EMBED}>
+  <script is:inline slot="head" type="application/ld+json" set:html={JSON_LD} />
+  {/* Il poster è la prima cosa grande della pagina (LCP), e il browser lo scopre solo leggendo il <video>: si
+      precarica con la priorità alta (guida «optimize-preload-priority» di Modern Web Guidance). */}
+  <link slot="head" rel="preload" href={VIDEO.poster} as="image" type="image/webp" fetchpriority="high" />
+  <VetrinaFont slot="head" />
+  <main class="docs-main">
+    <div class="legal-page article-page">
+      <article class="prose">
+        <h1>{H1}</h1>
+        <p class="subtitle">{tt('riga')}</p>
+
+        {/* preload="metadata": all'apertura arrivano solo durata e misure, il resto a chi preme play. Niente
+            loading="lazy": il video è in cima alla pagina. width e height danno le proporzioni prima che arrivi. */}
+        <video
+          class="t-video" id="t-video" controls preload="metadata" playsinline
+          width={VIDEO.larghezza} height={VIDEO.altezza} poster={VIDEO.poster} aria-details="t-trascrizione"
+        >
+          <source src={VIDEO.mp4} type="video/mp4" />
+          {tracce().map((tr) => (
+            <track kind="subtitles" src={tr.src} srclang={tr.lingua} label={tr.label} default={tr.lingua === lingua && lingua !== 'en'} />
+          ))}
+          <p set:html={SCARICA} />
+        </video>
+
+        <div class="cta-row t-azioni">
+          <a class="btn" href="/invite">{tc('cta.aggiungi')}</a>
+          <a class="btn-ghost" href={percorso(lingua, '/docs/getting-started/')}>{tc('cta.inizia')}</a>
+        </div>
+
+        <h2 id="t-capitoli">{tt('capitoli')}</h2>
+        <ol class="t-capitoli" role="list" aria-labelledby="t-capitoli">
+          {capitoli.map((c) => (
+            <li><a href={`?t=${c.inizio}`} data-t={c.inizio}><span class="t-tempo">{mss(c.inizio)}</span> {c.titolo}</a></li>
+          ))}
+        </ol>
+
+        <section id="t-trascrizione" class="t-trascrizione" aria-labelledby="t-trascrizione-titolo">
+          <h2 id="t-trascrizione-titolo">{tt('trascrizione')}</h2>
+          <p class="t-nota">{tt('trascrizione.intro')}</p>
+          {capitoli.map((c) => (
+            <>
+              <h3>{c.titolo}</h3>
+              {c.didascalie.map((d) => (
+                <p class="t-cue">
+                  <a class="t-tempo" href={`?t=${Math.floor(d.inizio)}`} data-t={d.inizio}>{mss(d.inizio)}</a>
+                  <strong>{tt(`cue.${d.chiave}.t`)}</strong> {tt(`cue.${d.chiave}.d`)}
+                </p>
+              ))}
+            </>
+          ))}
+        </section>
+
+        <p class="t-fondo" set:html={GUIDA} />
+        <p class="t-fondo" set:html={SU_YOUTUBE} />
+      </article>
+    </div>
+  </main>
+</Base>
+
+<script>
+  // I tempi dei capitoli e della trascrizione portano il video a quel momento e lo fanno partire; un indirizzo con ?t=
+  // (i momenti chiave di Google, il VideoObject della pagina) apre la pagina col video fermo lì. Un click con un tasto
+  // modificatore o col tasto centrale resta al browser: apre la pagina con ?t= in un'altra scheda.
+  const video = document.querySelector<HTMLVideoElement>('#t-video');
+  if (video) {
+    const vai = (secondi: number) => {
+      if (video.readyState >= HTMLMediaElement.HAVE_METADATA) video.currentTime = secondi;
+      else video.addEventListener('loadedmetadata', () => { video.currentTime = secondi; }, { once: true });
+    };
+    const t = Number(new URLSearchParams(location.search).get('t'));
+    if (t > 0 && t < 3600) vai(t);
+    const lenta = matchMedia('(prefers-reduced-motion: reduce)');
+    for (const a of document.querySelectorAll<HTMLAnchorElement>('a[data-t]')) {
+      a.addEventListener('click', (e) => {
+        if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
+        vai(Number(a.dataset.t));
+        video.play().catch(() => {});
+        // Il fuoco sul video: da tastiera lo spazio lo mette in pausa. Lo scorrimento solo se il video non si vede.
+        video.focus({ preventScroll: true });
+        video.scrollIntoView({ block: 'nearest', behavior: lenta.matches ? 'auto' : 'smooth' });
+      });
+    }
+  }
+</script>
