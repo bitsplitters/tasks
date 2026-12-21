@@ -4,7 +4,7 @@
  * a capo dopo la frase (Compare.astro). Un testo con markup si rende con set:html.
  */
 export const testi = {
-  'title': 'Team Tasks Manager — Discord task list bot with reminders',
+  'title': 'Team Tasks Manager — Discord to-do list bot with reminders',
   'description':
     'Team Tasks Manager is a to-do list bot for Discord: shared task lists in your channels, with owners, tags and reminders by DM. Nothing to learn. Just click.',
   'pitch':

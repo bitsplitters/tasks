@@ -1,8 +1,8 @@
 // I testi della home in italiano: le stesse chiavi di src/i18n/testi/en/home.ts.
-export const fonte = '1ebf7ccb3a1b';
+export const fonte = '3d4524624116';
 
 export const testi = {
-  'title': 'Team Tasks Manager — bot Discord per liste di task con promemoria',
+  'title': 'Team Tasks Manager — bot Discord per to-do list con promemoria',
   'description':
     'Team Tasks Manager è un bot Discord per le to-do list: liste di task condivise nei tuoi canali, con proprietari, tag e promemoria in DM. Niente da imparare. Basta un click.',
   'pitch':
