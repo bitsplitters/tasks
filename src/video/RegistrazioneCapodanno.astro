@@ -1,0 +1,159 @@
+---
+/*
+ * La pagina da cui si registra lo Short di Capodanno (scripts/registra-video.cjs capodanno). Esiste solo con
+ * `astro dev` (l'integrazione registrazione-video in astro.config.mjs): la build non la conosce.
+ *
+ *   /registrazione-capodanno[/pt-br|/es-419][?t=12.5]
+ *
+ * 432 × 768, registrata al fattore 2,5: 1080 × 1920, il formato degli Shorts. In alto le didascalie
+ * (capodanno-testi.ts); al centro le schede di Discord della pagina «New Year's goals» in quella lingua, le stesse del
+ * sito: la lista, la notifica di chi prende un obiettivo e quella di chi lo dà, il promemoria di Noah in DM, il
+ * check-in della domenica, il messaggio di Wins. In fondo il marchio, poi la chiusura col logo, coi valori del video di
+ * Esplora (RegistrazioneEsplora.astro) riportati a questa misura. Le schede le scrive lo stesso codice della pagina
+ * (src/lib/esempi/discord.ts): se la pagina cambia, lo Short si rifà con lei. registrazione-capodanno.ts prepara
+ * render(t) e DURATA; con ?t ferma la pagina su quell'istante.
+ */
+import '../styles/global.css';
+import '../styles/docs.css';
+import '../components/home/scene.css';
+import '../styles/use-cases.css';
+import { casiDellaLingua } from '../lib/casi-lingua';
+import { htmlDellaLista, pushAccesa, riproduzione, type Riproduzione } from '../lib/esempi/discord';
+import type { Esempio, Scheda } from '../lib/esempi/tipi';
+import { LINGUE_PUBBLICATE, type Lingua } from '../i18n/lingue.ts';
+import { TESTI } from './capodanno-testi';
+
+export function getStaticPaths() {
+  return LINGUE_PUBBLICATE.filter((l) => TESTI[l.codice])
+    .map((l) => ({ params: { lingua: l.prefisso || undefined }, props: { lingua: l.codice } }));
+}
+
+const { lingua } = Astro.props as { lingua: Lingua };
+const testi = TESTI[lingua]!;
+const caso = (await casiDellaLingua(lingua)).find((c) => c.id === 'new-year-goals');
+if (!caso || caso.riserva) throw new Error(`lo Short di Capodanno vuole la pagina «New Year's goals» in ${lingua}`);
+const esempio: Esempio = caso.data;
+const opzioni = { lingua, push: pushAccesa(caso.inglese) };
+const canale = esempio.team.channels.find((c) => c.id === esempio.list.channel)!.name;
+
+/** La scheda del momento della settimana che ha questa scheda: tipo, task e, per una notifica, il tipo di notifica. */
+function scheda(cerca: (c: Scheda) => boolean, nome: string): Riproduzione {
+  const momento = esempio.week.find((m) => m.card && cerca(m.card));
+  const r = momento && riproduzione(esempio, momento, opzioni);
+  if (!r) throw new Error(`lo Short di Capodanno non trova nella settimana ${nome}`);
+  return r;
+}
+/** Una scheda per passo dopo la lista, nell'ordine delle didascalie. */
+const passi: Riproduzione[] = [
+  scheda((c) => c.kind === 'notice' && c.type === 'claimed' && c.task === '1.1', 'Priya che prende il task 1.1'),
+  scheda((c) => c.kind === 'notice' && c.type === 'assigned' && c.task === '4.2', 'Mia che dà il task 4.2 a Noah'),
+  scheda((c) => c.kind === 'reminder' && c.task === '2.2', 'il promemoria della chitarra'),
+  scheda((c) => c.kind === 'reminder' && c.task === '5', 'il check-in della domenica'),
+  scheda((c) => c.kind === 'webhook' && c.task === '3.2', 'il messaggio di Wins'),
+];
+if (passi.length + 1 !== testi.didascalie.length) throw new Error('lo Short di Capodanno vuole una didascalia per passo');
+
+const LOGO = '/og/ttm-logo.png';
+---
+<!doctype html>
+<html lang={lingua}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Registrazione dello Short di Capodanno</title>
+    <style is:global>
+      html, body { margin: 0; width: 432px; height: 768px; overflow: hidden; background: #0A0E16; }
+      body { font-family: "Segoe UI", system-ui, sans-serif; color: #E7EBF3; -webkit-font-smoothing: antialiased; }
+      /* Il fondo del video di Esplora, in verticale: il blu dietro le schede, l'ambra in alto a sinistra. */
+      .ny-frame {
+        position: absolute; inset: 0; overflow: hidden;
+        background: radial-gradient(420px 520px at 50% 62%, rgba(80, 96, 240, .20), transparent 70%),
+          radial-gradient(380px 300px at 0% 0%, rgba(233, 164, 76, .12), transparent 70%),
+          linear-gradient(170deg, #0A0E16 0%, #10152a 60%, #161d34 100%);
+      }
+      /* Le didascalie poggiano sul fondo della loro fascia, appena sopra le schede: una più lunga cresce verso l'alto, fino
+         a tre righe di titolo. */
+      .ny-caps { position: absolute; left: 24px; right: 24px; top: 26px; height: 142px; }
+      .ny-cap { position: absolute; left: 0; right: 0; bottom: 0; opacity: 0; }
+      .ny-step { color: #E9A44C; font-weight: 700; letter-spacing: .16em; font-size: 12.5px; }
+      .ny-cap h2 {
+        margin: 9px 0 0; font-weight: 800; font-size: 31px; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance;
+      }
+      .ny-accent { color: #F2B76B; }
+      /* La scena: le schede alla misura del sito (--u a un px), coi margini di una pagina stretta. Nell'app di YouTube il
+         titolo, il canale e i pulsanti dello Short coprono il fondo dello schermo: ogni scheda sta centrata nei primi
+         424 px della scena (fino a 600 px dall'alto, 1500 nel video), che restano scoperti. Solo la lista, che scorre,
+         scende più in basso. I bordi sfumano, perché la lista che sale non si tagli di netto sotto la didascalia. */
+      .ny-stage {
+        position: absolute; left: 14px; right: 14px; top: 176px; height: 540px; overflow: hidden;
+        mask-image: linear-gradient(to bottom, transparent, #000 12px, #000 calc(100% - 40px), transparent);
+      }
+      .ny-stage.prose { max-width: none; font-size: 16px; }
+      .ny-group {
+        position: absolute; left: 0; right: 0; top: 0; height: 424px; display: flex; flex-direction: column;
+        justify-content: center; opacity: 0;
+      }
+      .ny-group[data-passo="0"] { height: auto; padding-top: 12px; justify-content: flex-start; }
+      .ny-stage .ex-card { margin: 0; }
+      .ny-stage .ex-card figcaption { font-size: 12.5px; margin-bottom: 6px; }
+      .prose.ny-stage .ex-dc { --u: 1px; }
+      .prose.ny-stage .ex-dc .sc-msg { padding-left: calc(60 * var(--u)); padding-right: calc(12 * var(--u)); }
+      .prose.ny-stage .ex-dc .sc-avatar { left: calc(12 * var(--u)); }
+      /* Il marchio si vede dove nessuno lo copre: sul computer, e nel primo fotogramma. */
+      .ny-brand {
+        position: absolute; left: 24px; bottom: 22px; display: flex; align-items: center; gap: 9px;
+        color: #8A94A7; font-size: 12.5px;
+      }
+      .ny-brand img { width: 22px; height: 22px; border-radius: 5px; }
+      .ny-outro {
+        position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+        text-align: center; opacity: 0; padding: 0 32px;
+      }
+      .ny-logo { width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 12px 34px rgba(0, 0, 0, .55); }
+      .ny-title { margin-top: 24px; font-weight: 800; font-size: 34px; line-height: 1.1; letter-spacing: -.01em; }
+      .ny-cta { margin-top: 18px; font-size: 19px; font-weight: 600; line-height: 1.35; text-wrap: balance; }
+      .ny-site { margin-top: 16px; font-size: 17px; color: #C7CEDB; letter-spacing: .02em; }
+      /* La barra degli strumenti di astro dev finirebbe nei fotogrammi. */
+      astro-dev-toolbar { display: none !important; }
+    </style>
+  </head>
+  <body>
+    <div class="ny-frame">
+      <div class="ny-caps">
+        {testi.didascalie.map((d) => (
+          <div class="ny-cap">
+            <div class="ny-step">{d.passo}</div>
+            <h2>{d.titolo}<br /><span class="ny-accent">{d.accento}</span></h2>
+          </div>
+        ))}
+      </div>
+      <div class="ny-stage prose">
+        <div class="ny-group" data-passo="0">
+          <figure class="ex-card ny-card">
+            <figcaption>#{canale}</figcaption>
+            <div class="ex-dc"><Fragment set:html={htmlDellaLista(esempio, lingua)} /></div>
+          </figure>
+        </div>
+        {passi.map((s, i) => (
+          <div class="ny-group" data-passo={String(i + 1)}>
+            <figure class="ex-card ny-card">
+              <figcaption>{s.dove}</figcaption>
+              <div class="ex-dc"><Fragment set:html={s.html} /></div>
+            </figure>
+          </div>
+        ))}
+      </div>
+      <div class="ny-brand"><img src={LOGO} alt="" />Team Tasks Manager</div>
+      <div class="ny-outro" id="outro">
+        <img class="ny-logo" src={LOGO} alt="" />
+        <div class="ny-title">Team Tasks Manager</div>
+        <div class="ny-cta">{testi.invito[0]}<br />{testi.invito[1]}</div>
+        <div class="ny-site">tasks.bitsplitters.app</div>
+      </div>
+    </div>
+    <script>
+      import './registrazione-capodanno';
+    </script>
+  </body>
+</html>

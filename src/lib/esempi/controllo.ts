@@ -19,6 +19,16 @@ const TITOLO_MASSIMO = 90;
 const RIPETIZIONI_MASSIME = 49;
 
 const ID = /^\d{17,20}$/;
+
+/** Il lunedì della settimana delle prime sei pagine; una pagina ne sceglie un altro con `weekOf`. */
+const LUNEDI_PREDEFINITO = '2026-12-07';
+const GIORNO = 86_400_000;
+
+/** I sette giorni della settimana raccontata, dal lunedì: `2026-12-07` … `2026-12-13`. */
+export function giorniDellaSettimana(esempio: Esempio): string[] {
+  const lunedi = Date.parse(`${esempio.weekOf ?? LUNEDI_PREDEFINITO}T00:00:00Z`);
+  return Array.from({ length: 7 }, (_, i) => new Date(lunedi + i * GIORNO).toISOString().slice(0, 10));
+}
 const MENZIONI = /<(@&|@|#)(\d+)>/g;
 
 /** Il task in quella posizione («3», «2.1»). */
@@ -50,7 +60,7 @@ export function contestoDellaSpunta(esempio: Esempio, task: Task, chi: string, q
 function problemiDelWebhook(esempio: Esempio, w: WebhookDellEsempio, task: Task): string[] {
   const dove = `webhook «${w.name}» sul task ${posizione(task.pos)}`;
   const chi = task.owner?.tipo === 'persona' ? task.owner.id : esempio.team.people[0].id;
-  const ctx = contestoDellaSpunta(esempio, task, chi, '2026-12-07T10:00:00Z');
+  const ctx = contestoDellaSpunta(esempio, task, chi, `${giorniDellaSettimana(esempio)[0]}T10:00:00Z`);
   const vars = variabili(task.testo);
   const problemi: string[] = [];
   if (!/^https:\/\/[^\s/]+\//.test(risolviUrl(w.url, ctx, vars))) problemi.push(`${dove}: l'URL non è https`);
@@ -125,10 +135,16 @@ export function problemi(esempio: Esempio): string[] {
     }
   }
 
+  const giorni = giorniDellaSettimana(esempio);
+  if (esempio.weekOf && new Date(`${esempio.weekOf}T00:00:00Z`).getUTCDay() !== 1) {
+    p.push(`weekOf: ${esempio.weekOf} non è un lunedì`);
+  }
   let prima = '';
   esempio.week.forEach((m, i) => {
     const dove = `week ${i + 1} (${m.at})`;
-    if (!/^2026-12-(0[7-9]|1[0-3])T\d\d:\d\d$/.test(m.at)) p.push(`${dove}: fuori dalla settimana dal 7 al 13 dicembre`);
+    if (!/^\d{4}-\d\d-\d\dT\d\d:\d\d$/.test(m.at) || !giorni.includes(m.at.slice(0, 10))) {
+      p.push(`${dove}: fuori dalla settimana dal ${giorni[0]} al ${giorni[6]}`);
+    }
     if (m.at < prima) p.push(`${dove}: viene prima del momento precedente`);
     prima = m.at;
     const c = m.card;

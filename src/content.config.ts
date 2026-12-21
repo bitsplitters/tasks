@@ -70,6 +70,10 @@ const caso = z
       // L'attacco della pagina, in Markdown: il team, cosa deve fare, in quale settimana.
       intro: z.string(),
       order: z.number(),
+      // Il lunedì della settimana raccontata, come `2026-12-28`: senza, quella dal 7 al 13 dicembre 2026 delle prime sei pagine.
+      // Senza virgolette YAML legge `2026-12-28` come una data: torna il testo del giorno.
+      weekOf: z.preprocess((v) => (v instanceof Date ? v.toISOString().slice(0, 10) : v),
+        z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional()),
       team: z.object({
         guild: z.string(),
         zone: z.string(),

@@ -43,8 +43,8 @@ function rehypeNoTranslateCode() {
 }
 
 // Le pagine da cui si registrano i video (spec 2026-11-15-home-video-e-demo-design.md, §7.1, e
-// 2026-11-17-video-activity-esplora-design.md, §8, nel repo team-tasks-manager): i video della home e quello di
-// Esplora sull'Activity; con loro quelle delle immagini del sito: la lista di Getting started, From a message e le altre
+// 2026-11-17-video-activity-esplora-design.md, §8, nel repo team-tasks-manager): i video della home, quello di
+// Esplora sull'Activity e lo Short di Capodanno; con loro quelle delle immagini del sito: la lista di Getting started, From a message e le altre
 // funzionalità (2026-12-08-immagini-delle-funzionalita-design.md). Esistono solo con `astro dev`: injectRoute le aggiunge
 // quando il comando è dev, e così `astro build` non le conosce e `dist` non le contiene. Non sono pagine del sito:
 // disegnano le scene per scripts/registra-video.cjs e scripts/schermate.cjs.
@@ -56,6 +56,7 @@ const registrazioneVideo = {
       const pagina = (nome) => fileURLToPath(new URL(`./src/video/${nome}.astro`, import.meta.url));
       injectRoute({ pattern: '/registrazione-video/[...lingua]', entrypoint: pagina('Registrazione') });
       injectRoute({ pattern: '/registrazione-esplora', entrypoint: pagina('RegistrazioneEsplora') });
+      injectRoute({ pattern: '/registrazione-capodanno/[...lingua]', entrypoint: pagina('RegistrazioneCapodanno') });
       injectRoute({ pattern: '/schermate-lista/[...lingua]', entrypoint: pagina('Schermate') });
       injectRoute({ pattern: '/schermate-messaggio/[...lingua]', entrypoint: pagina('SchermateMessaggio') });
       injectRoute({ pattern: '/schermate-funzioni/[...lingua]', entrypoint: pagina('SchermateFunzioni') });

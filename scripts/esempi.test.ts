@@ -172,7 +172,20 @@ test('il controllo trova id estranei, promemoria senza owner, webhook sconosciut
   e.week[2].at = '2026-12-01T09:00';
   const p = problemi(e);
   assert.ok(p.some((x) => /il task 9 non c'è/.test(x)));
-  assert.ok(p.some((x) => /fuori dalla settimana/.test(x)));
+  assert.ok(p.some((x) => /fuori dalla settimana dal 2026-12-07 al 2026-12-13/.test(x)));
+});
+
+test('una pagina racconta un\'altra settimana con weekOf, che comincia di lunedì', () => {
+  const capodanno = esempio();
+  capodanno.weekOf = '2026-12-28';
+  capodanno.week = capodanno.week.map((m, i) => ({ ...m, at: ['2026-12-31T23:30', '2027-01-01T19:00', '2027-01-03T20:00'][i] }));
+  assert.deepEqual(problemi(capodanno), []);
+  const fuori = structuredClone(capodanno);
+  fuori.week[0].at = '2026-12-27T10:00';
+  assert.ok(problemi(fuori).some((x) => /fuori dalla settimana dal 2026-12-28 al 2027-01-03/.test(x)));
+  const martedi = structuredClone(capodanno);
+  martedi.weekOf = '2026-12-29';
+  assert.ok(problemi(martedi).some((x) => /weekOf: 2026-12-29 non è un lunedì/.test(x)));
 });
 
 test('le schede: il promemoria del ruolo nel canale, la notifica con la menzione, il messaggio del webhook', () => {
