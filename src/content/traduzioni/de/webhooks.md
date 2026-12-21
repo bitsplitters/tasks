@@ -1,12 +1,14 @@
 ---
 title: "Webhooks"
 description: "Löse einen HTTP-Aufruf aus, wenn eine Aufgabe erledigt oder wieder geöffnet wird — verbinde TTM mit allem."
-fonte: 5fd0bdaecd08
+fonte: c035b4e06b1f
 ---
 
 Mit Webhooks kann eine Aufgabe mit der Außenwelt sprechen. Verknüpfe einen mit einer Aufgabe: Wenn diese Aufgabe **erledigt** oder **wieder geöffnet** wird, sendet TTM eine HTTP-Anfrage. Sie kann an ein CI-System gehen, an einen Chat, an eine Tabellenautomatisierung oder an alles andere, was einen Aufruf annimmt.
 
 Wer den Server verwaltet, erstellt die Webhooks mit [/config webhook](/docs/config-webhook/): die Adresse, die Methode, was der Aufruf sendet. Dann verknüpfst du sie über den Button **Webhook** mit Aufgaben.
+
+Auf GitHub hat [ttm-webhook-recipes](https://github.com/bitsplitters/ttm-webhook-recipes) acht fertige Rezepte, auf Englisch: GitHub Actions, Slack, n8n, ntfy und weitere. Jedes sagt, was in /config webhook kommt und was auf der anderen Seite einzurichten ist.
 
 Webhooks sind eine [Premium](/docs/premium/)-Funktion.
 
