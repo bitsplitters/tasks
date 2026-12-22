@@ -1,10 +1,10 @@
 /*
  * Lo Short di Capodanno (RegistrazioneCapodanno.astro): i testi della cornice nelle lingue degli Shorts, cioè
- * l'inglese, il portoghese brasiliano e lo spagnolo d'America Latina (docs/marketing/bozze/youtube-shorts.md, nel repo
- * team-tasks-manager). Le schede di Discord non stanno qui: vengono dalla pagina «New Year's goals» della stessa
- * lingua, coi suoi nomi e i suoi canali. Una didascalia per passo, nell'ordine dei PASSI di registrazione-capodanno.ts:
- * la lista, chi prende un obiettivo, chi lo dà a un amico, il promemoria di ogni sera, quello di ogni domenica, il
- * webhook. Il comando della chiusura è quello che Discord mostra in quella lingua (tasklist.name nel bundle del bot).
+ * l'inglese, il portoghese brasiliano, lo spagnolo d'America Latina, il tedesco e il francese (dal 22/12;
+ * docs/marketing/bozze/youtube-shorts.md, nel repo team-tasks-manager). Le schede di Discord non stanno qui: vengono
+ * dalla pagina «New Year's goals» della stessa lingua, coi suoi nomi e i suoi canali. Una didascalia per passo,
+ * nell'ordine dei PASSI di registrazione-capodanno.ts: la lista, chi prende un obiettivo, chi lo dà a un amico, il
+ * promemoria di ogni sera, quello di ogni domenica, il webhook. Il comando della chiusura è quello che Discord mostra in quella lingua (tasklist.name nel bundle del bot).
  * Niente prezzi, niente Premium: le funzioni sì.
  */
 import type { Lingua } from '../i18n/lingue.ts';
@@ -56,5 +56,27 @@ export const TESTI: Partial<Record<Lingua, TestiDelloShort>> = {
       { passo: '05 · CELEBRAR', titolo: 'Una meta cumplida', accento: 'se publica sola en #logros.' },
     ],
     invito: ['Descarga la lista.', 'Impórtala con /crear-lista.'],
+  },
+  de: {
+    didascalie: [
+      { passo: 'NEUJAHRSVORSÄTZE', titolo: 'Halte deine Ziele 2027', accento: 'über den Januar hinaus.' },
+      { passo: '01 · NEHMEN', titolo: 'Jeder nimmt', accento: 'seine eigenen Ziele.' },
+      { passo: '02 · GEBEN', titolo: 'Gib ein Ziel', accento: 'einem Freund.' },
+      { passo: '03 · ERINNERN', titolo: 'Eine Erinnerung', accento: 'jeden Abend.' },
+      { passo: '04 · CHECK-IN', titolo: 'Ein Check-in', accento: 'jeden Sonntag.' },
+      { passo: '05 · FEIERN', titolo: 'Ein erreichtes Ziel', accento: 'postet sich selbst in #erfolge.' },
+    ],
+    invito: ['Lade die Liste herunter.', 'Importiere sie mit /liste-erstellen.'],
+  },
+  fr: {
+    didascalie: [
+      { passo: 'RÉSOLUTIONS DU NOUVEL AN', titolo: 'Tiens tes objectifs 2027', accento: 'au-delà de janvier.' },
+      { passo: '01 · PRENDRE', titolo: 'Chacun prend', accento: 'ses objectifs.' },
+      { passo: '02 · DONNER', titolo: 'Donne un objectif', accento: 'à un ami.' },
+      { passo: '03 · RAPPELER', titolo: 'Un rappel', accento: 'chaque soir.' },
+      { passo: '04 · FAIRE LE POINT', titolo: 'Un point', accento: 'chaque dimanche.' },
+      { passo: '05 · CÉLÉBRER', titolo: 'Un objectif atteint', accento: 'se publie tout seul dans #victoires.' },
+    ],
+    invito: ['Télécharge la liste.', 'Importe-la avec /creer-liste.'],
   },
 };
