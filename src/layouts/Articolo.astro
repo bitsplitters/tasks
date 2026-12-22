@@ -8,9 +8,10 @@ import '../styles/docs.css';
 // src/pages/<prefisso>/<sottocartella>/, come le legali. `title` è l'H1; `seoTitle` il <title>, con le parole che si
 // cercano; `updated` la riga sotto l'H1, con la data in cui i fatti sono stati controllati. `confronto: true` accende la
 // seconda colonna delle tabelle, quella di TTM, come nel confronto della home (docs.css, `.prose-confronto`).
+// `soloInglese: true` è una pagina senza traduzioni (src/lib/traduzioni.mjs): niente link alle altre lingue.
 const { frontmatter } = Astro.props;
 ---
-<Base title={frontmatter.seoTitle ?? frontmatter.title} description={frontmatter.description}>
+<Base title={frontmatter.seoTitle ?? frontmatter.title} description={frontmatter.description} soloInglese={frontmatter.soloInglese}>
   <VetrinaFont slot="head" />
   <main class="docs-main">
     <div class="legal-page article-page">

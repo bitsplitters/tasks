@@ -52,6 +52,8 @@ TTM doesn't read your chat messages and never asks for Administrator: [the permi
 
 Other bots keep lists too, each with its own idea of what a list is: we compared the ones people use most in [Discord to-do list bots compared](/compare/discord-to-do-list-bots/).
 
+Coming from Microsoft To Do, whose apps close on June 30, 2027? Here is [how to move a shared list to Discord](/guides/microsoft-to-do-alternative-for-discord/).
+
 ## Which one to choose
 
 | | Pinned message | Forum channel | Thread | Team Tasks Manager |
@@ -65,6 +67,8 @@ Other bots keep lists too, each with its own idea of what a list is: we compared
 If one person keeps the list and nobody needs reminding, a pinned message is enough. If the team shares the work, the list has to be something everyone can change: that is what a bot is for.
 
 ## Try it in a minute
+
+See it before you install anything: [the demo](/#two-ways) is the real interface, right on our home page.
 
 1. [Add Team Tasks Manager to your server](/invite).
 2. Type `/create-list` in any channel and press **Create your list**.
