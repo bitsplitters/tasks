@@ -4,7 +4,7 @@ title: "Come fare una to-do list su Discord"
 seoTitle: "Come fare una to-do list su Discord: 4 modi"
 description: "Quattro modi per tenere una to-do list in un server Discord: messaggio fissato, canale forum, thread o bot. Cosa non sa fare ognuno e come scegliere."
 updated: "Ultimo aggiornamento: 15 dicembre 2026"
-fonte: cff4d5440c3a
+fonte: 071fa8e8f802
 ---
 
 **Discord non ha una to-do list integrata.** Puoi tenerne una in un messaggio fissato, in un canale forum con un post per ogni task, in un thread, oppure con un bot che trasforma la tua lista in una checklist condivisa nel canale. I primi tre non richiedono di installare nulla, ma nessun altro può spuntare un task e nessuno riceve promemoria. Un bot può fare entrambe le cose.
@@ -66,6 +66,8 @@ Esistono anche altri bot per le liste, ognuno con il suo approccio: abbiamo conf
 Se una persona sola tiene la lista e nessuno ha bisogno di promemoria, un messaggio fissato basta. Se il team si divide il lavoro, la lista deve essere qualcosa che tutti possono modificare: a questo serve un bot.
 
 ## Provalo in un minuto
+
+Puoi provarlo prima di installare qualcosa: [la demo](/#two-ways) è l'interfaccia vera, nella nostra home.
 
 1. [Aggiungi Team Tasks Manager al tuo server](/invite).
 2. Digita `/crea-lista` in un canale qualsiasi e premi **Crea la tua lista**.

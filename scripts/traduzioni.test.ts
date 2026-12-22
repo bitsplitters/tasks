@@ -45,6 +45,15 @@ test('il rapporto: una traduzione allineata non ha problemi', () => {
   assert.deepEqual(p, []);
 });
 
+test('il rapporto: a una pagina con soloInglese non mancano le traduzioni', () => {
+  const p = rapporto('it',
+    [
+      inglese('guides/a.md', '---\ntitle: A\nsoloInglese: true\n---\n\n## One\n'),
+      inglese('guides/b.md', '---\ntitle: B\n---\n\nsoloInglese: true\n'),
+    ], []);
+  assert.deepEqual(p.map((x) => `${x.chiave} ${x.tipo}`), ['guides/b.md mancante']);
+});
+
 test('il rapporto: mancante, orfana, indietro, senza fonte, titoli, chiavi, segnaposto, forma', () => {
   const en = '## One\n\n### Two\n';
   const modEn = 'x';

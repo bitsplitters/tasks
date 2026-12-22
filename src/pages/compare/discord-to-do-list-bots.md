@@ -31,6 +31,8 @@ One click and the list opens in the Activity, where your team works together:
   <img alt="The list in the channel, with the pointer on Activity, the first button under it. Then the Activity window with the same list: a box to tap for each task, the two people in the list at the top and, under the list, its buttons and the reminder to leave with Exit." />
 </picture>
 
+See it before you install anything: [the demo](/#two-ways) is the real interface, right on our home page.
+
 <p class="cta"><a class="btn" href="/invite">Add TTM to your server</a></p>
 
 <small>Data on the other bots comes from their pages ([Todo Bot](https://www.todo-bot.com/), [To-Do List Bot](https://app.xernerx.com/bots/todo), [Task Manager](https://top.gg/bot/602460094940184587)), the Discord App Directory and [discord.watch](https://discord.watch/), checked between November and 15 December 2026. “—” means their pages don't mention it.</small>

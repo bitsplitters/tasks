@@ -42,6 +42,12 @@ export function fonteDi(testo, tipo) {
   return /^fonte:\s*["']?([^"'\s]*)["']?\s*$/m.exec(fm)?.[1] ?? '';
 }
 
+/**
+ * Una pagina nata solo in inglese: `soloInglese: true` nel frontmatter. Non le mancano le traduzioni, e Base.astro non
+ * rimanda alle altre lingue, che darebbero 404. Il giorno che si traduce, la riga si toglie.
+ */
+export const soloInglese = (testo) => /^soloInglese:\s*true\s*$/m.test(FRONTMATTER.exec(testo)?.[1] ?? '');
+
 /** I livelli dei titoli `##`, `###` e `####` di un Markdown, in ordine: fuori dal frontmatter e dai blocchi di codice. */
 export function titoli(testo) {
   const corpo = testo.replace(FRONTMATTER, '');
@@ -101,6 +107,7 @@ export function rapporto(lingua, inglesi, tradotti) {
   for (const e of inglesi) {
     const t = perChiave.get(e.chiave);
     if (!t) {
+      if (e.tipo === 'pagina' && soloInglese(e.testo)) continue;
       aggiungi(e, 'mancante', `manca la traduzione di ${e.percorso}`);
       continue;
     }

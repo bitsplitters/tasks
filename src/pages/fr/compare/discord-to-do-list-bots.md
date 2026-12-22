@@ -5,7 +5,7 @@ seoTitle: "Meilleurs bots Discord de to-do list comparés (2026)"
 description: "Team Tasks Manager, Todo Bot, To-Do List Bot et Task Manager comparés : avec TTM, tu apprends une seule commande, le reste se fait en quelques clics et ton équipe travaille ensemble dans une fenêtre dans Discord."
 updated: "Dernière mise à jour : 15 décembre 2026"
 confronto: true
-fonte: e9187c92a93c
+fonte: 88f084f4d048
 ---
 
 Avec Team Tasks Manager, tu apprends une seule commande, `/creer-liste`. Ton équipe fait le reste en quelques clics : sur la liste dans le salon, dans le message du rappel ou tous ensemble dans une fenêtre dans Discord. Aucun autre bot de to-do list n'offre tout cela.
@@ -31,6 +31,8 @@ Un clic et la liste s'ouvre dans l'Activity, où ton équipe travaille ensemble 
 <picture class="screen-steps" data-schermata="activity-open">
   <img alt="La liste dans le salon, avec le pointeur sur Activity, le premier bouton en dessous. Puis la fenêtre de l'Activity avec la même liste : une case à toucher pour chaque tâche, les deux personnes dans la liste en haut et, sous la liste, ses boutons et le rappel de sortir avec Quitter." />
 </picture>
+
+Essaie avant d'installer quoi que ce soit : [la démo](/#two-ways) est la vraie interface, sur notre page d'accueil.
 
 <p class="cta"><a class="btn" href="/invite">Ajoute TTM à ton serveur</a></p>
 
