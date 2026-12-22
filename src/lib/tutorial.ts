@@ -8,6 +8,8 @@
  * Il video è la copia del sito del tutorial di YouTube (`registra_tutorial.cjs --sito`, nel repo team-tasks-manager):
  * la stessa sequenza, con la chiusura senza «Link in the description». I tempi sono quelli del .srt che lo script
  * scrive accanto al video: quando il video si rifà, si ricopiano da lì, insieme alla durata e al peso del file.
+ * Dal 22/12 il file ha la musica, «Positive Fuse» dalla Raccolta audio di YouTube, montata dopo la registrazione col
+ * video copiato com'è: la ricetta sta in docs/marketing/bozze/youtube-tutorial.md, nel repo team-tasks-manager.
  */
 import { LINGUE_PUBBLICATE } from '../i18n/lingue.ts';
 import type { Lingua } from '../i18n/lingue.ts';

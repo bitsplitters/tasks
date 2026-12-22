@@ -11,12 +11,12 @@ export const testi = {
   'descrizione':
     'An 84-second video: add Team Tasks Manager to your server, make a shared to-do list with /create-list, give each task an owner and a reminder, then edit the list together in the Activity.',
   'nome': 'How to make a to-do list in Discord',
-  'riga': '1:24, no sound: a caption on screen explains each step. Subtitles in 7 languages.',
+  'riga': '1:24, with music and no voiceover: a caption on screen explains each step. Subtitles in 7 languages.',
   'anteprima.guarda': 'Watch the video',
   'anteprima.immagine':
     'The video thumbnail: "To-do list in Discord", the /create-list command and a to-do list in a Discord channel.',
   'video.scarica': "Your browser can't play this video: {link}.",
-  'video.scarica.link': 'download it (MP4, 8.5 MB)',
+  'video.scarica.link': 'download it (MP4, 10 MB)',
 
   'capitoli': 'Chapters',
   'capitolo.1': 'Add Team Tasks Manager to your server',
