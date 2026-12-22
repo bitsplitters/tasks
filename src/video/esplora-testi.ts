@@ -1,10 +1,10 @@
 /*
  * Il video di Esplora sull'Activity (RegistrazioneEsplora.astro): i testi della cornice in inglese, la lingua della
- * scheda di Discord, e nelle altre lingue del tutorial per YouTube, il portoghese brasiliano e lo spagnolo d'America
- * Latina (docs/marketing/bozze/youtube-tutorial.md, nel repo team-tasks-manager). Il tutorial prende la scena e le
+ * scheda di Discord, e nelle altre lingue del tutorial per YouTube, il portoghese brasiliano, lo spagnolo d'America
+ * Latina, il tedesco e il francese (docs/marketing/bozze/youtube-tutorial.md, nel repo team-tasks-manager). Il tutorial prende la scena e le
  * didascalie, e il registratore ne rinumera le etichette (registra_tutorial.cjs). La scena dell'Activity non sta qui: la
  * disegna la demo del sito nella lingua della pagina, coi testi del bot. I pulsanti si chiamano come nel bundle: Exit è
- * «Sair» e «Salir» (activity.exit). Le traduzioni seguono quelle della pagina del video (src/i18n/testi/<lingua>/
+ * «Sair», «Salir», «Verlassen» e «Quitter» (activity.exit). Le traduzioni seguono quelle della pagina del video (src/i18n/testi/<lingua>/
  * tutorial.ts), accorciate dove la colonna lo chiede: ogni titolo va su due righe a 58 px in 640 px
  * (controllaLeDidascalie in registrazione-esplora.ts).
  */
@@ -107,5 +107,57 @@ export const TESTI: Partial<Record<Lingua, TestiDiEsplora>> = {
       },
     ],
     chiusura: { invito: 'Abre cualquier lista en la Activity', lingue: 'Disponible en 8 idiomas' },
+  },
+  de: {
+    apertura: ['Arbeitet gemeinsam daran,', 'direkt in Discord.'],
+    didascalie: [
+      {
+        passo: '01 · ÖFFNEN', titolo: 'Öffne die Liste', accento: 'in der Activity.',
+        testo: 'Ein Klick im Kanal: Die Liste öffnet sich in einem <b>Fenster direkt in Discord</b>.',
+      },
+      {
+        passo: '02 · GEMEINSAM', titolo: 'Arbeitet gemeinsam,', accento: 'live.',
+        testo: 'Dein Team kommt aus dem Kanal dazu, und du siehst <b>seine Häkchen</b> in dem Moment, in dem sie gesetzt werden.',
+      },
+      {
+        passo: '03 · ZUWEISEN', titolo: 'Wähle eine Aufgabe.', accento: 'Gib ihr einen Besitzer.',
+        testo: 'Alle Aktionen einer Aufgabe in einem Panel. <b>Wer in der Activity ist</b>, steht oben.',
+      },
+      {
+        passo: '04 · ERINNERN', titolo: 'Datum, Uhrzeit, Zone.', accento: 'Alles an einem Ort.',
+        testo: 'Die Erinnerung steht auf <b>zehn Minuten ab jetzt</b>, in deiner Zeitzone. Ändere, was du brauchst, und speichere.',
+      },
+      {
+        passo: '05 · ZURÜCK', titolo: 'Fertig?', accento: 'Zurück in den Kanal.',
+        testo: '<b>Verlassen</b> bringt die Liste für alle zurück in den Kanal, mit jeder Änderung.',
+      },
+    ],
+    chiusura: { invito: 'Öffne jede Liste in der Activity', lingue: 'Verfügbar in 8 Sprachen' },
+  },
+  fr: {
+    apertura: ['Travaillez ensemble,', 'directement dans Discord.'],
+    didascalie: [
+      {
+        passo: '01 · OUVRIR', titolo: 'Ouvre la liste', accento: 'dans l’Activity.',
+        testo: 'Un clic depuis le salon : la liste s’ouvre dans une <b>fenêtre, directement dans Discord</b>.',
+      },
+      {
+        passo: '02 · ENSEMBLE', titolo: 'Travaillez ensemble,', accento: 'en direct.',
+        testo: 'Tes coéquipiers arrivent depuis le salon, et tu vois <b>leurs coches</b> au moment où ils les font.',
+      },
+      {
+        passo: '03 · ATTRIBUER', titolo: 'Touche une tâche.', accento: 'Choisis le propriétaire.',
+        testo: 'Toutes les actions d’une tâche dans un seul panneau. <b>Ceux qui sont dans l’Activity</b> apparaissent en premier.',
+      },
+      {
+        passo: '04 · RAPPELER', titolo: 'Date, heure, fuseau.', accento: 'Au même endroit.',
+        testo: 'Le rappel est réglé <b>dans dix minutes</b>, dans ton fuseau horaire. Change ce qu’il faut et enregistre.',
+      },
+      {
+        passo: '05 · RETOUR', titolo: 'Fini ?', accento: 'Retour au salon.',
+        testo: '<b>Quitter</b> ramène la liste dans le salon pour tout le monde, avec chaque modification.',
+      },
+    ],
+    chiusura: { invito: 'Ouvre n’importe quelle liste dans l’Activity', lingue: 'Disponible en 8 langues' },
   },
 };
