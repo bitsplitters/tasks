@@ -1,5 +1,5 @@
 // Los textos de la página del tutorial en vídeo en español de España: las claves de src/i18n/testi/en/tutorial.ts.
-export const fonte = '786f1e1266d6';
+export const fonte = 'a9244f4730ff';
 
 export const testi = {
   'titolo': 'Cómo hacer una lista de tareas en Discord: el vídeo',
@@ -7,12 +7,12 @@ export const testi = {
   'descrizione':
     'Un vídeo de 84 segundos: añade Team Tasks Manager a tu servidor, crea una lista de tareas compartida con /crear-lista, da a cada tarea un propietario y un recordatorio, y luego editad la lista juntos en la Activity.',
   'nome': 'Cómo hacer una lista de tareas en Discord',
-  'riga': '1:24, sin sonido: un texto en pantalla explica cada paso. Subtítulos en 7 idiomas.',
+  'riga': '1:24, con música y sin narración: un texto en pantalla explica cada paso. Subtítulos en 7 idiomas.',
   'anteprima.guarda': 'Ver el vídeo',
   'anteprima.immagine':
     'La miniatura del vídeo: «To-do list in Discord», el comando /create-list y una lista de tareas en un canal de Discord.',
   'video.scarica': 'Tu navegador no puede reproducir este vídeo: {link}.',
-  'video.scarica.link': 'descárgalo (MP4, 8,5 MB)',
+  'video.scarica.link': 'descárgalo (MP4, 10 MB)',
 
   'capitoli': 'Capítulos',
   'capitolo.1': 'Añade Team Tasks Manager a tu servidor',
