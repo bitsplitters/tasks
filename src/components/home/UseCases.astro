@@ -3,8 +3,9 @@
  * I casi d'uso nella home (spec 2026-11-20-casi-d-uso-sito-design.md, §11.3, e 2026-11-20-casi-d-uso-esempi-completi-
  * design.md, §7, nel repo team-tasks-manager): fra il perché (Pillars) e le funzionalità (Features), dove chi legge si
  * chiede se TTM fa per lui. Ogni scheda porta alla sua pagina, la storia di un team per una settimana, e mostra il
- * nome del caso e cosa usa (`highlights`). Sul telefono resta una riga col nome. I casi vengono dalla collezione
- * `useCases`, o dalla loro traduzione (lib/casi-lingua.ts): una pagina nuova compare qui da sola.
+ * nome del caso e com'è andata a finire (`result`). L'ultima porta all'indice e prende le colonne che restano, così la
+ * griglia non lascia buchi. I casi vengono dalla collezione `useCases`, o dalla loro traduzione (lib/casi-lingua.ts):
+ * una pagina nuova compare qui da sola.
  */
 import type { Lingua } from '../../i18n/lingue.ts';
 import { percorso } from '../../i18n/percorsi.ts';
@@ -24,10 +25,10 @@ const casi = await casiDellaLingua(lingua);
       <li>
         <a class="h-uc" href={percorso(lingua, `/use-cases/${c.id}/`)}>
           <h3>{c.data.name}</h3>
-          <span class="h-uc-d">{c.data.highlights}</span>
+          <span class="h-uc-d">{c.data.result}</span>
         </a>
       </li>
     ))}
+    <li><a class="h-uc h-uc-tutti" href={percorso(lingua, '/use-cases/')}>{tt('casi.tutti')}</a></li>
   </ul>
-  <p class="h-ucs-more"><a class="h-link" href={percorso(lingua, '/use-cases/')}>{tt('casi.tutti')}</a></p>
 </section>

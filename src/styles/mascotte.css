@@ -29,6 +29,8 @@
    allontana dal testo quanto serve alla parte che sporge, 88 × 206 / 349 px, più un po' d'aria. */
 .mx-appoggio { position: relative; display: flex; }
 .mx-pulsante { --mx-w: 88px; --mx-destra: calc(50% - var(--mx-w) / 2); }
+/* Nella scena della home (Afferra.astro), sul bordo della lista. */
+.mx-lista { --mx-w: 124px; --mx-destra: 36px; }
 .cta-row.mx-invito { margin-top: calc(88px * 206 / 349 + 1rem); }
 
 /*

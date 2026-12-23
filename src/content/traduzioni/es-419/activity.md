@@ -2,7 +2,7 @@
 title: "La Activity"
 seoTitle: "Una lista de tareas como Activity de Discord"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 9b24071569d3
+fonte: aa0c41bd3703
 ---
 
 Prueba el modo Activity: más fluido y libre de los límites de los canales de texto, ideal para sesiones de trabajo largas o colaborativas.
@@ -23,7 +23,7 @@ El Lanzador de aplicaciones y la llamada de voz abren el inicio del canal, con t
 ## Abrir una lista en la Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="La lista en el canal, con el puntero sobre Activity, el primer botón debajo de ella. Luego la ventana de la Activity con la misma lista: una casilla para tocar en cada tarea, arriba las dos personas que están en la lista y, debajo de la lista, sus botones y el aviso de salir con Salir." />
+  <img alt="La lista en el canal, con el puntero sobre Activity, el primer botón debajo de ella. Luego la ventana de la Activity con la misma lista: una casilla para tocar en cada tarea y, debajo de la lista, sus botones y el aviso de salir con Salir." />
 </picture>
 
 Presiona **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, el primer botón de la [primera fila](/docs/the-task-list/#row-1--acts-on-the-whole-list), en un canal de texto o en el chat de un canal de voz. Una lista más antigua recibe el botón la primera vez que cambia.
@@ -33,7 +33,7 @@ Si la Activity ya está abierta en ese canal, **Activity**, o **Entrar a la Acti
 ## Únete a los demás
 
 <picture class="screen-steps" data-schermata="activity-join">
-  <img alt="La lista en el canal mientras está en la Activity: la última línea dice Se está trabajando en esta lista en la Activity, y debajo de la lista solo queda Entrar a la Activity, con el puntero encima. Luego la ventana de la Activity con la misma lista: arriba, 2 personas en esta lista, Sam (tú) y Mia, que ya estaba adentro." />
+  <img alt="La lista en el canal mientras está en la Activity: la última línea dice Se está trabajando en esta lista en la Activity, y debajo de la lista solo queda Entrar a la Activity, con el puntero encima. Luego la ventana de la Activity con la misma lista." />
 </picture>
 
 Mientras una lista está en la Activity, su mensaje conserva un único botón, **Entrar a la Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, y la última línea dice <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Se está trabajando en esta lista en la Activity*. El **Unirse** de Discord, en el perfil de alguien que está dentro, también funciona. Mientras tanto, nada cambia la lista desde el canal.
@@ -67,7 +67,7 @@ Arriba a la derecha, aquí y en cada lista, **News** <img class="inline-ic" src=
 ## Volver al canal
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="La lista en la Activity, con 2 personas en esta lista arriba y el puntero sobre Salir, el último botón de la primera fila. Luego la ventana Salir de la Activity: Otra persona está trabajando contigo en la lista. Puedes salir por tu cuenta y dejar que los demás sigan, o devolver la lista al canal para todos. Debajo, lo que se queda en el canal: Clonar, Descargar, Sellar, Eliminar, Desbloquear y la importación desde un archivo. Abajo, Devolver al canal para todos y, en azul, Salir sin los demás." />
+  <img alt="La lista en la Activity, con el puntero sobre Salir, el último botón de la primera fila. Luego la ventana Salir de la Activity: Otra persona está trabajando contigo en la lista. Puedes salir por tu cuenta y dejar que los demás sigan, o devolver la lista al canal para todos. Debajo, lo que se queda en el canal: Clonar, Descargar, Sellar, Eliminar, Desbloquear y la importación desde un archivo. Abajo, Devolver al canal para todos y, en azul, Salir sin los demás." />
 </picture>
 
 **Salir** devuelve la lista cuando estás solo. Si hay más personas, eliges:

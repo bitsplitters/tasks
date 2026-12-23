@@ -105,7 +105,7 @@ Every button under the list: [The list in the channel](/docs/the-task-list/) and
 ## <img class="place-ic is-activity" src="/icons/activity.png" alt="" />4. In the Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="The list in the channel, with the pointer on Activity, the first button under it. Then the Activity window with the same list: a box to tap for each task, the two people in the list at the top and, under the list, its buttons and the reminder to leave with Exit." />
+  <img alt="The list in the channel, with the pointer on Activity, the first button under it. Then the Activity window with the same list: a box to tap for each task and, under the list, its buttons and the reminder to leave with Exit." />
 </picture>
 
 In the Activity you work on the list in a window inside Discord, with boxes and panels instead of menus. Press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, the first button under the list. The others in the channel can join you there. You can also start from Discord's App Launcher or from a voice call: see [Four ways in](/docs/activity/#four-ways-in).

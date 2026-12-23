@@ -4,6 +4,7 @@ seoTitle: Discord Bot for Tournaments and Community Events
 name: Tournaments and events
 description: "A Saturday cup with eight teams: referees as owners, a reminder that keeps calling the missing teams, the casters' ping before the stream and the winner announced by a webhook."
 highlights: "Owners in a group, the casters' TTM role, a reminder every 15 minutes, live ticks in the Activity, the winner in a free variable, Clone for next week."
+result: "Eight teams play a cup in one Saturday, and every referee knows their match."
 intro: |
   Mia runs **Saturday Cup #12** on her gaming server: eight teams, four referees, two casters on the stream. The teams play from several countries. The staff has one list in #tournament-staff for the week of Monday 7 to Sunday 13 December 2026, and on Saturday they tick it live, together.
 order: 3

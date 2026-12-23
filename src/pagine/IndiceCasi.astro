@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import InvitoFinale from '../components/InvitoFinale.astro';
 import VetrinaFont from '../components/VetrinaFont.astro';
 import { docsCard } from '../lib/preview-card';
 import { casiDellaLingua } from '../lib/casi-lingua';
@@ -47,10 +48,7 @@ const SUBTITLE = tt('indice.sottotitolo', { n: casi.length });
       <section class="uc-final" aria-labelledby="uc-final-t">
         <h2 id="uc-final-t">{tt('finale.titolo')}</h2>
         <p set:html={tt('finale.testo')} />
-        <div class="cta-row">
-          <a class="btn" href="/invite">{t(lingua, 'comune.cta.aggiungi')}</a>
-          <a class="btn-ghost" href={percorso(lingua, '/docs/getting-started/')}>{t(lingua, 'comune.cta.inizia')}</a>
-        </div>
+        <InvitoFinale lingua={lingua} />
       </section>
     </article>
   </main>

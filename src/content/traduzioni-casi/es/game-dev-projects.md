@@ -4,6 +4,7 @@ seoTitle: Bot de Discord para gestionar proyectos de desarrollo de videojuegos
 name: Proyectos de desarrollo de videojuegos
 description: "Tres desarrolladores y sus testers, un hito cada vez: un relevo cuando alguien cae enfermo, la build de playtest iniciada en GitHub Actions con una marca y el aviso a los testers el día del playtest."
 highlights: "Un hito por grupo, una tarea quitada a otra persona, un recordatorio que sigue a su nuevo propietario, un webhook que lanza una build en GitHub Actions, la reunión semanal en la Activity."
+result: "Tres desarrolladores llegan a tiempo al día del playtest, aunque uno caiga enfermo."
 intro: |
   Ava, Leo y Sam hacen **Lantern Keep**, un pequeño roguelike, en sus tardes libres. Ava escribe el código, Leo dibuja, Sam hace la música. Cinco jugadores de su comunidad prueban cada build. La lista vive en #dev desde que empezó el proyecto; esta es la semana del lunes 7 al domingo 13 de diciembre de 2026, con un playtest el viernes.
 order: 4
@@ -94,7 +95,7 @@ week:
   - at: 2026-12-12T12:00
     text: "El recordatorio de la música del tráiler llega a Ava por mensaje directo, no a Sam: un recordatorio sigue al propietario de su tarea."
     card: { kind: reminder, task: "2.1" }
-fonte: 268cdd8e7568
+fonte: f3f57074dd85
 ---
 
 ## La próxima vez

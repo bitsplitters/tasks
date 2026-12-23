@@ -137,8 +137,29 @@ export const NELL_ACTIVITY: readonly string[] = [SAM, MIA];
  */
 export const ZONA = 'Europe/Rome';
 
-/** L'orologio fermo: il 15 novembre 2026 alle 18:04 di Roma, l'ora del messaggio della lista. */
-export const ADESSO = Date.UTC(2026, 10, 15, 17, 4) / 1000;
+/*
+ * I formattatori dei fusi (muro, più sotto) si fanno una volta per fuso: farne uno costa molto più che usarlo. Stanno
+ * qui perché l'orologio li usa appena il modulo si carica.
+ */
+const MURI = new Map<string, Intl.DateTimeFormat>();
+
+/**
+ * L'orologio fermo della demo, l'ora del messaggio della lista: le 18:04 di Roma. Il giorno, nella pagina con la demo da
+ * provare, è oggi, o domani se le 18:04 sono passate: il promemoria della lista è sempre ancora da arrivare e una data
+ * scelta da chi prova è futura quando lo è davvero. Al build, nei video, nelle immagini e nei test è il 15 novembre 2026,
+ * perché vengano sempre uguali.
+ */
+function orologio(): number {
+  if (typeof document === 'undefined' || !document.querySelector('[data-demo]')) return Date.UTC(2026, 10, 15, 17, 4) / 1000;
+  const ora = Math.floor(Date.now() / 1000);
+  const delGiorno = (at: number) => {
+    const c = campiDi(at, ZONA);
+    return daiCampi(c.giorno, c.mese, c.anno, '18:04', ZONA);
+  };
+  const oggi = delGiorno(ora);
+  return oggi > ora ? oggi : delGiorno(oggi + 86400);
+}
+export const ADESSO = orologio();
 
 /** Il promemoria proposto: adesso più dieci minuti, come WhenModalFields.prefillBase. */
 export const PROPOSTO = ADESSO + 600;
@@ -190,11 +211,7 @@ export function posizione(pos: Pos): string {
   return pos.sub ? `${pos.main}.${pos.sub}` : String(pos.main);
 }
 
-/*
- * Le date. Si compongono per parti (formatToParts): la frase intera di Intl cambia da un motore all'altro. I
- * formattatori si fanno una volta per fuso: farne uno costa molto più che usarlo.
- */
-const MURI = new Map<string, Intl.DateTimeFormat>();
+/* Le date. Si compongono per parti (formatToParts): la frase intera di Intl cambia da un motore all'altro. */
 
 function muro(zona: string): Intl.DateTimeFormat {
   let f = MURI.get(zona);

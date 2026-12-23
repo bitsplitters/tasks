@@ -1,7 +1,7 @@
 ---
 title: "Conceitos básicos"
 description: "Uma lista em dois lugares, o vocabulário do TTM — tarefas, grupos, proprietários, tags, lembretes — e as permissões que ele pede."
-fonte: da86f4eb1974
+fonte: a961c9ef50e1
 ---
 
 Alguns termos aparecem em todo o app. Aprenda-os uma vez e o resto se encaixa.
@@ -9,7 +9,7 @@ Alguns termos aparecem em todo o app. Aprenda-os uma vez e o resto se encaixa.
 ## Uma lista, dois lugares
 
 <picture class="screen-steps" data-schermata="concepts-two-places">
-  <img alt="A mesma lista nos dois lugares. Primeiro a lista Torneio de sábado na mensagem dela no canal, com o menu Marcar tarefa e duas fileiras de botões embaixo. Depois a janela da Activity com a mesma lista e as mesmas tarefas: uma caixa para tocar em cada uma, no alto as duas pessoas na lista e, abaixo da lista, os botões dela." />
+  <img alt="A mesma lista nos dois lugares. Primeiro a lista Torneio de sábado na mensagem dela no canal, com o menu Marcar tarefa e duas fileiras de botões embaixo. Depois a janela da Activity com a mesma lista e as mesmas tarefas: uma caixa para tocar em cada uma e, abaixo da lista, os botões dela." />
 </picture>
 
 Uma lista vive em uma mensagem em um canal do Discord, onde todos a encontram. A **Activity** abre a mesma lista em uma janela dentro do Discord, onde várias pessoas trabalham nela juntas e veem cada mudança ao vivo. É a mesma lista, não uma cópia.

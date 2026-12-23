@@ -1,0 +1,50 @@
+---
+/*
+ * La scena accanto a «Plans made in chat scroll away.» (giro del 2026-12-23): in un canale i messaggi scorrono via e
+ * quello col piano finisce nella lista, dietro la mascotte che sbircia dal suo bordo (Sbircia.astro) e che quando il
+ * task arriva è contenta. Muove tutto afferra.ts, una volta quando la scena si vede e di nuovo col puntatore sulla
+ * chat; senza JavaScript, o con meno animazioni, resta la fine: la chat già scorsa e il task nella lista. Decorativa:
+ * dice in figura quello che il testo accanto dice già. Solo da 960 px in su, dove il testo lascia vuota metà pagina.
+ */
+import Sbircia from '../mascotte/Sbircia.astro';
+import { usaLingua } from './demo/lingua.ts';
+import { LEO, MIA, NOME_DEL_CANALE, PERSONE, SAM, listaDellaDemo } from './demo/modello.ts';
+import type { Lingua } from '../../i18n/lingue.ts';
+import { traduttore } from '../../i18n/t.ts';
+
+interface Props { lingua: Lingua; }
+const { lingua } = Astro.props;
+const tt = traduttore(lingua, 'home');
+usaLingua(lingua);
+const lista = listaDellaDemo();
+const persona = (id: string) => PERSONE.find((p) => p.id === id)!;
+const CHI = [MIA, LEO, SAM, MIA, SAM, LEO];
+const messaggi = CHI.map((id, i) => ({ chi: persona(id), testo: tt(`problema.chat.${i + 1}`) }));
+/** Il messaggio che diventa un task: quello di Leo, che ne è l'owner. */
+const PRESO = 1;
+---
+<div class="ha" data-afferra aria-hidden="true">
+  <div class="ha-chat">
+    <p class="ha-canale"><span>#</span>{NOME_DEL_CANALE}</p>
+    <div class="ha-vista">
+      <div class="ha-corda" data-k="corda">
+        {messaggi.map((m, i) => (
+          <p class="ha-msg" data-k={i === PRESO ? 'preso' : undefined}>
+            <span class="ha-av" style={`--av: ${m.chi.colore}`}>{m.chi.nome[0]}</span>
+            <span><b>{m.chi.nome}</b>{m.testo}</span>
+          </p>
+        ))}
+      </div>
+    </div>
+  </div>
+  <div class="ha-lista">
+    <Sbircia bersaglio=".ha-lista" class="mx-lista" />
+    <p class="ha-titolo">{lista.titolo}</p>
+    <p class="ha-riga ha-fatta"><img src="/icons/checkbox_marked.png" alt="" width="20" height="20" />{lista.tasks[0].testo}</p>
+    <p class="ha-riga" data-k="riga"><img src="/icons/checkbox_empty.png" alt="" width="20" height="20" /><span><span class="ha-chi">@{persona(LEO).nome}</span>: {tt('problema.task')}</span></p>
+  </div>
+</div>
+<script>
+  import { avviaAfferra } from './afferra.ts';
+  avviaAfferra();
+</script>

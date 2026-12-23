@@ -1,6 +1,6 @@
 // Los textos de la home en español de España: las claves de src/i18n/testi/en/home.ts. Un `\n` en las filas de la
 // comparación va a una línea nueva después de la frase. Un texto con marcado se renderiza con set:html.
-export const fonte = '76c1a17789fb';
+export const fonte = '865e11d8f4e3';
 
 export const testi = {
   'title': 'Team Tasks Manager — Bot de listas de tareas para Discord con recordatorios',
@@ -13,7 +13,7 @@ export const testi = {
   'hero.tagline': 'Nada que aprender. Solo pulsar.',
   'hero.lede':
     'Team Tasks Manager lleva listas compartidas, propietarios y recordatorios a tu servidor de Discord. Trabaja en ellas en el propio canal, o juntos en la Activity.',
-  'finale.titolo': 'Dale a tu equipo un solo sitio donde mirar.',
+  'finale.titolo': 'Empieza con una lista.',
 
   'video.canale.frase':
     'Vídeo: una lista de Team Tasks Manager en un canal de Discord. Se marca una tarea desde el menú bajo la lista y luego otra recibe un propietario y un recordatorio.',
@@ -31,28 +31,30 @@ export const testi = {
 
   'problema.titolo': 'Los planes hechos en el chat se pierden.',
   'problema.intro':
-    '¿Quién reserva el scrim? ¿Cuándo es la revisión del VOD? Se decidió en el canal hace una hora y ahora está cuarenta mensajes más arriba. Así que alguien abre otra app, y la mitad del equipo nunca lo hace. Cada actualización implica salir de Discord, y mantener dos sitios sincronizados acaba siendo un trabajo en sí mismo.',
+    '¿Quién reserva el scrim? Se decidió en el canal hace una hora y ahora está cuarenta mensajes más arriba. Así que alguien abre otra app, y la mitad del equipo nunca lo hace.',
   'problema.perche':
-    'Hicimos TTM porque lo vivimos. Por eso no hay un panel que visitar ni una cuenta que crear: todo ocurre en Discord, con los botones y los menús que tu equipo ya conoce.',
+    'Hicimos TTM porque lo vivimos. Sin panel que visitar ni cuenta que crear: todo ocurre en Discord.',
   'problema.guida': 'Cómo hacer una lista de tareas en Discord: cuatro formas',
+  'problema.chat.1': '¿quién reserva el scrim?',
+  'problema.chat.2': 'yo, el jueves a las 21',
+  'problema.chat.3': 'vaya última ronda',
+  'problema.chat.4': 'estuvimos tan cerca',
+  'problema.chat.5': '¿otra partida?',
+  'problema.chat.6': 'me apunto',
+  'problema.task': 'Reservar el scrim',
 
   'pilastri.titolo': 'Así que pusimos el plan dentro de la conversación.',
   'pilastri.comando': '/crear-lista',
   'pilastri.semplice.t': 'Fácil de usar',
-  'pilastri.semplice.d': 'Un comando para empezar. Después, solo botones que ya conoces.',
+  'pilastri.semplice.d': 'Un comando crea la lista. Los botones y los menús hacen el resto.',
   'pilastri.lingue.t': 'Multilingüe',
   'pilastri.lingue.d': 'Inglés, italiano, alemán, francés, español, portugués y japonés. Toda tu comunidad se siente como en casa.',
-  'pilastri.modi.t': 'Dos formas de trabajar',
-  'pilastri.modi.d':
-    'Marca una tarea sobre la marcha, en el propio chat. Cuando hay trabajo de verdad, abre la lista en la Activity para hacerlo juntos.',
-  'pilastri.modi.link': 'Prueba las dos',
 
   'casi.titolo': 'Para qué lo usan los equipos.',
-  'casi.intro':
-    'Cada caso sigue a un equipo durante una semana: la lista, quién es propietario de qué, los recordatorios que les llegan y los webhooks que se disparan cuando se completa una tarea.',
+  'casi.intro': 'Cada uno sigue a un equipo durante una semana, de la primera tarea a la última.',
   'casi.tutti': 'Ver todos los casos de uso',
 
-  'funzioni.titolo': 'Todo lo que un equipo necesita. Nada que tenga que aprender.',
+  'funzioni.titolo': 'Todo lo que un equipo necesita.',
   'funzioni.liste.t': 'Listas compartidas',
   'funzioni.liste.d':
     'Una lista, una sola versión de la verdad. Todos ven las mismas tareas, actualizadas en el momento en que alguien marca una.',
@@ -62,7 +64,7 @@ export const testi = {
   'funzioni.promemoria.d': 'Los plazos dejan de escaparse: el propietario recibe un aviso en Discord justo cuando lo planificaste.',
   'funzioni.gruppi.t': 'Grupos y subtareas',
   'funzioni.gruppi.d': 'Divide los trabajos grandes en pasos. Marca el último y todo el grupo queda hecho.',
-  'funzioni.cronologia.t': 'Historial de actividad',
+  'funzioni.cronologia.t': 'Historial',
   'funzioni.cronologia.d': 'Quién hizo qué, y cuándo. Cada cambio de la lista queda registrado.',
   'funzioni.webhook.t': 'Webhooks',
   'funzioni.webhook.d':
@@ -79,14 +81,14 @@ export const testi = {
   'confronto.2.ttm': 'Todo el equipo ve la misma lista.\nTodo en tiempo real.',
   'confronto.2.altra': 'Cada actualización implica cambiar de ventana, copiar enlaces y volver a explicar el estado.',
   'confronto.3.voce': 'La visión completa',
-  'confronto.3.ttm': 'Una lista, en el sitio donde todos ya miran.',
+  'confronto.3.ttm': 'Quién hace qué y para cuándo, en una sola lista.',
   'confronto.3.altra': 'Repartido entre ventanas: nadie tiene la visión completa.',
   'confronto.4.voce': 'Plazos',
   'confronto.4.ttm': 'El propietario recibe el recordatorio en Discord.',
   'confronto.4.altra': 'Nadie es propietario del recordatorio, así que los plazos se escapan.',
   'confronto.5.voce': 'Empezar',
   'confronto.5.ttm': 'Añade el bot y escribe un comando.\nSin cuentas nuevas.',
-  'confronto.5.altra': 'Registro de todo el equipo y una herramienta nueva que aprender.',
+  'confronto.5.altra': 'Un registro para cada persona.',
   'confronto.altri': 'Cómo se compara TTM con otros bots de listas de tareas para Discord',
 
   'demo.titolo': 'Dos formas de trabajar. Prueba las dos.',

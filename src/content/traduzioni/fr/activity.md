@@ -2,7 +2,7 @@
 title: "L'Activity"
 seoTitle: "Une liste de tâches en Activity Discord"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 9b24071569d3
+fonte: aa0c41bd3703
 ---
 
 Essaie le mode Activity : plus fluide et libéré des limites des salons textuels, idéal pour les sessions de travail longues ou collaboratives.
@@ -23,7 +23,7 @@ Le Lanceur d'applications et l'appel vocal ouvrent l'accueil du salon, avec tout
 ## Ouvrir une liste dans l'Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="La liste dans le salon, avec le pointeur sur Activity, le premier bouton en dessous. Puis la fenêtre de l'Activity avec la même liste : une case à toucher pour chaque tâche, les deux personnes dans la liste en haut et, sous la liste, ses boutons et le rappel de sortir avec Quitter." />
+  <img alt="La liste dans le salon, avec le pointeur sur Activity, le premier bouton en dessous. Puis la fenêtre de l'Activity avec la même liste : une case à toucher pour chaque tâche et, sous la liste, ses boutons et le rappel de sortir avec Quitter." />
 </picture>
 
 Appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, le premier bouton de la [première rangée](/docs/the-task-list/#row-1--acts-on-the-whole-list), dans un salon textuel ou dans le chat d'un salon vocal. Une liste plus ancienne reçoit le bouton la première fois qu'elle change.
@@ -33,7 +33,7 @@ Si l'Activity est déjà ouverte dans ce salon, **Activity**, ou **Rejoindre l'A
 ## Rejoindre les autres
 
 <picture class="screen-steps" data-schermata="activity-join">
-  <img alt="La liste dans le salon pendant qu'elle est dans l'Activity : la dernière ligne dit On travaille sur cette liste dans l'Activity, et sous la liste il n'y a que Rejoindre l'Activity, avec le pointeur dessus. Puis la fenêtre de l'Activity avec la même liste : en haut, 2 personnes dans cette liste, Sam (toi) et Mia, qui était déjà dedans." />
+  <img alt="La liste dans le salon pendant qu'elle est dans l'Activity : la dernière ligne dit On travaille sur cette liste dans l'Activity, et sous la liste il n'y a que Rejoindre l'Activity, avec le pointeur dessus. Puis la fenêtre de l'Activity avec la même liste." />
 </picture>
 
 Tant qu'une liste est dans l'Activity, son message garde un seul bouton, **Rejoindre l'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, et la dernière ligne dit <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *On travaille sur cette liste dans l'Activity.* Le **Rejoindre** de Discord, dans le profil d'une personne qui est dedans, marche aussi. Rien ne change la liste depuis le salon pendant ce temps.
@@ -67,7 +67,7 @@ En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src
 ## Retour dans le salon
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="La liste dans l'Activity, avec 2 personnes dans cette liste en haut et le pointeur sur Quitter, le dernier bouton de la première rangée. Puis la fenêtre Quitter l'Activity : Une autre personne travaille sur la liste avec toi. Tu peux sortir de ton côté et laisser les autres continuer, ou ramener la liste dans le salon pour tout le monde. Dessous, ce qui reste dans le salon : Cloner, Télécharger, Sceller, Supprimer, Déverrouiller et l'import depuis un fichier. En bas, Ramener dans le salon pour tous et, en bleu, Partir sans les autres." />
+  <img alt="La liste dans l'Activity, avec le pointeur sur Quitter, le dernier bouton de la première rangée. Puis la fenêtre Quitter l'Activity : Une autre personne travaille sur la liste avec toi. Tu peux sortir de ton côté et laisser les autres continuer, ou ramener la liste dans le salon pour tout le monde. Dessous, ce qui reste dans le salon : Cloner, Télécharger, Sceller, Supprimer, Déverrouiller et l'import depuis un fichier. En bas, Ramener dans le salon pour tous et, en bleu, Partir sans les autres." />
 </picture>
 
 **Quitter** ramène la liste quand tu es seul. Avec d'autres personnes, tu choisis :

@@ -4,6 +4,7 @@ seoTitle: Discord Goal Tracker for New Year's Resolutions
 name: New Year's goals
 description: "Four friends write their 2027 goals in one list on their server: each takes their own, a check-in pings them every Sunday of the year, and a goal reached posts itself in #wins."
 highlights: "A list imported from a file, goals taken and given, a tag to join a goal, a goal added from a message, reminders every day and every Sunday, a webhook for the wins."
+result: "Four friends check in on their goals every Sunday of the year."
 intro: |
   Mia, Noah, Priya and Theo have been friends since school, and **Night Owls** is their server: they play there most nights. Every January they swear this is the year, and by February nobody remembers what they swore. This time Mia puts the goals where they already talk, with a ping every Sunday evening. She starts from the list of this page, which you can <a href="/templates/our-2027-goals.txt" download>download</a> and import too. This is the week from Monday 28 December 2026 to Sunday 3 January 2027.
 order: 7

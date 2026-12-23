@@ -4,6 +4,7 @@ seoTitle: "Bot de gerenciamento de projetos no Discord para equipes de game dev"
 name: "Projetos de game dev"
 description: "Três desenvolvedores e seus testers, um marco de cada vez: uma passagem de tarefas quando alguém adoece, a build do playtest iniciada no GitHub Actions por uma marcação e o aviso aos testers no dia do playtest."
 highlights: "Um marco por grupo, uma tarefa pega de outra pessoa, um lembrete que acompanha o novo proprietário, um webhook que inicia uma build no GitHub Actions, a reunião semanal na Activity."
+result: "Três desenvolvedores chegam a tempo ao dia do playtest, mesmo com um deles doente."
 intro: |
   A Ava, o Leo e o Sam fazem o **Lantern Keep**, um pequeno roguelike, nas horas livres da noite. A Ava escreve o código, o Leo desenha e o Sam faz a música. Cinco jogadores da comunidade deles testam cada build. A lista mora em #dev desde o começo do projeto; esta é a semana de segunda, 7, a domingo, 13 de dezembro de 2026, com um playtest na sexta.
 order: 4
@@ -94,7 +95,7 @@ week:
   - at: 2026-12-12T12:00
     text: "O lembrete da música do trailer chega à Ava por mensagem direta, não ao Sam: um lembrete acompanha o proprietário da tarefa."
     card: { kind: reminder, task: "2.1" }
-fonte: 268cdd8e7568
+fonte: f3f57074dd85
 ---
 
 ## Na próxima vez

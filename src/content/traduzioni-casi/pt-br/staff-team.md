@@ -4,6 +4,7 @@ seoTitle: "Bot de gestão de staff no Discord: tarefas para a sua equipe de mode
 name: "Staff e equipe de moderação"
 description: "A semana de uma equipe de moderação em uma lista: com um cargo como proprietário, um lembrete de reunião que se repete, dois ajudantes novos dividindo uma tarefa e um anúncio quando as regras mudam."
 highlights: "Um cargo como proprietário, a recusa para quem não o tem, um cargo que o TTM cria para duas pessoas, um lembrete recorrente, um webhook com uma variável livre, o tópico do histórico."
+result: "Cada moderador sabe o que é dele, e ninguém perde a reunião."
 intro: |
   A Ava lidera os moderadores do **Lumen Lounge**, um servidor com cerca de 4.000 membros. As tarefas do staff se repetem toda semana, e dois ajudantes novos, o Kai e a Zoe, começam na segunda. Esta é a primeira semana da equipe com o TTM, de segunda, 7, a domingo, 13 de dezembro de 2026.
 order: 2
@@ -99,7 +100,7 @@ week:
     text: "A Ava abre o tópico da lista. Ele tem uma linha para cada proprietário, marcação e mudança da semana, com quem a fez."
   - at: 2026-12-11T17:15
     text: "A Ava quer manter o TTM1 para os próximos testes. Em *Configurações do servidor → Cargos* ela o renomeia para “Ajudantes em teste”: a partir daí ele é um dos cargos do servidor, e o TTM nunca o exclui. Sem o nome novo, o TTM excluiria o cargo quando nenhuma lista o usasse mais."
-fonte: 0a2194664d4a
+fonte: a614de34f1f3
 ---
 
 ## Na próxima vez

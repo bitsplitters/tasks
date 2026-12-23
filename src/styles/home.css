@@ -10,7 +10,8 @@
  */
 
 /* ── Apertura ─────────────────────────────────────────────────────────────────────────────────────────── */
-/* Più larga del resto (1240 px contro 1120): i video hanno bisogno di spazio. Un solo bagliore ambra, tenue,
+/* Più larga del resto a destra, perché i video hanno bisogno di spazio; a sinistra il testo comincia dove cominciano le
+   altre sezioni (il margine di .wrap). Un solo bagliore ambra, tenue,
    dietro i video; isolation crea il contesto in cui lo z-index negativo resta sopra il fondo della pagina. */
 .h-hero { position: relative; isolation: isolate; padding-block: clamp(3rem, 9vh, 6rem) clamp(2.5rem, 7vh, 5rem); }
 .h-hero::before {
@@ -18,7 +19,9 @@
   background: radial-gradient(38% 48% at 72% 46%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 72%);
 }
 .h-hero-in {
-  max-width: 1240px; margin: 0 auto; padding-inline: clamp(1.25rem, 5vw, 2.5rem);
+  --lato: clamp(1.25rem, 5vw, 2.5rem);
+  padding-left: calc(max(0px, (100% - var(--wrap)) / 2) + var(--lato));
+  padding-right: calc(max(0px, (100% - 1240px) / 2) + var(--lato));
   display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(2rem, 5vw, 3.5rem); align-items: center;
 }
 .h-brand {
@@ -41,7 +44,7 @@
 }
 .h-lede { font-size: 1.125rem; line-height: 1.6; color: var(--muted); max-width: 42ch; margin: 1.3rem 0 2rem; }
 @media (min-width: 960px) {
-  .h-hero-in { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .h-hero-in { grid-template-columns: minmax(0, 5.4fr) minmax(0, 7fr); gap: clamp(2rem, 3.4vw, 3.5rem); }
   /* Misurato a 1440 px: a 3,75 rem «Coordinate your» supera la colonna (461 px) e il titolo va su quattro righe. */
   .h-hero h1 { font-size: clamp(2.6rem, 3.7vw, 3.4rem); }
 }
@@ -104,13 +107,48 @@
 
 /* ── Il problema ──────────────────────────────────────────────────────────────────────────────────────── */
 .h-problem .h-intro { max-width: 62ch; }
+/* La scena accanto (Afferra.astro): il canale coi messaggi che scorrono e la lista sotto, coi colori di Discord. */
+.ha { display: none; }
+@media (min-width: 960px) {
+  .h-problem { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); gap: clamp(2.5rem, 6vw, 5rem); align-items: center; }
+  .ha { position: relative; display: block; font-family: var(--sans); font-size: .95rem; line-height: 1.4; color: var(--dc-text); }
+}
+.ha p { margin: 0; }
+.ha-chat { overflow: hidden; border: 1px solid var(--line-2); border-radius: 14px; background: var(--dc-bg-chat); }
+.ha-canale { display: flex; gap: .45rem; padding: .55rem 1rem; border-bottom: 1px solid var(--dc-bg-embed); font-weight: 600; }
+.ha-canale span { color: var(--dc-text-muted); }
+/* Quattro messaggi in vista; quello che esce in alto sfuma. */
+.ha-vista {
+  position: relative; height: 13.5rem; overflow: hidden;
+  -webkit-mask-image: linear-gradient(transparent, #000 3rem); mask-image: linear-gradient(transparent, #000 3rem);
+}
+.ha-corda { position: absolute; inset: auto 0 0; padding-bottom: .35rem; }
+.ha-msg { display: flex; align-items: center; gap: .7rem; padding: .42rem 1rem; }
+.ha-msg b { display: block; font-size: .85rem; color: var(--dc-white); }
+.ha-av {
+  flex: none; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  background: var(--av); color: #fff; font-weight: 700;
+}
+.ha-andato { opacity: .3; transition: opacity .3s ease; }
+.ha-presa { position: absolute; z-index: 1; border-radius: 10px; background: var(--dc-bg-embed); box-shadow: 0 0 0 2px var(--accent), 0 10px 24px rgba(0, 0, 0, .5); }
+/* La lista: la distanza dalla chat è quanto la mascotte sporge, 124 × 206 / 349 px, più un po' d'aria. */
+.ha-lista {
+  position: relative; display: grid; gap: .4rem; margin-top: calc(124px * 206 / 349 + 1rem); padding: .9rem 1rem;
+  border-left: 4px solid var(--dc-embed-bot); border-radius: 6px; background: var(--dc-bg-embed);
+}
+.ha-titolo { font-size: 1.05rem; font-weight: 700; color: var(--dc-text-title); }
+.ha-riga { display: flex; align-items: flex-start; gap: .55rem; transition: opacity .3s ease; }
+.ha-riga img { flex: none; width: 20px; height: 20px; }
+.ha-fatta { font-size: .85rem; color: var(--dc-text-muted); }
+.ha-vuota { opacity: 0; }
+.ha-chi { padding: 0 2px; border-radius: 3px; background: rgba(88, 101, 242, .3); color: #c9cdfb; font-weight: 500; }
 /* La risposta, in chiaro e col filo ambra: è la promessa su cui si regge il resto della pagina. */
 .h-why {
   max-width: 62ch; margin: 1.6rem 0 0; padding-left: 1.1rem; border-left: 2px solid var(--accent-text);
   font-size: 1.075rem; line-height: 1.65; color: var(--text);
 }
 
-/* ── I tre punti di forza ─────────────────────────────────────────────────────────────────────────────── */
+/* ── I due punti di forza ─────────────────────────────────────────────────────────────────────────────── */
 .h-pcards { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.4rem; }
 /* La parola larga e pesante è la forza della fascia: wdth 125, peso 850. */
 .h-pcard h3 {
@@ -118,7 +156,7 @@
   line-height: 1.05; letter-spacing: -0.02em; margin: 1.3rem 0 .7rem; text-wrap: balance;
 }
 .h-pcard p { margin: 0; color: var(--muted); font-size: 1.075rem; line-height: 1.6; max-width: 40ch; }
-.h-pcard .h-link { display: inline-block; margin-top: .9rem; }
+
 /* In colonna, sul telefono, il titolo sta sopra l'immagine: sotto sembrava la didascalia della scheda seguente
    (segnalazione dell'utente del 15/11). L'immagine è aria-hidden: l'ordine letto resta titolo e testo. */
 @media (max-width: 859px) {
@@ -128,7 +166,7 @@
   .h-pcard p { margin-top: 1rem; }
 }
 @media (min-width: 860px) {
-  .h-pcards { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 3rem); }
+  .h-pcards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 3vw, 3rem); }
 }
 /* Le immagini: pezzi d'interfaccia di Discord, fermi, col carattere di sistema come le scene. */
 .h-art {
@@ -159,14 +197,7 @@
 .h-art-en { z-index: 3; transform: translate(-50%, -50%) translateY(26px); }
 .h-art-it { z-index: 2; opacity: .7; transform: translate(-50%, -50%) translateY(-6px) rotate(-4deg); }
 .h-art-de { z-index: 1; opacity: .45; transform: translate(-50%, -50%) translateY(-36px) rotate(3deg); }
-/* Two ways to work: due tessere uguali, il canale grigio e l'Activity blu, coi nomi sotto. */
-.h-art-ways { grid-auto-flow: column; gap: 32px; }
-.h-art-tile { display: grid; justify-items: center; gap: 10px; }
-.h-art-ic { display: grid; place-items: center; width: 76px; height: 76px; border-radius: 20px; }
-.h-art-hash { background: var(--dc-grey); color: var(--dc-white); font-size: 44px; font-weight: 500; line-height: 1; }
-.h-art-app { background: var(--dc-blurple); }
-.h-art-app img { width: 40px; height: 40px; object-fit: contain; }
-.h-art-name { font-size: 14px; font-weight: 600; color: var(--dc-text); }
+
 
 /* ── I casi d'uso ─────────────────────────────────────────────────────────────────────────────────────── */
 /* Schede con il filo, non riempite come quelle di Pillars: sono link, e il filo diventa ambra sotto il cursore. */
@@ -182,21 +213,22 @@
 .h-uc h3 { margin: 0; font-size: 1.2rem; font-weight: 750; font-stretch: 108%; line-height: 1.25; letter-spacing: -.01em; color: var(--text); }
 .h-uc:hover h3 { color: var(--accent-text); }
 .h-uc-d { font-size: .95rem; line-height: 1.5; color: var(--muted); text-wrap: pretty; }
-.h-ucs-more { margin: 1.75rem 0 0; }
-/* Il link alla guida sotto il problema e quello al confronto sotto la tabella, come «See all use cases». */
-.h-more { margin: 1.75rem 0 0; }
-/* Sul telefono sei schede alte allungherebbero la pagina di una schermata: resta una riga, col nome. */
-@media (max-width: 599px) {
-  .h-uc { padding: .9rem 1rem; }
-  .h-uc-d { display: none; }
+/* L'ultima scheda porta all'indice: la frase al centro, nel colore dei link. */
+.h-uc-tutti {
+  align-items: center; justify-content: center; min-height: 3.5rem; border-style: dashed; border-color: var(--line-2);
+  color: var(--accent-text); font-weight: 600; text-align: center;
 }
+/* Il link alla guida sotto il problema e quello al confronto sotto la tabella. */
+.h-more { margin: 1.75rem 0 0; }
+@media (max-width: 599px) { .h-uc { gap: .3rem; padding: .9rem 1rem; } }
 @media (min-width: 600px) { .h-ucs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; } }
 @media (min-width: 960px) { .h-ucs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem 1.25rem; } }
-/* Una scheda sola nell'ultima riga va al centro, larga come le altre: sette casi fanno 3 + 3 + 1, non un buco a destra. */
-@media (min-width: 600px) and (max-width: 959px) {
-  .h-ucs > li:last-child:nth-child(2n+1) { grid-column: 1 / -1; justify-self: center; width: calc((100% - 1rem) / 2); }
+/* Quella dell'indice, l'ultima, prende le colonne che restano. */
+@media (min-width: 600px) and (max-width: 959px) { .h-ucs > li:last-child:nth-child(2n+1) { grid-column: 1 / -1; } }
+@media (min-width: 960px) {
+  .h-ucs > li:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
+  .h-ucs > li:last-child:nth-child(3n+2) { grid-column: span 2; }
 }
-@media (min-width: 960px) { .h-ucs > li:last-child:nth-child(3n+1) { grid-column: 2; } }
 
 /* ── Le sei funzionalità ──────────────────────────────────────────────────────────────────────────────── */
 .h-feats { list-style: none; margin: 2.5rem 0 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.8rem 2rem; }

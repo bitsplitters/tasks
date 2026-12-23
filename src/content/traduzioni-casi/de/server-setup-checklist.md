@@ -4,6 +4,7 @@ seoTitle: Checkliste zur Einrichtung eines Discord-Servers, Schritt für Schritt
 name: Checkliste zur Server-Einrichtung
 description: "Zwei Leute eröffnen in einer Woche einen Community-Server: eine Liste für Rollen, Regeln, Sicherheit und Begrüßung, eine Erinnerung vor der Eröffnung und eine Ankündigung, die sich von selbst postet."
 highlights: "Besitzer, die du übernimmst oder vergibst, Kanal-Tags, eine Erinnerung per Direktnachricht, ein Webhook, der die Eröffnungsankündigung postet, die Activity am Eröffnungsabend."
+result: "Zwei Leute eröffnen in einer Woche einen Community-Server und vergessen nichts."
 intro: |
   Ava eröffnet am Samstagabend **Pixel Harbor**, einen Community-Server für Pixel-Künstler. Leo, ein Freund, der einen anderen Server moderiert, hilft ihr. Sie haben eine Woche, von Montag, 7., bis Sonntag, 13. Dezember 2026, und eine Liste in einem privaten Kanal, den nur die beiden sehen.
 order: 1
@@ -86,7 +87,7 @@ week:
     card: { kind: webhook, webhook: Eröffnungspost, task: "10", by: "11819044175621001" }
   - at: 2026-12-12T18:40
     text: "Ava und Leo verlassen die Activity. Die Liste geht mit einer Zusammenfassung dessen, was sie geändert haben, zurück nach #setup, und der Thread der Liste hält jede Änderung fest, mit wem sie gemacht hat. Ava schaltet die **Tipps** in `/config app` aus."
-fonte: 46fb8aa39338
+fonte: 791f30268228
 ---
 
 ## Beim nächsten Mal

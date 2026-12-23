@@ -1,6 +1,7 @@
 ---
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import InvitoFinale from '../components/InvitoFinale.astro';
 import VetrinaFont from '../components/VetrinaFont.astro';
 import { docsCard } from '../lib/preview-card';
 import { giornoEOra, giornoEOraSeparati, htmlDellaLista, pushAccesa, riproduzione } from '../lib/esempi/discord';
@@ -124,6 +125,24 @@ const premium = d.webhooks.length > 0 || d.settings.some((s) => s.premium) || te
       </div>
       <Fragment set:html={look} />
 
+      <h2 id="the-week">{tt('settimana.titolo')}</h2>
+      <ol class="ex-week" role="list">
+        {settimana.map((m, i) => (
+          <li data-day={giorni[i] ? '' : undefined}>
+            <p class="ex-when"><time datetime={d.week[i].at}>{m.quando}</time></p>
+            <div class="ex-what">
+              <Fragment set:html={m.testo} />
+              {m.scheda && (
+                <figure class="ex-card">
+                  <figcaption>{m.scheda.dove}</figcaption>
+                  <div class="ex-dc"><Fragment set:html={m.scheda.html} /></div>
+                </figure>
+              )}
+            </div>
+          </li>
+        ))}
+      </ol>
+
       <h2 id="the-text">{tt('testo.titolo')}</h2>
       <p set:html={tt('testo.spiega', { icona: '<img class="inline-ic" src="/icons/edit.png" alt="" />' })} />
       <pre class="ex-text" translate="no"><code>{coiNomi(d.list.text, team)}</code></pre>
@@ -169,24 +188,6 @@ const premium = d.webhooks.length > 0 || d.settings.some((s) => s.premium) || te
         </section>
       ))}
 
-      <h2 id="the-week">{tt('settimana.titolo')}</h2>
-      <ol class="ex-week" role="list">
-        {settimana.map((m, i) => (
-          <li data-day={giorni[i] ? '' : undefined}>
-            <p class="ex-when"><time datetime={d.week[i].at}>{m.quando}</time></p>
-            <div class="ex-what">
-              <Fragment set:html={m.testo} />
-              {m.scheda && (
-                <figure class="ex-card">
-                  <figcaption>{m.scheda.dove}</figcaption>
-                  <div class="ex-dc"><Fragment set:html={m.scheda.html} /></div>
-                </figure>
-              )}
-            </div>
-          </li>
-        ))}
-      </ol>
-
       <Content />
 
       <section class="uc-more" aria-labelledby="uc-more-t">
@@ -205,10 +206,7 @@ const premium = d.webhooks.length > 0 || d.settings.some((s) => s.premium) || te
       <section class="uc-final" aria-labelledby="uc-final-t">
         <h2 id="uc-final-t">{tt('finale.titolo')}</h2>
         <p set:html={tt('finale.testo')} />
-        <div class="cta-row">
-          <a class="btn" href="/invite">{t(lingua, 'comune.cta.aggiungi')}</a>
-          <a class="btn-ghost" href={percorso(lingua, '/docs/getting-started/')}>{t(lingua, 'comune.cta.inizia')}</a>
-        </div>
+        <InvitoFinale lingua={lingua} />
       </section>
     </article>
   </main>

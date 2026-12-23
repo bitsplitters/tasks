@@ -200,10 +200,11 @@ test('in cima, come nella pagina dal 2026-12-01: Home a sola icona al posto di L
   assert.equal(TOOLTIP['ac-invite'].nome, 'Invite');
 });
 
-test("il pulsante News in alto a destra: tra «chi c'è» e la rotella, solo icona, cometa; il clic lo prende la prima riga", () => {
+test("il pulsante News in alto a destra: il primo dei tre, solo icona, cometa; il clic lo prende la prima riga", () => {
   const sorgente = readFileSync(new URL('../src/components/home/ActivityScene.astro', import.meta.url), 'utf8');
   const tools = sorgente.slice(sorgente.indexOf('class="sc-atools"'));
-  assert.ok(tools.indexOf('data-k="a-people"') < tools.indexOf('data-k="a-news"'));
+  // Chi è dentro sta solo nel video di Esplora: nell'app non c'è più dal 2026-12-01.
+  assert.ok(tools.indexOf('{chiCe && (') < tools.indexOf('data-k="a-people"'));
   assert.ok(tools.indexOf('data-k="a-news"') < tools.indexOf('data-k="a-invite"'));
   assert.ok(tools.indexOf('data-k="a-invite"') < tools.indexOf('data-k="a-settings"'));
   assert.match(tools, /class="sc-abtn sc-newsbtn news-nuova" data-k="a-news" data-tt="ac-news"/);
