@@ -16,7 +16,9 @@ import { percorso } from '../i18n/percorsi.ts';
 import { t } from '../i18n/t.ts';
 
 const TITOLI = titoliDi('comune.nf.titolo', ' — Team Tasks Manager');
-const SEGNAPOSTO = Object.fromEntries(LINGUE_PUBBLICATE.map((l) => [l.codice, t(l.codice, 'comune.ricerca.segnaposto')]));
+const RICERCA = Object.fromEntries(LINGUE_PUBBLICATE.map((l) => [l.codice, {
+  placeholder: t(l.codice, 'comune.ricerca.segnaposto'), clear_search: t(l.codice, 'comune.ricerca.svuota'),
+}]));
 // I pezzi dell'indirizzo che non sono parole da cercare: i prefissi delle lingue e le sezioni del sito.
 const NON_PAROLE = [...LINGUE_PUBBLICATE.map((l) => l.prefisso).filter(Boolean), 'docs', 'use-cases'];
 const LINK = [
@@ -52,14 +54,14 @@ const LINK = [
   </main>
   {import.meta.env.PROD && (
     <>
-      <script is:inline define:vars={{ SEGNAPOSTO, NON_PAROLE }}>
+      <script is:inline define:vars={{ RICERCA, NON_PAROLE }}>
         window.addEventListener('DOMContentLoaded', () => {
           const lingua = document.documentElement.lang;
           const ui = new PagefindUI({
             element: '#nf-search',
             showImages: false,
             showSubResults: true,
-            translations: { placeholder: SEGNAPOSTO[lingua] ?? SEGNAPOSTO.en },
+            translations: RICERCA[lingua] ?? RICERCA.en,
           });
           // Le parole dell'indirizzo: l'ultimo pezzo del percorso, coi trattini come spazi
           // (`/docs/personalize-lists/` → «personalize lists»).

@@ -1,6 +1,6 @@
 // Os textos comuns em português do Brasil: as chaves de src/i18n/testi/en/comune.ts. `fonte` é a impressão digital do
 // inglês traduzido (npm run traduzioni -- --firma).
-export const fonte = '2c95fb4d270c';
+export const fonte = '42080f6ad134';
 
 export const testi = {
   'nav.label': 'Site',
@@ -26,6 +26,7 @@ export const testi = {
   'tema.scuro': 'Mudar para o tema escuro',
   'selettore.label': 'Idioma: {nome}',
   'ricerca.segnaposto': 'Pesquisar em português',
+  'ricerca.svuota': 'Limpar',
   'anteprima.descrizione':
     'O Team Tasks Manager leva a coordenação de tarefas para dentro do Discord: listas compartilhadas, lembretes e cargos, sem sair do seu servidor.',
   'anteprima.card': 'Team Tasks Manager: coordene sua equipe onde ela já conversa.',

@@ -12,13 +12,13 @@ Each file starts with a small header:
 ---
 title: Getting started
 description: One-line summary shown under the title and in the docs index.
-group: Getting started   # Getting started | Using the bot | Configuration | Reference | Plans | Help & community
+group: Getting started   # one of the names in src/lib/gruppi-docs.ts
 order: 1                 # position within the group
 ---
 ```
 
 ### Add a page
-Create a new `.md` file in `src/content/docs/` with the header above. It appears in the sidebar automatically, in the right group and order. A **new group** must also be added to `groupsOrder` in both `src/pages/docs/index.astro` and `src/pages/docs/[...slug].astro`: a page whose group isn't listed there doesn't show in the sidebar.
+Create a new `.md` file in `src/content/docs/` with the header above. It appears in the sidebar automatically, in the right group and order. A **new group** must also be added to `GRUPPI_DOCS` in `src/lib/gruppi-docs.ts`, which sets the order of the sidebar and of the docs index, and its name to `gruppo.<chiave>` in `src/i18n/testi/<language>/docs.ts`, in every language: a page whose group isn't listed there doesn't show in the sidebar.
 
 ### Release notes
 `src/content/docs/release-notes.md` has `releases: true` in its header: each release becomes a box that opens, with

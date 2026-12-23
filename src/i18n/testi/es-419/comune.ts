@@ -1,6 +1,6 @@
 // Los textos comunes en español de América Latina: las claves de src/i18n/testi/en/comune.ts. `fonte` es la huella del
 // inglés traducido (npm run traduzioni -- --firma).
-export const fonte = '2c95fb4d270c';
+export const fonte = '42080f6ad134';
 
 export const testi = {
   'nav.label': 'Sitio',
@@ -26,6 +26,7 @@ export const testi = {
   'tema.scuro': 'Cambiar al tema oscuro',
   'selettore.label': 'Idioma: {nome}',
   'ricerca.segnaposto': 'Buscar en español',
+  'ricerca.svuota': 'Borrar',
   'anteprima.descrizione':
     'Team Tasks Manager lleva la coordinación de tareas a Discord: listas compartidas, recordatorios y roles, sin salir de tu servidor.',
   'anteprima.card': 'Team Tasks Manager: coordina a tu equipo donde ya conversa.',
