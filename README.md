@@ -148,6 +148,15 @@ SHA-256 of the English file with LF line endings. It sits in the frontmatter of 
   (`/videos/to-do-list-in-discord/<prefix>.vtt`, `en.vtt` for English); their times are in `src/lib/tutorial.ts`,
   copied from the `.srt` the script writes next to the video. A new recording updates the times, the length and the
   file size there and in the `tutorial` zone.
+- **A page with one address for every language** (the 404, `/added/<channel>/`, `/not-added/`) carries every language's
+  texts and shows the visitor's (`src/i18n/lingua-in-pagina.ts`). The arrival pages must keep one address: it is what
+  counts the installs of each channel. Their texts are the `arrivo` zone.
+
+### Tables, guides and release images
+- A Markdown table with three columns or more becomes a list of cards where it doesn't fit
+  (`src/lib/rehype-tabelle.mjs`): give every column a header, except the one with the icons.
+- `invito: true` in the frontmatter of an article page adds the two invite buttons at the end.
+- A release shows `public/releases/<version>/<language code>.webp` on top of its box, when the file is there.
 
 ## Local preview
 

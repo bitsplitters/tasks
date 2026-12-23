@@ -4,42 +4,18 @@
 // generica, senza un link. Questa tiene chi arriva da un indirizzo vecchio o sbagliato: la ricerca della
 // documentazione, già avviata sulle parole dell'indirizzo, coi link alle pagine principali.
 //
-// Il file è uno solo per tutte le lingue: la lingua la sceglie lo script in testa, prima del primo disegno, con le
-// regole del rinvio (src/i18n/rinvio.mjs). Il prefisso dell'indirizzo (`/it/docs/…`), altrimenti la scelta salvata o
-// la lingua del browser. Lo script la scrive in `<html lang>`, da cui Pagefind prende l'indice da caricare; in
-// `data-nf`, da cui il CSS mostra i testi di quella lingua; nel titolo. Senza JavaScript restano quelli inglesi.
+// Il file è uno solo per tutte le lingue: la lingua la sceglie lo script in testa (src/i18n/lingua-in-pagina.ts).
+// La scrive in `<html lang>`, da cui Pagefind prende l'indice da caricare.
 import Base from '../layouts/Base.astro';
 import VetrinaFont from '../components/VetrinaFont.astro';
 import '../styles/docs.css';
+import Sbircia from '../components/mascotte/Sbircia.astro';
 import { LINGUE_PUBBLICATE } from '../i18n/lingue.ts';
+import { CSS_LINGUE, scriptLingua, titoliDi } from '../i18n/lingua-in-pagina.ts';
 import { percorso } from '../i18n/percorsi.ts';
-import { linguaDaMostrare, linguaDelBrowser, linguaDelPercorso } from '../i18n/rinvio.mjs';
 import { t } from '../i18n/t.ts';
 
-const prefissi = Object.fromEntries(LINGUE_PUBBLICATE.map((l) => [l.codice, l.prefisso]));
-const TITOLI = Object.fromEntries(
-  LINGUE_PUBBLICATE.map((l) => [l.codice, `${t(l.codice, 'comune.nf.titolo')} — Team Tasks Manager`]),
-);
-const SCRIPT_LINGUA = [
-  '(function(){',
-  `var P=${JSON.stringify(prefissi)};`,
-  `${linguaDelPercorso}`,
-  `${linguaDelBrowser}`,
-  `${linguaDaMostrare}`,
-  "var s=null;try{s=localStorage.getItem('lingua')}catch(e){}",
-  `var l=${linguaDaMostrare.name}(s,${linguaDelPercorso.name}(location.pathname,P),navigator.languages||[navigator.language],Object.keys(P));`,
-  'document.documentElement.lang=l;document.documentElement.dataset.nf=l;',
-  `document.title=${JSON.stringify(TITOLI)}[l];`,
-  '})();',
-].join('\n');
-// Un blocco per lingua, nascosto tranne quello scelto; l'inglese anche quando lo script non gira.
-const CSS_LINGUE = [
-  '.nf [data-lingua] { display: none; }',
-  [
-    'html:not([data-nf]) .nf [data-lingua="en"]',
-    ...LINGUE_PUBBLICATE.map((l) => `html[data-nf="${l.codice}"] .nf [data-lingua="${l.codice}"]`),
-  ].join(',\n') + ' { display: revert; }',
-].join('\n');
+const TITOLI = titoliDi('comune.nf.titolo', ' — Team Tasks Manager');
 const SEGNAPOSTO = Object.fromEntries(LINGUE_PUBBLICATE.map((l) => [l.codice, t(l.codice, 'comune.ricerca.segnaposto')]));
 // I pezzi dell'indirizzo che non sono parole da cercare: i prefissi delle lingue e le sezioni del sito.
 const NON_PAROLE = [...LINGUE_PUBBLICATE.map((l) => l.prefisso).filter(Boolean), 'docs', 'use-cases'];
@@ -49,7 +25,7 @@ const LINK = [
 ] as const;
 ---
 <Base title={TITOLI.en} nonTrovata>
-  <script is:inline slot="head" set:html={SCRIPT_LINGUA} />
+  <script is:inline slot="head" set:html={scriptLingua(TITOLI)} />
   <style is:inline slot="head" set:html={CSS_LINGUE} />
   <VetrinaFont slot="head" />
   <main class="docs-main">
@@ -64,7 +40,13 @@ const LINK = [
             </ul>
           </div>
         ))}
-        {import.meta.env.PROD && <div class="docs-search nf-search" id="nf-search"></div>}
+        {/* La mascotte cerca anche lei: sbircia dal campo, guarda in giro e segue il puntatore. */}
+        {import.meta.env.PROD && (
+          <div class="nf-cerca">
+            <Sbircia bersaglio="#nf-search" class="mx-cerca" />
+            <div class="docs-search nf-search" id="nf-search"></div>
+          </div>
+        )}
       </article>
     </div>
   </main>
@@ -97,5 +79,5 @@ const LINK = [
   /* I link in riga, sopra la ricerca: i risultati possono essere lunghi e i link non devono finire in fondo. */
   .nf-link { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
   .nf-link li { margin: 0; }
-  .nf-search { margin: 2rem 0; }
+  .nf-cerca { position: relative; margin: calc(88px * 206 / 349 + 1.5rem) 0 2rem; }
 </style>

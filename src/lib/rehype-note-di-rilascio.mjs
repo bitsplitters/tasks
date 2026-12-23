@@ -8,6 +8,10 @@
 // Lavora solo sulle pagine con `releases: true` nel frontmatter. Il titolo resta un h2 fuori dal riquadro e il suo
 // testo non cambia: Astro gli dà l'id dopo questo plugin, e le news di /news linkano quegli id dal database.
 //
+// In cima al riquadro va l'immagine di presentazione della versione nella lingua della pagina, se c'è:
+// public/releases/<versione>/<lingua>.webp. Alt vuoto: dice quello che dicono il titolo e le voci accanto. Un riquadro
+// chiuso non la scarica (loading="lazy").
+//
 // La prima riga `---` chiude le release: sparisce, e quello che segue (il riquadro «Coming soon») resta fuori.
 //
 // La lingua viene dalla cartella del file (spec 2026-11-19-sito-multilingua-design.md, §8): la data si scrive con
@@ -15,7 +19,8 @@
 // `Released AAAA-MM-GG` resta in inglese in ogni lingua: è un segno per la build, che la toglie.
 import { datiDi } from '../i18n/lingue.ts';
 import { t } from '../i18n/t.ts';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { parseFrontmatter } from '@astrojs/markdown-remark';
 import { percorsoDelFile, traduzioneDi } from './lingua-del-file.mjs';
 
@@ -60,6 +65,15 @@ const grassetto = (li, titolo) => {
   return figli[0];
 };
 
+const immagine = (titolo, lingua) => {
+  const versione = /^\d+\.\d+\.\d+/.exec(titolo)?.[0];
+  const file = `releases/${versione}/${lingua}.webp`;
+  if (!versione || !existsSync(join(process.cwd(), 'public', file))) return [];
+  return [el('img', {
+    className: ['rel-img'], src: `/${file}`, alt: '', width: 1600, height: 900, loading: 'lazy', decoding: 'async',
+  }, [])];
+};
+
 const separatore = () => el('span', { className: ['rel-sep'] }, [testo(' · ')]);
 
 function sezione(h2, contenuto, aperta, lingua, data) {
@@ -91,7 +105,7 @@ function sezione(h2, contenuto, aperta, lingua, data) {
     el('details', { className: ['rel-box'], open: aperta }, [
       // Il sommario ripete i grassetti che stanno già nell'elenco: la ricerca non lo indicizza.
       el('summary', { dataPagefindIgnore: true }, sommario),
-      el('div', { className: ['rel-body'] }, corpo),
+      el('div', { className: ['rel-body'] }, [...immagine(titolo, lingua), ...corpo]),
     ]),
   ]);
 }

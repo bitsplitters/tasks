@@ -16,13 +16,17 @@ import { PERCORSO as VIDEO_TUTORIAL } from '../lib/tutorial.ts';
 // Niente selettore della lingua né riga di navigazione: sarebbero inglesi per tutti, mentre la pagina mostra gli
 // stessi link nella lingua di chi visita. `image`: l'immagine della scheda `large` al posto di og/ttm-card.png (la
 // pagina del video passa la sua miniatura). `soloInglese`: una pagina che esiste solo in inglese (Articolo.astro). Niente
-// hreflang, rinvio né link alle altre lingue, che darebbero 404; il canonical e la navigazione restano.
+// hreflang, rinvio né link alle altre lingue, che darebbero 404; il canonical e la navigazione restano. `linguaInPagina`:
+// una pagina a un indirizzo solo coi testi nella lingua di chi visita (src/i18n/lingua-in-pagina.ts). Niente riga di
+// navigazione, come nella 404: sarebbe inglese per tutti.
 export interface Props {
   title: string; description?: string; card?: 'large' | 'small'; previewTitle?: string;
   image?: { path: string; width: number; height: number; alt: string }; embed?: Record<string, unknown>;
-  nonTrovata?: boolean; soloInglese?: boolean;
+  nonTrovata?: boolean; soloInglese?: boolean; linguaInPagina?: boolean;
 }
-const { title, description, card, previewTitle, image, embed, nonTrovata = false, soloInglese = false } = Astro.props;
+const {
+  title, description, card, previewTitle, image, embed, nonTrovata = false, soloInglese = false, linguaInPagina = nonTrovata,
+} = Astro.props;
 // La lingua della pagina viene dal suo indirizzo (spec 2026-11-19-sito-multilingua-design.md, §2, nel repo
 // team-tasks-manager): `/it/…` è italiano, senza prefisso inglese. Da lei la navigazione, il piè di pagina e i link.
 const lingua = linguaDi(Astro.url.pathname);
@@ -128,7 +132,7 @@ const REGOLE_PREFETCH = JSON.stringify({
       sul telefono scorre via, e resta ferma solo la prima (global.css). «Compare» porta al confronto con gli altri bot
       (utente, 2026-12-15: «dovremmo renderlo più evidente»; analisi SEO del 15/12, raccomandazione 5, nel repo
       team-tasks-manager): da ogni pagina, così lo trova anche Google. */}
-  {!nonTrovata && (
+  {!linguaInPagina && (
     <nav class="site-nav" aria-label={tt('nav.label')}>
       {navigazione.map((v) => <a href={v.href} aria-current={v.corrente}>{v.testo}</a>)}
     </nav>

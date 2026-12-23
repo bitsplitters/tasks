@@ -332,6 +332,7 @@
 .prose.d-index { max-width: none; container: d-index / inline-size; }
 .prose.d-index > :is(h1, .subtitle) { max-width: 40rem; }
 .d-search { max-width: 32rem; margin: -1.25rem 0 1rem; }
+.d-search + .mx-vuota { max-width: 32rem; }
 /* Dentro l'articolo i risultati della ricerca non prendono l'interlinea e lo spazio fra le voci del testo. */
 .prose .d-search :is(p, li) { line-height: 1.5; }
 .prose .d-search li + li { margin-top: 0; }
@@ -488,6 +489,7 @@
 .rel-box[open] .rel-preview, .rel-box[open] .rel-more { display: none; }
 .rel-box[open] .rel-all { display: inline; }
 .rel-body { padding: .15rem 1.1rem .85rem; }
+.prose .rel-img { display: block; width: 100%; height: auto; margin: .95rem 0 1.25rem; border: 1px solid var(--line-2); border-radius: 8px; }
 .rel-body > :is(ul, ol) { padding-left: 1.25rem; }
 .rel-body > h3 { margin-top: 1.6rem; }
 @media (prefers-reduced-motion: reduce) {
