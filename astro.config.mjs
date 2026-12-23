@@ -137,10 +137,11 @@ export default defineConfig({
   // La mappa del sito per i motori di ricerca (sitemap-index.xml, citata da public/robots.txt).
   // Fuori /invite/ e gli indirizzi per canale sotto: sono rimandi a Discord, con noindex e il canonical
   // sull'URL OAuth2, e una pagina nella mappa che chiede di non essere indicizzata e' un segnale
-  // contraddittorio che Search Console riporta come errore.
+  // contraddittorio che Search Console riporta come errore. Fuori anche le pagine di arrivo dopo l'installazione,
+  // /added/ e /not-added/: hanno noindex, e ci porta solo Discord.
   integrations: [
     sitemap({
-      filter: (page) => !new URL(page).pathname.startsWith('/invite/'),
+      filter: (page) => !/^\/(invite|added|not-added)\//.test(new URL(page).pathname),
       serialize: voceDellaSitemap,
     }),
     registrazioneVideo,
