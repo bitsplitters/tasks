@@ -27,6 +27,7 @@ export const testi = {
   'tema.scuro': 'Switch to dark theme',
   'selettore.label': 'Language: {nome}',
   'ricerca.segnaposto': 'Search in English',
+  'ricerca.svuota': 'Clear',
   'anteprima.descrizione':
     'Team Tasks Manager brings task coordination inside Discord: shared checklists, reminders and roles, without leaving your server.',
   'anteprima.card': 'Team Tasks Manager: coordinate your team where it already talks.',

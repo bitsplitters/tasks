@@ -135,7 +135,7 @@ Released 2026-11-19
 
 Released 2026-11-18
 
-- **[Take a task yourself](/docs/channel-tasks/#owner)** — click **Owner** until it turns blue, then pick a task without choosing anyone: it's yours, and the channel shows who took it. A task that already has an owner stays as it is: to replace them, choose yourself in the menu first. With **Keep status after selection**, take one task after another without clicking **Owner** again.
+- **[Take a task yourself](/docs/channel-tasks/#owner)** — click **Owner** until it turns blue, then pick a task without choosing anyone: it's yours, and the channel shows who took it. A task that already has an owner stays as it is: to replace them, choose yourself in the menu first. With **Keep the state after a selection**, take one task after another without clicking **Owner** again.
 - **[Take a task in the Activity](/docs/activity-list/#owner)** — on a task with no owner, **Owner** opens with your name already chosen: **Save** makes it yours.
 - **[Whoever gets a task hears about it](/docs/channel-tasks/#owner)** — give a task to someone else, or to a role, and the notification in the channel mentions them, so Discord notifies them. When you take a task yourself, nobody is mentioned.
 

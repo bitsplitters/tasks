@@ -1,6 +1,6 @@
 // Les textes communs en français : les clés de src/i18n/testi/en/comune.ts. `fonte` est l'empreinte de l'anglais traduit
 // (npm run traduzioni -- --firma).
-export const fonte = '2c95fb4d270c';
+export const fonte = '42080f6ad134';
 
 export const testi = {
   'nav.label': 'Site',
@@ -26,6 +26,7 @@ export const testi = {
   'tema.scuro': 'Passer au thème sombre',
   'selettore.label': 'Langue : {nome}',
   'ricerca.segnaposto': 'Rechercher en français',
+  'ricerca.svuota': 'Effacer',
   'anteprima.descrizione':
     'Team Tasks Manager apporte la coordination des tâches dans Discord : checklists partagées, rappels et rôles, sans quitter ton serveur.',
   'anteprima.card': 'Team Tasks Manager : coordonne ton équipe là où elle parle déjà.',

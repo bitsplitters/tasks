@@ -1,6 +1,6 @@
 // Die gemeinsamen Texte auf Deutsch: die Schlüssel von src/i18n/testi/en/comune.ts. `fonte` ist der Fingerabdruck
 // des übersetzten Englisch (npm run traduzioni -- --firma).
-export const fonte = '2c95fb4d270c';
+export const fonte = '42080f6ad134';
 
 export const testi = {
   'nav.label': 'Seite',
@@ -26,6 +26,7 @@ export const testi = {
   'tema.scuro': 'Zum dunklen Design wechseln',
   'selettore.label': 'Sprache: {nome}',
   'ricerca.segnaposto': 'Auf Deutsch suchen',
+  'ricerca.svuota': 'Löschen',
   'anteprima.descrizione':
     'Team Tasks Manager bringt die Aufgabenverwaltung direkt in Discord: gemeinsame Checklisten, Erinnerungen und Rollen, ohne deinen Server zu verlassen.',
   'anteprima.card': 'Team Tasks Manager: Koordiniere dein Team dort, wo es schon redet.',
