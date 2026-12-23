@@ -4,6 +4,7 @@ seoTitle: "Discord Guild Manager Bot: Raid Nights and Clan Tasks"
 name: Guilds and clans
 description: "A guild's week around raid night: a reminder that repeats every Wednesday for months, recruits' trials taken in a row, and a roster sheet that fills itself through Make and Google Sheets."
 highlights: "A recurring reminder in days, trials taken one after another, a webhook to Make and Google Sheets, free variables, Reopen all with a new date."
+result: "The guild gets to raid night with its roster ready."
 intro: |
   Ava leads **Ember Vanguard**, a raiding guild of about sixty players. Leo leads the raids, every Wednesday at 8 PM. The officers recruit, and each recruit plays a trial raid before joining. The members play from both sides of the Atlantic. This is the guild's week from Monday 7 to Sunday 13 December 2026.
 order: 5

@@ -4,6 +4,7 @@ seoTitle: Discord Server Setup Checklist, Step by Step
 name: Server setup checklist
 description: "Two people open a community server in a week: one list for roles, rules, safety and the welcome, a reminder before the opening and an announcement that posts itself."
 highlights: "Owners you take or give, channel tags, a reminder by direct message, a webhook that posts the opening announcement, the Activity on opening night."
+result: "Two people open a community server in a week, with nothing forgotten."
 intro: |
   Ava is opening **Pixel Harbor**, a community server for pixel artists, on Saturday evening. Leo, a friend who moderates another server, is helping her. They have one week, from Monday 7 to Sunday 13 December 2026, and one list in a private channel that only the two of them can see.
 order: 1

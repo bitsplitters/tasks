@@ -4,6 +4,7 @@ seoTitle: Checklist de configuration d'un serveur Discord, étape par étape
 name: Checklist de configuration du serveur
 description: "Deux personnes ouvrent un serveur communautaire en une semaine : une liste pour les rôles, les règles, la sécurité et l'accueil, un rappel avant l'ouverture et une annonce qui se publie toute seule."
 highlights: "Des propriétaires qu'on prend ou qu'on donne, des tags de salons, un rappel par message privé, un webhook qui publie l'annonce d'ouverture, l'Activity le soir de l'ouverture."
+result: "Deux personnes ouvrent un serveur communautaire en une semaine, sans rien oublier."
 intro: |
   Ava ouvre **Pixel Harbor**, un serveur communautaire pour pixel artists, samedi soir. Leo, un ami qui modère un autre serveur, l'aide. Ils ont une semaine, du lundi 7 au dimanche 13 décembre 2026, et une liste dans un salon privé que seuls eux deux peuvent voir.
 order: 1
@@ -86,7 +87,7 @@ week:
     card: { kind: webhook, webhook: Post d'ouverture, task: "10", by: "11819044175621001" }
   - at: 2026-12-12T18:40
     text: "Ava et Leo quittent l'Activity. La liste retourne dans #setup avec un résumé de ce qu'ils ont changé, et le fil de la liste enregistre chaque changement avec la personne qui l'a fait. Ava désactive les **Astuces** dans `/config app`."
-fonte: 46fb8aa39338
+fonte: 791f30268228
 ---
 
 ## La prochaine fois

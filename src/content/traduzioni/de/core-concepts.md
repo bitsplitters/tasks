@@ -1,7 +1,7 @@
 ---
 title: "Grundbegriffe"
 description: "Eine Liste an zwei Orten, das Vokabular von TTM (Aufgaben, Gruppen, Besitzer, Tags, Erinnerungen) und die Berechtigungen, die es anfragt."
-fonte: da86f4eb1974
+fonte: a961c9ef50e1
 ---
 
 Ein paar Begriffe tauchen in der ganzen App auf. Lerne sie einmal, und alles andere fügt sich zusammen.
@@ -9,7 +9,7 @@ Ein paar Begriffe tauchen in der ganzen App auf. Lerne sie einmal, und alles and
 ## Eine Liste, zwei Orte
 
 <picture class="screen-steps" data-schermata="concepts-two-places">
-  <img alt="Dieselbe Liste an zwei Orten. Zuerst die Liste Samstagsturnier in ihrer Nachricht im Kanal, mit dem Menü Aufgabe abhaken und zwei Reihen Buttons darunter. Dann das Fenster der Activity mit derselben Liste und denselben Aufgaben: ein Kästchen zum Antippen für jede, oben die zwei Personen in der Liste und unter der Liste ihre Buttons." />
+  <img alt="Dieselbe Liste an zwei Orten. Zuerst die Liste Samstagsturnier in ihrer Nachricht im Kanal, mit dem Menü Aufgabe abhaken und zwei Reihen Buttons darunter. Dann das Fenster der Activity mit derselben Liste und denselben Aufgaben: ein Kästchen zum Antippen für jede und unter der Liste ihre Buttons." />
 </picture>
 
 Eine Liste lebt in einer Nachricht in einem Discord-Kanal, wo alle sie finden. Die **Activity** öffnet dieselbe Liste in einem Fenster innerhalb von Discord, wo mehrere Personen gemeinsam daran arbeiten und jede Änderung live sehen. Es ist dieselbe Liste, keine Kopie.

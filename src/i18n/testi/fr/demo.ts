@@ -1,6 +1,6 @@
 // Les textes de la démo de la home et des vidéos en français : les mêmes clés que src/i18n/testi/en/demo.ts. Ceux du
 // bot sont dans src/components/home/demo/testi/.
-export const fonte = '076360bfccf0';
+export const fonte = '82307063633c';
 
 export const testi = {
   // Ce que font les boutons, dans les infobulles : la première ligne du salon
@@ -22,8 +22,6 @@ export const testi = {
   'tooltip.exit': 'Quitte l’Activity. La dernière personne à partir renvoie la liste dans le salon, avec un résumé.',
   'tooltip.home': 'Voir les autres listes de ce salon.',
   'tooltip.invite': 'Fais entrer quelqu\'un dans l\'Activity : Discord ouvre sa fenêtre pour choisir qui.',
-  'tooltip.people.nome': 'Personnes ici',
-  'tooltip.people': 'Qui travaille sur la liste en ce moment.',
   'tooltip.settings': 'Ton thème et la taille du texte, rien que pour toi.',
   'tooltip.news': 'La dernière nouveauté de TTM. La comète tourne jusqu\'à ce que tu la lises.',
 

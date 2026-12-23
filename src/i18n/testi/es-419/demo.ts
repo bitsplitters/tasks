@@ -1,5 +1,5 @@
 // Los textos de la demo en español de América Latina: las claves de src/i18n/testi/en/demo.ts. `{n}` y `{nome}` son marcadores.
-export const fonte = '076360bfccf0';
+export const fonte = '82307063633c';
 
 export const testi = {
   // Qué hacen los botones, en los tooltips: la primera fila del canal
@@ -21,8 +21,6 @@ export const testi = {
   'tooltip.exit': 'Sal de la Activity. Quien sale al final devuelve la lista al canal, con un resumen.',
   'tooltip.home': 'Mira las otras listas de este canal.',
   'tooltip.invite': 'Trae a alguien a la Activity: Discord abre su ventana para elegir a quién.',
-  'tooltip.people.nome': 'Quién está aquí',
-  'tooltip.people': 'Quién está trabajando en la lista ahora mismo.',
   'tooltip.settings': 'Tu tema y el tamaño del texto, solo para ti.',
   'tooltip.news': 'La última novedad de TTM. El cometa gira hasta que la leas.',
 

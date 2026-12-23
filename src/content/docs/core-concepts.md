@@ -10,7 +10,7 @@ A few terms come up throughout the app. Learn them once and everything else clic
 ## One list, two places
 
 <picture class="screen-steps" data-schermata="concepts-two-places">
-  <img alt="The same list in two places. First Saturday tournament in its message in the channel, with the Tick a task menu and two rows of buttons under it. Then the Activity window with the same list and the same tasks: a box to tap for each one, the two people in the list at the top and its buttons under the list." />
+  <img alt="The same list in two places. First Saturday tournament in its message in the channel, with the Tick a task menu and two rows of buttons under it. Then the Activity window with the same list and the same tasks: a box to tap for each one and its buttons under the list." />
 </picture>
 
 A list lives in a message in a Discord channel, where everyone finds it. The **Activity** opens the same list in a window inside Discord, where several people work on it together and see every change live. It is the same list, not a copy.

@@ -4,6 +4,7 @@ seoTitle: Discord-Bot für Turniere und Community-Events
 name: Turniere und Events
 description: "Ein Samstags-Cup mit acht Teams: Schiedsrichter als Besitzer, eine Erinnerung, die die fehlenden Teams immer wieder ruft, der Ping an die Kommentatoren vor dem Stream und der Sieger, per Webhook angekündigt."
 highlights: "Besitzer in einer Gruppe, die TTM-Rolle der Kommentatoren, eine Erinnerung alle 15 Minuten, Haken live in der Activity, der Sieger in einer freien Variable, Liste klonen für die nächste Woche."
+result: "Acht Teams spielen an einem Samstag einen Cup, und jeder Schiedsrichter kennt sein Match."
 intro: |
   Mia organisiert den **Saturday Cup #12** auf ihrem Gaming-Server: acht Teams, vier Schiedsrichter, zwei Kommentatoren im Stream. Die Teams spielen aus mehreren Ländern. Der Staff hat eine Liste in #turnier-staff für die Woche von Montag, 7., bis Sonntag, 13. Dezember 2026, und am Samstag haken sie sie live gemeinsam ab.
 order: 3
@@ -99,7 +100,7 @@ week:
     card: { kind: webhook, webhook: Ergebnisse, task: "8", by: "11839044175621001" }
   - at: 2026-12-12T19:05
     text: "Der letzte Schiedsrichter verlässt die Activity. Die Liste geht mit einer Zusammenfassung zurück nach #turnier-staff, eine Zeile pro Änderung, mit wem sie gemacht hat. Die Zusammenfassung erwähnt Zoe, die Match C in der Activity bekommen hat: Die Erwähnungen einer Sitzung kommen mit ihr an."
-fonte: b260b9b17faa
+fonte: ca785e932865
 ---
 
 ## Beim nächsten Mal

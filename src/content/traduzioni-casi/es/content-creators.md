@@ -4,6 +4,7 @@ seoTitle: "Bot de Discord para creadores de contenido: el flujo de tus vídeos"
 name: Creadores de contenido
 description: "Un vídeo a la semana con un editor y un artista de miniaturas: un recordatorio de la fecha límite que sigue al trabajo cuando alguien está ausente, el aviso a los moderadores antes del estreno y el vídeo nuevo anunciado por un webhook."
 highlights: "Tareas dadas a otra persona, un recordatorio que sigue a su nuevo propietario, una revisión de dos personas, un enlace mailto, un webhook que anuncia el vídeo, Clonar lista para el próximo vídeo."
+result: "Un vídeo nuevo cada semana, aunque alguien esté ausente."
 intro: |
   Mia hace un vídeo a la semana para su canal. Leo edita, Sam dibuja las miniaturas y los moderadores del servidor llevan el chat durante el estreno. El vídeo de esta semana trata de un escritorio diminuto que construyó en un fin de semana. La lista vive en #producción, del lunes 7 al domingo 13 de diciembre de 2026, con el estreno el sábado a las 18:00.
 order: 6
@@ -82,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "Empieza el estreno. Mia marca «Publicar el vídeo» y el webhook publica el enlace en #anuncios."
     card: { kind: webhook, webhook: Vídeo nuevo, task: "9", by: "11869044175621001" }
-fonte: 4bad6d47dcf3
+fonte: 6ea559ff408d
 ---
 
 ## La próxima vez

@@ -2,7 +2,7 @@
 title: L'Activity
 seoTitle: "Una to-do list come Activity di Discord"
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: 9b24071569d3
+fonte: aa0c41bd3703
 ---
 
 Prova la modalità Activity: più fluida e libera dai limiti dei canali testuali, ideale per sessioni di lavoro più lunghe o collaborative.
@@ -23,7 +23,7 @@ L'Avvio app e la chiamata vocale aprono la home del canale, con tutte le sue lis
 ## Apri una lista nell'Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="La lista nel canale, col puntatore su Activity, il primo pulsante sotto la lista. Poi la finestra dell'Activity con la stessa lista: una casella da toccare per ogni task, in alto le due persone nella lista. Sotto la lista ci sono i suoi pulsanti e l'avviso di uscire con Esci." />
+  <img alt="La lista nel canale, col puntatore su Activity, il primo pulsante sotto la lista. Poi la finestra dell'Activity con la stessa lista: una casella da toccare per ogni task. Sotto la lista ci sono i suoi pulsanti e l'avviso di uscire con Esci." />
 </picture>
 
 Premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, il primo pulsante della [prima riga](/docs/the-task-list/#row-1--acts-on-the-whole-list), in un canale di testo o nella chat di un canale vocale. Una lista più vecchia riceve il pulsante la prima volta che cambia.
@@ -33,7 +33,7 @@ Se l'Activity è già aperta in quel canale, **Activity**, o **Entra nell'Activi
 ## Unirti agli altri
 
 <picture class="screen-steps" data-schermata="activity-join">
-  <img alt="La lista nel canale mentre è nell'Activity: l'ultima riga dice La lista è in lavorazione nell'Activity e sotto la lista c'è solo Entra nell'Activity, col puntatore sopra. Poi la finestra dell'Activity con la stessa lista: in alto 2 persone in questa lista, Sam (tu) e Mia, che era già dentro." />
+  <img alt="La lista nel canale mentre è nell'Activity: l'ultima riga dice La lista è in lavorazione nell'Activity e sotto la lista c'è solo Entra nell'Activity, col puntatore sopra. Poi la finestra dell'Activity con la stessa lista." />
 </picture>
 
 Finché una lista è nell'Activity, il suo messaggio tiene un solo pulsante, **Entra nell'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> e l'ultima riga dice <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *La lista è in lavorazione nell'Activity*. Funziona anche **Unisciti** di Discord, sul profilo di chi è dentro. Nel frattempo niente cambia la lista dal canale.
@@ -67,7 +67,7 @@ In alto a destra, qui e in ogni lista, **News** <img class="inline-ic" src="/ico
 ## Tornare nel canale
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="La lista nell'Activity, con 2 persone in questa lista in alto e il puntatore su Esci, l'ultimo pulsante della prima riga. Poi la finestra Esci dall'Activity: Sulla lista sta lavorando anche un'altra persona. Puoi uscire solo tu, lasciando lavorare gli altri, o riportare la lista nel canale per tutti. Sotto c'è quello che resta nel canale: Clona, Download, Sigilla, Elimina, Sblocca e l'import da file. In fondo ci sono Riporta nel canale per tutti ed Esci solo tu, in blu." />
+  <img alt="La lista nell'Activity, col puntatore su Esci, l'ultimo pulsante della prima riga. Poi la finestra Esci dall'Activity: Sulla lista sta lavorando anche un'altra persona. Puoi uscire solo tu, lasciando lavorare gli altri, o riportare la lista nel canale per tutti. Sotto c'è quello che resta nel canale: Clona, Download, Sigilla, Elimina, Sblocca e l'import da file. In fondo ci sono Riporta nel canale per tutti ed Esci solo tu, in blu." />
 </picture>
 
 **Esci** riporta la lista quando sei solo. Con altre persone scegli tu:

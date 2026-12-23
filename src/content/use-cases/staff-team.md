@@ -4,6 +4,7 @@ seoTitle: "Discord Staff Management Bot: Tasks for Your Mod Team"
 name: Staff and mod team
 description: "A moderation team's week in one list: owned by a role, a meeting reminder that repeats, two new helpers sharing a task, and an announcement when the rules change."
 highlights: "A role as owner, the refusal for who isn't one, a role TTM creates for two people, a recurring reminder, a webhook with a free variable, the history thread."
+result: "Every mod knows what is theirs, and nobody misses the meeting."
 intro: |
   Ava leads the moderators of **Lumen Lounge**, a server of about 4,000 members. The staff's jobs repeat every week, and two new helpers, Kai and Zoe, start on Monday. This is the team's first week with TTM, from Monday 7 to Sunday 13 December 2026.
 order: 2

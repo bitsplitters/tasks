@@ -4,6 +4,7 @@ seoTitle: Bot Discord per tornei ed eventi della community
 name: Tornei ed eventi
 description: "Una coppa del sabato con otto squadre: gli arbitri come proprietari, un promemoria che continua a chiamare le squadre mancanti, il ping ai commentatori prima della diretta e il vincitore annunciato da un webhook."
 highlights: "Proprietari in un gruppo, il ruolo TTM dei commentatori, un promemoria ogni 15 minuti, spunte in diretta nell'Activity, il vincitore in una variabile libera, Clona lista per la settimana dopo."
+result: "Otto squadre giocano una coppa in un sabato e ogni arbitro sa qual è la sua partita."
 intro: |
   Mia organizza la **Saturday Cup #12** sul suo server di gaming: otto squadre, quattro arbitri, due commentatori in diretta. Le squadre giocano da vari paesi. Lo staff ha una lista in #staff-torneo per la settimana da lunedì 7 a domenica 13 dicembre 2026: sabato la spunta in diretta, tutti insieme.
 order: 3
@@ -99,7 +100,7 @@ week:
     card: { kind: webhook, webhook: Risultati, task: "8", by: "11839044175621001" }
   - at: 2026-12-12T19:05
     text: "L'ultimo arbitro esce dall'Activity. La lista torna in #staff-torneo con un riepilogo, una riga per ogni modifica con chi l'ha fatta. Il riepilogo menziona Zoe, che ha ricevuto la Partita C dentro l'Activity: le menzioni di una sessione arrivano con essa."
-fonte: b260b9b17faa
+fonte: ca785e932865
 ---
 
 ## La prossima volta

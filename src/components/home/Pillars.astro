@@ -1,12 +1,12 @@
 ---
 /*
- * Come TTM risolve il problema (spec 2026-11-15-home-video-e-demo-design.md, §6.1 e §8.3): tre schede, l'immagine in
+ * Come TTM risolve il problema (spec 2026-11-15-home-video-e-demo-design.md, §6.1 e §8.3): due schede, l'immagine in
  * alto, poi il titolo e il testo; in colonna, sotto gli 860 px, il titolo passa sopra l'immagine (home.css). Le
  * immagini sono pezzi d'interfaccia in HTML e CSS (nitidi a ogni misura, fermi, aria-hidden), pochi elementi grandi
  * perché sembrino della stessa famiglia: il comando con un pulsante sotto il cursore; tre titoli della lista a
- * ventaglio in tre delle lingue; il «#» del canale e l'icona dell'Activity in due tessere uguali coi nomi sotto
- * (variante «1», scelta dall'utente). Il comando è quello che Discord mostra nella lingua della pagina (/crea-lista);
- * i tre titoli a ventaglio restano in tre lingue in ogni pagina: sono il punto della scheda.
+ * ventaglio in tre delle lingue. Il comando è quello che Discord mostra nella lingua della pagina (/crea-lista); i tre
+ * titoli a ventaglio restano in tre lingue in ogni pagina: sono il punto della scheda. La terza scheda, «Two ways to
+ * work», annunciava la demo: dal 2026-12-23 al suo posto c'è la demo stessa, subito sotto (Demo.astro).
  */
 import type { Lingua } from '../../i18n/lingue.ts';
 import { traduttore } from '../../i18n/t.ts';
@@ -37,15 +37,6 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       </div>
       <h3>{tt('pilastri.lingue.t')}</h3>
       <p>{tt('pilastri.lingue.d')}</p>
-    </li>
-    <li class="h-pcard">
-      <div class="h-art h-art-ways" aria-hidden="true">
-        <span class="h-art-tile"><span class="h-art-ic h-art-hash">#</span><span class="h-art-name">{tt('modi.canale')}</span></span>
-        <span class="h-art-tile"><span class="h-art-ic h-art-app"><img src="/icons/activity.png" alt="" /></span><span class="h-art-name">{tt('modi.activity')}</span></span>
-      </div>
-      <h3>{tt('pilastri.modi.t')}</h3>
-      <p>{tt('pilastri.modi.d')}</p>
-      <a class="h-link" href="#two-ways">{tt('pilastri.modi.link')}</a>
     </li>
   </ul>
 </section>

@@ -1,7 +1,7 @@
 ---
 title: "Concepts de base"
 description: "Une liste à deux endroits, le vocabulaire de TTM (tâches, groupes, propriétaires, tags, rappels) et les permissions qu'il demande."
-fonte: da86f4eb1974
+fonte: a961c9ef50e1
 ---
 
 Quelques termes reviennent dans toute l'app. Apprends-les une fois et le reste devient clair.
@@ -9,7 +9,7 @@ Quelques termes reviennent dans toute l'app. Apprends-les une fois et le reste d
 ## Une liste, deux endroits
 
 <picture class="screen-steps" data-schermata="concepts-two-places">
-  <img alt="La même liste dans les deux endroits. D'abord Tournoi du samedi dans son message du salon, avec le menu Cocher une tâche et deux rangées de boutons en dessous. Puis la fenêtre de l'Activity avec la même liste et les mêmes tâches : une case à toucher pour chacune, les deux personnes dans la liste en haut et, sous la liste, ses boutons." />
+  <img alt="La même liste dans les deux endroits. D'abord Tournoi du samedi dans son message du salon, avec le menu Cocher une tâche et deux rangées de boutons en dessous. Puis la fenêtre de l'Activity avec la même liste et les mêmes tâches : une case à toucher pour chacune et, sous la liste, ses boutons." />
 </picture>
 
 Une liste vit dans un message d'un salon Discord, où tout le monde la trouve. L'**Activity** ouvre la même liste dans une fenêtre à l'intérieur de Discord, où plusieurs personnes travaillent dessus ensemble et voient chaque changement en direct. C'est la même liste, pas une copie.

@@ -4,6 +4,7 @@ seoTitle: "Bot Discord per content creator: la pipeline dei tuoi video"
 name: Content creator
 description: "Un video a settimana con un montatore e un'artista delle miniature: un promemoria della scadenza che segue il lavoro quando qualcuno è assente, il ping ai moderatori prima della première e il nuovo video annunciato da un webhook."
 highlights: "Task assegnati a un altro, un promemoria che segue il nuovo proprietario, una revisione di due persone, un link mailto, un webhook che annuncia il video, Clona per il prossimo video."
+result: "Un video nuovo ogni settimana, anche quando qualcuno è assente."
 intro: |
   Mia fa un video a settimana per il suo canale. Leo monta, Sam disegna le miniature e i moderatori del server gestiscono la chat durante la première. Il video di questa settimana parla di una minuscola scrivania costruita in un weekend. La lista vive in #produzione, da lunedì 7 a domenica 13 dicembre 2026, con la première sabato alle 18.
 order: 6
@@ -82,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "La première inizia. Mia spunta «Pubblicare il video» e il webhook posta il link in #annunci."
     card: { kind: webhook, webhook: Nuovo video, task: "9", by: "11869044175621001" }
-fonte: 4bad6d47dcf3
+fonte: 6ea559ff408d
 ---
 
 ## La prossima volta

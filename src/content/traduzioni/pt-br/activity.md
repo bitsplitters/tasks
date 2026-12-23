@@ -2,7 +2,7 @@
 title: "A Activity"
 seoTitle: "Uma lista de tarefas como Activity do Discord"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: 9b24071569d3
+fonte: aa0c41bd3703
 ---
 
 Experimente o modo Activity: mais fluido e livre dos limites dos canais de texto, ideal para sessões de trabalho mais longas ou colaborativas.
@@ -23,7 +23,7 @@ O Iniciador de apps e a chamada de voz abrem o início do canal, com todas as li
 ## Abrir uma lista na Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="A lista no canal, com o ponteiro em Activity, o primeiro botão abaixo dela. Depois a janela da Activity com a mesma lista: uma caixa para tocar em cada tarefa, no alto as duas pessoas na lista e, abaixo da lista, os botões dela e o aviso para sair com Sair." />
+  <img alt="A lista no canal, com o ponteiro em Activity, o primeiro botão abaixo dela. Depois a janela da Activity com a mesma lista: uma caixa para tocar em cada tarefa e, abaixo da lista, os botões dela e o aviso para sair com Sair." />
 </picture>
 
 Aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, o primeiro botão da [primeira linha](/docs/the-task-list/#row-1--acts-on-the-whole-list), em um canal de texto ou no chat de um canal de voz. Uma lista mais antiga recebe o botão na primeira vez que muda.
@@ -33,7 +33,7 @@ Se a Activity já está aberta nesse canal, **Activity**, ou **Entrar na Activit
 ## Entrar com os outros
 
 <picture class="screen-steps" data-schermata="activity-join">
-  <img alt="A lista no canal enquanto está na Activity: a última linha diz Estão trabalhando nesta lista na Activity, e abaixo da lista só resta Entrar na Activity, com o ponteiro em cima. Depois a janela da Activity com a mesma lista: no alto, 2 pessoas nesta lista, Sam (você) e Mia, que já estava dentro." />
+  <img alt="A lista no canal enquanto está na Activity: a última linha diz Estão trabalhando nesta lista na Activity, e abaixo da lista só resta Entrar na Activity, com o ponteiro em cima. Depois a janela da Activity com a mesma lista." />
 </picture>
 
 Enquanto uma lista está na Activity, a mensagem dela mantém um único botão, **Entrar na Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, e a última linha diz <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Estão trabalhando nesta lista na Activity*. O **Participar** do Discord, no perfil de quem está dentro, também funciona. Enquanto isso, nada muda a lista a partir do canal.
@@ -67,7 +67,7 @@ No canto superior direito, aqui e em cada lista, **News** <img class="inline-ic"
 ## De volta ao canal
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="A lista na Activity, com 2 pessoas nesta lista no alto e o ponteiro em Sair, o último botão da primeira linha. Depois a janela Sair da Activity: Outra pessoa está trabalhando na lista com você. Você pode sair por conta própria e deixar os outros continuarem, ou levar a lista de volta para o canal para todos. Embaixo, o que fica no canal: Clonar, Download, Selar, Excluir, Desbloquear e a importação de um arquivo. No fim, Levar de volta ao canal para todos e, em azul, Sair sem os outros." />
+  <img alt="A lista na Activity, com o ponteiro em Sair, o último botão da primeira linha. Depois a janela Sair da Activity: Outra pessoa está trabalhando na lista com você. Você pode sair por conta própria e deixar os outros continuarem, ou levar a lista de volta para o canal para todos. Embaixo, o que fica no canal: Clonar, Download, Selar, Excluir, Desbloquear e a importação de um arquivo. No fim, Levar de volta ao canal para todos e, em azul, Sair sem os outros." />
 </picture>
 
 **Sair** traz a lista de volta quando você está sozinho. Com outras pessoas, você escolhe:

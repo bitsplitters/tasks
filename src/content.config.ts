@@ -56,7 +56,7 @@ const traduzioni = defineCollection({
 
 // I casi d'uso (spec 2026-11-20-casi-d-uso-esempi-completi-design.md, §6, nel repo team-tasks-manager): la storia di un
 // team che usa TTM per una settimana. `title` è l'H1, `seoTitle` il <title>, `name` il nome corto dell'indice e dei
-// rimandi, `highlights` la frase delle schede. Il team, la lista come in Bulk update, i webhook, le scelte di
+// rimandi, `highlights` cosa usa, `result` com'è andata a finire, per le schede della home. Il team, la lista come in Bulk update, i webhook, le scelte di
 // /config app e la settimana passano dal controllo di src/lib/esempi/controllo.ts: se il bot rifiuterebbe la lista,
 // o se una scheda nomina un task che non c'è, la build si ferma.
 const id = z.string().regex(/^\d{17,20}$/);
@@ -67,6 +67,7 @@ const caso = z
       name: z.string(),
       description: z.string(),
       highlights: z.string(),
+      result: z.string(),
       // L'attacco della pagina, in Markdown: il team, cosa deve fare, in quale settimana.
       intro: z.string(),
       order: z.number(),

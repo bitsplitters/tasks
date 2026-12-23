@@ -4,6 +4,7 @@ seoTitle: "Bot de Discord para metas e resoluções de Ano Novo"
 name: "Metas de Ano Novo"
 description: "Quatro amigos escrevem as metas de 2027 em uma lista só no servidor deles: cada um pega as suas, todo domingo do ano um check-in avisa o grupo e uma meta alcançada se publica sozinha em #conquistas."
 highlights: "Uma lista importada de um arquivo, metas pegas e passadas, uma tag para entrar em uma meta, uma meta adicionada a partir de uma mensagem, lembretes todo dia e todo domingo, um webhook para as conquistas."
+result: "Quatro amigos conferem as suas metas todo domingo do ano."
 intro: |
   A Mia, o Noah, a Priya e o Theo são amigos desde a escola, e o **Night Owls** (as corujas da madrugada) é o servidor deles: é lá que jogam quase toda noite. Todo mês de janeiro eles juram que este é o ano, e em fevereiro ninguém lembra o que jurou. Desta vez a Mia coloca as metas onde eles já conversam, com um aviso todo domingo à noite. Ela começa pela lista desta página, que você também pode <a href="/templates/nossas-metas-para-2027.txt" download>baixar</a> e importar. Esta é a semana de segunda, 28 de dezembro de 2026, a domingo, 3 de janeiro de 2027.
 order: 7
@@ -99,7 +100,7 @@ week:
   - at: 2027-01-03T20:00
     text: "O primeiro check-in chega em #metas como resposta à lista e menciona @Owls: os quatro são avisados. Embaixo dele, cada um conta o que avançou nesta semana. No próximo domingo ele volta sozinho."
     card: { kind: reminder, task: "5" }
-fonte: 1e6b87228988
+fonte: b47bc4179339
 ---
 
 ## Na próxima vez

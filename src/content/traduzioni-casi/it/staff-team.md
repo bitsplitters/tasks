@@ -4,6 +4,7 @@ seoTitle: "Bot Discord per gestire lo staff: task per il tuo team di moderatori"
 name: Staff e moderatori
 description: "La settimana di un team di moderazione in una sola lista: di proprietà di un ruolo, un promemoria di riunione che si ripete, due nuovi helper che condividono un task e un annuncio quando cambiano le regole."
 highlights: "Un ruolo come proprietario, il rifiuto per chi non lo è, un ruolo che TTM crea per due persone, un promemoria ricorrente, un webhook con una variabile libera, il thread della cronologia."
+result: "Ogni moderatore sa cosa tocca a lui e nessuno salta la riunione."
 intro: |
   Ava guida i moderatori di **Lumen Lounge**, un server di circa 4000 membri. I lavori dello staff si ripetono ogni settimana e due nuovi helper, Kai e Zoe, iniziano lunedì. Questa è la prima settimana del team con TTM, da lunedì 7 a domenica 13 dicembre 2026.
 order: 2
@@ -99,7 +100,7 @@ week:
     text: "Ava apre il thread della lista. Ha una riga per ogni proprietario, spunta e modifica della settimana, con chi l'ha fatta."
   - at: 2026-12-11T17:15
     text: "Ava vuole tenere TTM1 per le prossime prove. In *Impostazioni del server → Ruoli* lo rinomina «Helper in prova»: da quel momento è uno dei ruoli del server e TTM non lo elimina mai. Senza il nuovo nome, TTM eliminerebbe il ruolo quando nessuna lista lo usa più."
-fonte: 0a2194664d4a
+fonte: a614de34f1f3
 ---
 
 ## La prossima volta

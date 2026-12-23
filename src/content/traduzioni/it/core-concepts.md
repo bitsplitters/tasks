@@ -1,7 +1,7 @@
 ---
 title: Concetti di base
 description: Una lista in due posti, il vocabolario di TTM (task, gruppi, proprietari, tag, promemoria) e i permessi che chiede.
-fonte: da86f4eb1974
+fonte: a961c9ef50e1
 ---
 
 Alcuni termini ricorrono in tutta l'app. Imparali una volta e il resto va a posto da solo.
@@ -9,7 +9,7 @@ Alcuni termini ricorrono in tutta l'app. Imparali una volta e il resto va a post
 ## Una lista, due posti
 
 <picture class="screen-steps" data-schermata="concepts-two-places">
-  <img alt="La stessa lista nei due posti. Prima Torneo del sabato nel suo messaggio nel canale, col menu Spunta task e due righe di pulsanti sotto. Poi la finestra dell'Activity con la stessa lista e gli stessi task: una casella da toccare per ognuno, in alto le due persone nella lista, sotto la lista i suoi pulsanti." />
+  <img alt="La stessa lista nei due posti. Prima Torneo del sabato nel suo messaggio nel canale, col menu Spunta task e due righe di pulsanti sotto. Poi la finestra dell'Activity con la stessa lista e gli stessi task: una casella da toccare per ognuno, sotto la lista i suoi pulsanti." />
 </picture>
 
 Una lista vive in un messaggio in un canale di Discord, dove tutti la trovano. L'**Activity** apre la stessa lista in una finestra dentro Discord, dove più persone ci lavorano insieme e vedono ogni modifica in tempo reale. È la stessa lista, non una copia.

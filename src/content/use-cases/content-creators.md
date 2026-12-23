@@ -4,6 +4,7 @@ seoTitle: "Discord Bot for Content Creators: Your Video Pipeline"
 name: Content creators
 description: "A video a week with an editor and a thumbnail artist: a deadline reminder that follows the work when someone is away, the mods' ping before the premiere and the new video announced by a webhook."
 highlights: "Tasks given to someone else, a reminder that follows its new owner, a review owned by two people, a mailto link, a webhook that announces the video, Clone for the next video."
+result: "A new video every week, even when someone is away."
 intro: |
   Mia makes a video a week for her channel. Leo edits, Sam draws the thumbnails, and the server's mods run the chat during the premiere. This week's video is about a tiny desk she built in a weekend. The list lives in #production, from Monday 7 to Sunday 13 December 2026, with the premiere on Saturday at 6 PM.
 order: 6

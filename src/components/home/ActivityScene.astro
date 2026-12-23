@@ -2,8 +2,9 @@
 /*
  * L'Activity della home (spec 2026-11-15-home-video-e-demo-design.md, §4.3, §4.5, §5.3 e §5.6; spec
  * 2026-11-15-demo-fedele-design.md): il canale sotto, scurito, con la lista nell'Activity; la finestra di Discord;
- * dentro, la pagina com'è nel codice (activity/src/app/App.tsx): Home, chi è dentro, News, Invita e la rotella, l'embed
- * con la barra, la prima riga, l'avviso di Exit e il pannello del task.
+ * dentro, la pagina com'è nel codice (activity/src/app/App.tsx): Home, News, Invita e la rotella, l'embed con la barra,
+ * la prima riga, l'avviso di Exit e il pannello del task. Chi è dentro non c'è più dal 2026-12-01: lo mostra solo il
+ * video di Esplora (`chiCe`), che è di prima.
  *
  * Nasce dalla lista che riceve, come ChannelScene: le righe vengono da demo/righe.ts. aperta = false è l'inizio del
  * video: la finestra chiusa, il canale com'è prima del clic sull'Activity. Gli stati cambiano con scene-dom.ts
@@ -32,8 +33,10 @@ interface Props {
   tips?: boolean;
   /** La news dell'ultima versione è già letta: More nasce fermo, senza la cometa (i video; ChannelScene). */
   newsLetta?: boolean;
+  /** Chi è dentro, in cima, com'era fino al 2026-12-01: solo per il video di Esplora. */
+  chiCe?: boolean;
 }
-const { lista, lingua, aperta = true, tips: conTips = true, newsLetta = false } = Astro.props;
+const { lista, lingua, aperta = true, tips: conTips = true, newsLetta = false, chiCe = false } = Astro.props;
 usaLingua(lingua);
 const inCima = inCimaActivity();
 const pct = avanzamento(lista);
@@ -65,14 +68,15 @@ const notaDiUscita = escape(testo('activity.exit.hint', '\u0000'))
         ><img src={icona('home')} alt="" /></button>
         <div class="sc-atools">
           {/* activity.here.list */}
-          <button type="button" class="sc-who" data-k="a-people" data-tt="ac-people">
-            <span class="sc-whoav" aria-hidden="true">
-              {qui.map((p) => <span class="sc-av" style={`--av: ${p.colore}`}>{p.nome[0]}</span>)}
-            </span>
-            <span>{testo('activity.here.list', qui.length)}</span>
-          </button>
-          {/* News, Invita e la rotella insieme (.top-buttons): su una colonna stretta la riga va a capo fra chi c'è e
-              i pulsanti, mai in mezzo a loro. */}
+          {chiCe && (
+            <button type="button" class="sc-who" data-k="a-people">
+              <span class="sc-whoav" aria-hidden="true">
+                {qui.map((p) => <span class="sc-av" style={`--av: ${p.colore}`}>{p.nome[0]}</span>)}
+              </span>
+              <span>{testo('activity.here.list', qui.length)}</span>
+            </button>
+          )}
+          {/* News, Invita e la rotella insieme (.top-buttons). */}
           <div class="sc-atbtns">
             {/* News: grigio, la sola icona; la cometa gira finché la news non è letta (news in evidenza nell'Activity, ripensata il 2026-12-01) */}
             <button

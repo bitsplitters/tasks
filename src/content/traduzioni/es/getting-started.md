@@ -2,7 +2,7 @@
 title: "Primeros pasos"
 seoTitle: "Añade un bot de lista de tareas a tu servidor de Discord"
 description: "Invita a Team Tasks Manager a tu servidor, crea una lista de tareas con /crear-lista, marca una tarea y pon un recordatorio, en el canal o en la Activity."
-fonte: dcd21329dd58
+fonte: 407a21b47bfe
 ---
 
 Team Tasks Manager (TTM) permite que tu equipo comparta y gestione tareas **sin salir de Discord**. Esta página te lleva de cero a una lista funcionando: crearla, marcar una tarea, poner un recordatorio.
@@ -104,7 +104,7 @@ Cada botón bajo la lista: [La lista en el canal](/docs/the-task-list/) y [Edita
 ## <img class="place-ic is-activity" src="/icons/activity.png" alt="" />4. En la Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="La lista en el canal, con el puntero sobre Activity, el primer botón debajo de ella. Luego la ventana de la Activity con la misma lista: una casilla para tocar en cada tarea, arriba las dos personas que están en la lista y, bajo la lista, sus botones y el aviso de salir con Salir." />
+  <img alt="La lista en el canal, con el puntero sobre Activity, el primer botón debajo de ella. Luego la ventana de la Activity con la misma lista: una casilla para tocar en cada tarea y, bajo la lista, sus botones y el aviso de salir con Salir." />
 </picture>
 
 En la Activity trabajas en la lista en una ventana dentro de Discord, con casillas y paneles en lugar de menús. Pulsa **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, el primer botón bajo la lista. Los demás del canal pueden unirse a ti allí. También puedes empezar desde el Lanzador de aplicaciones de Discord o desde una llamada de voz: consulta [Cuatro formas de entrar](/docs/activity/#four-ways-in).

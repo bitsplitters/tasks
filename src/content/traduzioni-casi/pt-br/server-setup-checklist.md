@@ -4,6 +4,7 @@ seoTitle: "Checklist de configuração de servidor do Discord, passo a passo"
 name: "Checklist de configuração do servidor"
 description: "Duas pessoas abrem um servidor de comunidade em uma semana: uma lista para cargos, regras, segurança e boas-vindas, um lembrete antes da abertura e um anúncio que se publica sozinho."
 highlights: "Proprietários que você pega ou passa, tags de canal, um lembrete por mensagem direta, um webhook que publica o anúncio de abertura, a Activity na noite da abertura."
+result: "Duas pessoas abrem um servidor de comunidade em uma semana, sem esquecer nada."
 intro: |
   A Ava vai abrir o **Pixel Harbor**, um servidor de comunidade para pixel artists, no sábado à noite. O Leo, um amigo que modera outro servidor, está ajudando. Eles têm uma semana, de segunda, 7, a domingo, 13 de dezembro de 2026, e uma lista em um canal privado que só os dois enxergam.
 order: 1
@@ -86,7 +87,7 @@ week:
     card: { kind: webhook, webhook: Post de abertura, task: "10", by: "11819044175621001" }
   - at: 2026-12-12T18:40
     text: "A Ava e o Leo saem da Activity. A lista volta para #configuração com um resumo do que eles mudaram, e o tópico da lista registra cada mudança com quem a fez. A Ava desativa as **Dicas** em `/config app`."
-fonte: 46fb8aa39338
+fonte: 791f30268228
 ---
 
 ## Na próxima vez

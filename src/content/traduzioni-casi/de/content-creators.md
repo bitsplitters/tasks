@@ -4,6 +4,7 @@ seoTitle: "Discord-Bot für Content Creator: deine Video-Pipeline"
 name: Content Creator
 description: "Ein Video pro Woche mit einem Cutter und einer Thumbnail-Künstlerin: eine Fristerinnerung, die der Arbeit folgt, wenn jemand weg ist, der Ping an die Mods vor der Premiere und das neue Video, angekündigt per Webhook."
 highlights: "An jemand anderen übergebene Aufgaben, eine Erinnerung, die ihrem neuen Besitzer folgt, eine Abnahme mit zwei Besitzern, ein mailto-Link, ein Webhook, der das Video ankündigt, Klonen für das nächste Video."
+result: "Jede Woche ein neues Video, auch wenn jemand weg ist."
 intro: |
   Mia macht jede Woche ein Video für ihren Kanal. Leo schneidet, Sam zeichnet die Thumbnails, und die Mods des Servers betreuen den Chat während der Premiere. Das Video dieser Woche handelt von einem winzigen Schreibtisch, den sie an einem Wochenende gebaut hat. Die Liste lebt in #produktion, von Montag, 7., bis Sonntag, 13. Dezember 2026, mit der Premiere am Samstag um 18 Uhr.
 order: 6
@@ -82,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "Die Premiere beginnt. Mia hakt „Das Video veröffentlichen“ ab, und der Webhook postet den Link in #ankündigungen."
     card: { kind: webhook, webhook: Neues Video, task: "9", by: "11869044175621001" }
-fonte: 4bad6d47dcf3
+fonte: 6ea559ff408d
 ---
 
 ## Beim nächsten Mal
