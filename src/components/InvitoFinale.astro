@@ -1,11 +1,10 @@
 ---
 /*
  * I due pulsanti dell'invito in fondo alle pagine (home, Beta, Premium, casi d'uso), con la mascotte che sbuca da
- * dietro «Add to Discord», segue il puntatore e diventa contenta quando ci si passa sopra: la stessa di home e Premium
- * (Sbircia.astro). Il titolo e la frase restano della pagina. Nella pagina del video i pulsanti sono da soli: la
+ * dietro «Add to Discord»: ci salta sopra, alza le braccia quando ci si passa e col clic si tuffa (Gesto.astro). Il titolo e la frase restano della pagina. Nella pagina del video i pulsanti sono da soli: la
  * mascotte è già nella copertina.
  */
-import Sbircia from './mascotte/Sbircia.astro';
+import Gesto from './mascotte/Gesto.astro';
 import type { Lingua } from '../i18n/lingue.ts';
 import { percorso } from '../i18n/percorsi.ts';
 import { traduttore } from '../i18n/t.ts';
@@ -16,7 +15,7 @@ const tc = traduttore(lingua, 'comune');
 ---
 <div class="cta-row mx-invito">
   <div class="mx-appoggio">
-    <Sbircia bersaglio=".mx-appoggio .btn" class="mx-pulsante" />
+    <Gesto gesto="tuffo" class="mx-pulsante" />
     <a class="btn" href="/invite">{tc('cta.aggiungi')}</a>
   </div>
   <a class="btn-ghost" href={percorso(lingua, '/docs/getting-started/')}>{tc('cta.inizia')}</a>
