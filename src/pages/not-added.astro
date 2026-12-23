@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import VetrinaFont from '../components/VetrinaFont.astro';
+import '../styles/docs.css';
+import { CANALI } from '../lib/canali-invito';
+
+// Chi preme «Annulla» sulla schermata di Discord torna anche lui su /added/, con `error=access_denied` (provato con
+// l'app di test il 2026-12-23), che lo manda qui: niente è cambiato nel suo server, e può provare la demo. Il canale
+// arriva nel frammento, così se ci ripensa l'invito resta quello da cui era partito.
+---
+<Base title="Team Tasks Manager wasn't added" description="Nothing changed in your server. Try the demo without installing anything." soloInglese>
+  <meta slot="head" name="robots" content="noindex" />
+  <VetrinaFont slot="head" />
+  <main class="docs-main">
+    <div class="legal-page">
+      <article class="prose">
+        <h1>Team Tasks Manager wasn't added</h1>
+        <p class="subtitle">Nothing changed in your server.</p>
+        <p>Want a look first? Try it on our site, without installing anything: tick tasks, open the panels, see how a list works.</p>
+        <p>Wondering about the permissions? <a href="/docs/core-concepts/#the-permissions-ttm-asks-for">What each one is for</a>.</p>
+        <p class="cta-row"><a class="btn" href="/#two-ways">Try the demo</a><a class="btn-ghost" id="riprova" href="/invite/">Add to Discord</a></p>
+      </article>
+    </div>
+  </main>
+  <script is:inline define:vars={{ CANALI }}>
+    const canale = location.hash.slice(1);
+    if (location.hash) history.replaceState(null, '', location.pathname);
+    if (CANALI.includes(canale)) document.getElementById('riprova').href = `/invite/${canale}/`;
+  </script>
+</Base>
+
+<style>
+  /* I due pulsanti hanno altezze diverse e la riga li pareggia: la scritta resta al centro. */
+  .cta-row { margin-top: 2rem; }
+  .cta-row .btn { display: inline-flex; align-items: center; }
+</style>
