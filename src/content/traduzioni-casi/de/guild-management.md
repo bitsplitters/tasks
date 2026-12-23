@@ -81,7 +81,7 @@ week:
     card: { kind: webhook, webhook: Aufstellungstabelle, task: "5", by: "11859044175621002" }
   - at: 2026-12-10T21:30
     text: "Thorn spielt am Donnerstag eine zweite Probe, mit einer kleineren Gruppe. Leo hakt sie ab: eine weitere Zeile in der Tabelle."
-fonte: 0d0a1a51d2e4
+fonte: ff161afbfe4d
 ---
 
 ## Beim nächsten Mal

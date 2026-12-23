@@ -23,7 +23,7 @@ Each button in the second row is a **switch**: **Nudge** has two states, the oth
 
 The workflow is always the same: **turn a button blue or red, then pick the task** in the [check selector](/docs/the-task-list/#the-check-selector). TTM applies the action to that task.
 
-While a button is blue or red, the selector says what will happen, for example *Edit task*, *Delete task* or *Nudge the owner*; with every button off, it says *Tick a task*: pick a task there to tick or untick it.
+While a button is blue or red, the selector says what will happen, for example *Edit owner*, *Remove reminder* or *Nudge the owner*; with every button off, it says *Tick a task*: pick a task there to tick or untick it.
 
 |  | Button | <span class="c-blue">Blue (edit)</span> | <span class="c-red">Red (delete)</span> |
 | :---: | :--- | :--- | :--- |
@@ -67,7 +67,7 @@ It is the quick way when a reminder would come too late and a mention typed by h
 4. Pick the task in the check selector.
 5. TTM creates the role (TTM1, TTM2…) and gives it to them.
 
-**Whoever gets the task hears about it.** The notification in the channel mentions the new owner, so Discord notifies them: the person, or everyone in the role. When you take a task yourself, nobody is mentioned, because you already know. With [Notification mode](/docs/configuration/#notification-mode) set to *Disabled*, no notification is posted, as for every other action.
+**Whoever gets the task hears about it.** The notification in the channel mentions the new owner, so Discord notifies them: the person, or everyone in the role. When you take a task yourself, nobody is mentioned, because you already know. With [Notification mode](/docs/configuration/#notification-mode) set to *Notifications disabled*, no notification is posted, as for every other action.
 
 What an owner can be, and the roles TTM creates: [Owners and tags](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
@@ -150,7 +150,7 @@ The webhooks themselves are created with [/config webhook](/docs/config-webhook/
 - **A task of yours** gets no nudge: TTM says so. A nudge is for reminding someone else. If the owner is a role you belong to, it goes out.
 - **No task to nudge:** the button stays grey and you get a note. A nudge needs a task with an owner, not done yet.
 - **A role nobody can mention** in that channel alerts nobody, and TTM tells you how to fix it. That nudge doesn't start the 30-minute wait: once the role can be mentioned, you can nudge again right away.
-- **The message follows Notification mode.** Like the other notifications, it is cleaned up as your [Notification mode](/docs/configuration/#notification-mode) says, but not while its task is open: it goes when the task is ticked or deleted, or when the list is rewritten, for example with Bulk update. It goes out even with *Disabled*, because the nudge is the action itself. With the history on, a line in the list's thread says who nudged whom.
+- **The message follows Notification mode.** Like the other notifications, it is cleaned up as your [Notification mode](/docs/configuration/#notification-mode) says, but not while its task is open: it goes when the task is ticked or deleted, or when the list is rewritten, for example with Bulk update. It goes out even with *Notifications disabled*, because the nudge is the action itself. With the history on, a line in the list's thread says who nudged whom.
 - **Who can use it:** whoever can use the second row, with the same permissions.
 
 ### Owner rules

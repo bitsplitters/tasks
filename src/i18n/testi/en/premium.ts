@@ -68,8 +68,8 @@ export const testi = {
   'inclusi.4.d': 'Indent a line and it becomes a subtask. Groups are recognized automatically.',
   'inclusi.5.t': 'Activity timeline',
   'inclusi.5.d': 'Every change to a list, with who made it, in a dedicated thread.',
-  'inclusi.6.t': 'Six languages',
-  'inclusi.6.d': 'English, Italian, German, French, Spanish and Portuguese.',
+  'inclusi.6.t': '8 languages',
+  'inclusi.6.d': 'English, Italian, German, French, Spanish (Spain and Latin America), Portuguese and Japanese.',
   'inclusi.dopo': 'Every fix and every update reaches Free too.',
 
   'chi.titolo': 'Made by people you can talk to.',

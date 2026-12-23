@@ -1,5 +1,5 @@
 // I testi della home in italiano: le stesse chiavi di src/i18n/testi/en/home.ts.
-export const fonte = '3d4524624116';
+export const fonte = '76c1a17789fb';
 
 export const testi = {
   'title': 'Team Tasks Manager — bot Discord per to-do list con promemoria',
@@ -40,7 +40,7 @@ export const testi = {
   'pilastri.semplice.t': 'Semplice da usare',
   'pilastri.semplice.d': 'Un comando per partire. Poi solo pulsanti che conosci già.',
   'pilastri.lingue.t': 'Multilingua',
-  'pilastri.lingue.d': 'Inglese, italiano, tedesco, francese, spagnolo e portoghese. Tutta la tua community si sente a casa.',
+  'pilastri.lingue.d': 'Inglese, italiano, tedesco, francese, spagnolo, portoghese e giapponese. Tutta la tua community si sente a casa.',
   'pilastri.modi.t': 'Due modi di lavorare',
   'pilastri.modi.d':
     "Spunta un task al volo, direttamente in chat. Quando c'è del lavoro vero da fare, apri la lista nell'Activity e fatelo insieme.",

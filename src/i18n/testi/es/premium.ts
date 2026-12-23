@@ -1,6 +1,6 @@
 // Los textos de la página de planes en español de España: las claves de src/i18n/testi/en/premium.ts. Los importes
 // son textos: en español el símbolo del euro va después de la cifra.
-export const fonte = '454121ce7d14';
+export const fonte = 'e427fc6e2a31';
 
 export const testi = {
   'pagina.titolo': 'Planes y precios',
@@ -65,8 +65,8 @@ export const testi = {
   'inclusi.4.d': 'Sangra una línea y se convierte en una subtarea. Los grupos se reconocen automáticamente.',
   'inclusi.5.t': 'Historial de actividad',
   'inclusi.5.d': 'Cada cambio de una lista, con quién lo hizo, en un hilo dedicado.',
-  'inclusi.6.t': 'Seis idiomas',
-  'inclusi.6.d': 'Inglés, italiano, alemán, francés, español y portugués.',
+  'inclusi.6.t': '8 idiomas',
+  'inclusi.6.d': 'Inglés, italiano, alemán, francés, español (de España y de Latinoamérica), portugués y japonés.',
   'inclusi.dopo': 'Cada corrección y cada actualización llega también a Free.',
 
   'chi.titolo': 'Hecho por personas con las que puedes hablar.',

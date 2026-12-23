@@ -1,6 +1,6 @@
 // Die Texte der Startseite auf Deutsch: die Schlüssel von src/i18n/testi/en/home.ts. Ein `\n` in den Zeilen des
 // Vergleichs bricht nach dem Satz um (Compare.astro). Ein Text mit Markup wird mit set:html gerendert.
-export const fonte = '3d4524624116';
+export const fonte = '76c1a17789fb';
 
 export const testi = {
   'title': 'Team Tasks Manager — Discord-Bot für Aufgabenlisten mit Erinnerungen',
@@ -41,7 +41,7 @@ export const testi = {
   'pilastri.semplice.t': 'Einfach zu bedienen',
   'pilastri.semplice.d': 'Ein Befehl zum Starten. Danach sind es nur noch Buttons, die du schon kennst.',
   'pilastri.lingue.t': 'Mehrsprachig',
-  'pilastri.lingue.d': 'Englisch, Italienisch, Deutsch, Französisch, Spanisch und Portugiesisch. Deine ganze Community fühlt sich zu Hause.',
+  'pilastri.lingue.d': 'Englisch, Italienisch, Deutsch, Französisch, Spanisch, Portugiesisch und Japanisch. Deine ganze Community fühlt sich zu Hause.',
   'pilastri.modi.t': 'Zwei Arten zu arbeiten',
   'pilastri.modi.d':
     'Hake eine Aufgabe schnell im Chat ab. Wenn es an die richtige Arbeit geht, öffne die Liste in der Activity, und ihr arbeitet gemeinsam daran.',

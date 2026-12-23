@@ -42,7 +42,7 @@ export const testi = {
   'pilastri.semplice.t': 'Simple to use',
   'pilastri.semplice.d': "One command to start. After that, it's just buttons you already know.",
   'pilastri.lingue.t': 'Multilanguage',
-  'pilastri.lingue.d': 'English, Italian, German, French, Spanish and Portuguese. Your whole community feels at home.',
+  'pilastri.lingue.d': 'English, Italian, German, French, Spanish, Portuguese and Japanese. Your whole community feels at home.',
   'pilastri.modi.t': 'Two ways to work',
   'pilastri.modi.d':
     "Tick a task on the fly, right in the chat. When there's real work to do, open the list in the Activity and do it together.",

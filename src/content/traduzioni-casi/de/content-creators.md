@@ -50,7 +50,7 @@ webhooks:
     setup: |
       Öffne die Einstellungen von #ankündigungen, dann *Integrationen → Webhooks → Neuer Webhook*. Nenne ihn „Mia Makes“, gib ihm das Bild des Kanals und drücke **Webhook-URL kopieren**: Das ist die URL oben. Halte sie geheim, wie ein Passwort.
 
-      Der Link kommt aus der Aufgabe: `{{video}}` liest die freie Variable `{{video=…}}`. Mia schreibt den Link mit **Inhalt**, sobald YouTube ihn ihr gibt, vor der Premiere. Nächste Woche ändert sie den Titel im Body mit `/config webhook aktion:bearbeiten` oder verlegt ihn ebenfalls in die Aufgabe, als `{{title=…}}`.
+      Der Link kommt aus der Aufgabe: `{{video}}` liest die freie Variable `{{video=…}}`. Mia schreibt den Link mit der **Sammelbearbeitung**, sobald YouTube ihn ihr gibt, vor der Premiere. Nächste Woche ändert sie den Titel im Body mit `/config webhook aktion:bearbeiten` oder verlegt ihn ebenfalls in die Aufgabe, als `{{title=…}}`.
 settings:
   - setting: Tipps
     choice: Aus
@@ -82,7 +82,7 @@ week:
   - at: 2026-12-12T18:00
     text: "Die Premiere beginnt. Mia hakt „Das Video veröffentlichen“ ab, und der Webhook postet den Link in #ankündigungen."
     card: { kind: webhook, webhook: Neues Video, task: "9", by: "11869044175621001" }
-fonte: 39e4a4e8b088
+fonte: 4bad6d47dcf3
 ---
 
 ## Beim nächsten Mal

@@ -1,6 +1,6 @@
 // Los textos de la home en español de América Latina: las claves de src/i18n/testi/en/home.ts. Un `\n` en las filas de
 // la comparación va a una línea nueva después de la frase. Un texto con marcado se renderiza con set:html.
-export const fonte = '3d4524624116';
+export const fonte = '76c1a17789fb';
 
 export const testi = {
   'title': 'Team Tasks Manager — Bot de listas de tareas para Discord con recordatorios',
@@ -41,7 +41,7 @@ export const testi = {
   'pilastri.semplice.t': 'Fácil de usar',
   'pilastri.semplice.d': 'Un comando para empezar. Después, solo botones que ya conoces.',
   'pilastri.lingue.t': 'Multilingüe',
-  'pilastri.lingue.d': 'Inglés, italiano, alemán, francés, español y portugués. Toda tu comunidad se siente como en casa.',
+  'pilastri.lingue.d': 'Inglés, italiano, alemán, francés, español, portugués y japonés. Toda tu comunidad se siente como en casa.',
   'pilastri.modi.t': 'Dos formas de trabajar',
   'pilastri.modi.d':
     'Marca una tarea sobre la marcha, directamente en el chat. Cuando hay trabajo de verdad, abre la lista en la Activity para hacerlo juntos.',

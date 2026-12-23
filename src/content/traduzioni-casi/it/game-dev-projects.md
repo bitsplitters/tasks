@@ -94,12 +94,12 @@ week:
   - at: 2026-12-12T12:00
     text: "Il promemoria della musica del trailer raggiunge Ava in messaggio diretto, non Sam: un promemoria segue il proprietario del suo task."
     card: { kind: reminder, task: "2.1" }
-fonte: 8fe2b78951d1
+fonte: 268cdd8e7568
 ---
 
 ## La prossima volta
 
-Quando la 0.4 è fatta, Ava preme **Pulisci lista**: la milestone finita se ne va con i suoi subtask e la 0.5 sale. Con **Aggiornamento in blocco** scrive sotto la 0.6, partendo dal design doc. Il webhook resta sul server: lo collega al prossimo task di build con **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> e scrive `{{version=0.5.0}}` nel suo testo con **Contenuto**. Vedi [Pulisci lista](/docs/list-actions/#clean).
+Quando la 0.4 è fatta, Ava preme **Pulisci lista**: la milestone finita se ne va con i suoi subtask e la 0.5 sale. Con **Aggiornamento in blocco** scrive sotto la 0.6, partendo dal design doc, e aggiunge `{{version=0.5.0}}` al testo del prossimo task di build. Il webhook resta sul server: lo collega a quel task con **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />. Vedi [Pulisci lista](/docs/list-actions/#clean).
 
 ## Cosa TTM non fa qui
 

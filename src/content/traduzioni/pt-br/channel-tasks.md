@@ -1,7 +1,7 @@
 ---
 title: "Editando uma tarefa no canal"
 description: "A segunda linha de botões sob a lista — Chamar a atenção, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
-fonte: f84c0015e30e
+fonte: ca162cb41e2e
 ---
 
 A segunda linha sob a lista age sobre **uma tarefa por vez**: uma chamada de atenção ao proprietário, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -20,7 +20,7 @@ Cada botão da segunda linha é um **interruptor**: **Chamar a atenção** tem d
 
 O procedimento é sempre o mesmo: **deixe um botão azul ou vermelho e depois escolha a tarefa** no [seletor de marcação](/docs/the-task-list/#the-check-selector). O TTM aplica a ação a essa tarefa.
 
-Enquanto um botão está azul ou vermelho, o seletor diz o que vai acontecer, por exemplo *Editar tarefa*, *Excluir tarefa* ou *Chamar a atenção do proprietário*; com todos os botões desligados, ele diz *Marcar tarefa*: escolha uma tarefa ali para marcá-la ou desmarcá-la.
+Enquanto um botão está azul ou vermelho, o seletor diz o que vai acontecer, por exemplo *Editar proprietário*, *Remover lembrete* ou *Chamar a atenção do proprietário*; com todos os botões desligados, ele diz *Marcar tarefa*: escolha uma tarefa ali para marcá-la ou desmarcá-la.
 
 |  | Botão | <span class="c-blue">Azul (edição)</span> | <span class="c-red">Vermelho (exclusão)</span> |
 | :---: | :--- | :--- | :--- |
@@ -64,7 +64,7 @@ O **azul** mostra um menu sob os botões, com o rótulo *Escolha uma tarefa no m
 4. Escolha a tarefa no seletor de marcação.
 5. O TTM cria o cargo (TTM1, TTM2…) e o dá a elas.
 
-**Quem recebe a tarefa fica sabendo.** A notificação no canal menciona o novo proprietário, então o Discord o avisa: a pessoa, ou todos do cargo. Quando você pega uma tarefa, ninguém é mencionado, porque você já sabe. Com o [Modo de notificação](/docs/configuration/#notification-mode) em *Desativado*, nenhuma notificação é postada, como em qualquer outra ação.
+**Quem recebe a tarefa fica sabendo.** A notificação no canal menciona o novo proprietário, então o Discord o avisa: a pessoa, ou todos do cargo. Quando você pega uma tarefa, ninguém é mencionado, porque você já sabe. Com o [Modo de notificação](/docs/configuration/#notification-mode) em *Notificações desativadas*, nenhuma notificação é postada, como em qualquer outra ação.
 
 O que um proprietário pode ser, e os cargos que o TTM cria: [Proprietários e tags](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
@@ -147,7 +147,7 @@ Os webhooks em si são criados com o [/config webhook](/docs/config-webhook/), p
 - **Uma tarefa sua** não recebe chamada de atenção: o TTM avisa. Ela serve para lembrar algo a outra pessoa. Se o proprietário é um cargo do qual você faz parte, a chamada sai.
 - **Nenhuma tarefa para chamar a atenção:** o botão fica cinza e você recebe uma nota. A chamada de atenção precisa de uma tarefa com proprietário que ainda não esteja concluída.
 - **Um cargo que ninguém pode mencionar** nesse canal não avisa ninguém, e o TTM diz como resolver. Essa chamada não inicia a espera de 30 minutos: assim que o cargo puder ser mencionado, você pode chamar de novo na hora.
-- **A mensagem segue o Modo de notificação.** Como as outras notificações, ela é limpa conforme o [Modo de notificação](/docs/configuration/#notification-mode), mas não enquanto a tarefa dela estiver aberta: sai quando a tarefa é marcada ou apagada, ou quando a lista é reescrita, por exemplo com Atualização em bloco. Ela sai mesmo com *Desativado*, porque a chamada de atenção é a própria ação. Com o histórico ligado, uma linha no tópico da lista diz quem chamou a atenção de quem.
+- **A mensagem segue o Modo de notificação.** Como as outras notificações, ela é limpa conforme o [Modo de notificação](/docs/configuration/#notification-mode), mas não enquanto a tarefa dela estiver aberta: sai quando a tarefa é marcada ou apagada, ou quando a lista é reescrita, por exemplo com Atualização em bloco. Ela sai mesmo com *Notificações desativadas*, porque a chamada de atenção é a própria ação. Com o histórico ligado, uma linha no tópico da lista diz quem chamou a atenção de quem.
 - **Quem pode usar:** quem pode usar a segunda linha, com as mesmas permissões.
 
 ### Regras do proprietário

@@ -1,6 +1,6 @@
 // Die Texte der Seite mit den Tarifen auf Deutsch: die Schlüssel von src/i18n/testi/en/premium.ts. Die Links in den
 // Texten mit Markup kommen als Platzhalter ({community}, {note} …). Die Beträge sind Texte.
-export const fonte = '454121ce7d14';
+export const fonte = 'e427fc6e2a31';
 
 export const testi = {
   'pagina.titolo': 'Tarife und Preise',
@@ -65,8 +65,8 @@ export const testi = {
   'inclusi.4.d': 'Rücke eine Zeile ein, und sie wird zur Unteraufgabe. Gruppen werden automatisch erkannt.',
   'inclusi.5.t': 'Aktivitätsverlauf',
   'inclusi.5.d': 'Jede Änderung an einer Liste und wer sie gemacht hat, in einem eigenen Thread.',
-  'inclusi.6.t': 'Sechs Sprachen',
-  'inclusi.6.d': 'Englisch, Italienisch, Deutsch, Französisch, Spanisch und Portugiesisch.',
+  'inclusi.6.t': '8 Sprachen',
+  'inclusi.6.d': 'Englisch, Italienisch, Deutsch, Französisch, Spanisch (Spanien und Lateinamerika), Portugiesisch und Japanisch.',
   'inclusi.dopo': 'Jede Korrektur und jedes Update erreicht auch Free.',
 
   'chi.titolo': 'Gemacht von Menschen, mit denen du reden kannst.',

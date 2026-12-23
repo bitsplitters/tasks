@@ -57,13 +57,13 @@ webhooks:
     setup: |
       Abre la configuración de #anuncios, luego *Integraciones → Webhooks → Nuevo webhook*. Ponle el nombre «Lumen Staff» y presiona **Copiar URL del webhook**: esa es la URL de arriba. Mantenla en secreto, como una contraseña.
 
-      El body no dice qué cambió: lo dice `{{change}}`, a partir de la variable libre escrita en la tarea, `{{change=…}}`. La próxima vez que cambien las reglas, el moderador escribe el cambio nuevo en la tarea con **Contenido** y el mismo webhook lo comunica. `allowed_mentions` con un `parse` vacío impide que el mensaje avise a nadie.
+      El body no dice qué cambió: lo dice `{{change}}`, a partir de la variable libre escrita en la tarea, `{{change=…}}`. La próxima vez que cambien las reglas, el moderador escribe el cambio nuevo en la tarea con **Actualización en bloque** y el mismo webhook lo comunica. `allowed_mentions` con un `parse` vacío impide que el mensaje avise a nadie.
 settings:
   - setting: Modo de notificación
     choice: Eliminar todas las notificaciones excepto la última
     why: "#staff es donde habla el equipo. Debajo de la lista solo se queda la última notificación, así la conversación sigue siendo legible."
   - setting: Seguimiento del historial
-    choice: Activado
+    choice: Junto a cada lista
     why: "El hilo de la lista guarda una línea por acción, con quién la hizo: Ava lee la semana ahí, no en el canal."
   - setting: Mantener el estado tras la selección
     choice: Activado
@@ -99,7 +99,7 @@ week:
     text: "Ava abre el hilo de la lista. Tiene una línea por cada propietario, marca y cambio de la semana, con quién lo hizo."
   - at: 2026-12-11T17:15
     text: "Ava quiere conservar TTM1 para las próximas pruebas. En *Configuración del servidor → Roles* lo renombra «Helpers a prueba»: a partir de ese momento es uno de los roles del servidor y TTM nunca lo elimina. Sin el nombre nuevo, TTM eliminaría el rol cuando ninguna lista lo usara ya."
-fonte: 00ff5b6fd601
+fonte: 0a2194664d4a
 ---
 
 ## La próxima vez

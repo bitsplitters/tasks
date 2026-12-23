@@ -81,7 +81,7 @@ week:
     card: { kind: webhook, webhook: Planilha da escalação, task: "5", by: "11859044175621002" }
   - at: 2026-12-10T21:30
     text: "O Thorn joga um segundo teste na quinta, com um grupo menor. O Leo o marca: mais uma linha na planilha."
-fonte: 0d0a1a51d2e4
+fonte: ff161afbfe4d
 ---
 
 ## Na próxima vez

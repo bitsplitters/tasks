@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: 8ffe5401f6f0
+fonte: 79e13cb13de2
 ---
 
 Esegui il comando:
@@ -43,10 +43,10 @@ Controlla quante notifiche lascia il bot nel canale quando si usano le liste (sp
 
 | Opzione | Comportamento |
 | :--- | :--- |
-| Elimina tutte le notifiche tranne l'ultima | Elimina tutte le notifiche tranne la più recente. |
-| Elimina tutte le notifiche tranne le ultime due | Elimina tutte tranne le ultime due. |
-| Nessuna notifica eliminata | Non elimina mai le notifiche. |
-| Notifiche disabilitate | Non pubblica per niente queste notifiche. |
+| Elimina tutte le notifiche tranne l'ultima | Resta solo la più recente. |
+| Elimina tutte le notifiche tranne le ultime due | Restano le ultime due. |
+| Nessuna notifica eliminata | Restano tutte. |
+| Notifiche disabilitate | Nel canale non ne arriva nessuna. |
 
 Quando una spunta completa l'intera lista, la sua notifica dice **Lista completata** sotto chi ha spuntato e così fa anche il [thread della cronologia](#history-tracking).
 

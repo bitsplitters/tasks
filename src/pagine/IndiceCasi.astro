@@ -21,9 +21,9 @@ const { lingua } = Astro.props;
 const tt = traduttore(lingua, 'casi');
 const TITLE = tt('indice.title');
 const H1 = tt('indice.h1');
-const SUBTITLE = tt('indice.sottotitolo');
-
 const casi = await casiDellaLingua(lingua);
+// Il numero dei casi si conta: scritto a mano, dal 21/12 era rimasto a sei con sette casi.
+const SUBTITLE = tt('indice.sottotitolo', { n: casi.length });
 ---
 <Base title={TITLE} previewTitle={H1} description={SUBTITLE} embed={docsCard(lingua, H1, SUBTITLE, percorso(lingua, '/use-cases/'), tt('indice.vedi'))}>
   <VetrinaFont slot="head" />

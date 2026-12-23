@@ -94,12 +94,12 @@ week:
   - at: 2026-12-12T12:00
     text: "Le rappel de la musique de la bande-annonce arrive à Ava par message privé, pas à Sam : un rappel suit le propriétaire de sa tâche."
     card: { kind: reminder, task: "2.1" }
-fonte: 8fe2b78951d1
+fonte: 268cdd8e7568
 ---
 
 ## La prochaine fois
 
-Quand la 0.4 est terminée, Ava appuie sur **Nettoyer la liste** : le jalon terminé part, avec ses sous-tâches, et la 0.5 remonte. Avec **Mise à jour groupée**, elle écrit la 0.6 en dessous, à partir du document de conception. Le webhook reste sur le serveur : elle l'associe à la prochaine tâche de build avec **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />, et écrit `{{version=0.5.0}}` dans son texte avec **Contenu**. Voir [Nettoyer](/docs/list-actions/#clean).
+Quand la 0.4 est terminée, Ava appuie sur **Nettoyer la liste** : le jalon terminé part, avec ses sous-tâches, et la 0.5 remonte. Avec **Mise à jour groupée**, elle écrit la 0.6 en dessous, à partir du document de conception, et `{{version=0.5.0}}` dans le texte de la prochaine tâche de build. Le webhook reste sur le serveur : elle l'associe à cette tâche avec **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />. Voir [Nettoyer](/docs/list-actions/#clean).
 
 ## Ce que TTM ne fait pas ici
 

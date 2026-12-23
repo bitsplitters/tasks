@@ -1,12 +1,12 @@
 // Die Texte der Anwendungsfälle auf Deutsch: die Schlüssel von src/i18n/testi/en/casi.ts. Die Geschichten stehen in den
 // Markdown-Dateien (src/content/traduzioni-casi/de/), die Bot-Texte in den Wiedergaben in discord.ts, mit dem Bundle.
-export const fonte = '1596478237ae';
+export const fonte = '92e97d42b1bf';
 
 export const testi = {
   'indice.title': 'Anwendungsfälle für Aufgabenverwaltung in Discord — Team Tasks Manager',
   'indice.h1': 'Wie Discord-Teams mit TTM ihre Woche organisieren',
   'indice.sottotitolo':
-    'Sechs Teams, je eine Woche. Sieh ihre Liste, wer was besitzt, die Erinnerungen, die sie erreichen, und was ausgelöst wird, wenn eine Aufgabe erledigt ist.',
+    '{n} Teams, je eine Woche. Sieh ihre Liste, wer was besitzt, die Erinnerungen, die sie erreichen, und was ausgelöst wird, wenn eine Aufgabe erledigt ist.',
   'indice.vedi': 'Beispiele ansehen',
   'indice.tuo.titolo': 'Mach daraus deine eigene Liste',
   'indice.tuo.testo':
