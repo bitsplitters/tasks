@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import VetrinaFont from '../../components/VetrinaFont.astro';
+import '../../styles/docs.css';
+import { ALTRO, CANALI, SITO } from '../../lib/canali-invito';
+
+// La pagina di arrivo di chi ha appena installato TTM: il primo passo, e l'installazione contata per canale. Le pagine
+// sono identiche, cambia solo l'indirizzo, che il contatore registra: /invite/reddit/ sono le aperture, /added/reddit/ le
+// installazioni. Ci porta solo /added/ (index.astro), che ha già tolto dall'indirizzo il `code`. Solo in inglese, come
+// /invite/.
+export function getStaticPaths() {
+  return [SITO, ...CANALI, ALTRO].map((canale) => ({ params: { canale } }));
+}
+---
+<Base title="Team Tasks Manager is in your server" description="Create your first list: type /create-list in a channel." soloInglese>
+  <meta slot="head" name="robots" content="noindex" />
+  <VetrinaFont slot="head" />
+  <main class="docs-main">
+    <div class="legal-page">
+      <article class="prose">
+        <h1>Team Tasks Manager is in your server</h1>
+        <p class="subtitle">One step to your first list.</p>
+        <p>Open the channel where you want the list and type:</p>
+        <pre translate="no"><code>/create-list</code></pre>
+        <p>Give it a title and write one task per line. The list appears in the channel, ready to tick.</p>
+        <p>Is your Discord in another language? The command has a translated name: type <code translate="no">/</code> and look under Team Tasks Manager.</p>
+        <p class="cta-row"><a class="btn" id="apri-server" href="https://discord.com/channels/@me">Open Discord</a><a class="btn-ghost" href="/docs/getting-started/">Getting started</a></p>
+      </article>
+    </div>
+  </main>
+  {/* L'id del server arriva nel frammento: serve al pulsante e si toglie subito dall'indirizzo. Lo script è in linea e
+      gira mentre la pagina si legge, quindi prima del contatore, che è un modulo e aspetta la fine del documento. Dopo
+      un ricaricamento l'id non c'è più, e il pulsante apre Discord. */}
+  <script is:inline>
+    (() => {
+      const server = location.hash.slice(1);
+      if (location.hash) history.replaceState(null, '', location.pathname);
+      if (!/^\d{17,20}$/.test(server)) return;
+      const pulsante = document.getElementById('apri-server');
+      pulsante.href = `https://discord.com/channels/${server}`;
+      pulsante.textContent = 'Open your server';
+    })();
+  </script>
+</Base>
+
+<style>
+  /* I due pulsanti hanno altezze diverse e la riga li pareggia: la scritta resta al centro. */
+  .cta-row { margin-top: 2rem; }
+  .cta-row .btn { display: inline-flex; align-items: center; }
+</style>

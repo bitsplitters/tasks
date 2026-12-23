@@ -1,0 +1,39 @@
+---
+import { ALTRO, CANALI, SITO } from '../../lib/canali-invito';
+
+// Il ritorno da Discord dopo l'invito (spec 2026-12-22-installazioni-per-canale-design.md, nel repo
+// team-tasks-manager). È un passaggio: legge l'indirizzo e porta alla pagina giusta.
+//
+// - Installato: arrivano `code`, `guild_id` e `state` (il canale) → /added/<canale>/.
+// - «Annulla» sulla schermata di Discord: arrivano `error=access_denied` e `state` → /not-added/.
+// - Niente di tutto questo: qualcuno ha aperto l'indirizzo a mano → la home. Non è un'installazione e non si conta.
+//
+// Qui il contatore delle visite NON c'è, di proposito: Cloudflare vedrebbe l'indirizzo col `code` e l'id del server.
+// Per lo stesso motivo la pagina è `no-referrer`: senza, la pagina dopo avrebbe quell'indirizzo in `document.referrer`,
+// che il contatore registra. L'id del server passa nel frammento (`#…`), che non arriva a nessun server; la pagina dopo
+// lo legge per il suo pulsante e lo toglie subito. Il `code` si butta: senza il segreto dell'app non serve a niente.
+const NOTI = [SITO, ...CANALI];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Team Tasks Manager</title>
+    <script is:inline define:vars={{ NOTI, ALTRO }}>
+      const dati = new URLSearchParams(location.search);
+      const canale = NOTI.includes(dati.get('state')) ? dati.get('state') : ALTRO;
+      const server = /^\d{17,20}$/.test(dati.get('guild_id') ?? '') ? `#${dati.get('guild_id')}` : '';
+      if (dati.has('error')) location.replace(`/not-added/#${canale}`);
+      else if (dati.has('code')) location.replace(`/added/${canale}/${server}`);
+      else location.replace('/');
+    </script>
+  </head>
+  <body style="font-family: system-ui, sans-serif; padding: 3rem; line-height: 1.6;">
+    <p>Back from Discord. To create your first list, type <strong>/create-list</strong> in a channel of your server.</p>
+    <p><a href="/docs/getting-started/">Getting started with Team Tasks Manager</a></p>
+  </body>
+</html>
