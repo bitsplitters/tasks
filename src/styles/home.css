@@ -85,9 +85,9 @@
 /* I passi prendono lo spazio che resta e vanno a capo fra loro: il comando resta sulla stessa riga, a destra. */
 .hv-steps {
   list-style: none; counter-reset: passo; display: flex; flex-wrap: wrap; flex: 1 1 14rem; min-width: 0;
-  gap: .5rem 1rem; margin: 0; padding: 0; font-size: .9rem;
+  gap: .5rem .75rem; margin: 0; padding: 0; font-size: .86rem;
 }
-.hv-steps li { counter-increment: passo; display: flex; align-items: center; gap: .5rem; color: var(--muted); transition: color .3s ease; }
+.hv-steps li { counter-increment: passo; display: flex; align-items: center; gap: .4rem; color: var(--muted); transition: color .3s ease; }
 .hv-steps li::before {
   content: counter(passo); display: grid; place-items: center; width: 1.6rem; height: 1.6rem; border-radius: 50%;
   border: 1px solid var(--line-2); font-size: .8rem; font-weight: 700;

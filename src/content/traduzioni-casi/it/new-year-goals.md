@@ -100,7 +100,7 @@ week:
   - at: 2027-01-03T20:00
     text: "Il primo punto della domenica arriva in #obiettivi, come risposta alla lista. Menziona @Owls, quindi li avvisa tutti e quattro. Sotto, ognuno dice cosa è andato avanti questa settimana. La domenica dopo torna da solo."
     card: { kind: reminder, task: "5" }
-fonte: b47bc4179339
+fonte: 16bc27b770c6
 ---
 
 ## La prossima volta
@@ -129,4 +129,4 @@ Un promemoria va al proprietario del suo task. Il punto della domenica è di @Ow
 
 ### Priya può spuntare «Leggere un libro al mese»?
 
-No: un tag dice chi partecipa, non chi può spuntare. L'obiettivo è di Mia e lo spunta lei a dicembre. Per condividere un obiettivo, daglielo a più persone con **Proprietario**: TTM crea un ruolo per loro e lo rende proprietario. Un proprietario di più persone è una funzione [Premium](/premium/), sbloccata per tutti i server durante la Beta. Vedi [Proprietari e tag](/docs/owners-and-tags/).
+No: un tag dice chi partecipa, non chi può spuntare. L'obiettivo è di Mia e lo spunta lei a dicembre. Per condividere un obiettivo, daglielo a più persone con **Proprietario**: TTM crea un ruolo per loro e lo rende proprietario. Anche questo è [Premium](/premium/). Vedi [Proprietari e tag](/docs/owners-and-tags/).

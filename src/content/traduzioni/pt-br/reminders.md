@@ -2,7 +2,7 @@
 title: "Lembretes"
 seoTitle: "Lembretes de tarefas no Discord: prazos e repetições"
 description: "Associe um horário a uma tarefa para o TTM avisar o proprietário na hora certa: quem recebe, fusos horários, repetições."
-fonte: 2aa3374b0080
+fonte: e64011d352f2
 ---
 
 Um lembrete faz da tarefa algo que lembra *você*, em vez do contrário. Você o define uma vez, e o TTM cuida dos avisos. Você adiciona um com **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" />: no canal, na segunda linha embaixo da lista; na Activity, no painel de uma tarefa.
@@ -46,7 +46,7 @@ De qualquer modo, ele chega **em cerca de dez segundos** do horário marcado, e 
 
 A mensagem direta permite que o proprietário aja sobre a tarefa sem abrir a lista. Sob a tarefa há um botão **Feito** e um menu **Adiar…**:
 
-- **Feito** conclui a tarefa, como quando você a marca no canal: as subtarefas também são concluídas e o lembrete para. A lista é redesenhada. A notificação, o webhook e a linha da timeline saem como para uma marcação, com o seu nome.
+- **Feito** conclui a tarefa, como quando você a marca no canal: as subtarefas também são concluídas e o lembrete para. A lista é redesenhada. A notificação, o webhook e a linha do histórico saem como para uma marcação, com o seu nome.
 - **Adiar…** move o lembrete para 15 minutos, 1 hora, 3 horas ou 1 dia a partir do momento em que você escolhe. A nova data aparece na lista e o novo lembrete chega com o seu próprio Feito e Adiar.
 
 Depois, a mensagem mantém o link para a lista. Depois de **Adiar…** ela diz quando o lembrete volta; depois de **Feito** o TTM confirma em uma mensagem à parte, com um link para a lista.
@@ -98,9 +98,7 @@ No texto de uma lista, o mesmo lembrete é uma data no seu fuso horário e um tr
 
 ### Lembretes que não chegam
 
-Nada chegou? O proprietário precisa aceitar mensagens diretas de membros desse servidor: veja [Lembretes por mensagem direta](/docs/known-limits/#reminders-by-direct-message).
-
-Uma mensagem direta pode ser recusada, e então o TTM espera algumas horas antes de tentar essa pessoa de novo: veja [Lembretes por mensagem direta](/docs/known-limits/#reminders-by-direct-message).
+O proprietário precisa aceitar mensagens diretas de membros desse servidor. Depois de uma recusa, o TTM espera 6 horas antes de tentar essa pessoa de novo: veja [Lembretes por mensagem direta](/docs/known-limits/#reminders-by-direct-message).
 
 Um cargo só é avisado se puder ser mencionado. Quando isso acontece, e o que ocorre com o @everyone ou com um cargo excluído: veja [Lembretes para um cargo](/docs/known-limits/#reminders-to-a-role).
 

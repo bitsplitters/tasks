@@ -100,7 +100,7 @@ week:
   - at: 2027-01-03T20:00
     text: "Le premier point arrive dans #objectifs en réponse à la liste et mentionne @Owls : les quatre sont prévenus. En dessous, chacun dit ce qui a avancé cette semaine. Dimanche prochain, il revient tout seul."
     card: { kind: reminder, task: "5" }
-fonte: b47bc4179339
+fonte: 16bc27b770c6
 ---
 
 ## La prochaine fois
@@ -129,4 +129,4 @@ Un rappel va au propriétaire de sa tâche. Le point appartient à @Owls, donc c
 
 ### Priya peut-elle cocher « Lire un livre par mois » ?
 
-Non : un tag dit qui en est, pas qui peut cocher. L'objectif est à Mia et elle le coche en décembre. Pour partager un objectif, donne-le à plusieurs personnes avec **Propriétaire** : TTM crée un rôle pour elles et en fait le propriétaire. Un propriétaire de plusieurs personnes est une fonctionnalité [Premium](/premium/), débloquée pour chaque serveur pendant la bêta. Voir [Propriétaires et tags](/docs/owners-and-tags/).
+Non : un tag dit qui en est, pas qui peut cocher. L'objectif est à Mia et elle le coche en décembre. Pour partager un objectif, donne-le à plusieurs personnes avec **Propriétaire** : TTM crée un rôle pour elles et en fait le propriétaire. Cela aussi est [Premium](/premium/). Voir [Propriétaires et tags](/docs/owners-and-tags/).

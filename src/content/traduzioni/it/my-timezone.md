@@ -1,7 +1,7 @@
 ---
 title: /my timezone
 description: "Il tuo fuso orario, scelto una volta sola: TTM te lo propone ogni volta che scegli una data, in ogni server, nel canale e nell'Activity."
-fonte: 004fc115e1b1
+fonte: e03c2eab3a5f
 ---
 
 Ogni volta che scegli una data per un promemoria, TTM ti propone un fuso orario. Con `/my timezone` scegli il **tuo** una volta sola e TTM te lo propone in ogni server, nel canale e nell'Activity.
@@ -31,8 +31,6 @@ Da quel momento TTM ti propone il tuo fuso ogni volta che scegli una data. Un fu
 **Togli il mio fuso** dimentica la tua scelta: TTM torna a proporre il fuso che usa [finché non scegli](#until-you-choose).
 
 ## Finché non scegli
-
-TTM non cambia il tuo fuso da solo: un fuso diverso in un promemoria vale solo per quella data.
 
 Nei campi della data, il canale propone il fuso della lingua del tuo Discord e l'Activity quello del tuo dispositivo. Una lingua parlata in più fusi prende il fuso del server: vedi [Fuso orario](/docs/configuration/#time-zone) in `/config app`. La riga sotto il campo ti dice da dove viene il fuso e come impostare il tuo.
 

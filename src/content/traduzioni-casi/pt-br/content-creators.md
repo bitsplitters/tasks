@@ -83,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "A estreia começa. A Mia marca “Publicar o vídeo”, e o webhook publica o link em #anúncios."
     card: { kind: webhook, webhook: Vídeo novo, task: "9", by: "11869044175621001" }
-fonte: 6ea559ff408d
+fonte: cfa7ed148504
 ---
 
 ## Na próxima vez
@@ -108,4 +108,4 @@ Uma notificação menciona quem recebe uma tarefa de outra pessoa. O Sam recebeu
 
 ### O lembrete da estreia pode vir mais cedo, ou duas vezes?
 
-O lembrete vem na data que você der, então uma hora antes significa 17h. Para avisar os moderadores duas vezes, uma hora antes e dez minutos antes, faça-o se repetir: a partir das 17h, a cada 50 minutos, duas vezes no total. Lembretes recorrentes são um recurso [Premium](/premium/), desbloqueado para todos os servidores durante a beta. Veja [Lembretes repetidos](/docs/reminders/#repeating-reminders).
+O lembrete vem na data que você der, então uma hora antes significa 17h. Para avisar os moderadores duas vezes, uma hora antes e dez minutos antes, faça-o se repetir: a partir das 17h, a cada 50 minutos, duas vezes no total. Isso também é [Premium](/premium/). Veja [Lembretes repetidos](/docs/reminders/#repeating-reminders).

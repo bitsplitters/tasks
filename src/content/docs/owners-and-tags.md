@@ -19,7 +19,7 @@ You set both with the **Owner** <img class="inline-ic" src="/icons/owner.png" al
   <img alt="Owner, the second button of the second row, is blue, and Leo is chosen in the menu under the buttons. The check selector open above says Take or assign a task: the pointer is on 3 Post the rules. Then the list, where Post the rules starts with @Leo, its owner." />
 </picture>
 
-The owner is who a task belongs to: who can tick it, and who gets its reminder. It can be:
+The owner can be:
 
 - **One person** — they own the task, and its reminder reaches them by direct message.
 - **One role** — everyone with that role owns the task, and any of them can tick it. Its reminder is a message in the list's channel that mentions the role.

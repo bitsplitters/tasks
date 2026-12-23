@@ -2,7 +2,7 @@
 title: "Rappels"
 seoTitle: "Rappels de tâches sur Discord : échéances et répétitions"
 description: "Associe un horaire à une tâche pour que TTM prévienne son propriétaire à temps : qui le reçoit, les fuseaux horaires, les répétitions."
-fonte: 2aa3374b0080
+fonte: e64011d352f2
 ---
 
 Un rappel fait d'une tâche quelque chose qui te rappelle *à toi*, et non l'inverse. Tu le définis une fois, et TTM s'occupe des alertes. Tu en ajoutes un avec **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> : dans le salon, dans la deuxième rangée sous la liste ; dans l'Activity, dans le panneau d'une tâche.
@@ -46,7 +46,7 @@ Dans les deux cas, il arrive **à environ dix secondes près** de l'heure prévu
 
 Le message privé permet au propriétaire d'agir sur la tâche sans ouvrir la liste. Sous la tâche, il y a un bouton **Fait** et un menu **Reporter…** :
 
-- **Fait** termine la tâche, comme quand tu la coches dans le salon : ses sous-tâches sont terminées aussi et le rappel s'arrête. La liste est redessinée. La notification, le webhook et la ligne de la timeline partent comme pour une coche, avec ton nom.
+- **Fait** termine la tâche, comme quand tu la coches dans le salon : ses sous-tâches sont terminées aussi et le rappel s'arrête. La liste est redessinée. La notification, le webhook et la ligne de l'historique partent comme pour une coche, avec ton nom.
 - **Reporter…** déplace le rappel à 15 minutes, 1 heure, 3 heures ou 1 jour à partir du moment où tu choisis. La nouvelle date s'affiche dans la liste et le nouveau rappel arrive avec ses propres Fait et Reporter.
 
 Ensuite, le message garde son lien vers la liste. Après **Reporter…** il dit quand le rappel revient ; après **Fait** TTM confirme dans un message à part, avec un lien vers la liste.
@@ -98,9 +98,7 @@ Dans le texte d'une liste, le même rappel est une date dans ton fuseau horaire 
 
 ### Rappels qui n'arrivent pas
 
-Rien n'est arrivé ? Le propriétaire doit accepter les messages privés des membres de ce serveur : voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
-
-Un message privé peut être refusé, et TTM attend alors quelques heures avant de réessayer avec cette personne : voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
+Le propriétaire doit accepter les messages privés des membres de ce serveur. Après un refus, TTM attend 6 heures avant de réessayer avec cette personne : voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
 
 Un rôle n'est prévenu que s'il peut être mentionné. Quand c'est le cas, et ce qui se passe avec @everyone ou un rôle supprimé : voir [Rappels à un rôle](/docs/known-limits/#reminders-to-a-role).
 

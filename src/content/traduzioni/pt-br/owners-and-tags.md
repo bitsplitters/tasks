@@ -2,7 +2,7 @@
 title: "Proprietários e tags"
 seoTitle: "Atribuir tarefas no Discord: proprietários e tags"
 description: "A quem uma tarefa pertence, quem ela menciona e os cargos que o TTM cria quando várias pessoas são donas de uma tarefa."
-fonte: 058bc74db753
+fonte: f94e2e5f9d6c
 ---
 
 Uma tarefa pode ter um **proprietário** e várias **tags**. O proprietário é a quem a tarefa pertence: quem pode marcá-la e quem recebe o lembrete dela. As tags são os usuários e cargos mencionados na tarefa, por exemplo as pessoas a avisar quando ela for concluída.
@@ -17,7 +17,7 @@ Você define os dois com os botões **Proprietário** <img class="inline-ic" src
   <img alt="Proprietário, o segundo botão da segunda linha, está azul, e Leo está escolhido no menu sob os botões. O seletor de marcação aberto acima dele diz Pegue ou atribua uma tarefa: o ponteiro está em 3 Publicar as regras. Depois a lista, onde Publicar as regras começa com @Leo, o proprietário." />
 </picture>
 
-O proprietário é a quem uma tarefa pertence: quem pode marcá-la e quem recebe o lembrete dela. Pode ser:
+O proprietário pode ser:
 
 - **Uma pessoa** — ela é dona da tarefa, e o lembrete chega a ela por mensagem direta.
 - **Um cargo** — todos os que têm esse cargo são donos da tarefa, e qualquer um deles pode marcá-la. O lembrete é uma mensagem no canal da lista que menciona o cargo.

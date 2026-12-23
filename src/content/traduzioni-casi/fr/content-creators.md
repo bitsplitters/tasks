@@ -83,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "La première commence. Mia coche « Publier la vidéo », et le webhook publie le lien dans #annonces."
     card: { kind: webhook, webhook: Nouvelle vidéo, task: "9", by: "11869044175621001" }
-fonte: 6ea559ff408d
+fonte: cfa7ed148504
 ---
 
 ## La prochaine fois
@@ -108,4 +108,4 @@ Une notification mentionne la personne qui reçoit une tâche de quelqu'un d'aut
 
 ### Le rappel de la première peut-il arriver plus tôt, ou deux fois ?
 
-Le rappel arrive à la date que tu lui donnes, donc une heure avant, c'est 17 h. Pour pinger les modérateurs deux fois, une heure avant et dix minutes avant, rends-le répété : à partir de 17 h, toutes les 50 minutes, deux fois en tout. Les rappels répétés sont une fonctionnalité [Premium](/premium/), débloquée pour chaque serveur pendant la bêta. Voir [Rappels répétés](/docs/reminders/#repeating-reminders).
+Le rappel arrive à la date que tu lui donnes, donc une heure avant, c'est 17 h. Pour pinger les modérateurs deux fois, une heure avant et dix minutes avant, rends-le répété : à partir de 17 h, toutes les 50 minutes, deux fois en tout. Cela aussi est [Premium](/premium/). Voir [Rappels répétés](/docs/reminders/#repeating-reminders).

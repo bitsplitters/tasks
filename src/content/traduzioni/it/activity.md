@@ -2,10 +2,8 @@
 title: L'Activity
 seoTitle: "Una to-do list come Activity di Discord"
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: aa0c41bd3703
+fonte: 89db3db3691a
 ---
-
-Prova la modalità Activity: più fluida e libera dai limiti dei canali testuali, ideale per sessioni di lavoro più lunghe o collaborative.
 
 L'**Activity** apre una lista in una finestra dentro Discord, su desktop e su mobile. Più persone ci lavorano insieme e vedono ogni modifica in tempo reale. Quando l'ultima esce, la lista torna nel suo canale con un riepilogo di ciò che è cambiato. Parla la lingua del tuo Discord se TTM la supporta, altrimenti l'inglese.
 
@@ -15,7 +13,7 @@ Questa pagina parla di come entrare e uscire. Come lavori sulla lista una volta 
 
 - **Da una lista in un canale** — premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, il primo pulsante sotto la lista. Si apre quella lista. Vedi [Apri una lista nell'Activity](#open-a-list-in-the-activity).
 - **Dalla barra dei messaggi** — in un canale di testo apri l'**Avvio app** di Discord, scegli Team Tasks Manager, poi **Avvia**. Vedi [La home del canale](#the-home-of-the-channel).
-- **Da una chiamata vocale** — premi il pulsante Attività della chiamata e scegli Team Tasks Manager. Vedi [La home del canale](#the-home-of-the-channel).
+- **Da una chiamata vocale** — premi il pulsante Attività della chiamata e scegli Team Tasks Manager.
 - **Da qualcuno già dentro** — premi **Entra nell'Activity** sotto la lista, **Unisciti** di Discord sul suo profilo oppure l'invito che ti manda. Vedi [Unirti agli altri](#join-the-others).
 
 L'Avvio app e la chiamata vocale aprono la home del canale, con tutte le sue liste: lì ne scegli una oppure ne crei una nuova.
@@ -77,7 +75,7 @@ In alto a destra, qui e in ogni lista, **News** <img class="inline-ic" src="/ico
 
 La lista torna anche 30 secondi dopo che l'ultima persona se n'è andata, compresi la chiusura della finestra o il blocco del telefono. **Esci** e **Home** lo fanno subito.
 
-Poi segue un **riepilogo**, una riga per modifica con chi l'ha fatta: nel canale come dice la tua [Modalità notifica](/docs/configuration/#notification-mode) e per intero nel thread della [cronologia delle attività](/docs/configuration/#history-tracking). Usa la lingua di chi ha portato la lista nell'Activity.
+Poi segue un **riepilogo**, una riga per modifica con chi l'ha fatta: nel canale come dice la tua [Modalità notifica](/docs/configuration/#notification-mode) e per intero nel thread della [cronologia](/docs/configuration/#history-tracking). Usa la lingua di chi ha portato la lista nell'Activity.
 
 ## Cosa resta nel canale
 

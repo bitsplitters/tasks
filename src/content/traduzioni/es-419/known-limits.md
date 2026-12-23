@@ -1,7 +1,7 @@
 ---
 title: "Límites conocidos"
 description: "Los topes de listas, tareas, recordatorios y más: la mayoría vienen de Discord, y cómo trabajar dentro de ellos."
-fonte: a15276d097bb
+fonte: ae59603ab909
 ---
 
 Team Tasks Manager funciona por completo dentro de Discord, así que la mayoría de los límites de abajo no son una decisión de TTM. Vienen de Discord. Por ejemplo: cuánto puede durar un mensaje, cuántos menús caben en un mensaje. Cuando un límite es de Discord, lo decimos.
@@ -77,7 +77,7 @@ Cada tarea tiene **un propietario**: una persona o un rol. Con Premium también 
 
 Una tarea puede llevar **hasta 25 etiquetas**, los usuarios o roles a notificar: 25 es el máximo de Discord para un menú.
 
-**Los roles que crea TTM cuentan dentro de los 250 roles por servidor de Discord.** Al llegar a 250 roles, TTM no puede crear otro y lo dice. Cuándo elimina TTM sus roles: consulta [Los roles que crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates).
+**Los roles que crea TTM cuentan dentro de los 250 roles por servidor de Discord.** Al llegar a 250 roles, TTM no puede crear otro y lo dice.
 
 **TTM ve cuántos miembros tiene un rol, no quiénes son.** Si en un rol creado por TTM cambias un miembro por otro, TTM sigue mostrando a las personas a las que se lo dio: consulta [Los roles que crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates).
 
@@ -86,12 +86,8 @@ Una tarea puede llevar **hasta 25 etiquetas**, los usuarios o roles a notificar:
 | Límite | Valor |
 | :--- | :--- |
 | Webhooks por servidor | **25** con Premium, ninguno nuevo con el plan Free. El selector es un menú desplegable de Discord, y 25 opciones es su máximo. |
-| Nombre del webhook | hasta **96** caracteres \* |
+| Nombre del webhook | hasta **96** caracteres |
 | URL del webhook | hasta **2000** caracteres |
-
-\* El límite de Discord es 100, pero el nombre viaja dentro del identificador del campo del formulario junto con
-un marcador breve, y esos caracteres también cuentan: TTM verifica 96 y lo dice si te pasas. El mensaje
-de error cita el mismo número que lees aquí.
 
 ## El historial de actividad
 
@@ -114,7 +110,7 @@ Para trabajar en una lista de otro canal, ve a ese canal y presiona **Activity**
 
 ## Canales de voz
 
-Las listas también funcionan en el chat de un canal de voz, con una diferencia: junto a ellas no hay [historial de actividad](#the-activity-history), porque Discord no permite hilos en los canales de voz. Para darles un historial, elige un canal del historial en [`/config app`](/docs/configuration/#history-tracking): allí van los hilos de todas las listas, canales de voz incluidos.
+Las listas también funcionan en el chat de un canal de voz, con una diferencia: junto a ellas no hay [historial](#the-activity-history), porque Discord no permite hilos en los canales de voz. Para darles un historial, elige un canal del historial en [`/config app`](/docs/configuration/#history-tracking): allí van los hilos de todas las listas, canales de voz incluidos.
 
 Todo lo demás funciona como en un canal de texto: los botones, las notificaciones, los recordatorios, la [Activity](/docs/activity/), **Clonar**, **Descargar**, **Sellar** y **Eliminar**.
 

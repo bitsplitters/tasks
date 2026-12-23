@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personalize notificações, histórico, lembretes, fuso horário e permissões com /config app."
-fonte: 79e13cb13de2
+fonte: c8d8e0128c6e
 ---
 
 Execute o comando:
@@ -27,7 +27,7 @@ As dicas ajudam quem é novo no TTM, em quatro lugares:
 - quando alguém executa `/criar-lista`, uma explicação curta de como escrever uma lista e um convite para experimentar o modo Activity, com os botões **Crie sua lista** e **Tutorial**: a lista nova ocupa o lugar da explicação;
 - embaixo de cada lista no canal, uma linha pequena que aponta para o guia no Discord: *Não sabe o que os botões fazem? Mais → Guia*, com um link para [A lista no canal](/docs/the-task-list/);
 - embaixo da lista na Activity, uma linha que diz onde tocar: *Não sabe por onde começar? Toque em uma caixa para marcar uma tarefa e no texto dela para o resto.* Veja [Trabalhando em uma lista na Activity](/docs/activity-list/);
-- em uma lista nova, a primeira notificação no canal termina com uma explicação curta: por que o TTM publica notificações, onde fica o histórico e onde configurá-los. Ela aparece uma vez por lista: veja [Quando uma lista é criada](#when-a-list-is-created).
+- em uma lista nova, a primeira notificação no canal termina com uma explicação curta: por que o TTM publica notificações, onde fica o histórico e onde configurá-los. Ela aparece uma vez por lista.
 
 Ativadas por padrão: úteis enquanto a equipe aprende os botões, fáceis de desativar quando todos já os conhecem. Com as dicas ocultas:
 
@@ -86,7 +86,7 @@ Cada lista muda de lugar na sua próxima ação. Ela abre o seu tópico no lugar
 
 ## Comportamento
 
-Um menu suspenso com quatro opções: **Notificações push legíveis**, **Manter o estado após a seleção**, **Mencionar os proprietários nas listas novas** e **Aviso de novidades**. Elas decidem o que o TTM faz quando alguém age em uma lista. Marque as que você quer ativadas: pode marcar as quatro, algumas ou nenhuma.
+Um menu suspenso com quatro opções: **Notificações push legíveis**, **Manter o estado após a seleção**, **Mencionar os proprietários nas listas novas** e **Aviso de novidades**. Elas decidem o que o TTM faz quando alguém age em uma lista.
 
 ### Notificações push legíveis
 
@@ -108,7 +108,7 @@ Na Activity, o painel de uma tarefa sempre funciona do mesmo jeito: depois de um
 
 Quando alguém cria, importa ou clona uma lista, a primeira notificação dela menciona os proprietários das tarefas: pessoas e cargos, cada um uma vez, na ordem da lista. As menções vão no texto simples da notificação, então o Discord avisa os proprietários.
 
-Ativada por padrão, inclusive nos servidores que adicionaram o TTM antes de essa opção existir. Uma lista criada dentro de uma sessão da Activity menciona os proprietários no resumo, quando volta ao canal. Veja [Quando uma lista é criada](#when-a-list-is-created).
+Ativada por padrão.
 
 ### Aviso de novidades
 
@@ -122,7 +122,7 @@ Ativada por padrão, inclusive nos servidores que adicionaram o TTM antes de ess
   <img alt="A mesma lista duas vezes. À esquerda, sem as duas opções: as tarefas concluídas, Reservar os canais de voz e Coletar as inscrições, aparecem como as outras, e as tarefas seguem uma após a outra sem linhas em branco. À direita, com as duas: as duas tarefas concluídas ficam menores e em cinza, e uma linha em branco acima e outra abaixo destacam Preparar as chaves e suas subtarefas." />
 </picture>
 
-Um menu suspenso com duas opções: **Tarefas e listas concluídas atenuadas** e **Espaço entre grupos**. Elas decidem como as tarefas aparecem nas listas. Marque as que você quer ativadas: as duas, uma ou nenhuma. Uma lista que já está em um canal assume a mudança na próxima vez que for atualizada, por exemplo quando alguém marca uma tarefa.
+Um menu suspenso com duas opções: **Tarefas e listas concluídas atenuadas** e **Espaço entre grupos**. Elas decidem como as tarefas aparecem nas listas. Uma lista que já está em um canal assume a mudança na próxima vez que for atualizada, por exemplo quando alguém marca uma tarefa.
 
 As duas mudam a lista no canal. Na Activity, cada pessoa define o próprio visual com a engrenagem: veja [Suas configurações](/docs/activity/#your-settings).
 

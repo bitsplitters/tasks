@@ -2,12 +2,12 @@
 title: "Primeiros passos"
 seoTitle: "Adicione um bot de lista de tarefas ao seu servidor do Discord"
 description: "Convide o Team Tasks Manager ao seu servidor, crie uma lista com /criar-lista, depois marque uma tarefa e defina um lembrete, no canal ou na Activity."
-fonte: 407a21b47bfe
+fonte: 4392d1c4900c
 ---
 
-O Team Tasks Manager (TTM) permite que sua equipe compartilhe e gerencie tarefas **sem sair do Discord**. Esta página leva você do zero a uma lista funcionando: criá-la, marcar uma tarefa, definir um lembrete.
+O Team Tasks Manager (TTM) permite que sua equipe compartilhe e gerencie tarefas **sem sair do Discord**. Esta página leva você do zero a uma lista funcionando: criá-la, marcar uma tarefa, definir um lembrete. Prefere um vídeo? [O tutorial](/videos/to-do-list-in-discord/) mostra os mesmos passos em 84 segundos.
 
-<div class="callout"><div class="callout-t">Todos os recursos estão liberados durante a beta</div>Todos os recursos estão liberados, para todos os servidores. Onde estas páginas mencionam o plano Free ou o Premium, isso vale só depois da beta — veja <a href="/docs/beta/">Como funciona a beta</a>.</div>
+<div class="callout"><div class="callout-t">Todos os recursos estão liberados durante a beta</div>Os limites dos planos Free e Premium citados nestas páginas valem só depois dela: veja <a href="/docs/beta/">Como funciona a beta</a>.</div>
 
 ## 1. Convide o bot
 
@@ -79,7 +79,7 @@ Agora escolha onde trabalhar nela. A lista é a mesma nos dois lugares, e ela fi
 
 Sob a lista há o **seletor de marcação**, um menu suspenso que diz *Marcar tarefa*, e duas linhas de botões. Abra o menu e escolha uma tarefa: a caixa dela passa de <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> para <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> e a lista se atualiza para todos. Escolha-a de novo para reabri-la.
 
-Marcar um grupo marca também as subtarefas dele. Conforme as suas [configurações](/docs/configuration/), o TTM também pode publicar um aviso curto sob a lista e registrar a mudança em um tópico de timeline.
+Marcar um grupo marca também as subtarefas dele. Conforme as suas [configurações](/docs/configuration/), o TTM também pode publicar um aviso curto sob a lista e registrar a mudança em um tópico de histórico.
 
 <div class="callout"><div class="callout-t">Não consegue marcar uma tarefa?</div>Todos os botões da segunda linha precisam estar <strong>desligados</strong>: se um estiver azul ou vermelho, escolher uma tarefa aplica a ação desse botão. E uma tarefa com proprietário só pode ser marcada pelo proprietário e por quem tem <em>Gerenciar mensagens</em> no canal.</div>
 

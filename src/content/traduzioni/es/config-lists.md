@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Consulta todas las listas del servidor, sella o elimina las que ya has terminado, o recupera una cuyo mensaje se borró por error."
-fonte: 8c08e8f26da9
+fonte: 5c7d087be573
 ---
 
 Ejecuta el comando:
@@ -47,7 +47,7 @@ Vuelve a publicar la lista, en su canal original, con el mismo contenido: tareas
 
 Tres cosas que conviene saber:
 
-- **el historial de actividad sigue a la lista.** El mensaje nuevo reutiliza el mismo hilo, así que el historial se queda donde estaba y nada queda huérfano;
+- **el historial sigue a la lista.** El mensaje nuevo reutiliza el mismo hilo, así que el historial se queda donde estaba y nada queda huérfano;
 - **el mensaje antiguo se elimina** si todavía existe. Es a propósito: un mensaje que se queda atrás aún tiene botones que funcionan. Pulsarlos haría que el bot reconstruyera la lista una segunda vez, dejando dos listas que se van separando;
 - **regenerar cuenta como trabajar en la lista.** Una lista que ya ocupa una de las plazas de tu plan la conserva. Una lista sin plaza necesita una libre, o acaba en el resumen entre las que no se hicieron.
 
@@ -60,17 +60,15 @@ Para una lista que has terminado pero quieres conservar como registro. La lista 
 - libera su plaza en tu plan;
 - ya no aparece en este panel, porque sus datos salen de TTM.
 
-El historial de actividad se queda donde está, junto a la lista o en el [canal del historial](/docs/configuration/#history-tracking). Sellar no se puede deshacer: si puede que quieras reutilizar la lista, descárgala antes de sellarla.
+El historial se queda donde está, junto a la lista o en el [canal del historial](/docs/configuration/#history-tracking). Sellar no se puede deshacer: si puede que quieras reutilizar la lista, descárgala antes de sellarla.
 
 Es el mismo sellado que obtienes con **Sellar** en el panel **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> de una lista.
 
 ## Eliminar<img class="inline-ic" src="/icons/delete.png" alt="" />
 
-Quita la lista de forma permanente: tareas, propietarios, etiquetas, recordatorios y el historial de actividad. Se publica un recibo en el canal de la lista, y la última línea del historial registra la eliminación antes de dejar el hilo en paz.
+Quita la lista de forma permanente: tareas, propietarios, etiquetas, recordatorios y el historial. Se publica un recibo en el canal de la lista, y la última línea del historial registra la eliminación antes de dejar el hilo en paz.
 
 Es la misma eliminación que obtienes con **Eliminar** en el panel **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> de una lista. Usa este comando cuando el mensaje de la lista ya no está para hacer clic en él.
-
-<div class="callout"><div class="callout-t">¿Por qué el bot no sabe qué listas están muertas?</div>Distinguir una lista viva de una eliminada significa preguntarle a Discord por cada lista, cada vez que se abre el panel. TTM no lo hace: te muestra lo que existe y enlaza cada canal, para que mires tú mismo. Adivinar a partir del silencio es justo como se destruyen datos por accidente.</div>
 
 ## Límites y casos particulares
 

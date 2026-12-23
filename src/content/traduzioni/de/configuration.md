@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Passe Benachrichtigungen, Verlauf, Erinnerungen, Zeitzone und Berechtigungen mit /config app an."
-fonte: 79e13cb13de2
+fonte: c8d8e0128c6e
 ---
 
 Führe den Befehl aus:
@@ -27,7 +27,7 @@ Tipps sind Hilfe für alle, die neu bei TTM sind, an vier Stellen:
 - Wenn jemand `/liste-erstellen` ausführt, eine kurze Erklärung, wie man eine Liste schreibt, und eine Einladung, den Activity-Modus auszuprobieren, mit den Buttons **Erstelle deine Liste** und **Tutorial**: Die neue Liste tritt an die Stelle der Erklärung;
 - unter jeder Liste im Kanal eine kleine Zeile, die auf die Anleitung in Discord verweist: *Du weißt nicht, was die Buttons machen? Mehr → Anleitung*, mit einem Link zu [Die Liste im Kanal](/docs/the-task-list/);
 - unter der Liste in der Activity eine Zeile, die sagt, wo man tippt: *Du weißt nicht, wo du anfangen sollst? Tippe auf ein Kästchen, um eine Aufgabe abzuhaken, und auf ihren Text für alles andere.* Siehe [An einer Liste in der Activity arbeiten](/docs/activity-list/);
-- in einer neuen Liste endet die erste Benachrichtigung im Kanal mit einer kurzen Erklärung: warum TTM Benachrichtigungen postet, wo der Verlauf liegt und wo man sie einrichtet. Sie erscheint einmal pro Liste: Siehe [Wenn eine Liste erstellt wird](#when-a-list-is-created).
+- in einer neuen Liste endet die erste Benachrichtigung im Kanal mit einer kurzen Erklärung: warum TTM Benachrichtigungen postet, wo der Verlauf liegt und wo man sie einrichtet. Sie erscheint einmal pro Liste.
 
 Standardmäßig an: praktisch, solange das Team die Buttons lernt, leicht auszuschalten, wenn alle sie kennen. Bei ausgeblendeten Tipps:
 
@@ -86,7 +86,7 @@ Jede Liste zieht bei ihrer nächsten Aktion um. Sie öffnet ihren Thread am neue
 
 ## Verhalten
 
-Ein Dropdown mit vier Optionen: **Lesbare Push-Benachrichtigungen**, **Zustand nach der Auswahl beibehalten**, **Besitzer in neuen Listen erwähnen** und **Hinweis auf Neuigkeiten**. Sie bestimmen, was TTM tut, wenn jemand eine Liste benutzt. Hake an, was an sein soll: Du kannst alle vier, einige oder keine anhaken.
+Ein Dropdown mit vier Optionen: **Lesbare Push-Benachrichtigungen**, **Zustand nach der Auswahl beibehalten**, **Besitzer in neuen Listen erwähnen** und **Hinweis auf Neuigkeiten**. Sie bestimmen, was TTM tut, wenn jemand eine Liste benutzt.
 
 ### Lesbare Push-Benachrichtigungen
 
@@ -108,7 +108,7 @@ In der Activity funktioniert das Panel einer Aufgabe immer gleich: Nach einer Ak
 
 Wenn jemand eine Liste erstellt, importiert oder klont, erwähnt ihre erste Benachrichtigung die Besitzer ihrer Aufgaben: Personen und Rollen, jeweils einmal, in der Reihenfolge der Liste. Die Erwähnungen stehen im Klartext der Benachrichtigung, sodass Discord die Besitzer benachrichtigt.
 
-Standardmäßig an, auch auf Servern, die TTM hinzugefügt haben, bevor es diese Option gab. Eine Liste, die innerhalb einer Activity-Sitzung erstellt wird, erwähnt ihre Besitzer in der Zusammenfassung, wenn sie in den Kanal zurückkehrt. Siehe [Wenn eine Liste erstellt wird](#when-a-list-is-created).
+Standardmäßig an.
 
 ### Hinweis auf Neuigkeiten
 
@@ -122,7 +122,7 @@ Standardmäßig an, auch auf Servern, die TTM hinzugefügt haben, bevor es diese
   <img alt="Dieselbe Liste zweimal. Links ohne die beiden Optionen: Die erledigten Aufgaben, Die Sprachkanäle buchen und Die Anmeldungen sammeln, sehen aus wie alle anderen, und die Aufgaben folgen ohne Leerzeilen aufeinander. Rechts mit beiden: Die zwei erledigten Aufgaben sind kleiner und grau, und je eine Leerzeile darüber und darunter hebt Die Turnierbäume vorbereiten mit ihren Unteraufgaben ab." />
 </picture>
 
-Ein Dropdown mit zwei Optionen: **Erledigte Aufgaben und Listen abgedunkelt** und **Abstand um Gruppen**. Sie bestimmen, wie Aufgaben in Listen aussehen. Hake an, was an sein soll: beide, eine oder keine. Eine Liste, die schon in einem Kanal ist, übernimmt die Änderung bei ihrer nächsten Aktualisierung, zum Beispiel wenn jemand eine Aufgabe abhakt.
+Ein Dropdown mit zwei Optionen: **Erledigte Aufgaben und Listen abgedunkelt** und **Abstand um Gruppen**. Sie bestimmen, wie Aufgaben in Listen aussehen. Eine Liste, die schon in einem Kanal ist, übernimmt die Änderung bei ihrer nächsten Aktualisierung, zum Beispiel wenn jemand eine Aufgabe abhakt.
 
 Beide ändern die Liste im Kanal. In der Activity stellt jede Person ihr eigenes Aussehen mit dem Zahnrad ein: Siehe [Deine Einstellungen](/docs/activity/#your-settings).
 

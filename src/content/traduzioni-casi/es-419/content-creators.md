@@ -83,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "Empieza el estreno. Mia marca «Publicar el video» y el webhook publica el enlace en #anuncios."
     card: { kind: webhook, webhook: Video nuevo, task: "9", by: "11869044175621001" }
-fonte: 6ea559ff408d
+fonte: cfa7ed148504
 ---
 
 ## La próxima vez
@@ -108,4 +108,4 @@ Una notificación menciona a quien recibe una tarea de otra persona. Sam recibi�
 
 ### ¿Puede el recordatorio del estreno llegar antes, o dos veces?
 
-El recordatorio llega en la fecha que le das, así que una hora antes significa las 17:00. Para avisar a los moderadores dos veces, una hora antes y diez minutos antes, haz que se repita: desde las 17:00, cada 50 minutos, dos veces en total. Los recordatorios repetidos son una función [Premium](/premium/), desbloqueada para todos los servidores durante la beta. Consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders).
+El recordatorio llega en la fecha que le das, así que una hora antes significa las 17:00. Para avisar a los moderadores dos veces, una hora antes y diez minutos antes, haz que se repita: desde las 17:00, cada 50 minutos, dos veces en total. Esto también es [Premium](/premium/). Consulta [Recordatorios repetidos](/docs/reminders/#repeating-reminders).

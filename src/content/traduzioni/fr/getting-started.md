@@ -2,12 +2,12 @@
 title: "Pour commencer"
 seoTitle: "Ajouter un bot de liste de tâches à ton serveur Discord"
 description: "Invite Team Tasks Manager sur ton serveur Discord, crée une to-do list avec /creer-liste, puis coche une tâche et définis un rappel, dans le salon ou dans l'Activity."
-fonte: 407a21b47bfe
+fonte: 4392d1c4900c
 ---
 
-Team Tasks Manager (TTM) permet à ton équipe de partager et de gérer ses tâches **sans quitter Discord**. Cette page t'emmène de zéro à une liste qui marche : tu la crées, tu coches une tâche, tu définis un rappel.
+Team Tasks Manager (TTM) permet à ton équipe de partager et de gérer ses tâches **sans quitter Discord**. Cette page t'emmène de zéro à une liste qui marche : tu la crées, tu coches une tâche, tu définis un rappel. Tu préfères une vidéo ? [Le tutoriel](/videos/to-do-list-in-discord/) montre les mêmes étapes en 84 secondes.
 
-<div class="callout"><div class="callout-t">Pendant la bêta, toutes les fonctionnalités sont débloquées</div>Toutes les fonctionnalités sont débloquées, pour chaque serveur. Quand ces pages parlent de l'offre Free ou de Premium, cela ne vaut qu'après la bêta : voir <a href="/docs/beta/">Comment fonctionne la bêta</a>.</div>
+<div class="callout"><div class="callout-t">Pendant la bêta, toutes les fonctionnalités sont débloquées</div>Les limites des offres Free et Premium citées dans ces pages ne valent qu'après : voir <a href="/docs/beta/">Comment fonctionne la bêta</a>.</div>
 
 ## 1. Invite le bot
 
@@ -79,7 +79,7 @@ Maintenant, choisis où travailler dessus. La liste est la même dans les deux e
 
 Sous la liste, il y a le **menu de cochage**, un menu déroulant qui indique *Cocher une tâche*, et deux rangées de boutons. Ouvre le menu et choisis une tâche : sa case passe de <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> à <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />, et la liste se met à jour pour tout le monde. Choisis-la de nouveau pour la rouvrir.
 
-Cocher un groupe coche aussi ses sous-tâches. Selon tes [réglages](/docs/configuration/), TTM peut aussi publier une courte notification sous la liste et enregistrer le changement dans un fil de timeline.
+Cocher un groupe coche aussi ses sous-tâches. Selon tes [réglages](/docs/configuration/), TTM peut aussi publier une courte notification sous la liste et enregistrer le changement dans un fil d'historique.
 
 <div class="callout"><div class="callout-t">Tu n'arrives pas à cocher une tâche ?</div>Chaque bouton de la deuxième rangée doit être <strong>éteint</strong> : si l'un est bleu ou rouge, choisir une tâche applique l'action de ce bouton à la place. Et une tâche qui a un propriétaire ne peut être cochée que par son propriétaire, et par toute personne qui a <em>Gérer les messages</em> sur le salon.</div>
 

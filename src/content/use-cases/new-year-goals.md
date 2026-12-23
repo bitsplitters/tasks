@@ -128,4 +128,4 @@ A reminder goes to the owner of its task. The check-in belongs to @Owls, so it's
 
 ### Can Priya tick «Read a book a month»?
 
-No: a tag says who's in, not who can tick. The goal is Mia's, and she ticks it in December. To share a goal, give it to several people with **Owner**: TTM creates a role for them and makes it the owner. An owner of several people is a [Premium](/premium/) feature, unlocked for every server during the beta. See [Owners and tags](/docs/owners-and-tags/).
+No: a tag says who's in, not who can tick. The goal is Mia's, and she ticks it in December. To share a goal, give it to several people with **Owner**: TTM creates a role for them and makes it the owner. This is [Premium](/premium/) too. See [Owners and tags](/docs/owners-and-tags/).

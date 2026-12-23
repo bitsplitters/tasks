@@ -1,7 +1,7 @@
 ---
 title: "Lista de listas en el canal"
 description: "Un mensaje que reúne listas de tareas del servidor, también de otros canales, con cuánto está hecho en cada una."
-fonte: 0261578cc97b
+fonte: d50b72f8357e
 ---
 
 Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** es un mensaje que las reúne, sueltas o en grupos, con cuánto está hecho en cada una. Cada línea te lleva a su lista con un clic. En la [Activity](/docs/activity-lists-of-lists/) la ordenas arrastrando las líneas.
@@ -66,7 +66,7 @@ La barra de abajo cuenta las tareas hechas de todas las listas frente a su total
 
 ## No se actualiza sola
 
-En el canal, una lista de listas muestra las listas como estaban cuando se dibujó. Una lista marcada, renombrada o eliminada después se ve como estaba hasta que alguien presiona **Actualizar**. Redibujar cada lista de listas en cada cambio gastaría peticiones que Discord limita para todo el bot, en todos sus servidores.
+En el canal, una lista de listas muestra las listas como estaban cuando se dibujó. Una lista marcada, renombrada o eliminada después se ve como estaba hasta que alguien presiona **Actualizar**.
 
 En la Activity, en cambio, sí se actualiza sola: consulta [Se actualiza sola](/docs/activity-lists-of-lists/#it-updates-by-itself).
 

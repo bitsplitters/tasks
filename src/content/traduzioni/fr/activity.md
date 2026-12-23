@@ -2,10 +2,8 @@
 title: "L'Activity"
 seoTitle: "Une liste de tâches en Activity Discord"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: aa0c41bd3703
+fonte: 89db3db3691a
 ---
-
-Essaie le mode Activity : plus fluide et libéré des limites des salons textuels, idéal pour les sessions de travail longues ou collaboratives.
 
 L'**Activity** ouvre une liste dans une fenêtre à l'intérieur de Discord, sur ordinateur et sur mobile. Plusieurs personnes travaillent dessus en même temps et voient chaque changement en direct. Quand la dernière personne part, la liste retourne dans son salon avec un récapitulatif de ce qui a changé. Elle parle la langue de ton Discord si TTM la parle, l'anglais sinon.
 
@@ -15,7 +13,7 @@ Cette page parle de l'entrée et de la sortie. Comment tu travailles sur la list
 
 - **Depuis une liste dans un salon** : appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, le premier bouton sous la liste. Cette liste s'ouvre. Voir [Ouvrir une liste dans l'Activity](#open-a-list-in-the-activity).
 - **Depuis la barre de messages** : dans un salon textuel, ouvre le **Lanceur d'applications** de Discord, choisis Team Tasks Manager, puis **Launch**. Voir [L'accueil du salon](#the-home-of-the-channel).
-- **Depuis un appel vocal** : appuie sur le bouton Activités de l'appel et choisis Team Tasks Manager. Voir [L'accueil du salon](#the-home-of-the-channel).
+- **Depuis un appel vocal** : appuie sur le bouton Activités de l'appel et choisis Team Tasks Manager.
 - **Depuis quelqu'un qui est déjà dedans** : appuie sur **Rejoindre l'Activity** sous la liste, sur **Rejoindre** de Discord dans son profil, ou sur l'invitation que cette personne t'envoie. Voir [Rejoindre les autres](#join-the-others).
 
 Le Lanceur d'applications et l'appel vocal ouvrent l'accueil du salon, avec toutes ses listes : tu y choisis une liste, ou tu en crées une nouvelle.
@@ -77,7 +75,7 @@ En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src
 
 La liste retourne aussi 30 secondes après le départ de la dernière personne, y compris en fermant la fenêtre ou en verrouillant le téléphone. **Quitter** et **Accueil** le font tout de suite.
 
-Ensuite, un **récapitulatif** suit, une ligne par changement avec la personne qui l'a fait : dans le salon comme l'indique ton [Mode de notification](/docs/configuration/#notification-mode), et en entier dans le fil de l'[historique d'activité](/docs/configuration/#history-tracking). Il utilise la langue de la personne qui a emmené la liste dans l'Activity.
+Ensuite, un **récapitulatif** suit, une ligne par changement avec la personne qui l'a fait : dans le salon comme l'indique ton [Mode de notification](/docs/configuration/#notification-mode), et en entier dans le fil de l'[historique](/docs/configuration/#history-tracking). Il utilise la langue de la personne qui a emmené la liste dans l'Activity.
 
 ## Ce qui reste dans le salon
 

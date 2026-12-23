@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Perguntas frequentes: respostas rápidas para os problemas mais comuns, cada uma com um link para a página que a explica por completo."
-fonte: e7380b1d85de
+fonte: 7f3f6c303cf5
 ---
 
 Encontre abaixo o problema que você está tendo. Cada resposta é curta e leva à página que a explica por completo. Os problemas da lista estão separados por lugar: [no canal](#in-the-channel) e [na Activity](#in-the-activity).
@@ -106,7 +106,7 @@ Depois de um recarregamento, **Sair** ainda tira você da lista, mas, por causa 
 
 - **O lembrete vai para o proprietário da tarefa.** Só é você se a tarefa não tinha proprietário quando você o definiu. Uma pessoa recebe uma mensagem direta, e um cargo recebe uma menção no canal da lista. Veja [As regras](/docs/reminders/#the-rules).
 - **O proprietário precisa permitir mensagens diretas de membros do servidor**, nas *Configurações de privacidade* do servidor. Veja [Lembretes por mensagem direta](/docs/known-limits/#reminders-by-direct-message).
-- **O proprietário é um cargo que não pode ser mencionado.** O lembrete aparece no canal, mas ninguém recebe notificação. Veja [Lembretes para um cargo](/docs/known-limits/#reminders-to-a-role).
+- **O proprietário é um cargo que não pode ser mencionado.** O lembrete aparece no canal, mas ninguém recebe notificação.
 - **O cargo proprietário foi excluído.** O lembrete não é enviado a ninguém. Escolha outro proprietário para a tarefa. Veja [Lembretes para um cargo](/docs/known-limits/#reminders-to-a-role).
 - **O TTM não pode escrever no canal da lista.** Veja [As permissões que o TTM pede](/docs/core-concepts/#the-permissions-ttm-asks-for).
   - Um cargo que o TTM criou para várias pessoas: cada uma recebe o lembrete por mensagem direta, com o motivo.

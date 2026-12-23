@@ -1,12 +1,10 @@
 ---
 title: "Editar una lista a mano"
 description: "Edita una lista escribiendo su texto, para cambiar muchas cosas a la vez o pegar una lista de otro lugar. Para todo lo demás usa los botones, que son más sencillos y evitan errores."
-fonte: db9e612e428a
+fonte: bd97456714e1
 ---
 
-Esta página es para cuando prefieres cambiar tú el texto de una lista, en **Actualización en bloque** en el canal o en **Editar la lista** en la Activity.
-
-Los botones hacen lo mismo sin errores: **Propietario**, **Etiqueta**, **Recordatorio** y **Webhook** escriben los códigos por ti, y TTM los comprueba sobre la marcha. Usa primero esos. El texto sirve para muchos cambios a la vez o para una lista que copias de otro lugar.
+Usa primero los botones: escriben los códigos por ti. Escribe el texto a mano para cambiar muchas cosas a la vez o para pegar una lista de otro lugar.
 
 El guion y los espacios que forman tareas y subtareas están en [Crea tu primera lista](/docs/getting-started/#2-create-your-first-list). El mismo texto está en `/crear-lista`, en **Nueva lista** en la Activity y en el archivo que te da **Descargar**.
 
@@ -60,7 +58,7 @@ En el texto, las personas, los roles y los canales se escriben por su nombre, ta
 
 Al guardar, TTM convierte cada nombre en una mención, así que la lista avisa y enlaza como siempre. Cuando vuelves a abrir el formulario, los nombres vuelven.
 
-La línea bajo el texto, en el canal y en la Activity, enlaza aquí para agregar a alguien nuevo: consulta [Escribir a alguien nuevo](#writing-someone-new).
+La línea bajo el texto, en el canal y en la Activity, enlaza aquí para agregar a alguien nuevo.
 
 Los enlaces y los emoji del servidor también tienen una forma corta: consulta [Enlaces y emoji por nombre](#links-and-emoji-by-name).
 

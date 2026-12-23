@@ -1,5 +1,6 @@
 ---
 layout: ../../layouts/Articolo.astro
+invito: true
 title: How to make a to-do list in Discord
 seoTitle: "How to Make a To-Do List in Discord: 4 Ways"
 description: "Four ways to keep a to-do list in a Discord server — a pinned message, a forum channel, threads or a bot — what each one can't do, and how to choose."

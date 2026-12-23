@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: 79e13cb13de2
+fonte: c8d8e0128c6e
 ---
 
 Lance la commande :
@@ -27,7 +27,7 @@ Les astuces sont une aide pour qui découvre TTM, à quatre endroits :
 - quand quelqu'un lance `/creer-liste`, une courte explication sur la façon d'écrire une liste et une invitation à essayer le mode Activity, avec les boutons **Crée ta liste** et **Tutoriel** : la nouvelle liste prend la place de l'explication ;
 - sous chaque liste du salon, une petite ligne qui renvoie au guide dans Discord : *Tu ne sais pas à quoi servent les boutons ? Autre → Guide*, avec un lien vers [La liste dans le salon](/docs/the-task-list/) ;
 - sous la liste dans l'Activity, une ligne qui dit où toucher : *Tu ne sais pas par où commencer ? Touche une case pour cocher une tâche, son texte pour le reste.* Voir [Travailler sur une liste dans l'Activity](/docs/activity-list/) ;
-- dans une nouvelle liste, la première notification dans le salon se termine par une courte explication : pourquoi TTM publie des notifications, où se trouve l'historique et où les configurer. Elle apparaît une seule fois par liste : voir [Quand une liste est créée](#when-a-list-is-created).
+- dans une nouvelle liste, la première notification dans le salon se termine par une courte explication : pourquoi TTM publie des notifications, où se trouve l'historique et où les configurer. Elle apparaît une seule fois par liste.
 
 Activées par défaut : pratiques tant que l'équipe apprend les boutons, faciles à désactiver quand tout le monde les connaît. Avec les astuces masquées :
 
@@ -86,7 +86,7 @@ Chaque liste se déplace à sa prochaine action. Elle ouvre son fil au nouvel en
 
 ## Comportement
 
-Un menu déroulant avec quatre options : **Notifications push lisibles**, **Conserver l'état après la sélection**, **Mentionner les propriétaires dans les nouvelles listes** et **Notification des nouveautés**. Elles décident de ce que fait TTM quand quelqu'un agit sur une liste. Coche celles que tu veux activer : tu peux cocher les quatre, quelques-unes ou aucune.
+Un menu déroulant avec quatre options : **Notifications push lisibles**, **Conserver l'état après la sélection**, **Mentionner les propriétaires dans les nouvelles listes** et **Notification des nouveautés**. Elles décident de ce que fait TTM quand quelqu'un agit sur une liste.
 
 ### Notifications push lisibles
 
@@ -108,7 +108,7 @@ Dans l'Activity, le panneau d'une tâche fonctionne toujours de la même façon�
 
 Quand quelqu'un crée, importe ou clone une liste, sa première notification mentionne les propriétaires de ses tâches : personnes et rôles, chacun une fois, dans l'ordre de la liste. Les mentions vont dans le texte simple de la notification, et Discord prévient donc les propriétaires.
 
-Activée par défaut, y compris sur les serveurs qui ont ajouté TTM avant l'arrivée de cette option. Une liste créée pendant une session de l'Activity mentionne ses propriétaires dans le récapitulatif, quand elle revient dans le salon. Voir [Quand une liste est créée](#when-a-list-is-created).
+Activée par défaut.
 
 ### Notification des nouveautés
 
@@ -122,7 +122,7 @@ Activée par défaut, y compris sur les serveurs qui ont ajouté TTM avant l'arr
   <img alt="La même liste deux fois. À gauche, sans les deux options : les tâches terminées, Réserver les salons vocaux et Recueillir les inscriptions, ressemblent à toutes les autres, et les tâches se suivent sans lignes vides. À droite, avec les deux : les deux tâches terminées sont plus petites et en gris, et une ligne vide au-dessus et une au-dessous détachent Préparer les tableaux et ses sous-tâches." />
 </picture>
 
-Un menu déroulant avec deux options : **Tâches et listes terminées estompées** et **Espace autour des groupes**. Elles décident de l'apparence des tâches dans les listes. Coche celles que tu veux activer : les deux, une seule ou aucune. Une liste déjà dans un salon prend en compte le changement à sa prochaine mise à jour, par exemple quand quelqu'un coche une tâche.
+Un menu déroulant avec deux options : **Tâches et listes terminées estompées** et **Espace autour des groupes**. Elles décident de l'apparence des tâches dans les listes. Une liste déjà dans un salon prend en compte le changement à sa prochaine mise à jour, par exemple quand quelqu'un coche une tâche.
 
 Les deux changent la liste dans le salon. Dans l'Activity, chacun règle son propre affichage avec l'engrenage : voir [Tes réglages](/docs/activity/#your-settings).
 

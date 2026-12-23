@@ -1,7 +1,7 @@
 ---
 title: "Conceitos básicos"
 description: "Uma lista em dois lugares, o vocabulário do TTM — tarefas, grupos, proprietários, tags, lembretes — e as permissões que ele pede."
-fonte: a961c9ef50e1
+fonte: 5ebc9755fba9
 ---
 
 Alguns termos aparecem em todo o app. Aprenda-os uma vez e o resto se encaixa.
@@ -109,8 +109,8 @@ Quando você convida o bot, o Discord mostra as permissões que ele pede. Para q
 | Enviar mensagens | Publicar e atualizar a lista |
 | Incorporar links | Mostrar a lista como um embed rico |
 | Gerenciar mensagens | Limpar as notificações antigas do próprio bot, para o canal continuar legível |
-| Criar tópicos públicos | Criar o tópico opcional da timeline: no canal da lista, ou no canal do histórico se você escolheu um |
-| Gerenciar webhooks | Escrever no tópico da timeline, no mesmo canal |
+| Criar tópicos públicos | Criar o tópico opcional do histórico: no canal da lista, ou no canal do histórico se você escolheu um |
+| Gerenciar webhooks | Escrever no tópico do histórico, no mesmo canal |
 | Conectar | Publicar a lista no chat de um canal de voz |
 | Anexar arquivos | Fornecer o download da lista |
 | Ler o histórico de mensagens | Manter a lista sincronizada |

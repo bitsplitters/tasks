@@ -2,10 +2,8 @@
 title: "Die Activity"
 seoTitle: "Eine To-do-Liste als Discord-Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: aa0c41bd3703
+fonte: 89db3db3691a
 ---
-
-Probiere den Activity-Modus: flüssiger und frei von den Grenzen der Textkanäle, ideal für längere oder gemeinsame Arbeitssitzungen.
 
 Die **Activity** öffnet eine Liste in einem Fenster innerhalb von Discord, am Desktop und auf dem Handy. Mehrere Personen arbeiten gleichzeitig daran und sehen jede Änderung live. Wenn die letzte Person geht, kommt die Liste mit einer Zusammenfassung der Änderungen in ihren Kanal zurück. Sie spricht deine Discord-Sprache, wenn TTM sie kann, sonst Englisch.
 
@@ -15,7 +13,7 @@ Diese Seite handelt vom Hinein- und Hinausgehen. Wie du in der Liste arbeitest, 
 
 - **Aus einer Liste in einem Kanal**: Drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, den ersten Button unter der Liste. Diese Liste öffnet sich. Siehe [Eine Liste in der Activity öffnen](#open-a-list-in-the-activity).
 - **Aus der Nachrichtenleiste**: Öffne in einem Textkanal den **App-Launcher** von Discord, wähle Team Tasks Manager und dann **Launch**. Siehe [Die Startseite des Kanals](#the-home-of-the-channel).
-- **Aus einem Sprachanruf**: Drücke den Aktivitäten-Button des Anrufs und wähle Team Tasks Manager. Siehe [Die Startseite des Kanals](#the-home-of-the-channel).
+- **Aus einem Sprachanruf**: Drücke den Aktivitäten-Button des Anrufs und wähle Team Tasks Manager.
 - **Von jemandem, der schon drin ist**: Drücke **Activity beitreten** unter der Liste, das **Beitreten** von Discord im Profil der Person oder die Einladung, die sie dir schickt. Siehe [Den anderen beitreten](#join-the-others).
 
 Der App-Launcher und der Sprachanruf öffnen die Startseite des Kanals mit allen seinen Listen: Dort wählst du eine aus oder erstellst eine neue.
@@ -77,7 +75,7 @@ Oben rechts, hier und in jeder Liste, öffnet **News** <img class="inline-ic" sr
 
 Die Liste geht auch 30 Sekunden nach dem Weggang der letzten Person zurück, auch wenn jemand das Fenster schließt oder das Handy sperrt. **Verlassen** und **Startseite** tun es sofort.
 
-Danach folgt eine **Zusammenfassung**, eine Zeile pro Änderung mit der Person, die sie gemacht hat: im Kanal so, wie es dein [Benachrichtigungsmodus](/docs/configuration/#notification-mode) sagt, und vollständig im Thread des [Aktivitätsverlaufs](/docs/configuration/#history-tracking). Sie nutzt die Sprache der Person, die die Liste in die Activity gebracht hat.
+Danach folgt eine **Zusammenfassung**, eine Zeile pro Änderung mit der Person, die sie gemacht hat: im Kanal so, wie es dein [Benachrichtigungsmodus](/docs/configuration/#notification-mode) sagt, und vollständig im Thread des [Verlaufs](/docs/configuration/#history-tracking). Sie nutzt die Sprache der Person, die die Liste in die Activity gebracht hat.
 
 ## Was im Kanal bleibt
 

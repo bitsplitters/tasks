@@ -48,7 +48,7 @@ Either way, it arrives **within about ten seconds** of the scheduled time, and a
 
 The direct message lets the owner act on the task without opening the list. Under the task there are a **Done** button and a **Snooze for…** menu:
 
-- **Done** completes the task, as ticking it in the channel does: its subtasks are completed too, and the reminder stops. The list is redrawn. The notification, the webhook and the line in the timeline go out as for a tick, with your name.
+- **Done** completes the task, as ticking it in the channel does: its subtasks are completed too, and the reminder stops. The list is redrawn. The notification, the webhook and the line in the history go out as for a tick, with your name.
 - **Snooze for…** moves the reminder to 15 minutes, 1 hour, 3 hours or 1 day from the moment you choose. The new date shows in the list, and the new reminder arrives with its own Done and Snooze.
 
 Afterwards the message keeps its link to the list. After **Snooze for…** it says when the reminder comes back; after **Done** TTM confirms in a message of its own, with a link to the list.
@@ -100,9 +100,7 @@ In the text of a list, the same reminder is a date in your time zone and a tripl
 
 ### Reminders that don't arrive
 
-Nothing arrived? The owner must accept direct messages from members of that server: see [Reminders by direct message](/docs/known-limits/#reminders-by-direct-message).
-
-A direct message can be refused, and then TTM waits some hours before it tries that person again: see [Reminders by direct message](/docs/known-limits/#reminders-by-direct-message).
+The owner must accept direct messages from members of that server. After a refusal, TTM waits 6 hours before trying that person again: see [Reminders by direct message](/docs/known-limits/#reminders-by-direct-message).
 
 A role is notified only if it can be mentioned. When that is the case, and what happens with @everyone or a deleted role: see [Reminders to a role](/docs/known-limits/#reminders-to-a-role).
 

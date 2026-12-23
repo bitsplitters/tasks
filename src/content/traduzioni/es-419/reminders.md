@@ -2,7 +2,7 @@
 title: "Recordatorios"
 seoTitle: "Recordatorios de tareas en Discord: plazos y repeticiones"
 description: "Asocia un horario a una tarea para que TTM avise a su propietario a tiempo: quién lo recibe, zonas horarias, repeticiones."
-fonte: 2aa3374b0080
+fonte: e64011d352f2
 ---
 
 Un recordatorio convierte una tarea en algo que te recuerda *a ti*, en lugar de al revés. Lo configuras una vez; TTM se encarga de los avisos. Se agrega con **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" />: en el canal, en la segunda fila bajo la lista; en la Activity, en el panel de una tarea.
@@ -98,9 +98,7 @@ En el texto de una lista, el mismo recordatorio es una fecha en tu zona horaria 
 
 ### Recordatorios que no llegan
 
-¿No llegó nada? El propietario debe aceptar mensajes directos de los miembros de ese servidor: consulta [Recordatorios por mensaje directo](/docs/known-limits/#reminders-by-direct-message).
-
-Un mensaje directo puede ser rechazado, y entonces TTM espera unas horas antes de volver a intentarlo con esa persona: consulta [Recordatorios por mensaje directo](/docs/known-limits/#reminders-by-direct-message).
+El propietario debe aceptar mensajes directos de los miembros de ese servidor. Después de un rechazo, TTM espera 6 horas antes de volver a intentarlo con esa persona: consulta [Recordatorios por mensaje directo](/docs/known-limits/#reminders-by-direct-message).
 
 Un rol recibe aviso solo si se le puede mencionar. Cuándo ocurre eso, y qué pasa con @everyone o con un rol eliminado: consulta [Recordatorios a un rol](/docs/known-limits/#reminders-to-a-role).
 

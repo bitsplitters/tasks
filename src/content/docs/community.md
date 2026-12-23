@@ -18,8 +18,6 @@ Team Tasks Manager has an **official Discord community server**, published by bi
 - **Try features before they ship** — grab the 🔬 Insider role in the server to try new features in preview, before everyone else, and tell us what you think.
 - **Meet other teams** — swap tips with other server admins running shared checklists the same way you do.
 
-<div class="callout"><div class="callout-t">Good to know</div>The server is dedicated to TTM but published by <strong>bitsplitters</strong>. Everyone's welcome to drop in, ask questions and follow along — even before you add the bot to your own server.</div>
-
 ## Prefer email?
 
 For anything private — data requests, account matters or partnerships — write to <a href="mailto:info@bitsplitters.app">info@bitsplitters.app</a>. For public how-to questions and bug reports, the Discord server is quicker.

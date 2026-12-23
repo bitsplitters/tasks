@@ -70,7 +70,7 @@ The bar at the bottom counts the done tasks of every list against their total. T
 
 ## It doesn't update by itself
 
-In the channel, a list of lists shows the lists as they were when it was drawn. A list ticked, renamed or deleted afterwards shows as it was until someone presses **Refresh**. Redrawing every list of lists at each change would spend requests that Discord limits for the whole bot, across all its servers.
+In the channel, a list of lists shows the lists as they were when it was drawn. A list ticked, renamed or deleted afterwards shows as it was until someone presses **Refresh**.
 
 In the Activity it does update by itself: see [It updates by itself](/docs/activity-lists-of-lists/#it-updates-by-itself).
 
