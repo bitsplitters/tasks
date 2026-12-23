@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Passe Benachrichtigungen, Verlauf, Erinnerungen, Zeitzone und Berechtigungen mit /config app an."
-fonte: 8ffe5401f6f0
+fonte: 79e13cb13de2
 ---
 
 Führe den Befehl aus:
@@ -43,10 +43,10 @@ Steuert, wie viele Benachrichtigungen der Bot im Kanal hinterlässt, wenn die Li
 
 | Option | Verhalten |
 | :--- | :--- |
-| Alle Benachrichtigungen außer der letzten löschen | Löscht alle Benachrichtigungen außer der neuesten. |
-| Alle Benachrichtigungen außer den letzten zwei löschen | Löscht alle außer den letzten zwei. |
-| Keine Benachrichtigung löschen | Löscht Benachrichtigungen nie. |
-| Benachrichtigungen deaktiviert | Postet diese Benachrichtigungen gar nicht. |
+| Alle Benachrichtigungen außer der letzten löschen | Nur die neueste bleibt. |
+| Alle Benachrichtigungen außer den letzten zwei löschen | Die letzten zwei bleiben. |
+| Keine Benachrichtigung löschen | Alle bleiben. |
+| Benachrichtigungen deaktiviert | Im Kanal wird keine gepostet. |
 
 Wenn ein Haken die ganze Liste abschließt, sagt ihre Benachrichtigung **Liste abgeschlossen** unter der Person, die abgehakt hat, und der [Verlaufs-Thread](#history-tracking) ebenso.
 

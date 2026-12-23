@@ -1,6 +1,6 @@
 // Os textos da página dos planos em português do Brasil: as mesmas chaves de src/i18n/testi/en/premium.ts. Os valores
 // são textos: em português do Brasil o símbolo do euro vem antes do número, com um espaço.
-export const fonte = '454121ce7d14';
+export const fonte = 'e427fc6e2a31';
 
 export const testi = {
   'pagina.titolo': 'Planos e preços',
@@ -65,8 +65,8 @@ export const testi = {
   'inclusi.4.d': 'Recue uma linha e ela vira subtarefa. Os grupos são reconhecidos automaticamente.',
   'inclusi.5.t': 'Timeline de atividades',
   'inclusi.5.d': 'Cada alteração em uma lista, com quem a fez, em um tópico dedicado.',
-  'inclusi.6.t': 'Seis idiomas',
-  'inclusi.6.d': 'Inglês, italiano, alemão, francês, espanhol e português.',
+  'inclusi.6.t': '8 idiomas',
+  'inclusi.6.d': 'Inglês, italiano, alemão, francês, espanhol (da Espanha e da América Latina), português e japonês.',
   'inclusi.dopo': 'Cada correção e cada atualização chega também ao Free.',
 
   'chi.titolo': 'Feito por pessoas com quem você pode falar.',

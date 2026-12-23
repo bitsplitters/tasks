@@ -57,13 +57,13 @@ webhooks:
     setup: |
       Ouvre les paramètres de #annonces, puis *Intégrations → Webhooks → Nouveau webhook*. Donne-lui le nom « Lumen Staff » et appuie sur **Copier l'URL du webhook** : c'est l'URL ci-dessus. Garde-la secrète, comme un mot de passe.
 
-      Le body ne dit pas ce qui a changé : `{{change}}` le dit, à partir de la variable libre écrite dans la tâche, `{{change=…}}`. La prochaine fois que les règles changent, le modérateur écrit le nouveau changement dans la tâche avec **Contenu**, et le même webhook le dit. `allowed_mentions` avec un `parse` vide empêche le message de mentionner qui que ce soit.
+      Le body ne dit pas ce qui a changé : `{{change}}` le dit, à partir de la variable libre écrite dans la tâche, `{{change=…}}`. La prochaine fois que les règles changent, le modérateur écrit le nouveau changement dans la tâche avec **Mise à jour groupée**, et le même webhook le dit. `allowed_mentions` avec un `parse` vide empêche le message de mentionner qui que ce soit.
 settings:
   - setting: Mode de notification
     choice: Supprimer toutes les notifications sauf la dernière
     why: "#staff est l'endroit où l'équipe discute. Seule la dernière notification reste sous la liste, donc la conversation reste lisible."
   - setting: Suivi de l'historique
-    choice: Activé
+    choice: À côté de chaque liste
     why: "Le fil de la liste garde une ligne par action, avec la personne qui l'a faite : Ava lit la semaine là, pas dans le salon."
   - setting: Conserver l'état après la sélection
     choice: Activé
@@ -99,7 +99,7 @@ week:
     text: "Ava ouvre le fil de la liste. Il a une ligne pour chaque propriétaire, coche et changement de la semaine, avec la personne qui l'a fait."
   - at: 2026-12-11T17:15
     text: "Ava veut garder TTM1 pour les prochains essais. Dans *Paramètres du serveur → Rôles*, elle le renomme « Helpers à l'essai » : à partir de là, c'est un des rôles du serveur, et TTM ne le supprime jamais. Sans le nouveau nom, TTM supprimerait le rôle dès qu'aucune liste ne l'utiliserait."
-fonte: 00ff5b6fd601
+fonte: 0a2194664d4a
 ---
 
 ## La prochaine fois

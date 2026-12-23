@@ -50,7 +50,7 @@ webhooks:
     setup: |
       Ouvre les paramètres de #annonces, puis *Intégrations → Webhooks → Nouveau webhook*. Donne-lui le nom « Mia Makes », mets-y l'image du salon et appuie sur **Copier l'URL du webhook** : c'est l'URL ci-dessus. Garde-la secrète, comme un mot de passe.
 
-      Le lien vient de la tâche : `{{video}}` lit la variable libre `{{video=…}}`. Mia écrit le lien avec **Contenu** dès que YouTube le lui donne, avant la première. La semaine prochaine, elle change le titre dans le body avec `/config webhook action:modifier`, ou le déplace aussi dans la tâche, sous la forme `{{title=…}}`.
+      Le lien vient de la tâche : `{{video}}` lit la variable libre `{{video=…}}`. Mia écrit le lien avec **Mise à jour groupée** dès que YouTube le lui donne, avant la première. La semaine prochaine, elle change le titre dans le body avec `/config webhook action:modifier`, ou le déplace aussi dans la tâche, sous la forme `{{title=…}}`.
 settings:
   - setting: Astuces
     choice: Désactivées
@@ -82,7 +82,7 @@ week:
   - at: 2026-12-12T18:00
     text: "La première commence. Mia coche « Publier la vidéo », et le webhook publie le lien dans #annonces."
     card: { kind: webhook, webhook: Nouvelle vidéo, task: "9", by: "11869044175621001" }
-fonte: 39e4a4e8b088
+fonte: 4bad6d47dcf3
 ---
 
 ## La prochaine fois

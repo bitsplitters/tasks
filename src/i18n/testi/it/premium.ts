@@ -1,5 +1,5 @@
 // I testi della pagina dei piani in italiano: le stesse chiavi di src/i18n/testi/en/premium.ts.
-export const fonte = '454121ce7d14';
+export const fonte = 'e427fc6e2a31';
 
 export const testi = {
   'pagina.titolo': 'Piani e prezzi',
@@ -64,8 +64,8 @@ export const testi = {
   'inclusi.4.d': 'Rientra una riga e diventa un subtask. I gruppi si riconoscono da soli.',
   'inclusi.5.t': 'Cronologia delle attività',
   'inclusi.5.d': 'Ogni modifica a una lista, con chi l\'ha fatta, in un thread dedicato.',
-  'inclusi.6.t': 'Sei lingue',
-  'inclusi.6.d': 'Inglese, italiano, tedesco, francese, spagnolo e portoghese.',
+  'inclusi.6.t': '8 lingue',
+  'inclusi.6.d': 'Inglese, italiano, tedesco, francese, spagnolo (di Spagna e dell\'America Latina), portoghese e giapponese.',
   'inclusi.dopo': 'Ogni correzione e ogni aggiornamento arrivano anche al Free.',
 
   'chi.titolo': 'Fatto da persone con cui puoi parlare.',

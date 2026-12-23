@@ -57,13 +57,13 @@ webhooks:
     setup: |
       Abra as configurações de #anúncios e vá em *Integrações → Webhooks → Novo webhook*. Dê o nome “Lumen Staff” e clique em **Copiar URL do webhook**: é a URL acima. Mantenha-a em segredo, como uma senha.
 
-      O body não diz o que mudou: quem diz é `{{change}}`, a partir da variável livre escrita na tarefa, `{{change=…}}`. Na próxima vez que as regras mudarem, o moderador escreve a mudança nova na tarefa com **Conteúdo**, e o mesmo webhook a anuncia. `allowed_mentions` com um `parse` vazio impede que a mensagem mencione alguém.
+      O body não diz o que mudou: quem diz é `{{change}}`, a partir da variável livre escrita na tarefa, `{{change=…}}`. Na próxima vez que as regras mudarem, o moderador escreve a mudança nova na tarefa com **Atualização em bloco**, e o mesmo webhook a anuncia. `allowed_mentions` com um `parse` vazio impede que a mensagem mencione alguém.
 settings:
   - setting: Modo de notificação
     choice: Excluir todas as notificações exceto a última
     why: "#staff é onde a equipe conversa. Só a notificação mais recente fica sob a lista, para a conversa continuar legível."
   - setting: Rastreamento do histórico
-    choice: Ativado
+    choice: Ao lado de cada lista
     why: "O tópico da lista guarda uma linha por ação, com quem a fez: a Ava lê a semana ali, não no canal."
   - setting: Manter o estado após a seleção
     choice: Ativado
@@ -99,7 +99,7 @@ week:
     text: "A Ava abre o tópico da lista. Ele tem uma linha para cada proprietário, marcação e mudança da semana, com quem a fez."
   - at: 2026-12-11T17:15
     text: "A Ava quer manter o TTM1 para os próximos testes. Em *Configurações do servidor → Cargos* ela o renomeia para “Ajudantes em teste”: a partir daí ele é um dos cargos do servidor, e o TTM nunca o exclui. Sem o nome novo, o TTM excluiria o cargo quando nenhuma lista o usasse mais."
-fonte: 00ff5b6fd601
+fonte: 0a2194664d4a
 ---
 
 ## Na próxima vez

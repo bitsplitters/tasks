@@ -98,7 +98,7 @@ week:
 
 ## Next time
 
-When 0.4 is done, Ava presses **Clean**: the finished milestone goes, with its subtasks, and 0.5 moves up. With **Bulk update** she writes 0.6 under it, from the design doc. The webhook stays on the server: she links it to the next build task with **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />, and writes `{{version=0.5.0}}` in its text with **Content**. See [Clean](/docs/list-actions/#clean).
+When 0.4 is done, Ava presses **Clean**: the finished milestone goes, with its subtasks, and 0.5 moves up. With **Bulk update** she writes 0.6 under it, from the design doc, and `{{version=0.5.0}}` in the text of the next build task. The webhook stays on the server: she links it to that task with **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />. See [Clean](/docs/list-actions/#clean).
 
 ## What TTM doesn't do here
 

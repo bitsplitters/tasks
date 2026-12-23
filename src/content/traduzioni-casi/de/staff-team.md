@@ -57,13 +57,13 @@ webhooks:
     setup: |
       Öffne die Einstellungen von #ankündigungen, dann *Integrationen → Webhooks → Neuer Webhook*. Nenne ihn „Lumen Staff“ und drücke **Webhook-URL kopieren**: Das ist die URL oben. Halte sie geheim, wie ein Passwort.
 
-      Der Body sagt nicht, was sich geändert hat: Das sagt `{{change}}`, aus der freien Variable, die in der Aufgabe steht, `{{change=…}}`. Wenn sich die Regeln das nächste Mal ändern, schreibt der Moderator die neue Änderung mit **Inhalt** in die Aufgabe, und derselbe Webhook meldet sie. `allowed_mentions` mit leerem `parse` verhindert, dass die Nachricht jemanden anpingt.
+      Der Body sagt nicht, was sich geändert hat: Das sagt `{{change}}`, aus der freien Variable, die in der Aufgabe steht, `{{change=…}}`. Wenn sich die Regeln das nächste Mal ändern, schreibt der Moderator die neue Änderung mit der **Sammelbearbeitung** in die Aufgabe, und derselbe Webhook meldet sie. `allowed_mentions` mit leerem `parse` verhindert, dass die Nachricht jemanden anpingt.
 settings:
   - setting: Benachrichtigungsmodus
     choice: Alle Benachrichtigungen außer der letzten löschen
     why: "In #staff redet das Team. Unter der Liste bleibt nur die letzte Benachrichtigung, damit das Gespräch lesbar bleibt."
   - setting: Verlaufsverfolgung
-    choice: An
+    choice: Neben jeder Liste
     why: "Der Thread der Liste hält eine Zeile pro Aktion fest, mit wem sie gemacht hat: Ava liest die Woche dort, nicht im Kanal."
   - setting: Zustand nach der Auswahl beibehalten
     choice: An
@@ -99,7 +99,7 @@ week:
     text: "Ava öffnet den Thread der Liste. Er hat eine Zeile für jeden Besitzer, jedes Abhaken und jede Änderung der Woche, mit wem sie gemacht hat."
   - at: 2026-12-11T17:15
     text: "Ava will TTM1 für die nächsten Probezeiten behalten. In *Servereinstellungen → Rollen* benennt sie ihn in „Helfer in Probezeit“ um: Ab da ist er eine der Rollen des Servers, und TTM löscht ihn nie. Ohne den neuen Namen würde TTM die Rolle löschen, sobald keine Liste sie mehr nutzt."
-fonte: 00ff5b6fd601
+fonte: 0a2194664d4a
 ---
 
 ## Beim nächsten Mal

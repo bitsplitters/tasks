@@ -50,7 +50,7 @@ webhooks:
     setup: |
       Open the settings of #announcements, then *Integrations → Webhooks → New Webhook*. Name it «Mia Makes», give it the channel's picture and press **Copy Webhook URL**: that's the URL above. Keep it secret, like a password.
 
-      The link comes from the task: `{{video}}` reads the free variable `{{video=…}}`. Mia writes the link with **Content** once YouTube gives it to her, before the premiere. Next week she changes the title in the body with `/config webhook action:modify`, or moves it into the task too, as `{{title=…}}`.
+      The link comes from the task: `{{video}}` reads the free variable `{{video=…}}`. Mia writes the link with **Bulk update** once YouTube gives it to her, before the premiere. Next week she changes the title in the body with `/config webhook action:modify`, or moves it into the task too, as `{{title=…}}`.
 settings:
   - setting: Tips
     choice: Off

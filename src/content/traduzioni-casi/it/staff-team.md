@@ -57,13 +57,13 @@ webhooks:
     setup: |
       Apri le impostazioni di #annunci, poi *Integrazioni → Webhook → Nuovo webhook*. Chiamalo «Lumen Staff» e premi **Copia URL del webhook**: è l'URL qui sopra. Tienilo segreto, come una password.
 
-      Il body non dice cosa è cambiato: lo dice `{{change}}`, dalla variabile libera scritta nel task, `{{change=…}}`. La prossima volta che le regole cambiano, il moderatore scrive la nuova modifica nel task con **Contenuto** e lo stesso webhook la comunica. `allowed_mentions` con un `parse` vuoto impedisce al messaggio di avvisare qualcuno.
+      Il body non dice cosa è cambiato: lo dice `{{change}}`, dalla variabile libera scritta nel task, `{{change=…}}`. La prossima volta che le regole cambiano, il moderatore scrive la nuova modifica nel task con **Aggiornamento in blocco** e lo stesso webhook la comunica. `allowed_mentions` con un `parse` vuoto impedisce al messaggio di avvisare qualcuno.
 settings:
   - setting: Modalità notifica
     choice: Elimina tutte le notifiche tranne l'ultima
     why: "#staff è dove parla il team. Sotto la lista resta solo l'ultima notifica, così la conversazione resta leggibile."
   - setting: Tracciamento cronologia
-    choice: Attivo
+    choice: Accanto a ogni lista
     why: "Il thread della lista tiene una riga per azione, con chi l'ha fatta: Ava legge la settimana lì, non nel canale."
   - setting: Mantieni lo stato dopo la selezione
     choice: Attivo
@@ -99,7 +99,7 @@ week:
     text: "Ava apre il thread della lista. Ha una riga per ogni proprietario, spunta e modifica della settimana, con chi l'ha fatta."
   - at: 2026-12-11T17:15
     text: "Ava vuole tenere TTM1 per le prossime prove. In *Impostazioni del server → Ruoli* lo rinomina «Helper in prova»: da quel momento è uno dei ruoli del server e TTM non lo elimina mai. Senza il nuovo nome, TTM eliminerebbe il ruolo quando nessuna lista lo usa più."
-fonte: 00ff5b6fd601
+fonte: 0a2194664d4a
 ---
 
 ## La prossima volta

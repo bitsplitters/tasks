@@ -1,6 +1,6 @@
 // Les textes de la page des plans en français : les mêmes clés que src/i18n/testi/en/premium.ts. Les montants sont des
 // textes : en français le symbole de l'euro va après le chiffre.
-export const fonte = '454121ce7d14';
+export const fonte = 'e427fc6e2a31';
 
 export const testi = {
   'pagina.titolo': 'Offres et tarifs',
@@ -65,8 +65,8 @@ export const testi = {
   'inclusi.4.d': 'Décale une ligne et elle devient une sous-tâche. Les groupes sont reconnus automatiquement.',
   'inclusi.5.t': 'Timeline de l’activité',
   'inclusi.5.d': 'Chaque modification d’une liste, avec qui l’a faite, dans un fil dédié.',
-  'inclusi.6.t': 'Six langues',
-  'inclusi.6.d': 'Anglais, italien, allemand, français, espagnol et portugais.',
+  'inclusi.6.t': '8 langues',
+  'inclusi.6.d': 'Anglais, italien, allemand, français, espagnol (Espagne et Amérique latine), portugais et japonais.',
   'inclusi.dopo': 'Chaque correction et chaque mise à jour arrivent aussi à l’offre Free.',
 
   'chi.titolo': 'Fait par des gens à qui tu peux parler.',

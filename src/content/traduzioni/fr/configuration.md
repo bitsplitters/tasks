@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: 8ffe5401f6f0
+fonte: 79e13cb13de2
 ---
 
 Lance la commande :
@@ -43,10 +43,10 @@ Contrôle combien de notifications le bot laisse dans le salon quand les listes 
 
 | Option | Comportement |
 | :--- | :--- |
-| Supprimer toutes les notifications sauf la dernière | Supprime toutes les notifications sauf la plus récente. |
-| Supprimer toutes les notifications sauf les deux dernières | Supprime toutes les notifications sauf les deux dernières. |
-| Ne supprimer aucune notification | Ne supprime jamais les notifications. |
-| Notifications désactivées | Ne publie aucune de ces notifications. |
+| Supprimer toutes les notifications sauf la dernière | Seule la plus récente reste. |
+| Supprimer toutes les notifications sauf les deux dernières | Les deux dernières restent. |
+| Ne supprimer aucune notification | Elles restent toutes. |
+| Notifications désactivées | Aucune n'est publiée dans le salon. |
 
 Quand un cochage termine toute la liste, sa notification indique **Liste terminée** sous le nom de la personne qui a coché, et le [fil de l'historique](#history-tracking) aussi.
 

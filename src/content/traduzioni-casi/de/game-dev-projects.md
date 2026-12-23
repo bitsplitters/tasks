@@ -94,12 +94,12 @@ week:
   - at: 2026-12-12T12:00
     text: "Die Erinnerung an die Trailer-Musik erreicht Ava per Direktnachricht, nicht Sam: Eine Erinnerung folgt dem Besitzer ihrer Aufgabe."
     card: { kind: reminder, task: "2.1" }
-fonte: 8fe2b78951d1
+fonte: 268cdd8e7568
 ---
 
 ## Beim nächsten Mal
 
-Wenn 0.4 erledigt ist, drückt Ava **Liste bereinigen**: Der fertige Meilenstein verschwindet mit seinen Unteraufgaben, und 0.5 rückt nach oben. Mit der **Sammelbearbeitung** schreibt sie darunter 0.6, aus dem Design-Dokument. Der Webhook bleibt auf dem Server: Sie verknüpft ihn mit **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> mit der nächsten Build-Aufgabe und schreibt mit **Inhalt** `{{version=0.5.0}}` in ihren Text. Siehe [Bereinigen](/docs/list-actions/#clean).
+Wenn 0.4 erledigt ist, drückt Ava **Liste bereinigen**: Der fertige Meilenstein verschwindet mit seinen Unteraufgaben, und 0.5 rückt nach oben. Mit der **Sammelbearbeitung** schreibt sie darunter 0.6, aus dem Design-Dokument, und `{{version=0.5.0}}` in den Text der nächsten Build-Aufgabe. Der Webhook bleibt auf dem Server: Mit **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> verknüpft sie ihn mit dieser Aufgabe. Siehe [Bereinigen](/docs/list-actions/#clean).
 
 ## Was TTM hier nicht macht
 

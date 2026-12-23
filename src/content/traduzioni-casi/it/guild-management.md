@@ -81,7 +81,7 @@ week:
     card: { kind: webhook, webhook: Foglio roster, task: "5", by: "11859044175621002" }
   - at: 2026-12-10T21:30
     text: "Thorn gioca una seconda prova giovedì, con un gruppo più piccolo. Leo la spunta: un'altra riga sul foglio."
-fonte: 0d0a1a51d2e4
+fonte: ff161afbfe4d
 ---
 
 ## La prossima volta

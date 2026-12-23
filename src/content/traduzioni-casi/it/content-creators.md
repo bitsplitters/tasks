@@ -50,7 +50,7 @@ webhooks:
     setup: |
       Apri le impostazioni di #annunci, poi *Integrazioni → Webhook → Nuovo webhook*. Chiamalo «Mia Makes», dagli l'immagine del canale e premi **Copia URL del webhook**: è l'URL qui sopra. Tienilo segreto, come una password.
 
-      Il link arriva dal task: `{{video}}` legge la variabile libera `{{video=…}}`. Mia scrive il link con **Contenuto** appena YouTube glielo dà, prima della première. La settimana prossima cambia il titolo nel body con `/config webhook azione:modifica`, oppure lo sposta nel task, come `{{title=…}}`.
+      Il link arriva dal task: `{{video}}` legge la variabile libera `{{video=…}}`. Mia scrive il link con **Aggiornamento in blocco** appena YouTube glielo dà, prima della première. La settimana prossima cambia il titolo nel body con `/config webhook azione:modifica`, oppure lo sposta nel task, come `{{title=…}}`.
 settings:
   - setting: Suggerimenti
     choice: Disattivati
@@ -82,7 +82,7 @@ week:
   - at: 2026-12-12T18:00
     text: "La première inizia. Mia spunta «Pubblicare il video» e il webhook posta il link in #annunci."
     card: { kind: webhook, webhook: Nuovo video, task: "9", by: "11869044175621001" }
-fonte: 39e4a4e8b088
+fonte: 4bad6d47dcf3
 ---
 
 ## La prossima volta

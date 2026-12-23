@@ -1,5 +1,5 @@
 // Les textes de la home en français : les mêmes clés que src/i18n/testi/en/home.ts.
-export const fonte = '3d4524624116';
+export const fonte = '76c1a17789fb';
 
 export const testi = {
   'title': 'Team Tasks Manager — bot Discord de listes de tâches avec rappels',
@@ -40,7 +40,7 @@ export const testi = {
   'pilastri.semplice.t': 'Simple à utiliser',
   'pilastri.semplice.d': 'Une seule commande pour démarrer. Ensuite, ce ne sont que des boutons que tu connais déjà.',
   'pilastri.lingue.t': 'Multilingue',
-  'pilastri.lingue.d': 'Anglais, italien, allemand, français, espagnol et portugais. Toute ta communauté se sent chez elle.',
+  'pilastri.lingue.d': 'Anglais, italien, allemand, français, espagnol, portugais et japonais. Toute ta communauté se sent chez elle.',
   'pilastri.modi.t': 'Deux façons de travailler',
   'pilastri.modi.d':
     'Coche une tâche en un instant, directement dans le chat. Quand il y a du vrai travail à faire, ouvre la liste dans l’Activity et faites-le ensemble.',

@@ -56,7 +56,7 @@ settings:
     choice: On
     why: "Leo takes three trials in a row: **Owner** stays blue after each one."
   - setting: Notification mode
-    choice: Keep last two
+    choice: Delete all notifications except the last two
     why: "#raids is busy. The last two notifications stay under the list, and the older ones go."
   - setting: Time zone
     choice: America/Chicago

@@ -81,7 +81,7 @@ week:
     card: { kind: webhook, webhook: Feuille de roster, task: "5", by: "11859044175621002" }
   - at: 2026-12-10T21:30
     text: "Thorn fait un deuxième essai jeudi, avec un groupe plus petit. Leo le coche : une ligne de plus sur la feuille."
-fonte: 0d0a1a51d2e4
+fonte: ff161afbfe4d
 ---
 
 ## La prochaine fois

@@ -81,7 +81,7 @@ week:
     card: { kind: webhook, webhook: Hoja de plantilla, task: "5", by: "11859044175621002" }
   - at: 2026-12-10T21:30
     text: "Thorn juega una segunda prueba el jueves, con un grupo más pequeño. Leo la marca: una fila más en la hoja."
-fonte: 0d0a1a51d2e4
+fonte: ff161afbfe4d
 ---
 
 ## La próxima vez

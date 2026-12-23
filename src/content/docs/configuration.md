@@ -44,10 +44,10 @@ Controls how many notifications the bot leaves in the channel when the lists are
 
 | Option | Behaviour |
 | :--- | :--- |
-| Keep last only | Delete all notifications except the most recent one. |
-| Keep last two | Delete all except the last two. |
-| Keep all | Never delete notifications. |
-| Disabled | Don't post these notifications at all. |
+| Delete all notifications except the last one | Only the most recent one stays. |
+| Delete all notifications except the last two | The last two stay. |
+| No notifications deleted | All of them stay. |
+| Notifications disabled | None is posted in the channel. |
 
 When a tick completes the whole list, its notification says **List completed** under who ticked it, and so does the [history thread](#history-tracking).
 
@@ -57,7 +57,7 @@ In the Activity, ticks post no notification one by one: when the list goes back 
 
 A new list posts its own notification under it: *I created the list*, with a link to the list. It comes from `/create-list`, the Tutorial, an import from a file, a clone and **New list** in the Activity.
 
-A clone posts it in the new channel, and the channel of the original list gets the usual notification of the clone. With the mode **Disabled**, nothing is posted in the channel, but the history thread still records the creation.
+A clone posts it in the new channel, and the channel of the original list gets the usual notification of the clone. With **Notifications disabled**, nothing is posted in the channel, but the history thread still records the creation.
 
 With [Mention owners in new lists](#mention-owners-in-new-lists) on, the notification mentions the owners of the tasks, so Discord notifies them. A list created in the Activity mentions them in the summary that follows it back to the channel.
 

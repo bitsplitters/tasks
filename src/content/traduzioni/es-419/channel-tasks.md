@@ -1,7 +1,7 @@
 ---
 title: "Editar una tarea en el canal"
 description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: f84c0015e30e
+fonte: ca162cb41e2e
 ---
 
 La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -20,7 +20,7 @@ Cada botón de la segunda fila es un **interruptor**: el **Zumbido** tiene dos e
 
 El procedimiento es siempre el mismo: **pon un botón en azul o en rojo y luego elige la tarea** en el [selector de marcado](/docs/the-task-list/#the-check-selector). TTM aplica la acción a esa tarea.
 
-Mientras un botón está azul o rojo, el selector dice qué va a pasar, por ejemplo *Editar tarea*, *Eliminar tarea* o *Enviar un zumbido al propietario*; con todos los botones apagados dice *Marcar tarea*: elige ahí una tarea para marcarla o desmarcarla.
+Mientras un botón está azul o rojo, el selector dice qué va a pasar, por ejemplo *Editar propietario*, *Quitar recordatorio* o *Enviar un zumbido al propietario*; con todos los botones apagados dice *Marcar tarea*: elige ahí una tarea para marcarla o desmarcarla.
 
 |  | Botón | <span class="c-blue">Azul (editar)</span> | <span class="c-red">Rojo (eliminar)</span> |
 | :---: | :--- | :--- | :--- |

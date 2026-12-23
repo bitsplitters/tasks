@@ -1,7 +1,7 @@
 ---
 title: "Modifier une tâche dans le salon"
 description: "La deuxième rangée de boutons sous la liste — Wizz, Propriétaire, Tag, Rappel et Webhook — avec leurs formulaires et leurs menus."
-fonte: f84c0015e30e
+fonte: ca162cb41e2e
 ---
 
 La deuxième rangée sous la liste agit sur **une seule tâche à la fois** : un Wizz à son propriétaire, son propriétaire, ses tags, son rappel et son webhook. Cette page montre où cliquer. Ce que fait chaque fonctionnalité, et ses règles : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -20,7 +20,7 @@ Chaque bouton de la deuxième rangée est un **interrupteur** : le **Wizz** a d
 
 Le déroulement est toujours le même : **passe un bouton en bleu ou en rouge, puis choisis la tâche** dans le [menu de cochage](/docs/the-task-list/#the-check-selector). TTM applique l'action à cette tâche.
 
-Tant qu'un bouton est bleu ou rouge, le menu dit ce qui va se passer, par exemple *Modifier la tâche*, *Supprimer la tâche* ou *Envoyer un Wizz au propriétaire* ; avec tous les boutons éteints, il dit *Cocher une tâche* : choisis une tâche là pour la cocher ou la décocher.
+Tant qu'un bouton est bleu ou rouge, le menu dit ce qui va se passer, par exemple *Modifier le propriétaire*, *Retirer le rappel* ou *Envoyer un Wizz au propriétaire* ; avec tous les boutons éteints, il dit *Cocher une tâche* : choisis une tâche là pour la cocher ou la décocher.
 
 |  | Bouton | <span class="c-blue">Bleu (modification)</span> | <span class="c-red">Rouge (suppression)</span> |
 | :---: | :--- | :--- | :--- |

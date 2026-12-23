@@ -94,12 +94,12 @@ week:
   - at: 2026-12-12T12:00
     text: "El recordatorio de la música del tráiler llega a Ava por mensaje directo, no a Sam: un recordatorio sigue al propietario de su tarea."
     card: { kind: reminder, task: "2.1" }
-fonte: 8fe2b78951d1
+fonte: 268cdd8e7568
 ---
 
 ## La próxima vez
 
-Cuando la 0.4 está hecha, Ava pulsa **Limpiar lista**: el hito terminado se va con sus subtareas y la 0.5 sube. Con **Actualización en bloque** escribe debajo la 0.6, a partir del documento de diseño. El webhook se queda en el servidor: lo vincula a la siguiente tarea de build con **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />, y escribe `{{version=0.5.0}}` en su texto con **Contenido**. Consulta [Limpiar](/docs/list-actions/#clean).
+Cuando la 0.4 está hecha, Ava pulsa **Limpiar lista**: el hito terminado se va con sus subtareas y la 0.5 sube. Con **Actualización en bloque** escribe debajo la 0.6, a partir del documento de diseño, y añade `{{version=0.5.0}}` al texto de la siguiente tarea de build. El webhook se queda en el servidor: lo vincula a esa tarea con **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />. Consulta [Limpiar](/docs/list-actions/#clean).
 
 ## Lo que TTM no hace aquí
 
