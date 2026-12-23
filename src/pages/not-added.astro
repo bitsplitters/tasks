@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import VetrinaFont from '../components/VetrinaFont.astro';
 import Detto from '../components/InOgniLingua.astro';
-import Sbircia from '../components/mascotte/Sbircia.astro';
+import Gesto from '../components/mascotte/Gesto.astro';
 import '../styles/docs.css';
 import { CANALI } from '../lib/canali-invito';
 import { CSS_LINGUE, scriptLingua, titoliDi } from '../i18n/lingua-in-pagina.ts';
@@ -27,7 +27,7 @@ const TITOLI = titoliDi('arrivo.no.titolo');
         <p><Detto chiave="arrivo.no.permessi" />{' '}<a href="/docs/core-concepts/#the-permissions-ttm-asks-for"><Detto chiave="arrivo.no.permessiLink" /></a></p>
         <div class="cta-row mx-invito">
           <div class="mx-appoggio">
-            <Sbircia bersaglio=".mx-appoggio .btn" class="mx-pulsante" />
+            <Gesto gesto="bussa" class="mx-pulsante" />
             <a class="btn" href="/#two-ways"><Detto chiave="comune.cta.demo" /></a>
           </div>
           <a class="btn-ghost" id="riprova" href="/invite/"><Detto chiave="comune.cta.aggiungi" /></a>

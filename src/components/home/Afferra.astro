@@ -1,12 +1,12 @@
 ---
 /*
  * La scena accanto a «Plans made in chat scroll away.» (giro del 2026-12-23): in un canale i messaggi scorrono via e
- * quello col piano finisce nella lista, dietro la mascotte che sbircia dal suo bordo (Sbircia.astro) e che quando il
- * task arriva è contenta. Muove tutto afferra.ts, una volta quando la scena si vede e di nuovo col puntatore sulla
+ * quello col piano lo prende la mascotte che sta sul bordo della lista (Gesto.astro): allunga il braccio nella chat, lo
+ * porta giù e lo fissa con due colpetti. Muove tutto afferra.ts, una volta quando la scena si vede e di nuovo col puntatore sulla
  * chat; senza JavaScript, o con meno animazioni, resta la fine: la chat già scorsa e il task nella lista. Decorativa:
  * dice in figura quello che il testo accanto dice già. Solo da 960 px in su, dove il testo lascia vuota metà pagina.
  */
-import Sbircia from '../mascotte/Sbircia.astro';
+import Gesto from '../mascotte/Gesto.astro';
 import { usaLingua } from './demo/lingua.ts';
 import { LEO, MIA, NOME_DEL_CANALE, PERSONE, SAM, listaDellaDemo } from './demo/modello.ts';
 import type { Lingua } from '../../i18n/lingue.ts';
@@ -38,11 +38,13 @@ const PRESO = 1;
     </div>
   </div>
   <div class="ha-lista">
-    <Sbircia bersaglio=".ha-lista" class="mx-lista" />
+    <Gesto gesto="afferra" class="mx-lista" />
     <p class="ha-titolo">{lista.titolo}</p>
     <p class="ha-riga ha-fatta"><img src="/icons/checkbox_marked.png" alt="" width="20" height="20" />{lista.tasks[0].testo}</p>
     <p class="ha-riga" data-k="riga"><img src="/icons/checkbox_empty.png" alt="" width="20" height="20" /><span><span class="ha-chi">@{persona(LEO).nome}</span>: {tt('problema.task')}</span></p>
   </div>
+  {/* Il braccio che si allunga: lo disegna afferra.ts, fra la spalla e la mano. */}
+  <svg class="ha-braccio" data-k="braccio" hidden><path /><circle /></svg>
 </div>
 <script>
   import { avviaAfferra } from './afferra.ts';

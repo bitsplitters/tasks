@@ -1,20 +1,39 @@
 ---
 /*
- * La mascotte sotto la ricerca che non trova niente: sbircia da una riga, cerca con gli occhi a destra e a sinistra e
- * poi segue il puntatore. Va subito dopo il riquadro di Pagefind, che guarda per sapere quando i risultati sono zero.
+ * La mascotte sotto la ricerca che non trova niente: sbuca da una riga e allarga le braccia, a ogni ricerca andata a
+ * vuoto (Gesto.astro). Va subito dopo il riquadro di Pagefind, che guarda per sapere quando i risultati sono zero.
  */
-import Sbircia from './Sbircia.astro';
+import Gesto from './Gesto.astro';
 ---
-<div class="mx-vuota" data-ricerca-vuota hidden aria-hidden="true"><Sbircia class="mx-cerca" /></div>
+<div class="mx-vuota" data-ricerca-vuota hidden aria-hidden="true"><Gesto gesto="spalle" class="mx-cerca" /></div>
 <script>
   document.querySelectorAll<HTMLElement>('[data-ricerca-vuota]').forEach((vuota) => {
     const ricerca = vuota.previousElementSibling;
-    if (!ricerca) return;
+    const mascotte = vuota.querySelector<HTMLElement>('[data-gesto]');
+    if (!ricerca || !mascotte) return;
+    /** La ricerca a vuoto già mostrata: il messaggio di Pagefind, che contiene le parole cercate. */
+    let mostrata = '';
+    let via = 0;
     // Pagefind scrive l'elenco dei risultati solo a ricerca finita: se c'è ed è vuoto, non ha trovato niente.
     new MutationObserver(() => {
       const elenco = ricerca.querySelector('.pagefind-ui__results');
       const aperta = !ricerca.querySelector('.pagefind-ui__drawer.pagefind-ui__hidden');
-      vuota.hidden = !(aperta && elenco && !elenco.childElementCount);
+      if (aperta && elenco && !elenco.childElementCount) {
+        window.clearTimeout(via);
+        via = 0;
+        const messaggio = ricerca.querySelector('.pagefind-ui__message')?.textContent ?? '';
+        if (messaggio === mostrata) return;
+        mostrata = messaggio;
+        vuota.hidden = false;
+        mascotte.dispatchEvent(new Event('mx:vuota'));
+      } else if (mostrata && !via) {
+        // Fra una ricerca e l'altra Pagefind toglie l'elenco per un attimo: la mascotte scende solo se non torna.
+        via = window.setTimeout(() => {
+          mostrata = '';
+          mascotte.dispatchEvent(new Event('mx:trovato'));
+          via = window.setTimeout(() => { vuota.hidden = true; via = 0; }, 280);
+        }, 200);
+      }
     }).observe(ricerca, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] });
   });
 </script>

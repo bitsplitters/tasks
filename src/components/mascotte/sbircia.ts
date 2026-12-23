@@ -20,22 +20,22 @@ function avvia(el: HTMLElement): void {
   const pupille = el.querySelector<SVGGElement>('.mx-pupille');
   const contenitore = el.parentElement;
   if (!pupille || !contenitore) return;
-  sali(el, contenitore);
+  quandoSiVede(contenitore, () => el.classList.remove('mx-attesa'));
   if (matchMedia('(hover: hover) and (pointer: fine)').matches) segui(el, pupille);
   const sel = el.dataset.bersaglio;
   const bersaglio = sel ? document.querySelector<HTMLElement>(sel) : null;
   if (bersaglio) contenta(el, bersaglio);
 }
 
-/** La salita, una volta: quando il contenitore si vede per metà, o per mezzo schermo se è più alto. */
-function sali(el: HTMLElement, contenitore: HTMLElement): void {
+/** Una volta sola, quando il contenitore si vede per metà, o per mezzo schermo se è più alto: la salita, e i gesti. */
+export function quandoSiVede(contenitore: HTMLElement, poi: () => void): void {
   let prima = true;
   const io = new IntersectionObserver((voci) => {
     const v = voci[voci.length - 1];
     const meta = (v.rootBounds?.height ?? window.innerHeight) / 2;
     if (v.isIntersecting && (v.intersectionRatio >= 0.5 || v.intersectionRect.height >= meta)) {
       io.disconnect();
-      window.setTimeout(() => el.classList.remove('mx-attesa'), prima ? ATTESA_MS : 0);
+      window.setTimeout(poi, prima ? ATTESA_MS : 0);
     }
     prima = false;
   }, { threshold: [0, 0.25, 0.5, 0.75, 1] });

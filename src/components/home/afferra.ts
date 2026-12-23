@@ -1,19 +1,48 @@
 /*
  * La scena dei messaggi che scorrono via (Afferra.astro): la chat sale di un messaggio alla volta e, prima che il piano
- * esca dalla vista, una sua copia scende nella lista, passando dietro la mascotte. Una volta sola quando la scena si
+ * esca dalla vista, la mascotte allunga il braccio, lo prende e lo porta nella lista, dove lo fissa con due colpetti. Una volta sola quando la scena si
  * vede, e di nuovo quando il puntatore torna sulla chat: dura meno di cinque secondi, quindi non serve un comando per
  * fermarla.
  */
+import { spostamento } from '../mascotte/sguardo.ts';
 
 /** Ogni quanto arriva un messaggio, e quanto dura il suo ingresso. */
 const PASSO_MS = 850;
 const SALITA_MS = 260;
 /** Dopo quanti messaggi nuovi la mascotte prende quello del piano: è ancora ben in vista. */
 const PRESA_DOPO = 2;
-const VOLO_MS = 750;
-const CONTENTA_MS = 1800;
+/** Il braccio: arriva al messaggio, lo porta giù, dà un colpetto, torna sul bordo. */
+const ALLUNGA_MS = 320;
+const TIRA_MS = 620;
+const COLPO_MS = 200;
+const TORNA_MS = 240;
+const CONTENTA_MS = 1100;
+/** Dove prende il messaggio e dove batte sulla riga, in px dal bordo sinistro: poco prima della mascotte. */
+const PRESA_X = 212;
+
+/** I punti di gesto-afferra.svg (riquadro 86 56 349 × 230): la spalla sulla cornice, la mano sul bordo, gli occhi. */
+const LARGO = 349;
+const SPALLA = { x: 114 - 86, y: 196 - 56 };
+const MANO = { x: 158 - 86, y: 264 - 56 };
+const OCCHI = { x: 202 - 86, y: 163 - 56 };
+
+interface Punto { x: number; y: number; }
+const fra = (a: Punto, b: Punto, t: number): Punto => ({ x: a.x + (b.x - a.x) * t, y: a.y + (b.y - a.y) * t });
+const morbido = (t: number) => (t < 0.5 ? 2 * t * t : 1 - (2 - 2 * t) ** 2 / 2);
 
 const aspetta = (ms: number) => new Promise<void>((r) => { window.setTimeout(r, ms); });
+
+/** Chiama `passo` a ogni fotogramma con t da 0 a 1. */
+const scorri = (ms: number, passo: (t: number) => void) => new Promise<void>((fatto) => {
+  const inizio = performance.now();
+  const giro = (ora: number) => {
+    const t = Math.min(1, Math.max(0, (ora - inizio) / ms));
+    passo(t);
+    if (t < 1) requestAnimationFrame(giro);
+    else fatto();
+  };
+  requestAnimationFrame(giro);
+});
 
 export function avviaAfferra(): void {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -24,8 +53,10 @@ function avvia(el: HTMLElement): void {
   const corda = el.querySelector<HTMLElement>('[data-k="corda"]');
   const preso = el.querySelector<HTMLElement>('[data-k="preso"]');
   const riga = el.querySelector<HTMLElement>('[data-k="riga"]');
-  const mascotte = el.querySelector<HTMLElement>('[data-sbircia]');
-  if (!corda || !preso || !riga) return;
+  const mascotte = el.querySelector<HTMLElement>('[data-gesto]');
+  const pupille = mascotte?.querySelector<SVGGElement>('.mx-pupille');
+  const braccio = el.querySelector<SVGSVGElement>('[data-k="braccio"]');
+  if (!corda || !preso || !riga || !mascotte || !pupille || !braccio) return;
   const dopo = [...corda.children].slice([...corda.children].indexOf(preso) + 1) as HTMLElement[];
   let inCorso = false;
 
@@ -39,9 +70,42 @@ function avvia(el: HTMLElement): void {
     riga.classList.add('ha-vuota');
   };
 
-  /** La copia del messaggio che scende al posto del task. */
-  async function prendi(): Promise<void> {
+  /** Un punto della mascotte, nelle coordinate della scena. */
+  const punto = (p: Punto): Punto => {
+    const m = mascotte.getBoundingClientRect();
     const c = el.getBoundingClientRect();
+    const k = m.width / LARGO;
+    return { x: m.left - c.left + p.x * k, y: m.top - c.top + p.y * k };
+  };
+
+  /** Il braccio dalla spalla alla mano, col gomito in fuori, e gli occhi che guardano la mano. */
+  const disegna = (mano: Punto) => {
+    const k = mascotte.offsetWidth / LARGO;
+    const spalla = punto(SPALLA);
+    const occhi = punto(OCCHI);
+    const gomito = { x: Math.min(spalla.x, mano.x) - 26 * k, y: spalla.y + (mano.y - spalla.y) * 0.3 };
+    const linea = braccio.querySelector('path')!;
+    linea.setAttribute('d', `M ${spalla.x} ${spalla.y} Q ${gomito.x} ${gomito.y} ${mano.x} ${mano.y}`);
+    linea.setAttribute('stroke-width', `${18 * k}`);
+    const pugno = braccio.querySelector('circle')!;
+    pugno.setAttribute('cx', `${mano.x}`);
+    pugno.setAttribute('cy', `${mano.y}`);
+    pugno.setAttribute('r', `${19 * k}`);
+    const s = spostamento((mano.x - occhi.x) * 3, (mano.y - occhi.y) * 3);
+    pupille.style.transform = `translate(${s.x}px, ${s.y}px)`;
+  };
+
+  /** La mascotte prende il messaggio, che intanto sale con gli altri, e lo porta al posto del task. */
+  async function prendi(): Promise<void> {
+    const scena = () => el.getBoundingClientRect();
+    /** La mano prende il messaggio dal bordo basso. */
+    const presa = (r: DOMRect): Punto => ({ x: PRESA_X, y: r.bottom - scena().top - 3 });
+    const riposo = punto(MANO);
+    mascotte!.dataset.posa = 'tira';
+    braccio!.removeAttribute('hidden');
+    await scorri(ALLUNGA_MS, (t) => disegna(fra(riposo, presa(preso!.getBoundingClientRect()), morbido(t))));
+
+    const c = scena();
     const da = preso!.getBoundingClientRect();
     const a = riga!.getBoundingClientRect();
     const copia = preso!.cloneNode(true) as HTMLElement;
@@ -51,18 +115,34 @@ function avvia(el: HTMLElement): void {
     copia.style.width = `${da.width}px`;
     el.append(copia);
     preso!.classList.add('ha-andato');
-    await copia.animate([
-      { transform: 'none', opacity: 1 },
-      { transform: 'translateY(-6px)', opacity: 1, offset: 0.2 },
-      { transform: `translate(${a.left - da.left}px, ${a.top - da.top}px)`, opacity: 1, offset: 0.9 },
-      { transform: `translate(${a.left - da.left}px, ${a.top - da.top}px)`, opacity: 0 },
-    ], { duration: VOLO_MS, easing: 'cubic-bezier(.4, 0, .2, 1)' }).finished;
-    copia.remove();
+    const mano = presa(da);
+    // Dritto in giù, col centro sul centro della riga.
+    const arrivo = { x: 0, y: a.top + a.height / 2 - da.top - da.height / 2 };
+    await scorri(TIRA_MS, (t) => {
+      const q = fra({ x: 0, y: 0 }, arrivo, morbido(t));
+      copia.style.transform = `translate(${q.x}px, ${q.y}px)`;
+      disegna({ x: mano.x + q.x, y: mano.y + q.y });
+    });
+
     riga!.classList.remove('ha-vuota');
-    if (!mascotte) return;
-    mascotte.dataset.umore = 'contento';
+    void copia.animate({ opacity: 0 }, { duration: 160, fill: 'forwards' }).finished.then(() => copia.remove());
+    mascotte!.dataset.umore = 'contento';
+    const giu = { x: mano.x + arrivo.x, y: mano.y + arrivo.y };
+    const sopra = { x: giu.x, y: a.top - c.top + a.height / 2 };
+    for (let i = 0; i < 2; i++) {
+      const parte = i === 0 ? giu : sopra;
+      await scorri(COLPO_MS, (t) => {
+        const p = fra(parte, sopra, t);
+        disegna({ x: p.x, y: p.y - 14 * Math.sin(Math.PI * t) });
+      });
+      riga!.animate([{ translate: '0 0' }, { translate: '0 2px' }, { translate: '0 0' }], { duration: 140 });
+    }
+    await scorri(TORNA_MS, (t) => disegna(fra(sopra, punto(MANO), morbido(t))));
+    braccio!.setAttribute('hidden', '');
+    mascotte!.dataset.posa = '';
+    pupille!.style.transform = '';
     await aspetta(CONTENTA_MS);
-    if (!el.querySelector('.ha-lista:hover')) delete mascotte.dataset.umore;
+    delete mascotte!.dataset.umore;
   }
 
   async function gira(): Promise<void> {

@@ -9,7 +9,7 @@
 import Base from '../layouts/Base.astro';
 import VetrinaFont from '../components/VetrinaFont.astro';
 import '../styles/docs.css';
-import Sbircia from '../components/mascotte/Sbircia.astro';
+import Gesto from '../components/mascotte/Gesto.astro';
 import { LINGUE_PUBBLICATE } from '../i18n/lingue.ts';
 import { CSS_LINGUE, scriptLingua, titoliDi } from '../i18n/lingua-in-pagina.ts';
 import { percorso } from '../i18n/percorsi.ts';
@@ -42,10 +42,10 @@ const LINK = [
             </ul>
           </div>
         ))}
-        {/* La mascotte cerca anche lei: sbircia dal campo, guarda in giro e segue il puntatore. */}
+        {/* La mascotte cerca anche lei, con la mano sulla fronte: spunta di qua e di là, e si abbassa mentre si scrive. */}
         {import.meta.env.PROD && (
           <div class="nf-cerca">
-            <Sbircia bersaglio="#nf-search" class="mx-cerca" />
+            <Gesto gesto="cerca" class="mx-cerca" />
             <div class="docs-search nf-search" id="nf-search"></div>
           </div>
         )}

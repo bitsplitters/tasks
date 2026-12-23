@@ -1,0 +1,39 @@
+---
+/*
+ * La mascotte che fa un gesto legato al punto della pagina (spec 2026-11-21-mascotte-nel-sito-design.md, §10, nel repo
+ * team-tasks-manager): si tuffa dietro «Add to Discord», prende un messaggio, cerca, allarga le braccia, bussa. Sta sul
+ * bordo alto del contenitore come Sbircia.astro, con le stesse classi di misura, ma gli occhi non seguono il puntatore:
+ * quello resta alla finestra dei video della home e alla carta Premium. Decorativa: aria-hidden, senza clic.
+ *
+ * Gli SVG sono gesto-<gesto>.svg di docs/brand/mascotte (gen_mascotte.py), copiati in src/assets/mascotte: non si
+ * ritoccano qui, si rigenerano là e si ricopiano.
+ */
+import afferra from '../../assets/mascotte/gesto-afferra.svg?raw';
+import bussa from '../../assets/mascotte/gesto-bussa.svg?raw';
+import cerca from '../../assets/mascotte/gesto-cerca.svg?raw';
+import spalle from '../../assets/mascotte/gesto-spalle.svg?raw';
+import tuffo from '../../assets/mascotte/gesto-tuffo.svg?raw';
+import '../../styles/mascotte.css';
+
+const SVG = { afferra, bussa, cerca, spalle, tuffo };
+/** La posa di chi arriva senza JavaScript, o con meno animazioni: resta ferma così. */
+const FERMA = { afferra: '', bussa: 'dito', cerca: 'visiera', spalle: 'spalle', tuffo: '' };
+
+interface Props {
+  gesto: keyof typeof SVG;
+  /** La classe con misura e distanza dal bordo destro (mx-pulsante, mx-cerca, mx-lista). */
+  class: string;
+}
+const { gesto, class: classe } = Astro.props;
+---
+<div class:list={['mx-sbircia', 'mx-gesto', classe]} data-gesto={gesto} data-posa={FERMA[gesto]} aria-hidden="true" set:html={SVG[gesto]} />
+{/* Nascosta sotto il bordo prima del primo disegno, se poi salirà. */}
+<script is:inline>
+  (function (el) {
+    if (el && !matchMedia('(prefers-reduced-motion: reduce)').matches) el.classList.add('mx-attesa');
+  })(document.currentScript && document.currentScript.previousElementSibling);
+</script>
+<script>
+  import { avviaGesti } from './gesti.ts';
+  avviaGesti();
+</script>
