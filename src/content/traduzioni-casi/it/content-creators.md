@@ -83,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "La première inizia. Mia spunta «Pubblicare il video» e il webhook posta il link in #annunci."
     card: { kind: webhook, webhook: Nuovo video, task: "9", by: "11869044175621001" }
-fonte: 6ea559ff408d
+fonte: cfa7ed148504
 ---
 
 ## La prossima volta
@@ -108,4 +108,4 @@ Una notifica menziona chi riceve un task da qualcun altro. Sam ha ricevuto i tas
 
 ### Il promemoria della première può arrivare prima, o due volte?
 
-Il promemoria arriva alla data che dai, quindi un'ora prima significa le 17. Per avvisare i moderatori due volte, un'ora prima e dieci minuti prima, rendilo ripetuto: dalle 17, ogni 50 minuti, due volte in tutto. I promemoria ripetuti sono una funzione [Premium](/premium/), sbloccata per tutti i server durante la Beta. Vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders).
+Il promemoria arriva alla data che dai, quindi un'ora prima significa le 17. Per avvisare i moderatori due volte, un'ora prima e dieci minuti prima, rendilo ripetuto: dalle 17, ogni 50 minuti, due volte in tutto. Anche questo è [Premium](/premium/). Vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders).

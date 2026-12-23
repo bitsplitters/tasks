@@ -78,6 +78,8 @@ body {
   overflow-x: hidden; overflow-x: clip;
 }
 a { color: inherit; }
+/* Una parola che il browser non deve spezzare al trattino (Titolo.astro). */
+.intero { white-space: nowrap; }
 /* Testo destinato ai soli screen reader: resta nel documento (quindi viene letto) ma non occupa
    spazio. Niente `display:none` ne' `visibility:hidden`, che lo toglierebbero anche a loro. */
 .sr-only {

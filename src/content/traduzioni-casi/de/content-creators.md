@@ -83,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "Die Premiere beginnt. Mia hakt „Das Video veröffentlichen“ ab, und der Webhook postet den Link in #ankündigungen."
     card: { kind: webhook, webhook: Neues Video, task: "9", by: "11869044175621001" }
-fonte: 6ea559ff408d
+fonte: cfa7ed148504
 ---
 
 ## Beim nächsten Mal
@@ -108,4 +108,4 @@ Eine Benachrichtigung erwähnt, wer eine Aufgabe von jemand anderem bekommt. Sam
 
 ### Kann die Erinnerung zur Premiere früher kommen, oder zweimal?
 
-Die Erinnerung kommt zu dem Datum, das du ihr gibst, eine Stunde vorher heißt also 17 Uhr. Um die Mods zweimal anzupingen, eine Stunde und zehn Minuten vorher, lass sie sich wiederholen: ab 17 Uhr, alle 50 Minuten, insgesamt zweimal. Wiederkehrende Erinnerungen sind eine [Premium](/premium/)-Funktion, während der Beta für jeden Server freigeschaltet. Siehe [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders).
+Die Erinnerung kommt zu dem Datum, das du ihr gibst, eine Stunde vorher heißt also 17 Uhr. Um die Mods zweimal anzupingen, eine Stunde und zehn Minuten vorher, lass sie sich wiederholen: ab 17 Uhr, alle 50 Minuten, insgesamt zweimal. Auch das ist [Premium](/premium/). Siehe [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders).

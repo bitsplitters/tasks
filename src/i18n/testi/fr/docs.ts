@@ -1,5 +1,5 @@
 // Les textes de la documentation en français : les clés de src/i18n/testi/en/docs.ts.
-export const fonte = 'a4c5bee3d9bf';
+export const fonte = 'ac748600a1fb';
 
 export const testi = {
   titolo: 'Documentation',
@@ -16,6 +16,16 @@ export const testi = {
   // Le bouton de copie sur les blocs de code : l'étiquette et l'annonce après le clic.
   'copia': 'Copier',
   'copiato': 'Copié',
+  'inizi.nome': 'Par où commencer',
+  'inizi.lista.t': 'Crée ta première liste',
+  'inizi.lista.d': 'Ajoute TTM à ton serveur, écris les tâches et coche la première.',
+  'inizi.uso.t': 'Utilise une liste dans ton salon',
+  'inizi.uso.d': 'Cocher une tâche, la prendre, ajouter un rappel : ce que fait chaque bouton.',
+  'inizi.server.t': 'Configure TTM pour ton serveur',
+  'inizi.server.d': 'Notifications, historique et permissions, avec /config.',
+  'passo.nome': 'Page précédente et suivante',
+  'passo.prima': 'Précédent',
+  'passo.dopo': 'Suivant',
   'gruppo.inizio': 'Pour commencer',
   'gruppo.funzioni': 'Fonctionnalités',
   'gruppo.funzioni.intro': 'Ce que fait chaque fonctionnalité et ses règles. Elles sont les mêmes dans le salon et dans l’Activity.',

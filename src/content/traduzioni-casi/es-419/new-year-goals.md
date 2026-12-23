@@ -100,7 +100,7 @@ week:
   - at: 2027-01-03T20:00
     text: "El primer repaso llega a #metas como respuesta a la lista y menciona a @Owls: los cuatro reciben el aviso. Debajo, cada uno cuenta qué avanzó esta semana. El próximo domingo vuelve solo."
     card: { kind: reminder, task: "5" }
-fonte: b47bc4179339
+fonte: 16bc27b770c6
 ---
 
 ## La próxima vez
@@ -129,4 +129,4 @@ Un recordatorio va al propietario de su tarea. El repaso es de @Owls, así que e
 
 ### ¿Puede Priya marcar «Leer un libro al mes»?
 
-No: una etiqueta dice quién participa, no quién puede marcar. La meta es de Mia y ella la marca en diciembre. Para compartir una meta, dásela a varias personas con **Propietario**: TTM crea un rol para ellas y lo convierte en propietario. Un propietario de varias personas es una función [Premium](/premium/), desbloqueada para todos los servidores durante la beta. Consulta [Propietarios y etiquetas](/docs/owners-and-tags/).
+No: una etiqueta dice quién participa, no quién puede marcar. La meta es de Mia y ella la marca en diciembre. Para compartir una meta, dásela a varias personas con **Propietario**: TTM crea un rol para ellas y lo convierte en propietario. Esto también es [Premium](/premium/). Consulta [Propietarios y etiquetas](/docs/owners-and-tags/).

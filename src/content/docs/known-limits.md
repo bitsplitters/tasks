@@ -78,7 +78,7 @@ Each task has **one owner**: a person or a role. On Premium it can also be up to
 
 A task can carry **up to 25 tags**, the users or roles to notify: 25 is Discord's maximum for one menu.
 
-**Roles TTM creates count toward Discord's 250 roles per server.** At 250 roles, TTM can't create a new one, and it says so. When TTM deletes its roles: see [The roles TTM creates](/docs/owners-and-tags/#the-roles-ttm-creates).
+**Roles TTM creates count toward Discord's 250 roles per server.** At 250 roles, TTM can't create a new one, and it says so.
 
 **TTM sees how many members a role has, not who they are.** Swap a member of a role TTM created for someone else, and TTM keeps showing the people it gave the role to: see [The roles TTM creates](/docs/owners-and-tags/#the-roles-ttm-creates).
 
@@ -87,12 +87,8 @@ A task can carry **up to 25 tags**, the users or roles to notify: 25 is Discord'
 | Limit | Value |
 | :--- | :--- |
 | Webhooks per server | **25** on Premium, no new ones on the Free plan. The picker is a Discord dropdown, and 25 options is its maximum. |
-| Webhook name | up to **96** characters \* |
+| Webhook name | up to **96** characters |
 | Webhook URL | up to **2000** characters |
-
-\* Discord's own cap is 100, but the name travels inside the form field's identifier together with a
-short marker, and those characters count too: TTM checks 96 and says so if you go over. The error
-message quotes the same number you read here.
 
 ## The activity history
 
@@ -115,7 +111,7 @@ To work on a list from another channel, go to that channel and press **Activity*
 
 ## Voice channels
 
-Lists work in the chat of a voice channel too, with one difference: next to them there is no [activity history](#the-activity-history), because Discord doesn't allow threads in voice channels. To give them a history, choose a history channel in [`/config app`](/docs/configuration/#history-tracking): the threads of all lists go there, voice channels included.
+Lists work in the chat of a voice channel too, with one difference: next to them there is no [history](#the-activity-history), because Discord doesn't allow threads in voice channels. To give them a history, choose a history channel in [`/config app`](/docs/configuration/#history-tracking): the threads of all lists go there, voice channels included.
 
 Everything else works as in a text channel: the buttons, notifications, reminders, the [Activity](/docs/activity/), **Clone**, **Download**, **Seal** and **Delete**.
 

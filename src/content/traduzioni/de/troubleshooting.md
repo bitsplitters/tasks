@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Häufige Fragen: schnelle Antworten auf die häufigsten Probleme, jeweils mit einem Link zur Seite, die sie ausführlich erklärt."
-fonte: e7380b1d85de
+fonte: 7f3f6c303cf5
 ---
 
 Such dir unten das Problem heraus, das du hast. Jede Antwort ist kurz und verweist auf die Seite, die sie ausführlich erklärt. Die Probleme sind nach Ort aufgeteilt: [im Kanal](#in-the-channel) und [in der Activity](#in-the-activity).
@@ -52,7 +52,7 @@ Das ist eine [Premium](/docs/premium/)-Funktion. Der Bot braucht die Berechtigun
 
 ### Ich habe die Nachricht der Liste versehentlich gelöscht
 
-Die Daten der Liste sind noch in TTM und ihre Erinnerungen kommen weiter an. Führe `/config lists` aus und drücke den Button dieser Liste, bis er blau wird (**regenerieren**). Drücke dann **Anwenden** und bestätige. TTM veröffentlicht die Liste wieder in ihrem Kanal, mit demselben Inhalt und demselben Aktivitätsverlauf. Siehe [Regenerieren](/docs/config-lists/#regenerate).
+Die Daten der Liste sind noch in TTM und ihre Erinnerungen kommen weiter an. Führe `/config lists` aus und drücke den Button dieser Liste, bis er blau wird (**regenerieren**). Drücke dann **Anwenden** und bestätige. TTM veröffentlicht die Liste wieder in ihrem Kanal, mit demselben Inhalt und demselben Verlauf. Siehe [Regenerieren](/docs/config-lists/#regenerate).
 
 ## In der Activity
 
@@ -106,7 +106,7 @@ Nach einem Neuladen bringt dich **Verlassen** weiter aus der Liste, kann das Fen
 
 - **Die Erinnerung geht an den Besitzer der Aufgabe.** Das bist nur du, wenn die Aufgabe keinen Besitzer hatte, als du sie gesetzt hast. Eine Person bekommt eine Direktnachricht, eine Rolle bekommt eine Erwähnung im Kanal der Liste. Siehe [Die Regeln](/docs/reminders/#the-rules).
 - **Der Besitzer muss Direktnachrichten von Servermitgliedern erlauben**, in den *Datenschutzeinstellungen* des Servers. Siehe [Erinnerungen per Direktnachricht](/docs/known-limits/#reminders-by-direct-message).
-- **Der Besitzer ist eine Rolle, die nicht erwähnt werden kann.** Die Erinnerung erscheint im Kanal, aber niemand bekommt eine Benachrichtigung. Siehe [Erinnerungen an eine Rolle](/docs/known-limits/#reminders-to-a-role).
+- **Der Besitzer ist eine Rolle, die nicht erwähnt werden kann.** Die Erinnerung erscheint im Kanal, aber niemand bekommt eine Benachrichtigung.
 - **Die Besitzerrolle wurde gelöscht.** Die Erinnerung wird an niemanden geschickt. Wähle einen anderen Besitzer für die Aufgabe. Siehe [Erinnerungen an eine Rolle](/docs/known-limits/#reminders-to-a-role).
 - **TTM kann im Kanal der Liste nicht schreiben.** Siehe [Die Berechtigungen, die TTM verlangt](/docs/core-concepts/#the-permissions-ttm-asks-for).
   - Eine Rolle, die TTM für mehrere Personen erstellt hat: Jede dieser Personen bekommt die Erinnerung per Direktnachricht, mit dem Grund.

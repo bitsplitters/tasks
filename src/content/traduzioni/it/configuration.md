@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: 79e13cb13de2
+fonte: c8d8e0128c6e
 ---
 
 Esegui il comando:
@@ -27,7 +27,7 @@ I suggerimenti aiutano chi è nuovo in TTM, in quattro posti:
 - quando qualcuno esegue `/crea-lista`, una breve spiegazione su come scrivere una lista e un invito a provare la modalità Activity, con i pulsanti **Crea la tua lista** e **Tutorial**: la lista nuova prende il posto della spiegazione;
 - sotto ogni lista nel canale, una piccola riga che rimanda alla guida in Discord: *Non sai cosa fanno i pulsanti? Altro → Guida*, con un link a [La lista nel canale](/docs/the-task-list/);
 - sotto la lista nell'Activity, una riga che dice dove toccare: *Non sai da dove partire? Tocca una casella per spuntare un task, il suo testo per il resto.* Vedi [Lavorare su una lista nell'Activity](/docs/activity-list/);
-- in una lista nuova, la prima notifica nel canale finisce con una breve spiegazione: perché TTM pubblica le notifiche, dove sta la cronologia e dove si impostano. Compare una volta per lista: vedi [Quando una lista viene creata](#when-a-list-is-created).
+- in una lista nuova, la prima notifica nel canale finisce con una breve spiegazione: perché TTM pubblica le notifiche, dove sta la cronologia e dove si impostano. Compare una volta per lista.
 
 Attivi di default: comodi mentre il team impara i pulsanti, facili da spegnere quando tutti li conoscono. Con i suggerimenti nascosti:
 
@@ -86,7 +86,7 @@ Ogni lista si sposta alla sua prima azione. Apre il suo thread nel posto nuovo, 
 
 ## Comportamento
 
-Un menu a tendina con quattro opzioni: **Notifiche push leggibili**, **Mantieni lo stato dopo la selezione**, **Menziona i proprietari nelle liste nuove** e **Notifica news**. Decidono cosa fa TTM quando qualcuno agisce su una lista. Spunta quelle che vuoi attive: puoi spuntarle tutte e quattro, alcune o nessuna.
+Un menu a tendina con quattro opzioni: **Notifiche push leggibili**, **Mantieni lo stato dopo la selezione**, **Menziona i proprietari nelle liste nuove** e **Notifica news**. Decidono cosa fa TTM quando qualcuno agisce su una lista.
 
 ### Notifiche push leggibili
 
@@ -108,7 +108,7 @@ Nell'Activity il pannello di un task funziona sempre allo stesso modo: dopo un'a
 
 Quando qualcuno crea, importa o clona una lista, la sua prima notifica menziona i proprietari dei suoi task: persone e ruoli, ciascuno una volta, nell'ordine della lista. Le menzioni stanno nel testo semplice della notifica, quindi Discord avvisa i proprietari.
 
-Attiva di default, anche sui server che hanno aggiunto TTM prima che arrivasse questa opzione. Una lista creata dentro una sessione dell'Activity menziona i suoi proprietari nel riepilogo, quando torna nel canale. Vedi [Quando una lista viene creata](#when-a-list-is-created).
+Attiva di default.
 
 ### Notifica news
 
@@ -122,7 +122,7 @@ Attiva di default, anche sui server che hanno aggiunto TTM prima che arrivasse q
   <img alt="La stessa lista due volte. A sinistra senza le due opzioni: i task completati, Prenotare i canali vocali e Raccogliere le iscrizioni, sono come gli altri e i task si susseguono senza righe vuote. A destra con tutte e due: i due task completati sono più piccoli e in grigio; una riga vuota sopra e una sotto staccano Preparare i tabelloni e i suoi subtask." />
 </picture>
 
-Un menu a tendina con due opzioni: **Task e liste completati in secondo piano** e **Spazi tra i gruppi**. Decidono come si vedono i task nelle liste. Spunta quelle che vuoi attive: entrambe, una o nessuna. Una lista già in un canale recepisce la modifica al suo prossimo aggiornamento, per esempio quando qualcuno spunta un task.
+Un menu a tendina con due opzioni: **Task e liste completati in secondo piano** e **Spazi tra i gruppi**. Decidono come si vedono i task nelle liste. Una lista già in un canale recepisce la modifica al suo prossimo aggiornamento, per esempio quando qualcuno spunta un task.
 
 Entrambe cambiano la lista nel canale. Nell'Activity ognuno imposta il proprio aspetto con l'ingranaggio: vedi [Le tue impostazioni](/docs/activity/#your-settings).
 

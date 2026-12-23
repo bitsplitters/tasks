@@ -50,10 +50,10 @@ These buttons never touch a single task: they act on the **entire list**. What e
 |  | Button | What it does |
 | :---: | :--- | :--- |
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Open the list in the Activity, a window inside Discord where you work on it together. See [The Activity](/docs/activity/). |
-| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Bulk<br>update** | Edit the title and the whole list as text, in one form. For the owner, tags, reminder or webhook of a single task, use the [second row](#row-2--acts-on-a-single-task). See [Bulk update](#bulk-update). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Bulk<br>update** | Edit the title and the whole list as text, in one form. For the owner, tags, reminder or webhook of a single task, use the [second row](#row-2--acts-on-a-single-task).
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Clean list** | Remove every completed task, after a confirmation. |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Reopen all** | Bring every completed task back to to-do. You can also move their reminders to a new date. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **More** | Open a panel with the actions you need less often, in two sections: **Info** (the latest news and the in-Discord guide) and **Actions** (clone, download, seal or delete the list). When the list is locked, you unlock it here. While the server has news nobody has opened, **More** is animated: see [What's inside More](#whats-inside-more). |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **More** | Open a panel with the actions you need less often, in two sections: **Info** (the latest news and the in-Discord guide) and **Actions** (clone, download, seal or delete the list). When the list is locked, you unlock it here. While the server has news nobody has opened, **More** is animated. |
 
 ### Bulk update<img class="inline-ic" src="/icons/edit.png" alt="" />
 
@@ -61,7 +61,7 @@ These buttons never touch a single task: they act on the **entire list**. What e
 
 - People, roles and channels show by name, and reminder dates in your time zone.
 - A line under the text says how to add someone new: see [People, roles and channels by name](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- While the form is open, the list is locked for everyone else: see [When the list is locked](#when-the-list-is-locked).
+- While the form is open, the list is locked for everyone else.
 
 If the text can't be saved, TTM shows it back with every problem: see [When the text can't be saved](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
@@ -85,20 +85,20 @@ Discord allows five buttons per row, so the actions you need less often sit in a
 
 |  | Button | What it does |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | The latest news about TTM, at the top. A line says whether **you** have read it, *Unread* or *Read*, and under it come the title in bold and the first sentence of the text, followed by «…». It isn't there when there's no news. **News** is <span class="c-blue">blue</span> and animated until you read the news, and <span class="c-grey">grey</span> with a still icon after. Press it to read the news in a message only you can see, the same as [`/news`](/docs/commands/#news): it counts as read for you, and the server stops being reminded of it (see [News notification](/docs/configuration/#news-notification)). The next piece of news puts you back at *Unread*. |
+| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | The latest news about TTM. <span class="c-blue">Blue</span> and animated until you read it, <span class="c-grey">grey</span> after. The same as [`/news`](/docs/commands/#news). |
 | <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Guide** | The quick in-Discord guide, with a link back to this documentation. |
 
 **Actions**
 
 |  | Button | What it does |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Unlock** | Only while the list is locked. It shows who is editing, and turns the list's buttons back on for everyone. See [When the list is locked](#when-the-list-is-locked). |
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clone** | Clone the list into another channel, even while the list is locked. See [Clone options](#clone-options). |
+| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Unlock** | Only while the list is locked. It shows who is editing, and turns the list's buttons back on for everyone.
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clone** | Clone the list into another channel, even while the list is locked.
 | <img class="inline-ic" src="/icons/download.png" alt="" /> | **Download** | A `.txt` file of the list, sent **only to you**. See [Download](/docs/list-actions/#download). |
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Seal** | Keeps a finished list in the channel as a record, without buttons or menus. See [Seal](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Delete** | Deletes the list **permanently**. See [Delete](/docs/list-actions/#delete). |
 
-Sealing and deleting can't be undone, and the bot asks you to confirm first. Both need *Manage messages* on the channel: the same permission that lets you delete the list's message by hand.
+**Seal** and **Delete** need *Manage messages* on the channel: the same permission that lets you delete the list's message by hand.
 
 Without it, those two entries aren't there. Guide, Clone list and Download are there for everyone, and so is Unlock list when the list is locked. News is there for everyone too, as long as there's news.
 
@@ -146,7 +146,6 @@ Saving the form unlocks the list. Closing it with **Cancel** or the ✕ doesn't,
 
 - The panel's footer doesn't carry the line about unread news: the news is already at the top.
 - The **More** button under the list is animated too, while the server has news that nobody has opened. As soon as someone in the server opens it, the button goes still, but only at the next action on each list: until then, a list keeps its animation. If you prefer **More** always still, turn off [News notification](/docs/configuration/#news-notification) in `/config app`: the news stays at the top of the panel.
-- While the list is locked, Seal list and Delete list aren't there. Whoever is editing would save onto a list that no longer exists.
 
 ### Locked lists
 

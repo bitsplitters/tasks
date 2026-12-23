@@ -1,7 +1,7 @@
 ---
 title: "So funktioniert die Beta"
 description: "Während der Beta ist jede Funktion freigeschaltet — und auch danach verlierst du nie, was du aufgebaut hast."
-fonte: 7e967ce35d18
+fonte: 38a29df7de9a
 ---
 
 Team Tasks Manager ist in der **offenen Beta**. Jede Funktion ist freigeschaltet, für jeden Server und für die gesamte Beta: Listen, Erinnerungen, Webhooks und alles andere. Es gibt keine Testphase, keine Kreditkarte, die du angeben musst, und keinen gesperrten Button.
@@ -30,8 +30,6 @@ Im Free-Tarif hat ein Server [drei Plätze für Listen](/docs/premium/#how-the-t
 Eine Liste mit mehr als zwanzig Aufgaben behält alle. Im Free-Tarif kann die **Sammelbearbeitung** sie nur wieder speichern, wenn sie zwanzig Aufgaben oder weniger hat. Du kannst weiterhin eine einzelne Aufgabe bearbeiten oder entfernen: Wie jede andere Arbeit belegt das einen Platz.
 
 **Webhooks, die während der Beta erstellt wurden, bleiben.** Du kannst sie weiterhin ändern oder löschen. Im Free-Tarif kannst du keine neuen erstellen.
-
-So machst du einen Platz frei: siehe [Was mit einer vierten Liste passiert](/docs/premium/#what-happens-to-a-fourth-list).
 
 ## Der Free-Tarif nach der Beta
 

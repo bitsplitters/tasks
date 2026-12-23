@@ -110,8 +110,8 @@ When you invite the bot, Discord shows the permissions it asks for. This is what
 | Send messages | Post and update the list |
 | Embed links | Render the list as a rich embed |
 | Manage messages | Clear the bot's own older notifications, so the channel stays readable |
-| Create public threads | Create the optional timeline thread: in the list's channel, or in the history channel if you chose one |
-| Manage webhooks | Write into the timeline thread, in the same channel |
+| Create public threads | Create the optional history thread: in the list's channel, or in the history channel if you chose one |
+| Manage webhooks | Write into the history thread, in the same channel |
 | Connect | Post the list in the chat of a voice channel |
 | Attach files | Provide the list download |
 | Read message history | Keep the list in sync |

@@ -1,7 +1,7 @@
 ---
 title: "Liste de listes dans le salon"
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: 0261578cc97b
+fonte: d50b72f8357e
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](/docs/activity-lists-of-lists/), tu l'organises en faisant glisser les lignes.
@@ -66,7 +66,7 @@ La barre du bas compte les tâches faites de toutes les listes par rapport à le
 
 ## Elle ne se met pas à jour toute seule
 
-Dans le salon, une liste de listes montre les listes telles qu'elles étaient quand elle a été dessinée. Une liste cochée, renommée ou supprimée ensuite apparaît telle qu'elle était, jusqu'à ce que quelqu'un appuie sur **Actualiser**. Redessiner chaque liste de listes à chaque changement dépenserait des requêtes que Discord limite pour tout le bot, sur tous ses serveurs.
+Dans le salon, une liste de listes montre les listes telles qu'elles étaient quand elle a été dessinée. Une liste cochée, renommée ou supprimée ensuite apparaît telle qu'elle était, jusqu'à ce que quelqu'un appuie sur **Actualiser**.
 
 Dans l'Activity, en revanche, elle se met à jour toute seule : voir [Elle se met à jour toute seule](/docs/activity-lists-of-lists/#it-updates-by-itself).
 

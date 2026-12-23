@@ -2,7 +2,7 @@
 title: "La liste dans le salon"
 seoTitle: "Bot Discord de checklist : la liste de tâches partagée"
 description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe pendant que quelqu'un la modifie."
-fonte: ec57ee5a3d63
+fonte: 836e3c62a040
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
@@ -48,10 +48,10 @@ Ces boutons ne touchent jamais une seule tâche : ils agissent sur la **liste e
 |  | Bouton | Ce qu'il fait |
 | :---: | :--- | :--- |
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Ouvre la liste dans l'Activity, une fenêtre dans Discord où vous travaillez dessus ensemble. Voir [L'Activity](/docs/activity/). |
-| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Mise à jour<br>groupée** | Modifie le titre et toute la liste sous forme de texte, dans un seul formulaire. Pour le propriétaire, les tags, le rappel ou le webhook d'une seule tâche, utilise la [deuxième rangée](#row-2--acts-on-a-single-task). Voir [Mise à jour groupée](#bulk-update). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Mise à jour<br>groupée** | Modifie le titre et toute la liste sous forme de texte, dans un seul formulaire. Pour le propriétaire, les tags, le rappel ou le webhook d'une seule tâche, utilise la [deuxième rangée](#row-2--acts-on-a-single-task).
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Nettoyer la liste** | Retire toutes les tâches terminées, après une confirmation. |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Tout rouvrir** | Remet à faire toutes les tâches terminées. Tu peux aussi déplacer leurs rappels à une nouvelle date. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Autre** | Ouvre un panneau avec les actions dont tu as moins souvent besoin, en deux sections : **Infos** (la dernière nouveauté et le guide dans Discord) et **Actions** (cloner, télécharger, sceller ou supprimer la liste). Quand la liste est verrouillée, c'est ici que tu la déverrouilles. Tant que le serveur a une nouveauté non ouverte, **Autre** est animé : voir [Ce qu'il y a dans Autre](#whats-inside-more). |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Autre** | Ouvre un panneau avec les actions dont tu as moins souvent besoin, en deux sections : **Infos** (la dernière nouveauté et le guide dans Discord) et **Actions** (cloner, télécharger, sceller ou supprimer la liste). Quand la liste est verrouillée, c'est ici que tu la déverrouilles. Tant que le serveur a une nouveauté non ouverte, **Autre** est animé. |
 
 ### Mise à jour groupée<img class="inline-ic" src="/icons/edit.png" alt="" />
 
@@ -59,7 +59,7 @@ Ces boutons ne touchent jamais une seule tâche : ils agissent sur la **liste e
 
 - Les personnes, les rôles et les salons s'affichent par leur nom, et les dates de rappel dans ton fuseau horaire.
 - Une ligne sous le texte explique comment ajouter quelqu'un de nouveau : voir [Personnes, rôles et salons par leur nom](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- Tant que le formulaire est ouvert, la liste est verrouillée pour tous les autres : voir [Quand la liste est verrouillée](#when-the-list-is-locked).
+- Tant que le formulaire est ouvert, la liste est verrouillée pour tous les autres.
 
 Si le texte ne peut pas être enregistré, TTM te le montre de nouveau avec chaque problème : voir [Quand le texte ne peut pas être enregistré](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
@@ -83,20 +83,20 @@ Discord autorise cinq boutons par rangée, donc les actions dont tu as moins sou
 
 |  | Bouton | Ce qu'il fait |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | La dernière nouveauté de TTM, tout en haut. Une ligne dit si **tu** l'as lue, *Non lue* ou *Lue*, et dessous viennent le titre en gras et la première phrase du texte, suivie de «…». Quand il n'y a pas de nouveauté, l'entrée n'est pas là. **News** est <span class="c-blue">bleu</span> et animé jusqu'à ce que tu lises la nouveauté, puis <span class="c-grey">gris</span> avec l'icône immobile. Appuie dessus pour la lire dans un message que toi seul peux voir, comme avec [`/news`](/docs/commands/#news) : elle compte alors comme lue pour toi, et le serveur n'en est plus averti (voir [Notification des nouveautés](/docs/configuration/#news-notification)). La nouveauté suivante te remet à *Non lue*. |
+| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | La dernière nouveauté de TTM. <span class="c-blue">Bleu</span> et animé jusqu'à ce que tu la lises, puis <span class="c-grey">gris</span>. La même que dans [`/news`](/docs/commands/#news). |
 | <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Guide** | Le guide rapide dans Discord, avec un lien vers cette documentation. |
 
 **Actions**
 
 |  | Bouton | Ce qu'il fait |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Déverrouiller** | Seulement quand la liste est verrouillée. Il montre qui la modifie et réactive les boutons de la liste pour tout le monde. Voir [Quand la liste est verrouillée](#when-the-list-is-locked). |
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Cloner** | Clone la liste dans un autre salon, même quand elle est verrouillée. Voir [Options de clonage](#clone-options). |
+| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Déverrouiller** | Seulement quand la liste est verrouillée. Il montre qui la modifie et réactive les boutons de la liste pour tout le monde.
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Cloner** | Clone la liste dans un autre salon, même quand elle est verrouillée.
 | <img class="inline-ic" src="/icons/download.png" alt="" /> | **Télécharger** | Un fichier `.txt` de la liste, envoyé **à toi seul**. Voir [Télécharger](/docs/list-actions/#download). |
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Sceller** | Garde dans le salon une liste terminée comme compte rendu, sans boutons ni menus. Voir [Sceller](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Supprimer** | Supprime la liste **définitivement**. Voir [Supprimer](/docs/list-actions/#delete). |
 
-Sceller et supprimer sont irréversibles, et le bot te demande de confirmer d'abord. Les deux demandent *Gérer les messages* sur le salon : la même permission qui te permet de supprimer à la main le message de la liste.
+**Sceller** et **Supprimer** demandent *Gérer les messages* sur le salon : la même permission qui te permet de supprimer à la main le message de la liste.
 
 Sans elle, ces deux entrées ne sont pas là. Guide, Cloner la liste et Télécharger sont là pour tout le monde, et Déverrouiller la liste aussi quand la liste est verrouillée. News est là pour tout le monde aussi, tant qu'il y a une nouveauté.
 
@@ -144,7 +144,6 @@ Enregistrer le formulaire déverrouille la liste. Le fermer avec **Annuler** ou 
 
 - Le pied de page du panneau n'affiche pas la ligne sur les nouveautés non lues : la nouveauté est déjà en haut.
 - Le bouton **Autre** sous la liste s'anime aussi, tant que le serveur a une nouveauté que personne n'a ouverte. Dès que quelqu'un du serveur l'ouvre, le bouton s'arrête, mais seulement à la prochaine action sur chaque liste : d'ici là, une liste garde son animation. Si tu préfères **Autre** toujours immobile, désactive [Notification des nouveautés](/docs/configuration/#news-notification) dans `/config app` : la nouveauté reste en haut du panneau.
-- Tant que la liste est verrouillée, Sceller la liste et Supprimer la liste ne sont pas là. La personne qui modifie enregistrerait sur une liste qui n'existe plus.
 
 ### Listes verrouillées
 

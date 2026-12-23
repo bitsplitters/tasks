@@ -2,7 +2,7 @@
 title: Proprietari e tag
 seoTitle: "Assegnare i task su Discord: proprietari e tag"
 description: A chi appartiene un task, chi menziona e i ruoli che crea TTM quando un task ha più proprietari.
-fonte: 058bc74db753
+fonte: f94e2e5f9d6c
 ---
 
 Un task può avere un **proprietario** e più **tag**. Il proprietario è la persona a cui il task appartiene: chi può spuntarlo e chi riceve il suo promemoria. I tag sono gli utenti e i ruoli menzionati sul task, per esempio le persone da avvisare quando viene completato.
@@ -17,7 +17,7 @@ Imposti entrambi con i pulsanti **Proprietario** <img class="inline-ic" src="/ic
   <img alt="Proprietario, il secondo pulsante della seconda riga, è blu. Nel menu sotto i pulsanti è scelto Leo. Il menu di spunta aperto sopra dice Prendi o assegna un task: il puntatore è su 3 Pubblicare il regolamento. Poi la lista, dove Pubblicare il regolamento comincia con @Leo, il suo proprietario." />
 </picture>
 
-Il proprietario è chi possiede un task: chi può spuntarlo e chi riceve il suo promemoria. Può essere:
+Il proprietario può essere:
 
 - **Una persona** — possiede il task e il suo promemoria la raggiunge con un messaggio diretto.
 - **Un ruolo** — tutti quelli che hanno quel ruolo possiedono il task e ognuno di loro può spuntarlo. Il suo promemoria è un messaggio nel canale della lista che menziona il ruolo.

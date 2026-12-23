@@ -100,7 +100,7 @@ week:
   - at: 2027-01-03T20:00
     text: "O primeiro check-in chega em #metas como resposta à lista e menciona @Owls: os quatro são avisados. Embaixo dele, cada um conta o que avançou nesta semana. No próximo domingo ele volta sozinho."
     card: { kind: reminder, task: "5" }
-fonte: b47bc4179339
+fonte: 16bc27b770c6
 ---
 
 ## Na próxima vez
@@ -129,4 +129,4 @@ Um lembrete vai para o proprietário da tarefa. O check-in é de @Owls, então �
 
 ### A Priya pode marcar “Ler um livro por mês”?
 
-Não: uma tag diz quem participa, não quem pode marcar. A meta é da Mia, e ela a marca em dezembro. Para dividir uma meta, dê-a a várias pessoas com **Proprietário**: o TTM cria um cargo para elas e o torna o proprietário. Um proprietário de várias pessoas é um recurso [Premium](/premium/), desbloqueado para todos os servidores durante a beta. Veja [Proprietários e tags](/docs/owners-and-tags/).
+Não: uma tag diz quem participa, não quem pode marcar. A meta é da Mia, e ela a marca em dezembro. Para dividir uma meta, dê-a a várias pessoas com **Proprietário**: o TTM cria um cargo para elas e o torna o proprietário. Isso também é [Premium](/premium/). Veja [Proprietários e tags](/docs/owners-and-tags/).

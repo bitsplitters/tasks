@@ -1,7 +1,7 @@
 ---
 title: "Qué desbloquea Premium"
 description: "Qué agrega el plan de pago al Free y qué cambia cada límite en el día a día."
-fonte: 318a664b92a7
+fonte: d8ddad536f84
 ---
 
 TTM está **totalmente desbloqueado durante la beta**, así que por ahora nada de esta página se aplica. Describe el plan Free y lo que Premium quitará cuando termine la beta. Lo que le pasa a tu servidor cuando termina la beta está en [Cómo funciona la beta](/docs/beta/).
@@ -16,15 +16,13 @@ Por encima de un límite de Free no puedes agregar más, pero nada de lo que ya 
 
 **Listas en uso — 3 → ilimitadas.** Tres listas bastan para un equipo pequeño: una de cosas por hacer, una de bugs, una checklist para el próximo evento. Llegas al límite cuando cada proyecto, escuadra o reunión quiere su propia lista.
 
-**Tareas por lista — 20 → 50 \*.** Veinte tareas son una checklist de trabajo y cincuenta, un backlog. Ningún plan pasa de 50, porque un mensaje de Discord solo puede contener unos pocos menús: consulta [Límites conocidos](/docs/known-limits/).
+**Tareas por lista — 20 → 50 \*.** Veinte tareas son una checklist de trabajo y cincuenta, un backlog. Ningún plan pasa de 50, porque un mensaje de Discord solo puede contener unos pocos menús.
 
 **Recordatorios activos — 10 → ilimitados.** El límite cuenta los recordatorios *que esperan al mismo tiempo*, no los recordatorios por día. Un recordatorio deja de contar después de su último aviso o cuando lo quitas, y uno repetido cuenta una sola vez.
 
 **Repeticiones por recordatorio — solo una → hasta 50.** En el plan Free cada recordatorio se envía una vez. En Premium un recordatorio puede llegar hasta 50 veces en total, la primera incluida, si un administrador activa **Recordatorios recurrentes** en [/config app](/docs/configuration/#recurring-reminders). Los recordatorios recurrentes que ya tienes siguen saltando en el plan Free: consulta [Recordatorios](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Personas por propietario — 1 → hasta 25 \*.** En el plan Free el propietario de una tarea es una persona o un rol. En Premium pueden ser hasta 25 personas, que comparten un rol creado por TTM: consulta [Los roles que crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates).
-
-Es Premium porque cada persona cuesta una solicitud a Discord. Discord limita las solicitudes que puede enviar un bot, y todos sus servidores comparten ese límite.
 
 **Webhooks — ninguno nuevo → hasta 25 \*.** Un webhook permite que una tarea completada envíe una llamada HTTP a cualquier cosa que ejecutes: un despliegue, una hoja de cálculo, un sistema de tickets. Es lo principal que agrega Premium. Consulta [Webhooks](/docs/webhooks/).
 

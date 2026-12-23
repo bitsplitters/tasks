@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Preguntas frecuentes: respuestas rápidas a los problemas más comunes, cada una con un enlace a la página que lo explica por completo."
-fonte: e7380b1d85de
+fonte: 7f3f6c303cf5
 ---
 
 Busca abajo el problema que tienes. Cada respuesta es breve y te lleva a la página que lo explica por completo. Los problemas de la lista están divididos por lugar: [en el canal](#in-the-channel) y [en la Activity](#in-the-activity).
@@ -106,7 +106,7 @@ Tras una recarga, **Salir** te saca igualmente de la lista, pero por un error de
 
 - **El recordatorio va al propietario de la tarea.** Eres tú solo si la tarea no tenía propietario cuando lo configuraste. Una persona recibe un mensaje directo, y un rol recibe una mención en el canal de la lista. Consulta [Las reglas](/docs/reminders/#the-rules).
 - **El propietario debe permitir los mensajes directos de los miembros del servidor**, en la *Configuración de privacidad* del servidor. Consulta [Recordatorios por mensaje directo](/docs/known-limits/#reminders-by-direct-message).
-- **El propietario es un rol que no se puede mencionar.** El recordatorio aparece en el canal, pero nadie recibe una notificación. Consulta [Recordatorios a un rol](/docs/known-limits/#reminders-to-a-role).
+- **El propietario es un rol que no se puede mencionar.** El recordatorio aparece en el canal, pero nadie recibe una notificación.
 - **El rol propietario se eliminó.** El recordatorio no se envía a nadie. Elige otro propietario para la tarea. Consulta [Recordatorios a un rol](/docs/known-limits/#reminders-to-a-role).
 - **TTM no puede escribir en el canal de la lista.** Consulta [Los permisos que pide TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
   - Un rol que TTM creó para varias personas: cada una recibe el recordatorio por mensaje directo, con el motivo.

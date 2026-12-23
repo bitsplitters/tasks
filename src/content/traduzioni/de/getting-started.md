@@ -2,12 +2,12 @@
 title: "Loslegen"
 seoTitle: "Einen To-do-Listen-Bot zu deinem Discord-Server hinzufügen"
 description: "Lade Team Tasks Manager auf deinen Discord-Server ein, erstelle mit /liste-erstellen eine To-do-Liste, hake eine Aufgabe ab und stelle eine Erinnerung ein."
-fonte: 407a21b47bfe
+fonte: 4392d1c4900c
 ---
 
-Team Tasks Manager (TTM) lässt dein Team Aufgaben teilen und verwalten, **ohne Discord zu verlassen**. Diese Seite führt dich von null zu einer funktionierenden Liste: erstellen, eine Aufgabe abhaken, eine Erinnerung einstellen.
+Team Tasks Manager (TTM) lässt dein Team Aufgaben teilen und verwalten, **ohne Discord zu verlassen**. Diese Seite führt dich von null zu einer funktionierenden Liste: erstellen, eine Aufgabe abhaken, eine Erinnerung einstellen. Lieber ein Video? [Das Tutorial](/videos/to-do-list-in-discord/) zeigt dieselben Schritte in 84 Sekunden.
 
-<div class="callout"><div class="callout-t">Während der Beta ist jede Funktion freigeschaltet</div>Jede Funktion ist freigeschaltet, für jeden Server. Wo diese Seiten den Free-Tarif oder Premium erwähnen, gilt das erst nach der Beta: siehe <a href="/docs/beta/">So funktioniert die Beta</a>.</div>
+<div class="callout"><div class="callout-t">Während der Beta ist jede Funktion freigeschaltet</div>Die Limits von Free und Premium auf diesen Seiten gelten erst danach: siehe <a href="/docs/beta/">So funktioniert die Beta</a>.</div>
 
 ## 1. Den Bot einladen
 

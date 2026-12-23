@@ -49,7 +49,7 @@ Publishes the list again, in its original channel, with the same contents: tasks
 
 Three things worth knowing:
 
-- **the activity history follows the list.** The new message reuses the same thread, so the history stays where it was and nothing is orphaned;
+- **the history follows the list.** The new message reuses the same thread, so the history stays where it was and nothing is orphaned;
 - **the old message is removed** if it still exists. That's deliberate: a message left behind still has working buttons. Pressing them would make the bot rebuild the list a second time, leaving two lists that drift apart;
 - **regenerating counts as working on the list.** A list that already holds one of your plan's places keeps it. A list without a place needs a free one, or it ends up in the summary among the ones not done.
 
@@ -62,17 +62,15 @@ For a list you are done with but want to keep as a record. The list **stays in t
 - it frees its place on your plan;
 - it no longer appears in this panel, because its data leaves TTM.
 
-The activity history stays where it is, next to the list or in the [history channel](/docs/configuration/#history-tracking). Sealing cannot be undone: if you may want to reuse the list, download it before you seal it.
+The history stays where it is, next to the list or in the [history channel](/docs/configuration/#history-tracking). Sealing cannot be undone: if you may want to reuse the list, download it before you seal it.
 
 It is the same sealing you get from **Seal** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list.
 
 ## Delete<img class="inline-ic" src="/icons/delete.png" alt="" />
 
-Removes the list permanently: tasks, owners, tags, reminders and the activity history. A receipt is posted in the list's channel, and the last line of the timeline records the deletion before the thread is left alone.
+Removes the list permanently: tasks, owners, tags, reminders and the history. A receipt is posted in the list's channel, and the last line of the history records the deletion before the thread is left alone.
 
 It is the same deletion you get from **Delete** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list. Use this command when the list's message is no longer there to click.
-
-<div class="callout"><div class="callout-t">Why doesn't the bot know which lists are dead?</div>Telling a live list from a deleted one means asking Discord about every list, every time the panel opens. TTM doesn't: it shows you what exists and links each channel, so you can look for yourself. Guessing from silence is exactly how data gets destroyed by accident.</div>
 
 ## Limits and special cases
 
@@ -92,7 +90,7 @@ The choices on the page in front of you live in the panel itself, so they never 
 
 ### When sealing
 
-The notification in the channel and the line in the timeline follow your server's options: with both off, nothing records who sealed the list.
+The notification in the channel and the line in the history follow your server's options: with both off, nothing records who sealed the list.
 
 A list whose message no longer exists **can't be sealed**: there is no record left to keep. It shows up in the summary among the ones not done, with the reason, and the rest of the block runs anyway. To remove it, mark it red to **delete** it.
 

@@ -2,7 +2,7 @@
 title: Promemoria
 seoTitle: "Promemoria dei task su Discord: scadenze e ripetizioni"
 description: "Associa un orario a un task e TTM avvisa il proprietario in tempo: chi lo riceve, i fusi orari, le ripetizioni."
-fonte: 2aa3374b0080
+fonte: e64011d352f2
 ---
 
 Un promemoria trasforma un task in qualcosa che ricorda *a te* e non il contrario. Lo imposti una volta e TTM si occupa degli avvisi. Lo aggiungi con **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" />: nel canale, nella seconda riga sotto la lista; nell'Activity, nel pannello di un task.
@@ -98,9 +98,7 @@ Nel testo di una lista lo stesso promemoria è una data nel tuo fuso orario più
 
 ### Promemoria che non arrivano
 
-Non è arrivato niente? Il proprietario deve accettare i messaggi diretti dai membri di quel server: vedi [Promemoria con messaggio diretto](/docs/known-limits/#reminders-by-direct-message).
-
-Un messaggio diretto può essere rifiutato: in quel caso TTM aspetta alcune ore prima di riprovare con quella persona. Vedi [Promemoria con messaggio diretto](/docs/known-limits/#reminders-by-direct-message).
+Il proprietario deve accettare i messaggi diretti dai membri di quel server. Dopo un rifiuto TTM aspetta 6 ore prima di riprovare con quella persona: vedi [Promemoria con messaggio diretto](/docs/known-limits/#reminders-by-direct-message).
 
 Un ruolo viene avvisato solo se può essere menzionato. Quando succede e che cosa accade con @everyone o con un ruolo eliminato: vedi [Promemoria a un ruolo](/docs/known-limits/#reminders-to-a-role).
 

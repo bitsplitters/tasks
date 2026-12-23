@@ -2,7 +2,7 @@
 title: La lista nel canale
 seoTitle: "Bot Discord per checklist: la lista condivisa"
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede mentre qualcuno la modifica."
-fonte: ec57ee5a3d63
+fonte: 836e3c62a040
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -48,10 +48,10 @@ Questi pulsanti non toccano mai un singolo task: agiscono sull'**intera lista**.
 |  | Pulsante | Che cosa fa |
 | :---: | :--- | :--- |
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Apre la lista nell'Activity, una finestra dentro Discord dove ci lavorate insieme. Vedi [L'Activity](/docs/activity/). |
-| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Aggiornamento<br>in blocco** | Modifica il titolo e l'intera lista come testo, in un unico modulo. Per il proprietario, i tag, il promemoria o il webhook di un solo task usa la [seconda riga](#row-2--acts-on-a-single-task). Vedi [Aggiornamento in blocco](#bulk-update). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Aggiornamento<br>in blocco** | Modifica il titolo e l'intera lista come testo, in un unico modulo. Per il proprietario, i tag, il promemoria o il webhook di un solo task usa la [seconda riga](#row-2--acts-on-a-single-task).
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Pulisci lista** | Rimuove ogni task completato, dopo una conferma. |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Riapri tutti** | Riporta da fare ogni task completato. Puoi anche spostare i loro promemoria a una nuova data. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Altro** | Apre un pannello con le azioni che ti servono meno spesso, in due sezioni: **Info** (l'ultima novità e la guida dentro Discord) e **Azioni** (clonare, scaricare, sigillare o eliminare la lista). Quando la lista è bloccata, la sblocchi da qui. Finché il server ha una novità non aperta, **Altro** è animato: vedi [Che cosa c'è in Altro](#whats-inside-more). |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Altro** | Apre un pannello con le azioni che ti servono meno spesso, in due sezioni: **Info** (l'ultima novità e la guida dentro Discord) e **Azioni** (clonare, scaricare, sigillare o eliminare la lista). Quando la lista è bloccata, la sblocchi da qui. Finché il server ha una novità non aperta, **Altro** è animato. |
 
 ### Aggiornamento in blocco<img class="inline-ic" src="/icons/edit.png" alt="" />
 
@@ -59,7 +59,7 @@ Questi pulsanti non toccano mai un singolo task: agiscono sull'**intera lista**.
 
 - Persone, ruoli e canali compaiono per nome e le date dei promemoria nel tuo fuso orario.
 - Una riga sotto il testo spiega come aggiungere qualcuno di nuovo: vedi [Persone, ruoli e canali per nome](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- Mentre il modulo è aperto, la lista è bloccata per tutti gli altri: vedi [Quando la lista è bloccata](#when-the-list-is-locked).
+- Mentre il modulo è aperto, la lista è bloccata per tutti gli altri.
 
 Se il testo non si può salvare, TTM te lo mostra di nuovo con tutti i problemi: vedi [Quando il testo non si può salvare](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
@@ -83,20 +83,20 @@ Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno 
 
 |  | Pulsante | Che cosa fa |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | L'ultima novità su TTM, in cima. Una riga dice se **tu** l'hai letta (*Da leggere* o *Letta*); sotto ci sono il titolo in grassetto e la prima frase del testo seguita da «…». Non c'è se non ci sono novità. **News** è <span class="c-blue">blu</span> e animata finché non leggi la novità, poi <span class="c-grey">grigia</span> con l'icona ferma. Premila per leggerla in un messaggio che vedi solo tu, come con [`/news`](/docs/commands/#news): per te risulta letta e il server smette di ricevere l'avviso (vedi [Notifica news](/docs/configuration/#news-notification)). La novità successiva ti riporta a *Da leggere*. |
+| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | L'ultima novità su TTM. <span class="c-blue">Blu</span> e animata finché non la leggi, poi <span class="c-grey">grigia</span>. È la stessa di [`/news`](/docs/commands/#news). |
 | <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Guida** | La guida rapida dentro Discord, con un link che torna a questa documentazione. |
 
 **Azioni**
 
 |  | Pulsante | Che cosa fa |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Sblocca** | Solo mentre la lista è bloccata. Mostra chi la sta modificando e riaccende i pulsanti della lista per tutti. Vedi [Quando la lista è bloccata](#when-the-list-is-locked). |
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clona** | Clona la lista in un altro canale, anche mentre la lista è bloccata. Vedi [Opzioni di clonazione](#clone-options). |
+| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Sblocca** | Solo mentre la lista è bloccata. Mostra chi la sta modificando e riaccende i pulsanti della lista per tutti.
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clona** | Clona la lista in un altro canale, anche mentre la lista è bloccata.
 | <img class="inline-ic" src="/icons/download.png" alt="" /> | **Download** | Un file `.txt` della lista, inviato **solo a te**. Vedi [Download](/docs/list-actions/#download). |
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Sigilla** | Conserva nel canale una lista finita come resoconto, senza pulsanti né menu. Vedi [Sigilla](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Elimina** | Elimina la lista **in modo definitivo**. Vedi [Elimina](/docs/list-actions/#delete). |
 
-Sigillare ed eliminare non si possono annullare e il bot ti chiede prima di confermare. Entrambe richiedono *Gestire messaggi* sul canale: lo stesso permesso che ti permette di eliminare a mano il messaggio della lista.
+**Sigilla** ed **Elimina** richiedono *Gestire messaggi* sul canale: lo stesso permesso che ti permette di eliminare a mano il messaggio della lista.
 
 Senza, queste due voci non ci sono. Guida, Clona lista e Download ci sono per tutti e così Sblocca lista quando la lista è bloccata. News c'è per tutti, quando c'è una novità.
 
@@ -144,7 +144,6 @@ Salvare il modulo sblocca la lista. Chiuderlo con **Annulla** o con la ✕ no, p
 
 - Il piè di pagina del pannello non porta la riga sulle novità non lette: la novità è già in cima.
 - Anche il pulsante **Altro** sotto la lista si anima, finché il server ha una novità che nessuno ha aperto. Appena qualcuno del server la apre, il pulsante si ferma, ma solo alla prossima azione su ogni lista: fino ad allora una lista tiene la sua animazione. Se preferisci **Altro** sempre fermo, spegni [Notifica news](/docs/configuration/#news-notification) in `/config app`: la novità resta in cima al pannello.
-- Mentre la lista è bloccata, Sigilla lista ed Elimina lista non ci sono. Chi la sta modificando salverebbe su una lista che non esiste più.
 
 ### Liste bloccate
 

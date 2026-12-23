@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Veja todas as listas do servidor, sele ou exclua as que você já terminou, ou traga de volta uma cuja mensagem foi excluída por engano."
-fonte: 8c08e8f26da9
+fonte: 5c7d087be573
 ---
 
 Execute o comando:
@@ -47,7 +47,7 @@ Publica a lista de novo, no canal original, com o mesmo conteúdo: tarefas, prop
 
 Três coisas que vale saber:
 
-- **o histórico de atividades acompanha a lista.** A mensagem nova reutiliza o mesmo tópico, então o histórico fica onde estava e nada fica órfão;
+- **o histórico acompanha a lista.** A mensagem nova reutiliza o mesmo tópico, então o histórico fica onde estava e nada fica órfão;
 - **a mensagem antiga é removida** se ainda existir. É de propósito: uma mensagem deixada para trás ainda tem botões funcionando. Apertá-los faria o bot reconstruir a lista uma segunda vez, deixando duas listas que se afastam uma da outra;
 - **regenerar conta como trabalhar na lista.** Uma lista que já ocupa uma das vagas do seu plano a mantém. Uma lista sem vaga precisa de uma livre, ou acaba no resumo entre as não realizadas.
 
@@ -60,17 +60,15 @@ Para uma lista que você já terminou, mas quer guardar como registro. A lista *
 - ela libera a vaga dela no seu plano;
 - ela não aparece mais neste painel, porque os dados dela saem do TTM.
 
-O histórico de atividades fica onde está, ao lado da lista ou no [canal do histórico](/docs/configuration/#history-tracking). Selar não pode ser desfeito: se você pode querer reutilizar a lista, baixe-a antes de selá-la.
+O histórico fica onde está, ao lado da lista ou no [canal do histórico](/docs/configuration/#history-tracking). Selar não pode ser desfeito: se você pode querer reutilizar a lista, baixe-a antes de selá-la.
 
 É a mesma selagem que você obtém com **Selar** no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista.
 
 ## Excluir<img class="inline-ic" src="/icons/delete.png" alt="" />
 
-Remove a lista de forma permanente: tarefas, proprietários, tags, lembretes e o histórico de atividades. Um recibo é publicado no canal da lista, e a última linha da timeline registra a exclusão antes de o tópico ser deixado em paz.
+Remove a lista de forma permanente: tarefas, proprietários, tags, lembretes e o histórico. Um recibo é publicado no canal da lista, e a última linha do histórico registra a exclusão antes de o tópico ser deixado em paz.
 
 É a mesma exclusão que você obtém com **Excluir** no painel **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> de uma lista. Use este comando quando a mensagem da lista não está mais lá para clicar.
-
-<div class="callout"><div class="callout-t">Por que o bot não sabe quais listas estão mortas?</div>Distinguir uma lista viva de uma excluída significa perguntar ao Discord sobre cada lista, toda vez que o painel abre. O TTM não faz isso: ele mostra o que existe e dá um link para cada canal, para você olhar por conta própria. Adivinhar a partir do silêncio é exatamente como dados são destruídos por acidente.</div>
 
 ## Limites e casos particulares
 
@@ -90,7 +88,7 @@ As escolhas da página à sua frente ficam no próprio painel, então nunca expi
 
 ### Ao selar
 
-A notificação no canal e a linha na timeline seguem as opções do seu servidor: com as duas desativadas, nada registra quem selou a lista.
+A notificação no canal e a linha no histórico seguem as opções do seu servidor: com as duas desativadas, nada registra quem selou a lista.
 
 Uma lista cuja mensagem não existe mais **não pode ser selada**: não sobrou registro para guardar. Ela aparece no resumo entre as não realizadas, com o motivo, e o resto do bloco roda de qualquer forma. Para removê-la, marque-a em vermelho para **excluí-la**.
 

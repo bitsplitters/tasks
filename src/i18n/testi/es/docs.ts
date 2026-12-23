@@ -1,5 +1,5 @@
 // Los textos de la documentación en español de España: las claves de src/i18n/testi/en/docs.ts.
-export const fonte = 'a4c5bee3d9bf';
+export const fonte = 'ac748600a1fb';
 
 export const testi = {
   titolo: 'Documentación',
@@ -16,6 +16,16 @@ export const testi = {
   // El botón de copiar de los bloques de código: la etiqueta y el aviso tras el clic.
   'copia': 'Copiar',
   'copiato': 'Copiado',
+  'inizi.nome': 'Por dónde empezar',
+  'inizi.lista.t': 'Crea tu primera lista',
+  'inizi.lista.d': 'Añade TTM a tu servidor, escribe las tareas y marca la primera.',
+  'inizi.uso.t': 'Usa una lista en tu canal',
+  'inizi.uso.d': 'Marcar una tarea, quedártela, ponerle un recordatorio: qué hace cada botón.',
+  'inizi.server.t': 'Configura TTM para tu servidor',
+  'inizi.server.d': 'Notificaciones, historial y permisos, con /config.',
+  'passo.nome': 'Página anterior y siguiente',
+  'passo.prima': 'Anterior',
+  'passo.dopo': 'Siguiente',
   'gruppo.inizio': 'Primeros pasos',
   'gruppo.funzioni': 'Funciones',
   'gruppo.funzioni.intro': 'Qué hace cada función y sus reglas. Son las mismas en el canal y en la Activity.',

@@ -32,8 +32,6 @@ A list with more than twenty tasks keeps all of them. On the Free plan, **Bulk u
 
 **Webhooks created during the beta stay.** You can still change or delete them. On the Free plan you can't create new ones.
 
-To free a place: see [What happens to a fourth list](/docs/premium/#what-happens-to-a-fourth-list).
-
 ## The Free plan, after beta
 
 What the Free plan gives every server, and what Premium changes, is in [What Premium unlocks](/docs/premium/). The plans side by side and the prices, before VAT, are on the [Premium page](/premium/).

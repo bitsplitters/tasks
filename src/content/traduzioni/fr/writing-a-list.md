@@ -1,12 +1,10 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: db9e612e428a
+fonte: bd97456714e1
 ---
 
-Cette page est pour quand tu préfères modifier toi-même le texte d'une liste, dans **Mise à jour groupée** dans le salon ou dans **Modifier la liste** dans l'Activity.
-
-Les boutons font les mêmes choses sans erreurs : **Propriétaire**, **Tag**, **Rappel** et **Webhook** écrivent les codes pour toi, et TTM les vérifie au fur et à mesure. Utilise-les d'abord. Le texte sert pour beaucoup de changements d'un coup, ou pour une liste que tu copies d'ailleurs.
+Utilise d'abord les boutons : ils écrivent les codes pour toi. Écris le texte à la main pour changer beaucoup de choses d'un coup, ou pour coller une liste venue d'ailleurs.
 
 Le tiret et les espaces qui font les tâches et les sous-tâches sont dans [Crée ta première liste](/docs/getting-started/#2-create-your-first-list). Le même texte se trouve dans `/creer-liste`, dans **Nouvelle liste** dans l'Activity et dans le fichier que te donne **Télécharger**.
 
@@ -60,7 +58,7 @@ Dans le texte, les personnes, les rôles et les salons s'écrivent par leur nom,
 
 Quand tu enregistres, TTM transforme chaque nom en mention, donc la liste prévient et renvoie comme d'habitude. Quand tu rouvres le formulaire, les noms sont revenus.
 
-La ligne sous le texte, dans le salon et dans l'Activity, renvoie ici pour ajouter une nouvelle personne : voir [Écrire une nouvelle personne](#writing-someone-new).
+La ligne sous le texte, dans le salon et dans l'Activity, renvoie ici pour ajouter une nouvelle personne.
 
 Les liens et les emoji du serveur ont aussi une forme courte : voir [Liens et emoji par leur nom](#links-and-emoji-by-name).
 

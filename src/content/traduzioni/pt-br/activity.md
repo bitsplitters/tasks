@@ -2,10 +2,8 @@
 title: "A Activity"
 seoTitle: "Uma lista de tarefas como Activity do Discord"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: aa0c41bd3703
+fonte: 89db3db3691a
 ---
-
-Experimente o modo Activity: mais fluido e livre dos limites dos canais de texto, ideal para sessões de trabalho mais longas ou colaborativas.
 
 A **Activity** abre uma lista em uma janela dentro do Discord, no computador e no celular. Várias pessoas trabalham nela ao mesmo tempo e veem cada mudança ao vivo. Quando a última pessoa sai, a lista volta para o canal dela com um resumo do que mudou. Ela fala o idioma do seu Discord se o TTM o falar, e inglês caso contrário.
 
@@ -15,7 +13,7 @@ Esta página trata de entrar e sair. Como você trabalha na lista lá dentro: [T
 
 - **De uma lista em um canal** — aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, o primeiro botão sob a lista. Essa lista abre. Veja [Abrir uma lista na Activity](#open-a-list-in-the-activity).
 - **Da barra de mensagens** — em um canal de texto, abra o **Iniciador de apps** do Discord, escolha o Team Tasks Manager e depois **Launch**. Veja [O início do canal](#the-home-of-the-channel).
-- **De uma chamada de voz** — aperte o botão de Atividades da chamada e escolha o Team Tasks Manager. Veja [O início do canal](#the-home-of-the-channel).
+- **De uma chamada de voz** — aperte o botão de Atividades da chamada e escolha o Team Tasks Manager.
 - **De alguém que já está dentro** — aperte **Entrar na Activity** sob a lista, o **Participar** do Discord no perfil da pessoa, ou o convite que ela enviar para você. Veja [Entrar com os outros](#join-the-others).
 
 O Iniciador de apps e a chamada de voz abrem o início do canal, com todas as listas dele: você escolhe uma ali, ou cria uma nova.
@@ -77,7 +75,7 @@ No canto superior direito, aqui e em cada lista, **News** <img class="inline-ic"
 
 A lista também volta 30 segundos depois que a última pessoa sai, inclusive fechando a janela ou bloqueando o celular. **Sair** e **Início** fazem isso na hora.
 
-Depois vem um **resumo**, uma linha por mudança com quem a fez: no canal como diz o seu [Modo de notificação](/docs/configuration/#notification-mode), e completo no tópico do [histórico de atividades](/docs/configuration/#history-tracking). Ele usa o idioma de quem levou a lista para a Activity.
+Depois vem um **resumo**, uma linha por mudança com quem a fez: no canal como diz o seu [Modo de notificação](/docs/configuration/#notification-mode), e completo no tópico do [histórico](/docs/configuration/#history-tracking). Ele usa o idioma de quem levou a lista para a Activity.
 
 ## O que fica no canal
 

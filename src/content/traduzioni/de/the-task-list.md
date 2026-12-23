@@ -2,7 +2,7 @@
 title: "Die Liste im Kanal"
 seoTitle: "Discord-Bot für Checklisten: die geteilte Aufgabenliste"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, während jemand sie bearbeitet."
-fonte: ec57ee5a3d63
+fonte: 836e3c62a040
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -48,10 +48,10 @@ Diese Buttons berühren nie eine einzelne Aufgabe: Sie wirken auf die **ganze Li
 |  | Button | Was er tut |
 | :---: | :--- | :--- |
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Öffnet die Liste in der Activity, einem Fenster in Discord, in dem du gemeinsam mit anderen daran arbeitest. Siehe [Die Activity](/docs/activity/). |
-| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Sammelbearbeitung** | Bearbeitet den Titel und die ganze Liste als Text, in einem Formular. Für den Besitzer, die Tags, die Erinnerung oder den Webhook einer einzelnen Aufgabe nutze die [zweite Reihe](#row-2--acts-on-a-single-task). Siehe [Sammelbearbeitung](#bulk-update). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Sammelbearbeitung** | Bearbeitet den Titel und die ganze Liste als Text, in einem Formular. Für den Besitzer, die Tags, die Erinnerung oder den Webhook einer einzelnen Aufgabe nutze die [zweite Reihe](#row-2--acts-on-a-single-task).
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Liste bereinigen** | Entfernt nach einer Bestätigung jede erledigte Aufgabe. |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Alle wieder öffnen** | Setzt jede erledigte Aufgabe wieder auf offen. Du kannst auch ihre Erinnerungen auf ein neues Datum verschieben. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mehr** | Öffnet ein Panel mit den Aktionen, die du seltener brauchst, in zwei Bereichen: **Infos** (die neueste Neuigkeit und die Anleitung in Discord) und **Aktionen** (die Liste klonen, herunterladen, versiegeln oder löschen). Wenn die Liste gesperrt ist, entsperrst du sie hier. Solange der Server eine ungeöffnete Neuigkeit hat, ist **Mehr** animiert: siehe [Was in Mehr steckt](#whats-inside-more). |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mehr** | Öffnet ein Panel mit den Aktionen, die du seltener brauchst, in zwei Bereichen: **Infos** (die neueste Neuigkeit und die Anleitung in Discord) und **Aktionen** (die Liste klonen, herunterladen, versiegeln oder löschen). Wenn die Liste gesperrt ist, entsperrst du sie hier. Solange der Server eine ungeöffnete Neuigkeit hat, ist **Mehr** animiert. |
 
 ### Sammelbearbeitung<img class="inline-ic" src="/icons/edit.png" alt="" />
 
@@ -59,7 +59,7 @@ Diese Buttons berühren nie eine einzelne Aufgabe: Sie wirken auf die **ganze Li
 
 - Personen, Rollen und Kanäle erscheinen mit Namen und Erinnerungsdaten in deiner Zeitzone.
 - Eine Zeile unter dem Text sagt, wie man jemand Neuen hinzufügt: Siehe [Personen, Rollen und Kanäle mit Namen](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- Solange das Formular offen ist, ist die Liste für alle anderen gesperrt: Siehe [Wenn die Liste gesperrt ist](#when-the-list-is-locked).
+- Solange das Formular offen ist, ist die Liste für alle anderen gesperrt.
 
 Lässt sich der Text nicht speichern, zeigt TTM ihn dir mit allen Problemen wieder an: Siehe [Wenn der Text sich nicht speichern lässt](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
@@ -83,20 +83,20 @@ Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du sel
 
 |  | Button | Was er tut |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | Die neueste Neuigkeit zu TTM, ganz oben. Eine Zeile sagt, ob **du** sie gelesen hast, *Ungelesen* oder *Gelesen*; darunter stehen der Titel fett und der erste Satz des Textes, gefolgt von «…». Gibt es keine Neuigkeit, fehlt der Eintrag. **News** ist <span class="c-blue">blau</span> und animiert, bis du die Neuigkeit liest, danach <span class="c-grey">grau</span> mit stehendem Symbol. Drück darauf, um sie in einer Nachricht zu lesen, die nur du siehst, wie bei [`/news`](/docs/commands/#news): Für dich gilt sie dann als gelesen, und der Server wird nicht mehr an sie erinnert (siehe [Hinweis auf Neuigkeiten](/docs/configuration/#news-notification)). Die nächste Neuigkeit setzt dich wieder auf *Ungelesen*. |
+| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | Die neueste Neuigkeit zu TTM. <span class="c-blue">Blau</span> und animiert, bis du sie liest, danach <span class="c-grey">grau</span>. Dasselbe wie [`/news`](/docs/commands/#news). |
 | <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Anleitung** | Die kurze Anleitung in Discord, mit einem Link zurück zu dieser Dokumentation. |
 
 **Aktionen**
 
 |  | Button | Was er tut |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Entsperren** | Nur solange die Liste gesperrt ist. Es zeigt, wer sie bearbeitet, und schaltet die Buttons der Liste für alle wieder ein. Siehe [Wenn die Liste gesperrt ist](#when-the-list-is-locked). |
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Klonen** | Klont die Liste in einen anderen Kanal, auch wenn die Liste gesperrt ist. Siehe [Klon-Optionen](#clone-options). |
+| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Entsperren** | Nur solange die Liste gesperrt ist. Es zeigt, wer sie bearbeitet, und schaltet die Buttons der Liste für alle wieder ein.
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Klonen** | Klont die Liste in einen anderen Kanal, auch wenn die Liste gesperrt ist.
 | <img class="inline-ic" src="/icons/download.png" alt="" /> | **Herunterladen** | Eine `.txt`-Datei der Liste, **nur an dich** gesendet. Siehe [Herunterladen](/docs/list-actions/#download). |
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Versiegeln** | Behält eine fertige Liste als Protokoll im Kanal, ohne Buttons oder Menüs. Siehe [Versiegeln](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Löschen** | Löscht die Liste **endgültig**. Siehe [Löschen](/docs/list-actions/#delete). |
 
-Versiegeln und Löschen lassen sich nicht rückgängig machen und der Bot bittet dich vorher um Bestätigung. Beide brauchen *Nachrichten verwalten* im Kanal: dieselbe Berechtigung, mit der du die Nachricht der Liste von Hand löschen könntest.
+**Versiegeln** und **Löschen** brauchen *Nachrichten verwalten* im Kanal: dieselbe Berechtigung, mit der du die Nachricht der Liste von Hand löschen könntest.
 
 Ohne sie fehlen diese zwei Einträge. Anleitung, Liste klonen und Herunterladen gibt es für alle, ebenso Liste entsperren, wenn die Liste gesperrt ist. News gibt es ebenfalls für alle, sobald es eine Neuigkeit gibt.
 
@@ -144,7 +144,6 @@ Das Formular zu speichern entsperrt die Liste. Es mit **Abbrechen** oder mit dem
 
 - Die Fußzeile des Panels zeigt die Zeile über ungelesene Neuigkeiten nicht: Die Neuigkeit steht schon ganz oben.
 - Auch der Button **Mehr** unter der Liste ist animiert, solange der Server eine Neuigkeit hat, die niemand geöffnet hat. Sobald jemand auf dem Server sie öffnet, steht der Button wieder still, aber erst bei der nächsten Aktion auf jeder Liste: Bis dahin behält eine Liste ihre Animation. Wenn du **Mehr** lieber immer ruhig hast, schalte [Hinweis auf Neuigkeiten](/docs/configuration/#news-notification) in `/config app` aus: Die Neuigkeit bleibt oben im Panel.
-- Solange die Liste gesperrt ist, fehlen Liste versiegeln und Liste löschen. Wer gerade bearbeitet, würde auf eine Liste speichern, die es nicht mehr gibt.
 
 ### Gesperrte Listen
 

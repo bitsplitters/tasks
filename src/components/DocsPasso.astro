@@ -1,0 +1,25 @@
+---
+/*
+ * In fondo a una pagina della documentazione, la precedente e la successiva nell'ordine del menu. Fuori dall'indice della
+ * ricerca: un titolo qui sarebbe un risultato in più per la pagina sbagliata.
+ */
+import type { Lingua } from '../i18n/lingue.ts';
+import { traduttore } from '../i18n/t.ts';
+
+interface Voce { href: string; titolo: string; lang?: string; }
+interface Props { lingua: Lingua; prima?: Voce; dopo?: Voce; }
+const { lingua, prima, dopo } = Astro.props;
+const testo = traduttore(lingua, 'docs');
+---
+<nav class="docs-passo" aria-label={testo('passo.nome')} data-pagefind-ignore>
+  {prima && (
+    <a class="passo-prima" rel="prev" href={prima.href}>
+      <span class="passo-k">{testo('passo.prima')}</span><span class="passo-t" lang={prima.lang}>{prima.titolo}</span>
+    </a>
+  )}
+  {dopo && (
+    <a class="passo-dopo" rel="next" href={dopo.href}>
+      <span class="passo-k">{testo('passo.dopo')}</span><span class="passo-t" lang={dopo.lang}>{dopo.titolo}</span>
+    </a>
+  )}
+</nav>

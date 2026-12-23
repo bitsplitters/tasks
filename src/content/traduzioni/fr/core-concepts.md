@@ -1,7 +1,7 @@
 ---
 title: "Concepts de base"
 description: "Une liste à deux endroits, le vocabulaire de TTM (tâches, groupes, propriétaires, tags, rappels) et les permissions qu'il demande."
-fonte: a961c9ef50e1
+fonte: 5ebc9755fba9
 ---
 
 Quelques termes reviennent dans toute l'app. Apprends-les une fois et le reste devient clair.
@@ -109,8 +109,8 @@ Quand tu invites le bot, Discord affiche les permissions qu'il demande. Voici à
 | Envoyer des messages | Publier et mettre à jour la liste |
 | Intégrer des liens | Afficher la liste sous forme d'embed |
 | Gérer les messages | Effacer les anciennes notifications du bot, pour que le salon reste lisible |
-| Créer des fils publics | Créer le fil de timeline facultatif : dans le salon de la liste, ou dans le salon de l'historique si tu en as choisi un |
-| Gérer les webhooks | Écrire dans le fil de timeline, dans le même salon |
+| Créer des fils publics | Créer le fil d'historique facultatif : dans le salon de la liste, ou dans le salon de l'historique si tu en as choisi un |
+| Gérer les webhooks | Écrire dans le fil d'historique, dans le même salon |
 | Se connecter | Publier la liste dans le chat d'un salon vocal |
 | Joindre des fichiers | Fournir le téléchargement de la liste |
 | Lire l'historique des messages | Garder la liste synchronisée |

@@ -1,7 +1,7 @@
 ---
 title: FAQ
 description: Domande frequenti — risposte rapide ai problemi più comuni, ognuna con il link alla pagina che la spiega per intero.
-fonte: e7380b1d85de
+fonte: 7f3f6c303cf5
 ---
 
 Trova qui sotto il problema che hai. Ogni risposta è breve e rimanda alla pagina che la spiega per intero. I problemi della lista sono divisi per luogo: [nel canale](#in-the-channel) e [nell'Activity](#in-the-activity).
@@ -106,7 +106,7 @@ Dopo un ricaricamento, **Esci** ti porta ancora fuori dalla lista, ma per un bug
 
 - **Il promemoria va al proprietario del task.** Sei tu solo se il task non aveva un proprietario quando l'hai impostato. Una persona riceve un messaggio diretto, un ruolo riceve una menzione nel canale della lista. Vedi [Le regole](/docs/reminders/#the-rules).
 - **Il proprietario deve consentire i messaggi diretti dai membri del server**, nelle *Impostazioni privacy* del server. Vedi [Promemoria con messaggio diretto](/docs/known-limits/#reminders-by-direct-message).
-- **Il proprietario è un ruolo che non può essere menzionato.** Il promemoria compare nel canale, ma nessuno riceve una notifica. Vedi [Promemoria a un ruolo](/docs/known-limits/#reminders-to-a-role).
+- **Il proprietario è un ruolo che non può essere menzionato.** Il promemoria compare nel canale, ma nessuno riceve una notifica.
 - **Il ruolo proprietario è stato eliminato.** Il promemoria non viene inviato a nessuno. Scegli un altro proprietario per il task. Vedi [Promemoria a un ruolo](/docs/known-limits/#reminders-to-a-role).
 - **TTM non può scrivere nel canale della lista.** Vedi [I permessi che chiede TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
   - Un ruolo che TTM ha creato per più persone: ognuna riceve il promemoria con un messaggio diretto, con il motivo.

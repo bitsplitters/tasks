@@ -100,7 +100,7 @@ week:
   - at: 2027-01-03T20:00
     text: "Der erste Check-in kommt als Antwort auf die Liste in #ziele an und erwähnt @Owls: Alle vier werden benachrichtigt. Darunter sagt jeder, was diese Woche vorangekommen ist. Nächsten Sonntag kommt er von selbst wieder."
     card: { kind: reminder, task: "5" }
-fonte: b47bc4179339
+fonte: 16bc27b770c6
 ---
 
 ## Beim nächsten Mal
@@ -129,4 +129,4 @@ Eine Erinnerung geht an den Besitzer ihrer Aufgabe. Der Check-in gehört @Owls, 
 
 ### Kann Priya „Ein Buch pro Monat lesen“ abhaken?
 
-Nein: Ein Tag sagt, wer dabei ist, nicht, wer abhaken darf. Das Ziel gehört Mia und sie hakt es im Dezember ab. Um ein Ziel zu teilen, gib es mit **Besitzer** an mehrere Personen: TTM erstellt eine Rolle für sie und macht sie zum Besitzer. Ein Besitzer aus mehreren Personen ist eine [Premium](/premium/)-Funktion, während der Beta für jeden Server freigeschaltet. Siehe [Besitzer und Tags](/docs/owners-and-tags/).
+Nein: Ein Tag sagt, wer dabei ist, nicht, wer abhaken darf. Das Ziel gehört Mia und sie hakt es im Dezember ab. Um ein Ziel zu teilen, gib es mit **Besitzer** an mehrere Personen: TTM erstellt eine Rolle für sie und macht sie zum Besitzer. Auch das ist [Premium](/premium/). Siehe [Besitzer und Tags](/docs/owners-and-tags/).

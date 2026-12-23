@@ -6,9 +6,9 @@ group: Getting started
 order: 1
 ---
 
-Team Tasks Manager (TTM) lets your team share and manage tasks **without leaving Discord**. This page takes you from zero to a working list: create it, tick a task, set a reminder.
+Team Tasks Manager (TTM) lets your team share and manage tasks **without leaving Discord**. This page takes you from zero to a working list: create it, tick a task, set a reminder. Prefer a video? [The tutorial](/videos/to-do-list-in-discord/) shows the same steps in 84 seconds.
 
-<div class="callout"><div class="callout-t">Every feature is unlocked during the beta</div>Every feature is unlocked, for every server. Where these pages mention the Free plan or Premium, it applies only after the beta — see <a href="/docs/beta/">How the beta works</a>.</div>
+<div class="callout"><div class="callout-t">Every feature is unlocked during the beta</div>The Free plan and Premium limits on these pages start only after it: see <a href="/docs/beta/">How the beta works</a>.</div>
 
 ## 1. Invite the bot
 
@@ -80,7 +80,7 @@ Now pick where to work on it. The list is the same in both places, and it is [in
 
 Under the list there is the **check selector**, a drop-down menu that says *Tick a task*, and two rows of buttons. Open the menu and pick a task: its box changes from <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> to <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" />, and the list updates for everyone. Pick it again to reopen it.
 
-Ticking a group ticks its subtasks too. Depending on your [settings](/docs/configuration/), TTM may also post a short notice under the list and record the change in a timeline thread.
+Ticking a group ticks its subtasks too. Depending on your [settings](/docs/configuration/), TTM may also post a short notice under the list and record the change in a history thread.
 
 <div class="callout"><div class="callout-t">Can't tick a task?</div>Every button in the second row must be <strong>off</strong>: if one is blue or red, picking a task applies that button's action instead. And a task with an owner can be ticked only by its owner, and by whoever has <em>Manage messages</em> on the channel.</div>
 

@@ -1,12 +1,10 @@
 ---
 title: "Editando uma lista à mão"
 description: "Edite uma lista escrevendo o texto dela, para mudar muitas coisas de uma vez ou colar uma lista de outro lugar. Para todo o resto, use os botões, que são mais simples e evitam erros."
-fonte: db9e612e428a
+fonte: bd97456714e1
 ---
 
-Esta página é para quando você prefere mudar o texto de uma lista por conta própria, em **Atualização em bloco** no canal ou em **Editar a lista** na Activity.
-
-Os botões fazem as mesmas coisas sem erros: **Proprietário**, **Tag**, **Lembrete** e **Webhook** escrevem os códigos para você, e o TTM os confere enquanto você avança. Use-os primeiro. O texto serve para muitas mudanças de uma vez ou para uma lista que você copia de outro lugar.
+Use primeiro os botões: eles escrevem os códigos para você. Escreva o texto à mão para mudar muitas coisas de uma vez ou para colar uma lista de outro lugar.
 
 O traço e os espaços que formam tarefas e subtarefas estão em [Crie sua primeira lista](/docs/getting-started/#2-create-your-first-list). O mesmo texto está no `/criar-lista`, em **Nova lista** na Activity e no arquivo que o **Download** entrega.
 
@@ -60,7 +58,7 @@ No texto, pessoas, cargos e canais se escrevem pelo nome, como o Discord os most
 
 Ao salvar, o TTM transforma cada nome em uma menção, então a lista avisa e vincula como de costume. Quando você abre o formulário de novo, os nomes voltam.
 
-A linha sob o texto, no canal e na Activity, leva até aqui para adicionar alguém novo: veja [Escrevendo alguém novo](#writing-someone-new).
+A linha sob o texto, no canal e na Activity, leva até aqui para adicionar alguém novo.
 
 Links e emojis do servidor também têm uma forma curta: veja [Links e emojis pelo nome](#links-and-emoji-by-name).
 

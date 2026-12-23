@@ -28,7 +28,7 @@ One click and the task is ticked, for everyone:
 One click and the list opens in the Activity, where your team works together:
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="The list in the channel, with the pointer on Activity, the first button under it. Then the Activity window with the same list: a box to tap for each task, the two people in the list at the top and, under the list, its buttons and the reminder to leave with Exit." />
+  <img alt="The list in the channel, with the pointer on Activity, the first button under it. Then the Activity window with the same list: a box to tap for each task and, under the list, its buttons and the reminder to leave with Exit." />
 </picture>
 
 See it before you install anything: [the demo](/#two-ways) is the real interface, right on our home page.

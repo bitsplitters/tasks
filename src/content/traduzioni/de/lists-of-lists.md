@@ -1,7 +1,7 @@
 ---
 title: "Liste von Listen im Kanal"
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: 0261578cc97b
+fonte: d50b72f8357e
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](/docs/activity-lists-of-lists/) ordnest du sie an, indem du die Zeilen ziehst.
@@ -66,7 +66,7 @@ Der Balken unten zählt die erledigten Aufgaben aller Listen gegen ihre Gesamtza
 
 ## Sie aktualisiert sich nicht von selbst
 
-Im Kanal zeigt eine Liste von Listen die Listen so, wie sie beim Zeichnen waren. Eine Liste, die danach abgehakt, umbenannt oder gelöscht wird, erscheint unverändert, bis jemand **Aktualisieren** drückt. Jede Liste von Listen bei jeder Änderung neu zu zeichnen, würde Anfragen verbrauchen, die Discord für den ganzen Bot begrenzt, über alle seine Server.
+Im Kanal zeigt eine Liste von Listen die Listen so, wie sie beim Zeichnen waren. Eine Liste, die danach abgehakt, umbenannt oder gelöscht wird, erscheint unverändert, bis jemand **Aktualisieren** drückt.
 
 In der Activity dagegen aktualisiert sie sich von selbst: siehe [Sie aktualisiert sich von selbst](/docs/activity-lists-of-lists/#it-updates-by-itself).
 

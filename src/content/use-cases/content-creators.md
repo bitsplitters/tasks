@@ -107,4 +107,4 @@ A notification mentions whoever gets a task from someone else. Sam got Leo's tas
 
 ### Can the premiere's reminder come earlier, or twice?
 
-The reminder comes at the date you give it, so one hour before means 5 PM. To ping the mods twice, an hour before and ten minutes before, make it repeat: from 5 PM, every 50 minutes, two times in all. Repeating reminders are a [Premium](/premium/) feature, unlocked for every server during the beta. See [Repeating reminders](/docs/reminders/#repeating-reminders).
+The reminder comes at the date you give it, so one hour before means 5 PM. To ping the mods twice, an hour before and ten minutes before, make it repeat: from 5 PM, every 50 minutes, two times in all. This is [Premium](/premium/) too. See [Repeating reminders](/docs/reminders/#repeating-reminders).
