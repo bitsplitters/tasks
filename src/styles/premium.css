@@ -109,7 +109,6 @@
 /* La spunta è decorativa: il testo alternativo vuoto (dopo la barra) la toglie agli screen reader dove è supportato. */
 .p-list li::before { content: "\2713"; content: "\2713" / ""; flex: none; font-weight: 700; color: var(--muted); }
 .p-card-premium .p-list li::before { color: var(--accent-text); }
-.p-card .btn { display: block; text-align: center; padding-block: .75em; font-size: .9rem; }
 /* La fascia della beta, in testa alla card: piena d'ambra come il pulsante, perché si legga prima del prezzo. */
 .p-included {
   margin: 0; padding: .6rem .9rem; border-radius: 10px; background: var(--accent); color: var(--on-accent);

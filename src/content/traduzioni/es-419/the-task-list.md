@@ -2,7 +2,7 @@
 title: "La lista en el canal"
 seoTitle: "Bot de checklist para Discord: la lista de tareas compartida"
 description: "El mensaje de la lista en un canal de Discord: el selector de marcado, la primera fila de botones, Más y qué pasa mientras alguien la edita."
-fonte: ec57ee5a3d63
+fonte: 836e3c62a040
 ---
 
 Cuando una lista existe, TTM muestra un **selector de marcado** y **dos filas de botones** debajo. Casi nada aquí necesita un comando: basta con hacer clic. La primera fila actúa sobre toda la lista y se explica aquí. La segunda actúa sobre una sola tarea: consulta [Editar una tarea en el canal](/docs/channel-tasks/).
@@ -48,10 +48,10 @@ Estos botones nunca tocan una sola tarea: actúan sobre **toda la lista**. Qué 
 |  | Botón | Qué hace |
 | :---: | :--- | :--- |
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Abre la lista en la Activity, una ventana dentro de Discord donde trabajan en ella juntos. Consulta [La Activity](/docs/activity/). |
-| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Actualización<br>en bloque** | Edita el título y toda la lista como texto, en un único formulario. Para el propietario, las etiquetas, el recordatorio o el webhook de una sola tarea, usa la [segunda fila](#row-2--acts-on-a-single-task). Consulta [Actualización en bloque](#bulk-update). |
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Actualización<br>en bloque** | Edita el título y toda la lista como texto, en un único formulario. Para el propietario, las etiquetas, el recordatorio o el webhook de una sola tarea, usa la [segunda fila](#row-2--acts-on-a-single-task).
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Limpiar lista** | Quita todas las tareas completadas, tras una confirmación. |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Reabrir todo** | Devuelve a pendientes todas las tareas completadas. También puedes mover sus recordatorios a una nueva fecha. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Más** | Abre un panel con las acciones que necesitas menos a menudo, en dos secciones: **Info** (la última novedad y la guía dentro de Discord) y **Acciones** (clonar, descargar, sellar o eliminar la lista). Cuando la lista está bloqueada, se desbloquea desde aquí. Mientras el servidor tiene una novedad sin abrir, **Más** está animado: consulta [Qué hay dentro de Más](#whats-inside-more). |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Más** | Abre un panel con las acciones que necesitas menos a menudo, en dos secciones: **Info** (la última novedad y la guía dentro de Discord) y **Acciones** (clonar, descargar, sellar o eliminar la lista). Cuando la lista está bloqueada, se desbloquea desde aquí. Mientras el servidor tiene una novedad sin abrir, **Más** está animado. |
 
 ### Actualización en bloque<img class="inline-ic" src="/icons/edit.png" alt="" />
 
@@ -59,7 +59,7 @@ Estos botones nunca tocan una sola tarea: actúan sobre **toda la lista**. Qué 
 
 - Las personas, los roles y los canales aparecen por su nombre, y las fechas de los recordatorios en tu zona horaria.
 - Una línea bajo el texto explica cómo agregar a alguien nuevo: consulta [Personas, roles y canales por su nombre](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- Mientras el formulario está abierto, la lista está bloqueada para todos los demás: consulta [Cuando la lista está bloqueada](#when-the-list-is-locked).
+- Mientras el formulario está abierto, la lista está bloqueada para todos los demás.
 
 Si el texto no se puede guardar, TTM te lo muestra de nuevo con todos los problemas: consulta [Cuando el texto no se puede guardar](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
@@ -83,20 +83,20 @@ Discord permite cinco botones por fila, así que las acciones que necesitas meno
 
 |  | Botón | Qué hace |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | La última novedad sobre TTM, arriba del todo. Una línea dice si **tú** la leíste, *Sin leer* o *Leída*, y debajo van el título en negrita y la primera frase del texto, seguida de «…». Si no hay novedades, la entrada no aparece. **News** está <span class="c-blue">azul</span> y animado hasta que lees la novedad, y <span class="c-grey">gris</span> con el icono quieto después. Presiónala para leerla en un mensaje que solo ves tú, como con [`/news`](/docs/commands/#news): para ti cuenta como leída, y el servidor deja de recibir el aviso (consulta [Aviso de novedades](/docs/configuration/#news-notification)). La novedad siguiente te devuelve a *Sin leer*. |
+| <img class="inline-ic" src="/icons/news.png" alt="" /> | **News** | La última novedad sobre TTM. <span class="c-blue">Azul</span> y animado hasta que la lees, <span class="c-grey">gris</span> después. La misma que en [`/news`](/docs/commands/#news). |
 | <img class="inline-ic" src="/icons/doc.png" alt="" /> | **Guía** | La guía rápida dentro de Discord, con un enlace de vuelta a esta documentación. |
 
 **Acciones**
 
 |  | Botón | Qué hace |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Desbloquear** | Solo mientras la lista está bloqueada. Muestra quién la está editando y vuelve a encender los botones de la lista para todos. Consulta [Cuando la lista está bloqueada](#when-the-list-is-locked). |
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clonar** | Clona la lista en otro canal, incluso mientras la lista está bloqueada. Consulta [Opciones de clonación](#clone-options). |
+| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Desbloquear** | Solo mientras la lista está bloqueada. Muestra quién la está editando y vuelve a encender los botones de la lista para todos.
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clonar** | Clona la lista en otro canal, incluso mientras la lista está bloqueada.
 | <img class="inline-ic" src="/icons/download.png" alt="" /> | **Descargar** | Un archivo `.txt` de la lista, enviado **solo a ti**. Consulta [Descargar](/docs/list-actions/#download). |
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Sellar** | Conserva en el canal una lista terminada como registro, sin botones ni menús. Consulta [Sellar](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Eliminar** | Elimina la lista **de forma permanente**. Consulta [Eliminar](/docs/list-actions/#delete). |
 
-Sellar y eliminar no se pueden deshacer, y el bot te pide confirmación antes. Las dos necesitan *Gestionar mensajes* en el canal: el mismo permiso que te permite eliminar a mano el mensaje de la lista.
+**Sellar** y **Eliminar** necesitan *Gestionar mensajes* en el canal: el mismo permiso que te permite eliminar a mano el mensaje de la lista.
 
 Sin él, esas dos entradas no aparecen. Guía, Clonar lista y Descargar están para todos, y también Desbloquear lista cuando la lista está bloqueada. News también está para todos, mientras haya una novedad.
 
@@ -144,7 +144,6 @@ Guardar el formulario desbloquea la lista. Cerrarlo con **Cancelar** o con la �
 
 - El pie del panel no lleva la línea de las novedades sin leer: la novedad ya está arriba.
 - El botón **Más** bajo la lista también se anima, mientras el servidor tiene una novedad que nadie abrió. En cuanto alguien del servidor la abre, el botón se queda quieto, pero solo en la próxima acción sobre cada lista: hasta entonces, una lista conserva su animación. Si prefieres **Más** siempre quieto, desactiva [Aviso de novedades](/docs/configuration/#news-notification) en `/config app`: la novedad sigue arriba en el panel.
-- Mientras la lista está bloqueada, Sellar lista y Eliminar lista no aparecen. Quien la está editando guardaría sobre una lista que ya no existe.
 
 ### Listas bloqueadas
 

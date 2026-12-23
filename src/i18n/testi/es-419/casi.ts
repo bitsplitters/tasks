@@ -1,11 +1,11 @@
 // Los textos de los casos de uso en español de América Latina: las claves de src/i18n/testi/en/casi.ts.
-export const fonte = '1596478237ae';
+export const fonte = '92e97d42b1bf';
 
 export const testi = {
   'indice.title': 'Casos de uso de gestión de tareas en Discord — Team Tasks Manager',
   'indice.h1': 'Cómo organizan su semana los equipos de Discord con TTM',
   'indice.sottotitolo':
-    'Seis equipos, una semana cada uno. Mira su lista, quién es propietario de qué, los recordatorios que les llegan y qué se dispara cuando se completa una tarea.',
+    '{n} equipos, una semana cada uno. Mira su lista, quién es propietario de qué, los recordatorios que les llegan y qué se dispara cuando se completa una tarea.',
   'indice.vedi': 'Ver los ejemplos',
   'indice.tuo.titolo': 'Hazlo tuyo',
   'indice.tuo.testo':

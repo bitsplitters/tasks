@@ -4,6 +4,7 @@ seoTitle: "Bot de Discord para gerenciar guildas: noites de raid e tarefas do cl
 name: "Guildas e clãs"
 description: "A semana de uma guilda em torno da noite de raid: um lembrete que se repete toda quarta por meses, testes de recrutas feitos em sequência e uma planilha de escalação que se preenche sozinha pelo Make e pelo Google Sheets."
 highlights: "Um lembrete recorrente em dias, testes feitos um depois do outro, um webhook para o Make e o Google Sheets, variáveis livres, Reabrir tudo com uma nova data."
+result: "A guilda chega à noite de raid com a escalação pronta."
 intro: |
   A Ava lidera a **Ember Vanguard**, uma guilda de raids com cerca de sessenta jogadores. O Leo lidera os raids, toda quarta às 20h. Os oficiais recrutam, e cada recruta joga um raid de teste antes de entrar. Os membros jogam dos dois lados do Atlântico. Esta é a semana da guilda, de segunda, 7, a domingo, 13 de dezembro de 2026.
 order: 5
@@ -81,7 +82,7 @@ week:
     card: { kind: webhook, webhook: Planilha da escalação, task: "5", by: "11859044175621002" }
   - at: 2026-12-10T21:30
     text: "O Thorn joga um segundo teste na quinta, com um grupo menor. O Leo o marca: mais uma linha na planilha."
-fonte: 0d0a1a51d2e4
+fonte: 5123c3815cb6
 ---
 
 ## Na próxima vez

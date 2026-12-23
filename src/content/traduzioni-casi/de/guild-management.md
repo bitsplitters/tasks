@@ -4,6 +4,7 @@ seoTitle: "Discord-Bot zur Gildenverwaltung: Raid-Nächte und Clan-Aufgaben"
 name: Gilden und Clans
 description: "Die Woche einer Gilde rund um die Raid-Nacht: eine Erinnerung, die sich monatelang jeden Mittwoch wiederholt, die Probe-Raids der Rekruten nacheinander und eine Aufstellungstabelle, die sich mit Make und Google Sheets von selbst füllt."
 highlights: "Eine wiederkehrende Erinnerung in Tagen, nacheinander absolvierte Proben, ein Webhook zu Make und Google Sheets, freie Variablen, Alle wieder öffnen mit neuem Datum."
+result: "Die Gilde geht mit fertiger Aufstellung in die Raid-Nacht."
 intro: |
   Ava führt **Ember Vanguard**, eine Raid-Gilde mit etwa sechzig Spielern. Leo leitet die Raids, jeden Mittwoch um 20 Uhr. Die Offiziere rekrutieren, und jeder Rekrut spielt einen Probe-Raid, bevor er aufgenommen wird. Die Mitglieder spielen von beiden Seiten des Atlantiks aus. Das ist die Woche der Gilde von Montag, 7., bis Sonntag, 13. Dezember 2026.
 order: 5
@@ -81,7 +82,7 @@ week:
     card: { kind: webhook, webhook: Aufstellungstabelle, task: "5", by: "11859044175621002" }
   - at: 2026-12-10T21:30
     text: "Thorn spielt am Donnerstag eine zweite Probe, mit einer kleineren Gruppe. Leo hakt sie ab: eine weitere Zeile in der Tabelle."
-fonte: 0d0a1a51d2e4
+fonte: 5123c3815cb6
 ---
 
 ## Beim nächsten Mal

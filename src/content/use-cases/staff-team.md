@@ -4,6 +4,7 @@ seoTitle: "Discord Staff Management Bot: Tasks for Your Mod Team"
 name: Staff and mod team
 description: "A moderation team's week in one list: owned by a role, a meeting reminder that repeats, two new helpers sharing a task, and an announcement when the rules change."
 highlights: "A role as owner, the refusal for who isn't one, a role TTM creates for two people, a recurring reminder, a webhook with a free variable, the history thread."
+result: "Every mod knows what is theirs, and nobody misses the meeting."
 intro: |
   Ava leads the moderators of **Lumen Lounge**, a server of about 4,000 members. The staff's jobs repeat every week, and two new helpers, Kai and Zoe, start on Monday. This is the team's first week with TTM, from Monday 7 to Sunday 13 December 2026.
 order: 2
@@ -57,13 +58,13 @@ webhooks:
     setup: |
       Open the settings of #announcements, then *Integrations → Webhooks → New Webhook*. Name it «Lumen Staff» and press **Copy Webhook URL**: that's the URL above. Keep it secret, like a password.
 
-      The body doesn't say what changed: `{{change}}` does, from the free variable written in the task, `{{change=…}}`. Next time the rules change, the moderator writes the new change in the task with **Content**, and the same webhook says it. `allowed_mentions` with an empty `parse` keeps the message from pinging anyone.
+      The body doesn't say what changed: `{{change}}` does, from the free variable written in the task, `{{change=…}}`. Next time the rules change, the moderator writes the new change in the task with **Bulk update**, and the same webhook says it. `allowed_mentions` with an empty `parse` keeps the message from pinging anyone.
 settings:
   - setting: Notification mode
-    choice: Keep last only
+    choice: Delete all notifications except the last one
     why: "#staff is where the team talks. Only the latest notification stays under the list, so the conversation stays readable."
   - setting: History tracking
-    choice: On
+    choice: Next to each list
     why: "The thread of the list keeps one line per action, with who did it: Ava reads the week there, not in the channel."
   - setting: Keep the state after a selection
     choice: On
@@ -79,7 +80,7 @@ week:
   - at: 2026-12-07T09:00
     text: "Ava writes the week's list in #staff with `/create-list`, without owners."
   - at: 2026-12-07T09:10
-    text: "Ava picks @Moderators in the menu under **Owner**, then the tasks one after the other. With *Keep the state after a selection*, **Owner** stays blue between them, so each task takes the role in one click. Each notification mentions @Moderators; with *Keep last only*, only the last stays."
+    text: "Ava picks @Moderators in the menu under **Owner**, then the tasks one after the other. With *Keep the state after a selection*, **Owner** stays blue between them, so each task takes the role in one click. Each notification mentions @Moderators; with *Delete all notifications except the last one*, only the last stays."
   - at: 2026-12-07T10:30
     text: "Ava gives «Shadow a moderator for a day» to Kai and Zoe together: she picks both in the menu. TTM creates the role **TTM1**, gives it to the two of them and makes it the owner. The notification mentions the role, so both are notified. An owner of several people is a [Premium](/premium/) feature, unlocked for every server during the beta."
     card: { kind: notice, type: assigned, by: "11829044175621001", task: "6" }

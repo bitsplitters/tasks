@@ -4,6 +4,7 @@ seoTitle: "Discord Bot for Content Creators: Your Video Pipeline"
 name: Content creators
 description: "A video a week with an editor and a thumbnail artist: a deadline reminder that follows the work when someone is away, the mods' ping before the premiere and the new video announced by a webhook."
 highlights: "Tasks given to someone else, a reminder that follows its new owner, a review owned by two people, a mailto link, a webhook that announces the video, Clone for the next video."
+result: "A new video every week, even when someone is away."
 intro: |
   Mia makes a video a week for her channel. Leo edits, Sam draws the thumbnails, and the server's mods run the chat during the premiere. This week's video is about a tiny desk she built in a weekend. The list lives in #production, from Monday 7 to Sunday 13 December 2026, with the premiere on Saturday at 6 PM.
 order: 6
@@ -50,7 +51,7 @@ webhooks:
     setup: |
       Open the settings of #announcements, then *Integrations → Webhooks → New Webhook*. Name it «Mia Makes», give it the channel's picture and press **Copy Webhook URL**: that's the URL above. Keep it secret, like a password.
 
-      The link comes from the task: `{{video}}` reads the free variable `{{video=…}}`. Mia writes the link with **Content** once YouTube gives it to her, before the premiere. Next week she changes the title in the body with `/config webhook action:modify`, or moves it into the task too, as `{{title=…}}`.
+      The link comes from the task: `{{video}}` reads the free variable `{{video=…}}`. Mia writes the link with **Bulk update** once YouTube gives it to her, before the premiere. Next week she changes the title in the body with `/config webhook action:modify`, or moves it into the task too, as `{{title=…}}`.
 settings:
   - setting: Tips
     choice: Off
@@ -106,4 +107,4 @@ A notification mentions whoever gets a task from someone else. Sam got Leo's tas
 
 ### Can the premiere's reminder come earlier, or twice?
 
-The reminder comes at the date you give it, so one hour before means 5 PM. To ping the mods twice, an hour before and ten minutes before, make it repeat: from 5 PM, every 50 minutes, two times in all. Repeating reminders are a [Premium](/premium/) feature, unlocked for every server during the beta. See [Repeating reminders](/docs/reminders/#repeating-reminders).
+The reminder comes at the date you give it, so one hour before means 5 PM. To ping the mods twice, an hour before and ten minutes before, make it repeat: from 5 PM, every 50 minutes, two times in all. This is [Premium](/premium/) too. See [Repeating reminders](/docs/reminders/#repeating-reminders).

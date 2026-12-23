@@ -15,6 +15,7 @@
 // aspetterebbe il foglio, fermando la pagina prima dell'articolo.
 import type { Lingua } from '../i18n/lingue.ts';
 import { t } from '../i18n/t.ts';
+import NessunRisultato from './mascotte/NessunRisultato.astro';
 
 interface Props {
   class?: string;
@@ -22,17 +23,20 @@ interface Props {
 }
 const { class: classe, lingua } = Astro.props;
 const segnaposto = t(lingua, 'comune.ricerca.segnaposto');
+// Il pulsante che svuota la ricerca: in italiano Pagefind lo chiama «Cancella la cronologia».
+const svuota = t(lingua, 'comune.ricerca.svuota');
 ---
 {import.meta.env.PROD && (
   <>
     <div class:list={['docs-search', classe]} id="docs-search"></div>
-    <script is:inline define:vars={{ segnaposto }}>
+    <NessunRisultato />
+    <script is:inline define:vars={{ segnaposto, svuota }}>
       window.addEventListener('DOMContentLoaded', () => {
         new PagefindUI({
           element: '#docs-search',
           showImages: false,
           showSubResults: true,
-          translations: { placeholder: segnaposto },
+          translations: { placeholder: segnaposto, clear_search: svuota },
         });
       });
     </script>

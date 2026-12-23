@@ -1,6 +1,6 @@
 // Os textos comuns em português do Brasil: as chaves de src/i18n/testi/en/comune.ts. `fonte` é a impressão digital do
 // inglês traduzido (npm run traduzioni -- --firma).
-export const fonte = '801f9bafdd71';
+export const fonte = '42080f6ad134';
 
 export const testi = {
   'nav.label': 'Site',
@@ -10,6 +10,12 @@ export const testi = {
   'nav.premium': 'Premium',
   'nav.beta': 'Beta',
   'nav.note': 'Versões',
+  'piede.sito': 'Páginas do site',
+  'piede.docs': 'Documentação',
+  'piede.guida': 'Como fazer uma lista de tarefas no Discord',
+  'piede.video': 'Tutorial em vídeo',
+  'piede.community': 'Comunidade',
+  'piede.legali': 'Informações legais',
   'piede.terms': 'Termos',
   'piede.privacy': 'Privacidade',
   'piede.gdpr': 'GDPR',
@@ -20,6 +26,7 @@ export const testi = {
   'tema.scuro': 'Mudar para o tema escuro',
   'selettore.label': 'Idioma: {nome}',
   'ricerca.segnaposto': 'Pesquisar em português',
+  'ricerca.svuota': 'Limpar',
   'anteprima.descrizione':
     'O Team Tasks Manager leva a coordenação de tarefas para dentro do Discord: listas compartilhadas, lembretes e cargos, sem sair do seu servidor.',
   'anteprima.card': 'Team Tasks Manager: coordene sua equipe onde ela já conversa.',
@@ -29,6 +36,7 @@ export const testi = {
   'anteprima.leggi': 'Ler o guia',
   'cta.aggiungi': 'Adicionar ao Discord',
   'cta.inizia': 'Começar',
+  'cta.demo': 'Testar a demo',
   'cta.discord': 'Entrar no servidor do Discord',
   'cta.finale': 'Adicione o TTM ao seu servidor e crie sua primeira lista com um único comando.',
   'link.esterno': ' (abre em uma nova aba)',

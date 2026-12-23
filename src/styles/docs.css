@@ -178,11 +178,46 @@
 .prose-confronto thead th:nth-child(2) {
   background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-text);
 }
+/* Le tabelle con tre colonne o più, a schede dove non ci stanno (src/lib/rehype-tabelle.mjs scrive le classi e
+   `data-col`). La query guarda l'articolo, non la finestra: accanto alla barra laterale è stretto anche sul tablet.
+   Il confronto con gli altri bot ha cinque colonne e passa alle schede prima. */
+.prose:not(.d-index) { container: prosa / inline-size; }
+@container prosa (max-width: 34rem) {
+  .prose:not(.prose-confronto) table.schede thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .prose:not(.prose-confronto) table.schede td[data-col]::before {
+    content: attr(data-col); display: block; font-size: .85rem; font-weight: 650; color: var(--muted);
+  }
+  .prose:not(.prose-confronto) table.schede td.sc-vuota { display: none; }
+  .prose:not(.prose-confronto) table.schede { width: auto; overflow: visible; border: 0; border-radius: 0; }
+  .prose:not(.prose-confronto) table.schede :is(tbody, td) { display: block; }
+  .prose:not(.prose-confronto) table.schede tr {
+    display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .6rem; padding: 1rem 0; border-top: 1px solid var(--line-2);
+  }
+  .prose:not(.prose-confronto) table.schede td { flex: 1 1 100%; min-width: 0; padding: 0; border: 0; white-space: normal; text-align: left; }
+  .prose:not(.prose-confronto) table.schede td.sc-icona { order: -2; flex: none; }
+  .prose:not(.prose-confronto) table.schede td:has(> img.inline-ic:only-child) { text-align: left; }
+  .prose:not(.prose-confronto) table.schede td.sc-titolo { order: -1; flex: 1 1 0; font-weight: 650; color: var(--text); }
+}
+@container prosa (max-width: 44rem) {
+  .prose-confronto table.schede thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .prose-confronto table.schede td[data-col]::before { content: attr(data-col); display: block; margin-bottom: .15rem; font-size: .85rem; font-weight: 650; }
+  .prose-confronto table.schede { width: auto; overflow: visible; border: 0; border-radius: 0; }
+  .prose-confronto table.schede :is(tbody, tr, td) { display: block; }
+  .prose-confronto table.schede tr { padding: 0 0 1.5rem; }
+  .prose-confronto table.schede td { min-width: 0; padding: .3rem 0; border: 0; }
+  .prose-confronto table.schede td.sc-titolo { padding: 0 0 .5rem; font-size: 1.1rem; }
+  .prose-confronto table.schede td:nth-child(2) {
+    margin-bottom: .4rem; padding: .8rem 1rem; border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); border-radius: 10px;
+  }
+  .prose-confronto table.schede td:nth-child(2)::before { color: var(--accent-text); }
+  /* Gli altri bot su una riga ciascuno: il nome a sinistra, la risposta accanto. */
+  .prose-confronto table.schede td:nth-child(n+3) { position: relative; padding-left: calc(9.5rem + 1rem); }
+  .prose-confronto table.schede td:nth-child(n+3)::before { position: absolute; left: 1rem; width: 8.5rem; margin: 0; line-height: inherit; }
+}
 .prose-confronto td code { white-space: nowrap; }
 .prose-confronto p:has(> small) { font-size: .82rem; line-height: 1.55; color: var(--muted); }
 .prose-confronto p > small { font-size: inherit; }
 .prose-confronto .cta { margin: 2rem 0 1.5rem; }
-.prose-confronto .cta .btn { display: inline-block; font-size: .95rem; padding: .7em 1.3em; }
 
 /* I riquadri: la regola di base sta in global.css, qui solo lo spazio attorno. */
 .prose .callout { margin: 1.75rem 0; }
@@ -281,6 +316,15 @@
 .prose .screen-steps { display: block; margin: 1.2rem 0; }
 .prose .screen-steps img { display: block; max-width: 100%; height: auto; }
 
+/* La pagina prima e quella dopo, in fondo all'articolo. Affiancate anche quando ce n'è una sola: ognuna dal suo lato. */
+.docs-passo { display: grid; gap: .75rem; margin-top: 4rem; }
+@container prosa (min-width: 30rem) {
+  .docs-passo { grid-template-columns: 1fr 1fr; }
+  .passo-dopo { grid-column: 2; text-align: right; }
+}
+.passo-k { display: block; font-size: .85rem; color: var(--muted); }
+.passo-t { display: block; margin-top: .15rem; font-weight: 700; font-stretch: 105%; line-height: 1.35; color: var(--text); text-wrap: balance; }
+.docs-passo a:hover .passo-t { color: var(--accent-text); }
 /* ── L'indice ────────────────────────────────────────────────────────────────────────────────────────── */
 /* La ricerca sotto il sottotitolo, poi una sezione per gruppo. Le pagine sono un elenco: tutta la voce è il link, col
    titolo sopra e la descrizione sotto. Due colonne quando l'articolo è largo almeno 640 px: la query guarda
@@ -288,9 +332,21 @@
 .prose.d-index { max-width: none; container: d-index / inline-size; }
 .prose.d-index > :is(h1, .subtitle) { max-width: 40rem; }
 .d-search { max-width: 32rem; margin: -1.25rem 0 1rem; }
+.d-search + .mx-vuota { max-width: 32rem; }
 /* Dentro l'articolo i risultati della ricerca non prendono l'interlinea e lo spazio fra le voci del testo. */
 .prose .d-search :is(p, li) { line-height: 1.5; }
 .prose .d-search li + li { margin-top: 0; }
+/* I tre punti di partenza, sotto la ricerca: riquadri come quelli di «How to do it», ma tutti dello stesso posto. */
+.d-inizi { display: grid; gap: .75rem; margin-top: 1.75rem; }
+@container d-index (min-width: 640px) {
+  .d-inizi { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.prose .d-inizi a, .prose .docs-passo a {
+  display: block; padding: 1rem 1.1rem; border: 1px solid var(--line-2); border-radius: 12px;
+  background: var(--surface); text-decoration: none; transition: border-color .2s ease;
+}
+.prose .d-inizi a:hover, .prose .docs-passo a:hover { border-color: var(--accent-text); }
+.d-inizi-t { display: block; font-size: 1.05rem; font-weight: 700; font-stretch: 105%; line-height: 1.35; color: var(--accent-text); }
 .d-grp { margin-top: 3rem; }
 .prose .d-grp > h2 { margin-top: 0; }
 .d-list { display: grid; gap: .1rem 2rem; margin: .9rem 0 0; padding: 0; list-style: none; }
@@ -433,6 +489,7 @@
 .rel-box[open] .rel-preview, .rel-box[open] .rel-more { display: none; }
 .rel-box[open] .rel-all { display: inline; }
 .rel-body { padding: .15rem 1.1rem .85rem; }
+.prose .rel-img { display: block; width: 100%; height: auto; margin: .95rem 0 1.25rem; border: 1px solid var(--line-2); border-radius: 8px; }
 .rel-body > :is(ul, ol) { padding-left: 1.25rem; }
 .rel-body > h3 { margin-top: 1.6rem; }
 @media (prefers-reduced-motion: reduce) {

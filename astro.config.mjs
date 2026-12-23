@@ -9,6 +9,7 @@ import rehypeLinkEsterni from './src/lib/rehype-link-esterni.mjs';
 import rehypeLinkDellaLingua from './src/lib/rehype-link-della-lingua.mjs';
 import rehypeAncoreInglesi from './src/lib/rehype-ancore-inglesi.mjs';
 import rehypeSchermate from './src/lib/rehype-schermate.mjs';
+import rehypeTabelle from './src/lib/rehype-tabelle.mjs';
 import { LINGUE_PUBBLICATE } from './src/i18n/lingue.ts';
 import { raccogli, riga } from './src/lib/traduzioni.mjs';
 import { dateDaGit, lastmodDi } from './src/lib/lastmod.mjs';
@@ -167,6 +168,8 @@ export default defineConfig({
         // Le immagini delle funzionalità: il Markdown scrive il nome e l'alt, qui i file della lingua e le misure
         // (src/lib/rehype-schermate.mjs).
         rehypeSchermate,
+        // Le tabelle larghe, a schede dove lo spazio manca (src/lib/rehype-tabelle.mjs).
+        rehypeTabelle,
         // Le traduzioni (spec 2026-11-19-sito-multilingua-design.md, §4.5 e §8, nel repo team-tasks-manager): i link
         // interni prendono il prefisso della lingua, i titoli gli id della pagina inglese. Lavorano solo sui file di
         // src/content/traduzioni*/; le ancore vanno date prima che le note di rilascio spostino i titoli.

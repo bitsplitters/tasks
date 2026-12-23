@@ -1,7 +1,7 @@
 ---
 title: "/my timezone"
 description: "Ton fuseau horaire, choisi une fois : TTM te le propose chaque fois que tu choisis une date, sur tous les serveurs, dans le salon et dans l'Activity."
-fonte: 004fc115e1b1
+fonte: e03c2eab3a5f
 ---
 
 Chaque fois que tu choisis une date pour un rappel, TTM te propose un fuseau horaire. Avec `/my timezone`, tu choisis **le tien** une seule fois, et TTM te le propose sur tous les serveurs, dans le salon et dans l'Activity.
@@ -31,8 +31,6 @@ Pour le trouver, ouvre la **[carte des fuseaux horaires](https://timezones.bitsp
 **Retirer mon fuseau** oublie ton choix, et TTM propose de nouveau le fuseau qu'il utilise [tant que tu n'as pas choisi](#until-you-choose).
 
 ## Tant que tu n'as pas choisi
-
-TTM ne change pas ton fuseau tout seul : un autre fuseau dans un rappel ne vaut que pour cette date.
 
 Dans les champs de date, le salon propose le fuseau de ta langue Discord, et l'Activity celui de ton appareil. Une langue parlée dans plusieurs fuseaux prend le fuseau du serveur : voir [Fuseau horaire](/docs/configuration/#time-zone) dans `/config app`. La ligne sous le champ te dit d'où vient le fuseau et comment définir le tien.
 

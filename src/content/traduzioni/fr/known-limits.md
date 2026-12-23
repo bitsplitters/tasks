@@ -1,7 +1,7 @@
 ---
 title: "Limites connues"
 description: "Les plafonds sur les listes, les tâches, les rappels et le reste : la plupart viennent de Discord lui-même, et comment travailler avec."
-fonte: a15276d097bb
+fonte: ae59603ab909
 ---
 
 Team Tasks Manager travaille entièrement dans Discord, donc la plupart des limites ci-dessous ne sont pas un choix de TTM. Elles viennent de Discord lui-même. Par exemple : la longueur maximale d'un message, le nombre de menus qui tiennent dans un message. Quand une limite est celle de Discord, on le dit.
@@ -77,7 +77,7 @@ Chaque tâche a **un propriétaire** : une personne ou un rôle. Avec Premium, 
 
 Une tâche peut porter **jusqu'à 25 tags**, les utilisateurs ou les rôles à prévenir : 25 est le maximum de Discord pour un menu.
 
-**Les rôles que TTM crée comptent dans les 250 rôles par serveur de Discord.** À 250 rôles, TTM ne peut plus en créer de nouveau, et il le dit. Quand TTM supprime ses rôles : voir [Les rôles que TTM crée](/docs/owners-and-tags/#the-roles-ttm-creates).
+**Les rôles que TTM crée comptent dans les 250 rôles par serveur de Discord.** À 250 rôles, TTM ne peut plus en créer de nouveau, et il le dit.
 
 **TTM voit combien de membres a un rôle, pas qui ils sont.** Si dans un rôle créé par TTM tu remplaces un membre par un autre, TTM continue d'afficher les personnes à qui il l'a donné : voir [Les rôles que TTM crée](/docs/owners-and-tags/#the-roles-ttm-creates).
 
@@ -86,12 +86,8 @@ Une tâche peut porter **jusqu'à 25 tags**, les utilisateurs ou les rôles à p
 | Limite | Valeur |
 | :--- | :--- |
 | Webhooks par serveur | **25** avec Premium, aucun nouveau avec l'offre Free. Le sélecteur est un menu déroulant de Discord, et 25 options en sont le maximum. |
-| Nom du webhook | jusqu'à **96** caractères \* |
+| Nom du webhook | jusqu'à **96** caractères |
 | URL du webhook | jusqu'à **2000** caractères |
-
-\* La limite de Discord est de 100, mais le nom voyage dans l'identifiant du champ du formulaire avec un
-court marqueur, et ces caractères comptent eux aussi : TTM vérifie 96 et te le dit si tu les dépasses. Le message
-d'erreur cite le même nombre que tu lis ici.
 
 ## L'historique d'activité
 
@@ -114,7 +110,7 @@ Pour travailler sur une liste d'un autre salon, va dans ce salon et appuie sur *
 
 ## Salons vocaux
 
-Les listes fonctionnent aussi dans le chat d'un salon vocal, avec une différence : à côté d'elles, il n'y a pas d'[historique d'activité](#the-activity-history), parce que Discord n'autorise pas les fils dans les salons vocaux. Pour leur donner un historique, choisis un salon de l'historique dans [`/config app`](/docs/configuration/#history-tracking) : les fils de toutes les listes y vont, salons vocaux compris.
+Les listes fonctionnent aussi dans le chat d'un salon vocal, avec une différence : à côté d'elles, il n'y a pas d'[historique](#the-activity-history), parce que Discord n'autorise pas les fils dans les salons vocaux. Pour leur donner un historique, choisis un salon de l'historique dans [`/config app`](/docs/configuration/#history-tracking) : les fils de toutes les listes y vont, salons vocaux compris.
 
 Tout le reste fonctionne comme dans un salon textuel : les boutons, les notifications, les rappels, l'[Activity](/docs/activity/), **Cloner**, **Télécharger**, **Sceller** et **Supprimer**.
 

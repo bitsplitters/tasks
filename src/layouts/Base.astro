@@ -8,6 +8,7 @@ import { LINGUE_PUBBLICATE, TRADOTTE } from '../i18n/lingue.ts';
 import { equivalente, linguaDi, percorso } from '../i18n/percorsi.ts';
 import { SCRIPT_RINVIO } from '../i18n/script-rinvio.ts';
 import { traduttore } from '../i18n/t.ts';
+import { PERCORSO as VIDEO_TUTORIAL } from '../lib/tutorial.ts';
 // `previewTitle`: il titolo della scheda di anteprima, quando quello della pagina porta gia' il nome
 // del sito, che la scheda mostra a parte (og:site_name). `card` ed `embed`: vedi PreviewMeta. `nonTrovata`: la 404
 // (src/pages/404.astro), che GitHub Pages serve a ogni indirizzo inesistente. Niente canonical né hreflang, che
@@ -15,17 +16,40 @@ import { traduttore } from '../i18n/t.ts';
 // Niente selettore della lingua né riga di navigazione: sarebbero inglesi per tutti, mentre la pagina mostra gli
 // stessi link nella lingua di chi visita. `image`: l'immagine della scheda `large` al posto di og/ttm-card.png (la
 // pagina del video passa la sua miniatura). `soloInglese`: una pagina che esiste solo in inglese (Articolo.astro). Niente
-// hreflang, rinvio né link alle altre lingue, che darebbero 404; il canonical e la navigazione restano.
+// hreflang, rinvio né link alle altre lingue, che darebbero 404; il canonical e la navigazione restano. `linguaInPagina`:
+// una pagina a un indirizzo solo coi testi nella lingua di chi visita (src/i18n/lingua-in-pagina.ts). Niente riga di
+// navigazione, come nella 404: sarebbe inglese per tutti.
 export interface Props {
   title: string; description?: string; card?: 'large' | 'small'; previewTitle?: string;
   image?: { path: string; width: number; height: number; alt: string }; embed?: Record<string, unknown>;
-  nonTrovata?: boolean; soloInglese?: boolean;
+  nonTrovata?: boolean; soloInglese?: boolean; linguaInPagina?: boolean;
 }
-const { title, description, card, previewTitle, image, embed, nonTrovata = false, soloInglese = false } = Astro.props;
+const {
+  title, description, card, previewTitle, image, embed, nonTrovata = false, soloInglese = false, linguaInPagina = nonTrovata,
+} = Astro.props;
 // La lingua della pagina viene dal suo indirizzo (spec 2026-11-19-sito-multilingua-design.md, §2, nel repo
 // team-tasks-manager): `/it/…` è italiano, senza prefisso inglese. Da lei la navigazione, il piè di pagina e i link.
 const lingua = linguaDi(Astro.url.pathname);
 const tt = traduttore(lingua, 'comune');
+// La sezione in cui ci si trova, segnata nella navigazione (guida «navbar» di Modern Web Guidance): `page` sulla sua
+// pagina, `true` sulle pagine che le stanno sotto. Le note di rilascio hanno la loro voce: non accendono anche Docs.
+const NAV = [
+  ['/docs/', tt('nav.docs')], ['/use-cases/', tt('nav.casi')],
+  ['/compare/discord-to-do-list-bots/', tt('nav.confronto')], ['/premium/', tt('nav.premium')],
+  ['/beta/', tt('nav.beta')], ['/docs/release-notes/', tt('nav.note')],
+];
+const inglese = equivalente(Astro.url.pathname, 'en');
+const sezione = NAV.map(([v]) => v).filter((v) => inglese.startsWith(v)).sort((a, b) => b.length - a.length)[0];
+const navigazione = NAV.map(([v, testo]) => ({
+  href: percorso(lingua, v), testo, corrente: v === inglese ? 'page' as const : v === sezione ? 'true' as const : undefined,
+}));
+// Le pagine del sito nel piè di pagina: anche quelle che la navigazione in alto non ha (la guida, il video, la
+// community). La pagina per chi lascia Microsoft To Do esiste solo in inglese.
+const sito = [
+  ['/docs/', tt('piede.docs')], ['/use-cases/', tt('nav.casi')], ['/guides/to-do-list-in-discord/', tt('piede.guida')],
+  ...(lingua === 'en' ? [['/guides/microsoft-to-do-alternative-for-discord/', 'Moving from Microsoft To Do']] : []),
+  [VIDEO_TUTORIAL, tt('piede.video')], ['/docs/community/', tt('piede.community')],
+].map(([v, testo]) => [percorso(lingua, v), testo]);
 const legali = [
   ['/terms/', tt('piede.terms')], ['/privacy/', tt('piede.privacy')], ['/gdpr/', tt('piede.gdpr')],
   ['/license/', tt('piede.license')],
@@ -108,26 +132,24 @@ const REGOLE_PREFETCH = JSON.stringify({
       sul telefono scorre via, e resta ferma solo la prima (global.css). «Compare» porta al confronto con gli altri bot
       (utente, 2026-12-15: «dovremmo renderlo più evidente»; analisi SEO del 15/12, raccomandazione 5, nel repo
       team-tasks-manager): da ogni pagina, così lo trova anche Google. */}
-  {!nonTrovata && (
+  {!linguaInPagina && (
     <nav class="site-nav" aria-label={tt('nav.label')}>
-      <a href={percorso(lingua, '/docs/')}>{tt('nav.docs')}</a>
-      <a href={percorso(lingua, '/use-cases/')}>{tt('nav.casi')}</a>
-      <a href={percorso(lingua, '/compare/discord-to-do-list-bots/')}>{tt('nav.confronto')}</a>
-      <a href={percorso(lingua, '/premium/')}>{tt('nav.premium')}</a>
-      <a href={percorso(lingua, '/beta/')}>{tt('nav.beta')}</a>
-      <a href={percorso(lingua, '/docs/release-notes/')}>{tt('nav.note')}</a>
+      {navigazione.map((v) => <a href={v.href} aria-current={v.corrente}>{v.testo}</a>)}
     </nav>
   )}
   <slot />
   <footer class="site-foot">
     <div class="wrap foot-inner">
+      <nav class="foot-links foot-site" aria-label={tt('piede.sito')}>
+        {sito.map(([href, testo]) => <a href={href}>{testo}</a>)}
+      </nav>
       {/* Il badge e' il prezzo della scheda gratuita su Fazier, che lo cerca nel sito: si tiene. L'immagine
           e' una copia locale (lo consente la loro guida), cosi' la pagina non chiama fazier.com. */}
       <div class="foot-left">
         <span>&copy; 2026 <a href="https://bitsplitters.app">bitsplitters</a> &middot; Team Tasks Manager</span>
         <a class="foot-badge" href="https://fazier.com/launches/tasks.bitsplitters.app"><img src="/badges/fazier.svg" alt={tt('piede.fazier')} width="120" height="51" /></a>
       </div>
-      <nav class="foot-links">
+      <nav class="foot-links" aria-label={tt('piede.legali')}>
         {legali.map(([href, testo]) => <a href={href}>{testo}</a>)}
         <a href="mailto:info@bitsplitters.app">info@bitsplitters.app</a>
       </nav>

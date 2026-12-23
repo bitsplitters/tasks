@@ -12,13 +12,13 @@ Each file starts with a small header:
 ---
 title: Getting started
 description: One-line summary shown under the title and in the docs index.
-group: Getting started   # Getting started | Using the bot | Configuration | Reference | Plans | Help & community
+group: Getting started   # one of the names in src/lib/gruppi-docs.ts
 order: 1                 # position within the group
 ---
 ```
 
 ### Add a page
-Create a new `.md` file in `src/content/docs/` with the header above. It appears in the sidebar automatically, in the right group and order. A **new group** must also be added to `groupsOrder` in both `src/pages/docs/index.astro` and `src/pages/docs/[...slug].astro`: a page whose group isn't listed there doesn't show in the sidebar.
+Create a new `.md` file in `src/content/docs/` with the header above. It appears in the sidebar automatically, in the right group and order. A **new group** must also be added to `GRUPPI_DOCS` in `src/lib/gruppi-docs.ts`, which sets the order of the sidebar and of the docs index, and its name to `gruppo.<chiave>` in `src/i18n/testi/<language>/docs.ts`, in every language: a page whose group isn't listed there doesn't show in the sidebar.
 
 ### Release notes
 `src/content/docs/release-notes.md` has `releases: true` in its header: each release becomes a box that opens, with
@@ -148,6 +148,15 @@ SHA-256 of the English file with LF line endings. It sits in the frontmatter of 
   (`/videos/to-do-list-in-discord/<prefix>.vtt`, `en.vtt` for English); their times are in `src/lib/tutorial.ts`,
   copied from the `.srt` the script writes next to the video. A new recording updates the times, the length and the
   file size there and in the `tutorial` zone.
+- **A page with one address for every language** (the 404, `/added/<channel>/`, `/not-added/`) carries every language's
+  texts and shows the visitor's (`src/i18n/lingua-in-pagina.ts`). The arrival pages must keep one address: it is what
+  counts the installs of each channel. Their texts are the `arrivo` zone.
+
+### Tables, guides and release images
+- A Markdown table with three columns or more becomes a list of cards where it doesn't fit
+  (`src/lib/rehype-tabelle.mjs`): give every column a header, except the one with the icons.
+- `invito: true` in the frontmatter of an article page adds the two invite buttons at the end.
+- A release shows `public/releases/<version>/<language code>.webp` on top of its box, when the file is there.
 
 ## Local preview
 

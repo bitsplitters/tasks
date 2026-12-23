@@ -4,6 +4,7 @@ seoTitle: Discord-Bot fürs Projektmanagement von Game-Dev-Teams
 name: Game-Dev-Projekte
 description: "Drei Entwickler und ihre Tester, ein Meilenstein nach dem anderen: eine Übergabe, wenn jemand krank wird, der Playtest-Build, der per Haken auf GitHub Actions startet, und der Ping an die Tester am Playtest-Tag."
 highlights: "Ein Meilenstein pro Gruppe, eine von jemand anderem übernommene Aufgabe, eine Erinnerung, die ihrem neuen Besitzer folgt, ein Webhook, der einen GitHub-Actions-Build startet, das wöchentliche Meeting in der Activity."
+result: "Drei Entwickler sind pünktlich zum Playtest-Tag fertig, auch wenn einer krank wird."
 intro: |
   Ava, Leo und Sam machen **Lantern Keep**, ein kleines Roguelike, in ihren Abenden. Ava schreibt den Code, Leo zeichnet, Sam macht die Musik. Fünf Spieler aus ihrer Community testen jeden Build. Die Liste lebt in #dev, seit das Projekt begonnen hat; das ist die Woche von Montag, 7., bis Sonntag, 13. Dezember 2026, mit einem Playtest am Freitag.
 order: 4
@@ -94,12 +95,12 @@ week:
   - at: 2026-12-12T12:00
     text: "Die Erinnerung an die Trailer-Musik erreicht Ava per Direktnachricht, nicht Sam: Eine Erinnerung folgt dem Besitzer ihrer Aufgabe."
     card: { kind: reminder, task: "2.1" }
-fonte: 8fe2b78951d1
+fonte: f3f57074dd85
 ---
 
 ## Beim nächsten Mal
 
-Wenn 0.4 erledigt ist, drückt Ava **Liste bereinigen**: Der fertige Meilenstein verschwindet mit seinen Unteraufgaben, und 0.5 rückt nach oben. Mit der **Sammelbearbeitung** schreibt sie darunter 0.6, aus dem Design-Dokument. Der Webhook bleibt auf dem Server: Sie verknüpft ihn mit **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> mit der nächsten Build-Aufgabe und schreibt mit **Inhalt** `{{version=0.5.0}}` in ihren Text. Siehe [Bereinigen](/docs/list-actions/#clean).
+Wenn 0.4 erledigt ist, drückt Ava **Liste bereinigen**: Der fertige Meilenstein verschwindet mit seinen Unteraufgaben, und 0.5 rückt nach oben. Mit der **Sammelbearbeitung** schreibt sie darunter 0.6, aus dem Design-Dokument, und `{{version=0.5.0}}` in den Text der nächsten Build-Aufgabe. Der Webhook bleibt auf dem Server: Mit **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> verknüpft sie ihn mit dieser Aufgabe. Siehe [Bereinigen](/docs/list-actions/#clean).
 
 ## Was TTM hier nicht macht
 

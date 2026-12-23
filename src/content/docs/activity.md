@@ -7,8 +7,6 @@ place: activity
 order: 1
 ---
 
-Try Activity mode: smoother and free from the limits of text channels, ideal for longer or collaborative work sessions.
-
 The **Activity** opens a list in a window inside Discord, on desktop and on mobile. Several people work on it at once and see every change live. When the last one leaves, the list goes back to its channel with a summary of what changed. It speaks your Discord language if TTM does, English otherwise.
 
 This page is about getting in and out. How you work on the list once inside: [Working on a list in the Activity](/docs/activity-list/).
@@ -17,7 +15,7 @@ This page is about getting in and out. How you work on the list once inside: [Wo
 
 - **From a list in a channel** — press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, the first button under the list. That list opens. See [Open a list in the Activity](#open-a-list-in-the-activity).
 - **From the message bar** — in a text channel, open Discord's **App Launcher**, pick Team Tasks Manager, then **Launch**. See [The home of the channel](#the-home-of-the-channel).
-- **From a voice call** — press the call's Activities button and pick Team Tasks Manager. See [The home of the channel](#the-home-of-the-channel).
+- **From a voice call** — press the call's Activities button and pick Team Tasks Manager.
 - **From someone already inside** — press **Join the Activity** under the list, Discord's **Join** on their profile, or the invite they send you. See [Join the others](#join-the-others).
 
 The App Launcher and the voice call open the home of the channel, with all its lists: you pick one there, or create a new one.
@@ -25,7 +23,7 @@ The App Launcher and the voice call open the home of the channel, with all its l
 ## Open a list in the Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="The list in the channel, with the pointer on Activity, the first button under it. Then the Activity window with the same list: a box to tap for each task, the two people in the list at the top and, under the list, its buttons and the reminder to leave with Exit." />
+  <img alt="The list in the channel, with the pointer on Activity, the first button under it. Then the Activity window with the same list: a box to tap for each task and, under the list, its buttons and the reminder to leave with Exit." />
 </picture>
 
 Press **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, the first button of the [first row](/docs/the-task-list/#row-1--acts-on-the-whole-list), in a text channel or in the chat of a voice channel. An older list gets the button the first time it changes.
@@ -35,7 +33,7 @@ If the Activity is already open in that channel, **Activity**, or **Join the Act
 ## Join the others
 
 <picture class="screen-steps" data-schermata="activity-join">
-  <img alt="The list in the channel while it is in the Activity: the last line says This list is being worked on in the Activity, and under the list there is only Join the Activity, with the pointer on it. Then the Activity window with the same list: at the top, 2 people in this list, Sam (you) and Mia, who was already inside." />
+  <img alt="The list in the channel while it is in the Activity: the last line says This list is being worked on in the Activity, and under the list there is only Join the Activity, with the pointer on it. Then the Activity window with the same list." />
 </picture>
 
 While a list is in the Activity, its message keeps a single button, **Join the Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, and the last line says <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *This list is being worked on in the Activity*. Discord's **Join**, on the profile of someone inside, works too. Nothing changes the list from the channel meanwhile.
@@ -69,7 +67,7 @@ At the top right, here and on every list, **News** <img class="inline-ic" src="/
 ## Back to the channel
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="The list in the Activity, with 2 people in this list at the top and the pointer on Exit, the last button of the first row. Then the window Exit the Activity: Someone else is working on the list with you. You can leave on your own and let the others carry on, or bring the list back to the channel for everyone. Under it, what stays in the channel: Clone, Download, Seal, Delete, Unlock and the import from a file. At the bottom, Bring back to the channel for everyone and, in blue, Leave on your own." />
+  <img alt="The list in the Activity, with the pointer on Exit, the last button of the first row. Then the window Exit the Activity: Someone else is working on the list with you. You can leave on your own and let the others carry on, or bring the list back to the channel for everyone. Under it, what stays in the channel: Clone, Download, Seal, Delete, Unlock and the import from a file. At the bottom, Bring back to the channel for everyone and, in blue, Leave on your own." />
 </picture>
 
 **Exit** brings the list back when you are alone. With others, you choose:
@@ -79,7 +77,7 @@ At the top right, here and on every list, **News** <img class="inline-ic" src="/
 
 The list also goes back 30 seconds after the last person leaves, closing the window or locking the phone included. **Exit** and **Home** do it at once.
 
-Then a **summary** follows, one line per change with who made it: in the channel as your [Notification mode](/docs/configuration/#notification-mode) says, and in full in the thread of the [activity history](/docs/configuration/#history-tracking). It uses the language of whoever brought the list into the Activity.
+Then a **summary** follows, one line per change with who made it: in the channel as your [Notification mode](/docs/configuration/#notification-mode) says, and in full in the thread of the [history](/docs/configuration/#history-tracking). It uses the language of whoever brought the list into the Activity.
 
 ## What stays in the channel
 

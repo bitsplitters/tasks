@@ -1,6 +1,6 @@
 // I testi comuni in italiano: le chiavi di src/i18n/testi/en/comune.ts. `fonte` è l'impronta dell'inglese tradotto
 // (npm run traduzioni -- --firma).
-export const fonte = '801f9bafdd71';
+export const fonte = '42080f6ad134';
 
 export const testi = {
   'nav.label': 'Sito',
@@ -10,6 +10,12 @@ export const testi = {
   'nav.premium': 'Premium',
   'nav.beta': 'Beta',
   'nav.note': 'Novità',
+  'piede.sito': 'Pagine del sito',
+  'piede.docs': 'Documentazione',
+  'piede.guida': 'Come fare una to-do list su Discord',
+  'piede.video': 'Video tutorial',
+  'piede.community': 'Community',
+  'piede.legali': 'Note legali',
   'piede.terms': 'Termini',
   'piede.privacy': 'Privacy',
   'piede.gdpr': 'GDPR',
@@ -20,6 +26,7 @@ export const testi = {
   'tema.scuro': 'Passa al tema scuro',
   'selettore.label': 'Lingua: {nome}',
   'ricerca.segnaposto': 'Cerca in italiano',
+  'ricerca.svuota': 'Cancella',
   'anteprima.descrizione':
     'Team Tasks Manager porta il coordinamento dei task dentro Discord: liste condivise, promemoria e ruoli, senza uscire dal tuo server.',
   'anteprima.card': 'Team Tasks Manager: coordina il tuo team dove già parla.',
@@ -29,6 +36,7 @@ export const testi = {
   'anteprima.leggi': 'Leggi la guida',
   'cta.aggiungi': 'Aggiungi a Discord',
   'cta.inizia': 'Inizia',
+  'cta.demo': 'Prova la demo',
   'cta.discord': 'Entra nel server Discord',
   'cta.finale': 'Aggiungi TTM al tuo server e crea la tua prima lista con un solo comando.',
   'link.esterno': ' (si apre in una nuova scheda)',

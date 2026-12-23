@@ -4,6 +4,7 @@ seoTitle: "Bot de Discord para gestionar hermandades y clanes: noches de raid y 
 name: Hermandades y clanes
 description: "La semana de una hermandad en torno a la noche de raid: un recordatorio que se repite cada miércoles durante meses, las pruebas de los reclutas hechas una tras otra y una hoja de la plantilla que se rellena sola con Make y Google Sheets."
 highlights: "Un recordatorio recurrente en días, pruebas hechas una tras otra, un webhook hacia Make y Google Sheets, variables libres, Reabrir todo con una fecha nueva."
+result: "La hermandad llega a la noche de raid con la plantilla lista."
 intro: |
   Ava dirige **Ember Vanguard**, una hermandad de raids de unos sesenta jugadores. Leo dirige los raids, cada miércoles a las 20:00. Los oficiales reclutan y cada recluta juega un raid de prueba antes de entrar. Los miembros juegan desde las dos orillas del Atlántico. Esta es la semana de la hermandad del lunes 7 al domingo 13 de diciembre de 2026.
 order: 5
@@ -81,7 +82,7 @@ week:
     card: { kind: webhook, webhook: Hoja de plantilla, task: "5", by: "11859044175621002" }
   - at: 2026-12-10T21:30
     text: "Thorn juega una segunda prueba el jueves, con un grupo más pequeño. Leo la marca: una fila más en la hoja."
-fonte: 0d0a1a51d2e4
+fonte: 5123c3815cb6
 ---
 
 ## La próxima vez

@@ -4,6 +4,7 @@ seoTitle: "Bot de Discord para criadores de conteúdo: o fluxo dos seus vídeos"
 name: "Criadores de conteúdo"
 description: "Um vídeo por semana com um editor e um artista de thumbnails: um lembrete de prazo que acompanha o trabalho quando alguém está fora, o aviso aos moderadores antes da estreia e o vídeo novo anunciado por um webhook."
 highlights: "Tarefas passadas para outra pessoa, um lembrete que acompanha o novo proprietário, uma revisão de duas pessoas, um link mailto, um webhook que anuncia o vídeo, Clonar lista para o próximo vídeo."
+result: "Um vídeo novo por semana, mesmo quando alguém está fora."
 intro: |
   A Mia faz um vídeo por semana para o canal dela. O Leo edita, o Sam desenha as thumbnails e os moderadores do servidor cuidam do chat durante a estreia. O vídeo desta semana é sobre uma mesinha que ela construiu em um fim de semana. A lista fica em #produção, de segunda, 7, a domingo, 13 de dezembro de 2026, com a estreia no sábado às 18h.
 order: 6
@@ -50,7 +51,7 @@ webhooks:
     setup: |
       Abra as configurações de #anúncios e vá em *Integrações → Webhooks → Novo webhook*. Dê o nome “Mia Makes”, coloque a imagem do canal e clique em **Copiar URL do webhook**: é a URL acima. Mantenha-a em segredo, como uma senha.
 
-      O link vem da tarefa: `{{video}}` lê a variável livre `{{video=…}}`. A Mia escreve o link com **Conteúdo** assim que o YouTube o entrega, antes da estreia. Na semana que vem ela muda o título no body com `/config webhook ação:editar`, ou passa o título também para a tarefa, como `{{title=…}}`.
+      O link vem da tarefa: `{{video}}` lê a variável livre `{{video=…}}`. A Mia escreve o link com **Atualização em bloco** assim que o YouTube o entrega, antes da estreia. Na semana que vem ela muda o título no body com `/config webhook ação:editar`, ou passa o título também para a tarefa, como `{{title=…}}`.
 settings:
   - setting: Dicas
     choice: Desativadas
@@ -82,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "A estreia começa. A Mia marca “Publicar o vídeo”, e o webhook publica o link em #anúncios."
     card: { kind: webhook, webhook: Vídeo novo, task: "9", by: "11869044175621001" }
-fonte: 39e4a4e8b088
+fonte: cfa7ed148504
 ---
 
 ## Na próxima vez
@@ -107,4 +108,4 @@ Uma notificação menciona quem recebe uma tarefa de outra pessoa. O Sam recebeu
 
 ### O lembrete da estreia pode vir mais cedo, ou duas vezes?
 
-O lembrete vem na data que você der, então uma hora antes significa 17h. Para avisar os moderadores duas vezes, uma hora antes e dez minutos antes, faça-o se repetir: a partir das 17h, a cada 50 minutos, duas vezes no total. Lembretes recorrentes são um recurso [Premium](/premium/), desbloqueado para todos os servidores durante a beta. Veja [Lembretes repetidos](/docs/reminders/#repeating-reminders).
+O lembrete vem na data que você der, então uma hora antes significa 17h. Para avisar os moderadores duas vezes, uma hora antes e dez minutos antes, faça-o se repetir: a partir das 17h, a cada 50 minutos, duas vezes no total. Isso também é [Premium](/premium/). Veja [Lembretes repetidos](/docs/reminders/#repeating-reminders).

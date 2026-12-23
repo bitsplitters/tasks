@@ -4,6 +4,7 @@ seoTitle: Bot de Discord para objetivos y propósitos de Año Nuevo
 name: Objetivos de Año Nuevo
 description: "Cuatro amigos escriben sus objetivos de 2027 en una sola lista de su servidor: cada uno toma los suyos, un repaso les avisa cada domingo del año y un objetivo cumplido se publica solo en #logros."
 highlights: "Una lista importada desde un archivo, objetivos que se toman y se dan, una etiqueta para unirse a un objetivo, un objetivo añadido desde un mensaje, recordatorios cada día y cada domingo, un webhook para los logros."
+result: "Cuatro amigos repasan sus objetivos cada domingo del año."
 intro: |
   Mia, Noah, Priya y Theo son amigos desde el colegio y **Night Owls** (los búhos nocturnos) es su servidor: juegan allí casi todas las noches. Cada enero juran que este es el año y en febrero nadie se acuerda de lo que juró. Esta vez Mia pone los objetivos donde ya hablan, con un aviso cada domingo por la tarde. Parte de la lista de esta página, que puedes <a href="/templates/nuestros-objetivos-para-2027.txt" download>descargar</a> e importar tú también. Esta es la semana del lunes 28 de diciembre de 2026 al domingo 3 de enero de 2027.
 order: 7
@@ -99,7 +100,7 @@ week:
   - at: 2027-01-03T20:00
     text: "El primer repaso llega a #objetivos como respuesta a la lista y menciona a @Owls: los cuatro reciben el aviso. Debajo, cada uno cuenta qué ha avanzado esta semana. El domingo que viene vuelve solo."
     card: { kind: reminder, task: "5" }
-fonte: 1e6b87228988
+fonte: 16bc27b770c6
 ---
 
 ## La próxima vez
@@ -128,4 +129,4 @@ Un recordatorio llega al propietario de su tarea. El repaso es de @Owls, así qu
 
 ### ¿Puede Priya marcar «Leer un libro al mes»?
 
-No: una etiqueta dice quién participa, no quién puede marcar. El objetivo es de Mia y ella lo marca en diciembre. Para compartir un objetivo, dalo a varias personas con **Propietario**: TTM crea un rol para ellas y lo convierte en propietario. Un propietario de varias personas es una función [Premium](/premium/), desbloqueada para todos los servidores durante la beta. Consulta [Propietarios y etiquetas](/docs/owners-and-tags/).
+No: una etiqueta dice quién participa, no quién puede marcar. El objetivo es de Mia y ella lo marca en diciembre. Para compartir un objetivo, dalo a varias personas con **Propietario**: TTM crea un rol para ellas y lo convierte en propietario. Esto también es [Premium](/premium/). Consulta [Propietarios y etiquetas](/docs/owners-and-tags/).

@@ -8,7 +8,7 @@ export const testi = {
   'indice.title': 'Discord Task Management Use Cases — Team Tasks Manager',
   'indice.h1': 'How Discord teams run their week with TTM',
   'indice.sottotitolo':
-    'Six teams, one week each. See their list, who owns what, the reminders that reach them and what fires when a task is done.',
+    '{n} teams, one week each. See their list, who owns what, the reminders that reach them and what fires when a task is done.',
   'indice.vedi': 'See the examples',
   'indice.tuo.titolo': 'Make it your own',
   'indice.tuo.testo':

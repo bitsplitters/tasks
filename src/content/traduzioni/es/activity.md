@@ -2,10 +2,8 @@
 title: "La Activity"
 seoTitle: "Una lista de tareas como Activity de Discord"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 9b24071569d3
+fonte: 89db3db3691a
 ---
-
-Prueba el modo Activity: más fluido y libre de los límites de los canales de texto, ideal para sesiones de trabajo largas o colaborativas.
 
 La **Activity** abre una lista en una ventana dentro de Discord, en ordenador y en móvil. Varias personas trabajan en ella a la vez y ven cada cambio en directo. Cuando sale la última, la lista vuelve a su canal con un resumen de lo que cambió. Habla tu idioma de Discord si TTM lo tiene, y si no, inglés.
 
@@ -15,7 +13,7 @@ Esta página trata de cómo entrar y salir. Cómo trabajas en la lista una vez d
 
 - **Desde una lista en un canal**: pulsa **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, el primer botón bajo la lista. Se abre esa lista. Consulta [Abrir una lista en la Activity](#open-a-list-in-the-activity).
 - **Desde la barra de mensajes**: en un canal de texto, abre el **Lanzador de aplicaciones** de Discord, elige Team Tasks Manager y luego **Launch**. Consulta [El inicio del canal](#the-home-of-the-channel).
-- **Desde una llamada de voz**: pulsa el botón de Actividades de la llamada y elige Team Tasks Manager. Consulta [El inicio del canal](#the-home-of-the-channel).
+- **Desde una llamada de voz**: pulsa el botón de Actividades de la llamada y elige Team Tasks Manager.
 - **Desde alguien que ya está dentro**: pulsa **Entrar en la Activity** bajo la lista, el **Unirse** de Discord en su perfil, o la invitación que te envíe. Consulta [Únete a los demás](#join-the-others).
 
 El Lanzador de aplicaciones y la llamada de voz abren el inicio del canal, con todas sus listas: allí eliges una, o creas una nueva.
@@ -23,7 +21,7 @@ El Lanzador de aplicaciones y la llamada de voz abren el inicio del canal, con t
 ## Abrir una lista en la Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="La lista en el canal, con el puntero sobre Activity, el primer botón debajo de ella. Luego la ventana de la Activity con la misma lista: una casilla para tocar en cada tarea, arriba las dos personas que están en la lista y, bajo la lista, sus botones y el aviso de salir con Salir." />
+  <img alt="La lista en el canal, con el puntero sobre Activity, el primer botón debajo de ella. Luego la ventana de la Activity con la misma lista: una casilla para tocar en cada tarea y, bajo la lista, sus botones y el aviso de salir con Salir." />
 </picture>
 
 Pulsa **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, el primer botón de la [primera fila](/docs/the-task-list/#row-1--acts-on-the-whole-list), en un canal de texto o en el chat de un canal de voz. Una lista más antigua recibe el botón la primera vez que cambia.
@@ -33,7 +31,7 @@ Si la Activity ya está abierta en ese canal, **Activity**, o **Entrar en la Act
 ## Únete a los demás
 
 <picture class="screen-steps" data-schermata="activity-join">
-  <img alt="La lista en el canal mientras está en la Activity: la última línea dice Se está trabajando en esta lista en la Activity, y bajo la lista solo queda Entrar en la Activity, con el puntero encima. Luego la ventana de la Activity con la misma lista: arriba, 2 personas en esta lista, Sam (tú) y Mia, que ya estaba dentro." />
+  <img alt="La lista en el canal mientras está en la Activity: la última línea dice Se está trabajando en esta lista en la Activity, y bajo la lista solo queda Entrar en la Activity, con el puntero encima. Luego la ventana de la Activity con la misma lista." />
 </picture>
 
 Mientras una lista está en la Activity, su mensaje conserva un único botón, **Entrar en la Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, y la última línea dice <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Se está trabajando en esta lista en la Activity*. El **Unirse** de Discord, en el perfil de alguien que está dentro, también funciona. Mientras tanto, nada cambia la lista desde el canal.
@@ -67,7 +65,7 @@ Arriba a la derecha, aquí y en cada lista, **News** <img class="inline-ic" src=
 ## Volver al canal
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="La lista en la Activity, con 2 personas en esta lista arriba y el puntero sobre Salir, el último botón de la primera fila. Luego la ventana Salir de la Activity: Otra persona está trabajando contigo en la lista. Puedes salir por tu cuenta y dejar que los demás sigan, o devolver la lista al canal para todos. Debajo, lo que se queda en el canal: Clonar, Descargar, Sellar, Eliminar, Desbloquear y la importación desde un archivo. Abajo, Devolver al canal para todos y, en azul, Salir sin los demás." />
+  <img alt="La lista en la Activity, con el puntero sobre Salir, el último botón de la primera fila. Luego la ventana Salir de la Activity: Otra persona está trabajando contigo en la lista. Puedes salir por tu cuenta y dejar que los demás sigan, o devolver la lista al canal para todos. Debajo, lo que se queda en el canal: Clonar, Descargar, Sellar, Eliminar, Desbloquear y la importación desde un archivo. Abajo, Devolver al canal para todos y, en azul, Salir sin los demás." />
 </picture>
 
 **Salir** devuelve la lista cuando estás solo. Si hay más gente, eliges:
@@ -77,7 +75,7 @@ Arriba a la derecha, aquí y en cada lista, **News** <img class="inline-ic" src=
 
 La lista también vuelve 30 segundos después de que salga la última persona, incluido cerrar la ventana o bloquear el móvil. **Salir** e **Inicio** lo hacen al instante.
 
-Después llega un **resumen**, una línea por cambio con quién lo hizo: en el canal según indique tu [Modo de notificación](/docs/configuration/#notification-mode), y completo en el hilo del [historial de actividad](/docs/configuration/#history-tracking). Usa el idioma de quien llevó la lista a la Activity.
+Después llega un **resumen**, una línea por cambio con quién lo hizo: en el canal según indique tu [Modo de notificación](/docs/configuration/#notification-mode), y completo en el hilo del [historial](/docs/configuration/#history-tracking). Usa el idioma de quien llevó la lista a la Activity.
 
 ## Qué se queda en el canal
 

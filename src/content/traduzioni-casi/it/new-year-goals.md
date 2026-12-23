@@ -4,6 +4,7 @@ seoTitle: Bot Discord per i buoni propositi dell'anno nuovo
 name: Obiettivi di Capodanno
 description: "Quattro amici scrivono i loro obiettivi 2027 in una sola lista sul loro server: ognuno prende i suoi, ogni domenica dell'anno un promemoria li chiama a fare il punto e un obiettivo raggiunto si pubblica da solo in #traguardi."
 highlights: "Una lista importata da un file, obiettivi presi e assegnati, un tag per unirsi a un obiettivo, un obiettivo aggiunto da un messaggio, promemoria ogni giorno e ogni domenica, un webhook per i traguardi."
+result: "Quattro amici fanno il punto sui loro obiettivi ogni domenica dell'anno."
 intro: |
   Mia, Noah, Priya e Theo sono amici dai tempi della scuola e **Night Owls** è il loro server: ci giocano quasi ogni sera. Ogni gennaio giurano che questo è l'anno giusto, poi a febbraio nessuno ricorda cosa ha giurato. Stavolta Mia mette gli obiettivi dove già parlano, con un ping ogni domenica sera. Parte dalla lista di questa pagina, che puoi <a href="/templates/i-nostri-obiettivi-2027.txt" download>scaricare</a> e importare anche tu. È la settimana da lunedì 28 dicembre 2026 a domenica 3 gennaio 2027.
 order: 7
@@ -99,7 +100,7 @@ week:
   - at: 2027-01-03T20:00
     text: "Il primo punto della domenica arriva in #obiettivi, come risposta alla lista. Menziona @Owls, quindi li avvisa tutti e quattro. Sotto, ognuno dice cosa è andato avanti questa settimana. La domenica dopo torna da solo."
     card: { kind: reminder, task: "5" }
-fonte: 1e6b87228988
+fonte: 16bc27b770c6
 ---
 
 ## La prossima volta
@@ -128,4 +129,4 @@ Un promemoria va al proprietario del suo task. Il punto della domenica è di @Ow
 
 ### Priya può spuntare «Leggere un libro al mese»?
 
-No: un tag dice chi partecipa, non chi può spuntare. L'obiettivo è di Mia e lo spunta lei a dicembre. Per condividere un obiettivo, daglielo a più persone con **Proprietario**: TTM crea un ruolo per loro e lo rende proprietario. Un proprietario di più persone è una funzione [Premium](/premium/), sbloccata per tutti i server durante la Beta. Vedi [Proprietari e tag](/docs/owners-and-tags/).
+No: un tag dice chi partecipa, non chi può spuntare. L'obiettivo è di Mia e lo spunta lei a dicembre. Per condividere un obiettivo, daglielo a più persone con **Proprietario**: TTM crea un ruolo per loro e lo rende proprietario. Anche questo è [Premium](/premium/). Vedi [Proprietari e tag](/docs/owners-and-tags/).

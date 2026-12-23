@@ -4,6 +4,7 @@ seoTitle: Suivi d'objectifs sur Discord pour les bonnes résolutions
 name: Objectifs du Nouvel An
 description: "Quatre amis écrivent leurs objectifs 2027 dans une seule liste sur leur serveur : chacun prend les siens, chaque dimanche de l'année un rappel les invite à faire le point et un objectif atteint se publie tout seul dans #victoires."
 highlights: "Une liste importée depuis un fichier, des objectifs pris et donnés, un tag pour rejoindre un objectif, un objectif ajouté depuis un message, des rappels chaque jour et chaque dimanche, un webhook pour les victoires."
+result: "Quatre amis font le point sur leurs objectifs chaque dimanche de l'année."
 intro: |
   Mia, Noah, Priya et Theo sont amis depuis l'école et **Night Owls** (les oiseaux de nuit) est leur serveur : ils y jouent presque tous les soirs. Chaque janvier ils jurent que cette année sera la bonne et en février personne ne se souvient de ce qu'il a juré. Cette fois, Mia met les objectifs là où ils parlent déjà, avec un ping chaque dimanche soir. Elle part de la liste de cette page, que tu peux <a href="/templates/nos-objectifs-2027.txt" download>télécharger</a> et importer aussi. Voici la semaine du lundi 28 décembre 2026 au dimanche 3 janvier 2027.
 order: 7
@@ -99,7 +100,7 @@ week:
   - at: 2027-01-03T20:00
     text: "Le premier point arrive dans #objectifs en réponse à la liste et mentionne @Owls : les quatre sont prévenus. En dessous, chacun dit ce qui a avancé cette semaine. Dimanche prochain, il revient tout seul."
     card: { kind: reminder, task: "5" }
-fonte: 1e6b87228988
+fonte: 16bc27b770c6
 ---
 
 ## La prochaine fois
@@ -128,4 +129,4 @@ Un rappel va au propriétaire de sa tâche. Le point appartient à @Owls, donc c
 
 ### Priya peut-elle cocher « Lire un livre par mois » ?
 
-Non : un tag dit qui en est, pas qui peut cocher. L'objectif est à Mia et elle le coche en décembre. Pour partager un objectif, donne-le à plusieurs personnes avec **Propriétaire** : TTM crée un rôle pour elles et en fait le propriétaire. Un propriétaire de plusieurs personnes est une fonctionnalité [Premium](/premium/), débloquée pour chaque serveur pendant la bêta. Voir [Propriétaires et tags](/docs/owners-and-tags/).
+Non : un tag dit qui en est, pas qui peut cocher. L'objectif est à Mia et elle le coche en décembre. Pour partager un objectif, donne-le à plusieurs personnes avec **Propriétaire** : TTM crée un rôle pour elles et en fait le propriétaire. Cela aussi est [Premium](/premium/). Voir [Propriétaires et tags](/docs/owners-and-tags/).

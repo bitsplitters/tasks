@@ -3,6 +3,7 @@ import PreviewMeta from '../../components/PreviewMeta.astro';
 import Analytics from '../../components/Analytics.astro';
 import { BANNER, PITCH, abs, bannerCard } from '../../lib/preview-card';
 import { CANALI, RITORNO, SITO } from '../../lib/canali-invito';
+import saluta from '../../assets/mascotte/posa-saluta.svg?raw';
 
 // Un indirizzo d'invito per ogni canale in cui si parla di TTM (2026-12-15, decisione dell'utente): /invite/ per il sito
 // e per tutto il resto, /invite/<canale>/ nei testi scritti per quel canale (un commento su Reddit, la descrizione di un
@@ -44,6 +45,10 @@ export function getStaticPaths() {
 // Dal 2026-12-23 l'invito ha un ritorno (`response_type=code` e `redirect_uri`): dopo «Autorizza» Discord porta a
 // /added/, che conta l'installazione per canale. `state` è il canale, e Discord lo restituisce così com'è. Il `code` che
 // arriva insieme non si usa: il bot entra nel server lo stesso (provato con l'app di test il 2026-12-23).
+//
+// Si vede per un istante, quindi è sobria: lo sfondo del sito nel tema scelto, la mascotte che saluta e «Opening
+// Discord…». Il link per aprire l'invito a mano compare solo dopo tre secondi, o subito senza JavaScript. Tutto sta
+// dentro la pagina, che così non aspetta altri file.
 const { canale = SITO } = Astro.params;
 const INVITE = 'https://discord.com/api/oauth2/authorize?client_id=1531611457152618516&permissions=35166612480&scope=bot+applications.commands'
   + `&response_type=code&redirect_uri=${encodeURIComponent(RITORNO)}&state=${canale}`;
@@ -64,14 +69,46 @@ const EMBED = bannerCard(PITCH, [
     <meta charset="utf-8" />
     <title>Adding Team Tasks Manager to your server…</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    {/* Il tema scelto sul sito, prima del primo disegno: le stesse regole di Base.astro. */}
+    <script is:inline>
+      document.documentElement.classList.add('js');
+      try { if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+    </script>
+    {/* I colori sono quelli di global.css: --bg, --text, --accent-text. */}
+    <style is:inline>
+      :root { color-scheme: dark; --bg: #0A0E16; --text: #E7EBF3; --accent-text: #E9A44C; }
+      :root[data-theme="light"] { color-scheme: light; --bg: #FFFFFF; --text: #0F1520; --accent-text: #A35C00; }
+      body {
+        min-height: 100vh; min-height: 100svh; margin: 0; padding: 1.5rem; box-sizing: border-box;
+        display: grid; place-content: center; justify-items: center; gap: .75rem;
+        background: var(--bg); color: var(--text); text-align: center; line-height: 1.6;
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      }
+      p { margin: 0; }
+      a { color: var(--accent-text); }
+      .mascotte { width: 168px; }
+      .mascotte svg { display: block; width: 100%; height: auto; overflow: visible; }
+      .apre { font-size: 1.25rem; font-weight: 600; }
+      .js .riserva { visibility: hidden; animation: compare 0s 3s forwards; }
+      @keyframes compare { to { visibility: visible; } }
+      /* Il braccio alzato è il primo della posa; gira sulla spalla. */
+      @media (prefers-reduced-motion: no-preference) {
+        .mascotte svg > path:first-of-type, .mascotte svg > circle:first-of-type {
+          transform-origin: 400px 300px; animation: saluta .7s ease-in-out 5;
+        }
+      }
+      @keyframes saluta { 0%, 100% { transform: rotate(0); } 50% { transform: rotate(-18deg); } }
+    </style>
     <PreviewMeta lingua="en" title="Add Team Tasks Manager to your Discord server" card="large" image={BANNER} embed={EMBED} />
     <meta http-equiv="refresh" content={`3; url=${INVITE}`} />
     <link rel="canonical" href={INVITE} />
     <meta name="robots" content="noindex" />
   </head>
-  <body style="font-family: system-ui, sans-serif; padding: 3rem; line-height: 1.6;">
-    <p>Taking you to Discord to add <strong>Team Tasks Manager</strong> to your server…</p>
-    <p>If nothing happens, <a href={INVITE}>open the invite manually</a>.</p>
+  <body>
+    <div class="mascotte" aria-hidden="true" set:html={saluta} />
+    <p class="apre">Opening Discord…</p>
+    <p class="riserva">If nothing happens, <a href={INVITE}>open the invite manually</a>.</p>
     <Analytics />
     <script is:inline define:vars={{ INVITE }}>
       let partito = false;

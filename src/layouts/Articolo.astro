@@ -1,6 +1,9 @@
 ---
 import Base from './Base.astro';
 import VetrinaFont from '../components/VetrinaFont.astro';
+import InvitoFinale from '../components/InvitoFinale.astro';
+import Titolo from '../components/Titolo.astro';
+import { linguaDi } from '../i18n/percorsi.ts';
 // docs.css dopo Base, che importa global.css: le regole della documentazione vengono dopo quelle comuni.
 import '../styles/docs.css';
 // Le pagine a sé fuori dalla documentazione: la guida (/guides/…) e il confronto (/compare/…), analisi SEO del 15/12,
@@ -9,6 +12,7 @@ import '../styles/docs.css';
 // cercano; `updated` la riga sotto l'H1, con la data in cui i fatti sono stati controllati. `confronto: true` accende la
 // seconda colonna delle tabelle, quella di TTM, come nel confronto della home (docs.css, `.prose-confronto`).
 // `soloInglese: true` è una pagina senza traduzioni (src/lib/traduzioni.mjs): niente link alle altre lingue.
+// `invito: true` chiude la pagina coi due pulsanti dell'invito, come home e casi d'uso.
 const { frontmatter } = Astro.props;
 ---
 <Base title={frontmatter.seoTitle ?? frontmatter.title} description={frontmatter.description} soloInglese={frontmatter.soloInglese}>
@@ -16,9 +20,10 @@ const { frontmatter } = Astro.props;
   <main class="docs-main">
     <div class="legal-page article-page">
       <article class:list={['prose', { 'prose-confronto': frontmatter.confronto }]}>
-        <h1>{frontmatter.title}</h1>
+        <h1><Titolo testo={frontmatter.title} /></h1>
         <p class="subtitle">{frontmatter.updated}</p>
         <slot />
+        {frontmatter.invito && <InvitoFinale lingua={linguaDi(Astro.url.pathname)} />}
       </article>
     </div>
   </main>

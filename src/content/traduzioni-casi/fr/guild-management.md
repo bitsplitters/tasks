@@ -4,6 +4,7 @@ seoTitle: "Bot Discord de gestion de guilde : soirées raid et tâches de clan"
 name: Guildes et clans
 description: "La semaine d'une guilde autour de la soirée raid : un rappel qui se répète chaque mercredi pendant des mois, les essais des recrues pris à la suite, et une feuille de roster qui se remplit toute seule via Make et Google Sheets."
 highlights: "Un rappel récurrent en jours, des essais pris les uns après les autres, un webhook vers Make et Google Sheets, des variables libres, Tout rouvrir avec une nouvelle date."
+result: "La guilde arrive à la soirée raid avec son roster prêt."
 intro: |
   Ava dirige **Ember Vanguard**, une guilde de raid d'une soixantaine de joueurs. Leo mène les raids, chaque mercredi à 20 h. Les officiers recrutent, et chaque recrue fait un raid d'essai avant de rejoindre la guilde. Les membres jouent des deux côtés de l'Atlantique. Voici la semaine de la guilde, du lundi 7 au dimanche 13 décembre 2026.
 order: 5
@@ -81,7 +82,7 @@ week:
     card: { kind: webhook, webhook: Feuille de roster, task: "5", by: "11859044175621002" }
   - at: 2026-12-10T21:30
     text: "Thorn fait un deuxième essai jeudi, avec un groupe plus petit. Leo le coche : une ligne de plus sur la feuille."
-fonte: 0d0a1a51d2e4
+fonte: 5123c3815cb6
 ---
 
 ## La prochaine fois

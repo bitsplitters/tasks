@@ -4,6 +4,7 @@ seoTitle: Discord Project Management Bot for Game Dev Teams
 name: Game dev projects
 description: "Three developers and their testers, one milestone at a time: a hand-over when someone falls ill, the playtest build started on GitHub Actions by a tick, and the testers' ping on playtest day."
 highlights: "A milestone per group, a task taken from someone else, a reminder that follows its new owner, a webhook that starts a GitHub Actions build, the weekly meeting in the Activity."
+result: "Three developers get to playtest day on time, even with one of them ill."
 intro: |
   Ava, Leo and Sam make **Lantern Keep**, a small roguelike, in their evenings. Ava writes the code, Leo draws, Sam makes the music. Five players from their community test every build. The list has lived in #dev since the project started; this is the week of Monday 7 to Sunday 13 December 2026, with a playtest on Friday.
 order: 4
@@ -98,7 +99,7 @@ week:
 
 ## Next time
 
-When 0.4 is done, Ava presses **Clean**: the finished milestone goes, with its subtasks, and 0.5 moves up. With **Bulk update** she writes 0.6 under it, from the design doc. The webhook stays on the server: she links it to the next build task with **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />, and writes `{{version=0.5.0}}` in its text with **Content**. See [Clean](/docs/list-actions/#clean).
+When 0.4 is done, Ava presses **Clean**: the finished milestone goes, with its subtasks, and 0.5 moves up. With **Bulk update** she writes 0.6 under it, from the design doc, and `{{version=0.5.0}}` in the text of the next build task. The webhook stays on the server: she links it to that task with **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />. See [Clean](/docs/list-actions/#clean).
 
 ## What TTM doesn't do here
 

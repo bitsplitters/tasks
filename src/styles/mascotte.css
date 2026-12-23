@@ -25,6 +25,46 @@
 /* Premium, sulla carta Premium (spec §2.3); 760 px è la soglia delle carte affiancate (premium.css). */
 .mx-premium { --mx-w: 130px; --mx-destra: 48px; }
 @media (max-width: 759px) { .mx-premium { --mx-w: 96px; --mx-destra: 24px; } }
+/* Gli inviti in fondo alle pagine (InvitoFinale.astro): dietro «Add to Discord», al centro. La riga dei pulsanti si
+   allontana dal testo quanto serve alla parte che sporge, 88 × 206 / 349 px, più un po' d'aria. */
+.mx-appoggio { position: relative; display: flex; }
+.mx-pulsante { --mx-w: 88px; --mx-destra: calc(50% - var(--mx-w) / 2); }
+/* Dove si cerca (404.astro, NessunRisultato.astro): prima guarda a destra e a sinistra, poi segue il puntatore. La
+   transform del CSS vince sull'attributo che scrive sbircia.ts, e alla fine glielo lascia. */
+.mx-cerca { --mx-w: 88px; --mx-destra: 24px; }
+.mx-vuota { position: relative; margin-top: calc(88px * 206 / 349 + .75rem); border-top: 1px solid var(--line-2); height: 1.5rem; }
+.mx-vuota[hidden] { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .mx-cerca:not(.mx-attesa) .mx-pupille { animation: mx-scruta 2s ease-in-out 600ms 2 backwards; }
+}
+@keyframes mx-scruta {
+  0%, 100% { transform: translate(-7px, 8px); }
+  20%, 40% { transform: translate(-9px, 4px); }
+  60%, 80% { transform: translate(9px, 4px); }
+}
+/* L'arrivo dopo l'installazione (added/[canale].astro): in piedi sul riquadro del comando, a braccia aperte; quando il
+   comando è copiato, il pollice. Le due pose hanno lo stesso riquadro, 532 × 472, coi piedi a 400 dall'alto. */
+.mx-arrivo {
+  --mx-w: 124px;
+  position: absolute; z-index: 1; right: 1.25rem; bottom: 100%; width: var(--mx-w);
+  transform: translateY(calc(var(--mx-w) * 72 / 532)); pointer-events: none;
+}
+.mx-arrivo svg { display: block; width: 100%; height: auto; }
+.mx-pollice { display: none; }
+[data-copiato] .mx-accoglie { display: none; }
+[data-copiato] .mx-pollice { display: block; }
+@media (prefers-reduced-motion: no-preference) {
+  .mx-accoglie { animation: mx-arriva 520ms cubic-bezier(.2, .8, .3, 1) 200ms backwards; }
+  .mx-pollice { animation: mx-saltello 520ms ease-in-out; --mf-salto: 10px; }
+}
+@keyframes mx-arriva {
+  0% { opacity: 0; transform: translateY(14px) scale(.9); }
+  60% { opacity: 1; transform: translateY(-6px) scale(1); }
+  100% { transform: none; }
+}
+/* Nella scena della home (Afferra.astro), sul bordo della lista. */
+.mx-lista { --mx-w: 124px; --mx-destra: 36px; }
+.cta-row.mx-invito { margin-top: calc(88px * 206 / 349 + 1rem); }
 
 /*
  * La mascotte in festa (Festeggia.astro; spec §2.4 e §3.4): sbuca dall'angolo in alto a destra della griglia della

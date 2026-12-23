@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Questions fréquentes : des réponses rapides aux problèmes les plus courants, chacune avec un lien vers la page qui l'explique en entier."
-fonte: e7380b1d85de
+fonte: 7f3f6c303cf5
 ---
 
 Trouve ci-dessous le problème que tu rencontres. Chaque réponse est courte et renvoie à la page qui l'explique en entier. Les problèmes de la liste sont répartis par endroit : [dans le salon](#in-the-channel) et [dans l'Activity](#in-the-activity).
@@ -106,7 +106,7 @@ Après un rechargement, **Quitter** te fait toujours sortir de la liste, mais à
 
 - **Le rappel va au propriétaire de la tâche.** Ce n'est toi que si la tâche n'avait pas de propriétaire quand tu as défini le rappel. Une personne reçoit un message privé, un rôle reçoit une mention dans le salon de la liste. Voir [Les règles](/docs/reminders/#the-rules).
 - **Le propriétaire doit autoriser les messages privés des membres du serveur**, dans les *Paramètres de confidentialité* du serveur. Voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
-- **Le propriétaire est un rôle qui ne peut pas être mentionné.** Le rappel apparaît dans le salon, mais personne ne reçoit de notification. Voir [Rappels à un rôle](/docs/known-limits/#reminders-to-a-role).
+- **Le propriétaire est un rôle qui ne peut pas être mentionné.** Le rappel apparaît dans le salon, mais personne ne reçoit de notification.
 - **Le rôle propriétaire a été supprimé.** Le rappel n'est envoyé à personne. Choisis un autre propriétaire pour la tâche. Voir [Rappels à un rôle](/docs/known-limits/#reminders-to-a-role).
 - **TTM ne peut pas écrire dans le salon de la liste.** Voir [Les permissions que demande TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
   - Un rôle que TTM a créé pour plusieurs personnes : chacune reçoit le rappel par message privé, avec la raison.

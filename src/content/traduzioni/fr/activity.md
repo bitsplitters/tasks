@@ -2,10 +2,8 @@
 title: "L'Activity"
 seoTitle: "Une liste de tâches en Activity Discord"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 9b24071569d3
+fonte: 89db3db3691a
 ---
-
-Essaie le mode Activity : plus fluide et libéré des limites des salons textuels, idéal pour les sessions de travail longues ou collaboratives.
 
 L'**Activity** ouvre une liste dans une fenêtre à l'intérieur de Discord, sur ordinateur et sur mobile. Plusieurs personnes travaillent dessus en même temps et voient chaque changement en direct. Quand la dernière personne part, la liste retourne dans son salon avec un récapitulatif de ce qui a changé. Elle parle la langue de ton Discord si TTM la parle, l'anglais sinon.
 
@@ -15,7 +13,7 @@ Cette page parle de l'entrée et de la sortie. Comment tu travailles sur la list
 
 - **Depuis une liste dans un salon** : appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, le premier bouton sous la liste. Cette liste s'ouvre. Voir [Ouvrir une liste dans l'Activity](#open-a-list-in-the-activity).
 - **Depuis la barre de messages** : dans un salon textuel, ouvre le **Lanceur d'applications** de Discord, choisis Team Tasks Manager, puis **Launch**. Voir [L'accueil du salon](#the-home-of-the-channel).
-- **Depuis un appel vocal** : appuie sur le bouton Activités de l'appel et choisis Team Tasks Manager. Voir [L'accueil du salon](#the-home-of-the-channel).
+- **Depuis un appel vocal** : appuie sur le bouton Activités de l'appel et choisis Team Tasks Manager.
 - **Depuis quelqu'un qui est déjà dedans** : appuie sur **Rejoindre l'Activity** sous la liste, sur **Rejoindre** de Discord dans son profil, ou sur l'invitation que cette personne t'envoie. Voir [Rejoindre les autres](#join-the-others).
 
 Le Lanceur d'applications et l'appel vocal ouvrent l'accueil du salon, avec toutes ses listes : tu y choisis une liste, ou tu en crées une nouvelle.
@@ -23,7 +21,7 @@ Le Lanceur d'applications et l'appel vocal ouvrent l'accueil du salon, avec tout
 ## Ouvrir une liste dans l'Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="La liste dans le salon, avec le pointeur sur Activity, le premier bouton en dessous. Puis la fenêtre de l'Activity avec la même liste : une case à toucher pour chaque tâche, les deux personnes dans la liste en haut et, sous la liste, ses boutons et le rappel de sortir avec Quitter." />
+  <img alt="La liste dans le salon, avec le pointeur sur Activity, le premier bouton en dessous. Puis la fenêtre de l'Activity avec la même liste : une case à toucher pour chaque tâche et, sous la liste, ses boutons et le rappel de sortir avec Quitter." />
 </picture>
 
 Appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, le premier bouton de la [première rangée](/docs/the-task-list/#row-1--acts-on-the-whole-list), dans un salon textuel ou dans le chat d'un salon vocal. Une liste plus ancienne reçoit le bouton la première fois qu'elle change.
@@ -33,7 +31,7 @@ Si l'Activity est déjà ouverte dans ce salon, **Activity**, ou **Rejoindre l'A
 ## Rejoindre les autres
 
 <picture class="screen-steps" data-schermata="activity-join">
-  <img alt="La liste dans le salon pendant qu'elle est dans l'Activity : la dernière ligne dit On travaille sur cette liste dans l'Activity, et sous la liste il n'y a que Rejoindre l'Activity, avec le pointeur dessus. Puis la fenêtre de l'Activity avec la même liste : en haut, 2 personnes dans cette liste, Sam (toi) et Mia, qui était déjà dedans." />
+  <img alt="La liste dans le salon pendant qu'elle est dans l'Activity : la dernière ligne dit On travaille sur cette liste dans l'Activity, et sous la liste il n'y a que Rejoindre l'Activity, avec le pointeur dessus. Puis la fenêtre de l'Activity avec la même liste." />
 </picture>
 
 Tant qu'une liste est dans l'Activity, son message garde un seul bouton, **Rejoindre l'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, et la dernière ligne dit <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *On travaille sur cette liste dans l'Activity.* Le **Rejoindre** de Discord, dans le profil d'une personne qui est dedans, marche aussi. Rien ne change la liste depuis le salon pendant ce temps.
@@ -67,7 +65,7 @@ En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src
 ## Retour dans le salon
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="La liste dans l'Activity, avec 2 personnes dans cette liste en haut et le pointeur sur Quitter, le dernier bouton de la première rangée. Puis la fenêtre Quitter l'Activity : Une autre personne travaille sur la liste avec toi. Tu peux sortir de ton côté et laisser les autres continuer, ou ramener la liste dans le salon pour tout le monde. Dessous, ce qui reste dans le salon : Cloner, Télécharger, Sceller, Supprimer, Déverrouiller et l'import depuis un fichier. En bas, Ramener dans le salon pour tous et, en bleu, Partir sans les autres." />
+  <img alt="La liste dans l'Activity, avec le pointeur sur Quitter, le dernier bouton de la première rangée. Puis la fenêtre Quitter l'Activity : Une autre personne travaille sur la liste avec toi. Tu peux sortir de ton côté et laisser les autres continuer, ou ramener la liste dans le salon pour tout le monde. Dessous, ce qui reste dans le salon : Cloner, Télécharger, Sceller, Supprimer, Déverrouiller et l'import depuis un fichier. En bas, Ramener dans le salon pour tous et, en bleu, Partir sans les autres." />
 </picture>
 
 **Quitter** ramène la liste quand tu es seul. Avec d'autres personnes, tu choisis :
@@ -77,7 +75,7 @@ En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src
 
 La liste retourne aussi 30 secondes après le départ de la dernière personne, y compris en fermant la fenêtre ou en verrouillant le téléphone. **Quitter** et **Accueil** le font tout de suite.
 
-Ensuite, un **récapitulatif** suit, une ligne par changement avec la personne qui l'a fait : dans le salon comme l'indique ton [Mode de notification](/docs/configuration/#notification-mode), et en entier dans le fil de l'[historique d'activité](/docs/configuration/#history-tracking). Il utilise la langue de la personne qui a emmené la liste dans l'Activity.
+Ensuite, un **récapitulatif** suit, une ligne par changement avec la personne qui l'a fait : dans le salon comme l'indique ton [Mode de notification](/docs/configuration/#notification-mode), et en entier dans le fil de l'[historique](/docs/configuration/#history-tracking). Il utilise la langue de la personne qui a emmené la liste dans l'Activity.
 
 ## Ce qui reste dans le salon
 

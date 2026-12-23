@@ -1,5 +1,5 @@
 // I testi della pagina dei piani in italiano: le stesse chiavi di src/i18n/testi/en/premium.ts.
-export const fonte = '454121ce7d14';
+export const fonte = '30ac8610f15d';
 
 export const testi = {
   'pagina.titolo': 'Piani e prezzi',
@@ -15,7 +15,7 @@ export const testi = {
   'hero.titolo1': 'Parti dal Free.',
   'hero.titolo2': 'Cresci con Premium.',
   'hero.intro':
-    'Il Free basta a un team piccolo e resta senza costi. Premium dà più spazio ai team che crescono e collega le liste ai tuoi strumenti con i webhook. Un prezzo unico per tutto il server, nessun costo per membro.',
+    'Il Free basta a un team piccolo, per sempre. Premium dà più spazio ai team che crescono e collega le liste ai tuoi strumenti con i webhook.',
 
   'piani.periodo': 'Periodo di fatturazione',
   'piani.mensile': 'Mensile',
@@ -44,7 +44,7 @@ export const testi = {
   'premium.7': 'Liste di liste: tutte le liste in un messaggio',
   'premium.incluso': 'Attivo ora su ogni server, per tutta la beta',
   'fine.iva':
-    '<strong>I prezzi sono IVA esclusa.</strong> L\'IVA dipende dal paese da cui compri: nell\'UE va dal 17% al 27%. Così il prezzo senza IVA è lo stesso per tutti: al pagamento si aggiunge l\'aliquota del tuo paese, nella tua valuta, prima che tu paghi. Discord gestisce allo stesso modo i pagamenti delle app: <a class="h-link" href="https://support-dev.discord.com/hc/en-us/articles/23810643331735-Premium-Apps-Required-Support-for-Monetizing-Apps" target="_blank" rel="noopener noreferrer">tutte le tasse sono a carico di chi compra<span class="sr-only"> (si apre in una nuova scheda)</span></a>.',
+    '<strong>I prezzi sono IVA esclusa.</strong> L\'IVA dipende dal paese da cui compri: nell\'UE va dal 17% al 27%. Il totale, con l\'aliquota del tuo paese e nella tua valuta, lo vedi prima di pagare. Discord fa lo stesso con le app: <a class="h-link" href="https://support-dev.discord.com/hc/en-us/articles/23810643331735-Premium-Apps-Required-Support-for-Monetizing-Apps" target="_blank" rel="noopener noreferrer">tutte le tasse sono a carico di chi compra<span class="sr-only"> (si apre in una nuova scheda)</span></a>.',
   'fine.prezzi':
     'Prezzi e limiti previsti, definitivi alla fine della beta. Il piano annuale è lo stesso prodotto: costa meno perché paghi un anno in anticipo.',
   'fine.limiti': 'Cosa cambia in pratica ogni limite',
@@ -62,10 +62,11 @@ export const testi = {
   'inclusi.3.d': 'Un avviso quando un task scade, nel tuo fuso orario.',
   'inclusi.4.t': 'Gruppi e subtask',
   'inclusi.4.d': 'Rientra una riga e diventa un subtask. I gruppi si riconoscono da soli.',
-  'inclusi.5.t': 'Cronologia delle attività',
-  'inclusi.5.d': 'Ogni modifica a una lista, con chi l\'ha fatta, in un thread dedicato.',
-  'inclusi.6.t': 'Sei lingue',
-  'inclusi.6.d': 'Inglese, italiano, tedesco, francese, spagnolo e portoghese.',
+  'inclusi.5.t': 'Cronologia',
+  'inclusi.5.d':
+    "Ogni modifica a una lista, con chi l'ha fatta, in un thread accanto alla lista o in un canale a tua scelta.",
+  'inclusi.6.t': '8 lingue',
+  'inclusi.6.d': 'Inglese, italiano, tedesco, francese, spagnolo (di Spagna e dell\'America Latina), portoghese e giapponese.',
   'inclusi.dopo': 'Ogni correzione e ogni aggiornamento arrivano anche al Free.',
 
   'chi.titolo': 'Fatto da persone con cui puoi parlare.',
@@ -74,17 +75,17 @@ export const testi = {
   'chi.2':
     'Alex lavora a TTM a tempo pieno: scrive il codice e risponde sul nostro <a class="h-link" href="{community}">server Discord</a>. La tua idea arriva alla persona che può realizzarla.',
   'chi.3':
-    'TTM continua a migliorare, con versioni nuove frequenti, tutte nelle <a class="h-link" href="{note}">note di rilascio</a>. Ogni aggiornamento arriva a ogni server, anche a quelli sul piano Free.',
+    'Le versioni nuove escono spesso: cosa è cambiato lo trovi nelle <a class="h-link" href="{note}">note di rilascio</a>.',
   'chi.4':
-    'Premium dà più spazio ai team che crescono, collega le liste ai tuoi strumenti con i webhook e finanzia il prossimo aggiornamento per tutti. Se anche tu credi in TTM, il <a class="h-link" href="#founder">badge Founder</a> è il modo migliore per dircelo.',
+    'Premium finanzia il prossimo aggiornamento per tutti. Se anche tu credi in TTM, il <a class="h-link" href="#founder">badge Founder</a> è il modo migliore per dircelo.',
   'chi.alt': 'Ritratto di Alex',
   'chi.ruolo': 'Sviluppatore e community manager',
 
   'self.titolo': 'Preferisci gestirlo da te?',
   'self.1':
-    'Puoi, con ogni funzione Premium sbloccata, senza costi e per sempre. L\'unica cosa che manca è l\'Activity, che ha solo il bot gestito da noi. Il pacchetto sarà sul nostro <a class="h-link" href="{community}">server Discord</a> poco prima della fine della beta: lo scarichi e fai girare TTM sulla tua macchina. Ogni aggiornamento viene pubblicato lì.',
+    'Puoi, con ogni funzione Premium sbloccata, senza costi e per sempre. Solo l\'Activity resta al bot gestito da noi. Il pacchetto sarà sul nostro <a class="h-link" href="{community}">server Discord</a> poco prima della fine della beta, come poi ogni aggiornamento.',
   'self.2':
-    'Vale per te, per la tua community o per la tua azienda. Non vale per offrire TTM ad altri come servizio né per passare ad altri il pacchetto. Le condizioni sono nella <a class="h-link" href="{licenza}">licenza per l\'uso sul proprio server</a>, che accetti prima di scaricarlo.',
+    'Il pacchetto è per te, per la tua community o per la tua azienda, non per passarlo ad altri o offrire TTM come servizio: le condizioni sono nella <a class="h-link" href="{licenza}">licenza per l\'uso sul proprio server</a>.',
   'self.conti.t': 'I conti onesti',
   'self.conti':
     'Gestirlo da te ti fa risparmiare 3 € al mese. In cambio paghi un server, tieni in piedi un database coi suoi backup, aggiorni il bot a mano e lo ripari quando si rompe di notte. Per 3 € al mese <a class="h-link" href="#vat">IVA esclusa</a>, meno di 10 centesimi al giorno, facciamo tutto questo noi.',
@@ -107,12 +108,12 @@ export const testi = {
   'fd.1.d': 'I badge si sbloccano in una finestra limitata prima della fine della beta. Quando si chiude, non si riapre più.',
   'fd.2.t': 'Solo 1000 numeri.',
   'fd.2.d':
-    'I primi 1000 Founder che comprano hanno il prezzo Founder e un badge numerato, dal #1 al #1000. Una prenotazione da sola non ne tiene uno.',
+    "I primi 1000 Founder che comprano hanno il prezzo Founder e un badge numerato, dal #1 al #1000. Sbloccare il badge non riserva un numero: lo dà l'acquisto.",
   'fd.3.t': 'Tuo per sempre.',
   'fd.3.d':
     'Hai mancato i 1000? Compra al prezzo standard entro 30 giorni e tieni il tuo badge Founder, senza numero. In tutti e due i casi resta nel bot e sul nostro muro dei Founder.',
   'fd.fine':
-    'Niente badge, niente prezzo Founder. Quando apre Premium, i Founder hanno 30 giorni per comprare (a 20 € finché ci sono posti o al prezzo standard) e tengono il loro badge. Oggi non sono previsti altri vantaggi per i Founder.',
+    'Niente badge, niente prezzo Founder. Dal giorno in cui apre Premium, i Founder hanno 30 giorni per comprare. Oggi non sono previsti altri vantaggi per i Founder.',
 
   'domande.titolo': 'Domande?',
   'domande.intro': 'Chiedici qualsiasi cosa su piani, limiti o uso sul proprio server.',

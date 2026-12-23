@@ -1,5 +1,5 @@
 // Os textos da página da beta em português do Brasil: as mesmas chaves de src/i18n/testi/en/beta.ts.
-export const fonte = '0e33f1c29fb9';
+export const fonte = '7dcb72e379c8';
 
 export const testi = {
   'titolo': 'Beta aberta',
@@ -24,14 +24,18 @@ export const testi = {
   'sbloccato.5.d': 'Até 25 pessoas dividem uma tarefa, por meio de um cargo que o TTM cria.',
   'sbloccato.6.t': 'Webhooks',
   'sbloccato.6.d': 'Uma tarefa marcada chama o seu deploy, a sua planilha ou o seu sistema de tickets.',
-  'sbloccato.dopo':
-    'Depois da beta, isto é o que o <a class="h-link" href="{premium}">Premium</a> acrescenta. O que você configurou durante a beta permanece: veja <a class="h-link" href="#promise">a nossa promessa</a> abaixo.',
+  'sbloccato.7.t': 'Listas de listas',
+  'sbloccato.7.d': 'As listas de todos os canais em uma mensagem, com quanto está feito em cada uma.',
+  'sbloccato.7.lista1': 'Torneio de sábado',
+  'sbloccato.7.lista2': 'Liga mensal',
+  'sbloccato.7.lista3': 'Prêmios e patrocinadores',
+  'sbloccato.dopo': 'Depois da beta, isto é o que o <a class="h-link" href="{premium}">Premium</a> acrescenta.',
 
   'promessa.titolo': 'Nossa promessa para quando a beta terminar.',
   'promessa.1.t': 'Nada é excluído nem escondido.',
   'promessa.1.d': 'Suas listas, tarefas e lembretes ficam exatamente onde estão.',
-  'promessa.2.t': 'O que você monta agora permanece.',
-  'promessa.2.d': 'Mesmo acima dos limites do Free: os lembretes continuam chegando, e as tarefas continuam podendo ser marcadas.',
+  'promessa.2.t': 'As listas acima dos limites do Free continuam funcionando.',
+  'promessa.2.d': 'Os lembretes delas continuam chegando, e as tarefas podem ser marcadas como antes.',
   'promessa.3.t': 'O plano Free fica, para sempre.',
   'promessa.3.d': 'Hospedado por nós. Uma equipe pequena pode continuar usando o TTM para sempre.',
   'promessa.riquadro.t': 'Nunca vamos desligar o bot para fazer você pagar.',
@@ -54,7 +58,7 @@ export const testi = {
 
   'voce.titolo': 'Ajude a moldar o que vem a seguir.',
   'voce.intro':
-    'A beta é quando a sua voz mais conta. Faça perguntas, relate bugs e diga o que está faltando no nosso servidor do Discord: é lá que decidimos o que vem a seguir.',
+    'A beta é quando a sua voz mais conta: no nosso servidor do Discord você faz perguntas, relata bugs e diz o que está faltando.',
   'voce.ritmo': 'O TTM não para de melhorar, com versões novas frequentes.',
   'voce.note': 'Ver as notas de versão',
 

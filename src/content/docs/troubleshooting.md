@@ -107,7 +107,7 @@ After a reload, **Exit** still takes you out of the list, but because of a Disco
 
 - **The reminder goes to the task's owner.** That is you only if the task had no owner when you set it. A person gets a direct message, and a role gets a mention in the list's channel. See [The rules](/docs/reminders/#the-rules).
 - **The owner must allow direct messages from server members**, in the server's *Privacy Settings*. See [Reminders by direct message](/docs/known-limits/#reminders-by-direct-message).
-- **The owner is a role that can't be mentioned.** The reminder appears in the channel, but nobody gets a notification. See [Reminders to a role](/docs/known-limits/#reminders-to-a-role).
+- **The owner is a role that can't be mentioned.** The reminder appears in the channel, but nobody gets a notification.
 - **The owner role was deleted.** The reminder is not sent to anyone. Choose another owner for the task. See [Reminders to a role](/docs/known-limits/#reminders-to-a-role).
 - **TTM can't post in the list's channel.** See [The permissions TTM asks for](/docs/core-concepts/#the-permissions-ttm-asks-for).
   - A role TTM created for several people: each of them gets the reminder by direct message, with the reason.

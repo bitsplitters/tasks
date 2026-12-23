@@ -1,7 +1,7 @@
 ---
 title: Limiti noti
 description: "I tetti su liste, task, promemoria e altro: la maggior parte viene da Discord stesso e come lavorarci dentro."
-fonte: a15276d097bb
+fonte: ae59603ab909
 ---
 
 Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte dei limiti qui sotto non è una scelta di TTM. Vengono da Discord stesso. Per esempio: quanto può essere lungo un messaggio, quanti menu stanno in un messaggio. Dove un limite è di Discord, lo diciamo.
@@ -77,7 +77,7 @@ Ogni task ha **un proprietario**: una persona o un ruolo. Con Premium può avere
 
 Un task può avere **fino a 25 tag**, gli utenti o i ruoli da avvisare: 25 è il massimo di Discord per un menu.
 
-**I ruoli creati da TTM contano nei 250 ruoli per server di Discord.** A 250 ruoli, TTM non può crearne di nuovi e lo dice. Quando TTM elimina i suoi ruoli: vedi [I ruoli che crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates).
+**I ruoli creati da TTM contano nei 250 ruoli per server di Discord.** A 250 ruoli, TTM non può crearne di nuovi e lo dice.
 
 **TTM vede quanti membri ha un ruolo, non chi sono.** Se in un ruolo creato da TTM scambi un membro con un altro, TTM continua a mostrare le persone a cui l'ha dato: vedi [I ruoli che crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates).
 
@@ -86,12 +86,8 @@ Un task può avere **fino a 25 tag**, gli utenti o i ruoli da avvisare: 25 è il
 | Limite | Valore |
 | :--- | :--- |
 | Webhook per server | **25** con Premium, nessun webhook nuovo con il piano Free. Il selettore è un menu a tendina di Discord e 25 opzioni sono il suo massimo. |
-| Nome del webhook | fino a **96** caratteri \* |
+| Nome del webhook | fino a **96** caratteri |
 | URL del webhook | fino a **2000** caratteri |
-
-\* Il limite di Discord è 100, ma il nome viaggia dentro l'identificatore del campo del modulo insieme a
-un breve marcatore e anche quei caratteri contano: TTM controlla 96 e lo dice se li superi. Il messaggio
-di errore cita lo stesso numero che leggi qui.
 
 ## La cronologia delle attività
 
@@ -114,7 +110,7 @@ Per lavorare su una lista di un altro canale, vai in quel canale e premi **Activ
 
 ## Canali vocali
 
-Le liste funzionano anche nella chat di un canale vocale, con una differenza: accanto a loro non c'è la [cronologia delle attività](#the-activity-history), perché Discord non permette i thread nei canali vocali. Per dare loro una cronologia, scegli un canale della cronologia in [`/config app`](/docs/configuration/#history-tracking): lì vanno i thread di tutte le liste, vocali compresi.
+Le liste funzionano anche nella chat di un canale vocale, con una differenza: accanto a loro non c'è la [cronologia](#the-activity-history), perché Discord non permette i thread nei canali vocali. Per dare loro una cronologia, scegli un canale della cronologia in [`/config app`](/docs/configuration/#history-tracking): lì vanno i thread di tutte le liste, vocali compresi.
 
 Tutto il resto funziona come in un canale di testo: i pulsanti, le notifiche, i promemoria, l'[Activity](/docs/activity/), **Clona**, **Download**, **Sigilla** ed **Elimina**.
 

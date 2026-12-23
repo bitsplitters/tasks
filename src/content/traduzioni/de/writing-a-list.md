@@ -1,12 +1,10 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: db9e612e428a
+fonte: bd97456714e1
 ---
 
-Diese Seite ist für den Fall, dass du den Text einer Liste lieber selbst änderst, in **Sammelbearbeitung** im Kanal oder in **Liste bearbeiten** in der Activity.
-
-Die Buttons machen dasselbe ohne Fehler: **Besitzer**, **Tag**, **Erinnerung** und **Webhook** schreiben die Codes für dich, und TTM prüft sie unterwegs. Nutze sie zuerst. Der Text ist für viele Änderungen auf einmal oder für eine Liste, die du von anderswo kopierst.
+Nutze zuerst die Buttons: Sie schreiben die Codes für dich. Schreib den Text von Hand, um vieles auf einmal zu ändern oder eine Liste von anderswo einzufügen.
 
 Der Strich und die Leerzeichen, die Aufgaben und Unteraufgaben machen, stehen unter [Erstelle deine erste Liste](/docs/getting-started/#2-create-your-first-list). Derselbe Text steht in `/liste-erstellen`, in **Neue Liste** in der Activity und in der Datei, die **Herunterladen** dir gibt.
 
@@ -60,7 +58,7 @@ Im Text werden Personen, Rollen und Kanäle mit Namen geschrieben, wie Discord s
 
 Beim Speichern macht TTM aus jedem Namen eine Erwähnung, sodass die Liste wie gewohnt benachrichtigt und verlinkt. Öffnest du das Formular wieder, sind die Namen zurück.
 
-Die Zeile unter dem Text, im Kanal und in der Activity, verlinkt hierher, um jemand Neuen hinzuzufügen: Siehe [Jemand Neuen schreiben](#writing-someone-new).
+Die Zeile unter dem Text, im Kanal und in der Activity, verlinkt hierher, um jemand Neuen hinzuzufügen.
 
 Auch Links und Server-Emoji haben eine kurze Form: Siehe [Links und Emoji mit Namen](#links-and-emoji-by-name).
 

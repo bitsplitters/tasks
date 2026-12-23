@@ -1,7 +1,7 @@
 ---
 title: "Conceitos básicos"
 description: "Uma lista em dois lugares, o vocabulário do TTM — tarefas, grupos, proprietários, tags, lembretes — e as permissões que ele pede."
-fonte: da86f4eb1974
+fonte: 5ebc9755fba9
 ---
 
 Alguns termos aparecem em todo o app. Aprenda-os uma vez e o resto se encaixa.
@@ -9,7 +9,7 @@ Alguns termos aparecem em todo o app. Aprenda-os uma vez e o resto se encaixa.
 ## Uma lista, dois lugares
 
 <picture class="screen-steps" data-schermata="concepts-two-places">
-  <img alt="A mesma lista nos dois lugares. Primeiro a lista Torneio de sábado na mensagem dela no canal, com o menu Marcar tarefa e duas fileiras de botões embaixo. Depois a janela da Activity com a mesma lista e as mesmas tarefas: uma caixa para tocar em cada uma, no alto as duas pessoas na lista e, abaixo da lista, os botões dela." />
+  <img alt="A mesma lista nos dois lugares. Primeiro a lista Torneio de sábado na mensagem dela no canal, com o menu Marcar tarefa e duas fileiras de botões embaixo. Depois a janela da Activity com a mesma lista e as mesmas tarefas: uma caixa para tocar em cada uma e, abaixo da lista, os botões dela." />
 </picture>
 
 Uma lista vive em uma mensagem em um canal do Discord, onde todos a encontram. A **Activity** abre a mesma lista em uma janela dentro do Discord, onde várias pessoas trabalham nela juntas e veem cada mudança ao vivo. É a mesma lista, não uma cópia.
@@ -109,8 +109,8 @@ Quando você convida o bot, o Discord mostra as permissões que ele pede. Para q
 | Enviar mensagens | Publicar e atualizar a lista |
 | Incorporar links | Mostrar a lista como um embed rico |
 | Gerenciar mensagens | Limpar as notificações antigas do próprio bot, para o canal continuar legível |
-| Criar tópicos públicos | Criar o tópico opcional da timeline: no canal da lista, ou no canal do histórico se você escolheu um |
-| Gerenciar webhooks | Escrever no tópico da timeline, no mesmo canal |
+| Criar tópicos públicos | Criar o tópico opcional do histórico: no canal da lista, ou no canal do histórico se você escolheu um |
+| Gerenciar webhooks | Escrever no tópico do histórico, no mesmo canal |
 | Conectar | Publicar a lista no chat de um canal de voz |
 | Anexar arquivos | Fornecer o download da lista |
 | Ler o histórico de mensagens | Manter a lista sincronizada |

@@ -25,6 +25,8 @@ const PAGINA_PIANI = paginaPiani(lingua);
 // Il sottotitolo serve due volte: sotto il titolo della pagina e come descrizione dell'anteprima.
 const SUBTITLE = testo('sottotitolo');
 
+const INIZI = [['lista', 'getting-started'], ['uso', 'the-task-list'], ['server', 'config']] as const;
+
 const all = await docsDellaLingua(lingua);
 const grouped = GRUPPI_DOCS
   .map((g) => ({ ...g, items: all.filter((d) => d.data.group === g.name) }))
@@ -56,6 +58,16 @@ const grouped = GRUPPI_DOCS
         <h1>{testo('titolo')}</h1>
         <p class="subtitle">{SUBTITLE}</p>
         <DocsSearch class="d-search" lingua={lingua} />
+        {/* Da dove cominciare, per i tre lettori della documentazione: chi installa TTM, chi trova una lista nel suo
+            canale, chi gestisce il server. L'elenco completo viene dopo. */}
+        <nav class="d-inizi" aria-label={testo('inizi.nome')}>
+          {INIZI.map(([chiave, pagina]) => (
+            <a href={percorso(lingua, `/docs/${pagina}/`)}>
+              <span class="d-inizi-t">{testo(`inizi.${chiave}.t`)}</span>
+              <span class="d-d">{testo(`inizi.${chiave}.d`)}</span>
+            </a>
+          ))}
+        </nav>
         {grouped.map((g) => (
           <section class="d-grp">
             <h2 class={g.place ? `h-place is-${g.place}` : undefined}>

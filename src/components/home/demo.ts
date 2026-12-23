@@ -169,6 +169,8 @@ function avvia(radice: HTMLElement): void {
     tooltip: (b) => tooltip.mostra(b),
   };
   const moduli = { channel: montaCanale(scene.channel, condiviso), activity: montaActivity(scene.activity, condiviso) };
+  // La pagina arriva dal build col giorno fisso dell'orologio: qui il promemoria prende il giorno vero (demo/modello.ts).
+  disegna();
 
   /** Entrando in un tab: chiuso quello che resta aperto dove si esce, la chat in fondo dove si arriva. */
   function entra(nuovo: Modo): void {

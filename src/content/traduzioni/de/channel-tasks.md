@@ -1,7 +1,7 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
 description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: f84c0015e30e
+fonte: ca162cb41e2e
 ---
 
 Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -20,7 +20,7 @@ Jeder Button der zweiten Reihe ist ein **Schalter**: Der **Anstupser** hat zwei 
 
 Der Ablauf ist immer derselbe: **Schalte einen Button auf blau oder rot, dann wähle die Aufgabe** im [Abhak-Menü](/docs/the-task-list/#the-check-selector). TTM wendet die Aktion auf diese Aufgabe an.
 
-Solange ein Button blau oder rot ist, sagt das Menü, was passieren wird, zum Beispiel *Aufgabe bearbeiten*, *Aufgabe löschen* oder *Besitzer anstupsen*; sind alle Buttons aus, sagt es *Aufgabe abhaken*: Wähle dort eine Aufgabe, um sie abzuhaken oder den Haken zu entfernen.
+Solange ein Button blau oder rot ist, sagt das Menü, was passieren wird, zum Beispiel *Besitzer bearbeiten*, *Erinnerung entfernen* oder *Besitzer anstupsen*; sind alle Buttons aus, sagt es *Aufgabe abhaken*: Wähle dort eine Aufgabe, um sie abzuhaken oder den Haken zu entfernen.
 
 |  | Button | <span class="c-blue">Blau (bearbeiten)</span> | <span class="c-red">Rot (löschen)</span> |
 | :---: | :--- | :--- | :--- |
@@ -64,7 +64,7 @@ Das ist der schnelle Weg, wenn eine Erinnerung zu spät käme und eine von Hand 
 4. Wähle die Aufgabe im Abhak-Menü.
 5. TTM erstellt die Rolle (TTM1, TTM2…) und gibt sie ihnen.
 
-**Wer die Aufgabe bekommt, erfährt davon.** Die Benachrichtigung im Kanal erwähnt den neuen Besitzer, sodass Discord ihn benachrichtigt: die Person oder alle in der Rolle. Wenn du eine Aufgabe selbst übernimmst, wird niemand erwähnt, weil du es schon weißt. Steht der [Benachrichtigungsmodus](/docs/configuration/#notification-mode) auf *Deaktiviert*, wird keine Benachrichtigung gepostet, wie bei jeder anderen Aktion.
+**Wer die Aufgabe bekommt, erfährt davon.** Die Benachrichtigung im Kanal erwähnt den neuen Besitzer, sodass Discord ihn benachrichtigt: die Person oder alle in der Rolle. Wenn du eine Aufgabe selbst übernimmst, wird niemand erwähnt, weil du es schon weißt. Steht der [Benachrichtigungsmodus](/docs/configuration/#notification-mode) auf *Benachrichtigungen deaktiviert*, wird keine Benachrichtigung gepostet, wie bei jeder anderen Aktion.
 
 Was ein Besitzer sein kann und welche Rollen TTM erstellt: [Besitzer und Tags](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
@@ -147,7 +147,7 @@ Die Webhooks selbst werden mit [/config webhook](/docs/config-webhook/) von den 
 - **Eine Aufgabe von dir** bekommt keinen Anstupser: TTM sagt es dir. Ein Anstupser erinnert jemand anderen. Ist der Besitzer eine Rolle, zu der du gehörst, geht er raus.
 - **Keine Aufgabe zum Anstupsen:** Der Button bleibt grau, und du bekommst einen Hinweis. Ein Anstupser braucht eine Aufgabe mit Besitzer, die noch nicht erledigt ist.
 - **Eine Rolle, die niemand erwähnen kann**, benachrichtigt in diesem Kanal niemanden, und TTM sagt dir, wie du das behebst. Dieser Anstupser startet nicht die 30-Minuten-Wartezeit: Sobald die Rolle erwähnt werden kann, kannst du gleich wieder anstupsen.
-- **Die Nachricht folgt dem Benachrichtigungsmodus.** Wie die anderen Benachrichtigungen wird sie nach dem [Benachrichtigungsmodus](/docs/configuration/#notification-mode) aufgeräumt, aber nicht, solange ihre Aufgabe offen ist: Sie verschwindet, wenn die Aufgabe abgehakt oder gelöscht wird oder die Liste neu geschrieben wird, zum Beispiel mit der Sammelbearbeitung. Sie geht auch mit *Deaktiviert* raus, denn der Anstupser ist die Aktion selbst. Bei eingeschaltetem Verlauf sagt eine Zeile im Thread der Liste, wer wen angestupst hat.
+- **Die Nachricht folgt dem Benachrichtigungsmodus.** Wie die anderen Benachrichtigungen wird sie nach dem [Benachrichtigungsmodus](/docs/configuration/#notification-mode) aufgeräumt, aber nicht, solange ihre Aufgabe offen ist: Sie verschwindet, wenn die Aufgabe abgehakt oder gelöscht wird oder die Liste neu geschrieben wird, zum Beispiel mit der Sammelbearbeitung. Sie geht auch mit *Benachrichtigungen deaktiviert* raus, denn der Anstupser ist die Aktion selbst. Bei eingeschaltetem Verlauf sagt eine Zeile im Thread der Liste, wer wen angestupst hat.
 - **Wer ihn nutzen kann:** wer die zweite Reihe nutzen kann, mit denselben Berechtigungen.
 
 ### Regeln für den Besitzer

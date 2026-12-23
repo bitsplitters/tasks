@@ -11,8 +11,8 @@ import svg from '../../assets/mascotte/sbircia.svg?raw';
 import '../../styles/mascotte.css';
 
 interface Props {
-  /** Il selettore dell'elemento su cui la mascotte diventa contenta. */
-  bersaglio: string;
+  /** Il selettore dell'elemento su cui la mascotte diventa contenta. Senza, segue solo il puntatore. */
+  bersaglio?: string;
   /** La classe con misura e distanza dal bordo destro (mx-home, mx-premium). */
   class: string;
 }

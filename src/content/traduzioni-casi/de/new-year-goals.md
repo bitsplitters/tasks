@@ -4,6 +4,7 @@ seoTitle: Discord-Ziele-Tracker für Neujahrsvorsätze
 name: Neujahrsziele
 description: "Vier Freunde schreiben ihre Ziele für 2027 in eine Liste auf ihrem Server: Jeder übernimmt seine eigenen, ein Check-in erinnert sie das ganze Jahr über jeden Sonntag und ein erreichtes Ziel postet sich selbst in #erfolge."
 highlights: "Eine Liste aus einer Datei, übernommene und vergebene Ziele, ein Tag, um bei einem Ziel mitzumachen, ein Ziel aus einer Nachricht, Erinnerungen jeden Tag und jeden Sonntag, ein Webhook für die Erfolge."
+result: "Vier Freunde schauen das ganze Jahr jeden Sonntag auf ihre Ziele."
 intro: |
   Mia, Noah, Priya und Theo sind seit der Schule befreundet und **Night Owls** ist ihr Server: Dort spielen sie fast jeden Abend. Jeden Januar schwören sie, dass dies das Jahr wird, und im Februar weiß keiner mehr, was er geschworen hat. Diesmal legt Mia die Ziele dorthin, wo sie sowieso reden, mit einer Erinnerung jeden Sonntagabend. Sie beginnt mit der Liste dieser Seite, die du <a href="/templates/unsere-ziele-2027.txt" download>herunterladen</a> und ebenfalls importieren kannst. Das ist die Woche von Montag, 28. Dezember 2026, bis Sonntag, 3. Januar 2027.
 order: 7
@@ -99,7 +100,7 @@ week:
   - at: 2027-01-03T20:00
     text: "Der erste Check-in kommt als Antwort auf die Liste in #ziele an und erwähnt @Owls: Alle vier werden benachrichtigt. Darunter sagt jeder, was diese Woche vorangekommen ist. Nächsten Sonntag kommt er von selbst wieder."
     card: { kind: reminder, task: "5" }
-fonte: 1e6b87228988
+fonte: 16bc27b770c6
 ---
 
 ## Beim nächsten Mal
@@ -128,4 +129,4 @@ Eine Erinnerung geht an den Besitzer ihrer Aufgabe. Der Check-in gehört @Owls, 
 
 ### Kann Priya „Ein Buch pro Monat lesen“ abhaken?
 
-Nein: Ein Tag sagt, wer dabei ist, nicht, wer abhaken darf. Das Ziel gehört Mia und sie hakt es im Dezember ab. Um ein Ziel zu teilen, gib es mit **Besitzer** an mehrere Personen: TTM erstellt eine Rolle für sie und macht sie zum Besitzer. Ein Besitzer aus mehreren Personen ist eine [Premium](/premium/)-Funktion, während der Beta für jeden Server freigeschaltet. Siehe [Besitzer und Tags](/docs/owners-and-tags/).
+Nein: Ein Tag sagt, wer dabei ist, nicht, wer abhaken darf. Das Ziel gehört Mia und sie hakt es im Dezember ab. Um ein Ziel zu teilen, gib es mit **Besitzer** an mehrere Personen: TTM erstellt eine Rolle für sie und macht sie zum Besitzer. Auch das ist [Premium](/premium/). Siehe [Besitzer und Tags](/docs/owners-and-tags/).

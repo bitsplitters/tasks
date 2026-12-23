@@ -2,7 +2,7 @@
 title: "Propietarios y etiquetas"
 seoTitle: "Asignar tareas en Discord: propietarios y etiquetas"
 description: "A quién pertenece una tarea, a quién menciona y los roles que crea TTM cuando varias personas son propietarias de una tarea."
-fonte: 058bc74db753
+fonte: f94e2e5f9d6c
 ---
 
 Una tarea puede tener un **propietario** y varias **etiquetas**. El propietario es a quien pertenece la tarea: quien puede marcarla y quien recibe su recordatorio. Las etiquetas son los usuarios y roles mencionados en la tarea, por ejemplo las personas a las que avisar cuando se completa.
@@ -17,7 +17,7 @@ Configuras ambos con los botones **Propietario** <img class="inline-ic" src="/ic
   <img alt="Propietario, el segundo botón de la segunda fila, está azul, y Leo está elegido en el menú bajo los botones. El menú de marcado abierto encima dice Toma o asigna una tarea: el puntero está sobre 3 Publicar las reglas. Luego la lista, donde Publicar las reglas empieza con @Leo, su propietario." />
 </picture>
 
-El propietario es a quien pertenece una tarea: quien puede marcarla y quien recibe su recordatorio. Puede ser:
+El propietario puede ser:
 
 - **Una persona**: es la propietaria de la tarea y su recordatorio le llega por mensaje directo.
 - **Un rol**: todos los que tienen ese rol son propietarios de la tarea, y cualquiera de ellos puede marcarla. Su recordatorio es un mensaje en el canal de la lista que menciona al rol.

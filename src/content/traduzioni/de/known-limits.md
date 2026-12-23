@@ -1,7 +1,7 @@
 ---
 title: "Bekannte Grenzen"
 description: "Die Obergrenzen für Listen, Aufgaben, Erinnerungen und mehr: Die meisten kommen von Discord selbst, und so arbeitest du damit."
-fonte: a15276d097bb
+fonte: ae59603ab909
 ---
 
 Team Tasks Manager arbeitet komplett innerhalb von Discord, deshalb sind die meisten Grenzen unten nicht die Entscheidung von TTM. Sie kommen von Discord selbst. Zum Beispiel: wie lang eine Nachricht sein darf, wie viele Menüs in eine Nachricht passen. Wo eine Grenze von Discord kommt, sagen wir es dazu.
@@ -77,7 +77,7 @@ Jede Aufgabe hat **einen Besitzer**: eine Person oder eine Rolle. Mit Premium k�
 
 Eine Aufgabe kann **bis zu 25 Tags** tragen, die Benutzer oder Rollen, die benachrichtigt werden sollen: 25 ist das Maximum von Discord für ein Menü.
 
-**Rollen, die TTM erstellt, zählen zu den 250 Rollen pro Server von Discord.** Bei 250 Rollen kann TTM keine neue erstellen und sagt es dir. Wann TTM seine Rollen löscht: siehe [Die Rollen, die TTM erstellt](/docs/owners-and-tags/#the-roles-ttm-creates).
+**Rollen, die TTM erstellt, zählen zu den 250 Rollen pro Server von Discord.** Bei 250 Rollen kann TTM keine neue erstellen und sagt es dir.
 
 **TTM sieht, wie viele Mitglieder eine Rolle hat, nicht wer sie sind.** Tauschst du in einer von TTM erstellten Rolle ein Mitglied gegen ein anderes, zeigt TTM weiter die Personen an, denen es die Rolle gegeben hat: siehe [Die Rollen, die TTM erstellt](/docs/owners-and-tags/#the-roles-ttm-creates).
 
@@ -86,12 +86,8 @@ Eine Aufgabe kann **bis zu 25 Tags** tragen, die Benutzer oder Rollen, die benac
 | Grenze | Wert |
 | :--- | :--- |
 | Webhooks pro Server | **25** mit Premium, im Free-Tarif keine neuen. Die Auswahl ist ein Discord-Dropdown, und 25 Optionen sind sein Maximum. |
-| Name des Webhooks | bis zu **96** Zeichen \* |
+| Name des Webhooks | bis zu **96** Zeichen |
 | URL des Webhooks | bis zu **2000** Zeichen |
-
-\* Die Grenze von Discord selbst ist 100, aber der Name reist zusammen mit einer
-kurzen Markierung in der Kennung des Formularfelds, und auch diese Zeichen zählen: TTM prüft 96 und sagt es dir, wenn du darüber liegst. Die Fehlermeldung
-nennt dieselbe Zahl, die du hier liest.
 
 ## Der Aktivitätsverlauf
 
@@ -114,7 +110,7 @@ Um an einer Liste aus einem anderen Kanal zu arbeiten, geh in diesen Kanal und d
 
 ## Sprachkanäle
 
-Listen funktionieren auch im Chat eines Sprachkanals, mit einem Unterschied: Neben ihnen gibt es keinen [Aktivitätsverlauf](#the-activity-history), weil Discord in Sprachkanälen keine Threads erlaubt. Um ihnen einen Verlauf zu geben, wähle einen Verlaufskanal in [`/config app`](/docs/configuration/#history-tracking): Dorthin gehen die Threads aller Listen, Sprachkanäle eingeschlossen.
+Listen funktionieren auch im Chat eines Sprachkanals, mit einem Unterschied: Neben ihnen gibt es keinen [Verlauf](#the-activity-history), weil Discord in Sprachkanälen keine Threads erlaubt. Um ihnen einen Verlauf zu geben, wähle einen Verlaufskanal in [`/config app`](/docs/configuration/#history-tracking): Dorthin gehen die Threads aller Listen, Sprachkanäle eingeschlossen.
 
 Alles andere funktioniert wie in einem Textkanal: die Buttons, Benachrichtigungen, Erinnerungen, die [Activity](/docs/activity/), **Klonen**, **Herunterladen**, **Versiegeln** und **Löschen**.
 

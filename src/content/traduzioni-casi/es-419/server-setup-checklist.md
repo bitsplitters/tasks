@@ -4,6 +4,7 @@ seoTitle: Checklist para configurar un servidor de Discord, paso a paso
 name: Checklist de configuración del servidor
 description: "Dos personas abren un servidor de comunidad en una semana: una sola lista para roles, reglas, seguridad y bienvenida, un recordatorio antes de la apertura y un anuncio que se publica solo."
 highlights: "Propietarios que tomas o das, etiquetas de canales, un recordatorio por mensaje directo, un webhook que publica el anuncio de apertura, la Activity la noche de la apertura."
+result: "Dos personas abren un servidor de comunidad en una semana, sin olvidar nada."
 intro: |
   Ava abre **Pixel Harbor**, un servidor de comunidad para pixel artists, el sábado por la tarde. Leo, un amigo que modera otro servidor, la ayuda. Tienen una semana (del lunes 7 al domingo 13 de diciembre de 2026) y una lista en un canal privado que solo ven ellos dos.
 order: 1
@@ -86,7 +87,7 @@ week:
     card: { kind: webhook, webhook: Publicación de apertura, task: "10", by: "11819044175621001" }
   - at: 2026-12-12T18:40
     text: "Ava y Leo salen de la Activity. La lista vuelve a #setup con un resumen de lo que cambiaron, y el hilo de la lista registra cada cambio con quién lo hizo. Ava desactiva los **Consejos** en `/config app`."
-fonte: 46fb8aa39338
+fonte: 791f30268228
 ---
 
 ## La próxima vez

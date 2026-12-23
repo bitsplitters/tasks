@@ -2,10 +2,8 @@
 title: "Die Activity"
 seoTitle: "Eine To-do-Liste als Discord-Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: 9b24071569d3
+fonte: 89db3db3691a
 ---
-
-Probiere den Activity-Modus: flüssiger und frei von den Grenzen der Textkanäle, ideal für längere oder gemeinsame Arbeitssitzungen.
 
 Die **Activity** öffnet eine Liste in einem Fenster innerhalb von Discord, am Desktop und auf dem Handy. Mehrere Personen arbeiten gleichzeitig daran und sehen jede Änderung live. Wenn die letzte Person geht, kommt die Liste mit einer Zusammenfassung der Änderungen in ihren Kanal zurück. Sie spricht deine Discord-Sprache, wenn TTM sie kann, sonst Englisch.
 
@@ -15,7 +13,7 @@ Diese Seite handelt vom Hinein- und Hinausgehen. Wie du in der Liste arbeitest, 
 
 - **Aus einer Liste in einem Kanal**: Drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, den ersten Button unter der Liste. Diese Liste öffnet sich. Siehe [Eine Liste in der Activity öffnen](#open-a-list-in-the-activity).
 - **Aus der Nachrichtenleiste**: Öffne in einem Textkanal den **App-Launcher** von Discord, wähle Team Tasks Manager und dann **Launch**. Siehe [Die Startseite des Kanals](#the-home-of-the-channel).
-- **Aus einem Sprachanruf**: Drücke den Aktivitäten-Button des Anrufs und wähle Team Tasks Manager. Siehe [Die Startseite des Kanals](#the-home-of-the-channel).
+- **Aus einem Sprachanruf**: Drücke den Aktivitäten-Button des Anrufs und wähle Team Tasks Manager.
 - **Von jemandem, der schon drin ist**: Drücke **Activity beitreten** unter der Liste, das **Beitreten** von Discord im Profil der Person oder die Einladung, die sie dir schickt. Siehe [Den anderen beitreten](#join-the-others).
 
 Der App-Launcher und der Sprachanruf öffnen die Startseite des Kanals mit allen seinen Listen: Dort wählst du eine aus oder erstellst eine neue.
@@ -23,7 +21,7 @@ Der App-Launcher und der Sprachanruf öffnen die Startseite des Kanals mit allen
 ## Eine Liste in der Activity öffnen
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="Die Liste im Kanal, mit dem Zeiger auf Activity, dem ersten Button darunter. Dann das Fenster der Activity mit derselben Liste: ein Kästchen zum Antippen für jede Aufgabe, oben die zwei Personen in der Liste und unter der Liste ihre Buttons und der Hinweis, die Activity mit Verlassen zu beenden." />
+  <img alt="Die Liste im Kanal, mit dem Zeiger auf Activity, dem ersten Button darunter. Dann das Fenster der Activity mit derselben Liste: ein Kästchen zum Antippen für jede Aufgabe und unter der Liste ihre Buttons und der Hinweis, die Activity mit Verlassen zu beenden." />
 </picture>
 
 Drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, den ersten Button der [ersten Reihe](/docs/the-task-list/#row-1--acts-on-the-whole-list), in einem Textkanal oder im Chat eines Sprachkanals. Eine ältere Liste bekommt den Button, sobald sie sich zum ersten Mal ändert.
@@ -33,7 +31,7 @@ Ist die Activity in diesem Kanal schon offen, bringt **Activity** oder **Activit
 ## Den anderen beitreten
 
 <picture class="screen-steps" data-schermata="activity-join">
-  <img alt="Die Liste im Kanal, während sie in der Activity ist: Die letzte Zeile sagt An dieser Liste wird gerade in der Activity gearbeitet, und unter der Liste gibt es nur Activity beitreten, mit dem Zeiger darauf. Dann das Fenster der Activity mit derselben Liste: oben 2 Personen in dieser Liste, Sam (du) und Mia, die schon drin war." />
+  <img alt="Die Liste im Kanal, während sie in der Activity ist: Die letzte Zeile sagt An dieser Liste wird gerade in der Activity gearbeitet, und unter der Liste gibt es nur Activity beitreten, mit dem Zeiger darauf. Dann das Fenster der Activity mit derselben Liste." />
 </picture>
 
 Solange eine Liste in der Activity ist, behält ihre Nachricht einen einzigen Button, **Activity beitreten** <img class="inline-ic" src="/icons/activity.png" alt="" />, und die letzte Zeile sagt <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *An dieser Liste wird gerade in der Activity gearbeitet*. Auch das **Beitreten** von Discord im Profil einer Person, die drin ist, funktioniert. In der Zwischenzeit ändert nichts die Liste vom Kanal aus.
@@ -67,7 +65,7 @@ Oben rechts, hier und in jeder Liste, öffnet **News** <img class="inline-ic" sr
 ## Zurück in den Kanal
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="Die Liste in der Activity, oben 2 Personen in dieser Liste, mit dem Zeiger auf Verlassen, dem letzten Button der ersten Reihe. Dann das Fenster Activity verlassen: Noch eine Person arbeitet mit dir an der Liste. Du kannst allein gehen, während die anderen weitermachen, oder die Liste für alle in den Kanal zurückbringen. Darunter, was im Kanal bleibt: Klonen, Herunterladen, Versiegeln, Löschen, Entsperren und der Import aus einer Datei. Unten Für alle in den Kanal zurückbringen und, in Blau, Ohne die anderen gehen." />
+  <img alt="Die Liste in der Activity, mit dem Zeiger auf Verlassen, dem letzten Button der ersten Reihe. Dann das Fenster Activity verlassen: Noch eine Person arbeitet mit dir an der Liste. Du kannst allein gehen, während die anderen weitermachen, oder die Liste für alle in den Kanal zurückbringen. Darunter, was im Kanal bleibt: Klonen, Herunterladen, Versiegeln, Löschen, Entsperren und der Import aus einer Datei. Unten Für alle in den Kanal zurückbringen und, in Blau, Ohne die anderen gehen." />
 </picture>
 
 **Verlassen** bringt die Liste zurück, wenn du allein bist. Mit anderen entscheidest du:
@@ -77,7 +75,7 @@ Oben rechts, hier und in jeder Liste, öffnet **News** <img class="inline-ic" sr
 
 Die Liste geht auch 30 Sekunden nach dem Weggang der letzten Person zurück, auch wenn jemand das Fenster schließt oder das Handy sperrt. **Verlassen** und **Startseite** tun es sofort.
 
-Danach folgt eine **Zusammenfassung**, eine Zeile pro Änderung mit der Person, die sie gemacht hat: im Kanal so, wie es dein [Benachrichtigungsmodus](/docs/configuration/#notification-mode) sagt, und vollständig im Thread des [Aktivitätsverlaufs](/docs/configuration/#history-tracking). Sie nutzt die Sprache der Person, die die Liste in die Activity gebracht hat.
+Danach folgt eine **Zusammenfassung**, eine Zeile pro Änderung mit der Person, die sie gemacht hat: im Kanal so, wie es dein [Benachrichtigungsmodus](/docs/configuration/#notification-mode) sagt, und vollständig im Thread des [Verlaufs](/docs/configuration/#history-tracking). Sie nutzt die Sprache der Person, die die Liste in die Activity gebracht hat.
 
 ## Was im Kanal bleibt
 

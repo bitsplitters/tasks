@@ -2,7 +2,7 @@
 title: "Erinnerungen"
 seoTitle: "Aufgaben-Erinnerungen auf Discord: Fristen und Wiederholungen"
 description: "Hänge einer Aufgabe einen Zeitplan an, damit TTM ihren Besitzer rechtzeitig erinnert: wer sie bekommt, Zeitzonen, Wiederholungen."
-fonte: 2aa3374b0080
+fonte: e64011d352f2
 ---
 
 Eine Erinnerung macht aus einer Aufgabe etwas, das *dich* erinnert, statt umgekehrt. Du setzt sie einmal, und TTM kümmert sich um die Pings. Du fügst eine mit **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> hinzu: im Kanal in der zweiten Reihe unter der Liste, in der Activity im Panel einer Aufgabe.
@@ -98,9 +98,7 @@ Im Text einer Liste ist dieselbe Erinnerung ein Datum in deiner Zeitzone und ein
 
 ### Erinnerungen, die nicht ankommen
 
-Ist nichts angekommen? Der Besitzer muss Direktnachrichten von Mitgliedern dieses Servers annehmen: Siehe [Erinnerungen per Direktnachricht](/docs/known-limits/#reminders-by-direct-message).
-
-Eine Direktnachricht kann abgelehnt werden. Dann wartet TTM einige Stunden, bevor es diese Person noch einmal versucht: Siehe [Erinnerungen per Direktnachricht](/docs/known-limits/#reminders-by-direct-message).
+Der Besitzer muss Direktnachrichten von Mitgliedern dieses Servers annehmen. Nach einer Ablehnung wartet TTM 6 Stunden, bevor es diese Person noch einmal versucht: Siehe [Erinnerungen per Direktnachricht](/docs/known-limits/#reminders-by-direct-message).
 
 Eine Rolle wird nur benachrichtigt, wenn sie erwähnt werden kann. Wann das der Fall ist und was bei @everyone oder einer gelöschten Rolle passiert: Siehe [Erinnerungen an eine Rolle](/docs/known-limits/#reminders-to-a-role).
 

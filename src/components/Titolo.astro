@@ -1,0 +1,10 @@
+---
+/*
+ * Un titolo o un sottotitolo che non spezza «to-do» a fine riga: il trattino è un punto dove il browser va a capo, e
+ * restava «to-» da solo. Uno span, non il trattino indivisibile (U+2011): quel carattere non è lo stesso per chi cerca
+ * nella pagina o copia il titolo.
+ */
+interface Props { testo: string; }
+const pezzi = Astro.props.testo.split(/(to-do)/i);
+---
+{pezzi.map((p, i) => (i % 2 ? <span class="intero">{p}</span> : p))}

@@ -66,7 +66,7 @@ Data is kept while the bot is present and in use in your server.
 
 **You can delete a single list yourself**, without asking us: the **Delete list** button in the list's *More* panel, or `/config lists` when the list's message is no longer there. Deletion is immediate and permanent, and it takes the list's tasks, owners, tags, reminders and activity history with it.
 
-**Seal list**, in the same panel, also removes the list's data from TTM, but leaves its message in the channel, and its timeline thread where it is (next to the list, or in the server's history channel), as ordinary Discord messages, under your server's control. The roles TTM created for that list stay too, and TTM forgets them.
+**Seal list**, in the same panel, also removes the list's data from TTM, but leaves its message in the channel, and its history thread where it is (next to the list, or in the server's history channel), as ordinary Discord messages, under your server's control. The roles TTM created for that list stay too, and TTM forgets them.
 
 **A role TTM created** is forgotten — its record and the people it was given to — once no list uses it any more, as owner or as tag: if the role is still as TTM left it (the same name, no permissions, the same number of members), TTM also deletes it from the server; otherwise it leaves it to your server. TTM also forgets the roles of a list when you seal it, and all of them when the bot is removed from the server.
 

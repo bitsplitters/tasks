@@ -1,7 +1,7 @@
 ---
 title: /config lists
 description: Guarda tutte le liste del server, sigilla o elimina quelle che hai finito, oppure recupera una lista il cui messaggio è stato eliminato per errore.
-fonte: 8c08e8f26da9
+fonte: 5c7d087be573
 ---
 
 Esegui il comando:
@@ -47,7 +47,7 @@ Pubblica di nuovo la lista, nel suo canale originale, con gli stessi contenuti: 
 
 Tre cose da sapere:
 
-- **la cronologia delle attività segue la lista.** Il nuovo messaggio riusa lo stesso thread, quindi la cronologia resta dov'era e non rimane niente di orfano;
+- **la cronologia segue la lista.** Il nuovo messaggio riusa lo stesso thread, quindi la cronologia resta dov'era e non rimane niente di orfano;
 - **il vecchio messaggio viene rimosso** se esiste ancora. È voluto: un messaggio lasciato indietro ha ancora pulsanti funzionanti. Premerli farebbe ricostruire la lista al bot una seconda volta, lasciando due liste che si allontanano l'una dall'altra;
 - **rigenerare conta come lavorare sulla lista.** Una lista che occupa già uno dei posti del tuo piano lo mantiene. Una lista senza posto ne richiede uno libero, altrimenti finisce nel riepilogo tra quelle non riuscite.
 
@@ -60,17 +60,15 @@ Per una lista che hai finito ma vuoi conservare come resoconto. La lista **resta
 - libera il suo posto nel tuo piano;
 - non compare più in questo pannello, perché i suoi dati lasciano TTM.
 
-La cronologia delle attività resta dov'è, accanto alla lista o nel [canale della cronologia](/docs/configuration/#history-tracking). Sigillare non si può annullare: se pensi di riusare la lista, scaricala prima di sigillarla.
+La cronologia resta dov'è, accanto alla lista o nel [canale della cronologia](/docs/configuration/#history-tracking). Sigillare non si può annullare: se pensi di riusare la lista, scaricala prima di sigillarla.
 
 È la stessa sigillatura che ottieni con **Sigilla** nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista.
 
 ## Elimina<img class="inline-ic" src="/icons/delete.png" alt="" />
 
-Rimuove la lista in modo definitivo: task, proprietari, tag, promemoria e cronologia delle attività. Nel canale della lista viene pubblicata una ricevuta e l'ultima riga della cronologia registra l'eliminazione prima che il thread venga lasciato stare.
+Rimuove la lista in modo definitivo: task, proprietari, tag, promemoria e cronologia. Nel canale della lista viene pubblicata una ricevuta e l'ultima riga della cronologia registra l'eliminazione prima che il thread venga lasciato stare.
 
 È la stessa eliminazione che ottieni con **Elimina** nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista. Usa questo comando quando il messaggio della lista non c'è più e non si può cliccare.
-
-<div class="callout"><div class="callout-t">Perché il bot non sa quali liste sono morte?</div>Distinguere una lista viva da una eliminata vorrebbe dire chiedere a Discord di ogni lista, a ogni apertura del pannello. TTM non lo fa: ti mostra ciò che esiste e linka ogni canale, così puoi controllare tu. Indovinare dal silenzio è proprio il modo in cui i dati vengono distrutti per sbaglio.</div>
 
 ## Limiti e casi particolari
 

@@ -4,6 +4,7 @@ seoTitle: "Discord-Bot für Content Creator: deine Video-Pipeline"
 name: Content Creator
 description: "Ein Video pro Woche mit einem Cutter und einer Thumbnail-Künstlerin: eine Fristerinnerung, die der Arbeit folgt, wenn jemand weg ist, der Ping an die Mods vor der Premiere und das neue Video, angekündigt per Webhook."
 highlights: "An jemand anderen übergebene Aufgaben, eine Erinnerung, die ihrem neuen Besitzer folgt, eine Abnahme mit zwei Besitzern, ein mailto-Link, ein Webhook, der das Video ankündigt, Klonen für das nächste Video."
+result: "Jede Woche ein neues Video, auch wenn jemand weg ist."
 intro: |
   Mia macht jede Woche ein Video für ihren Kanal. Leo schneidet, Sam zeichnet die Thumbnails, und die Mods des Servers betreuen den Chat während der Premiere. Das Video dieser Woche handelt von einem winzigen Schreibtisch, den sie an einem Wochenende gebaut hat. Die Liste lebt in #produktion, von Montag, 7., bis Sonntag, 13. Dezember 2026, mit der Premiere am Samstag um 18 Uhr.
 order: 6
@@ -50,7 +51,7 @@ webhooks:
     setup: |
       Öffne die Einstellungen von #ankündigungen, dann *Integrationen → Webhooks → Neuer Webhook*. Nenne ihn „Mia Makes“, gib ihm das Bild des Kanals und drücke **Webhook-URL kopieren**: Das ist die URL oben. Halte sie geheim, wie ein Passwort.
 
-      Der Link kommt aus der Aufgabe: `{{video}}` liest die freie Variable `{{video=…}}`. Mia schreibt den Link mit **Inhalt**, sobald YouTube ihn ihr gibt, vor der Premiere. Nächste Woche ändert sie den Titel im Body mit `/config webhook aktion:bearbeiten` oder verlegt ihn ebenfalls in die Aufgabe, als `{{title=…}}`.
+      Der Link kommt aus der Aufgabe: `{{video}}` liest die freie Variable `{{video=…}}`. Mia schreibt den Link mit der **Sammelbearbeitung**, sobald YouTube ihn ihr gibt, vor der Premiere. Nächste Woche ändert sie den Titel im Body mit `/config webhook aktion:bearbeiten` oder verlegt ihn ebenfalls in die Aufgabe, als `{{title=…}}`.
 settings:
   - setting: Tipps
     choice: Aus
@@ -82,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "Die Premiere beginnt. Mia hakt „Das Video veröffentlichen“ ab, und der Webhook postet den Link in #ankündigungen."
     card: { kind: webhook, webhook: Neues Video, task: "9", by: "11869044175621001" }
-fonte: 39e4a4e8b088
+fonte: cfa7ed148504
 ---
 
 ## Beim nächsten Mal
@@ -107,4 +108,4 @@ Eine Benachrichtigung erwähnt, wer eine Aufgabe von jemand anderem bekommt. Sam
 
 ### Kann die Erinnerung zur Premiere früher kommen, oder zweimal?
 
-Die Erinnerung kommt zu dem Datum, das du ihr gibst, eine Stunde vorher heißt also 17 Uhr. Um die Mods zweimal anzupingen, eine Stunde und zehn Minuten vorher, lass sie sich wiederholen: ab 17 Uhr, alle 50 Minuten, insgesamt zweimal. Wiederkehrende Erinnerungen sind eine [Premium](/premium/)-Funktion, während der Beta für jeden Server freigeschaltet. Siehe [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders).
+Die Erinnerung kommt zu dem Datum, das du ihr gibst, eine Stunde vorher heißt also 17 Uhr. Um die Mods zweimal anzupingen, eine Stunde und zehn Minuten vorher, lass sie sich wiederholen: ab 17 Uhr, alle 50 Minuten, insgesamt zweimal. Auch das ist [Premium](/premium/). Siehe [Wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders).

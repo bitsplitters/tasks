@@ -14,7 +14,7 @@ export const testi = {
   'hero.tagline': 'Nothing to learn. Just click.',
   'hero.lede':
     'Team Tasks Manager brings shared checklists, owners and reminders into your Discord server. Work on them right in the channel, or together in the Activity.',
-  'finale.titolo': 'Give your team one place to look.',
+  'finale.titolo': 'Start with one list.',
 
   'video.canale.frase':
     'Video: a Team Tasks Manager list in a Discord channel. A task is ticked from the menu under the list, then another gets an owner and a reminder.',
@@ -32,28 +32,30 @@ export const testi = {
 
   'problema.titolo': 'Plans made in chat scroll away.',
   'problema.intro':
-    "Who's booking the scrim? When's the VOD review? It was settled in the channel an hour ago, and now it's forty messages up. So someone opens another app, and half the team never does. Every update means leaving Discord, and keeping two places in sync turns into a job of its own.",
+    "Who's booking the scrim? It was settled in the channel an hour ago, and now it's forty messages up. So someone opens another app, and half the team never does.",
   'problema.perche':
-    "We built TTM because we lived it. That's why there's no dashboard to visit and no account to create: everything happens in Discord, with the buttons and menus your team already knows.",
+    'We built TTM because we lived it. No dashboard to visit, no account to create: everything happens in Discord.',
   'problema.guida': 'How to make a to-do list in Discord: four ways',
+  'problema.chat.1': "who's booking the scrim?",
+  'problema.chat.2': 'me, Thursday at 9',
+  'problema.chat.3': 'that last round though',
+  'problema.chat.4': 'we were so close',
+  'problema.chat.5': 'one more game?',
+  'problema.chat.6': "I'm in",
+  'problema.task': 'Book the scrim',
 
   'pilastri.titolo': 'So we put the plan inside the conversation.',
   'pilastri.comando': '/create-list',
   'pilastri.semplice.t': 'Simple to use',
-  'pilastri.semplice.d': "One command to start. After that, it's just buttons you already know.",
+  'pilastri.semplice.d': 'One command creates the list. Buttons and menus do the rest.',
   'pilastri.lingue.t': 'Multilanguage',
-  'pilastri.lingue.d': 'English, Italian, German, French, Spanish and Portuguese. Your whole community feels at home.',
-  'pilastri.modi.t': 'Two ways to work',
-  'pilastri.modi.d':
-    "Tick a task on the fly, right in the chat. When there's real work to do, open the list in the Activity and do it together.",
-  'pilastri.modi.link': 'Try both',
+  'pilastri.lingue.d': 'English, Italian, German, French, Spanish, Portuguese and Japanese. Your whole community feels at home.',
 
   'casi.titolo': 'What teams use it for.',
-  'casi.intro':
-    'Each case follows a team through one week: the list, who owns what, the reminders that reach them and the webhooks that fire when a task is done.',
+  'casi.intro': 'Each one follows a team for a week, from the first task to the last.',
   'casi.tutti': 'See all use cases',
 
-  'funzioni.titolo': 'Everything a team needs. Nothing it has to learn.',
+  'funzioni.titolo': 'Everything a team needs.',
   'funzioni.liste.t': 'Shared lists',
   'funzioni.liste.d':
     'One list, one version of the truth. Everyone sees the same tasks, updated the moment someone ticks one.',
@@ -63,7 +65,7 @@ export const testi = {
   'funzioni.promemoria.d': 'Deadlines stop slipping: the owner gets a nudge on Discord, right when you planned it.',
   'funzioni.gruppi.t': 'Groups & subtasks',
   'funzioni.gruppi.d': 'Break big jobs into steps. Tick the last one, and the whole group is done.',
-  'funzioni.cronologia.t': 'Activity timeline',
+  'funzioni.cronologia.t': 'History',
   'funzioni.cronologia.d': 'Who did what, and when. Every change to the list stays on record.',
   'funzioni.webhook.t': 'Webhooks',
   'funzioni.webhook.d':
@@ -80,14 +82,14 @@ export const testi = {
   'confronto.2.ttm': 'The whole team sees the same list.\nAll in real time.',
   'confronto.2.altra': 'Every update means switching windows, copying links, re-explaining status.',
   'confronto.3.voce': 'The full picture',
-  'confronto.3.ttm': 'One list, in the place everyone already looks.',
+  'confronto.3.ttm': 'Who does what, and by when, in one list.',
   'confronto.3.altra': 'Scattered across windows: no one has the full picture.',
   'confronto.4.voce': 'Deadlines',
   'confronto.4.ttm': 'The owner gets the reminder on Discord.',
   'confronto.4.altra': 'Nobody owns the reminder, so deadlines slip.',
   'confronto.5.voce': 'Getting started',
   'confronto.5.ttm': 'Add the bot and type one command.\nNo new accounts.',
-  'confronto.5.altra': 'Sign-ups for everyone, and a new tool to learn.',
+  'confronto.5.altra': 'A sign-up for everyone.',
   'confronto.altri': 'How TTM compares with other Discord to-do list bots',
 
   'demo.titolo': 'Two ways to work. Try them both.',

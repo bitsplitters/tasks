@@ -7,6 +7,8 @@ import Base from '../layouts/Base.astro';
 import VetrinaFont from '../components/VetrinaFont.astro';
 import DocsSearch from '../components/DocsSearch.astro';
 import AperturaNoteDiRilascio from '../components/AperturaNoteDiRilascio.astro';
+import DocsPasso from '../components/DocsPasso.astro';
+import Titolo from '../components/Titolo.astro';
 import { docsCard } from '../lib/preview-card';
 import { paginaPiani } from '../lib/pagina-piani';
 import { GRUPPI_DOCS, POSTI } from '../lib/gruppi-docs';
@@ -50,6 +52,11 @@ const grouped = GRUPPI_DOCS
   .map((g) => ({ ...g, items: all.filter((d) => d.data.group === g.name) }))
   .filter((g) => g.items.length);
 const current = id;
+// La pagina prima e quella dopo, nell'ordine del menu: in fondo si continua a leggere senza tornarci.
+const inFila = grouped.flatMap((g) => g.items);
+const qui = inFila.findIndex((p) => p.id === id);
+const voceDelPasso = (p: (typeof inFila)[number] | undefined) =>
+  p && { href: percorso(lingua, `/docs/${p.id}/`), titolo: p.data.title, lang: p.riserva && lingua !== 'en' ? 'en' : undefined };
 const data = pagina.data;
 // Le sezioni della pagina nel menu, sotto la sua voce: i titoli principali; nelle note di rilascio le ultime versioni.
 const sezioni = sezioniDelMenu(headings, data.releases === true);
@@ -201,8 +208,9 @@ const titoloConIcone: Array<string | { icona: string }> = data.icons?.length ===
         {pagina.riserva && <p class="callout" lang={lingua} data-pagefind-ignore>{testo('riserva')}</p>}
         {/* L'etichetta Premium resta fuori dall'indice di Pagefind: i risultati della ricerca hanno il titolo della pagina. */}
         <h1>{titoloConIcone.map((p) => typeof p === 'string' ? p : <img class="inline-ic" src={`/icons/${p.icona}.png`} alt="" />)}{data.premium && <> <a class="premium-tag" href={percorso(lingua, '/docs/premium/')} title={t(lingua, 'comune.premium.titolo')} lang={pagina.riserva ? lingua : undefined} data-pagefind-ignore>Premium</a></>}</h1>
-        {data.description && <p class="subtitle">{data.description}</p>}
+        {data.description && <p class="subtitle"><Titolo testo={data.description} /></p>}
         <Content />
+        <DocsPasso lingua={lingua} prima={voceDelPasso(inFila[qui - 1])} dopo={voceDelPasso(inFila[qui + 1])} />
       </article>
       {data.releases && <AperturaNoteDiRilascio />}
     </div>

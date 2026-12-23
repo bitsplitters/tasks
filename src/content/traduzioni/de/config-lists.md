@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Sieh jede Liste des Servers, versiegle oder lösche die, mit denen du fertig bist, oder hole eine zurück, deren Nachricht versehentlich gelöscht wurde."
-fonte: 8c08e8f26da9
+fonte: 5c7d087be573
 ---
 
 Führe den Befehl aus:
@@ -47,7 +47,7 @@ Veröffentlicht die Liste erneut, in ihrem ursprünglichen Kanal, mit demselben 
 
 Drei Dinge, die du wissen solltest:
 
-- **Der Aktivitätsverlauf folgt der Liste.** Die neue Nachricht nutzt denselben Thread weiter, sodass der Verlauf bleibt, wo er war, und nichts verwaist;
+- **Der Verlauf folgt der Liste.** Die neue Nachricht nutzt denselben Thread weiter, sodass der Verlauf bleibt, wo er war, und nichts verwaist;
 - **die alte Nachricht wird entfernt**, falls es sie noch gibt. Das ist Absicht: Eine übrig gebliebene Nachricht hat noch funktionierende Buttons. Sie zu drücken würde den Bot die Liste ein zweites Mal aufbauen lassen, und es gäbe zwei Listen, die auseinanderdriften;
 - **Regenerieren zählt als Arbeit an der Liste.** Eine Liste, die schon einen Platz deines Tarifs belegt, behält ihn. Eine Liste ohne Platz braucht einen freien, sonst landet sie in der Zusammenfassung bei denen, die nicht bearbeitet wurden.
 
@@ -60,17 +60,15 @@ Für eine Liste, mit der du fertig bist, die du aber als Protokoll behalten will
 - sie gibt ihren Platz in deinem Tarif frei;
 - sie erscheint nicht mehr in diesem Panel, weil ihre Daten TTM verlassen.
 
-Der Aktivitätsverlauf bleibt, wo er ist: neben der Liste oder im [Verlaufskanal](/docs/configuration/#history-tracking). Das Versiegeln lässt sich nicht rückgängig machen: Wenn du die Liste vielleicht wiederverwenden willst, lade sie vor dem Versiegeln herunter.
+Der Verlauf bleibt, wo er ist: neben der Liste oder im [Verlaufskanal](/docs/configuration/#history-tracking). Das Versiegeln lässt sich nicht rückgängig machen: Wenn du die Liste vielleicht wiederverwenden willst, lade sie vor dem Versiegeln herunter.
 
 Es ist dasselbe Versiegeln wie über **Versiegeln** im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste.
 
 ## Löschen<img class="inline-ic" src="/icons/delete.png" alt="" />
 
-Entfernt die Liste dauerhaft: Aufgaben, Besitzer, Tags, Erinnerungen und den Aktivitätsverlauf. Im Kanal der Liste wird eine Quittung gepostet, und die letzte Zeile des Verlaufs hält das Löschen fest, bevor der Thread sich selbst überlassen wird.
+Entfernt die Liste dauerhaft: Aufgaben, Besitzer, Tags, Erinnerungen und den Verlauf. Im Kanal der Liste wird eine Quittung gepostet, und die letzte Zeile des Verlaufs hält das Löschen fest, bevor der Thread sich selbst überlassen wird.
 
 Es ist dasselbe Löschen wie über **Löschen** im Panel **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> einer Liste. Nutze diesen Befehl, wenn die Nachricht der Liste nicht mehr da ist und du nichts mehr anklicken kannst.
-
-<div class="callout"><div class="callout-t">Warum weiß der Bot nicht, welche Listen tot sind?</div>Eine lebende von einer gelöschten Liste zu unterscheiden hieße, Discord bei jedem Öffnen des Panels nach jeder Liste zu fragen. TTM tut das nicht: Es zeigt dir, was existiert, und verlinkt jeden Kanal, damit du selbst nachsehen kannst. Aus Schweigen zu raten ist genau die Art, wie Daten versehentlich zerstört werden.</div>
 
 ## Grenzen und Sonderfälle
 

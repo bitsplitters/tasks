@@ -4,6 +4,7 @@ seoTitle: "Bot Discord per content creator: la pipeline dei tuoi video"
 name: Content creator
 description: "Un video a settimana con un montatore e un'artista delle miniature: un promemoria della scadenza che segue il lavoro quando qualcuno è assente, il ping ai moderatori prima della première e il nuovo video annunciato da un webhook."
 highlights: "Task assegnati a un altro, un promemoria che segue il nuovo proprietario, una revisione di due persone, un link mailto, un webhook che annuncia il video, Clona per il prossimo video."
+result: "Un video nuovo ogni settimana, anche quando qualcuno è assente."
 intro: |
   Mia fa un video a settimana per il suo canale. Leo monta, Sam disegna le miniature e i moderatori del server gestiscono la chat durante la première. Il video di questa settimana parla di una minuscola scrivania costruita in un weekend. La lista vive in #produzione, da lunedì 7 a domenica 13 dicembre 2026, con la première sabato alle 18.
 order: 6
@@ -50,7 +51,7 @@ webhooks:
     setup: |
       Apri le impostazioni di #annunci, poi *Integrazioni → Webhook → Nuovo webhook*. Chiamalo «Mia Makes», dagli l'immagine del canale e premi **Copia URL del webhook**: è l'URL qui sopra. Tienilo segreto, come una password.
 
-      Il link arriva dal task: `{{video}}` legge la variabile libera `{{video=…}}`. Mia scrive il link con **Contenuto** appena YouTube glielo dà, prima della première. La settimana prossima cambia il titolo nel body con `/config webhook azione:modifica`, oppure lo sposta nel task, come `{{title=…}}`.
+      Il link arriva dal task: `{{video}}` legge la variabile libera `{{video=…}}`. Mia scrive il link con **Aggiornamento in blocco** appena YouTube glielo dà, prima della première. La settimana prossima cambia il titolo nel body con `/config webhook azione:modifica`, oppure lo sposta nel task, come `{{title=…}}`.
 settings:
   - setting: Suggerimenti
     choice: Disattivati
@@ -82,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "La première inizia. Mia spunta «Pubblicare il video» e il webhook posta il link in #annunci."
     card: { kind: webhook, webhook: Nuovo video, task: "9", by: "11869044175621001" }
-fonte: 39e4a4e8b088
+fonte: cfa7ed148504
 ---
 
 ## La prossima volta
@@ -107,4 +108,4 @@ Una notifica menziona chi riceve un task da qualcun altro. Sam ha ricevuto i tas
 
 ### Il promemoria della première può arrivare prima, o due volte?
 
-Il promemoria arriva alla data che dai, quindi un'ora prima significa le 17. Per avvisare i moderatori due volte, un'ora prima e dieci minuti prima, rendilo ripetuto: dalle 17, ogni 50 minuti, due volte in tutto. I promemoria ripetuti sono una funzione [Premium](/premium/), sbloccata per tutti i server durante la Beta. Vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders).
+Il promemoria arriva alla data che dai, quindi un'ora prima significa le 17. Per avvisare i moderatori due volte, un'ora prima e dieci minuti prima, rendilo ripetuto: dalle 17, ogni 50 minuti, due volte in tutto. Anche questo è [Premium](/premium/). Vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders).

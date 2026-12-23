@@ -4,6 +4,7 @@ seoTitle: Bot Discord de gestion de projet pour équipes de développement de je
 name: Projets de jeux vidéo
 description: "Trois développeurs et leurs testeurs, un jalon à la fois : une passation quand quelqu'un tombe malade, la build de playtest lancée sur GitHub Actions en cochant une tâche, et le ping aux testeurs le jour du playtest."
 highlights: "Un jalon par groupe, une tâche reprise à quelqu'un d'autre, un rappel qui suit son nouveau propriétaire, un webhook qui lance une build GitHub Actions, la réunion hebdomadaire dans l'Activity."
+result: "Trois développeurs sont prêts à temps pour le playtest, même avec un malade."
 intro: |
   Ava, Leo et Sam font **Lantern Keep**, un petit roguelike, pendant leurs soirées. Ava écrit le code, Leo dessine, Sam fait la musique. Cinq joueurs de leur communauté testent chaque build. La liste vit dans #dev depuis le début du projet ; voici la semaine du lundi 7 au dimanche 13 décembre 2026, avec un playtest vendredi.
 order: 4
@@ -94,12 +95,12 @@ week:
   - at: 2026-12-12T12:00
     text: "Le rappel de la musique de la bande-annonce arrive à Ava par message privé, pas à Sam : un rappel suit le propriétaire de sa tâche."
     card: { kind: reminder, task: "2.1" }
-fonte: 8fe2b78951d1
+fonte: f3f57074dd85
 ---
 
 ## La prochaine fois
 
-Quand la 0.4 est terminée, Ava appuie sur **Nettoyer la liste** : le jalon terminé part, avec ses sous-tâches, et la 0.5 remonte. Avec **Mise à jour groupée**, elle écrit la 0.6 en dessous, à partir du document de conception. Le webhook reste sur le serveur : elle l'associe à la prochaine tâche de build avec **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />, et écrit `{{version=0.5.0}}` dans son texte avec **Contenu**. Voir [Nettoyer](/docs/list-actions/#clean).
+Quand la 0.4 est terminée, Ava appuie sur **Nettoyer la liste** : le jalon terminé part, avec ses sous-tâches, et la 0.5 remonte. Avec **Mise à jour groupée**, elle écrit la 0.6 en dessous, à partir du document de conception, et `{{version=0.5.0}}` dans le texte de la prochaine tâche de build. Le webhook reste sur le serveur : elle l'associe à cette tâche avec **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />. Voir [Nettoyer](/docs/list-actions/#clean).
 
 ## Ce que TTM ne fait pas ici
 

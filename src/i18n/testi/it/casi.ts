@@ -1,12 +1,12 @@
 // I testi dei casi d'uso in italiano: le chiavi di src/i18n/testi/en/casi.ts. `fonte` è l'impronta dell'inglese
 // tradotto (npm run traduzioni -- --firma).
-export const fonte = '1596478237ae';
+export const fonte = '92e97d42b1bf';
 
 export const testi = {
   'indice.title': "Casi d'uso della gestione dei task su Discord — Team Tasks Manager",
   'indice.h1': 'Come i team su Discord organizzano la settimana con TTM',
   'indice.sottotitolo':
-    'Sei team, una settimana ciascuno. Guarda la loro lista, chi è proprietario di cosa, i promemoria che li raggiungono e cosa parte quando un task è fatto.',
+    '{n} team, una settimana ciascuno. Guarda la loro lista, chi è proprietario di cosa, i promemoria che li raggiungono e cosa parte quando un task è fatto.',
   'indice.vedi': 'Guarda gli esempi',
   'indice.tuo.titolo': 'Adattalo al tuo team',
   'indice.tuo.testo':

@@ -4,6 +4,7 @@ seoTitle: Bot Discord per la gestione di progetti di game dev
 name: Progetti di game dev
 description: "Tre sviluppatori e i loro tester, una milestone alla volta: un passaggio di consegne quando qualcuno si ammala, la build di playtest avviata su GitHub Actions da una spunta e il ping ai tester nel giorno del playtest."
 highlights: "Una milestone per gruppo, un task preso a un altro, un promemoria che segue il nuovo proprietario, un webhook che avvia una build su GitHub Actions, la riunione settimanale nell'Activity."
+result: "Tre sviluppatori arrivano puntuali al giorno del playtest, anche con uno di loro malato."
 intro: |
   Ava, Leo e Sam fanno **Lantern Keep**, un piccolo roguelike, nelle loro serate. Ava scrive il codice, Leo disegna, Sam compone la musica. Cinque giocatori della loro community provano ogni build. La lista vive in #dev da quando è iniziato il progetto; questa è la settimana da lunedì 7 a domenica 13 dicembre 2026, con un playtest venerdì.
 order: 4
@@ -94,12 +95,12 @@ week:
   - at: 2026-12-12T12:00
     text: "Il promemoria della musica del trailer raggiunge Ava in messaggio diretto, non Sam: un promemoria segue il proprietario del suo task."
     card: { kind: reminder, task: "2.1" }
-fonte: 8fe2b78951d1
+fonte: f3f57074dd85
 ---
 
 ## La prossima volta
 
-Quando la 0.4 è fatta, Ava preme **Pulisci lista**: la milestone finita se ne va con i suoi subtask e la 0.5 sale. Con **Aggiornamento in blocco** scrive sotto la 0.6, partendo dal design doc. Il webhook resta sul server: lo collega al prossimo task di build con **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> e scrive `{{version=0.5.0}}` nel suo testo con **Contenuto**. Vedi [Pulisci lista](/docs/list-actions/#clean).
+Quando la 0.4 è fatta, Ava preme **Pulisci lista**: la milestone finita se ne va con i suoi subtask e la 0.5 sale. Con **Aggiornamento in blocco** scrive sotto la 0.6, partendo dal design doc, e aggiunge `{{version=0.5.0}}` al testo del prossimo task di build. Il webhook resta sul server: lo collega a quel task con **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" />. Vedi [Pulisci lista](/docs/list-actions/#clean).
 
 ## Cosa TTM non fa qui
 

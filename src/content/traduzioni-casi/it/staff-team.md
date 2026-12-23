@@ -4,6 +4,7 @@ seoTitle: "Bot Discord per gestire lo staff: task per il tuo team di moderatori"
 name: Staff e moderatori
 description: "La settimana di un team di moderazione in una sola lista: di proprietà di un ruolo, un promemoria di riunione che si ripete, due nuovi helper che condividono un task e un annuncio quando cambiano le regole."
 highlights: "Un ruolo come proprietario, il rifiuto per chi non lo è, un ruolo che TTM crea per due persone, un promemoria ricorrente, un webhook con una variabile libera, il thread della cronologia."
+result: "Ogni moderatore sa cosa tocca a lui e nessuno salta la riunione."
 intro: |
   Ava guida i moderatori di **Lumen Lounge**, un server di circa 4000 membri. I lavori dello staff si ripetono ogni settimana e due nuovi helper, Kai e Zoe, iniziano lunedì. Questa è la prima settimana del team con TTM, da lunedì 7 a domenica 13 dicembre 2026.
 order: 2
@@ -57,13 +58,13 @@ webhooks:
     setup: |
       Apri le impostazioni di #annunci, poi *Integrazioni → Webhook → Nuovo webhook*. Chiamalo «Lumen Staff» e premi **Copia URL del webhook**: è l'URL qui sopra. Tienilo segreto, come una password.
 
-      Il body non dice cosa è cambiato: lo dice `{{change}}`, dalla variabile libera scritta nel task, `{{change=…}}`. La prossima volta che le regole cambiano, il moderatore scrive la nuova modifica nel task con **Contenuto** e lo stesso webhook la comunica. `allowed_mentions` con un `parse` vuoto impedisce al messaggio di avvisare qualcuno.
+      Il body non dice cosa è cambiato: lo dice `{{change}}`, dalla variabile libera scritta nel task, `{{change=…}}`. La prossima volta che le regole cambiano, il moderatore scrive la nuova modifica nel task con **Aggiornamento in blocco** e lo stesso webhook la comunica. `allowed_mentions` con un `parse` vuoto impedisce al messaggio di avvisare qualcuno.
 settings:
   - setting: Modalità notifica
     choice: Elimina tutte le notifiche tranne l'ultima
     why: "#staff è dove parla il team. Sotto la lista resta solo l'ultima notifica, così la conversazione resta leggibile."
   - setting: Tracciamento cronologia
-    choice: Attivo
+    choice: Accanto a ogni lista
     why: "Il thread della lista tiene una riga per azione, con chi l'ha fatta: Ava legge la settimana lì, non nel canale."
   - setting: Mantieni lo stato dopo la selezione
     choice: Attivo
@@ -99,7 +100,7 @@ week:
     text: "Ava apre il thread della lista. Ha una riga per ogni proprietario, spunta e modifica della settimana, con chi l'ha fatta."
   - at: 2026-12-11T17:15
     text: "Ava vuole tenere TTM1 per le prossime prove. In *Impostazioni del server → Ruoli* lo rinomina «Helper in prova»: da quel momento è uno dei ruoli del server e TTM non lo elimina mai. Senza il nuovo nome, TTM eliminerebbe il ruolo quando nessuna lista lo usa più."
-fonte: 00ff5b6fd601
+fonte: a614de34f1f3
 ---
 
 ## La prossima volta

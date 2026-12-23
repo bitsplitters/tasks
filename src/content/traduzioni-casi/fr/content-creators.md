@@ -4,6 +4,7 @@ seoTitle: "Bot Discord pour créateurs de contenu : ton pipeline vidéo"
 name: Créateurs de contenu
 description: "Une vidéo par semaine avec un monteur et une artiste de miniatures : un rappel d'échéance qui suit le travail quand quelqu'un est absent, le ping aux modérateurs avant la première et la nouvelle vidéo annoncée par un webhook."
 highlights: "Des tâches données à quelqu'un d'autre, un rappel qui suit son nouveau propriétaire, une révision à deux, un lien mailto, un webhook qui annonce la vidéo, Cloner pour la prochaine vidéo."
+result: "Une nouvelle vidéo chaque semaine, même quand quelqu'un est absent."
 intro: |
   Mia fait une vidéo par semaine pour sa chaîne. Leo monte, Sam dessine les miniatures et les modérateurs du serveur gèrent le chat pendant la première. La vidéo de cette semaine parle d'un minuscule bureau qu'elle a construit en un week-end. La liste vit dans #production, du lundi 7 au dimanche 13 décembre 2026, avec la première samedi à 18 h.
 order: 6
@@ -50,7 +51,7 @@ webhooks:
     setup: |
       Ouvre les paramètres de #annonces, puis *Intégrations → Webhooks → Nouveau webhook*. Donne-lui le nom « Mia Makes », mets-y l'image du salon et appuie sur **Copier l'URL du webhook** : c'est l'URL ci-dessus. Garde-la secrète, comme un mot de passe.
 
-      Le lien vient de la tâche : `{{video}}` lit la variable libre `{{video=…}}`. Mia écrit le lien avec **Contenu** dès que YouTube le lui donne, avant la première. La semaine prochaine, elle change le titre dans le body avec `/config webhook action:modifier`, ou le déplace aussi dans la tâche, sous la forme `{{title=…}}`.
+      Le lien vient de la tâche : `{{video}}` lit la variable libre `{{video=…}}`. Mia écrit le lien avec **Mise à jour groupée** dès que YouTube le lui donne, avant la première. La semaine prochaine, elle change le titre dans le body avec `/config webhook action:modifier`, ou le déplace aussi dans la tâche, sous la forme `{{title=…}}`.
 settings:
   - setting: Astuces
     choice: Désactivées
@@ -82,7 +83,7 @@ week:
   - at: 2026-12-12T18:00
     text: "La première commence. Mia coche « Publier la vidéo », et le webhook publie le lien dans #annonces."
     card: { kind: webhook, webhook: Nouvelle vidéo, task: "9", by: "11869044175621001" }
-fonte: 39e4a4e8b088
+fonte: cfa7ed148504
 ---
 
 ## La prochaine fois
@@ -107,4 +108,4 @@ Une notification mentionne la personne qui reçoit une tâche de quelqu'un d'aut
 
 ### Le rappel de la première peut-il arriver plus tôt, ou deux fois ?
 
-Le rappel arrive à la date que tu lui donnes, donc une heure avant, c'est 17 h. Pour pinger les modérateurs deux fois, une heure avant et dix minutes avant, rends-le répété : à partir de 17 h, toutes les 50 minutes, deux fois en tout. Les rappels répétés sont une fonctionnalité [Premium](/premium/), débloquée pour chaque serveur pendant la bêta. Voir [Rappels répétés](/docs/reminders/#repeating-reminders).
+Le rappel arrive à la date que tu lui donnes, donc une heure avant, c'est 17 h. Pour pinger les modérateurs deux fois, une heure avant et dix minutes avant, rends-le répété : à partir de 17 h, toutes les 50 minutes, deux fois en tout. Cela aussi est [Premium](/premium/). Voir [Rappels répétés](/docs/reminders/#repeating-reminders).

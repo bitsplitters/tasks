@@ -2,10 +2,8 @@
 title: "A Activity"
 seoTitle: "Uma lista de tarefas como Activity do Discord"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: 9b24071569d3
+fonte: 89db3db3691a
 ---
-
-Experimente o modo Activity: mais fluido e livre dos limites dos canais de texto, ideal para sessões de trabalho mais longas ou colaborativas.
 
 A **Activity** abre uma lista em uma janela dentro do Discord, no computador e no celular. Várias pessoas trabalham nela ao mesmo tempo e veem cada mudança ao vivo. Quando a última pessoa sai, a lista volta para o canal dela com um resumo do que mudou. Ela fala o idioma do seu Discord se o TTM o falar, e inglês caso contrário.
 
@@ -15,7 +13,7 @@ Esta página trata de entrar e sair. Como você trabalha na lista lá dentro: [T
 
 - **De uma lista em um canal** — aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, o primeiro botão sob a lista. Essa lista abre. Veja [Abrir uma lista na Activity](#open-a-list-in-the-activity).
 - **Da barra de mensagens** — em um canal de texto, abra o **Iniciador de apps** do Discord, escolha o Team Tasks Manager e depois **Launch**. Veja [O início do canal](#the-home-of-the-channel).
-- **De uma chamada de voz** — aperte o botão de Atividades da chamada e escolha o Team Tasks Manager. Veja [O início do canal](#the-home-of-the-channel).
+- **De uma chamada de voz** — aperte o botão de Atividades da chamada e escolha o Team Tasks Manager.
 - **De alguém que já está dentro** — aperte **Entrar na Activity** sob a lista, o **Participar** do Discord no perfil da pessoa, ou o convite que ela enviar para você. Veja [Entrar com os outros](#join-the-others).
 
 O Iniciador de apps e a chamada de voz abrem o início do canal, com todas as listas dele: você escolhe uma ali, ou cria uma nova.
@@ -23,7 +21,7 @@ O Iniciador de apps e a chamada de voz abrem o início do canal, com todas as li
 ## Abrir uma lista na Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="A lista no canal, com o ponteiro em Activity, o primeiro botão abaixo dela. Depois a janela da Activity com a mesma lista: uma caixa para tocar em cada tarefa, no alto as duas pessoas na lista e, abaixo da lista, os botões dela e o aviso para sair com Sair." />
+  <img alt="A lista no canal, com o ponteiro em Activity, o primeiro botão abaixo dela. Depois a janela da Activity com a mesma lista: uma caixa para tocar em cada tarefa e, abaixo da lista, os botões dela e o aviso para sair com Sair." />
 </picture>
 
 Aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, o primeiro botão da [primeira linha](/docs/the-task-list/#row-1--acts-on-the-whole-list), em um canal de texto ou no chat de um canal de voz. Uma lista mais antiga recebe o botão na primeira vez que muda.
@@ -33,7 +31,7 @@ Se a Activity já está aberta nesse canal, **Activity**, ou **Entrar na Activit
 ## Entrar com os outros
 
 <picture class="screen-steps" data-schermata="activity-join">
-  <img alt="A lista no canal enquanto está na Activity: a última linha diz Estão trabalhando nesta lista na Activity, e abaixo da lista só resta Entrar na Activity, com o ponteiro em cima. Depois a janela da Activity com a mesma lista: no alto, 2 pessoas nesta lista, Sam (você) e Mia, que já estava dentro." />
+  <img alt="A lista no canal enquanto está na Activity: a última linha diz Estão trabalhando nesta lista na Activity, e abaixo da lista só resta Entrar na Activity, com o ponteiro em cima. Depois a janela da Activity com a mesma lista." />
 </picture>
 
 Enquanto uma lista está na Activity, a mensagem dela mantém um único botão, **Entrar na Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, e a última linha diz <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Estão trabalhando nesta lista na Activity*. O **Participar** do Discord, no perfil de quem está dentro, também funciona. Enquanto isso, nada muda a lista a partir do canal.
@@ -67,7 +65,7 @@ No canto superior direito, aqui e em cada lista, **News** <img class="inline-ic"
 ## De volta ao canal
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="A lista na Activity, com 2 pessoas nesta lista no alto e o ponteiro em Sair, o último botão da primeira linha. Depois a janela Sair da Activity: Outra pessoa está trabalhando na lista com você. Você pode sair por conta própria e deixar os outros continuarem, ou levar a lista de volta para o canal para todos. Embaixo, o que fica no canal: Clonar, Download, Selar, Excluir, Desbloquear e a importação de um arquivo. No fim, Levar de volta ao canal para todos e, em azul, Sair sem os outros." />
+  <img alt="A lista na Activity, com o ponteiro em Sair, o último botão da primeira linha. Depois a janela Sair da Activity: Outra pessoa está trabalhando na lista com você. Você pode sair por conta própria e deixar os outros continuarem, ou levar a lista de volta para o canal para todos. Embaixo, o que fica no canal: Clonar, Download, Selar, Excluir, Desbloquear e a importação de um arquivo. No fim, Levar de volta ao canal para todos e, em azul, Sair sem os outros." />
 </picture>
 
 **Sair** traz a lista de volta quando você está sozinho. Com outras pessoas, você escolhe:
@@ -77,7 +75,7 @@ No canto superior direito, aqui e em cada lista, **News** <img class="inline-ic"
 
 A lista também volta 30 segundos depois que a última pessoa sai, inclusive fechando a janela ou bloqueando o celular. **Sair** e **Início** fazem isso na hora.
 
-Depois vem um **resumo**, uma linha por mudança com quem a fez: no canal como diz o seu [Modo de notificação](/docs/configuration/#notification-mode), e completo no tópico do [histórico de atividades](/docs/configuration/#history-tracking). Ele usa o idioma de quem levou a lista para a Activity.
+Depois vem um **resumo**, uma linha por mudança com quem a fez: no canal como diz o seu [Modo de notificação](/docs/configuration/#notification-mode), e completo no tópico do [histórico](/docs/configuration/#history-tracking). Ele usa o idioma de quem levou a lista para a Activity.
 
 ## O que fica no canal
 

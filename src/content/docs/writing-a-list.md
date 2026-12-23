@@ -5,9 +5,7 @@ group: Reference
 order: 9.3
 ---
 
-This page is for when you'd rather change the text of a list yourself, in **Bulk update** in the channel or in **Edit the list** in the Activity.
-
-The buttons do the same things without mistakes: **Owner**, **Tag**, **Reminder** and **Webhook** write the codes for you, and TTM checks them as you go. Use them first. The text is for many changes at once, or for a list you copy from somewhere else.
+Use the buttons first: they write the codes for you. Write the text by hand to change many things at once, or to paste a list from somewhere else.
 
 The dash and the spaces that make tasks and subtasks are in [Create your first list](/docs/getting-started/#2-create-your-first-list). The same text is in `/create-list`, in **New list** in the Activity and in the file that **Download** gives you.
 
@@ -61,7 +59,7 @@ In the text, people, roles and channels are written by name, as Discord shows th
 
 When you save, TTM turns each name into a mention, so the list notifies and links as usual. When you open the form again, the names are back.
 
-The line under the text, in the channel and in the Activity, links here for adding someone new: see [Writing someone new](#writing-someone-new).
+The line under the text, in the channel and in the Activity, links here for adding someone new.
 
 Links and server emoji have short forms too: see [Links and emoji by name](#links-and-emoji-by-name).
 

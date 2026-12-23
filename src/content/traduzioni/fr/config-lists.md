@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Vois toutes les listes du serveur, scelle ou supprime celles dont tu as fini, ou ramène celle dont le message a été supprimé par erreur."
-fonte: 8c08e8f26da9
+fonte: 5c7d087be573
 ---
 
 Lance la commande :
@@ -47,7 +47,7 @@ Publie de nouveau la liste, dans son salon d'origine, avec le même contenu : t
 
 Trois choses à savoir :
 
-- **l'historique d'activité suit la liste.** Le nouveau message réutilise le même fil, donc l'historique reste où il était et rien n'est orphelin ;
+- **l'historique suit la liste.** Le nouveau message réutilise le même fil, donc l'historique reste où il était et rien n'est orphelin ;
 - **l'ancien message est supprimé** s'il existe encore. C'est voulu : un message laissé derrière a encore des boutons qui marchent. Appuyer dessus ferait reconstruire la liste une seconde fois par le bot, ce qui laisserait deux listes qui divergent ;
 - **régénérer compte comme travailler sur la liste.** Une liste qui occupe déjà l'une des places de ton offre la garde. Une liste sans place a besoin d'une place libre, sinon elle finit dans le récapitulatif parmi celles qui n'ont pas été traitées.
 
@@ -60,17 +60,15 @@ Pour une liste dont tu as fini mais que tu veux garder comme compte rendu. La li
 - elle libère sa place dans ton offre ;
 - elle n'apparaît plus dans ce panneau, car ses données quittent TTM.
 
-L'historique d'activité reste où il est, à côté de la liste ou dans le [salon de l'historique](/docs/configuration/#history-tracking). Sceller est irréversible : si tu penses pouvoir réutiliser la liste, télécharge-la avant de la sceller.
+L'historique reste où il est, à côté de la liste ou dans le [salon de l'historique](/docs/configuration/#history-tracking). Sceller est irréversible : si tu penses pouvoir réutiliser la liste, télécharge-la avant de la sceller.
 
 C'est le même scellement que celui de **Sceller** dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste.
 
 ## Supprimer<img class="inline-ic" src="/icons/delete.png" alt="" />
 
-Retire la liste définitivement : tâches, propriétaires, tags, rappels et historique d'activité. Un reçu est publié dans le salon de la liste, et la dernière ligne de la timeline enregistre la suppression avant que le fil ne soit laissé tranquille.
+Retire la liste définitivement : tâches, propriétaires, tags, rappels et historique. Un reçu est publié dans le salon de la liste, et la dernière ligne de l'historique enregistre la suppression avant que le fil ne soit laissé tranquille.
 
 C'est la même suppression que celle de **Supprimer** dans le panneau **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> d'une liste. Utilise cette commande quand le message de la liste n'est plus là pour cliquer dessus.
-
-<div class="callout"><div class="callout-t">Pourquoi le bot ne sait-il pas quelles listes sont mortes ?</div>Distinguer une liste vivante d'une liste supprimée demande d'interroger Discord sur chaque liste, à chaque ouverture du panneau. TTM ne le fait pas : il te montre ce qui existe et met un lien vers chaque salon, pour que tu puisses regarder toi-même. Deviner à partir d'un silence, c'est exactement comme ça que des données sont détruites par accident.</div>
 
 ## Limites et cas particuliers
 
@@ -90,7 +88,7 @@ Les choix de la page que tu as devant les yeux vivent dans le panneau lui-même,
 
 ### Quand on scelle
 
-La notification dans le salon et la ligne dans la timeline suivent les options de ton serveur : avec les deux désactivées, rien n'enregistre qui a scellé la liste.
+La notification dans le salon et la ligne dans l'historique suivent les options de ton serveur : avec les deux désactivées, rien n'enregistre qui a scellé la liste.
 
 Une liste dont le message n'existe plus **ne peut pas être scellée** : il ne reste aucun compte rendu à garder. Elle apparaît dans le récapitulatif parmi celles qui n'ont pas été traitées, avec la raison, et le reste du lot s'exécute quand même. Pour la retirer, marque-la en rouge pour la **supprimer**.
 

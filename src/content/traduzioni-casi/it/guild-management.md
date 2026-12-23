@@ -4,6 +4,7 @@ seoTitle: "Bot Discord per gestire gilde e clan: serate di raid e task"
 name: Gilde e clan
 description: "La settimana di una gilda intorno alla serata di raid: un promemoria che si ripete ogni mercoledì per mesi, le prove delle reclute fatte una dopo l'altra e un foglio della formazione che si compila da solo con Make e Google Sheets."
 highlights: "Un promemoria ricorrente in giorni, prove fatte una dopo l'altra, un webhook verso Make e Google Sheets, variabili libere, Riapri tutti con una nuova data."
+result: "La gilda arriva alla serata di raid con la formazione pronta."
 intro: |
   Ava guida **Ember Vanguard**, una gilda di raid di una sessantina di giocatori. Leo guida i raid, ogni mercoledì alle 20. Gli ufficiali reclutano e ogni recluta gioca un raid di prova prima di entrare. I membri giocano dalle due sponde dell'Atlantico. Questa è la settimana della gilda da lunedì 7 a domenica 13 dicembre 2026.
 order: 5
@@ -81,7 +82,7 @@ week:
     card: { kind: webhook, webhook: Foglio roster, task: "5", by: "11859044175621002" }
   - at: 2026-12-10T21:30
     text: "Thorn gioca una seconda prova giovedì, con un gruppo più piccolo. Leo la spunta: un'altra riga sul foglio."
-fonte: 0d0a1a51d2e4
+fonte: 5123c3815cb6
 ---
 
 ## La prossima volta

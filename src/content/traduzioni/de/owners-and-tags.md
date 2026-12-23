@@ -2,7 +2,7 @@
 title: "Besitzer und Tags"
 seoTitle: "Aufgaben auf Discord zuweisen: Besitzer und Tags"
 description: "Wem eine Aufgabe gehört, wen sie erwähnt und welche Rollen TTM erstellt, wenn mehrere Personen eine Aufgabe besitzen."
-fonte: 058bc74db753
+fonte: f94e2e5f9d6c
 ---
 
 Eine Aufgabe kann einen **Besitzer** und mehrere **Tags** haben. Der Besitzer ist, wem die Aufgabe gehört: wer sie abhaken darf und wer ihre Erinnerung bekommt. Tags sind die Benutzer und Rollen, die an der Aufgabe erwähnt werden, zum Beispiel die Personen, die bei ihrem Abschluss benachrichtigt werden sollen.
@@ -17,7 +17,7 @@ Beides stellst du mit den Buttons **Besitzer** <img class="inline-ic" src="/icon
   <img alt="Besitzer, der zweite Button der zweiten Reihe, ist blau, und im Menü unter den Buttons ist Leo gewählt. Das geöffnete Abhak-Menü darüber zeigt Aufgabe übernehmen oder zuweisen: Der Zeiger steht auf 3 Die Regeln posten. Dann die Liste, in der Die Regeln posten mit @Leo beginnt, dem Besitzer." />
 </picture>
 
-Der Besitzer ist, wem eine Aufgabe gehört: wer sie abhaken darf und wer ihre Erinnerung bekommt. Das kann sein:
+Der Besitzer kann sein:
 
 - **Eine Person**: Sie besitzt die Aufgabe, und ihre Erinnerung erreicht sie per Direktnachricht.
 - **Eine Rolle**: Alle mit dieser Rolle besitzen die Aufgabe, und jede dieser Personen kann sie abhaken. Die Erinnerung ist eine Nachricht im Kanal der Liste, die die Rolle erwähnt.

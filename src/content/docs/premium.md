@@ -17,15 +17,13 @@ Above a Free limit you can't add more, but nothing already there is deleted or h
 
 **Lists in use — 3 → unlimited.** Three lists cover a small team: a to-do, a bug list, a checklist for the next event. You reach the limit when every project, squad or meeting wants its own list.
 
-**Tasks per list — 20 → 50 \*.** Twenty tasks make a working checklist, and fifty make a backlog. No plan goes above 50, because a Discord message can hold only a few menus: see [Known limits](/docs/known-limits/).
+**Tasks per list — 20 → 50 \*.** Twenty tasks make a working checklist, and fifty make a backlog. No plan goes above 50, because a Discord message can hold only a few menus.
 
 **Active reminders — 10 → unlimited.** The limit counts reminders *waiting at the same time*, not reminders per day. A reminder stops counting after its last ping or when you remove it, and a repeating one counts once.
 
 **Repetitions per reminder — single only → up to 50.** On the Free plan every reminder fires once. On Premium a reminder can arrive up to 50 times in total, the first included, if an admin turns on **Recurring reminders** in [/config app](/docs/configuration/#recurring-reminders). Recurring reminders you already have keep firing on the Free plan: see [Reminders](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **People per owner — 1 → up to 25 \*.** On the Free plan a task's owner is one person or one role. On Premium it can be up to 25 people, who share a role that TTM creates: see [The roles TTM creates](/docs/owners-and-tags/#the-roles-ttm-creates).
-
-It is Premium because each person costs a Discord request. Discord limits the requests a bot can send, and all its servers share that limit.
 
 **Webhooks — no new ones → up to 25 \*.** A webhook lets a completed task send an HTTP call to anything you run: a deploy, a spreadsheet, a ticket system. It is the main thing Premium adds. See [Webhooks](/docs/webhooks/).
 

@@ -2,12 +2,12 @@
 title: "Primeiros passos"
 seoTitle: "Adicione um bot de lista de tarefas ao seu servidor do Discord"
 description: "Convide o Team Tasks Manager ao seu servidor, crie uma lista com /criar-lista, depois marque uma tarefa e defina um lembrete, no canal ou na Activity."
-fonte: dcd21329dd58
+fonte: 4392d1c4900c
 ---
 
-O Team Tasks Manager (TTM) permite que sua equipe compartilhe e gerencie tarefas **sem sair do Discord**. Esta página leva você do zero a uma lista funcionando: criá-la, marcar uma tarefa, definir um lembrete.
+O Team Tasks Manager (TTM) permite que sua equipe compartilhe e gerencie tarefas **sem sair do Discord**. Esta página leva você do zero a uma lista funcionando: criá-la, marcar uma tarefa, definir um lembrete. Prefere um vídeo? [O tutorial](/videos/to-do-list-in-discord/) mostra os mesmos passos em 84 segundos.
 
-<div class="callout"><div class="callout-t">Todos os recursos estão liberados durante a beta</div>Todos os recursos estão liberados, para todos os servidores. Onde estas páginas mencionam o plano Free ou o Premium, isso vale só depois da beta — veja <a href="/docs/beta/">Como funciona a beta</a>.</div>
+<div class="callout"><div class="callout-t">Todos os recursos estão liberados durante a beta</div>Os limites dos planos Free e Premium citados nestas páginas valem só depois dela: veja <a href="/docs/beta/">Como funciona a beta</a>.</div>
 
 ## 1. Convide o bot
 
@@ -79,7 +79,7 @@ Agora escolha onde trabalhar nela. A lista é a mesma nos dois lugares, e ela fi
 
 Sob a lista há o **seletor de marcação**, um menu suspenso que diz *Marcar tarefa*, e duas linhas de botões. Abra o menu e escolha uma tarefa: a caixa dela passa de <img class="inline-ic" src="/icons/checkbox_empty.png" alt="" /> para <img class="inline-ic" src="/icons/checkbox_marked.png" alt="" /> e a lista se atualiza para todos. Escolha-a de novo para reabri-la.
 
-Marcar um grupo marca também as subtarefas dele. Conforme as suas [configurações](/docs/configuration/), o TTM também pode publicar um aviso curto sob a lista e registrar a mudança em um tópico de timeline.
+Marcar um grupo marca também as subtarefas dele. Conforme as suas [configurações](/docs/configuration/), o TTM também pode publicar um aviso curto sob a lista e registrar a mudança em um tópico de histórico.
 
 <div class="callout"><div class="callout-t">Não consegue marcar uma tarefa?</div>Todos os botões da segunda linha precisam estar <strong>desligados</strong>: se um estiver azul ou vermelho, escolher uma tarefa aplica a ação desse botão. E uma tarefa com proprietário só pode ser marcada pelo proprietário e por quem tem <em>Gerenciar mensagens</em> no canal.</div>
 
@@ -104,7 +104,7 @@ Todos os botões sob a lista: [A lista no canal](/docs/the-task-list/) e [Editan
 ## <img class="place-ic is-activity" src="/icons/activity.png" alt="" />4. Na Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="A lista no canal, com o ponteiro em Activity, o primeiro botão abaixo dela. Depois a janela da Activity com a mesma lista: uma caixa para tocar em cada tarefa, no alto as duas pessoas na lista e, abaixo da lista, os botões dela e o aviso para sair com Sair." />
+  <img alt="A lista no canal, com o ponteiro em Activity, o primeiro botão abaixo dela. Depois a janela da Activity com a mesma lista: uma caixa para tocar em cada tarefa e, abaixo da lista, os botões dela e o aviso para sair com Sair." />
 </picture>
 
 Na Activity você trabalha na lista em uma janela dentro do Discord, com caixas e painéis no lugar de menus. Aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, o primeiro botão sob a lista. Os outros no canal podem entrar com você. Você também pode começar pelo Iniciador de apps do Discord ou por uma chamada de voz: veja [Quatro jeitos de entrar](/docs/activity/#four-ways-in).

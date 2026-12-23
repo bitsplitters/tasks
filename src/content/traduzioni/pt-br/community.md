@@ -1,7 +1,7 @@
 ---
 title: "Comunidade e suporte"
 description: "O servidor oficial do TTM no Discord: tire dúvidas, reporte bugs, peça recursos e ajude a decidir o que vem a seguir."
-fonte: ea16c8a9e164
+fonte: b924a9d21be6
 ---
 
 O Team Tasks Manager tem um **servidor oficial da comunidade no Discord**, publicado pela bitsplitters. É o jeito mais rápido de pedir ajuda, contar o que está faltando e ficar por dentro do que vem por aí — e você não precisa adicionar o bot para entrar.
@@ -16,8 +16,6 @@ O Team Tasks Manager tem um **servidor oficial da comunidade no Discord**, publi
 - **Acompanhar anúncios e roadmap** — veja as versões novas e o que está planejado, tudo em um só lugar. Quer os anúncios no seu próprio servidor? Pressione **Seguir** em #announcements e escolha um dos seus canais: as publicações novas chegam lá sozinhas. Você precisa da permissão *Gerenciar webhooks* no seu servidor.
 - **Testar recursos antes do lançamento** — pegue o cargo 🔬 Insider no servidor para testar recursos novos em prévia, antes de todo mundo, e conte o que achou.
 - **Conhecer outras equipes** — troque dicas com outros admins de servidor que usam checklists compartilhadas do mesmo jeito que você.
-
-<div class="callout"><div class="callout-t">Bom saber</div>O servidor é dedicado ao TTM, mas publicado pela <strong>bitsplitters</strong>. Todo mundo é bem-vindo para entrar, tirar dúvidas e acompanhar — mesmo antes de adicionar o bot ao seu servidor.</div>
 
 ## Prefere e-mail?
 

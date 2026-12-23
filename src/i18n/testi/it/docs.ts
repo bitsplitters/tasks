@@ -1,6 +1,6 @@
 // I testi della documentazione in italiano: le chiavi di src/i18n/testi/en/docs.ts. `fonte` è l'impronta dell'inglese
 // tradotto (npm run traduzioni -- --firma).
-export const fonte = 'a4c5bee3d9bf';
+export const fonte = 'ac748600a1fb';
 
 export const testi = {
   titolo: 'Documentazione',
@@ -16,6 +16,16 @@ export const testi = {
   'riserva': 'Questa pagina non è ancora tradotta: eccola in inglese.',
   'copia': 'Copia',
   'copiato': 'Copiato',
+  'inizi.nome': 'Da dove cominciare',
+  'inizi.lista.t': 'Crea la tua prima lista',
+  'inizi.lista.d': 'Aggiungi TTM al server, scrivi i task e spunta il primo.',
+  'inizi.uso.t': 'Usa una lista nel tuo canale',
+  'inizi.uso.d': 'Spunta un task, prendilo, imposta un promemoria: che cosa fa ogni pulsante.',
+  'inizi.server.t': 'Imposta TTM per il tuo server',
+  'inizi.server.d': 'Notifiche, cronologia e permessi, con /config.',
+  'passo.nome': 'Pagina precedente e successiva',
+  'passo.prima': 'Precedente',
+  'passo.dopo': 'Successiva',
   'gruppo.inizio': 'Per iniziare',
   'gruppo.funzioni': 'Funzioni',
   'gruppo.funzioni.intro': "Cosa fa ogni funzione e con quali regole. Sono le stesse nel canale e nell'Activity.",

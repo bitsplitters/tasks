@@ -2,12 +2,12 @@
 title: Per iniziare
 seoTitle: "Aggiungi un bot per to-do list al tuo server Discord"
 description: Invita Team Tasks Manager nel tuo server Discord, crea una to-do list con /crea-lista, poi spunta un task e imposta un promemoria, nel canale o nell'Activity.
-fonte: dcd21329dd58
+fonte: 4392d1c4900c
 ---
 
-Team Tasks Manager (TTM) permette al tuo team di condividere e gestire i task **senza uscire da Discord**. Questa pagina ti porta da zero a una lista funzionante: la crei, spunti un task, imposti un promemoria.
+Team Tasks Manager (TTM) permette al tuo team di condividere e gestire i task **senza uscire da Discord**. Questa pagina ti porta da zero a una lista funzionante: la crei, spunti un task, imposti un promemoria. Preferisci un video? [Il tutorial](/videos/to-do-list-in-discord/) mostra gli stessi passi in 84 secondi.
 
-<div class="callout"><div class="callout-t">Durante la beta ogni funzione è sbloccata</div>Ogni funzione è sbloccata, per ogni server. Dove queste pagine parlano del piano Free o di Premium, vale solo dopo la beta: vedi <a href="/docs/beta/">Come funziona la beta</a>.</div>
+<div class="callout"><div class="callout-t">Durante la beta ogni funzione è sbloccata</div>I limiti dei piani Free e Premium citati in queste pagine valgono solo dopo: vedi <a href="/docs/beta/">Come funziona la beta</a>.</div>
 
 ## 1. Invita il bot
 
@@ -63,7 +63,7 @@ Invia la form e la lista compare nel canale. Ecco la stessa lista dopo alcuni pa
 
 Preferisci imparare facendo? Accanto a **Crea la tua lista** c'è un pulsante **Tutorial**: trasforma la spiegazione in una lista di prova con sette lezioni nella tua lingua e ti manda la Guida in un messaggio che vedi solo tu.
 
-Fai le lezioni in ordine: ognuna nomina un pulsante con la sua icona e ti chiede di fare qualcosa a se stessa, dalla spunta all'Activity.
+Fai le lezioni in ordine: ognuna nomina un pulsante con la sua icona e ti chiede di provarlo sulla lezione stessa, dalla spunta all'Activity.
 
 La lista di prova è una lista normale: quando hai finito, eliminala da **Altro** → **Elimina**.
 
@@ -104,7 +104,7 @@ Ogni pulsante sotto la lista: [La lista nel canale](/docs/the-task-list/) e [Mod
 ## <img class="place-ic is-activity" src="/icons/activity.png" alt="" />4. Nell'Activity
 
 <picture class="screen-steps" data-schermata="activity-open">
-  <img alt="La lista nel canale, col puntatore su Activity, il primo pulsante sotto la lista. Poi la finestra dell'Activity con la stessa lista: una casella da toccare per ogni task, in alto le due persone nella lista. Sotto la lista ci sono i suoi pulsanti e l'avviso di uscire con Esci." />
+  <img alt="La lista nel canale, col puntatore su Activity, il primo pulsante sotto la lista. Poi la finestra dell'Activity con la stessa lista: una casella da toccare per ogni task. Sotto la lista ci sono i suoi pulsanti e l'avviso di uscire con Esci." />
 </picture>
 
 Nell'Activity lavori sulla lista in una finestra dentro Discord, con caselle e pannelli al posto dei menu. Premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, il primo pulsante sotto la lista. Gli altri nel canale possono unirsi a te. Puoi partire anche dall'Avvio app di Discord o da una chiamata vocale: vedi [Quattro modi per entrare](/docs/activity/#four-ways-in).

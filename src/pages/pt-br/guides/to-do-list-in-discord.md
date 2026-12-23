@@ -1,10 +1,11 @@
 ---
 layout: ../../../layouts/Articolo.astro
+invito: true
 title: "Como fazer uma lista de tarefas no Discord"
 seoTitle: "Como fazer uma lista de tarefas no Discord: 4 jeitos"
 description: "Quatro jeitos de manter uma lista de tarefas no Discord (mensagem fixada, canal de fórum, tópicos ou um bot), o que cada um não faz e como escolher."
 updated: "Última atualização: 15 de dezembro de 2026"
-fonte: 071fa8e8f802
+fonte: 1d5cb891fd2b
 ---
 
 **O Discord não tem uma lista de tarefas própria.** Você pode mantê-la em uma mensagem fixada, em um canal de fórum com um post por tarefa, em um tópico, ou com um bot que transforma a sua lista em uma lista de verificação compartilhada no canal. Os três primeiros não exigem instalar nada, mas ninguém mais pode marcar uma tarefa, e ninguém recebe lembretes. Um bot faz as duas coisas.

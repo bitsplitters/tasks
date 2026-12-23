@@ -4,6 +4,7 @@ seoTitle: Bot de Discord para seguir tus propósitos de Año Nuevo
 name: Metas de Año Nuevo
 description: "Cuatro amigos escriben sus metas de 2027 en una sola lista de su servidor: cada uno toma las suyas, un repaso les avisa cada domingo del año y una meta cumplida se publica sola en #logros."
 highlights: "Una lista importada desde un archivo, metas tomadas y dadas, una etiqueta para sumarse a una meta, una meta agregada desde un mensaje, recordatorios todos los días y todos los domingos, un webhook para los logros."
+result: "Cuatro amigos repasan sus metas cada domingo del año."
 intro: |
   Mia, Noah, Priya y Theo son amigos desde la escuela y **Night Owls** (los búhos nocturnos) es su servidor: ahí juegan casi todas las noches. Cada enero juran que este sí es el año y en febrero nadie recuerda qué juró. Esta vez Mia pone las metas donde ya conversan, con un aviso cada domingo por la noche. Empieza con la lista de esta página, que puedes <a href="/templates/nuestras-metas-para-2027.txt" download>descargar</a> e importar tú también. Esta es la semana del lunes 28 de diciembre de 2026 al domingo 3 de enero de 2027.
 order: 7
@@ -99,7 +100,7 @@ week:
   - at: 2027-01-03T20:00
     text: "El primer repaso llega a #metas como respuesta a la lista y menciona a @Owls: los cuatro reciben el aviso. Debajo, cada uno cuenta qué avanzó esta semana. El próximo domingo vuelve solo."
     card: { kind: reminder, task: "5" }
-fonte: 1e6b87228988
+fonte: 16bc27b770c6
 ---
 
 ## La próxima vez
@@ -128,4 +129,4 @@ Un recordatorio va al propietario de su tarea. El repaso es de @Owls, así que e
 
 ### ¿Puede Priya marcar «Leer un libro al mes»?
 
-No: una etiqueta dice quién participa, no quién puede marcar. La meta es de Mia y ella la marca en diciembre. Para compartir una meta, dásela a varias personas con **Propietario**: TTM crea un rol para ellas y lo convierte en propietario. Un propietario de varias personas es una función [Premium](/premium/), desbloqueada para todos los servidores durante la beta. Consulta [Propietarios y etiquetas](/docs/owners-and-tags/).
+No: una etiqueta dice quién participa, no quién puede marcar. La meta es de Mia y ella la marca en diciembre. Para compartir una meta, dásela a varias personas con **Propietario**: TTM crea un rol para ellas y lo convierte en propietario. Esto también es [Premium](/premium/). Consulta [Propietarios y etiquetas](/docs/owners-and-tags/).

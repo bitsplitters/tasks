@@ -1,7 +1,7 @@
 ---
 title: Modificare un task nel canale
 description: La seconda riga di pulsanti sotto la lista — Trillo, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
-fonte: f84c0015e30e
+fonte: ca162cb41e2e
 ---
 
 La seconda riga sotto la lista agisce su **un task alla volta**: un trillo al suo proprietario, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
@@ -20,7 +20,7 @@ Ogni pulsante della seconda riga è un **interruttore**: il **Trillo** ha due st
 
 Il procedimento è sempre lo stesso: **fai diventare un pulsante blu o rosso, poi scegli il task** nel [menu di spunta](/docs/the-task-list/#the-check-selector). TTM applica l'azione a quel task.
 
-Finché un pulsante è blu o rosso, il menu dice cosa succederà, per esempio *Modifica task*, *Elimina task* o *Manda un trillo al proprietario*; con tutti i pulsanti spenti dice *Spunta task*: scegli un task lì per spuntarlo o toglierne la spunta.
+Finché un pulsante è blu o rosso, il menu dice cosa succederà, per esempio *Modifica proprietario*, *Elimina promemoria* o *Manda un trillo al proprietario*; con tutti i pulsanti spenti dice *Spunta task*: scegli un task lì per spuntarlo o toglierne la spunta.
 
 |  | Pulsante | <span class="c-blue">Blu (modifica)</span> | <span class="c-red">Rosso (eliminazione)</span> |
 | :---: | :--- | :--- | :--- |

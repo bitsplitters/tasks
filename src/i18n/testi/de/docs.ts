@@ -1,6 +1,6 @@
 // Die Texte der Dokumentation auf Deutsch: die Schlüssel von src/i18n/testi/en/docs.ts. `fonte` ist der Fingerabdruck
 // des übersetzten Englisch (npm run traduzioni -- --firma).
-export const fonte = 'a4c5bee3d9bf';
+export const fonte = 'ac748600a1fb';
 
 export const testi = {
   titolo: 'Dokumentation',
@@ -17,6 +17,16 @@ export const testi = {
   // Der Kopier-Button an den Codeblöcken: die Beschriftung und die Ansage nach dem Klick.
   'copia': 'Kopieren',
   'copiato': 'Kopiert',
+  'inizi.nome': 'Womit anfangen',
+  'inizi.lista.t': 'Erstelle deine erste Liste',
+  'inizi.lista.d': 'Füge TTM zu deinem Server hinzu, schreib die Aufgaben und hake die erste ab.',
+  'inizi.uso.t': 'Nutze eine Liste in deinem Kanal',
+  'inizi.uso.d': 'Eine Aufgabe abhaken, übernehmen, daran erinnern: was jeder Button tut.',
+  'inizi.server.t': 'Richte TTM für deinen Server ein',
+  'inizi.server.d': 'Benachrichtigungen, Verlauf und Berechtigungen, mit /config.',
+  'passo.nome': 'Vorherige und nächste Seite',
+  'passo.prima': 'Zurück',
+  'passo.dopo': 'Weiter',
   'gruppo.inizio': 'Erste Schritte',
   'gruppo.funzioni': 'Funktionen',
   'gruppo.funzioni.intro': 'Was jede Funktion tut und ihre Regeln. Sie sind im Kanal und in der Activity gleich.',

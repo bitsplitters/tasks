@@ -28,7 +28,7 @@ Tips are help for whoever is new to TTM, in four places:
 - when someone runs `/create-list`, a short explanation of how to write a list and an invite to try Activity mode, with the **Create your list** and **Tutorial** buttons: the new list takes the place of the explanation;
 - under every list in the channel, a small line that points to the guide in Discord: *Not sure what the buttons do? More → Guide*, with a link to [The list in the channel](/docs/the-task-list/);
 - under the list in the Activity, a line that says where to tap: *Not sure where to start? Tap a box to tick a task, tap its text for the rest.* See [Working on a list in the Activity](/docs/activity-list/);
-- in a new list, the first notification in the channel ends with a short explanation: why TTM posts notifications, where the history is kept, and where to set them up. It appears once per list: see [When a list is created](#when-a-list-is-created).
+- in a new list, the first notification in the channel ends with a short explanation: why TTM posts notifications, where the history is kept, and where to set them up. It appears once per list.
 
 On by default: handy while the team is learning the buttons, easy to switch off once everyone knows them. With tips hidden:
 
@@ -44,10 +44,10 @@ Controls how many notifications the bot leaves in the channel when the lists are
 
 | Option | Behaviour |
 | :--- | :--- |
-| Keep last only | Delete all notifications except the most recent one. |
-| Keep last two | Delete all except the last two. |
-| Keep all | Never delete notifications. |
-| Disabled | Don't post these notifications at all. |
+| Delete all notifications except the last one | Only the most recent one stays. |
+| Delete all notifications except the last two | The last two stay. |
+| No notifications deleted | All of them stay. |
+| Notifications disabled | None is posted in the channel. |
 
 When a tick completes the whole list, its notification says **List completed** under who ticked it, and so does the [history thread](#history-tracking).
 
@@ -57,7 +57,7 @@ In the Activity, ticks post no notification one by one: when the list goes back 
 
 A new list posts its own notification under it: *I created the list*, with a link to the list. It comes from `/create-list`, the Tutorial, an import from a file, a clone and **New list** in the Activity.
 
-A clone posts it in the new channel, and the channel of the original list gets the usual notification of the clone. With the mode **Disabled**, nothing is posted in the channel, but the history thread still records the creation.
+A clone posts it in the new channel, and the channel of the original list gets the usual notification of the clone. With **Notifications disabled**, nothing is posted in the channel, but the history thread still records the creation.
 
 With [Mention owners in new lists](#mention-owners-in-new-lists) on, the notification mentions the owners of the tasks, so Discord notifies them. A list created in the Activity mentions them in the summary that follows it back to the channel.
 
@@ -87,7 +87,7 @@ Each list moves at its next action. It opens its thread in the new place, with a
 
 ## Behavior
 
-One dropdown with four options: **Readable push notifications**, **Keep the state after a selection**, **Mention owners in new lists** and **News notification**. They decide what TTM does when someone acts on a list. Tick the ones you want on: you can tick all four, some, or none.
+One dropdown with four options: **Readable push notifications**, **Keep the state after a selection**, **Mention owners in new lists** and **News notification**. They decide what TTM does when someone acts on a list.
 
 ### Readable push notifications
 
@@ -109,7 +109,7 @@ In the Activity the panel of a task always works the same way: after an action i
 
 When someone creates, imports or clones a list, its first notification mentions the owners of its tasks: people and roles, each once, in the order of the list. The mentions go in the plain text of the notification, so Discord notifies the owners.
 
-On by default, also on servers that added TTM before this option came. A list created inside an Activity session mentions its owners in the summary, when it goes back to the channel. See [When a list is created](#when-a-list-is-created).
+On by default.
 
 ### News notification
 
@@ -123,7 +123,7 @@ On by default, also on servers that added TTM before this option came.
   <img alt="The same list twice. On the left, without the two options: the completed tasks, Book the voice channels and Collect the sign-ups, look like all the others, and the tasks follow one another without blank lines. On the right, with both: the two completed tasks are smaller and in grey, and a blank line above and one below set Prepare the brackets and its subtasks apart." />
 </picture>
 
-One dropdown with two options: **Completed tasks and lists dimmed** and **Space around groups**. They decide how tasks look in lists. Tick the ones you want on: both, one, or none. A list already in a channel picks up the change the next time it's updated, for example when someone ticks a task.
+One dropdown with two options: **Completed tasks and lists dimmed** and **Space around groups**. They decide how tasks look in lists. A list already in a channel picks up the change the next time it's updated, for example when someone ticks a task.
 
 Both change the list in the channel. In the Activity each person sets their own look with the gear: see [Your settings](/docs/activity/#your-settings).
 
