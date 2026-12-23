@@ -1,5 +1,5 @@
 // I testi della pagina della beta in italiano: le stesse chiavi di src/i18n/testi/en/beta.ts.
-export const fonte = '0e33f1c29fb9';
+export const fonte = '7dcb72e379c8';
 
 export const testi = {
   'titolo': 'Beta aperta',
@@ -9,7 +9,7 @@ export const testi = {
   'hero.titolo1': 'Tutto sbloccato.',
   'hero.titolo2': 'Niente da perdere.',
   'hero.intro':
-    'Team Tasks Manager è in beta aperta: ogni funzione va su ogni server, senza periodo di prova e senza pulsanti bloccati. Quello che costruisci adesso resta tuo quando la beta finisce.',
+    'Team Tasks Manager è in beta aperta: ogni funzione è attiva su ogni server, senza periodo di prova e senza pulsanti bloccati. Quello che costruisci adesso resta tuo quando la beta finisce.',
 
   'sbloccato.titolo': 'Sbloccato per te, adesso.',
   'sbloccato.1.t': 'Liste illimitate',
@@ -19,19 +19,23 @@ export const testi = {
   'sbloccato.3.t': 'Promemoria senza tetto',
   'sbloccato.3.d': 'Quanti ne servono al tuo team, tutti in attesa insieme.',
   'sbloccato.4.t': 'Promemoria ricorrenti',
-  'sbloccato.4.d': 'Fino a 50 avvisi, ogni giorno o ogni due ore. Prima li accende un admin.',
+  'sbloccato.4.d': 'Fino a 50 avvisi, ogni giorno o ogni due ore. Un admin deve prima attivarli.',
   'sbloccato.5.t': 'Un team come proprietario',
   'sbloccato.5.d': 'Fino a 25 persone condividono un task, con un ruolo che crea TTM.',
   'sbloccato.6.t': 'Webhook',
   'sbloccato.6.d': 'Un task spuntato chiama il tuo deploy, il tuo foglio di calcolo o il tuo sistema di ticket.',
-  'sbloccato.dopo':
-    'Dopo la beta, questo è quello che aggiunge <a class="h-link" href="{premium}">Premium</a>. Quello che imposti durante la beta resta: vedi <a class="h-link" href="#promise">la nostra promessa</a> qui sotto.',
+  'sbloccato.7.t': 'Liste di liste',
+  'sbloccato.7.d': 'Le liste di tutti i canali in un messaggio, con quanto è fatto in ognuna.',
+  'sbloccato.7.lista1': 'Torneo del sabato',
+  'sbloccato.7.lista2': 'Lega mensile',
+  'sbloccato.7.lista3': 'Premi e sponsor',
+  'sbloccato.dopo': 'Dopo la beta, questo è quello che aggiunge <a class="h-link" href="{premium}">Premium</a>.',
 
   'promessa.titolo': 'La nostra promessa per la fine della beta.',
   'promessa.1.t': 'Niente viene cancellato o nascosto.',
   'promessa.1.d': 'Le tue liste, i tuoi task e i tuoi promemoria restano esattamente dove sono.',
-  'promessa.2.t': 'Quello che costruisci adesso resta.',
-  'promessa.2.d': 'Anche sopra i limiti del Free: i suoi promemoria continuano ad arrivare e i suoi task si possono ancora spuntare.',
+  'promessa.2.t': 'Le liste sopra i limiti del Free funzionano ancora.',
+  'promessa.2.d': 'I loro promemoria continuano ad arrivare e i loro task si spuntano come prima.',
   'promessa.3.t': 'Il piano Free resta, per sempre.',
   'promessa.3.d': 'Gestito da noi. Un team piccolo può continuare a usare TTM per sempre.',
   'promessa.riquadro.t': 'Non spegneremo mai il bot per farti pagare.',
@@ -54,7 +58,7 @@ export const testi = {
 
   'voce.titolo': 'Decidi cosa viene dopo.',
   'voce.intro':
-    'La beta è il momento in cui la tua voce conta di più. Fai domande, segnala bug e dicci cosa manca sul nostro server Discord: è lì che decidiamo cosa viene dopo.',
+    'La beta è il momento in cui la tua voce conta di più: sul nostro server Discord fai domande, segnali bug e ci dici cosa manca.',
   'voce.ritmo': 'TTM continua a migliorare, con versioni nuove frequenti.',
   'voce.note': 'Vedi le note di rilascio',
 

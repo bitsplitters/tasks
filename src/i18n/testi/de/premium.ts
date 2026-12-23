@@ -1,6 +1,6 @@
 // Die Texte der Seite mit den Tarifen auf Deutsch: die Schlüssel von src/i18n/testi/en/premium.ts. Die Links in den
 // Texten mit Markup kommen als Platzhalter ({community}, {note} …). Die Beträge sind Texte.
-export const fonte = 'e427fc6e2a31';
+export const fonte = '30ac8610f15d';
 
 export const testi = {
   'pagina.titolo': 'Tarife und Preise',
@@ -16,7 +16,7 @@ export const testi = {
   'hero.titolo1': 'Starte mit Free.',
   'hero.titolo2': 'Wachse in Premium hinein.',
   'hero.intro':
-    'Free reicht für ein kleines Team und bleibt kostenlos. Premium gibt wachsenden Teams mehr Platz und verbindet deine Listen per Webhooks mit deinen Tools. Ein Preis für den ganzen Server, keine Kosten pro Mitglied.',
+    'Free reicht für ein kleines Team, auf Dauer. Premium gibt wachsenden Teams mehr Platz und verbindet deine Listen per Webhooks mit deinen Tools.',
 
   'piani.periodo': 'Abrechnungszeitraum',
   'piani.mensile': 'Monatlich',
@@ -45,7 +45,7 @@ export const testi = {
   'premium.7': 'Listen von Listen: alle Listen in einer Nachricht',
   'premium.incluso': 'Jetzt auf jedem Server aktiv, für die ganze Beta',
   'fine.iva':
-    '<strong>Die Preise verstehen sich vor der MwSt.</strong> Die MwSt. hängt vom Land ab, aus dem du kaufst: In der EU liegt sie zwischen 17 % und 27 %. Der Preis vor MwSt. ist also für alle gleich, und beim Bezahlvorgang wird der Satz deines Landes in deiner Währung hinzugefügt, bevor du zahlst. Discord handhabt Zahlungen für Apps genauso: <a class="h-link" href="https://support-dev.discord.com/hc/en-us/articles/23810643331735-Premium-Apps-Required-Support-for-Monetizing-Apps" target="_blank" rel="noopener noreferrer">Alle Steuern trägt der Käufer<span class="sr-only"> (öffnet in einem neuen Tab)</span></a>.',
+    '<strong>Die Preise verstehen sich vor der MwSt.</strong> Die MwSt. hängt vom Land ab, aus dem du kaufst: In der EU liegt sie zwischen 17 % und 27 %. Den Gesamtpreis, mit dem Satz deines Landes und in deiner Währung, siehst du vor dem Bezahlen. Discord macht es bei Apps genauso: <a class="h-link" href="https://support-dev.discord.com/hc/en-us/articles/23810643331735-Premium-Apps-Required-Support-for-Monetizing-Apps" target="_blank" rel="noopener noreferrer">Alle Steuern trägt der Käufer<span class="sr-only"> (öffnet in einem neuen Tab)</span></a>.',
   'fine.prezzi':
     'Geplante Preise und Grenzen, endgültig, wenn die Beta endet. Der Jahrestarif ist dasselbe Produkt: Er kostet weniger, weil du ein Jahr im Voraus zahlst.',
   'fine.limiti': 'Was jede Grenze in der Praxis ändert',
@@ -63,8 +63,9 @@ export const testi = {
   'inclusi.3.d': 'Ein Ping, wenn eine Aufgabe fällig ist, in deiner Zeitzone.',
   'inclusi.4.t': 'Gruppen und Unteraufgaben',
   'inclusi.4.d': 'Rücke eine Zeile ein, und sie wird zur Unteraufgabe. Gruppen werden automatisch erkannt.',
-  'inclusi.5.t': 'Aktivitätsverlauf',
-  'inclusi.5.d': 'Jede Änderung an einer Liste und wer sie gemacht hat, in einem eigenen Thread.',
+  'inclusi.5.t': 'Verlauf',
+  'inclusi.5.d':
+    'Jede Änderung an einer Liste und wer sie gemacht hat, in einem Thread neben der Liste oder in einem Kanal deiner Wahl.',
   'inclusi.6.t': '8 Sprachen',
   'inclusi.6.d': 'Englisch, Italienisch, Deutsch, Französisch, Spanisch (Spanien und Lateinamerika), Portugiesisch und Japanisch.',
   'inclusi.dopo': 'Jede Korrektur und jedes Update erreicht auch Free.',
@@ -75,17 +76,17 @@ export const testi = {
   'chi.2':
     'Alex arbeitet in Vollzeit an TTM, schreibt den Code und antwortet auf unserem <a class="h-link" href="{community}">Discord-Server</a>. Deine Idee erreicht die Person, die sie bauen kann.',
   'chi.3':
-    'TTM wird laufend besser, mit häufigen neuen Versionen, alle in den <a class="h-link" href="{note}">Versionshinweisen</a>. Jedes Update erreicht jeden Server, auch die im Free-Tarif.',
+    'Neue Versionen kommen oft: Was sich geändert hat, steht in den <a class="h-link" href="{note}">Versionshinweisen</a>.',
   'chi.4':
-    'Premium gibt wachsenden Teams mehr Platz, verbindet deine Listen per Webhooks mit deinen Tools und finanziert das nächste Update für alle. Wenn du auch an TTM glaubst, ist das <a class="h-link" href="#founder">Founder-Badge</a> der beste Weg, es uns zu zeigen.',
+    'Premium finanziert das nächste Update für alle. Wenn du auch an TTM glaubst, ist das <a class="h-link" href="#founder">Founder-Badge</a> der beste Weg, es uns zu zeigen.',
   'chi.alt': 'Porträt von Alex',
   'chi.ruolo': 'Entwickler und Community-Manager',
 
   'self.titolo': 'Lieber selbst betreiben?',
   'self.1':
-    'Das geht, mit allen Premium-Funktionen, kostenlos und für immer. Das Einzige, was nicht dabei ist, ist die Activity, die nur der von uns gehostete Bot hat. Das Paket liegt kurz vor dem Ende der Beta auf unserem <a class="h-link" href="{community}">Discord-Server</a>: Du lädst es herunter und betreibst TTM auf deinem eigenen Rechner, und jedes Update wird dort veröffentlicht.',
+    'Das geht, mit allen Premium-Funktionen, kostenlos und für immer. Nur die Activity bleibt dem von uns gehosteten Bot vorbehalten. Das Paket liegt kurz vor dem Ende der Beta auf unserem <a class="h-link" href="{community}">Discord-Server</a>, danach auch jedes Update.',
   'self.2':
-    'Sie gilt für dich, deine Community oder dein eigenes Unternehmen. Sie gilt nicht, wenn du TTM anderen als Dienst anbietest oder das Paket weitergibst. Die Bedingungen stehen in der <a class="h-link" href="{licenza}">Lizenz für das Selbsthosting</a>, die du vor dem Herunterladen akzeptierst.',
+    'Das Paket ist für dich, deine Community oder dein eigenes Unternehmen, nicht zum Weitergeben oder um TTM anderen als Dienst anzubieten: Die Bedingungen stehen in der <a class="h-link" href="{licenza}">Lizenz für das Selbsthosting</a>.',
   'self.conti.t': 'Die ehrliche Rechnung',
   'self.conti':
     'Selbst zu hosten spart dir 3 € im Monat. Dafür bezahlst du einen Server, hältst eine Datenbank am Laufen und gesichert, aktualisierst den Bot von Hand und reparierst ihn, wenn er nachts kaputtgeht. Für 3 € im Monat <a class="h-link" href="#vat">vor MwSt.</a>, unter 10 Cent am Tag, erledigen wir das alles für dich.',
@@ -108,12 +109,12 @@ export const testi = {
   'fd.1.d': 'Die Badges werden in einem begrenzten Zeitfenster vor dem Ende der Beta freigeschaltet. Wenn es sich schließt, öffnet es sich nie wieder.',
   'fd.2.t': 'Nur 1000 Nummern.',
   'fd.2.d':
-    'Die ersten 1000 Founder, die kaufen, bekommen den Founder-Preis und ein nummeriertes Badge, #1 bis #1000. Eine Reservierung allein sichert keine Nummer.',
+    'Die ersten 1000 Founder, die kaufen, bekommen den Founder-Preis und ein nummeriertes Badge, #1 bis #1000. Das Badge freizuschalten reserviert keine Nummer: Die gibt es mit dem Kauf.',
   'fd.3.t': 'Für immer deins.',
   'fd.3.d':
     'Die 1000 verpasst? Kaufe innerhalb von 30 Tagen zum Standardpreis und behalte dein Founder-Badge, ohne Nummer. In beiden Fällen bleibt es im Bot und auf unserer Founder-Wand.',
   'fd.fine':
-    'Kein Badge, kein Founder-Preis. Wenn Premium startet, haben Founder 30 Tage Zeit zum Kaufen, für 20 €, solange Plätze frei sind, oder zum Standardpreis, und behalten ihr Badge. Weitere Founder-Vorteile sind heute nicht geplant.',
+    'Kein Badge, kein Founder-Preis. Ab dem Tag, an dem Premium startet, haben Founder 30 Tage Zeit zum Kaufen. Weitere Founder-Vorteile sind heute nicht geplant.',
 
   'domande.titolo': 'Fragen?',
   'domande.intro': 'Frag uns alles zu Tarifen, Grenzen oder Selbsthosting.',

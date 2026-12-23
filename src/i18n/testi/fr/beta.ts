@@ -1,6 +1,6 @@
 // Les textes de la page de la bêta en français : les mêmes clés que src/i18n/testi/en/beta.ts. Le statut du Founder est
 // dans premium.ts (`fd.stato`) : les deux pages l'écrivent.
-export const fonte = '0e33f1c29fb9';
+export const fonte = '7dcb72e379c8';
 
 export const testi = {
   'titolo': 'Bêta ouverte',
@@ -25,14 +25,18 @@ export const testi = {
   'sbloccato.5.d': 'Jusqu’à 25 personnes partagent une tâche, grâce à un rôle que TTM crée.',
   'sbloccato.6.t': 'Webhooks',
   'sbloccato.6.d': 'Une tâche cochée appelle ton déploiement, ton tableur ou ton outil de tickets.',
-  'sbloccato.dopo':
-    'Après la bêta, voilà ce qu’ajoute <a class="h-link" href="{premium}">Premium</a>. Ce que tu as mis en place pendant la bêta reste : voir <a class="h-link" href="#promise">notre promesse</a> ci-dessous.',
+  'sbloccato.7.t': 'Listes de listes',
+  'sbloccato.7.d': 'Les listes de tous les salons dans un message, avec l’avancement de chacune.',
+  'sbloccato.7.lista1': 'Tournoi du samedi',
+  'sbloccato.7.lista2': 'Ligue mensuelle',
+  'sbloccato.7.lista3': 'Lots et sponsors',
+  'sbloccato.dopo': 'Après la bêta, voilà ce qu’ajoute <a class="h-link" href="{premium}">Premium</a>.',
 
   'promessa.titolo': 'Notre promesse pour la fin de la bêta.',
   'promessa.1.t': 'Rien n’est supprimé ni caché.',
   'promessa.1.d': 'Tes listes, tes tâches et tes rappels restent exactement où ils sont.',
-  'promessa.2.t': 'Ce que tu construis maintenant reste.',
-  'promessa.2.d': 'Même au-delà des limites de Free : ses rappels continuent d’arriver, et ses tâches peuvent toujours être cochées.',
+  'promessa.2.t': 'Les listes au-delà des limites de Free marchent toujours.',
+  'promessa.2.d': 'Leurs rappels continuent d’arriver, et leurs tâches se cochent comme avant.',
   'promessa.3.t': 'L’offre Free reste, pour toujours.',
   'promessa.3.d': 'Hébergé par nous. Une petite équipe peut continuer à utiliser TTM pour de bon.',
   'promessa.riquadro.t': 'Nous n’éteindrons jamais le bot pour te faire payer.',
@@ -55,7 +59,7 @@ export const testi = {
 
   'voce.titolo': 'Façonne la suite.',
   'voce.intro':
-    'La bêta est le moment où ton avis compte le plus. Pose tes questions, signale les bugs et dis-nous ce qui manque sur notre serveur Discord : c’est là que nous décidons de la suite.',
+    'La bêta est le moment où ton avis compte le plus : sur notre serveur Discord, tu poses tes questions, tu signales les bugs et tu nous dis ce qui manque.',
   'voce.ritmo': 'TTM ne cesse de s’améliorer, avec de nouvelles versions fréquentes.',
   'voce.note': 'Voir les notes de version',
 

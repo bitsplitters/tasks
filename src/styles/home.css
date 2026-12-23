@@ -319,11 +319,6 @@ a.h-premium:hover { background: var(--accent); color: var(--on-accent); }
 .scene[data-scene="activity"] .dm-bubble .sc-ts { color: #313338; background: #e3e5e8; }
 .scene[data-scene="activity"] .dm-bubble a { color: #006ce7; }
 
-/* ── La chiamata finale ───────────────────────────────────────────────────────────────────────────────── */
-.h-final { text-align: center; }
-.h-final .h-intro { margin: 0 auto 2rem; }
-.h-final .cta-row { justify-content: center; }
-
 /* ── I tooltip della demo (tooltip.ts) ────────────────────────────────────────────────────────────────── */
 /* Il fumetto scuro di Discord con la freccia: il nome in grassetto, cosa fa, la nota in grigio. Testo chiaro su
    #111214: 17:1 il bianco, 9,6:1 il grigio, sopra il 7:1 della spec (§9). */

@@ -26,14 +26,18 @@ export const testi = {
   'sbloccato.5.d': 'Up to 25 people share a task, through a role TTM creates.',
   'sbloccato.6.t': 'Webhooks',
   'sbloccato.6.d': 'A ticked task calls your deploy, your spreadsheet or your ticket system.',
-  'sbloccato.dopo':
-    'After the beta, these are what <a class="h-link" href="{premium}">Premium</a> adds. What you set up during the beta stays: see <a class="h-link" href="#promise">our promise</a> below.',
+  'sbloccato.7.t': 'Lists of lists',
+  'sbloccato.7.d': 'Lists from every channel in one message, with how much of each is done.',
+  'sbloccato.7.lista1': 'Saturday tournament',
+  'sbloccato.7.lista2': 'Monthly league',
+  'sbloccato.7.lista3': 'Prizes and sponsors',
+  'sbloccato.dopo': 'After the beta, these are what <a class="h-link" href="{premium}">Premium</a> adds.',
 
   'promessa.titolo': 'Our promise for when the beta ends.',
   'promessa.1.t': 'Nothing is deleted or hidden.',
   'promessa.1.d': 'Your lists, tasks and reminders stay exactly where they are.',
-  'promessa.2.t': 'What you build now stays.',
-  'promessa.2.d': 'Even above the Free limits: its reminders keep arriving, and its tasks can still be ticked.',
+  'promessa.2.t': 'Lists above the Free limits keep working.',
+  'promessa.2.d': 'Their reminders still arrive, and their tasks can still be ticked.',
   'promessa.3.t': 'The Free plan stays, forever.',
   'promessa.3.d': 'Hosted by us. A small team can keep using TTM for good.',
   'promessa.riquadro.t': 'We will never switch the bot off to make you pay.',
@@ -56,7 +60,7 @@ export const testi = {
 
   'voce.titolo': 'Shape what comes next.',
   'voce.intro':
-    "The beta is when your voice counts most. Ask questions, report bugs and tell us what's missing on our Discord server: it's where we decide what comes next.",
+    "The beta is when your voice counts most: on our Discord server you can ask questions, report bugs and tell us what's missing.",
   'voce.ritmo': 'TTM keeps getting better, with frequent new versions.',
   'voce.note': 'See the release notes',
 
