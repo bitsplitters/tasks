@@ -12,6 +12,9 @@ const MOLLA = 'cubic-bezier(.2, .8, .2, 1)';
 const CADE = 'cubic-bezier(.5, 0, .9, .5)';
 /** Dopo il tuffo, se la pagina è ancora qui (il link aperto in un'altra scheda), la mascotte torna su. */
 const RITORNO_MS = 1800;
+/** Il tuffo, e il tempo massimo che il link lo aspetta, qualunque cosa succeda all'animazione. */
+const TUFFO_MS = 420;
+const ATTESA_MASSIMA_MS = 600;
 
 export const aspetta = (ms: number) => new Promise<void>((r) => { window.setTimeout(r, ms); });
 
@@ -75,9 +78,13 @@ function sopra(el: HTMLElement, cambia: (si: boolean) => void): void {
   el.addEventListener('focusout', () => { fuoco = false; aggiorna(); });
 }
 
-/** Salta su da dietro il pulsante, che cede sotto il peso; sul pulsante alza le braccia, col clic si tuffa. */
+/**
+ * Salta su da dietro il pulsante, che cede sotto il peso; sul pulsante alza le braccia, col clic si tuffa. Il link si
+ * apre a tuffo finito (utente, 2026-12-23: «al click il cambio pagina è troppo rapido, il tuffo non si vede»); subito,
+ * invece, con un'altra scheda o finestra.
+ */
 function tuffo(m: Mascotte, contenitore: HTMLElement): void {
-  const pulsante = contenitore.querySelector<HTMLElement>('.btn');
+  const pulsante = contenitore.querySelector<HTMLAnchorElement>('a.btn');
   if (!pulsante) return;
   let pronta = false;
   let su = false;
@@ -97,12 +104,17 @@ function tuffo(m: Mascotte, contenitore: HTMLElement): void {
   };
   quandoSiVede(contenitore, () => { void entra(); });
   sopra(pulsante, (si) => { su = si; mostra(); });
-  pulsante.addEventListener('click', async () => {
+  pulsante.addEventListener('click', async (e) => {
+    const qui = e.button === 0 && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey && !e.defaultPrevented;
+    // Al secondo clic, o prima che sia arrivata, il link fa da sé.
     if (!pronta || giu) return;
+    if (qui) e.preventDefault();
     giu = true;
     m.posa('su');
     m.contenta(true);
-    await m.muovi([[-46, 0, 'ease-out'], [-84, 0.3, CADE], [SOTTO, 1]], 360);
+    const salto = m.muovi([[-46, 0, 'ease-out'], [-84, 0.35, CADE], [SOTTO, 1]], TUFFO_MS);
+    await Promise.race([salto, aspetta(ATTESA_MASSIMA_MS)]);
+    if (qui) window.location.assign(pulsante.href);
     await aspetta(RITORNO_MS);
     giu = false;
     m.posa('');
