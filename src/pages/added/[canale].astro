@@ -30,7 +30,9 @@ export function getStaticPaths() {
   </main>
   {/* L'id del server arriva nel frammento: serve al pulsante e si toglie subito dall'indirizzo. Lo script è in linea e
       gira mentre la pagina si legge, quindi prima del contatore, che è un modulo e aspetta la fine del documento. Dopo
-      un ricaricamento l'id non c'è più, e il pulsante apre Discord. */}
+      un ricaricamento l'id non c'è più, e il pulsante apre Discord. Sul telefono la scritta resta «Open Discord»: l'app
+      si apre sulla sua home, non sul server (provato dall'utente il 2026-12-23), e un indirizzo che apra un server senza
+      l'id di un canale non è documentato. */}
   <script is:inline>
     (() => {
       const server = location.hash.slice(1);
@@ -38,7 +40,7 @@ export function getStaticPaths() {
       if (!/^\d{17,20}$/.test(server)) return;
       const pulsante = document.getElementById('apri-server');
       pulsante.href = `https://discord.com/channels/${server}`;
-      pulsante.textContent = 'Open your server';
+      if (!matchMedia('(hover: none) and (pointer: coarse)').matches) pulsante.textContent = 'Open your server';
     })();
   </script>
 </Base>
