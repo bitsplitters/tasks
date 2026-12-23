@@ -1,0 +1,9 @@
+---
+/* Un testo in tutte le lingue pubblicate, una sola visibile: per le pagine con un indirizzo solo (lingua-in-pagina.ts). */
+import { LINGUE_PUBBLICATE } from '../i18n/lingue.ts';
+import { t } from '../i18n/t.ts';
+
+interface Props { chiave: string; }
+const { chiave } = Astro.props;
+---
+{LINGUE_PUBBLICATE.map((l) => <span data-lingua={l.codice} lang={l.codice}>{t(l.codice, chiave)}</span>)}

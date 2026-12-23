@@ -15,6 +15,7 @@
 // aspetterebbe il foglio, fermando la pagina prima dell'articolo.
 import type { Lingua } from '../i18n/lingue.ts';
 import { t } from '../i18n/t.ts';
+import NessunRisultato from './mascotte/NessunRisultato.astro';
 
 interface Props {
   class?: string;
@@ -26,6 +27,7 @@ const segnaposto = t(lingua, 'comune.ricerca.segnaposto');
 {import.meta.env.PROD && (
   <>
     <div class:list={['docs-search', classe]} id="docs-search"></div>
+    <NessunRisultato />
     <script is:inline define:vars={{ segnaposto }}>
       window.addEventListener('DOMContentLoaded', () => {
         new PagefindUI({

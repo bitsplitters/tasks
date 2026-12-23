@@ -1,30 +1,53 @@
 ---
 import Base from '../../layouts/Base.astro';
 import VetrinaFont from '../../components/VetrinaFont.astro';
+import Detto from '../../components/InOgniLingua.astro';
+import accoglie from '../../assets/mascotte/posa-accoglie.svg?raw';
+import pollice from '../../assets/mascotte/posa-pollice.svg?raw';
 import '../../styles/docs.css';
+import '../../styles/mascotte.css';
 import { ALTRO, CANALI, SITO } from '../../lib/canali-invito';
+import { CSS_LINGUE, scriptLingua, titoliDi } from '../../i18n/lingua-in-pagina.ts';
 
 // La pagina di arrivo di chi ha appena installato TTM: il primo passo, e l'installazione contata per canale. Le pagine
 // sono identiche, cambia solo l'indirizzo, che il contatore registra: /invite/reddit/ sono le aperture, /added/reddit/ le
-// installazioni. Ci porta solo /added/ (index.astro), che ha già tolto dall'indirizzo il `code`. Solo in inglese, come
-// /invite/.
+// installazioni. Ci porta solo /added/ (index.astro), che ha già tolto dall'indirizzo il `code`. I testi e il nome del
+// comando sono nella lingua del browser, all'indirizzo di sempre: uno per lingua dividerebbe il conteggio.
+//
+// La mascotte sta sul riquadro del comando: accoglie chi arriva e alza il pollice quando si copia il comando.
 export function getStaticPaths() {
   return [SITO, ...CANALI, ALTRO].map((canale) => ({ params: { canale } }));
 }
+const TITOLI = titoliDi('arrivo.added.titolo');
 ---
-<Base title="Team Tasks Manager is in your server" description="Create your first list: type /create-list in a channel." soloInglese>
+<Base title={TITOLI.en} description="Create your first list: type /create-list in a channel." soloInglese linguaInPagina>
   <meta slot="head" name="robots" content="noindex" />
+  <script is:inline slot="head" set:html={scriptLingua(TITOLI)} />
+  <style is:inline slot="head" set:html={CSS_LINGUE} />
   <VetrinaFont slot="head" />
   <main class="docs-main">
     <div class="legal-page">
       <article class="prose">
-        <h1>Team Tasks Manager is in your server</h1>
-        <p class="subtitle">One step to your first list.</p>
-        <p>Open the channel where you want the list and type:</p>
-        <pre translate="no"><code>/create-list</code></pre>
-        <p>Give it a title and write one task per line. The list appears in the channel, ready to tick.</p>
-        <p>Is your Discord in another language? The command has a translated name: type <code translate="no">/</code> and look under Team Tasks Manager.</p>
-        <p class="cta-row"><a class="btn" id="apri-server" href="https://discord.com/channels/@me">Open Discord</a><a class="btn-ghost" href="/docs/getting-started/">Getting started</a></p>
+        <h1><Detto chiave="arrivo.added.titolo" /></h1>
+        <p class="subtitle"><Detto chiave="arrivo.added.sotto" /></p>
+        <p><Detto chiave="arrivo.added.scrivi" /></p>
+        <div class="comando" id="comando">
+          <div class="mx-arrivo" aria-hidden="true">
+            <div class="mx-accoglie" set:html={accoglie} />
+            <div class="mx-pollice" set:html={pollice} />
+          </div>
+          <code id="comando-testo" translate="no"><Detto chiave="arrivo.added.comando" /></code>
+          <button type="button" class="btn" id="copia" hidden><Detto chiave="arrivo.added.copia" /></button>
+        </div>
+        {/* La conferma sta fuori dal pulsante, vuota finché non serve: chi usa uno screen reader la sente. */}
+        <p class="copiato" id="copiato" role="status"></p>
+        <template id="copiato-testo"><Detto chiave="arrivo.added.copiato" /></template>
+        <p><Detto chiave="arrivo.added.poi" /></p>
+        <p><Detto chiave="arrivo.added.altra" /></p>
+        <p class="cta-row">
+          <a class="btn-ghost" id="apri-server" href="https://discord.com/channels/@me"><span><Detto chiave="arrivo.added.apriDiscord" /></span><span hidden><Detto chiave="arrivo.added.apriServer" /></span></a>
+          <a class="btn-ghost" href="/docs/getting-started/"><Detto chiave="comune.cta.inizia" /></a>
+        </p>
       </article>
     </div>
   </main>
@@ -40,11 +63,45 @@ export function getStaticPaths() {
       if (!/^\d{17,20}$/.test(server)) return;
       const pulsante = document.getElementById('apri-server');
       pulsante.href = `https://discord.com/channels/${server}`;
-      if (!matchMedia('(hover: none) and (pointer: coarse)').matches) pulsante.textContent = 'Open your server';
+      if (!matchMedia('(hover: none) and (pointer: coarse)').matches) {
+        const [discord, suo] = pulsante.children;
+        discord.hidden = true;
+        suo.hidden = false;
+      }
     })();
+  </script>
+  <script>
+    const riquadro = document.getElementById('comando')!;
+    const comando = document.getElementById('comando-testo')!;
+    const pulsante = document.getElementById('copia')!;
+    const conferma = document.getElementById('copiato')!;
+    const testo = document.querySelector<HTMLTemplateElement>('#copiato-testo')!;
+    // Senza JavaScript non copierebbe: il pulsante compare qui.
+    pulsante.hidden = false;
+    pulsante.addEventListener('click', async () => {
+      // innerText: solo il nome del comando che si vede, non quelli delle altre lingue.
+      try {
+        await navigator.clipboard.writeText(comando.innerText.trim());
+      } catch {
+        // Gli appunti non disponibili: il comando resta selezionato, pronto per Ctrl+C.
+        getSelection()?.selectAllChildren(comando);
+        return;
+      }
+      conferma.replaceChildren(testo.content.cloneNode(true));
+      riquadro.dataset.copiato = '';
+    });
   </script>
 </Base>
 
 <style>
   .cta-row { margin-top: 2rem; }
+  .comando {
+    position: relative; display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    max-width: 30rem; margin: calc(var(--mx-alta) + .25rem) 0 0; padding: .75rem .75rem .75rem 1.25rem;
+    border: 1px solid var(--line-2); border-radius: 12px; background: var(--surface);
+    --mx-alta: 92px;
+  }
+  .comando code { padding: 0; border: 0; background: none; font-size: 1.15rem; overflow-wrap: anywhere; }
+  /* Il posto della conferma c'è da subito: quando arriva, il testo sotto non si sposta. */
+  .copiato { min-height: 1.75em; margin: .5rem 0 1.25rem; color: var(--bot-text); }
 </style>

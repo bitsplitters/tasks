@@ -1,24 +1,37 @@
 ---
 import Base from '../layouts/Base.astro';
 import VetrinaFont from '../components/VetrinaFont.astro';
+import Detto from '../components/InOgniLingua.astro';
+import Sbircia from '../components/mascotte/Sbircia.astro';
 import '../styles/docs.css';
 import { CANALI } from '../lib/canali-invito';
+import { CSS_LINGUE, scriptLingua, titoliDi } from '../i18n/lingua-in-pagina.ts';
 
 // Chi preme «Annulla» sulla schermata di Discord torna anche lui su /added/, con `error=access_denied` (provato con
 // l'app di test il 2026-12-23), che lo manda qui: niente è cambiato nel suo server, e può provare la demo. Il canale
-// arriva nel frammento, così se ci ripensa l'invito resta quello da cui era partito.
+// arriva nel frammento, così se ci ripensa l'invito resta quello da cui era partito. I testi sono nella lingua del
+// browser, a un indirizzo solo, come in /added/.
+const TITOLI = titoliDi('arrivo.no.titolo');
 ---
-<Base title="Team Tasks Manager wasn't added" description="Nothing changed in your server. Try the demo without installing anything." soloInglese>
+<Base title={TITOLI.en} description="Nothing changed in your server. Try the demo without installing anything." soloInglese linguaInPagina>
   <meta slot="head" name="robots" content="noindex" />
+  <script is:inline slot="head" set:html={scriptLingua(TITOLI)} />
+  <style is:inline slot="head" set:html={CSS_LINGUE} />
   <VetrinaFont slot="head" />
   <main class="docs-main">
     <div class="legal-page">
       <article class="prose">
-        <h1>Team Tasks Manager wasn't added</h1>
-        <p class="subtitle">Nothing changed in your server.</p>
-        <p>Want a look first? Try it on our site, without installing anything: tick tasks, open the panels, see how a list works.</p>
-        <p>Wondering about the permissions? <a href="/docs/core-concepts/#the-permissions-ttm-asks-for">What each one is for</a>.</p>
-        <p class="cta-row"><a class="btn" href="/#two-ways">Try the demo</a><a class="btn-ghost" id="riprova" href="/invite/">Add to Discord</a></p>
+        <h1><Detto chiave="arrivo.no.titolo" /></h1>
+        <p class="subtitle"><Detto chiave="arrivo.no.sotto" /></p>
+        <p><Detto chiave="arrivo.no.demo" /></p>
+        <p><Detto chiave="arrivo.no.permessi" />{' '}<a href="/docs/core-concepts/#the-permissions-ttm-asks-for"><Detto chiave="arrivo.no.permessiLink" /></a></p>
+        <div class="cta-row mx-invito">
+          <div class="mx-appoggio">
+            <Sbircia bersaglio=".mx-appoggio .btn" class="mx-pulsante" />
+            <a class="btn" href="/#two-ways"><Detto chiave="comune.cta.demo" /></a>
+          </div>
+          <a class="btn-ghost" id="riprova" href="/invite/"><Detto chiave="comune.cta.aggiungi" /></a>
+        </div>
       </article>
     </div>
   </main>
@@ -28,7 +41,3 @@ import { CANALI } from '../lib/canali-invito';
     if (CANALI.includes(canale)) document.getElementById('riprova').href = `/invite/${canale}/`;
   </script>
 </Base>
-
-<style>
-  .cta-row { margin-top: 2rem; }
-</style>

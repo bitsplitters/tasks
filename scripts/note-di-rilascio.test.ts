@@ -46,6 +46,12 @@ test('senza releases: true la pagina resta com è', async () => {
   assert.match(h, /Released 2026-11-19/);
 });
 
+test('in cima al riquadro c\'è l\'immagine della versione, se il file esiste', async () => {
+  const h = await html(PAGINA.replace('## 1.0.0', '## 9.9.9'));
+  assert.match(h, /<div class="rel-body"><img class="rel-img" src="\/releases\/2\.3\.0\/en\.webp" alt="" width="1600"/);
+  assert.equal(h.match(/class="rel-img"/g)?.length, 1);
+});
+
 test('ogni release è una sezione col titolo, la data e il riquadro', async () => {
   const h = await html(PAGINA);
   // Il testo prima della prima release resta fuori.
@@ -83,7 +89,7 @@ test('solo la prima release è aperta; il contenuto sta nel riquadro, h3 compres
   const h = await html(PAGINA);
   assert.equal(h.match(/<details class="rel-box" open>/g)?.length, 1);
   assert.equal(h.match(/<details class="rel-box">/g)?.length, 1);
-  assert.match(h, /<div class="rel-body">\s*<p>The first release\.<\/p>\s*<h3 id="lists">Lists<\/h3>/);
+  assert.match(h, /<div class="rel-body"><img [^>]*>\s*<p>The first release\.<\/p>\s*<h3 id="lists">Lists<\/h3>/);
   // Il sommario non entra nella ricerca: ripete i grassetti che stanno già nell'elenco.
   assert.equal(h.match(/<summary data-pagefind-ignore(="")?>/g)?.length, 2);
 });
