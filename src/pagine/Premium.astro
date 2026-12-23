@@ -9,6 +9,7 @@ import '../styles/premium.css';
 import Plans from '../components/premium/Plans.astro';
 import Included from '../components/premium/Included.astro';
 import FounderStato from '../components/FounderStato.astro';
+import InvitoFinale from '../components/InvitoFinale.astro';
 import type { Lingua } from '../i18n/lingue.ts';
 import { percorso } from '../i18n/percorsi.ts';
 import { t, traduttore } from '../i18n/t.ts';
@@ -119,6 +120,13 @@ const PUNTI = [1, 2, 3].map((n) => ({ titolo: tt(`fd.${n}.t`), testo: tt(`fd.${n
       <h2 id="p-questions-title">{tt('domande.titolo')}</h2>
       <p class="h-intro">{tt('domande.intro')}</p>
       <p class="p-links"><a class="h-link" href={community}>{t(lingua, 'comune.cta.discord')}</a> <a class="h-link" href={percorso(lingua, '/docs/premium/')}>{tt('domande.limiti')}</a></p>
+    </section>
+
+    {/* L'invito in fondo, lo stesso della pagina della beta: chi ha letto fin qui non deve risalire ai piani. */}
+    <section class="h-sec wrap h-final" aria-labelledby="p-final-title">
+      <h2 id="p-final-title">{t(lingua, 'beta.finale.titolo')}</h2>
+      <p class="h-intro">{t(lingua, 'comune.cta.finale')}</p>
+      <InvitoFinale lingua={lingua} />
     </section>
   </main>
 </Base>

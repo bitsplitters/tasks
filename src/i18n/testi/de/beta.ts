@@ -1,6 +1,6 @@
 // Die Texte der Beta-Seite auf Deutsch: die Schlüssel von src/i18n/testi/en/beta.ts. Der Stand des Founder-Badges
 // steht in premium.ts (`fd.stato`).
-export const fonte = '0e33f1c29fb9';
+export const fonte = '7dcb72e379c8';
 
 export const testi = {
   'titolo': 'Offene Beta',
@@ -25,14 +25,18 @@ export const testi = {
   'sbloccato.5.d': 'Bis zu 25 Personen teilen sich eine Aufgabe, über eine Rolle, die TTM erstellt.',
   'sbloccato.6.t': 'Webhooks',
   'sbloccato.6.d': 'Eine abgehakte Aufgabe ruft dein Deployment, deine Tabelle oder dein Ticketsystem auf.',
-  'sbloccato.dopo':
-    'Nach der Beta kommt das mit <a class="h-link" href="{premium}">Premium</a> dazu. Was du während der Beta eingerichtet hast, bleibt: siehe unten <a class="h-link" href="#promise">unser Versprechen</a>.',
+  'sbloccato.7.t': 'Listen von Listen',
+  'sbloccato.7.d': 'Listen aus allen Kanälen in einer Nachricht, mit dem Fortschritt jeder Liste.',
+  'sbloccato.7.lista1': 'Samstagsturnier',
+  'sbloccato.7.lista2': 'Monatsliga',
+  'sbloccato.7.lista3': 'Preise und Sponsoren',
+  'sbloccato.dopo': 'Nach der Beta kommt das mit <a class="h-link" href="{premium}">Premium</a> dazu.',
 
   'promessa.titolo': 'Unser Versprechen für das Ende der Beta.',
   'promessa.1.t': 'Nichts wird gelöscht oder versteckt.',
   'promessa.1.d': 'Deine Listen, Aufgaben und Erinnerungen bleiben genau dort, wo sie sind.',
-  'promessa.2.t': 'Was du jetzt aufbaust, bleibt.',
-  'promessa.2.d': 'Auch oberhalb der Free-Grenzen: Die Erinnerungen kommen weiter an, und die Aufgaben lassen sich weiter abhaken.',
+  'promessa.2.t': 'Listen oberhalb der Free-Grenzen laufen weiter.',
+  'promessa.2.d': 'Ihre Erinnerungen kommen weiter an, und ihre Aufgaben lassen sich weiter abhaken.',
   'promessa.3.t': 'Der Free-Tarif bleibt, für immer.',
   'promessa.3.d': 'Von uns gehostet. Ein kleines Team kann TTM für immer weiter nutzen.',
   'promessa.riquadro.t': 'Wir schalten den Bot nie ab, damit du zahlst.',
@@ -55,7 +59,7 @@ export const testi = {
 
   'voce.titolo': 'Gestalte mit, was als Nächstes kommt.',
   'voce.intro':
-    'In der Beta zählt deine Stimme am meisten. Stell Fragen, melde Fehler und sag uns auf unserem Discord-Server, was fehlt: Dort entscheiden wir, was als Nächstes kommt.',
+    'In der Beta zählt deine Stimme am meisten: Auf unserem Discord-Server stellst du Fragen, meldest Fehler und sagst uns, was fehlt.',
   'voce.ritmo': 'TTM wird laufend besser, mit häufigen neuen Versionen.',
   'voce.note': 'Versionshinweise ansehen',
 

@@ -7,6 +7,7 @@ import '../styles/vetrina.css';
 import '../styles/beta.css';
 import Unlocked from '../components/beta/Unlocked.astro';
 import Timeline from '../components/beta/Timeline.astro';
+import InvitoFinale from '../components/InvitoFinale.astro';
 import type { Lingua } from '../i18n/lingue.ts';
 import { percorso } from '../i18n/percorsi.ts';
 import { traduttore } from '../i18n/t.ts';
@@ -38,7 +39,7 @@ const PROMESSE = [1, 2, 3].map((n) => ({ titolo: tt(`promessa.${n}.t`), testo: t
       <p class="h-intro">{tt('hero.intro')}</p>
       <div class="cta-row">
         <a class="btn" href="/invite">{tc('cta.aggiungi')}</a>
-        <a class="btn-ghost" href={community}>{tc('cta.discord')}</a>
+        <a class="btn-ghost" href={percorso(lingua, '/#two-ways')}>{tc('cta.demo')}</a>
       </div>
     </section>
 
@@ -68,13 +69,10 @@ const PROMESSE = [1, 2, 3].map((n) => ({ titolo: tt(`promessa.${n}.t`), testo: t
       <div class="cta-row"><a class="btn-ghost" href={community}>{tc('cta.discord')}</a></div>
     </section>
 
-    <section class="h-sec wrap b-final" aria-labelledby="b-final-title">
+    <section class="h-sec wrap h-final" aria-labelledby="b-final-title">
       <h2 id="b-final-title">{tt('finale.titolo')}</h2>
       <p class="h-intro">{tc('cta.finale')}</p>
-      <div class="cta-row">
-        <a class="btn" href="/invite">{tc('cta.aggiungi')}</a>
-        <a class="btn-ghost" href={percorso(lingua, '/docs/getting-started/')}>{tc('cta.inizia')}</a>
-      </div>
+      <InvitoFinale lingua={lingua} />
     </section>
   </main>
 </Base>

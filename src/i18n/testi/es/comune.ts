@@ -1,6 +1,6 @@
 // Los textos comunes en español de España: las claves de src/i18n/testi/en/comune.ts. `fonte` es la huella del inglés
 // traducido (npm run traduzioni -- --firma).
-export const fonte = '801f9bafdd71';
+export const fonte = '2c95fb4d270c';
 
 export const testi = {
   'nav.label': 'Sitio',
@@ -10,6 +10,12 @@ export const testi = {
   'nav.premium': 'Premium',
   'nav.beta': 'Beta',
   'nav.note': 'Cambios',
+  'piede.sito': 'Páginas del sitio',
+  'piede.docs': 'Documentación',
+  'piede.guida': 'Cómo hacer una lista de tareas en Discord',
+  'piede.video': 'Videotutorial',
+  'piede.community': 'Comunidad',
+  'piede.legali': 'Información legal',
   'piede.terms': 'Términos',
   'piede.privacy': 'Privacidad',
   'piede.gdpr': 'RGPD',
@@ -29,6 +35,7 @@ export const testi = {
   'anteprima.leggi': 'Lee la guía',
   'cta.aggiungi': 'Añadir a Discord',
   'cta.inizia': 'Empezar',
+  'cta.demo': 'Probar la demo',
   'cta.discord': 'Únete a Discord',
   'cta.finale': 'Añade TTM a tu servidor y crea tu primera lista con un solo comando.',
   'link.esterno': ' (se abre en una pestaña nueva)',

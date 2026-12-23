@@ -182,7 +182,6 @@
 .prose-confronto p:has(> small) { font-size: .82rem; line-height: 1.55; color: var(--muted); }
 .prose-confronto p > small { font-size: inherit; }
 .prose-confronto .cta { margin: 2rem 0 1.5rem; }
-.prose-confronto .cta .btn { display: inline-block; font-size: .95rem; padding: .7em 1.3em; }
 
 /* I riquadri: la regola di base sta in global.css, qui solo lo spazio attorno. */
 .prose .callout { margin: 1.75rem 0; }

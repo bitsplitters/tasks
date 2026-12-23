@@ -21,7 +21,7 @@
 .b-hero .h-intro { max-width: 52ch; margin: 1.25rem auto 0; }
 .b-hero .cta-row { justify-content: center; margin-top: 2rem; }
 
-/* ── I sei riquadri ───────────────────────────────────────────────────────────────────────────────────── */
+/* ── I sette riquadri ─────────────────────────────────────────────────────────────────────────────────── */
 /* Una colonna sul telefono, due dai 640 px, tre dai 960, come le funzionalità della home. Il contenitore porta la
    distanza dal titolo e fa da appoggio alla mascotte in festa (mascotte.css), sul bordo alto della griglia. */
 .b-tiles-zona { position: relative; margin-top: 2.25rem; }
@@ -41,6 +41,20 @@
 .b-glyph { font-family: var(--sans); font-size: 1.5rem; font-weight: 700; line-height: 1; color: var(--dc-white); }
 .b-tiles h3 { margin: 0 0 .3rem; font-size: 1.1rem; font-weight: 700; font-stretch: 105%; line-height: 1.35; }
 .b-tiles p { margin: 0; font-size: .98rem; line-height: 1.55; color: var(--muted); text-wrap: pretty; }
+/* Il settimo prende tutta la riga, che con tre e con due colonne resterebbe a metà, e mostra una lista di liste com'è
+   nel canale: la batteria, il titolo, il link al messaggio; quella finita in piccolo. Coi colori di Discord, scuri nei
+   due temi. Sul telefono il disegno va sotto il testo. */
+.b-tiles .b-larga { grid-column: 1 / -1; flex-wrap: wrap; }
+.b-larga > div { flex: 1 1 15rem; }
+.b-ldl {
+  flex: 0 1 21rem; display: grid; gap: .3rem; padding: .7rem 1rem; border-left: 4px solid var(--dc-embed-bot); border-radius: 4px;
+  background: var(--dc-bg-embed); color: var(--dc-text); font-family: var(--sans); font-size: .95rem; line-height: 1.4;
+}
+.b-ldl span { display: flex; align-items: center; gap: .5rem; }
+.b-ldl img { width: 20px; height: 20px; }
+.b-ldl i { font-style: normal; color: #00A8FC; }
+.b-ldl .b-ldl-fatta { font-size: .82rem; color: var(--dc-text-muted); }
+@media (max-width: 639px) { .b-ldl { flex-basis: 100%; } }
 /* La riga sotto una sezione. */
 .b-after { margin: 1.25rem 0 0; font-size: 1rem; line-height: 1.55; color: var(--muted); text-wrap: pretty; }
 
@@ -117,11 +131,8 @@
   background: var(--muted); box-shadow: 0 0 0 3px color-mix(in srgb, var(--muted) 25%, transparent);
 }
 
-/* ── Shape e chiusura ─────────────────────────────────────────────────────────────────────────────────── */
+/* ── Shape ────────────────────────────────────────────────────────────────────────────────────────────── */
 .b-pace { margin: 1.25rem 0 0; font-size: 1.05rem; line-height: 1.55; color: var(--text); text-wrap: pretty; }
 /* inline-block: il link va a capo intero. */
 .b-pace .h-link { display: inline-block; margin-left: .35rem; }
 .b-shape .cta-row { margin-top: 1.75rem; }
-.b-final { text-align: center; }
-.b-final .h-intro { margin: 0 auto 2rem; }
-.b-final .cta-row { justify-content: center; }

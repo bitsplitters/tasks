@@ -25,6 +25,11 @@
 /* Premium, sulla carta Premium (spec §2.3); 760 px è la soglia delle carte affiancate (premium.css). */
 .mx-premium { --mx-w: 130px; --mx-destra: 48px; }
 @media (max-width: 759px) { .mx-premium { --mx-w: 96px; --mx-destra: 24px; } }
+/* Gli inviti in fondo alle pagine (InvitoFinale.astro): dietro «Add to Discord», al centro. La riga dei pulsanti si
+   allontana dal testo quanto serve alla parte che sporge, 88 × 206 / 349 px, più un po' d'aria. */
+.mx-appoggio { position: relative; display: flex; }
+.mx-pulsante { --mx-w: 88px; --mx-destra: calc(50% - var(--mx-w) / 2); }
+.cta-row.mx-invito { margin-top: calc(88px * 206 / 349 + 1rem); }
 
 /*
  * La mascotte in festa (Festeggia.astro; spec §2.4 e §3.4): sbuca dall'angolo in alto a destra della griglia della

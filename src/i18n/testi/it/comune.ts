@@ -1,6 +1,6 @@
 // I testi comuni in italiano: le chiavi di src/i18n/testi/en/comune.ts. `fonte` è l'impronta dell'inglese tradotto
 // (npm run traduzioni -- --firma).
-export const fonte = '801f9bafdd71';
+export const fonte = '2c95fb4d270c';
 
 export const testi = {
   'nav.label': 'Sito',
@@ -10,6 +10,12 @@ export const testi = {
   'nav.premium': 'Premium',
   'nav.beta': 'Beta',
   'nav.note': 'Novità',
+  'piede.sito': 'Pagine del sito',
+  'piede.docs': 'Documentazione',
+  'piede.guida': 'Come fare una to-do list su Discord',
+  'piede.video': 'Video tutorial',
+  'piede.community': 'Community',
+  'piede.legali': 'Note legali',
   'piede.terms': 'Termini',
   'piede.privacy': 'Privacy',
   'piede.gdpr': 'GDPR',
@@ -29,6 +35,7 @@ export const testi = {
   'anteprima.leggi': 'Leggi la guida',
   'cta.aggiungi': 'Aggiungi a Discord',
   'cta.inizia': 'Inizia',
+  'cta.demo': 'Prova la demo',
   'cta.discord': 'Entra nel server Discord',
   'cta.finale': 'Aggiungi TTM al tuo server e crea la tua prima lista con un solo comando.',
   'link.esterno': ' (si apre in una nuova scheda)',

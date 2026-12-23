@@ -25,7 +25,11 @@
 }
 
 .h-sec { padding-block: clamp(3rem, 9vh, 6rem); }
-.h-intro { font-size: clamp(1.05rem, 2vw, 1.25rem); color: var(--muted); max-width: 60ch; margin: 0; }
+.h-intro { font-size: clamp(1.05rem, 2vw, 1.25rem); color: var(--muted); max-width: 60ch; margin: 0; text-wrap: pretty; }
+/* L'invito in fondo alla home, alla pagina della beta e a quella dei piani, coi pulsanti di InvitoFinale.astro. */
+.h-final { text-align: center; }
+.h-final .h-intro { margin-inline: auto; text-wrap: balance; }
+.h-final .cta-row { justify-content: center; }
 .h-link { color: var(--accent-text); font-weight: 600; text-underline-offset: 3px; }
 .h-link:hover { color: var(--accent-text-hover); }
 
