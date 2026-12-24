@@ -11,7 +11,7 @@ Webhooks let a task talk to the outside world. Link one to a task: when that tas
 
 Whoever manages the server creates the webhooks with [/config webhook](/docs/config-webhook/): the address, the method, what the call sends. Then you link them to tasks with the **Webhook** button.
 
-On GitHub, [ttm-webhook-recipes](https://github.com/bitsplitters/ttm-webhook-recipes) has eight ready-made recipes: GitHub Actions, Slack, n8n, ntfy and more. Each one says what to paste into /config webhook and what to set up on the other side.
+On GitHub, [ttm-webhook-recipes](https://github.com/bitsplitters/ttm-webhook-recipes) has eight ready-made recipes: GitHub Actions, Slack, n8n, ntfy and more. Each one says what to paste into /config webhook and what to set up on the other side. The [n8n recipe](https://github.com/bitsplitters/ttm-webhook-recipes/tree/production/recipes/n8n) also has a complete workflow to import: every Monday it posts in a channel who completed what in the last seven days.
 
 Webhooks are a [Premium](/docs/premium/) feature.
 
