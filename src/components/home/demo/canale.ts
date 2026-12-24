@@ -22,12 +22,12 @@ import { esitoDelPonte, htmlDellAnnullamento, htmlDellaNews, htmlDelPannello, ht
 import type { Stato } from './modello.ts';
 import {
   applicaOwner, applicaPromemoria, applicaTag, applicaWebhook, campiDellaNuovaData, campiDelPromemoria,
-  eliminaTaskConfermato, invertiSpunta, nellActivity, pulisci, pulisciConfermato, riapri, riapriConfermato,
+  inModale, invertiSpunta, nellActivity, pulisci, pulisciConfermato, riapri, riapriConfermato,
   rifiutoDelCarrello, togliOwner, togliOwnerConfermato,
   togliPromemoria,
   togliTag, togliWebhook, validaNuovaData, validaPromemoria,
 } from './regole.ts';
-import type { Domanda, Esito } from './regole.ts';
+import type { DomandaInModale, Esito } from './regole.ts';
 import { contestoDelCanale } from './righe.ts';
 import { avvisoSenzaTask, cEUnTaskDaTrillare, trilla } from './trillo.ts';
 import {
@@ -46,16 +46,11 @@ export interface Canale {
   chiudi(): void;
 }
 
-/** Le domande che il bot fa in una modale: quella di Riapri tutti è un messaggio coi pulsanti. */
-type DomandaInModale = Exclude<Domanda, { tipo: 'riapri' }>;
-
 /** Lo stato dopo il Submit di una domanda. */
 function confermata(domanda: DomandaInModale, stato: Stato): Stato {
   switch (domanda.tipo) {
     case 'togliOwner':
       return togliOwnerConfermato(stato, domanda.pos);
-    case 'eliminaGruppo':
-      return eliminaTaskConfermato(stato, domanda.pos);
     case 'pulisci':
       return pulisciConfermato(stato);
   }
@@ -208,7 +203,7 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
   /** L'esito di una regola: lo stato nuovo, i pulsanti grigi, la risposta del bot; una domanda apre la sua modale. */
   function esegui(esito: Esito, riuscita: string | null = null): void {
     if (esito.tipo === 'domanda') {
-      if (esito.domanda.tipo !== 'riapri') chiedi(esito.domanda);
+      if (inModale(esito.domanda)) chiedi(esito.domanda);
       return;
     }
     if (esito.tipo === 'fatto') condiviso.cambia(esito.stato);
@@ -277,7 +272,7 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
    */
   function pulisciLaLista(pulsante: HTMLElement): void {
     const esito = pulisci(stato());
-    if (esito.tipo === 'domanda' && esito.domanda.tipo !== 'riapri') chiedi(esito.domanda, pulsante);
+    if (esito.tipo === 'domanda' && inModale(esito.domanda)) chiedi(esito.domanda, pulsante);
     else rispondi(rispostaDellEsito(esito), pulsante);
   }
 

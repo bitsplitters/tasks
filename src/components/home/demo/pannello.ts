@@ -69,8 +69,7 @@ export interface InRosso {
 export function inRosso(stato: Stato, pos: string, tasto: Tasto): InRosso {
   const esito = togli(stato, pos, tasto);
   if (esito.tipo === 'rifiuto') {
-    // L'ultimo task dice di usare il canale; un task di soli tag dice perché i tag restano (activity.*).
-    if (tasto === 'content') return { avviso: avviso(testo('activity.content.last')), pronto: false };
+    // Un task di soli tag dice perché i tag restano, con le parole dell'Activity.
     if (esito.testo.chiave === 'tasklist.slct.tag.delete.blank.error')
       return { avviso: avviso(testo('activity.tag.delete.blank')), pronto: false };
     return { avviso: avviso(testoDi(esito.testo)), pronto: false };

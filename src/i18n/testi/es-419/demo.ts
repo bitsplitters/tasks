@@ -1,5 +1,5 @@
 // Los textos de la demo en español de América Latina: las claves de src/i18n/testi/en/demo.ts. `{n}` y `{nome}` son marcadores.
-export const fonte = '0f788b85f71b';
+export const fonte = 'e198539659df';
 
 export const testi = {
   // Qué hacen los botones, en los tooltips: la primera fila del canal
@@ -10,6 +10,7 @@ export const testi = {
   'tooltip.more': 'La última novedad y la guía de cada botón; luego clona, descarga, sella o elimina la lista.',
   // La segunda fila y el panel de la Activity
   'tooltip.nudge': 'Recuerda la tarea a su propietario: un mensaje en el canal lo menciona y la lista no cambia.',
+  'tooltip.content.nome': 'Contenido',
   'tooltip.content': 'Edita o elimina una tarea.',
   'tooltip.owner': 'Asigna un propietario a una tarea: una persona, un rol o varias personas.',
   'tooltip.tag': 'Elige a quién se avisa cuando se completa la tarea.',
