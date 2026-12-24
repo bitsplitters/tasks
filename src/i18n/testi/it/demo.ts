@@ -1,5 +1,5 @@
 // I testi della demo in italiano: le stesse chiavi di src/i18n/testi/en/demo.ts.
-export const fonte = '82307063633c';
+export const fonte = '01627a5c166d';
 
 export const testi = {
   // Cosa fanno i pulsanti, nei tooltip: la prima riga del canale
@@ -10,6 +10,7 @@ export const testi = {
   'tooltip.more': 'L\'ultima news e la guida a ogni pulsante, poi clona, scarica, sigilla o elimina la lista.',
   // La seconda riga e il pannello dell'Activity
   'tooltip.nudge': 'Ricorda il task al suo proprietario: un messaggio nel canale lo menziona, la lista non cambia.',
+  'tooltip.content.nome': 'Contenuto',
   'tooltip.content': 'Modifica o elimina un task.',
   'tooltip.owner': 'Dai al task il suo proprietario: una persona, un ruolo o più persone.',
   'tooltip.tag': 'Scegli chi viene avvisato quando il task è completato.',

@@ -45,7 +45,6 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.task.filtered.warning':
     'I removed {0} from the task text.\n\nThis form only changes the task\'s content: owners, tags, reminders and ' +
     'webhooks have their own buttons.',
-  'tasklist.modal.task.delete.title': 'Delete the group?',
   'tasklist.modal.task.delete.question.group':
     '{0} Task **{1}** has subtasks. If you delete it, its subtasks stay where they are and become subtasks of task ' +
     '**{2}**, the group right above.\n\nSubmit to delete the task, or close the window to leave everything as it is.',
@@ -55,8 +54,6 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.names.legend.people.new':
     'Someone new: add them using the **Owner** and **Tag** buttons. [How to write the list]' +
     '(https://tasks.bitsplitters.app/docs/writing-a-list/#people-roles-and-channels-by-name)',
-  'tasklist.slct.task.last.error':
-    'It is not possible to delete the last remaining task. To delete the list, use **Delete** in **More**.',
   // Il promemoria
   'tasklist.modal.alert.title': 'Set reminder for task {0}',
   'tasklist.modal.alert.timezone': 'Time zone at: timezones.bitsplitters.app',
@@ -170,7 +167,6 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.guide.card.reopen': 'Reopen all',
   'tasklist.guide.card.other': 'More',
   'tasklist.guide.card.nudge': 'Nudge',
-  'tasklist.guide.card.content': 'Content',
   'tasklist.guide.card.owner': 'Owner',
   'tasklist.guide.card.tag': 'Tag',
   'tasklist.guide.card.reminder': 'Reminder',

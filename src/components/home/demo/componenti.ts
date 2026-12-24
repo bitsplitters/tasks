@@ -12,7 +12,7 @@ import { coiNomi, legendaDeiNomi, rubricaDi } from './nomi.ts';
 import { NELL_ACTIVITY, PERSONE, posizione, webhookDellaDemo } from './modello.ts';
 import type { Stato } from './modello.ts';
 import { testoDellaLista } from './regole.ts';
-import type { Campi, Domanda } from './regole.ts';
+import type { Campi, DomandaInModale } from './regole.ts';
 import { contestoDelCanale } from './righe.ts';
 import { testo, testoDellaDomanda } from './testi.ts';
 import type { Voce } from './ui/menzioni.ts';
@@ -145,19 +145,20 @@ export function campiDalPromemoria(valori: Readonly<Record<string, string>>): Ca
   };
 }
 
-/** I titoli delle domande che il bot fa in una modale: quella di Riapri tutti è un messaggio coi pulsanti. */
+/**
+ * I titoli delle domande che il bot fa in una modale: quella di Riapri tutti è un messaggio coi pulsanti, quella su un
+ * gruppo da eliminare sta nel pannello dell'Activity.
+ */
 const TITOLI = {
   togliOwner: 'tasklist.modal.owner.remove.title',
-  eliminaGruppo: 'tasklist.modal.task.delete.title',
   pulisci: 'tasklist.modal.clean.title',
 } as const;
 
 /**
- * La modale di una domanda del bot (TaskListMdlOwnerRemoveConfirm, TaskListMdlTaskDeleteConfirm,
- * TaskListMdlCleanConfirm): il titolo e il testo della domanda, senza campi. Submit conferma; chiuderla lascia tutto
- * com'è.
+ * La modale di una domanda del bot (TaskListMdlOwnerRemoveConfirm, TaskListMdlCleanConfirm): il titolo e il testo della
+ * domanda, senza campi. Submit conferma; chiuderla lascia tutto com'è.
  */
-export function modaleDellaDomanda(domanda: Exclude<Domanda, { tipo: 'riapri' }>, stato: Stato): Modale {
+export function modaleDellaDomanda(domanda: DomandaInModale, stato: Stato): Modale {
   return {
     titolo: testo(TITOLI[domanda.tipo]),
     campi: [testoFisso(stato, testoDellaDomanda(domanda, stato.lista.titolo))],

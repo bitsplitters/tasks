@@ -14,6 +14,7 @@ export const testi = {
   'tooltip.more': 'The latest news and the guide to every button, then clone, download, seal or delete the list.',
   // La seconda riga e il pannello dell'Activity
   'tooltip.nudge': 'Nudge the owner of a task: a message in the channel reminds them, and the list stays as it is.',
+  'tooltip.content.nome': 'Content',
   'tooltip.content': 'Edit or delete a task.',
   'tooltip.owner': 'Give a task its owner: a person, a role, or several people.',
   'tooltip.tag': 'Choose who hears about it when the task is done.',

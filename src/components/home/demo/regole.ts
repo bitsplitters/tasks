@@ -33,6 +33,15 @@ export type Domanda =
   | { tipo: 'riapri'; spuntati: number; nuovaData: boolean };
 
 /**
+ * Le domande che il bot fa in una modale del canale. Quella di Riapri tutti è un messaggio coi pulsanti; un gruppo si
+ * elimina solo dal pannello dell'Activity, che la domanda la mostra lì.
+ */
+export type DomandaInModale = Exclude<Domanda, { tipo: 'riapri' | 'eliminaGruppo' }>;
+
+/** Se il canale fa la domanda in una modale. */
+export const inModale = (d: Domanda): d is DomandaInModale => d.tipo !== 'riapri' && d.tipo !== 'eliminaGruppo';
+
+/**
  * L'esito di una regola: lo stato nuovo, a volte con un avviso (TTMEmbed.avviso) o col messaggio che il bot scrive al
  * posto di quello della riuscita; un rifiuto (lo stato non cambia); una domanda.
  */
@@ -198,13 +207,13 @@ function senzaIlTask(tasks: Task[], p: Pos): Task[] {
 }
 
 /**
- * L'eliminazione di un task, come TaskLogic: l'ultimo task della lista non si elimina; un gruppo coi subtask chiede
+ * L'eliminazione di un task dal pannello dell'Activity: l'ultimo della lista non si elimina; un gruppo coi subtask chiede
  * conferma, perché i subtask cambiano di posto; gli altri si eliminano subito.
  */
 export function eliminaTask(stato: Stato, pos: string): Esito {
   const { tasks } = stato.lista;
   const p = tasks[indice(stato, pos)].pos;
-  if (tasks.length <= 1) return rifiuto('tasklist.slct.task.last.error');
+  if (tasks.length <= 1) return rifiuto('activity.content.last');
   if (haSubtask(tasks, p)) {
     const sopra = p.main > 1 ? p.main - 1 : null;
     return { tipo: 'domanda', domanda: { tipo: 'eliminaGruppo', pos: String(p.main), sopra } };

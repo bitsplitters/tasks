@@ -1,6 +1,6 @@
 // Les textes de la démo de la home et des vidéos en français : les mêmes clés que src/i18n/testi/en/demo.ts. Ceux du
 // bot sont dans src/components/home/demo/testi/.
-export const fonte = '82307063633c';
+export const fonte = '01627a5c166d';
 
 export const testi = {
   // Ce que font les boutons, dans les infobulles : la première ligne du salon
@@ -11,6 +11,7 @@ export const testi = {
   'tooltip.more': 'La dernière nouveauté et le guide de chaque bouton, puis cloner, télécharger, sceller ou supprimer la liste.',
   // La deuxième ligne et le panneau de l'Activity
   'tooltip.nudge': 'Rappelle sa tâche à son propriétaire : un message dans le salon le mentionne, la liste ne change pas.',
+  'tooltip.content.nome': 'Contenu',
   'tooltip.content': 'Modifier ou supprimer une tâche.',
   'tooltip.owner': 'Donne un propriétaire à une tâche : une personne, un rôle, ou plusieurs personnes.',
   'tooltip.tag': 'Choisis qui est prévenu quand la tâche est terminée.',

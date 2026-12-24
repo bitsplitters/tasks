@@ -1,5 +1,5 @@
 // Die Texte der Demo auf Deutsch: die gleichen Schlüssel wie src/i18n/testi/en/demo.ts.
-export const fonte = '82307063633c';
+export const fonte = '01627a5c166d';
 
 export const testi = {
   // Was die Buttons tun, in den Tooltips: die erste Zeile des Kanals
@@ -10,6 +10,7 @@ export const testi = {
   'tooltip.more': 'Die letzte Neuigkeit und die Anleitung zu jedem Button, dann klone, lade herunter, versiegle oder lösche die Liste.',
   // Die zweite Zeile und das Panel der Activity
   'tooltip.nudge': 'Erinnere den Besitzer an seine Aufgabe: Eine Nachricht im Kanal erwähnt ihn, die Liste bleibt unverändert.',
+  'tooltip.content.nome': 'Inhalt',
   'tooltip.content': 'Bearbeite oder lösche eine Aufgabe.',
   'tooltip.owner': 'Gib einer Aufgabe ihren Besitzer: eine Person, eine Rolle oder mehrere Personen.',
   'tooltip.tag': 'Wähle, wer Bescheid bekommt, wenn die Aufgabe erledigt ist.',
