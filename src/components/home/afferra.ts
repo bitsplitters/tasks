@@ -1,8 +1,9 @@
 /*
  * La scena dei messaggi che scorrono via (Afferra.astro): la chat sale di un messaggio alla volta e, prima che il piano
- * esca dalla vista, la mascotte allunga il braccio, lo prende e lo porta nella lista, dove lo fissa con due colpetti. Una volta sola quando la scena si
- * vede, e di nuovo quando il puntatore torna sulla chat: dura meno di cinque secondi, quindi non serve un comando per
- * fermarla.
+ * esca dalla vista, la mascotte allunga il braccio, lo prende e lo porta nella lista, dove lo fissa con due colpetti.
+ * Con gli occhi segue il piano che sale, poi guarda in basso, dove lo porta (utente, 2026-12-24). Una volta sola quando
+ * la scena si vede, e di nuovo quando il puntatore torna sulla chat: dura meno di cinque secondi, quindi non serve un
+ * comando per fermarla.
  */
 import { spostamento } from '../mascotte/sguardo.ts';
 
@@ -59,16 +60,12 @@ function avvia(el: HTMLElement): void {
   if (!corda || !preso || !riga || !mascotte || !pupille || !braccio) return;
   const dopo = [...corda.children].slice([...corda.children].indexOf(preso) + 1) as HTMLElement[];
   let inCorso = false;
+  /** Gli occhi sul messaggio del piano, finché non lo trascina. */
+  let segue = true;
 
   /** Di quanto la corda sta più giù quando gli ultimi `n` messaggi devono ancora arrivare. */
   const giu = (n: number) =>
     n === 0 ? 0 : corda.getBoundingClientRect().bottom - dopo[dopo.length - n].getBoundingClientRect().top;
-
-  /** Lo stato di partenza: gli ultimi messaggi ancora sotto il bordo, il task non ancora nella lista. */
-  const prepara = () => {
-    corda.style.transform = `translateY(${giu(dopo.length)}px)`;
-    riga.classList.add('ha-vuota');
-  };
 
   /** Un punto della mascotte, nelle coordinate della scena. */
   const punto = (p: Punto): Punto => {
@@ -78,11 +75,34 @@ function avvia(el: HTMLElement): void {
     return { x: m.left - c.left + p.x * k, y: m.top - c.top + p.y * k };
   };
 
-  /** Il braccio dalla spalla alla mano, col gomito in fuori, e gli occhi che guardano la mano. */
+  /**
+   * Gli occhi verso un punto della scena. Si chiama una volta per meta, non a ogni fotogramma: il movimento lo fa la
+   * transizione di .mx-pupille (mascotte.css), che ripartendo di continuo resterebbe quasi ferma.
+   */
+  const guarda = (p: Punto) => {
+    const occhi = punto(OCCHI);
+    const s = spostamento((p.x - occhi.x) * 3, (p.y - occhi.y) * 3);
+    pupille.style.transform = `translate(${s.x}px, ${s.y}px)`;
+  };
+
+  /** In alto, sul messaggio del piano dov'è adesso. */
+  const guardaIlPiano = () => {
+    const m = preso.getBoundingClientRect();
+    guarda({ x: PRESA_X, y: m.top + m.height / 2 - el.getBoundingClientRect().top });
+  };
+
+  /** Lo stato di partenza: gli ultimi messaggi ancora sotto il bordo, il task non ancora nella lista. */
+  const prepara = () => {
+    corda.style.transform = `translateY(${giu(dopo.length)}px)`;
+    riga.classList.add('ha-vuota');
+    segue = true;
+    guardaIlPiano();
+  };
+
+  /** Il braccio dalla spalla alla mano, col gomito in fuori. */
   const disegna = (mano: Punto) => {
     const k = mascotte.offsetWidth / LARGO;
     const spalla = punto(SPALLA);
-    const occhi = punto(OCCHI);
     const gomito = { x: Math.min(spalla.x, mano.x) - 26 * k, y: spalla.y + (mano.y - spalla.y) * 0.3 };
     const linea = braccio.querySelector('path')!;
     linea.setAttribute('d', `M ${spalla.x} ${spalla.y} Q ${gomito.x} ${gomito.y} ${mano.x} ${mano.y}`);
@@ -91,8 +111,6 @@ function avvia(el: HTMLElement): void {
     pugno.setAttribute('cx', `${mano.x}`);
     pugno.setAttribute('cy', `${mano.y}`);
     pugno.setAttribute('r', `${19 * k}`);
-    const s = spostamento((mano.x - occhi.x) * 3, (mano.y - occhi.y) * 3);
-    pupille.style.transform = `translate(${s.x}px, ${s.y}px)`;
   };
 
   /** La mascotte prende il messaggio, che intanto sale con gli altri, e lo porta al posto del task. */
@@ -118,6 +136,9 @@ function avvia(el: HTMLElement): void {
     const mano = presa(da);
     // Dritto in giù, col centro sul centro della riga.
     const arrivo = { x: 0, y: a.top + a.height / 2 - da.top - da.height / 2 };
+    // Mentre lo trascina guarda già dove lo porta.
+    segue = false;
+    guarda({ x: PRESA_X, y: a.top - c.top + a.height / 2 });
     await scorri(TIRA_MS, (t) => {
       const q = fra({ x: 0, y: 0 }, arrivo, morbido(t));
       copia.style.transform = `translate(${q.x}px, ${q.y}px)`;
@@ -156,6 +177,7 @@ function avvia(el: HTMLElement): void {
       const da = corda!.style.transform;
       const y = giu(n) - 0;
       corda!.style.transform = `translateY(${y}px)`;
+      if (segue) guardaIlPiano();
       await corda!.animate([{ transform: da }, { transform: `translateY(${y}px)` }], { duration: SALITA_MS, easing: 'ease-out' }).finished;
       await aspetta(PASSO_MS - SALITA_MS);
       if (dopo.length - n === PRESA_DOPO) presa = prendi();
