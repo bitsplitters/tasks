@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "Politique de confidentialité"
 description: "Quelles données le bot Discord Team Tasks Manager collecte, pourquoi, et comment elles sont traitées."
 updated: "Dernière mise à jour : 14 décembre 2026"
-fonte: 10fb3678116a
+fonte: bd3f8205646b
 ---
 
 Cette Politique de confidentialité explique quelles données le bot **Team Tasks Manager** (« TTM ») collecte et comment nous les traitons. Elle s'applique à l'utilisation du bot sur Discord, Activity comprise (voir [L'Activity](#lactivity)), à notre serveur communautaire Discord (voir [Notre serveur communautaire](#notre-serveur-communautaire)) et à nos sites web (voir [Nos sites web](#nos-sites-web)). Pour tes droits au titre de la législation européenne sur la protection des données, consulte aussi notre [page RGPD](/fr/gdpr/).
@@ -54,6 +54,8 @@ Les données sont conservées tant que le bot est présent et utilisé dans ton 
 **Quand le bot est retiré d'un serveur**, nous supprimons son contenu et ses données opérationnelles : les listes de tâches et leurs tâches, les tags, les rappels et les événements de rappel programmés, les webhooks et leurs actions, l'historique d'activité, les enregistrements de modifications de l'Activity et les enregistrements des rôles créés par TTM — les rôles eux-mêmes restent dans le serveur, qui les gère désormais.
 
 **Ce que nous conservons** est le minimum nécessaire pour faire fonctionner le service et mesurer son adoption : l'ID du serveur avec les paramètres configurés pour lui, les dates d'arrivée et de départ du bot, les paramètres de permissions des commandes, les enregistrements d'abonnement le cas échéant, et des compteurs d'utilisation non identifiants. **Aucun contenu de tâche n'est conservé.**
+
+**Statistiques d'utilisation** — les compteurs par serveur et les totaux quotidiens par serveur sont supprimés automatiquement après **13 mois**, que le bot y soit encore ou non : de quoi comparer un mois avec le même mois de l'année précédente. Les totaux quotidiens par langue ne sont liés à aucun serveur ni à aucune personne, donc ils restent.
 
 **Journaux opérationnels** — pour diagnostiquer les pannes, le bot écrit des journaux techniques sur le serveur où il tourne. Au niveau de journalisation utilisé en production, ils ne contiennent **pas** le texte de tes tâches ni les titres de tes listes ; ils peuvent contenir des identifiants Discord, par exemple l'ID de l'utilisateur concerné par une erreur. Les journaux sont supprimés automatiquement après **30 jours**.
 

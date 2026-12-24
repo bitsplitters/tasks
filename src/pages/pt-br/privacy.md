@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "Política de Privacidade"
 description: "Quais dados o bot do Discord Team Tasks Manager coleta, por quê e como são tratados."
 updated: "Última atualização: 14 de dezembro de 2026"
-fonte: 10fb3678116a
+fonte: bd3f8205646b
 ---
 
 Esta Política de Privacidade explica quais dados o bot **Team Tasks Manager** (“TTM”) coleta e como os tratamos. Ela vale para o uso do bot no Discord, Activity incluída (veja [A Activity](#a-activity)), para o nosso servidor da comunidade no Discord (veja [Nosso servidor da comunidade](#nosso-servidor-da-comunidade)) e para os nossos sites (veja [Nossos sites](#nossos-sites)). Para saber dos seus direitos segundo a lei de proteção de dados da UE, veja também a nossa [página do GDPR](/pt-br/gdpr/).
@@ -54,6 +54,8 @@ Os dados são mantidos enquanto o bot estiver presente e em uso no seu servidor.
 **Quando o bot é removido de um servidor**, excluímos o conteúdo e os dados operacionais dele: as listas de tarefas e suas tarefas, tags, lembretes e eventos de lembrete agendados, webhooks e suas ações, o histórico de atividade, os registros de alterações da Activity e os registros dos cargos que o TTM criou — os cargos em si ficam no servidor, que passa a gerenciá-los.
 
 **O que mantemos** é o mínimo necessário para operar o serviço e medir a sua adoção: o ID do servidor junto com os ajustes configurados para ele, as datas em que o bot entrou e saiu, os ajustes de permissão de comandos, os registros de assinatura quando houver, e contadores de uso não identificáveis. **Nenhum conteúdo de tarefa é mantido.**
+
+**Estatísticas de uso** — os contadores por servidor e os totais diários por servidor são excluídos automaticamente após **13 meses**, esteja o bot ainda lá ou não: o bastante para comparar um mês com o mesmo mês do ano anterior. Os totais diários por idioma não estão ligados a nenhum servidor nem a nenhuma pessoa, por isso permanecem.
 
 **Logs operacionais** — para diagnosticar falhas, o bot grava logs técnicos no servidor onde roda. No nível de log usado em produção, eles **não** contêm o texto das suas tarefas nem os títulos das suas listas; podem conter identificadores do Discord, por exemplo o ID do usuário envolvido em um erro. Os logs são excluídos automaticamente após **30 dias**.
 

@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "Datenschutzerklärung"
 description: "Welche Daten der Discord-Bot Team Tasks Manager erhebt, warum und wie sie behandelt werden."
 updated: "Zuletzt aktualisiert: 14. Dezember 2026"
-fonte: 10fb3678116a
+fonte: bd3f8205646b
 ---
 
 Diese Datenschutzerklärung erklärt, welche Daten der Bot **Team Tasks Manager** („TTM“) erhebt und wie wir sie behandeln. Sie gilt für die Nutzung des Bots auf Discord, die Activity eingeschlossen (siehe [Die Activity](#die-activity)), für unseren Discord-Community-Server (siehe [Unser Community-Server](#unser-community-server)) und für unsere Websites (siehe [Unsere Websites](#unsere-websites)). Zu deinen Rechten nach dem Datenschutzrecht der EU siehe auch unsere [DSGVO-Seite](/de/gdpr/).
@@ -54,6 +54,8 @@ Die Daten werden gespeichert, solange der Bot in deinem Server vorhanden ist und
 **Wenn der Bot von einem Server entfernt wird**, löschen wir seine Inhalts- und Betriebsdaten: Aufgabenlisten und ihre Aufgaben, Tags, Erinnerungen und geplante Erinnerungsereignisse, Webhooks und ihre Aktionen, den Aktivitätsverlauf, die Aufzeichnungen der Änderungen der Activity und die Aufzeichnungen der Rollen, die TTM erstellt hat — die Rollen selbst bleiben im Server, der sie von da an verwaltet.
 
 **Was wir behalten**, ist das Minimum, das nötig ist, um den Dienst zu betreiben und seine Verbreitung zu messen: die Server-ID zusammen mit den dafür konfigurierten Einstellungen, die Daten, an denen der Bot beigetreten und gegangen ist, die Einstellungen der Befehlsberechtigungen, gegebenenfalls Abonnementdaten und nicht identifizierende Nutzungszähler. **Kein Aufgabeninhalt wird behalten.**
+
+**Nutzungsstatistiken** — die Zähler pro Server und die Tagessummen pro Server werden nach **13 Monaten** automatisch gelöscht, egal ob der Bot noch dort ist: lange genug, um einen Monat mit demselben Monat des Vorjahres zu vergleichen. Die Tagessummen pro Sprache gehören zu keinem Server und zu keiner Person, deshalb bleiben sie.
 
 **Betriebsprotokolle** — um Fehler zu diagnostizieren, schreibt der Bot technische Logs auf dem Server, auf dem er läuft. Auf der in der Produktion verwendeten Protokollstufe enthalten sie **nicht** den Text deiner Aufgaben oder die Titel deiner Listen; sie können Discord-Kennungen enthalten, zum Beispiel die ID des Benutzers, der an einem Fehler beteiligt ist. Logs werden nach **30 Tagen** automatisch gelöscht.
 

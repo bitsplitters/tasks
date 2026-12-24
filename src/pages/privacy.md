@@ -54,6 +54,8 @@ Data is kept while the bot is present and in use in your server.
 
 **What we keep** is the minimum needed to run the service and to measure its adoption: the server ID together with the settings configured for it, the dates the bot joined and left, the command-permission settings, subscription records where applicable, and non-identifying usage counters. **No task content is kept.**
 
+**Usage statistics** — the counters per server and the daily totals per server are deleted automatically after **13 months**, whether or not the bot is still there: long enough to compare a month with the same month of the year before. The daily totals per language are not tied to any server or person, so they stay.
+
 **Operational logs** — to diagnose faults, the bot writes technical logs on the server where it runs. At the logging level used in production these do **not** contain the text of your tasks or your list titles; they can contain Discord identifiers, for example the user ID involved in an error. Logs are deleted automatically after **30 days**.
 
 **Backups** — we back up the database every hour, encrypted, to restore the service after a fault. Backups are kept for **14 days**, in the EU. Data you delete, or that we delete when the bot leaves a server, can therefore survive in a backup for up to 14 days; then it is gone for good. A backup is only ever used to restore the service.

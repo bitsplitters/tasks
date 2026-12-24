@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "Informativa sulla privacy"
 description: "Quali dati raccoglie il bot Discord Team Tasks Manager, perché e come vengono trattati."
 updated: "Ultimo aggiornamento: 14 dicembre 2026"
-fonte: 10fb3678116a
+fonte: bd3f8205646b
 ---
 
 Questa Informativa sulla privacy spiega quali dati raccoglie il bot **Team Tasks Manager** («TTM») e come li trattiamo. Si applica all'uso del bot su Discord, Activity compresa (vedi [L'Activity](#lactivity)), al nostro server community su Discord (vedi [Il nostro server community](#il-nostro-server-community)) e ai nostri siti web (vedi [I nostri siti web](#i-nostri-siti-web)). Per i tuoi diritti ai sensi della normativa UE sulla protezione dei dati, consulta anche la nostra [pagina GDPR](/it/gdpr/).
@@ -54,6 +54,8 @@ I dati sono conservati finché il bot è presente e in uso nel tuo server.
 **Quando il bot viene rimosso da un server** eliminiamo i suoi contenuti e dati operativi: le liste di task e i loro task, i tag, i promemoria e gli eventi di promemoria programmati, i webhook e le loro azioni, la cronologia delle attività, le registrazioni delle modifiche fatte nell'Activity e i record dei ruoli creati da TTM — i ruoli stessi restano nel server, che da quel momento li gestisce.
 
 **Ciò che conserviamo** è il minimo necessario per far funzionare il servizio e misurarne l'adozione: l'ID del server insieme alle impostazioni configurate per esso, le date in cui il bot è entrato e uscito, le impostazioni dei permessi dei comandi, i record degli abbonamenti ove applicabile e contatori d'uso non identificativi. **Non viene conservato alcun contenuto dei task.**
+
+**Statistiche d'uso** — i contatori per server e i totali giornalieri per server vengono eliminati automaticamente dopo **13 mesi**, che il bot sia ancora lì o no: bastano a confrontare un mese con lo stesso dell'anno prima. I totali giornalieri per lingua non sono legati a nessun server né persona, quindi restano.
 
 **Log operativi** — per diagnosticare i guasti, il bot scrive log tecnici sul server su cui è in esecuzione. Al livello di log usato in produzione questi **non** contengono il testo dei tuoi task né i titoli delle tue liste; possono contenere identificativi Discord, per esempio l'ID dell'utente coinvolto in un errore. I log vengono eliminati automaticamente dopo **30 giorni**.
 

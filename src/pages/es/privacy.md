@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "Política de privacidad"
 description: "Qué datos recoge el bot de Discord Team Tasks Manager, por qué y cómo se tratan."
 updated: "Última actualización: 14 de diciembre de 2026"
-fonte: 10fb3678116a
+fonte: bd3f8205646b
 ---
 
 Esta Política de privacidad explica qué datos recoge el bot **Team Tasks Manager** («TTM») y cómo los tratamos. Se aplica al uso del bot en Discord, Activity incluida (consulta [La Activity](#la-activity)), a nuestro servidor de la comunidad en Discord (consulta [Nuestro servidor de la comunidad](#nuestro-servidor-de-la-comunidad)) y a nuestros sitios web (consulta [Nuestros sitios web](#nuestros-sitios-web)). Para tus derechos según la normativa de protección de datos de la UE, consulta también nuestra [página del RGPD](/es/gdpr/).
@@ -54,6 +54,8 @@ Los datos se conservan mientras el bot esté presente y en uso en tu servidor.
 **Cuando se quita el bot de un servidor** eliminamos su contenido y sus datos operativos: las listas de tareas y sus tareas, las etiquetas, los recordatorios y los eventos de recordatorio programados, los webhooks y sus acciones, el historial de actividad, los registros de cambios de la Activity y los registros de los roles que creó TTM; los roles en sí se quedan en el servidor, que los gestiona a partir de entonces.
 
 **Lo que conservamos** es el mínimo necesario para prestar el servicio y medir su adopción: el ID del servidor junto con los ajustes configurados para él, las fechas en que el bot entró y salió, los ajustes de permisos de los comandos, los registros de suscripción cuando proceda y los contadores de uso no identificativos. **No se conserva ningún contenido de tareas.**
+
+**Estadísticas de uso**: los contadores por servidor y los totales diarios por servidor se eliminan automáticamente a los **13 meses**, tanto si el bot sigue allí como si no: bastan para comparar un mes con el mismo mes del año anterior. Los totales diarios por idioma no están vinculados a ningún servidor ni a ninguna persona, así que se conservan.
 
 **Registros operativos**: para diagnosticar fallos, el bot escribe registros técnicos en el servidor donde se ejecuta. Con el nivel de registro que se usa en producción **no** contienen el texto de tus tareas ni los títulos de tus listas; pueden contener identificadores de Discord, por ejemplo el ID del usuario implicado en un error. Los registros se eliminan automáticamente a los **30 días**.
 
