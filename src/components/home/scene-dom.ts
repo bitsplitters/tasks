@@ -73,7 +73,7 @@ export function disegnaLista(radice: HTMLElement, stato: Stato): void {
     attributo(b, 'data-empty', pct === 0 ? '' : null);
   });
   if (nellaPagina) {
-    cometaDellaNews(radice, stato);
+    fascioDellaNews(radice, stato);
     posizionaPannello(radice);
     return;
   }
@@ -97,8 +97,8 @@ export function disegnaLista(radice: HTMLElement, stato: Stato): void {
   if (stato.inActivity) apriSelettore(radice, false);
 }
 
-/** La cometa sul bordo del pulsante News in alto a destra nell'Activity: gira finché la news non è letta (classe `news-nuova`, scene.css). */
-export function cometaDellaNews(win: HTMLElement, stato: Stato): void {
+/** Il fascio di luce sull'icona di News, in alto a destra nell'Activity, finché la news non è letta (classe `news-nuova`, scene.css). */
+export function fascioDellaNews(win: HTMLElement, stato: Stato): void {
   win.querySelector('[data-k="a-news"]')?.classList.toggle('news-nuova', !stato.newsLetta);
 }
 

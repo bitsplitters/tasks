@@ -2,7 +2,7 @@
 title: "L'Activity"
 seoTitle: "Une liste de tâches en Activity Discord"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 89db3db3691a
+fonte: a267be8fb6a4
 ---
 
 L'**Activity** ouvre une liste dans une fenêtre à l'intérieur de Discord, sur ordinateur et sur mobile. Plusieurs personnes travaillent dessus en même temps et voient chaque changement en direct. Quand la dernière personne part, la liste retourne dans son salon avec un récapitulatif de ce qui a changé. Elle parle la langue de ton Discord si TTM la parle, l'anglais sinon.
@@ -60,7 +60,7 @@ Quand tu pars du **Lanceur d'applications** ou d'un **appel vocal** (voir [Quatr
 
 Le bouton **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" />, en haut à gauche de chaque liste, te ramène là.
 
-En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM. Tant que tu ne l'as pas lue, une comète tourne autour du bouton. Avec le réglage « réduire les animations » de l'appareil, la bordure reste allumée et immobile. Sous la nouveauté, **Serveur Discord** ouvre notre serveur d'assistance.
+En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM. Tant que tu ne l'as pas lue, une lumière dorée traverse l'icône. Avec le réglage « réduire les animations » de l'appareil, la lumière reste immobile. Sous la nouveauté, **Serveur Discord** ouvre notre serveur d'assistance.
 
 ## Retour dans le salon
 

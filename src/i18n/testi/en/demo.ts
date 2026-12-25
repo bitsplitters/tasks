@@ -26,7 +26,7 @@ export const testi = {
   'tooltip.home': 'See the other lists of this channel.',
   'tooltip.invite': 'Bring someone into the Activity: Discord opens its window to choose who.',
   'tooltip.settings': 'Your theme and text size, just for you.',
-  'tooltip.news': 'The latest news from TTM. The comet runs until you read it.',
+  'tooltip.news': 'The latest news from TTM. The golden light stays until you read it.',
 
   // Il client Discord in questa lingua
   'discord.annulla': 'Cancel',
