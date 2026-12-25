@@ -2,7 +2,7 @@
 title: "Die Activity"
 seoTitle: "Eine To-do-Liste als Discord-Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: 89db3db3691a
+fonte: a267be8fb6a4
 ---
 
 Die **Activity** öffnet eine Liste in einem Fenster innerhalb von Discord, am Desktop und auf dem Handy. Mehrere Personen arbeiten gleichzeitig daran und sehen jede Änderung live. Wenn die letzte Person geht, kommt die Liste mit einer Zusammenfassung der Änderungen in ihren Kanal zurück. Sie spricht deine Discord-Sprache, wenn TTM sie kann, sonst Englisch.
@@ -60,7 +60,7 @@ Wenn du vom **App-Launcher** oder aus einem **Sprachanruf** startest (siehe [Vie
 
 Der Button **Startseite** <img class="inline-ic" src="/icons/home.png" alt="" /> oben links in jeder Liste bringt dich dorthin zurück.
 
-Oben rechts, hier und in jeder Liste, öffnet **News** <img class="inline-ic" src="/icons/news.png" alt="" /> die letzte Neuigkeit von TTM. Solange du sie nicht gelesen hast, läuft ein Komet um den Button. Ist auf dem Gerät «Bewegung reduzieren» aktiv, bleibt der Rand erleuchtet und steht still. Unter der Neuigkeit öffnet **Discord-Server** unseren Support-Server.
+Oben rechts, hier und in jeder Liste, öffnet **News** <img class="inline-ic" src="/icons/news.png" alt="" /> die letzte Neuigkeit von TTM. Solange du sie nicht gelesen hast, zieht ein goldenes Licht über das Symbol. Ist auf dem Gerät «Bewegung reduzieren» aktiv, steht das Licht still. Unter der Neuigkeit öffnet **Discord-Server** unseren Support-Server.
 
 ## Zurück in den Kanal
 

@@ -11,7 +11,7 @@ export function htmlIconaAnimata(nome: string): string {
     `<img src="/icons/${nome}.gif" alt="" draggable="false"></picture>`;
 }
 
-/** L'icona di More: la cometa che gira finché la news non è letta (other_news), poi quella di sempre. */
+/** L'icona di More: il fascio di luce finché la news non è letta (other_news), poi quella di sempre. */
 export function htmlIconaDiMore(letta: boolean): string {
   return letta ? '<img src="/icons/other.png" alt="">' : htmlIconaAnimata('other_news');
 }

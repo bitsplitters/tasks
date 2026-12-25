@@ -9,7 +9,7 @@
  * e mosse coi clic del cursore; quello che Save manda deve dare lo stato del copione (comeAtteso).
  */
 import {
-  apriPannello, azzeraIlPannello, bloccaLaPrimaRiga, cometaDellaNews, disegnaLista, salva, scorrimentoPerIlPannello,
+  apriPannello, azzeraIlPannello, bloccaLaPrimaRiga, disegnaLista, fascioDellaNews, salva, scorrimentoPerIlPannello,
   tastoDelPannello,
   unita,
 } from '../components/home/scene-dom';
@@ -26,8 +26,9 @@ const win = (s: HTMLElement) => q(s, 'win');
 export function copioneDellActivity(): Copione {
   // Gli stati qui dentro, non nel modulo: un'azione che le regole rifiutano diventa l'errore nel titolo della pagina
   // (registrazione.ts), invece di rompere l'import prima del suo catch.
-  // La news già letta: More fermo e il pulsante News in alto a destra senza cometa (news in evidenza nell'Activity, ripensata il 2026-12-01). I video restano sul sito per mesi e mostrano la lista, non la
-  // news; e le GIF e la cometa corrono col tempo vero, non con quello dei fotogrammi (render(t)).
+  // La news già letta: More fermo e il pulsante News in alto a destra senza fascio di luce (news in evidenza
+  // nell'Activity, ripensata il 2026-12-01). I video restano sul sito per mesi e mostrano la lista, non la news; e le GIF
+  // e il fascio corrono col tempo vero, non con quello dei fotogrammi (render(t)).
   const SA0 = { ...statoIniziale(listaDeiVideo()), newsLetta: true };
   const SA1 = spunta(SA0, '2', true);
   const SA2 = statoDopo(applicaOwnerActivity(SA1, '3', [{ ruolo: false, id: MIA }]));
@@ -86,10 +87,10 @@ export function copioneDellActivity(): Copione {
       { t: 13.55, k: 'p-close' },
     ],
     eventi: [
-      // La news già letta fin dal primo fotogramma: il markup della pagina nasce con la cometa (news-nuova), che il
-      // ridisegno toglierebbe solo a 4 s, e ferma nei fotogrammi diventa un arco sul bordo di News (sulla Guida, prima
-      // del 2026-12-01, quando la news stava lì: l'utente l'ha vista nel video).
-      { t: 0, fai: (s) => cometaDellaNews(win(s), SA0) },
+      // La news già letta fin dal primo fotogramma: il markup della pagina nasce col segnale (news-nuova), che il
+      // ridisegno toglierebbe solo a 4 s, e nei fotogrammi resterebbe fermo su News (l'utente aveva visto così la cometa,
+      // sulla Guida, prima del 2026-12-01).
+      { t: 0, fai: (s) => fascioDellaNews(win(s), SA0) },
       { t: 1.7, fai: (s) => win(s).toggleAttribute('data-open', true) },
       // Il canale passa all'Activity quando la finestra è aperta: fino ad allora il ritaglio parte dal pulsante.
       { t: 2.15, fai: (s) => disegnaLista(q(s, 'chan'), { ...SA0, inActivity: true }) },

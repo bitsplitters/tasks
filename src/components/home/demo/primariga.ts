@@ -279,7 +279,7 @@ export function montaPrimaRiga(scena: HTMLElement, condiviso: Condiviso,
 
   /**
    * La news in evidenza (ripensata il 2026-12-01): il pulsante in alto a destra apre la finestra con il titolo in
-   * grassetto e il testo intero, e la segna letta: la cometa si spegne e, nel canale, More e News.
+   * grassetto e il testo intero, e la segna letta: il fascio di luce si spegne e, nel canale, More e News.
    */
   function news(apritore: HTMLElement): void {
     condiviso.leggiLaNews();

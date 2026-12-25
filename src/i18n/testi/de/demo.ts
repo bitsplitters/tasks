@@ -1,5 +1,5 @@
 // Die Texte der Demo auf Deutsch: die gleichen Schlüssel wie src/i18n/testi/en/demo.ts.
-export const fonte = '01627a5c166d';
+export const fonte = 'e198539659df';
 
 export const testi = {
   // Was die Buttons tun, in den Tooltips: die erste Zeile des Kanals
@@ -23,7 +23,7 @@ export const testi = {
   'tooltip.home': 'Sieh die anderen Listen dieses Kanals.',
   'tooltip.invite': 'Hol jemanden in die Activity: Discord öffnet sein Fenster, um auszuwählen.',
   'tooltip.settings': 'Dein Design und deine Textgröße, nur für dich.',
-  'tooltip.news': 'Die letzte Neuigkeit von TTM. Der Komet kreist, bis du sie liest.',
+  'tooltip.news': 'Die letzte Neuigkeit von TTM. Das goldene Licht bleibt, bis du sie liest.',
 
   // Der Discord-Client in dieser Sprache
   'discord.annulla': 'Abbrechen',

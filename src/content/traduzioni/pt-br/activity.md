@@ -2,7 +2,7 @@
 title: "A Activity"
 seoTitle: "Uma lista de tarefas como Activity do Discord"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: 89db3db3691a
+fonte: a267be8fb6a4
 ---
 
 A **Activity** abre uma lista em uma janela dentro do Discord, no computador e no celular. Várias pessoas trabalham nela ao mesmo tempo e veem cada mudança ao vivo. Quando a última pessoa sai, a lista volta para o canal dela com um resumo do que mudou. Ela fala o idioma do seu Discord se o TTM o falar, e inglês caso contrário.
@@ -60,7 +60,7 @@ Quando você começa pelo **Iniciador de apps** ou por uma **chamada de voz** (v
 
 O botão **Início** <img class="inline-ic" src="/icons/home.png" alt="" />, no canto superior esquerdo de cada lista, leva você de volta para lá.
 
-No canto superior direito, aqui e em cada lista, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre a última novidade do TTM. Enquanto você não leu, um cometa gira em volta do botão. Com «reduzir movimento» ativado no dispositivo, a borda fica acesa e parada. Sob a novidade, **Servidor do Discord** abre o nosso servidor de suporte.
+No canto superior direito, aqui e em cada lista, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre a última novidade do TTM. Enquanto você não leu, uma luz dourada atravessa o ícone. Com «reduzir movimento» ativado no dispositivo, a luz fica parada. Sob a novidade, **Servidor do Discord** abre o nosso servidor de suporte.
 
 ## De volta ao canal
 

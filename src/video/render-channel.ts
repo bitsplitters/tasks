@@ -27,8 +27,9 @@ const chan = (s: HTMLElement) => q(s, 'chan');
 export function copioneDelCanale(): Copione {
   // Gli stati qui dentro, non nel modulo: un'azione che le regole rifiutano diventa l'errore nel titolo della pagina
   // (registrazione.ts), invece di rompere l'import prima del suo catch.
-  // La news già letta: More fermo e il pulsante News in alto a destra senza cometa (news in evidenza nell'Activity, ripensata il 2026-12-01). I video restano sul sito per mesi e mostrano la lista, non la
-  // news; e le GIF e la cometa corrono col tempo vero, non con quello dei fotogrammi (render(t)).
+  // La news già letta: More fermo e il pulsante News in alto a destra senza fascio di luce (news in evidenza
+  // nell'Activity, ripensata il 2026-12-01). I video restano sul sito per mesi e mostrano la lista, non la news; e le GIF
+  // e il fascio corrono col tempo vero, non con quello dei fotogrammi (render(t)).
   const S0 = { ...statoIniziale(listaDeiVideo()), newsLetta: true };
   const S1 = spunta(S0, '2', true);
   const S2 = statoDopo(applicaOwner(S1, '3', [MIA], []));

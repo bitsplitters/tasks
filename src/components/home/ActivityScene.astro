@@ -31,7 +31,7 @@ interface Props {
   aperta?: boolean;
   /** I Tips del server, accesi di default (ChannelScene). */
   tips?: boolean;
-  /** La news dell'ultima versione è già letta: More nasce fermo, senza la cometa (i video; ChannelScene). */
+  /** La news dell'ultima versione è già letta: More nasce fermo, senza il fascio di luce (i video; ChannelScene). */
   newsLetta?: boolean;
   /** Chi è dentro, in cima, com'era fino al 2026-12-01: solo per il video di Esplora. */
   chiCe?: boolean;
@@ -78,7 +78,7 @@ const notaDiUscita = escape(testo('activity.exit.hint', '\u0000'))
           )}
           {/* News, Invita e la rotella insieme (.top-buttons). */}
           <div class="sc-atbtns">
-            {/* News: grigio, la sola icona; la cometa gira finché la news non è letta (news in evidenza nell'Activity, ripensata il 2026-12-01) */}
+            {/* News: grigio, la sola icona, col fascio di luce finché la news non è letta (news in evidenza nell'Activity, ripensata il 2026-12-01) */}
             <button
               type="button" class="sc-abtn sc-newsbtn news-nuova" data-k="a-news" data-tt="ac-news"
               aria-label={inCima.news.nome}
