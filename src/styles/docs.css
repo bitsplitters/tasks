@@ -166,7 +166,7 @@
 .prose td { color: var(--text-body); }
 .prose thead th { border-top: 0; background: var(--surface); font-size: .92rem; font-weight: 700; color: var(--text); }
 
-/* La pagina di confronto con gli altri bot (`confronto: true` nel frontmatter, layout Articolo): la colonna di TTM, la
+/* Le guide che confrontano TTM con altro (`confronto: true` nel frontmatter, layout Articolo): la colonna di TTM, la
    seconda, accesa in ambra come nel confronto della home (vetrina.css, `.h-acc`); le altre attenuate, la prima, con le
    voci, in grassetto. */
 .prose-confronto :is(th, td):first-child { font-weight: 650; color: var(--text); }

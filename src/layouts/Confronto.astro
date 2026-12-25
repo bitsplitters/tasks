@@ -1,0 +1,153 @@
+---
+/*
+ * La pagina di confronto con gli altri bot (/compare/…, dal 2026-12-25): il confronto è una to-do list di TTM. A
+ * sinistra il messaggio della lista com'è su Discord, con le voci spuntate e la barra piena; accanto a ogni voce, le
+ * caselle degli altri bot. Una tabella sola, che si legge a colpo d'occhio; prima era un articolo largo 47rem, dove la
+ * tabella diventava una fila di schede anche sul computer.
+ *
+ * La pagina resta un Markdown in src/pages/<sottocartella>/, tradotto come gli altri: i testi stanno nel frontmatter e
+ * il corpo sono le fonti, in piccolo sotto la tabella. Qui stanno i fatti, uguali in ogni lingua: chi ha che cosa.
+ */
+import Base from './Base.astro';
+import VetrinaFont from '../components/VetrinaFont.astro';
+import InvitoFinale from '../components/InvitoFinale.astro';
+import Titolo from '../components/Titolo.astro';
+import Demo from '../components/home/Demo.astro';
+import { LEO, MIA, PERSONE, SAM } from '../components/home/demo/modello.ts';
+import { TABELLE } from '../components/home/demo/testi.ts';
+import { CHEV } from '../components/home/scene-data.ts';
+import { linguaDi } from '../i18n/percorsi.ts';
+import { t } from '../i18n/t.ts';
+// vetrina.css prima degli altri: le regole della pagina vengono dopo quelle comuni. home.css per la demo.
+import '../styles/vetrina.css';
+import '../styles/home.css';
+import '../styles/confronto.css';
+
+const { frontmatter } = Astro.props;
+const lingua = linguaDi(Astro.url.pathname);
+
+const ALTRI = ['Todo Bot', 'To-Do List Bot', 'Task Manager'];
+/** Che cosa hanno gli altri, riga per riga, dalle loro pagine: «tace» vuol dire che non ne parlano. */
+type Fatto = 'si' | 'no' | 'tace';
+const FATTI: Fatto[][] = [
+  ['si', 'no', 'no'],
+  ['no', 'no', 'no'],
+  ['tace', 'tace', 'tace'],
+  ['tace', 'tace', 'tace'],
+  ['tace', 'tace', 'tace'],
+  ['tace', 'tace', 'tace'],
+  ['tace', 'tace', 'tace'],
+];
+interface Riga { voce: string; ttm: string; note?: string[]; }
+const righe: Riga[] = frontmatter.righe;
+if (righe.length !== FATTI.length) throw new Error(`Confronto: ${righe.length} righe, ne servono ${FATTI.length}`);
+
+// Accanto a ogni voce, quello che si clicca davvero: i colori e le icone di Discord, i testi del bot dalle tabelle della
+// demo. Ripetono in figura il testo della voce, quindi sono aria-hidden.
+const PEZZI = ['pulsanti', 'activity', 'promemoria', 'trillo', 'avviso', 'gruppo', 'lingue'] as const;
+const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
+const bot = TABELLE[lingua]!;
+const persona = (id: string) => PERSONE.find((x) => x.id === id)!;
+/** Il comando in altre due lingue: non quella della pagina, né quella che la voce nomina già. */
+const COMANDI = ['/create-list', '/crear-lista', '/creer-liste', '/crea-lista']
+  .filter((c) => !`${frontmatter.lede} ${righe.at(-1)!.ttm}`.includes(c)).slice(0, 2);
+
+/** Sul telefono il dettaglio si allarga sotto le caselle senza nota: la colonna della griglia dove si ferma. */
+const fine = (r: Riga) => { const k = r.note?.findIndex(Boolean) ?? -1; return k < 0 ? -1 : k + 3; };
+
+/** Il poco Markdown dei testi del frontmatter: il grassetto e il codice. */
+const html = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
+  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code translate="no">$1</code>');
+---
+<Base title={frontmatter.seoTitle ?? frontmatter.title} description={frontmatter.description}>
+  <VetrinaFont slot="head" />
+  <main class="vetrina">
+    <section class="cf-apre">
+      <div class="wrap cf-testa">
+        <h1><Titolo testo={frontmatter.title} /></h1>
+        <div>
+          <p class="cf-lede" set:html={html(frontmatter.lede)} />
+          <div class="cta-row">
+            <a class="btn" href="/invite">{t(lingua, 'comune.cta.aggiungi')}</a>
+            <a class="btn-ghost" href="#two-ways">{frontmatter.prova}</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="cf"><div class="cf-in">
+          <table class="cf-t" role="table">
+            <caption class="sr-only">{frontmatter.seoTitle}</caption>
+            <thead role="rowgroup">
+              <tr role="row">
+                <th role="columnheader" scope="col" class="cf-lista">{frontmatter.lista}</th>
+                <th role="columnheader" scope="col" class="cf-noi">
+                  <img src="/icons/ttm-avatar.png" alt="" width="36" height="36" />Team Tasks Manager<span class="h-app">APP</span>
+                </th>
+                {ALTRI.map((nome) => <th role="columnheader" scope="col" class="cf-altro"><span><Titolo testo={nome} /></span></th>)}
+              </tr>
+            </thead>
+            <tbody role="rowgroup">
+              {righe.map((r, i) => (
+                <tr role="row" style={`--i: ${i}; --fine: ${fine(r)}`}>
+                  <th role="rowheader" scope="row" class="cf-voce">
+                    <span class="cf-cb" aria-hidden="true">
+                      <img src="/icons/checkbox_empty.png" alt="" width="26" height="26" />
+                      <img class="cf-fatta" src="/icons/checkbox_marked.png" alt="" width="26" height="26" />
+                    </span>
+                    <span>{r.voce}</span>
+                  </th>
+                  <td role="cell" class="cf-ttm">
+                    <span class="cf-dett"><span class="sr-only">{frontmatter.segni.si}. </span><Fragment set:html={html(r.ttm)} /></span>
+                    <span class="cf-pezzo" aria-hidden="true">
+                      {PEZZI[i] === 'pulsanti' && <>
+                        {['edit', 'clean', 'reopen'].map((n) => <span class="cf-btn cf-blu"><img src={`/icons/${n}.png`} alt="" /></span>)}
+                        <svg class="cf-cursore" viewBox="0 0 24 24"><path d={CURSORE} fill="#fff" stroke="#111" stroke-width="1.3" stroke-linejoin="round" /></svg>
+                      </>}
+                      {PEZZI[i] === 'activity' && <>
+                        <span class="cf-gente">{[MIA, LEO, SAM].map(persona).map((x) => <span style={`--av: ${x.colore}`}>{x.nome[0]}</span>)}</span>
+                        <span class="cf-btn cf-blu"><img src="/icons/activity.png" alt="" /></span>
+                      </>}
+                      {PEZZI[i] === 'promemoria' && <>
+                        <span class="cf-btn cf-verde">{bot['reminder.dm.btn.done']}</span><span class="cf-btn cf-scelta">{bot['reminder.dm.slct.snooze']}<svg viewBox="0 0 24 24"><path d={CHEV} fill="currentColor" /></svg></span>
+                      </>}
+                      {PEZZI[i] === 'trillo' && <>
+                        <span class="cf-chi">@{persona(MIA).nome}</span><span class="cf-btn"><img src="/icons/nudge.png" alt="" /></span>
+                      </>}
+                      {PEZZI[i] === 'avviso' && <span class="cf-gente cf-avvisati">{[LEO, SAM].map(persona).map((x) => <span style={`--av: ${x.colore}`}>{x.nome[0]}<b>1</b></span>)}</span>}
+                      {PEZZI[i] === 'gruppo' && <span class="cf-gruppo">{['2 .1', '2 .2'].map((n) => <span><code>{n}</code><img src="/icons/checkbox_marked.png" alt="" /></span>)}</span>}
+                      {PEZZI[i] === 'lingue' && COMANDI.map((c) => <span class="cf-chi">{c}</span>)}
+                    </span>
+                  </td>
+                  {FATTI[i].map((f, k) => {
+                    const nota = r.note?.[k];
+                    return (
+                      <td role="cell" class="cf-altro" data-fatto={f}>
+                        <svg class="cf-casella" viewBox="0 0 24 24" aria-hidden="true">
+                          <rect x="3" y="3" width="18" height="18" rx="3.5" />
+                          {f === 'si' && <path d="m7.5 12.4 3 3 6-6.6" />}
+                        </svg>
+                        {(f !== 'tace' || !nota) && <span class="sr-only">{frontmatter.segni[f]}{nota ? ': ' : ''}</span>}
+                        {nota && <span class="cf-nota" set:html={html(nota)} />}
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <div class="cf-fondo" aria-hidden="true"><span class="cf-barra"><span></span></span></div>
+        </div></div>
+        <div class="cf-fonti"><slot /></div>
+      </div>
+    </section>
+
+    <Demo lingua={lingua} />
+
+    <section class="h-sec wrap h-final" aria-labelledby="cf-finale">
+      <h2 id="cf-finale">{t(lingua, 'home.finale.titolo')}</h2>
+      <p class="h-intro">{t(lingua, 'comune.cta.finale')}</p>
+      <InvitoFinale lingua={lingua} />
+    </section>
+  </main>
+</Base>

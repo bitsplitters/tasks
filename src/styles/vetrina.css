@@ -1,13 +1,14 @@
 /*
- * Le pagine in stile vetrina: la home (index.astro), la pagina dei piani (premium.astro) e quella della beta
- * (beta.astro). Spec docs/superpowers/specs/2026-11-14-pagina-premium-design.md, §2.1, nel repo team-tasks-manager.
+ * Le pagine in stile vetrina: la home (index.astro), la pagina dei piani (premium.astro), quella della beta
+ * (beta.astro) e il confronto con gli altri bot (layouts/Confronto.astro). Spec
+ * docs/superpowers/specs/2026-11-14-pagina-premium-design.md, §2.1, nel repo team-tasks-manager.
  *
- * Qui sta quello che le tre pagine hanno in comune: il carattere, i titoli delle sezioni, il loro margine,
+ * Qui sta quello che queste pagine hanno in comune: il carattere, i titoli delle sezioni, il loro margine,
  * l'introduzione, i link in ambra e la tabella del confronto. Il nome del carattere (`--display`) e il titolo dei
  * riquadri stanno in global.css: li usano anche la documentazione e le pagine legali. Le regole proprie di ciascuna
- * pagina stanno in home.css, premium.css e beta.css, che si importano dopo questo foglio: a parità di specificità
- * vincono loro, come quando stava tutto in home.css. Le sezioni usano `padding-block`, mai lo shorthand `padding`:
- * azzererebbe il margine laterale di `.wrap`.
+ * pagina stanno in home.css, premium.css, beta.css e confronto.css, che si importano dopo questo foglio: a parità di
+ * specificità vincono loro, come quando stava tutto in home.css. Le sezioni usano `padding-block`, mai lo shorthand
+ * `padding`: azzererebbe il margine laterale di `.wrap`.
  */
 
 /* Mona Sans, variabile in peso e larghezza: la larghezza è la scelta che dà carattere ai titoli. */
@@ -26,7 +27,7 @@
 
 .h-sec { padding-block: clamp(3rem, 9vh, 6rem); }
 .h-intro { font-size: clamp(1.05rem, 2vw, 1.25rem); color: var(--muted); max-width: 60ch; margin: 0; text-wrap: pretty; }
-/* L'invito in fondo alla home, alla pagina della beta e a quella dei piani, coi pulsanti di InvitoFinale.astro. */
+/* L'invito in fondo a queste pagine, coi pulsanti di InvitoFinale.astro. */
 .h-final { text-align: center; }
 .h-final .h-intro { margin-inline: auto; text-wrap: balance; }
 .h-final .cta-row { justify-content: center; }
