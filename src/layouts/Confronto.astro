@@ -26,7 +26,8 @@ import '../styles/confronto.css';
 const { frontmatter } = Astro.props;
 const lingua = linguaDi(Astro.url.pathname);
 
-const ALTRI = ['Todo Bot', 'To-Do List Bot', 'Task Manager'];
+/** I nomi vanno tutti su due righe: con lunghezze diverse le tre colonne non sembravano alla stessa distanza. */
+const ALTRI = [['Todo', 'Bot'], ['To-Do', 'List Bot'], ['Task', 'Manager']];
 /** Che cosa hanno gli altri, riga per riga, dalle loro pagine: «tace» vuol dire che non ne parlano. */
 type Fatto = 'si' | 'no' | 'tace';
 const FATTI: Fatto[][] = [
@@ -46,6 +47,15 @@ if (righe.length !== FATTI.length) throw new Error(`Confronto: ${righe.length} r
 // demo. Ripetono in figura il testo della voce, quindi sono aria-hidden.
 const PEZZI = ['pulsanti', 'activity', 'promemoria', 'trillo', 'avviso', 'gruppo', 'lingue'] as const;
 const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
+/*
+ * La casella della lista, ricalcata da checkbox_marked.png (128 × 128) perché la V si possa disegnare: il bordo, aperto
+ * nell'angolo da cui la V esce, il pezzo che lo chiude finché la V non passa, e la V, nel verso in cui la si scrive.
+ */
+const CASELLA = {
+  bordo: 'M95.7 15.3H30.2a15.5 15.5 0 0 0-15.5 15.5v66.7A15.5 15.5 0 0 0 30.2 113h66.3a15.5 15.5 0 0 0 15.5-15.5V48l-8.2 8.2v40.4a8 8 0 0 1-8 8H31a8 8 0 0 1-8-8V31.5a8 8 0 0 1 8-8h56.5z',
+  angolo: 'M94.2 15.3h2.3A15.5 15.5 0 0 1 112 30.8v18.7l-8.2 8.2V31.5a8 8 0 0 0-8-8H86z',
+  v: 'M40.5 57.5 59.2 76.3 110.3 25.2',
+};
 const bot = TABELLE[lingua]!;
 const persona = (id: string) => PERSONE.find((x) => x.id === id)!;
 /** Il comando in altre due lingue: non quella della pagina, né quella che la voce nomina già. */
@@ -55,16 +65,20 @@ const COMANDI = ['/create-list', '/crear-lista', '/creer-liste', '/crea-lista']
 /** Sul telefono il dettaglio si allarga sotto le caselle senza nota: la colonna della griglia dove si ferma. */
 const fine = (r: Riga) => { const k = r.note?.findIndex(Boolean) ?? -1; return k < 0 ? -1 : k + 3; };
 
-/** Il poco Markdown dei testi del frontmatter: il grassetto e il codice. */
+/** Il poco Markdown dei testi del frontmatter: il grassetto e il codice. «To-do» non si spezza, come in Titolo.astro. */
 const html = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
-  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code translate="no">$1</code>');
+  .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/`([^`]+)`/g, '<code translate="no">$1</code>')
+  .replace(/to-do/gi, '<span class="intero">$&</span>');
 ---
 <Base title={frontmatter.seoTitle ?? frontmatter.title} description={frontmatter.description}>
   <VetrinaFont slot="head" />
   <main class="vetrina">
     <section class="cf-apre">
       <div class="wrap cf-testa">
-        <h1><Titolo testo={frontmatter.title} /></h1>
+        <div>
+          <h1><Titolo testo={frontmatter.title} /></h1>
+          <p class="cf-scopo" set:html={html(frontmatter.scopo)} />
+        </div>
         <div>
           <p class="cf-lede" set:html={html(frontmatter.lede)} />
           <div class="cta-row">
@@ -84,17 +98,16 @@ const html = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
                 <th role="columnheader" scope="col" class="cf-noi">
                   <img src="/icons/ttm-avatar.png" alt="" width="36" height="36" />Team Tasks Manager<span class="h-app">APP</span>
                 </th>
-                {ALTRI.map((nome) => <th role="columnheader" scope="col" class="cf-altro"><span><Titolo testo={nome} /></span></th>)}
+                {ALTRI.map(([a, b]) => <th role="columnheader" scope="col" class="cf-altro"><span>{a}<br />{b}</span></th>)}
               </tr>
             </thead>
             <tbody role="rowgroup">
               {righe.map((r, i) => (
                 <tr role="row" style={`--fine: ${fine(r)}`}>
                   <th role="rowheader" scope="row" class="cf-voce">
-                    <span class="cf-cb" aria-hidden="true">
-                      <img src="/icons/checkbox_empty.png" alt="" width="26" height="26" />
-                      <img class="cf-fatta" src="/icons/checkbox_marked.png" alt="" width="26" height="26" />
-                    </span>
+                    <svg class="cf-cb" viewBox="0 0 128 128" aria-hidden="true">
+                      <path d={CASELLA.bordo} /><path class="cf-angolo" d={CASELLA.angolo} /><path class="cf-v" d={CASELLA.v} pathLength="1" />
+                    </svg>
                     <span>{r.voce}</span>
                   </th>
                   <td role="cell" class="cf-ttm">
@@ -144,7 +157,9 @@ const html = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
         <script is:inline>
           ((cf) => {
             if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-            const PASSO_MS = 170;
+            // Una V parte quando la precedente sta finendo, come le scriverebbe una mano sola. È anche il tempo della barra
+            // in confronto.css.
+            const PASSO_MS = 520;
             const righe = [...cf.querySelectorAll('tbody tr')];
             const barra = cf.querySelector('.cf-barra');
             let viste = 0;
@@ -153,8 +168,9 @@ const html = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
             // La prima attesa è più lunga, perché le righe già in vista all'apertura si vedano spuntare.
             let attesa = 500;
             const spunta = () => {
-              righe[fatte].classList.replace('cf-attesa', 'cf-spunta');
-              fatte += 1;
+              // Le righe già passate sopra lo schermo si spuntano tutte insieme, senza far aspettare quelle che si vedono.
+              do righe[fatte].classList.replace('cf-attesa', 'cf-spunta');
+              while (++fatte < viste && righe[fatte - 1].getBoundingClientRect().bottom < 0);
               barra.style.setProperty('--fatto', fatte / righe.length);
               timer = fatte < viste ? setTimeout(spunta, PASSO_MS) : 0;
             };
