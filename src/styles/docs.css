@@ -374,6 +374,8 @@
 .article-page { max-width: 47rem; }
 .article-page .prose table { font-size: .9rem; }
 .article-page .prose :is(th, td) { padding: .65rem .8rem; }
+/* L'invito in fondo alla guida: al centro come nelle altre pagine (.h-final in vetrina.css), staccato dal testo. */
+.article-page .mx-invito { justify-content: center; padding-top: 2rem; }
 
 /* ── Il telefono e il tablet ─────────────────────────────────────────────────────────────────────────── */
 .docs-menu-toggle { display: none; }
