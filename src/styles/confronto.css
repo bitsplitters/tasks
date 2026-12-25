@@ -124,7 +124,8 @@
    (--fine, dal layout). */
 @container confronto (max-width: 40rem) {
   .cf-in { --col: 3.75rem; --fra: 0rem; --lato: .85rem; --segno: 22px; --stacco: .5rem; margin-inline: -.6rem; }
-  /* «commandes» è la parola più lunga delle note: con le misure delle altre lingue le due note vicine si toccano. */
+  /* «commandes» e «commands» sono le parole più larghe delle note: con le misure delle altre lingue le due note vicine
+     si toccano in francese e quasi in inglese. */
   .cf-in:lang(fr) { --col: 4rem; }
   .cf-t .cf-noi { grid-column: 1 / -1; }
   .cf-t .cf-lista { border-radius: 6px 0 0; font-size: 1.15rem; align-content: end; }
@@ -139,7 +140,7 @@
   .cf-casella { width: 22px; height: 22px; stroke: #6D717A; }
   [data-fatto="si"] .cf-casella { stroke: var(--dc-text); }
   .cf-nota strong { color: var(--dc-text-strong); }
-  .cf-nota:lang(fr) { font-size: .64rem; }
+  .cf-nota:is(:lang(en), :lang(fr)) { font-size: .64rem; }
   .cf-fondo { width: 100%; padding-top: .6rem; }
 }
 /* Fino a 360 px è tutto più raccolto. Una parola troppo lunga si spezza invece di finire sulle caselle. */
@@ -149,7 +150,7 @@
   .cf-in:lang(fr) { --col: 3.75rem; }
   .cf-t .cf-voce { hyphens: auto; }
   .cf-nota { font-size: .64rem; }
-  .cf-nota:lang(fr) { font-size: .6rem; }
+  .cf-nota:is(:lang(en), :lang(fr)) { font-size: .6rem; }
 }
 
 .cf-fonti { margin-top: 1.4rem; font-size: .84rem; line-height: 1.6; color: var(--muted); }
