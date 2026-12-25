@@ -15,7 +15,7 @@
  * il dialogo di Exit sono quelli della demo, che ha Sam e Mia nella sessione.
  */
 import {
-  apriPannello, azzeraIlPannello, bloccaLaPrimaRiga, cometaDellaNews, disegnaLista, salva, scorrimentoPerIlPannello,
+  apriPannello, azzeraIlPannello, bloccaLaPrimaRiga, disegnaLista, fascioDellaNews, salva, scorrimentoPerIlPannello,
   tastoDelPannello,
   unita,
 } from '../components/home/scene-dom';
@@ -107,8 +107,9 @@ export function copioneDiEsplora(): Copione {
   }
   // Gli stati qui dentro, non nel modulo: un'azione che le regole rifiutano diventa l'errore nel titolo della pagina
   // (registrazione-esplora.ts), invece di rompere l'import prima del suo catch.
-  // La news già letta: More fermo e il pulsante News in alto a destra senza cometa (news in evidenza nell'Activity, ripensata il 2026-12-01). I video restano sul sito per mesi e mostrano la lista, non la
-  // news; e le GIF e la cometa corrono col tempo vero, non con quello dei fotogrammi (render(t)).
+  // La news già letta: More fermo e il pulsante News in alto a destra senza fascio di luce (news in evidenza
+  // nell'Activity, ripensata il 2026-12-01). I video restano sul sito per mesi e mostrano la lista, non la news; e le GIF
+  // e il fascio corrono col tempo vero, non con quello dei fotogrammi (render(t)).
   const SA0 = { ...statoIniziale(listaDeiVideo()), newsLetta: true };
   const SA1 = spunta(SA0, '2', true);
   const SA2 = statoDopo(applicaOwnerActivity(SA1, '3', [{ ruolo: false, id: MIA }]));
@@ -214,7 +215,7 @@ export function copioneDiEsplora(): Copione {
     eventi: [
       { t: 0, fai: (s) => chiCe(s, 1) },
       // La news già letta fin dal primo fotogramma, come nel video dell'Activity della home (render-activity.ts).
-      { t: 0, fai: (s) => cometaDellaNews(win(s), SA0) },
+      { t: 0, fai: (s) => fascioDellaNews(win(s), SA0) },
       { t: APRE, fai: (s) => win(s).toggleAttribute('data-open', true) },
       // Il canale passa all'Activity quando la finestra è aperta: fino ad allora il ritaglio parte dal pulsante.
       { t: APRE + FINESTRA, fai: (s) => disegnaLista(q(s, 'chan'), { ...SA0, inActivity: true }) },

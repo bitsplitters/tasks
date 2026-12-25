@@ -1,5 +1,5 @@
 // Los textos de la demo en español de España: las claves de src/i18n/testi/en/demo.ts. `{n}` y `{nome}` son marcadores.
-export const fonte = '82307063633c';
+export const fonte = '0f788b85f71b';
 
 export const testi = {
   // Qué hacen los botones, en los tooltips: la primera fila del canal
@@ -22,7 +22,7 @@ export const testi = {
   'tooltip.home': 'Mira las otras listas de este canal.',
   'tooltip.invite': 'Trae a alguien a la Activity: Discord abre su ventana para elegir a quién.',
   'tooltip.settings': 'Tu tema y el tamaño del texto, solo para ti.',
-  'tooltip.news': 'La última novedad de TTM. El cometa gira hasta que la lees.',
+  'tooltip.news': 'La última novedad de TTM. La luz dorada sigue hasta que la lees.',
 
   // El cliente de Discord en este idioma
   'discord.annulla': 'Cancelar',

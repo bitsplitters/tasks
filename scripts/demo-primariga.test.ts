@@ -16,7 +16,7 @@ import {
   dialogoDellUscita, htmlDelPiedeDellaGuida, htmlDellaGuida, htmlDellaNews, TASTI_DELLA_PRIMA_RIGA, nuovaDataProposta, primaDelDialogo,
   problemaDellaNuovaData, riaperturaPronta, riapriNellActivity,
 } from '../src/components/home/demo/primariga.ts';
-import { cometaDellaNews } from '../src/components/home/scene-dom.ts';
+import { fascioDellaNews } from '../src/components/home/scene-dom.ts';
 import { tooltipDellaDemo } from '../src/components/home/scene-data.ts';
 import { rispostaDellEsito } from '../src/components/home/demo/testi.ts';
 
@@ -200,7 +200,7 @@ test('in cima, come nella pagina dal 2026-12-01: Home a sola icona al posto di L
   assert.equal(TOOLTIP['ac-invite'].nome, 'Invite');
 });
 
-test("il pulsante News in alto a destra: il primo dei tre, solo icona, cometa; il clic lo prende la prima riga", () => {
+test("il pulsante News in alto a destra: il primo dei tre, solo icona, fascio di luce; il clic lo prende la prima riga", () => {
   const sorgente = readFileSync(new URL('../src/components/home/ActivityScene.astro', import.meta.url), 'utf8');
   const tools = sorgente.slice(sorgente.indexOf('class="sc-atools"'));
   // Chi è dentro sta solo nel video di Esplora: nell'app non c'è più dal 2026-12-01.
@@ -212,15 +212,15 @@ test("il pulsante News in alto a destra: il primo dei tre, solo icona, cometa; i
   assert.doesNotMatch(sorgente, /'news-nuova': p\.k === 'guide'/);
   assert.ok(TASTI_DELLA_PRIMA_RIGA.has('a-news'));
   assert.equal(TOOLTIP['ac-news'].nome, 'News');
-  assert.equal(TOOLTIP['ac-news'].testo, 'The latest news from TTM. The comet runs until you read it.');
+  assert.equal(TOOLTIP['ac-news'].testo, 'The latest news from TTM. The golden light stays until you read it.');
 });
 
-test('la cometa sul pulsante News gira finché la news non è letta', () => {
+test('il fascio di luce attraversa News finché la news non è letta', () => {
   const classi = new Set<string>(['news-nuova']);
   const bottone = { classList: { toggle: (c: string, on: boolean) => (on ? classi.add(c) : classi.delete(c)) } };
   const win = { querySelector: (q: string) => (q === '[data-k="a-news"]' ? bottone : null) } as unknown as HTMLElement;
-  cometaDellaNews(win, S0);
+  fascioDellaNews(win, S0);
   assert.ok(classi.has('news-nuova'));
-  cometaDellaNews(win, { ...S0, newsLetta: true });
+  fascioDellaNews(win, { ...S0, newsLetta: true });
   assert.ok(!classi.has('news-nuova'));
 });

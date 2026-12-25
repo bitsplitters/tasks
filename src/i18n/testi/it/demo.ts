@@ -1,5 +1,5 @@
 // I testi della demo in italiano: le stesse chiavi di src/i18n/testi/en/demo.ts.
-export const fonte = '82307063633c';
+export const fonte = '0f788b85f71b';
 
 export const testi = {
   // Cosa fanno i pulsanti, nei tooltip: la prima riga del canale
@@ -22,7 +22,7 @@ export const testi = {
   'tooltip.home': 'Guarda le altre liste di questo canale.',
   'tooltip.invite': 'Porta qualcuno nell\'Activity: Discord apre la sua finestra per sceglierlo.',
   'tooltip.settings': 'Il tuo tema e la dimensione del testo, solo per te.',
-  'tooltip.news': 'L\'ultima news di TTM. La cometa gira finché non la leggi.',
+  'tooltip.news': 'L\'ultima news di TTM. La luce dorata resta finché non la leggi.',
 
   // Il client Discord in questa lingua
   'discord.annulla': 'Annulla',
