@@ -9,20 +9,23 @@
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background: radial-gradient(46% 42% at 30% 52%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 72%);
 }
-.cf-testa { display: grid; gap: 1.4rem 3rem; align-items: end; margin-bottom: clamp(1.75rem, 4vh, 3rem); }
+.cf-testa { display: grid; gap: .9rem 3rem; align-items: end; margin-bottom: clamp(1.75rem, 4vh, 3rem); }
 @media (min-width: 900px) { .cf-testa { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
 .cf-testa h1 {
   font-size: clamp(2.4rem, 5vw, 3.75rem); font-weight: 800; font-stretch: 112%; line-height: 1.02;
   letter-spacing: -.03em; margin: 0; text-wrap: balance;
 }
-.cf-lede { margin: 0 0 1.4rem; max-width: 44ch; font-size: 1.125rem; line-height: 1.6; color: var(--muted); text-wrap: pretty; }
+.cf-scopo, .cf-lede { font-size: clamp(1rem, .93rem + .35vw, 1.125rem); line-height: 1.6; text-wrap: pretty; }
+.cf-scopo { margin: 1.3rem 0 0; max-width: 60ch; color: var(--text-body); }
+.cf-scopo strong { font-weight: 600; color: var(--text); white-space: nowrap; }
+.cf-lede { margin: 0 0 1.4rem; max-width: 44ch; color: var(--muted); }
 .cf-lede code { white-space: nowrap; padding: .1em .4em; border-radius: 5px; background: var(--surface-2); color: var(--text); font-family: var(--mono); font-size: .9em; }
 
 /* ── La tabella ───────────────────────────────────────────────────────────────────────────────────────── */
 /* Ogni riga è una griglia: la voce col suo dettaglio sotto, i pulsanti, i tre bot. La cella di TTM prende le prime due
    colonne e le due righe con subgrid, e la voce ci sta sopra: insieme sono un pezzo solo del messaggio. */
 .cf { container: confronto / inline-size; font-family: var(--sans); }
-.cf-in { --col: clamp(6.5rem, 12cqi, 8rem); --lato: 1.15rem; --bordo: 4px; --segno: 26px; --stacco: .75rem; }
+.cf-in { --col: clamp(6.5rem, 12cqi, 8rem); --fra: .45rem; --lato: 1.15rem; --bordo: 4px; --segno: 26px; --stacco: .75rem; }
 .cf-t, .cf-t thead, .cf-t tbody { display: block; }
 .cf-t tr { display: grid; grid-template-columns: minmax(0, 1fr) auto repeat(3, var(--col)); grid-template-rows: auto 1fr; }
 .cf-t th, .cf-t td { padding: 0; text-align: left; font-weight: 400; }
@@ -49,8 +52,10 @@
   font-size: .93rem; line-height: 1.45; color: var(--dc-text-muted); text-wrap: pretty;
 }
 .cf-dett code { white-space: nowrap; padding: 0 .3em; border-radius: 4px; background: #2b2c3a; color: var(--dc-text); font-size: .92em; }
-.cf-cb { position: relative; flex: none; width: var(--segno); height: var(--segno); }
-.cf-cb img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+/* La casella del bot, coi suoi colori. Spuntata, com'è di suo: l'angolo è aperto e la V è intera. */
+.cf-cb { flex: none; width: var(--segno); height: var(--segno); fill: #5D6AFF; }
+.cf-angolo { opacity: 0; }
+.cf-v { fill: none; stroke: #3EFF01; stroke-width: 7.2; }
 .cf-fondo { width: calc(100% - 3 * var(--col)); padding: .7rem var(--lato) 1.2rem; border-radius: 0 0 6px 6px; }
 .cf-barra { display: block; height: 8px; border-radius: 999px; background: rgba(128, 132, 142, .39); overflow: hidden; }
 .cf-barra span { display: block; height: 100%; border-radius: inherit; background: var(--dc-embed-bot); }
@@ -89,15 +94,20 @@
 .cf-gruppo code { padding: 2px 4px; border: 1px solid #3e3f4e; border-radius: 4px; background: #2b2c3a; color: var(--dc-text); font: 12px/1 Consolas, monospace; white-space: pre; }
 .cf-gruppo img { width: 19px; height: 19px; }
 
-/* Gli altri. */
+/* Gli altri: tre corsie uguali, staccate fra loro quanto dalla lista (--fra). */
 .cf-t .cf-altro:nth-child(3) { grid-column: 3; }
 .cf-t .cf-altro:nth-child(4) { grid-column: 4; }
 .cf-t .cf-altro:nth-child(5) { grid-column: 5; }
 .cf-t .cf-altro {
   grid-row: 1 / span 2; display: grid; align-content: start; justify-items: center; gap: .15rem; padding: .42rem .3rem;
-  border-top: 1px solid var(--line); text-align: center; font-size: .82rem; line-height: 1.25; color: var(--muted); text-wrap: balance;
+  margin-left: var(--fra); background: var(--surface); border-top: 1px solid var(--line-2);
+  text-align: center; font-size: .82rem; line-height: 1.25; color: var(--muted); text-wrap: balance;
 }
-.cf-t thead .cf-altro { grid-row: 2; align-content: end; padding-block: 0 .5rem; border-top: 0; font-size: .96rem; font-weight: 600; }
+.cf-t thead .cf-altro {
+  grid-row: 2; align-content: end; padding-block: .8rem .55rem; border-top: 0; border-radius: 6px 6px 0 0;
+  font-size: .96rem; font-weight: 600; white-space: nowrap;
+}
+.cf-t tbody tr:last-child .cf-altro { border-radius: 0 0 6px 6px; }
 .cf-casella { width: 26px; height: 26px; fill: none; stroke: color-mix(in srgb, var(--muted) 74%, transparent); stroke-width: 1.9; }
 [data-fatto="si"] .cf-casella { stroke: var(--text-body); }
 .cf-casella path { stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
@@ -106,46 +116,61 @@
 /* La riga sotto il puntatore si accende da una parte all'altra. */
 @media (hover: hover) {
   .cf-t tbody tr:hover .cf-ttm { background: #2E2E34; }
-  .cf-t tbody tr:hover .cf-altro { background: color-mix(in srgb, var(--text) 5%, transparent); }
+  .cf-t tbody tr:hover .cf-altro { background: color-mix(in srgb, var(--text) 5%, var(--surface)); }
 }
 
-/* Sul telefono sta tutto nel messaggio: la cella di TTM è larga quanto la riga e le caselle degli altri ci stanno sopra.
-   Il dettaglio va sotto la voce, largo fino alla prima casella con una nota (--fine, dal layout). */
+/* Sul telefono sta tutto nel messaggio: la cella di TTM è larga quanto la riga e le caselle degli altri ci stanno sopra, in
+   tre colonne uguali ma senza corsie, perché il dettaglio ci passa sotto: è largo fino alla prima casella con una nota
+   (--fine, dal layout). */
 @container confronto (max-width: 40rem) {
-  .cf-in { --lato: .85rem; --segno: 22px; --stacco: .5rem; margin-inline: -.6rem; }
-  .cf-t tr { grid-template-columns: minmax(0, 1fr) auto 2rem 4.1rem 4.8rem; }
+  .cf-in { --col: 3.75rem; --fra: 0rem; --lato: .85rem; --segno: 22px; --stacco: .5rem; margin-inline: -.6rem; }
+  /* «commandes» è la parola più lunga delle note: con le misure delle altre lingue le due note vicine si toccano. */
+  .cf-in:lang(fr) { --col: 4rem; }
   .cf-t .cf-noi { grid-column: 1 / -1; }
   .cf-t .cf-lista { border-radius: 6px 0 0; font-size: 1.15rem; align-content: end; }
   .cf-t .cf-ttm { grid-column: 1 / -1; }
-  .cf-t tbody .cf-ttm { border-top: 1px solid rgba(255, 255, 255, .07); }
+  .cf-t tbody .cf-ttm { box-shadow: inset 0 1px rgba(255, 255, 255, .07); }
   .cf-t .cf-voce { padding: .7rem .25rem 0 calc(var(--bordo) + var(--lato)); font-size: 1rem; line-height: 1.3; text-wrap: pretty; }
   .cf-dett { grid-column: 1 / var(--fine); padding: .15rem .4rem .7rem calc(var(--lato) + var(--segno) + var(--stacco)); font-size: .88rem; }
-  .cf-t .cf-altro { border-top: 0; padding: .7rem .1rem; font-size: .7rem; color: var(--dc-text-muted); }
-  .cf-t thead .cf-altro { background: var(--dc-bg-embed); font-size: .72rem; line-height: 1.2; padding: 0 0 .5rem; }
+  .cf-t .cf-altro { border-top: 0; padding: .7rem 0; background: none; font-size: .7rem; color: var(--dc-text-muted); }
+  .cf-t thead .cf-altro { padding: 0 0 .5rem; background: var(--dc-bg-embed); border-radius: 0; font-size: .72rem; line-height: 1.2; }
   .cf-t thead .cf-altro:last-child { border-radius: 0 6px 0 0; }
-  .cf-t .cf-altro:last-child { padding-right: .3rem; }
   .cf-t tbody .cf-altro:not(:has(.cf-nota)) { grid-row: 1; padding-bottom: 0; }
   .cf-casella { width: 22px; height: 22px; stroke: #6D717A; }
   [data-fatto="si"] .cf-casella { stroke: var(--dc-text); }
   .cf-nota strong { color: var(--dc-text-strong); }
+  .cf-nota:lang(fr) { font-size: .64rem; }
   .cf-fondo { width: 100%; padding-top: .6rem; }
 }
 /* Fino a 360 px è tutto più raccolto. Una parola troppo lunga si spezza invece di finire sulle caselle. */
-@container confronto (max-width: 21rem) {
-  .cf-t tr { grid-template-columns: minmax(0, 1fr) auto 1.7rem 4.05rem 4.75rem; }
-  .cf-t .cf-voce { font-size: .92rem; overflow-wrap: anywhere; }
+@container confronto (max-width: 21rem) { .cf-t .cf-voce { font-size: .92rem; overflow-wrap: anywhere; } }
+@container confronto (max-width: 18rem) {
+  .cf-in { --col: 3.4rem; }
+  .cf-in:lang(fr) { --col: 3.75rem; }
+  .cf-t .cf-voce { hyphens: auto; }
+  .cf-nota { font-size: .64rem; }
+  .cf-nota:lang(fr) { font-size: .6rem; }
 }
-@container confronto (max-width: 18rem) { .cf-t .cf-voce { hyphens: auto; } }
 
 .cf-fonti { margin-top: 1.4rem; font-size: .84rem; line-height: 1.6; color: var(--muted); }
 .cf-fonti p { margin: 0; max-width: 90ch; text-wrap: pretty; }
 
 /* ── La lista si spunta ───────────────────────────────────────────────────────────────────────────────── */
-/* Una volta sola: ogni riga si spunta quando la si vede, e la barra avanza con lei. Le classi e --fatto li mette lo script
-   di Confronto.astro; senza, con meno animazioni o in stampa la lista è già tutta spuntata. */
+/* Una volta sola: quando si vede una riga, la V si scrive nella sua casella, prima il tratto corto e poi il lungo, e la
+   barra avanza con lei. Le classi e --fatto li mette lo script di Confronto.astro; senza, con meno animazioni o in stampa
+   la lista è già tutta spuntata. */
 @media screen and (prefers-reduced-motion: no-preference) {
-  .cf-attesa .cf-fatta { opacity: 0; }
-  .cf-spunta .cf-fatta { animation: cf-spunta 260ms cubic-bezier(.2, .8, .3, 1.4) backwards; }
-  .cf-barra span { transform: translateX(calc((var(--fatto, 1) - 1) * 100%)); transition: transform 170ms linear; }
+  .cf-attesa .cf-v { visibility: hidden; }
+  .cf-attesa .cf-angolo { opacity: 1; }
+  .cf-spunta .cf-v { stroke-dasharray: 1 2; animation: cf-scrive 700ms backwards; }
+  .cf-spunta .cf-angolo { animation: cf-apre 700ms backwards; }
+  .cf-barra span { transform: translateX(calc((var(--fatto, 1) - 1) * 100%)); transition: transform 520ms linear; }
 }
-@keyframes cf-spunta { from { opacity: 0; transform: scale(.4); } 60% { opacity: 1; } }
+/* La mano rallenta al vertice, dove finisce il primo 27% della V, e riparte più svelta. */
+@keyframes cf-scrive {
+  from { stroke-dashoffset: 1; animation-timing-function: cubic-bezier(.3, 0, .6, 1); }
+  30% { stroke-dashoffset: .732; animation-timing-function: cubic-bezier(.35, .1, .4, 1); }
+  to { stroke-dashoffset: 0; }
+}
+/* L'angolo si apre appena prima che la V ci passi. */
+@keyframes cf-apre { 0%, 52% { opacity: 1; } 64%, to { opacity: 0; } }
