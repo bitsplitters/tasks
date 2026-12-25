@@ -613,9 +613,10 @@ textarea.ui-minput {
  */
 .news-nuova::after {
   content: ""; position: absolute; inset: 0; width: calc(20 * var(--u)); height: calc(20 * var(--u)); margin: auto;
-  background: linear-gradient(114deg, rgb(255 180 0 / 0) 30.3%, rgb(255 180 0 / .15) 35.2%, rgb(255 180 0 / .5) 40.2%,
-    rgb(255 180 0 / .85) 45.1%, rgb(255 180 0) 50%, rgb(255 180 0 / .85) 54.9%, rgb(255 180 0 / .5) 59.8%,
-    rgb(255 180 0 / .15) 64.8%, rgb(255 180 0 / 0) 69.7%) calc(50% + 5.2 * var(--u)) 0 / 240% 100%;
+  background: linear-gradient(114deg, rgb(255 204 40 / 0) 30.3%, rgb(255 204 40 / .15) 35.2%,
+    rgb(255 204 40 / .5) 40.2%, rgb(255 204 40 / .85) 45.1%, rgb(255 204 40) 50%, rgb(255 204 40 / .85) 54.9%,
+    rgb(255 204 40 / .5) 59.8%, rgb(255 204 40 / .15) 64.8%, rgb(255 204 40 / 0) 69.7%)
+    calc(50% + 5.2 * var(--u)) 0 / 240% 100%;
   -webkit-mask: url("/icons/news.png") center / contain no-repeat;
   mask: url("/icons/news.png") center / contain no-repeat;
   pointer-events: none;
