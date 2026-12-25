@@ -89,7 +89,7 @@ const html = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
             </thead>
             <tbody role="rowgroup">
               {righe.map((r, i) => (
-                <tr role="row" style={`--i: ${i}; --fine: ${fine(r)}`}>
+                <tr role="row" style={`--fine: ${fine(r)}`}>
                   <th role="rowheader" scope="row" class="cf-voce">
                     <span class="cf-cb" aria-hidden="true">
                       <img src="/icons/checkbox_empty.png" alt="" width="26" height="26" />
@@ -138,6 +138,39 @@ const html = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
           </table>
           <div class="cf-fondo" aria-hidden="true"><span class="cf-barra"><span></span></span></div>
         </div></div>
+        {/* Ogni casella si spunta quando la si vede, dalla prima in giù, e la barra avanza con lei: all'apertura, sul
+            telefono, non se ne vede nemmeno una. Tutto qui e non in un modulo: se il modulo non arrivasse, la lista
+            resterebbe da fare. */}
+        <script is:inline>
+          ((cf) => {
+            if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            const PASSO_MS = 170;
+            const righe = [...cf.querySelectorAll('tbody tr')];
+            const barra = cf.querySelector('.cf-barra');
+            let viste = 0;
+            let fatte = 0;
+            let timer = 0;
+            // La prima attesa è più lunga, perché le righe già in vista all'apertura si vedano spuntare.
+            let attesa = 500;
+            const spunta = () => {
+              righe[fatte].classList.replace('cf-attesa', 'cf-spunta');
+              fatte += 1;
+              barra.style.setProperty('--fatto', fatte / righe.length);
+              timer = fatte < viste ? setTimeout(spunta, PASSO_MS) : 0;
+            };
+            const io = new IntersectionObserver((voci) => {
+              for (const v of voci) if (v.isIntersecting) viste = Math.max(viste, righe.indexOf(v.target.closest('tr')) + 1);
+              if (!timer && fatte < viste) timer = setTimeout(spunta, attesa);
+              attesa = PASSO_MS;
+              if (viste === righe.length) io.disconnect();
+            }, { threshold: 0.9 });
+            barra.style.setProperty('--fatto', 0);
+            for (const r of righe) {
+              r.classList.add('cf-attesa');
+              io.observe(r.querySelector('.cf-cb'));
+            }
+          })(document.currentScript.previousElementSibling);
+        </script>
         <div class="cf-fonti"><slot /></div>
       </div>
     </section>

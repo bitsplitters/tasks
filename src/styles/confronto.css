@@ -141,10 +141,11 @@
 .cf-fonti p { margin: 0; max-width: 90ch; text-wrap: pretty; }
 
 /* ── La lista si spunta ───────────────────────────────────────────────────────────────────────────────── */
-/* Una volta, all'arrivo: le caselle di TTM si spuntano una dopo l'altra e la barra si riempie. */
-@media (prefers-reduced-motion: no-preference) {
-  .cf-fatta { animation: cf-spunta 260ms cubic-bezier(.2, .8, .3, 1.4) calc(500ms + var(--i) * 170ms) backwards; }
-  .cf-barra span { transform-origin: 0 50%; animation: cf-riempie 1190ms linear 500ms backwards; }
+/* Una volta sola: ogni riga si spunta quando la si vede, e la barra avanza con lei. Le classi e --fatto li mette lo script
+   di Confronto.astro; senza, con meno animazioni o in stampa la lista è già tutta spuntata. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .cf-attesa .cf-fatta { opacity: 0; }
+  .cf-spunta .cf-fatta { animation: cf-spunta 260ms cubic-bezier(.2, .8, .3, 1.4) backwards; }
+  .cf-barra span { transform: translateX(calc((var(--fatto, 1) - 1) * 100%)); transition: transform 170ms linear; }
 }
 @keyframes cf-spunta { from { opacity: 0; transform: scale(.4); } 60% { opacity: 1; } }
-@keyframes cf-riempie { from { transform: scaleX(0); } }
