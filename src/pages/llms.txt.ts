@@ -36,7 +36,7 @@ export const GET: APIRoute = async ({ site }) => {
     righe.push(`## ${t('en', `docs.gruppo.${gruppo.chiave}`)}`, '');
     righe.push(...pagine.map((d) => voce(d.data.title, abs(`/docs/${d.id}/`), d.data.description)), '');
   }
-  // La guida e il confronto: Markdown in src/pages/guides/ e src/pages/compare/ (layouts/Articolo.astro).
+  // Le guide e il confronto: Markdown in src/pages/guides/ e src/pages/compare/ (layouts/Articolo.astro e Confronto.astro).
   const articoli = Object.entries(import.meta.glob<{ frontmatter: { title: string; description?: string } }>(
     ['./guides/*.md', './compare/*.md'], { eager: true },
   )).map(([file, m]) => voce(m.frontmatter.title, abs(`${file.slice(1, -3)}/`), m.frontmatter.description));
