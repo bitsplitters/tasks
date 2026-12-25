@@ -200,8 +200,11 @@
 @media (min-width: 720px) {
   .uc-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
-.uc-final { margin-top: 4rem; }
+/* L'invito, al centro come nelle altre pagine (.h-final in vetrina.css). */
+.uc-final { margin-top: 4rem; text-align: center; }
 .prose .uc-final > h2 { margin-top: 0; }
+.prose .uc-final > p { text-wrap: balance; }
+.uc-final .cta-row { justify-content: center; }
 
 
 /* ── L'indice ────────────────────────────────────────────────────────────────────────────────────────── */
