@@ -84,7 +84,7 @@ test('il dialogo di Reopen all: la domanda; il suggerimento di New date finché 
 test("il dialogo di Exit: chi altro c'è nella sessione e ciò che si fa solo nel canale", () => {
   const html = corpoDellUscita(S0);
   assert.match(html, /^<div class="ui-dlgtesto"><div>Someone else is working on the list with you\. You can leave /);
-  assert.match(html, /<div><span class="sc-subtext">Only in the channel: Clone, Download, Seal, Delete, Unlock /);
+  assert.match(html, /<div><span class="sc-subtext">Only in the channel: Clone, Download, Seal, Delete and /);
 });
 
 test('il dialogo di Exit intero: il titolo, il corpo, Bring back in grigio e Leave on your own in blu', () => {

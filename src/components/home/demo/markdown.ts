@@ -26,7 +26,7 @@ export interface Contesto {
  * quelle delle righe della lista di liste (Batteria nel bot).
  */
 export const EMOJI: ReadonlySet<string> = new Set([
-  'tip', 'owner_blue', 'task_blue', 'clean_blue', 'reopen_blue', 'unlock_blue', 'separator', 'other', 'doc',
+  'tip', 'owner_blue', 'task_blue', 'clean_blue', 'reopen_blue', 'clone_blue', 'separator', 'other', 'doc',
   'alert_blue', 'other_blue', 'activity_blue', 'doc_blue', 'nudge_blue', 'alert', 'blank', 'delete_blue',
   'premium_blue', 'start_blue', 'config_blue', 'abouts_blue', 'checkbox_empty', 'checkbox_marked', 'owner_border',
   'download_blue',

@@ -192,7 +192,7 @@ export function htmlDellAnnullamento(stato: Stato): string {
 }
 
 const LINEA = '<div class="ui-linea"></div>';
-/** Il divisore grande fra le due sezioni (Separator.Spacing.LARGE). */
+/** Il divisore grande fra due sezioni (Separator.Spacing.LARGE). */
 const LINEA_GRANDE = '<div class="ui-linea ui-grande"></div>';
 
 /** Una voce del pannello More (OtherUI.voce): il nome in grassetto, la descrizione sotto, il pulsante a destra. */
@@ -457,47 +457,54 @@ function sezione(titolo: string, voci: string[], stato: Stato): string {
 
 /**
  * Il pannello More (OtherUI.panel), dove si apre l'Activity: Clone sta qui, perché nella prima riga c'è il 🚀.
- * In cima l'avviso della demo, che dice perché i pulsanti delle voci sono spenti. Poi due sezioni con i titoli grandi,
- * Info prima di Azioni (decisione dell'utente, 2026-11-30): `# Info` con la News e la Guida, un divisore grande, `#
- * Azioni` con sotto la riga del titolo della lista (OtherUI.intestazioneAzioni, 2.10.0), poi Unlock (se serve), Clone,
- * Download, Seal e Delete, che Sam vede tutte perché gestisce i messaggi; Delete nomina la lista. Con la lista bloccata
- * le azioni sono Unlock, accesa, e Download, senza Seal e Delete: a bloccarla può essere solo chi guarda, che ha aperto
- * una modale. Dopo Unlock il pannello si ridisegna con l'esito in cima e il suo divisore. In fondo uno spazio e la chiusura dei pannelli V2 (TTMEmbed.chiusuraV2): le tre emoji dei
- * separatori, il footer in grigio.
+ * In cima l'avviso della demo, che dice perché i pulsanti delle voci sono spenti. Poi tre sezioni coi titoli grandi,
+ * divise da un divisore grande (2.13.0): `# News` con la news; `# Guida` con la sola descrizione, perché il nome lo dice
+ * già il titolo; `# Azioni` con sotto la riga del titolo della lista (OtherUI.intestazioneAzioni, 2.10.0), poi Clone,
+ * Download, Seal e Delete, che Sam vede tutte perché gestisce i messaggi; Delete nomina la lista. In fondo uno spazio e
+ * la chiusura dei pannelli V2 (TTMEmbed.chiusuraV2): le tre emoji dei separatori, il footer in grigio.
  *
  * `comeNelBot` è per le immagini del sito (src/video/SchermateFunzioni.astro): il pannello com'è nel bot, senza
  * l'avviso della demo e coi pulsanti accesi.
  */
-export function htmlDelPannello(stato: Stato, dopoLoSblocco = false, comeNelBot = false): string {
+export function htmlDelPannello(stato: Stato, comeNelBot = false): string {
   const spento = (id: string, nome: string, icona: string, stile: Stile = 'primario'): Tasto =>
     ({ id, stile, nome: testo(nome), icona, spento: !comeNelBot });
-  const info = [
-    voceDelleNews(stato),
-    voce(spento('guide', 'tasklist.btn.other.guide', 'doc'), testo('tasklist.btn.other.guide.desc'), stato),
-  ];
-  const azioni: string[] = [];
-  if (stato.bloccata) {
-    azioni.push(voce({ id: 'unlock', stile: 'primario', nome: testo('tasklist.btn.other.listunlock'), icona: 'unlock' },
-      testo('tasklist.btn.listunlock.desc.who', `<@${SAM}>`), stato));
-  }
-  azioni.push(
+  const guida = `<div class="ui-voce">${td(testo('tasklist.btn.other.guide.desc'), stato)}` +
+    `${htmlDelTasto(spento('guide', 'tasklist.btn.other.guide', 'doc'))}</div>`;
+  const azioni = [
     voce(spento('clone', 'tasklist.btn.other.clone', 'clone'), testo('tasklist.btn.clone.desc'), stato),
     voce(spento('download', 'tasklist.btn.other.download', 'download'), testo('tasklist.btn.download.desc'), stato),
-  );
-  if (!stato.bloccata) {
-    azioni.push(
-      voce(spento('seal', 'tasklist.btn.other.seal', 'seal', 'verde'), testo('tasklist.btn.seal.desc'), stato),
-      voce(spento('delete', 'tasklist.btn.other.delete', 'delete', 'rosso'),
-        testo('tasklist.btn.delete.desc', stato.lista.titolo.trim()), stato),
-    );
-  }
-  const esito = dopoLoSblocco
-    ? td(`${emoji('unlock_blue')}  ${testo('tasklist.btn.listunlock.done')}`, stato, 'ui-td ui-esito') + LINEA
-    : '';
+    voce(spento('seal', 'tasklist.btn.other.seal', 'seal', 'verde'), testo('tasklist.btn.seal.desc'), stato),
+    voce(spento('delete', 'tasklist.btn.other.delete', 'delete', 'rosso'),
+      testo('tasklist.btn.delete.desc', stato.lista.titolo.trim()), stato),
+  ];
   const chiusura = `${emoji('separator').repeat(3)}
 -# ${testo('embed.footer.text')}`;
-  return `<div class="ui-cont">${comeNelBot ? '' : riquadroAvviso(avvisoIllustrativo())}${esito}` +
-    `${sezione(testo('tasklist.btn.other.section.info'), info, stato)}${LINEA_GRANDE}` +
+  return `<div class="ui-cont">${comeNelBot ? '' : riquadroAvviso(avvisoIllustrativo())}` +
+    `${sezione(testo('tasklist.btn.other.section.news'), [voceDelleNews(stato)], stato)}${LINEA_GRANDE}` +
+    `${sezione(testo('tasklist.btn.other.guide'), [guida], stato)}${LINEA_GRANDE}` +
     `${sezione(intestazioneAzioni(stato), azioni, stato)}` +
     `<div class="ui-spazio"></div>${td(chiusura, stato)}</div>`;
+}
+
+/**
+ * Il messaggio di Clone (CloneUI, 2.13.0), che vede solo chi copia: l'embed col titolo della lista, il menu dei canali
+ * col suo suggerimento, poi i pulsanti. Aggiungi è spento finché non si sceglie il canale, di cui prende il nome; le
+ * spunte da copiare, di partenza no; i promemoria da copiare, accesi, solo se la lista ne ha. È per le immagini del sito
+ * (src/video/SchermateFunzioni.astro): nella demo Clone è spento, quindi i pulsanti non hanno un nome. I due spazi dopo
+ * l'emoji, che in Discord restano, qui sono uno unificatore e uno normale.
+ */
+export function htmlDellaCopia(stato: Stato): string {
+  const { titolo, tasks } = stato.lista;
+  const pulsanti: Tasto[] = [
+    { id: 'copia-add', stile: 'primario', nome: '', icona: 'clone', spento: true },
+    { id: 'copia-check', stile: 'primario', nome: '', icona: 'ce_white' },
+  ];
+  if (tasks.some((t) => t.promemoria)) pulsanti.push({ id: 'copia-alert', stile: 'primario', nome: '', icona: 'alertW' });
+  const descrizione = testo('tasklist.clone.panel.description', titolo.trim());
+  return embed(`${emoji('clone_blue')}\u00a0 ${descrizione}`, stato) +
+    '<div class="sc-comps"><div class="sc-selwrap"><span class="sc-sel">' +
+    `<span>${escape(testo('tasklist.slct.clone'))}</span><svg class="sc-chev" viewBox="0 0 24 24" aria-hidden="true">` +
+    `<path d="${CHEV}" fill="currentColor" /></svg></span></div>` +
+    `<div class="sc-btns">${pulsanti.map(htmlDelTasto).join('')}</div></div>`;
 }

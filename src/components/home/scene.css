@@ -236,7 +236,7 @@
 .sc-btn:not([aria-disabled="true"]):is(.sc-blue, [data-mode="blue"]):is(:hover, .is-hover) { background: var(--dc-blurple-hover); }
 .sc-btn[data-mode="red"] { background: var(--dc-red); }
 .sc-btn:not([aria-disabled="true"])[data-mode="red"]:is(:hover, .is-hover) { background: var(--dc-red-hover); }
-/* Spenti dal bot (la lista bloccata, o nell'Activity): restano al loro posto, a metà, senza il passaggio del mouse. */
+/* Spenti dal bot o dalla demo: restano al loro posto, a metà, senza il passaggio del mouse. */
 .sc-btn[aria-disabled="true"], .sc-sel[aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
 /* Mentre la lista è nell'Activity: il solo «Join the Activity», con l'emoji e la scritta (TaskListBtnActivityEnter). */
 .sc-join { display: none; margin-top: calc(8 * var(--u)); }
@@ -434,7 +434,7 @@ textarea.ui-minput {
 .sc-btn.ui-rosso:not([aria-disabled="true"]):is(:hover, .is-hover) { background: var(--dc-red-hover); }
 /* Il pannello More (OtherUI.panel): un contenitore di Components V2 con la barra verde del bot. Ogni voce ha il nome
    in grassetto e la descrizione a sinistra, il pulsante a destra; una linea fra due voci, uno spazio prima della
-   chiusura. I due spazi fra l'emoji e l'esito di Unlock restano, come in Discord. */
+   chiusura. */
 .ui-cont {
   max-width: calc(520 * var(--u)); margin-top: calc(2 * var(--u)); padding: calc(16 * var(--u));
   border: 1px solid #2c2c31; border-left: calc(4 * var(--u)) solid var(--dc-embed-bot); border-radius: calc(8 * var(--u));
@@ -444,7 +444,6 @@ textarea.ui-minput {
 .ui-voce > .ui-td { flex: 1; min-width: 0; }
 .ui-linea { height: 1px; margin: calc(8 * var(--u)) 0; background: #3a3a40; }
 .ui-spazio { height: calc(8 * var(--u)); }
-.ui-esito { white-space: pre-wrap; }
 /* Il pannello di /news (demo/messaggi.ts, htmlDelPannelloDelleNews): l'immagine della release in cima al contenitore,
    larga quanto lui, poi il testo; la freccia dei link dopo la scritta. */
 .ui-galleria { display: block; width: 100%; height: auto; margin-bottom: calc(8 * var(--u)); border-radius: calc(8 * var(--u)); }
@@ -452,7 +451,7 @@ textarea.ui-minput {
   width: calc(16 * var(--u)); height: calc(16 * var(--u)); margin-left: calc(2 * var(--u));
   fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
 }
-/* Il divisore grande fra Info e Azioni (Separator.Spacing.LARGE) e il titolo di ogni sezione. */
+/* Il divisore grande fra due sezioni (Separator.Spacing.LARGE) e il titolo di ogni sezione. */
 .ui-linea.ui-grande { margin: calc(16 * var(--u)) 0; }
 .ui-sezione { margin-bottom: calc(4 * var(--u)); }
 /* Il pannello di /config app (demo/messaggi.ts, htmlDelPannelloDiConfig): il menu sotto il testo del suo gruppo, con

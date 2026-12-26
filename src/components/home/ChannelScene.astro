@@ -44,28 +44,20 @@ interface Props {
    * schermate delle funzionalità; senza, quelli della demo.
    */
   contesto?: Contesto;
-  /**
-   * La lista bloccata da chi la sta modificando, con l'id della persona, come la vedono gli altri: acceso solo More
-   * (pulsantiAccesi) e in fondo la riga del blocco. La demo non la mostra: la usano le immagini del sito.
-   */
-  bloccataDa?: string;
 }
 const {
   lista, lingua, inActivity = false, tips: conTips = true, newsLetta = false, spazi = false, attenuati = true, contesto,
-  bloccataDa,
 } = Astro.props;
 usaLingua(lingua);
-const stato = { ...statoIniziale(lista), inActivity, bloccata: bloccataDa !== undefined };
+const stato = { ...statoIniziale(lista), inActivity };
 const accesi = pulsantiAccesi(stato);
 const spento = (nome: string) => String(!accesi.has(nome));
 const pct = avanzamento(lista);
-// L'ultima riga dell'embed, come EmbedDellaLista.rigaInFondo: con la lista bloccata quella del blocco
-// (tasklist.lock.line), anche coi Tips spenti; altrimenti quella dei Tips (tasklist.tips.line), se accesi. Nell'Activity
-// la sostituisce la riga dell'Activity.
-const rigaInFondo = bloccataDa !== undefined
-  ? testo('tasklist.lock.line', `<@${bloccataDa}>`, emoji('other_blue'))
-  : conTips ? testo('tasklist.tips.line', emoji('other'), emoji('doc')) : undefined;
-const tips = rigaInFondo === undefined ? undefined : markdown(rigaInFondo, contestoDelCanale(stato));
+// L'ultima riga dell'embed, come EmbedDellaLista.rigaInFondo: quella dei Tips (tasklist.tips.line), se accesi.
+// Nell'Activity la sostituisce la riga dell'Activity.
+const tips = conTips
+  ? markdown(testo('tasklist.tips.line', emoji('other'), emoji('doc')), contestoDelCanale(stato))
+  : undefined;
 const icona = (n: string) => `/icons/${n}.png`;
 const si = (v: boolean) => (v ? '' : undefined);
 // tasklist.activity.line senza «-# {0}»: l'icona la mette la scena.

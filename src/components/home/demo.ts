@@ -6,7 +6,7 @@
  * demo/activity.ts.
  *
  * I tab in cima sono la navigazione della demo, non un'azione del bot: funzionano sempre (piano, §1.2.11). Quello
- * dell'Activity porta lassù la lista, sbloccandola se serve; quello del canale la riporta nel messaggio.
+ * dell'Activity porta lassù la lista; quello del canale la riporta nel messaggio.
  */
 import type { Modo } from './scene-data';
 import { chatInBasso, disegnaLista, fascioDellaNews } from './scene-dom';

@@ -1,12 +1,12 @@
 /*
  * Il test dei messaggi effimeri del bot nel canale della demo (piano 2026-11-15-demo-fedele.md, compito 10, nel repo
- * team-tasks-manager): il ponte di Riapri tutti col suo esito; il pannello More, prima e dopo un blocco. Si
- * lancia dalla cartella tasks con `node --test "scripts/*.test.ts"`.
+ * team-tasks-manager): il ponte di Riapri tutti col suo esito; il pannello More con le sue tre sezioni; il messaggio
+ * di Clone delle immagini del sito. Si lancia dalla cartella tasks con `node --test "scripts/*.test.ts"`.
  */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  esitoDelPonte, htmlDellAnnullamento, htmlDellaNews, htmlDelPannello, htmlDelPonte,
+  esitoDelPonte, htmlDellaCopia, htmlDellAnnullamento, htmlDellaNews, htmlDelPannello, htmlDelPonte,
 } from '../src/components/home/demo/messaggi.ts';
 import { statoIniziale } from '../src/components/home/demo/modello.ts';
 import type { Stato } from '../src/components/home/demo/modello.ts';
@@ -55,11 +55,11 @@ test('il ponte chiuso: la riapertura fatta, il rifiuto nell\'embed giallo, l\'an
   const fatto = esitoDelPonte(riapriConfermato(s0), s0);
   assert.equal(fatto, `${EMBED}<img class="sc-emoji" src="/icons/reopen_blue.png" alt=""> ` +
     '<em>List reopened: every task is to-do again.</em></div></div>');
-  const bloccata = { ...s0, bloccata: true };
-  const no = esitoDelPonte(riapriConfermato(bloccata), bloccata);
+  const altrove = { ...s0, inActivity: true };
+  const no = esitoDelPonte(riapriConfermato(altrove), altrove);
   assert.equal(no, '<div class="sc-embed ui-emb" data-barra="gialla"><div class="ui-td"><img class="sc-emoji" ' +
-    'src="/icons/tip.png" alt=""> This list can\'t be changed right now: someone is editing it, or it has been ' +
-    'sealed.</div></div>');
+    'src="/icons/tip.png" alt=""> In the meantime the list moved into the Activity: the change was not saved. To ' +
+    'continue there, use <strong>Join the Activity</strong> under the list.</div></div>');
   assert.equal(htmlDellAnnullamento(s0), `${EMBED}Reopening cancelled.</div></div>`);
 });
 
@@ -68,8 +68,9 @@ const CHIUSURA = '<div class="ui-spazio"></div><div class="ui-td">' +
   '<img class="sc-emoji" src="/icons/separator.png" alt="">'.repeat(3) +
   '<span class="sc-subtext">Team Tasks Manager is in beta. What does it mean? /beta</span></div></div>';
 
-/** I titoli grandi delle due sezioni (`# Info`, `# Azioni`): Info prima di Azioni (D1, 2026-11-30). */
-const INFO = '<div class="ui-td ui-sezione"><span class="sc-h1">Info</span></div>';
+/** I titoli grandi delle tre sezioni (`# News`, `# Guida`, `# Azioni`, 2.13.0). */
+const TITOLO_NEWS = '<div class="ui-td ui-sezione"><span class="sc-h1">News</span></div>';
+const TITOLO_GUIDA = '<div class="ui-td ui-sezione"><span class="sc-h1">Guide</span></div>';
 // Sotto «Actions» la riga col titolo della lista (OtherUI.intestazioneAzioni, 2.10.0).
 const AZIONI = '<div class="ui-td ui-sezione"><span class="sc-h1">Actions</span>on the list ' +
   '<strong>Roster &amp; scrims — week 12</strong></div>';
@@ -85,19 +86,19 @@ const NEWS = '<div class="ui-voce"><div class="ui-td">● Unread<br>' +
   '<picture><source media="(prefers-reduced-motion: reduce)" srcset="/icons/news_new_fermo.png">' +
   '<img src="/icons/news_new.gif" alt="" draggable="false"></picture></button></div>';
 
-test("More: l'avviso, # Info con News e Guida, il divisore grande, # Azioni con Clone, Download, Seal e Delete", () => {
+test("More: l'avviso, poi # News, # Guida e # Azioni divise da un divisore grande; le azioni sono quattro", () => {
   const html = htmlDelPannello(statoIniziale());
-  const guida = '<div class="ui-voce"><div class="ui-td"><strong>Guide</strong><br>How every button of the list ' +
-    'works, in short.</div><button type="button" class="sc-btn sc-blue" data-k="e-guide" aria-label="Guide" ' +
+  // La Guida ha la sola descrizione: il nome lo dice già il titolo della sezione.
+  const guida = '<div class="ui-voce"><div class="ui-td">How every button of the list works, in short.</div>' +
+    '<button type="button" class="sc-btn sc-blue" data-k="e-guide" aria-label="Guide" ' +
     'aria-disabled="true"><img src="/icons/doc.png" alt=""></button></div>';
   assert.ok(html.startsWith(`<div class="ui-cont"><div class="ui-avviso" role="note">${avvisoIllustrativo()}</div>` +
-    `${INFO}${NEWS}${LINEA_PICCOLA}${guida}${GRANDE}${AZIONI}<div class="ui-voce">`), html);
+    `${TITOLO_NEWS}${NEWS}${GRANDE}${TITOLO_GUIDA}${guida}${GRANDE}${AZIONI}<div class="ui-voce">`), html);
   assert.ok(html.endsWith(CHIUSURA), html);
   assert.deepEqual(tasti(html), ['news', 'guide', 'clone', 'download', 'seal', 'delete']);
   assert.equal(quante(html, 'aria-disabled="true"'), 5);
-  assert.equal(quante(html, LINEA_PICCOLA), 4);
-  assert.equal(quante(html, GRANDE), 1);
-  assert.ok(html.indexOf(INFO) < html.indexOf(GRANDE) && html.indexOf(GRANDE) < html.indexOf(AZIONI));
+  assert.equal(quante(html, LINEA_PICCOLA), 3);
+  assert.equal(quante(html, GRANDE), 2);
   assert.match(html, /<strong>Clone<\/strong><br>Copies the list into another channel/);
   assert.match(html, /<strong>Download<\/strong><br>Downloads the list as a \.txt file/);
   assert.ok(html.includes('class="sc-btn ui-verde" data-k="e-seal" aria-label="Seal" aria-disabled="true">' +
@@ -107,24 +108,26 @@ test("More: l'avviso, # Info con News e Guida, il divisore grande, # Azioni con 
     'aria-disabled="true"><img src="/icons/delete.png" alt="">'));
 });
 
-test('More con la lista bloccata: in Azioni Unlock, accesa, e Download; niente Seal e Delete', () => {
-  const html = htmlDelPannello({ ...statoIniziale(), bloccata: true });
-  assert.deepEqual(tasti(html), ['news', 'guide', 'unlock', 'clone', 'download']);
-  assert.ok(html.includes(`${AZIONI}<div class="ui-voce"><div class="ui-td"><strong>Unlock</strong><br>` +
-    '<span class="sc-mention">@Sam</span> is editing the list: its buttons are off. If they closed ' +
-    'without saving, turn it back on for everyone here.</div><button type="button" class="sc-btn sc-blue" ' +
-    'data-k="e-unlock" aria-label="Unlock"><img src="/icons/unlock.png" alt=""></button></div>'), html);
-  assert.equal(quante(html, 'aria-disabled="true"'), 3);
-  assert.equal(quante(html, LINEA_PICCOLA), 3);
-  assert.ok(html.endsWith(CHIUSURA));
+test("More com'è nel bot, per le immagini del sito: senza l'avviso della demo, coi pulsanti accesi", () => {
+  const html = htmlDelPannello(statoIniziale(), true);
+  assert.ok(html.startsWith(`<div class="ui-cont">${TITOLO_NEWS}${NEWS}`), html);
+  assert.deepEqual(tasti(html), ['news', 'guide', 'clone', 'download', 'seal', 'delete']);
+  assert.doesNotMatch(html, /aria-disabled/);
 });
 
-test("More dopo Unlock: l'esito in cima con la sua linea, poi le sezioni, di nuovo Seal e Delete", () => {
-  const html = htmlDelPannello(statoIniziale(), true);
-  assert.ok(html.includes(`${avvisoIllustrativo()}</div><div class="ui-td ui-esito"><img class="sc-emoji" ` +
-    `src="/icons/unlock_blue.png" alt="">  List unlocked: its buttons work again.</div>${LINEA_PICCOLA}${INFO}`), html);
-  assert.deepEqual(tasti(html), ['news', 'guide', 'clone', 'download', 'seal', 'delete']);
-  assert.equal(quante(html, LINEA_PICCOLA), 5);
+test('il messaggio di Clone (CloneUI): il titolo della lista, il menu dei canali, Aggiungi spento e le spunte', () => {
+  const s0 = statoIniziale();
+  const html = htmlDellaCopia(s0);
+  assert.ok(html.startsWith(`${EMBED}<img class="sc-emoji" src="/icons/clone_blue.png" alt="">\u00a0 Copying the list ` +
+    '<strong>Roster &amp; scrims — week 12</strong>: pick the channel, then press the button with its name.</div></div>'),
+  html);
+  assert.match(html, /<span class="sc-sel"><span>In which channel do you want to recreate this list\?<\/span>/);
+  assert.match(html, /data-k="e-copia-add" aria-label="" aria-disabled="true"><img src="\/icons\/clone.png"/);
+  // La lista della demo ha un promemoria: c'è anche la campanella, che senza promemoria non si mostra.
+  assert.equal(quante(html, 'data-k="e-copia-'), 3);
+  const senza = { ...s0, lista: { ...s0.lista, tasks: s0.lista.tasks.map((t) => ({ ...t, promemoria: undefined })) } };
+  assert.equal(quante(htmlDellaCopia(senza), 'data-k="e-copia-'), 2);
+  assert.doesNotMatch(htmlDellaCopia(senza), /alertW/);
 });
 
 test("More con la news letta: «✓ Read» sopra il titolo, News grigio con l'icona col bordo", () => {

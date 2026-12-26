@@ -3,7 +3,7 @@
  * team-tasks-manager): ciò che succede a ogni clic. Il selettore a riposo spunta il task scelto con la cascata dei
  * gruppi. La seconda riga passa da grigio a blu a rosso e il task scelto col pulsante acceso fa ciò che fa il bot
  * (compito 9): Owner e Tag blu aprono il menu di menzioni sotto i pulsanti, Webhook blu il menu dei webhook;
- * Promemoria blu apre la sua modale, che blocca la lista finché non si manda; le domande del bot hanno la loro
+ * Promemoria blu apre la sua modale, e la lista resta accesa (2.13.0); le domande del bot hanno la loro
  * modale. Il Trillo (2.8.0) ha solo grigio e blu: blu, il menu offre i task con un owner e non completati, e il task
  * scelto manda il messaggio nel canale (demo/trillo.ts) senza cambiare la lista; un rifiuto lo lascia blu. La prima riga (compito 10): il 🚀 porta la lista nell'altro tab; Pulisci chiede nella sua modale;
  * Riapri tutti e More rispondono con un messaggio effimero sotto la lista, coi suoi pulsanti; Modifica in blocco apre
@@ -212,9 +212,10 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
   }
 
   /**
-   * Promemoria blu sul task: la modale coi campi proposti; la lista si blocca (AlertLogic.openWhenModal). Submit la
-   * sblocca: con un errore il bot lo dice e rimette i pulsanti com'erano (TaskListMdlWhen), altrimenti salva subito,
-   * perché i promemoria ricorrenti sono spenti (ReminderSaver). Cancel e la ✕ la lasciano bloccata, come il contenuto.
+   * Promemoria blu sul task: la modale coi campi proposti. La lista non si blocca (2.13.0): aperta la modale, il bot la
+   * ridisegna coi pulsanti grigi (AlertLogic.openWhenModal), quindi Cancel e la ✕ non lasciano niente da sistemare.
+   * Submit con un errore lo dice e basta: si riparte scegliendo di nuovo il task (TaskListMdlWhen). Altrimenti salva
+   * subito, perché i promemoria ricorrenti sono spenti (ReminderSaver).
    */
   function scriviIlPromemoria(pos: string): void {
     const campi = campiDelPromemoria(stato(), pos);
@@ -222,17 +223,12 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
       esegui(campi);
       return;
     }
-    condiviso.cambia({ ...stato(), bloccata: true });
+    spegni();
     apri(modaleDelPromemoria(pos, campi), (valori) => {
-      condiviso.cambia({ ...stato(), bloccata: false });
       const scritti = campiDalPromemoria(valori);
       const valido = validaPromemoria(scritti);
-      if ('errori' in valido) {
-        spegni();
-        rispondi(testoDegliErrori(valido.errori));
-        return;
-      }
-      esegui(applicaPromemoria(stato(), pos, valido.at, scritti.zona), testoDelPromemoria(valido.at));
+      if ('errori' in valido) rispondi(testoDegliErrori(valido.errori));
+      else esegui(applicaPromemoria(stato(), pos, valido.at, scritti.zona), testoDelPromemoria(valido.at));
     });
   }
 
@@ -330,14 +326,6 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
     }, pulsante);
   }
 
-  /** Unlock (TaskListBtnListUnlock): la lista sbloccata coi pulsanti grigi, il pannello di nuovo con l'esito. */
-  function sblocca(): void {
-    condiviso.cambia({ ...stato(), bloccata: false });
-    spegni();
-    mostra(htmlDelPannello(stato(), true));
-    focusNelMessaggio();
-  }
-
   function chiudi(): void {
     apriSelettore(chan, false);
     chiudiModale?.();
@@ -389,8 +377,6 @@ export function montaCanale(scena: HTMLElement, condiviso: Condiviso): Canale {
     } else if (k === 'e-cancel') {
       mostra(htmlDellAnnullamento(stato()));
       focusNelMessaggio();
-    } else if (k === 'e-unlock') {
-      sblocca();
     } else if (b.dataset.tt) {
       condiviso.tooltip(b);
     }
