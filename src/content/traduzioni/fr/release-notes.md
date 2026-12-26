@@ -1,10 +1,19 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: 85878baf6a19
+fonte: e72cbadcd325
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
+
+## 2.12.1 — Rappels, Wizz et tâches à partir d'un message, corrigés
+
+Released 2026-12-26
+
+- **[Un rappel n'écrase plus la modification de quelqu'un d'autre](/docs/channel-tasks/#reminder)** — si la tâche est terminée pendant que tu choisis la date, ou si quelqu'un ajoute, change ou retire le rappel de cette tâche, le tien n'est pas enregistré et TTM te dit ce qui a changé. Avant, le tien remplaçait celui de l'autre, ou restait sur une tâche terminée, où il ne sonne jamais.
+- **[Le Wizz montre comment donner un propriétaire à une tâche](/docs/channel-tasks/#nudge-rules)** — quand la liste n'a aucune tâche à rappeler, le message de TTM te donne les étapes, avec le bouton à cliquer.
+- **[Le Wizz dans l'Activity, quand personne n'est averti](/docs/channel-tasks/#nudge-rules)** — si le propriétaire est un rôle que personne ne peut mentionner dans ce salon, le panneau dit maintenant que personne n'a été averti, et comment y remédier. Avant, il disait seulement *Wizz envoyé*.
+- **[Ajouter à une liste, sans les signes des titres et des citations](/docs/from-a-message/#add-to-a-list)** — le `#` d'un titre, le `>` d'une citation et le `-#` d'un petit texte ne finissent plus dans la tâche. **Créer une liste du message** retire maintenant aussi le dernier.
 
 ## 2.11.0 — TTM parle maintenant japonais
 

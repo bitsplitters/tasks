@@ -1,10 +1,19 @@
 ---
 title: Note di rilascio
 description: Le novità di Team Tasks Manager, dalla più recente.
-fonte: 85878baf6a19
+fonte: e72cbadcd325
 ---
 
 Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voce rimanda alla pagina che lo spiega.
+
+## 2.12.1 — Promemoria, Trillo e task da un messaggio, corretti
+
+Released 2026-12-26
+
+- **[Il promemoria non copre la modifica di un altro](/docs/channel-tasks/#reminder)** — se mentre scegli la data il task viene completato, o qualcuno ne mette, cambia o toglie il promemoria, il tuo non si salva e TTM ti dice che cosa è cambiato. Prima il tuo prendeva il posto di quello dell'altro, oppure restava su un task completato, dove non suona mai.
+- **[Il Trillo dice come dare un proprietario a un task](/docs/channel-tasks/#nudge-rules)** — quando nella lista non c'è nessun task da ricordare, il messaggio di TTM ti dà i passi, col pulsante da premere.
+- **[Il Trillo nell'Activity, quando nessuno viene avvisato](/docs/channel-tasks/#nudge-rules)** — se il proprietario è un ruolo che nessuno può menzionare in quel canale, ora il pannello dice che nessuno è stato avvisato e come sistemarlo. Prima diceva solo *Trillo mandato*.
+- **[Aggiungi a una lista, senza i segni di titoli e citazioni](/docs/from-a-message/#add-to-a-list)** — il `#` di un titolo, il `>` di una citazione e il `-#` di un testo piccolo non finiscono più nel task. **Crea nuova lista da messaggio** ora toglie anche l'ultimo.
 
 ## 2.11.0 — TTM ora parla giapponese
 

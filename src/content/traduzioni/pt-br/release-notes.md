@@ -1,10 +1,19 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: 85878baf6a19
+fonte: e72cbadcd325
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
+
+## 2.12.1 — Lembretes, chamadas de atenção e tarefas de uma mensagem, corrigidos
+
+Released 2026-12-26
+
+- **[Um lembrete não cobre a alteração de outra pessoa](/docs/channel-tasks/#reminder)** — se a tarefa é concluída enquanto você escolhe a data, ou alguém coloca, muda ou remove o lembrete dela, o seu não é salvo e o TTM diz o que mudou. Antes o seu substituía o da outra pessoa, ou ficava em uma tarefa concluída, onde nunca toca.
+- **[Chamar a atenção diz como dar um proprietário a uma tarefa](/docs/channel-tasks/#nudge-rules)** — quando a lista não tem nenhuma tarefa para chamar a atenção, a mensagem do TTM mostra os passos, com o botão em que você deve clicar.
+- **[Chamar a atenção na Activity, quando ninguém é avisado](/docs/channel-tasks/#nudge-rules)** — se o proprietário é um cargo que ninguém pode mencionar nesse canal, o painel agora diz que ninguém foi avisado e como resolver. Antes ele só dizia *Chamada de atenção enviada*.
+- **[Adicionar a uma lista, sem os sinais de títulos e citações](/docs/from-a-message/#add-to-a-list)** — o `#` de um título, o `>` de uma citação e o `-#` de um texto pequeno não vão mais parar na tarefa. **Criar lista da mensagem** agora tira também o último.
 
 ## 2.11.0 — O TTM agora fala japonês
 

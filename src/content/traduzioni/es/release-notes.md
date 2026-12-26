@@ -1,10 +1,19 @@
 ---
 title: "Notas de la versión"
 description: "Las novedades de Team Tasks Manager, de la más reciente a la más antigua."
-fonte: 85878baf6a19
+fonte: e72cbadcd325
 ---
 
 Aquí está cada cambio que ves en Discord, del más reciente al más antiguo. Cada entrada enlaza a la página que lo explica.
+
+## 2.12.1 — Recordatorios, zumbidos y tareas desde un mensaje, corregidos
+
+Released 2026-12-26
+
+- **[Un recordatorio no tapa el cambio de otra persona](/docs/channel-tasks/#reminder)** — si la tarea se completa mientras eliges la fecha, o alguien pone, cambia o quita su recordatorio, el tuyo no se guarda y TTM te dice qué ha cambiado. Antes el tuyo sustituía al suyo, o se quedaba en una tarea completada, donde nunca suena.
+- **[El zumbido dice cómo darle un propietario a una tarea](/docs/channel-tasks/#nudge-rules)** — cuando en la lista no hay ninguna tarea a la que enviar un zumbido, el mensaje de TTM te da los pasos, con el botón que tienes que pulsar.
+- **[El zumbido en la Activity, cuando no se avisa a nadie](/docs/channel-tasks/#nudge-rules)** — si el propietario es un rol que nadie puede mencionar en ese canal, el panel ahora dice que no se ha avisado a nadie y cómo arreglarlo. Antes solo decía *Zumbido enviado*.
+- **[Añadir a una lista, sin los signos de encabezados y citas](/docs/from-a-message/#add-to-a-list)** — el `#` de un encabezado, el `>` de una cita y el `-#` de un texto pequeño ya no acaban en la tarea. **Crear lista desde mensaje** ahora quita también el último.
 
 ## 2.11.0 — TTM ya habla japonés
 
