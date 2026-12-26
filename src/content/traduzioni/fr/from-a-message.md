@@ -1,7 +1,7 @@
 ---
 title: Du message à la tâche
 description: "Transforme un message en tâche d'une liste, ou en nouvelle liste, depuis le menu Applications du message."
-fonte: d91c00022da6
+fonte: 2c55679d7679
 ---
 
 Les plans naissent souvent dans le chat : quelqu'un écrit ce qu'il y a à faire et le message disparaît vers le haut. TTM transforme ce message en tâche, ou en liste entière, sans le recopier à la main. Fais un clic droit sur le message, ou appuie longuement dessus sur ton téléphone, puis ouvre **Applications** : tu y trouves **Ajouter à une liste** et **Créer une liste du message**.
@@ -22,7 +22,7 @@ Avec **une seule liste** dans le salon, la tâche y va directement. Avec **plusi
 
 La tâche est le texte du message :
 
-- **Sur une seule ligne.** Les sauts de ligne deviennent des espaces.
+- **Sur une seule ligne.** Les sauts de ligne deviennent des espaces. Les titres, les citations et le petit texte perdent leur signe.
 - **Avec un lien de retour.** La tâche se termine par *(link)* : clique dessus pour ouvrir le message. Dans **Mise à jour groupée**, on lit `[link](🔗1)`, comme tout autre [lien](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Comme elle a été écrite.** Un `@nom` tapé à la main, un `#` ou une date restent du texte : la tâche n'a ni propriétaire ni rappel. Les vraies mentions de personnes et de rôles deviennent des [tags](/docs/owners-and-tags/#tags) et personne n'est prévenu.
 - **Les dates Discord écrites en clair.** Une date Discord dans le message, comme `<t:1765213200:F>`, devient une date écrite dans ton fuseau horaire, pour ne pas disparaître.
@@ -44,7 +44,7 @@ Comment le formulaire est rempli :
 - **Le titre.** Si le message a plusieurs lignes et que la première n'est pas un élément de liste, la première ligne devient le titre, sans les deux-points à la fin. Sinon le titre est vide : écris-en un, le formulaire l'exige.
 - **Les tâches.** Chaque autre ligne non vide devient une tâche. Les puces `*` et `•` et les numéros `1.` et `1)` deviennent un tiret `-` ; une ligne qui n'en a pas en reçoit un.
 - **Les sous-tâches.** Un élément en retrait devient une sous-tâche de celui du dessus, comme dans [Tâches et sous-tâches](/docs/writing-a-list/#tasks-and-subtasks). La première tâche ne peut pas être une sous-tâche.
-- **Les titres et les citations** perdent leur signe. Les lignes vides disparaissent.
+- **Les titres, les citations et le petit texte** perdent leur signe. Les lignes vides disparaissent.
 - **Les mentions** de personnes et de rôles deviennent des tags. Une mention suivie de deux-points en début de ligne, comme `@Ava : réserver la salle`, fait de cette personne le [propriétaire](/docs/writing-a-list/#owners-the-mention-with-a-colon) : vérifie-le dans le formulaire avant d'enregistrer.
 - **Le lien de retour** vers le message termine la première tâche.
 
