@@ -1,7 +1,7 @@
 ---
 title: Del mensaje a la tarea
 description: "Convierte un mensaje en una tarea de una lista, o en una lista nueva, desde el menú Aplicaciones del mensaje."
-fonte: d91c00022da6
+fonte: 2c55679d7679
 ---
 
 Los planes suelen empezar en el chat: alguien escribe lo que hay que hacer y el mensaje se pierde hacia arriba. TTM convierte ese mensaje en una tarea, o en una lista entera, sin copiarlo a mano. Haz clic con el botón derecho en el mensaje, o mantenlo pulsado en el celular, y abre **Aplicaciones**: ahí encuentras **Añadir a una lista** y **Crear lista desde mensaje**.
@@ -22,7 +22,7 @@ Con **una sola lista** en el canal, la tarea entra directamente en ella. Con **v
 
 La tarea es el texto del mensaje:
 
-- **En una línea.** Los saltos de línea se convierten en espacios.
+- **En una línea.** Los saltos de línea se convierten en espacios. Los encabezados, las citas y el texto pequeño pierden su signo.
 - **Con un enlace de vuelta.** La tarea termina con *(link)*: haz clic para abrir el mensaje. En **Actualización en bloque** se lee `[link](🔗1)`, como cualquier otro [enlace](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Tal como se escribió.** Un `@nombre` escrito a mano, un `#` o una fecha siguen siendo texto: la tarea no tiene propietario ni recordatorio. Las menciones reales de personas y roles se convierten en [etiquetas](/docs/owners-and-tags/#tags) y no se avisa a nadie.
 - **Fechas de Discord escritas.** Una fecha de Discord en el mensaje, como `<t:1765213200:F>`, se convierte en una fecha escrita en tu zona horaria, para que no desaparezca.
@@ -44,7 +44,7 @@ Cómo se rellena el formulario:
 - **El título.** Si el mensaje tiene varias líneas y la primera no es un elemento de lista, la primera línea pasa a ser el título, sin los dos puntos del final. Si no, el título queda vacío: escríbelo, el formulario lo exige.
 - **Las tareas.** Cada una de las demás líneas que no esté vacía se convierte en una tarea. Las viñetas `*` y `•` y los números `1.` y `1)` pasan a ser un guion `-`; una línea que no lo tiene lo recibe.
 - **Las subtareas.** Un elemento con sangría pasa a ser subtarea del de arriba, como en [Tareas y subtareas](/docs/writing-a-list/#tasks-and-subtasks). La primera tarea no puede ser una subtarea.
-- **Los encabezados y las citas** pierden su signo. Las líneas vacías desaparecen.
+- **Los encabezados, las citas y el texto pequeño** pierden su signo. Las líneas vacías desaparecen.
 - **Las menciones** de personas y roles se convierten en etiquetas. Una mención seguida de dos puntos al principio de una línea, como `@Ava: reservar la sala`, hace de esa persona el [propietario](/docs/writing-a-list/#owners-the-mention-with-a-colon): compruébalo en el formulario antes de guardar.
 - **El enlace de vuelta** al mensaje cierra la primera tarea.
 

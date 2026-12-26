@@ -1,7 +1,7 @@
 ---
 title: Da mensagem à tarefa
 description: "Transforme uma mensagem em uma tarefa de uma lista, ou em uma lista nova, pelo menu Apps da mensagem."
-fonte: d91c00022da6
+fonte: 2c55679d7679
 ---
 
 Os planos costumam começar no chat: alguém escreve o que precisa ser feito e a mensagem some para cima. O TTM transforma essa mensagem em uma tarefa, ou em uma lista inteira, sem copiar à mão. Clique com o botão direito na mensagem, ou mantenha-a pressionada no celular, e abra **Apps**: lá você encontra **Adicionar a uma lista** e **Criar lista da mensagem**.
@@ -22,7 +22,7 @@ Com **uma só lista** no canal, a tarefa entra direto nela. Com **mais listas**,
 
 A tarefa é o texto da mensagem:
 
-- **Em uma linha.** As quebras de linha viram espaços.
+- **Em uma linha.** As quebras de linha viram espaços. Títulos, citações e texto pequeno perdem o seu sinal.
 - **Com um link de volta.** A tarefa termina com *(link)*: clique para abrir a mensagem. Em **Atualização em bloco** aparece `[link](🔗1)`, como qualquer outro [link](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Como foi escrita.** Um `@nome` digitado à mão, um `#` ou uma data continuam sendo texto: a tarefa fica sem proprietário e sem lembrete. As menções reais de pessoas e cargos viram [tags](/docs/owners-and-tags/#tags) e ninguém é avisado.
 - **Datas do Discord por extenso.** Uma data do Discord na mensagem, como `<t:1765213200:F>`, vira uma data escrita no seu fuso horário, para não desaparecer.
@@ -44,7 +44,7 @@ Como o formulário é preenchido:
 - **O título.** Se a mensagem tem várias linhas e a primeira não é um item de lista, a primeira linha vira o título, sem os dois-pontos no fim. Caso contrário o título fica vazio: escreva um, o formulário exige.
 - **As tarefas.** Cada outra linha que não esteja vazia vira uma tarefa. Os marcadores `*` e `•` e os números `1.` e `1)` viram um hífen `-`; uma linha sem ele ganha um.
 - **As subtarefas.** Um item recuado vira subtarefa do de cima, como em [Tarefas e subtarefas](/docs/writing-a-list/#tasks-and-subtasks). A primeira tarefa não pode ser uma subtarefa.
-- **Títulos e citações** perdem o seu sinal. As linhas vazias somem.
+- **Títulos, citações e texto pequeno** perdem o seu sinal. As linhas vazias somem.
 - **As menções** de pessoas e cargos viram tags. Uma menção seguida de dois-pontos no início de uma linha, como `@Ava: reservar a sala`, faz dessa pessoa o [proprietário](/docs/writing-a-list/#owners-the-mention-with-a-colon): confira no formulário antes de salvar.
 - **O link de volta** para a mensagem fecha a primeira tarefa.
 

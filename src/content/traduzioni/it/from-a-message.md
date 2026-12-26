@@ -1,7 +1,7 @@
 ---
 title: Dal messaggio al task
 description: "Trasforma un messaggio in un task di una lista, o in una lista nuova, dal menu App del messaggio."
-fonte: d91c00022da6
+fonte: 2c55679d7679
 ---
 
 I piani spesso nascono nella chat: qualcuno scrive cosa c'è da fare e il messaggio scorre via. TTM trasforma quel messaggio in un task, o in un'intera lista, senza ricopiarlo a mano. Fai click destro sul messaggio, o tienilo premuto sul telefono, poi apri **App**: lì trovi **Aggiungi a una lista** e **Crea nuova lista da messaggio**.
@@ -22,7 +22,7 @@ Con **una sola lista** nel canale, il task ci va direttamente. Con **più liste*
 
 Il task è il testo del messaggio:
 
-- **Su una riga.** Gli a capo diventano spazi.
+- **Su una riga.** Gli a capo diventano spazi. Titoli, citazioni e testo piccolo perdono il loro segno.
 - **Con un link per tornare.** Il task finisce con *(link)*: cliccalo per aprire il messaggio. In **Aggiornamento in blocco** si legge `[link](🔗1)`, come ogni altro [link](/docs/writing-a-list/#links-and-emoji-by-name).
 - **Com'è stato scritto.** Un `@nome` digitato a mano, un `#` o una data restano testo: il task non ha proprietario né promemoria. Le menzioni vere di persone e ruoli diventano [tag](/docs/owners-and-tags/#tags) e nessuno viene avvisato.
 - **Le date di Discord scritte per esteso.** Una data di Discord nel messaggio, come `<t:1765213200:F>`, diventa una data scritta nel tuo fuso orario, così non sparisce.
@@ -44,7 +44,7 @@ Come viene compilata la form:
 - **Il titolo.** Se il messaggio ha più righe e la prima non è una voce di lista, la prima riga diventa il titolo, senza i due punti finali. Altrimenti il titolo è vuoto: scrivilo, la form lo richiede.
 - **I task.** Ogni altra riga non vuota diventa un task. I punti elenco `*` e `•` e i numeri `1.` e `1)` diventano un trattino `-`; una riga che non ce l'ha lo riceve.
 - **I subtask.** Una voce rientrata diventa subtask di quella sopra, come in [Task e subtask](/docs/writing-a-list/#tasks-and-subtasks). Il primo task non può essere un subtask.
-- **Titoli e citazioni** perdono il loro segno. Le righe vuote spariscono.
+- **Titoli, citazioni e testo piccolo** perdono il loro segno. Le righe vuote spariscono.
 - **Le menzioni** di persone e ruoli diventano tag. Una menzione seguita dai due punti a inizio riga, come `@Ava: prenotare la sala`, rende quella persona il [proprietario](/docs/writing-a-list/#owners-the-mention-with-a-colon): controllalo nella form prima di salvare.
 - **Il link per tornare** al messaggio chiude il primo task.
 
