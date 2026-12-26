@@ -23,6 +23,9 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     'Submit to remove the owner and its reminder, or close the window to leave everything as it is.',
   // Il Trillo (Nudge): gli avvisi e il messaggio nel canale; la frase push chiude il testo con `config.slct.push.msg`
   'tasklist.btn.nudge.none.warning': "No task to nudge. A nudge goes to a task with an owner that isn't done yet.",
+  'tasklist.btn.nudge.howto.warning':
+    "No task to nudge: a nudge reminds the owner of a task that isn't done yet.\n\nTo give a task an owner, press {0} " +
+    '**Owner**, choose the person in the menu that appears under the buttons, then pick the task in the menu above.',
   'tasklist.slct.nudge.self.warning': 'This task is yours. A nudge reminds someone else of their task.',
   'tasklist.slct.nudge.wait.warning': '{0} already got a nudge for this list. You can send another one <t:{1}:R>.',
   'tasklist.slct.nudge.message': '{0}, a nudge from **{1}** about this task…',
