@@ -29,6 +29,7 @@ export const EMOJI: ReadonlySet<string> = new Set([
   'tip', 'owner_blue', 'task_blue', 'clean_blue', 'reopen_blue', 'unlock_blue', 'separator', 'other', 'doc',
   'alert_blue', 'other_blue', 'activity_blue', 'doc_blue', 'nudge_blue', 'alert', 'blank', 'delete_blue',
   'premium_blue', 'start_blue', 'config_blue', 'abouts_blue', 'checkbox_empty', 'checkbox_marked', 'owner_border',
+  'download_blue',
   ...[10, 20, 30, 40, 50, 60, 70, 80, 90].map((p) => `battery_${p}`),
 ]);
 

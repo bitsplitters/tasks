@@ -61,6 +61,10 @@ Only in the channel, even while the list is locked.
 
 ## Download<img class="inline-ic" src="/icons/download.png" alt="" />
 
+<picture class="screen-steps" data-schermata="action-download">
+  <img alt="The pointer on Download, the button with the down arrow among the Actions. Then the message that only you can see, with the file Saturday tournament.txt and a preview of its first lines. The text below says you can import the list again with /create-list." />
+</picture>
+
 **Download** gives you a `.txt` file of the list, written as explained in [Editing a list by hand](/docs/writing-a-list/) and sent **only to you**. The file keeps Discord's codes in place of the names: see [The codes behind the names](/docs/writing-a-list/#the-codes-behind-the-names).
 
 Keep it as a backup, or rebuild the list from it with `/create-list`, even on another server: see [Reuse a list anywhere](/docs/tips/#reuse-a-list-anywhere).
