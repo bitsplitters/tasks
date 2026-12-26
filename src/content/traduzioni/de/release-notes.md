@@ -1,10 +1,19 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: 85878baf6a19
+fonte: e72cbadcd325
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
+
+## 2.12.1 — Erinnerungen, Anstupser und Aufgaben aus einer Nachricht, korrigiert
+
+Released 2026-12-26
+
+- **[Eine Erinnerung überschreibt keine fremde Änderung](/docs/channel-tasks/#reminder)** — wird die Aufgabe erledigt, während du das Datum wählst, oder setzt, ändert oder entfernt jemand ihre Erinnerung, dann wird deine nicht gespeichert und TTM sagt dir, was sich geändert hat. Vorher ersetzte deine die andere, oder sie blieb an einer erledigten Aufgabe, wo sie nie klingelt.
+- **[Der Anstupser zeigt, wie eine Aufgabe einen Besitzer bekommt](/docs/channel-tasks/#nudge-rules)** — gibt es in der Liste keine Aufgabe zum Anstupsen, nennt dir die Nachricht von TTM die Schritte, mit dem Button, den du anklickst.
+- **[Anstupser in der Activity, wenn niemand benachrichtigt wird](/docs/channel-tasks/#nudge-rules)** — ist der Besitzer eine Rolle, die in diesem Kanal niemand erwähnen kann, sagt das Panel jetzt, dass niemand benachrichtigt wurde und wie du das behebst. Vorher stand dort nur *Anstupser gesendet*.
+- **[Zu einer Liste hinzufügen, ohne die Zeichen von Überschriften und Zitaten](/docs/from-a-message/#add-to-a-list)** — das `#` einer Überschrift, das `>` eines Zitats und das `-#` von kleinem Text landen nicht mehr in der Aufgabe. **Neue Liste aus Nachricht** lässt jetzt auch das letzte weg.
 
 ## 2.11.0 — TTM spricht jetzt Japanisch
 
