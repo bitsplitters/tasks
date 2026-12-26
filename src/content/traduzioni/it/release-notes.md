@@ -1,10 +1,23 @@
 ---
 title: Note di rilascio
 description: Le novità di Team Tasks Manager, dalla più recente.
-fonte: e72cbadcd325
+fonte: c11e572969b9
 ---
 
 Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voce rimanda alla pagina che lo spiega.
+
+## 2.13.0 — Nel canale la lista non si blocca più
+
+Released 2026-12-28
+
+- **[La lista resta accesa mentre qualcuno la modifica](/docs/the-task-list/#when-two-people-edit-the-same-list)** — nel canale **Aggiornamento in blocco**, un promemoria e **Clona** non bloccano più la lista: tutti continuano a spuntare i task e a usare ogni pulsante. Quando salvi **Aggiornamento in blocco**, restano insieme al tuo testo le spunte, i proprietari, i tag, i promemoria e i webhook cambiati nel frattempo. Prima la lista si spegneva per tutti finché qualcuno non salvava o premeva **Sblocca**.
+- **[Scegli solo quando due modifiche si scontrano](/docs/the-task-list/#in-the-channel)** — se qualcuno ha cambiato un task che hai cambiato anche tu, oppure ha aggiunto, tolto o riscritto dei task, TTM dice chi ha aggiornato la lista e chiede: **Sovrascrivi**, **Ricarica** o **Annulla**.
+- **[Clona si apre in un messaggio solo per te](/docs/the-task-list/#clone-options)** — il canale, le spunte e i promemoria della copia stanno in un messaggio che solo tu puoi vedere. Prima prendevano il posto dei pulsanti della lista, per tutti.
+- **[Un promemoria segue il suo task](/docs/the-task-list/#when-the-list-changes-while-you-edit-it)** — se mentre scegli la data altri task vengono aggiunti o tolti, il promemoria va comunque a quello che avevi scelto.
+- **[L'Activity non aspetta il canale](/docs/the-task-list/#in-the-activity)** — puoi portarci una lista anche mentre qualcuno la modifica nel canale. Lì dentro un task lo modifica ancora una persona alla volta, mentre gli altri vedono chi è.
+- **[Lo stesso per le liste di liste](/docs/lists-of-lists/#editing-and-deleting)** — nel canale due persone possono aprire **Modifica** insieme. Se nel frattempo la lista di liste è cambiata, TTM non salva, ti restituisce il tuo testo e la mostra com'è adesso.
+- **[Altro ha tre sezioni](/docs/the-task-list/#whats-inside-more)** — **News**, **Guida** e **Azioni**. **Sblocca** non c'è più, perché non resta niente da sbloccare.
+- **[Le liste rimaste bloccate si riaccendono](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — una lista lasciata bloccata da una versione precedente riprende i suoi pulsanti appena qualcuno apre **Altro**, o alla prima modifica.
 
 ## 2.12.1 — Promemoria, Trillo e task da un messaggio, corretti
 
@@ -195,14 +208,14 @@ Released 2026-11-03
 - **Spazio intorno ai gruppi** — una nuova opzione di `/config app`: disattivala e le tue liste perdono le righe vuote sopra e sotto i task che hanno dei subtask, per una lista più compatta. Attiva di default: vedi [Spazi tra i gruppi](/docs/configuration/#space-around-groups).
 - **[L'aspetto della lista è un unico menu a tendina](/docs/configuration/#list-appearance)** — **Suggerimenti**, **Task completati in secondo piano** e **Spazi tra i gruppi** sono ora opzioni dello stesso menu a tendina in `/config app`: spunta quelle che vuoi attive.
 - **[La Guida dice come spuntare un task](/docs/the-task-list/#the-check-selector)** — la sua prima pagina e la pagina dei pulsanti dei task lo dicono in grassetto: per spuntare un task o togliere la spunta, ogni pulsante della seconda riga deve essere spento.
-- **[Una lista bloccata dice chi la sta modificando](/docs/the-task-list/#when-the-list-is-locked)** — mentre qualcuno modifica la lista, la sua ultima riga dice chi è e come sbloccarla se resta bloccata: **Altro → Sblocca lista**. Prende il posto della riga dei Suggerimenti e compare anche con i Suggerimenti nascosti.
+- **[Una lista bloccata dice chi la sta modificando](/docs/the-task-list/#when-two-people-edit-the-same-list)** — mentre qualcuno modifica la lista, la sua ultima riga dice chi è e come sbloccarla se resta bloccata: **Altro → Sblocca lista**. Prende il posto della riga dei Suggerimenti e compare anche con i Suggerimenti nascosti.
 
 ## 1.2.1 — Spunta un task
 
 Released 2026-11-01
 
 - **[Il menu dei task dice *Spunta task](/docs/channel-tasks/#the-second-row)*** — con ogni pulsante dei task grigio, il menu sopra i pulsanti dice a cosa serve, invece di mostrare il titolo della lista.
-- **[Le form che bloccano la lista dicono come sbloccarla](/docs/troubleshooting/#i-pressed-cancel-and-the-list-stays-locked)** — **Aggiornamento in blocco** e la form del testo di un task finiscono con una riga: chiuderle con **Annulla** o con la ✕ lascia la lista bloccata: **Altro → Sblocca lista** la sblocca.
+- **[Le form che bloccano la lista dicono come sbloccarla](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — **Aggiornamento in blocco** e la form del testo di un task finiscono con una riga: chiuderle con **Annulla** o con la ✕ lascia la lista bloccata: **Altro → Sblocca lista** la sblocca.
 
 ## 1.2.0 — Suggerimenti, barra di avanzamento, lista completata
 
@@ -246,7 +259,7 @@ Il primo rilascio di Team Tasks Manager di **bitsplitters**. Cosa porta:
 - **Pulisci lista** rimuove i task completati, dopo una conferma che ti dice quanti sono e cosa se ne va con loro: vedi [Pulisci lista](/docs/the-task-list/#clean-list).
 - **Riapri tutti** riporta ogni task completato da fare e può spostare i promemoria a una nuova data: vedi [Riapri tutti](/docs/the-task-list/#reopen-all).
 - **Sigilla lista** conserva nel canale una lista finita come resoconto senza pulsanti; **Elimina lista** la rimuove per sempre: vedi [Cosa c'è in Altro](/docs/the-task-list/#whats-inside-more).
-- **Sblocca lista** — una lista rimasta bloccata, perché qualcuno ha chiuso una form con la ✕, si sblocca da **Altro**: vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
+- **Sblocca lista** — una lista rimasta bloccata, perché qualcuno ha chiuso una form con la ✕, si sblocca da **Altro**: vedi [Quando due persone modificano la stessa lista](/docs/the-task-list/#when-two-people-edit-the-same-list).
 - **Proprietari** — il proprietario di un task può essere una persona, un ruolo, o più persone che condividono un ruolo creato da TTM (Premium): vedi [Proprietari e tag](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 - **[Solo il proprietario spunta un task](/docs/core-concepts/#who-can-tick-a-task)** — o un membro del ruolo proprietario, o chi ha *Gestisci messaggi* sul canale.
 - **[Tutti gli errori di un aggiornamento in blocco insieme](/docs/writing-a-list/#when-the-text-cant-be-saved)** — quando un aggiornamento in blocco non si può salvare, un solo messaggio elenca tutti i problemi.

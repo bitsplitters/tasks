@@ -1,7 +1,7 @@
 ---
 title: Modificare un task nel canale
 description: La seconda riga di pulsanti sotto la lista — Trillo, Proprietario, Tag, Promemoria e Webhook — con le loro finestre e i loro menu.
-fonte: ca162cb41e2e
+fonte: 7acf8e8a1b98
 ---
 
 La seconda riga sotto la lista agisce su **un task alla volta**: un trillo al suo proprietario, il suo proprietario, i suoi tag, il suo promemoria e il suo webhook. Questa pagina mostra dove cliccare. Cosa fa ogni funzione e le sue regole: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/).
@@ -109,7 +109,7 @@ Clicca **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" /> f
 | **Ora (HH:mm)** | `HH:mm`, 24 ore | per es. `15:30` |
 | **Fuso orario** | il nome ufficiale di un fuso | precompilato con *il tuo* fuso (finché non ne scegli uno con `/my timezone`, quello della lingua del tuo Discord, oppure quello del server) |
 
-Tutto arriva precompilato con **dieci minuti da adesso**. Invialo e il task mostra l'orario programmato. Finché la finestra è aperta, la lista è bloccata per gli altri. Chi riceve il promemoria e il fuso orario: vedi [Promemoria](/docs/reminders/#the-rules).
+Tutto arriva precompilato con **dieci minuti da adesso**. Invialo e il task mostra l'orario programmato. Finché la finestra è aperta, gli altri continuano a usare la lista. Chi riceve il promemoria e il fuso orario: vedi [Promemoria](/docs/reminders/#the-rules).
 
 ### Modificare o togliere
 
@@ -119,7 +119,7 @@ Tutto arriva precompilato con **dieci minuti da adesso**. Invialo e il task most
   - la stessa data e la stessa ricorrenza che il promemoria ha già non cambiano niente: TTM te lo dice e non invia nessuna notifica.
 - **Togliere** — clicca **Promemoria** finché diventa **rosso** (modalità eliminazione), poi scegli il task. Il promemoria viene tolto.
 
-<div class="callout"><div class="callout-t">Chiudere una finestra non è annullare</div>Una finestra chiusa con la ✕ lascia la lista bloccata. Usa <strong>Annulla</strong> sulla <a href="#the-summary-card">scheda riepilogo</a> quando c'è; altrimenti vedi <a href="/docs/the-task-list/#when-the-list-is-locked">Quando la lista è bloccata</a>.</div>
+<div class="callout"><div class="callout-t">Hai cambiato idea?</div>Chiudi la finestra con <strong>Annulla</strong> o con la ✕: non viene salvato niente e la lista resta com'era. Per ricominciare, clicca <strong>Promemoria</strong> e scegli il task.</div>
 
 ## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
@@ -195,7 +195,7 @@ Con i [promemoria ricorrenti](/docs/reminders/#repeating-reminders) attivi (una 
 | **Salva** | Memorizza il promemoria esattamente come lo mostra la scheda. Quando modifichi un promemoria esistente, si accende appena cambi qualcosa. |
 | **Modifica data** | Riapre **Quando**, precompilata con i valori attuali. |
 | **Modifica ricorrenza** | Apre la finestra della ripetizione, con i suoi tre menu: vedi [I campi della ripetizione](/docs/reminders/#the-repetition-fields). Per un promemoria singolo si apre su 2 volte, ogni 1 giorno. Con **1 volta** il promemoria resta singolo. |
-| **Annulla** | Lascia perdere tutto — la lista viene sbloccata. |
+| **Annulla** | Lascia perdere tutto: il task resta com'era. |
 
 <div class="callout"><div class="callout-t">Non viene salvato niente finché non premi Salva</div>Modificare la data o la ricorrenza aggiorna soltanto la scheda. Puoi cambiarle quante volte ti serve e <strong>Annulla</strong> annulla davvero.</div>
 

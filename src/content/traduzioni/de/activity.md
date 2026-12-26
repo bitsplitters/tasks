@@ -2,10 +2,10 @@
 title: "Die Activity"
 seoTitle: "Eine To-do-Liste als Discord-Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: a267be8fb6a4
+fonte: 78aa7cb8b30b
 ---
 
-Die **Activity** öffnet eine Liste in einem Fenster innerhalb von Discord, am Desktop und auf dem Handy. Mehrere Personen arbeiten gleichzeitig daran und sehen jede Änderung live. Wenn die letzte Person geht, kommt die Liste mit einer Zusammenfassung der Änderungen in ihren Kanal zurück. Sie spricht deine Discord-Sprache, wenn TTM sie kann, sonst Englisch.
+Die **Activity** öffnet eine Liste in einem Fenster innerhalb von Discord, am Desktop und auf dem Handy. Mehrere Personen arbeiten gleichzeitig daran, an derselben Aufgabe immer nur eine, und sehen jede Änderung live. Wenn die letzte Person geht, kommt die Liste mit einer Zusammenfassung der Änderungen in ihren Kanal zurück. Sie spricht deine Discord-Sprache, wenn TTM sie kann, sonst Englisch.
 
 Diese Seite handelt vom Hinein- und Hinausgehen. Wie du in der Liste arbeitest, wenn du drin bist: [An einer Liste in der Activity arbeiten](/docs/activity-list/).
 
@@ -56,7 +56,7 @@ Wenn du vom **App-Launcher** oder aus einem **Sprachanruf** startest (siehe [Vie
 
   Die Zusammenfassung, die mit ihr in den Kanal zurückkommt, beginnt mit ihrer Erstellung und kann die Besitzer ihrer Aufgaben erwähnen: siehe [Wenn eine Liste erstellt wird](/docs/configuration/#when-a-list-is-created). Dateien importierst du mit `/liste-erstellen` im Kanal.
 - **Jetzt in der Activity**: die schon geöffneten Listen und wer sie bearbeitet. Tippe auf eine, um beizutreten.
-- **Im Kanal**: die Listen, die neueste zuerst. Hat der Kanal Listen von Listen, teilt sich dieser Teil in zwei: zuerst **Listen von Listen**, nach Titel, dann **Aufgabenlisten**. Jede Zeile zeigt, wie viel erledigt ist, mit dem Symbol am Anfang und den erledigten Aufgaben am Ende. Tippe auf eine Liste, um sie zu lesen, dann auf **In die Activity bringen**; der Button wartet, solange jemand sie im Kanal bearbeitet. Eine Liste von Listen öffnet sich schreibgeschützt, mit **Bearbeiten** zum Anordnen: siehe [Liste von Listen in der Activity](/docs/activity-lists-of-lists/).
+- **Im Kanal**: die Listen, die neueste zuerst. Hat der Kanal Listen von Listen, teilt sich dieser Teil in zwei: zuerst **Listen von Listen**, nach Titel, dann **Aufgabenlisten**. Jede Zeile zeigt, wie viel erledigt ist, mit dem Symbol am Anfang und den erledigten Aufgaben am Ende. Tippe auf eine Liste, um sie zu lesen, dann auf **In die Activity bringen**. Eine Liste von Listen öffnet sich schreibgeschützt, mit **Bearbeiten** zum Anordnen: siehe [Liste von Listen in der Activity](/docs/activity-lists-of-lists/).
 
 Der Button **Startseite** <img class="inline-ic" src="/icons/home.png" alt="" /> oben links in jeder Liste bringt dich dorthin zurück.
 
@@ -65,7 +65,7 @@ Oben rechts, hier und in jeder Liste, öffnet **News** <img class="inline-ic" sr
 ## Zurück in den Kanal
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="Die Liste in der Activity, mit dem Zeiger auf Verlassen, dem letzten Button der ersten Reihe. Dann das Fenster Activity verlassen: Noch eine Person arbeitet mit dir an der Liste. Du kannst allein gehen, während die anderen weitermachen, oder die Liste für alle in den Kanal zurückbringen. Darunter, was im Kanal bleibt: Klonen, Herunterladen, Versiegeln, Löschen, Entsperren und der Import aus einer Datei. Unten Für alle in den Kanal zurückbringen und, in Blau, Ohne die anderen gehen." />
+  <img alt="Die Liste in der Activity, mit dem Zeiger auf Verlassen, dem letzten Button der ersten Reihe. Dann das Fenster Activity verlassen: Noch eine Person arbeitet mit dir an der Liste. Du kannst allein gehen, während die anderen weitermachen, oder die Liste für alle in den Kanal zurückbringen. Darunter, was im Kanal bleibt: Klonen, Herunterladen, Versiegeln, Löschen und der Import aus einer Datei. Unten Für alle in den Kanal zurückbringen und, in Blau, Ohne die anderen gehen." />
 </picture>
 
 **Verlassen** bringt die Liste zurück, wenn du allein bist. Mit anderen entscheidest du:
@@ -79,7 +79,7 @@ Danach folgt eine **Zusammenfassung**, eine Zeile pro Änderung mit der Person, 
 
 ## Was im Kanal bleibt
 
-**Klonen**, **Herunterladen**, **Versiegeln**, **Löschen**, **Entsperren** und der Import aus einer Datei: siehe [Listenaktionen](/docs/list-actions/). In der Activity entsperrt sich eine Liste von selbst.
+**Klonen**, **Herunterladen**, **Versiegeln**, **Löschen** und der Import aus einer Datei: siehe [Listenaktionen](/docs/list-actions/).
 
 Ein Admin kann eine Liste in der Activity trotzdem über [`/config lists`](/docs/config-lists/) **löschen**, **versiegeln** oder **regenerieren**. Löschen entfernt sie auch für die Personen, die drin sind; Versiegeln bringt sie vorher in den Kanal zurück.
 
@@ -104,7 +104,6 @@ Der Button folgt den Regeln der restlichen Liste, etwa den [synchronisierten Ber
 - ohne die Discord-Berechtigung *Aktivitäten verwenden* im Kanal, die ein Administrator in den *Berechtigungen* des Kanals gewährt;
 - solange die Datenbank nicht antwortet;
 - wo Discord die Activity in deiner Region nicht anbietet: Die Liste funktioniert weiter im Kanal;
-- solange jemand die Liste im Kanal bearbeitet: siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked);
 - wenn dein Tarif keinen freien Platz hat: siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work).
 
 ### Andere einladen

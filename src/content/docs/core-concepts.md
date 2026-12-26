@@ -19,13 +19,17 @@ A list is in one place at a time. While it is in the Activity, its message in th
 
 What a list can do is the same in both places: owners, tags, reminders, webhooks, your server's settings and the limits of your plan. What changes is how you do it.
 
-In the channel you use the menus and buttons under the message. In the Activity you tap a task's box, or its text. These pages are split the same way:
+In the channel you use the menus and buttons under the message. In the Activity you tap a task's box, or its text.
+
+Editing together changes too. In the channel the list is never locked: everyone keeps using it while you edit, and whoever saves second chooses what to keep. In the Activity one person at a time changes a task, and the others see who it is. See [When two people edit the same list](/docs/the-task-list/#when-two-people-edit-the-same-list).
+
+These pages are split the same way:
 
 - **Features** — what each feature does and its rules, the same in both places.
 - **In the channel** — the list's message, its menus and its buttons.
 - **In the Activity** — the window, the boxes and the panel of each task.
 
-A few actions exist only in the channel: Clone, Download, Seal, Delete, Unlock and the import from a file. See [What stays in the channel](/docs/activity/#what-stays-in-the-channel).
+A few actions exist only in the channel: Clone, Download, Seal, Delete and the import from a file. See [What stays in the channel](/docs/activity/#what-stays-in-the-channel).
 
 ## Tasks, subtasks and groups
 

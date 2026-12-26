@@ -1,7 +1,7 @@
 ---
 title: "Liste von Listen im Kanal"
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: d50b72f8357e
+fonte: 8100489f91a7
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](/docs/activity-lists-of-lists/) ordnest du sie an, indem du die Zeilen ziehst.
@@ -79,9 +79,9 @@ Die Nachricht wird auch neu gezeichnet, wenn sie entsteht, wenn jemand **Bearbei
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Öffnet die Liste von Listen in der Activity, um sie durch Ziehen anzuordnen: siehe [Liste von Listen in der Activity](/docs/activity-lists-of-lists/). |
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Bearbeiten** | Der Titel und die Listen, im selben Formular wie beim Erstellen, mit den Zeilen, die sie jetzt hat. |
 | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Aktualisieren** | Zeichnet die Nachricht mit den Listen neu, wie sie jetzt sind, Titel und Fortschritt. Er ändert nichts, deshalb kann ihn jeder drücken, der die Nachricht sieht. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mehr** | Die Anleitung und die News, dann **Entsperren** und **Löschen**, wenn sie passen. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mehr** | Die News und die Anleitung, dann **Löschen**, wenn du es nutzen kannst. |
 
-Eine Liste von Listen bearbeitet immer nur eine Person, im Kanal oder in der Activity. Bis diese Person fertig ist, können die anderen die Liste nicht bearbeiten.
+Im Kanal bleibt **Bearbeiten** an, auch während jemand anderes bearbeitet: Siehe [Bearbeiten und Löschen](#editing-and-deleting). In der Activity ordnet immer nur eine Person die Liste von Listen an: Siehe [Wer gerade bearbeitet](/docs/activity-lists-of-lists/#who-is-editing).
 
 **Löschen** in **Mehr** fragt nach einer Bestätigung und entfernt dann die Nachricht und die Liste von Listen. Die gesammelten Listen bleiben unverändert in ihren Kanälen.
 
@@ -113,8 +113,7 @@ TTM speichert nichts und nennt jedes Problem mit seiner Zeile. Die Nachricht gib
 
 ### Bearbeiten und Löschen
 
-- Wurde das Formular von **Bearbeiten** ohne Speichern geschlossen, kann jeder **Bearbeiten** mit **Entsperren** in **Mehr** wieder einschalten.
-- Hat sich die Liste von Listen geändert, während dein Formular offen war, speichert TTM es nicht: Die Nachricht zeigt die Liste von Listen so, wie sie jetzt ist. Öffne **Bearbeiten** noch einmal und mach deine Änderungen von dort aus neu.
+- Hat sich die Liste von Listen geändert, während dein Formular offen war, speichert TTM es nicht und gibt dir deinen Text zurück. Die Nachricht zeigt die Liste von Listen so, wie sie jetzt ist: Öffne **Bearbeiten** noch einmal und mach deine Änderungen von dort aus neu.
 - Wer im Kanal eine Aufgabenliste bearbeiten darf, darf auch eine Liste von Listen bearbeiten, nach den [Berechtigungen](/docs/configuration/#sync-permissions) des Servers.
 - Für **Löschen** brauchst du *Nachrichten verwalten*, wie bei einer Aufgabenliste.
 - Die Nachricht von Hand zu löschen ist nicht dasselbe wie **Löschen**: Die Liste von Listen bleibt in TTM. [`/config lists`](/docs/config-lists/) kann sie mit **Regenerieren** zurückholen oder sie löschen.

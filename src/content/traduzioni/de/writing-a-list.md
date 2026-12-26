@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: bd97456714e1
+fonte: 35a0a3c90ebd
 ---
 
 Nutze zuerst die Buttons: Sie schreiben die Codes für dich. Schreib den Text von Hand, um vieles auf einmal zu ändern oder eine Liste von anderswo einzufügen.
@@ -274,7 +274,7 @@ In einigen Fällen bleibt ein Code im Text:
 ## Alles zusammen
 
 <picture class="screen-steps" data-schermata="writing-together">
-  <img alt="Das Formular der Sammelbearbeitung, Bearbeite deine Aufgabenliste. Der Titel der Liste ist Version 2.0. In der Liste steht eine von Hand geschriebene Zeile: @Ava mit Doppelpunkt, die Aufgabe, der Kanal #releases, die Rolle @Moderatoren und ein Link zum Verantwortlichen für die Version. Unter dem Feld die Hinweise zu neuen Personen und zum Schließen des Formulars. Der Zeiger ist auf Senden. Dann die Liste, die daraus entsteht, Version 2.0, mit der Aufgabe 1: am Anfang der Name des Besitzers @Ava, #releases und @Moderatoren als Erwähnungen, der Verantwortliche für die Version als Link." />
+  <img alt="Das Formular der Sammelbearbeitung, Bearbeite deine Aufgabenliste. Der Titel der Liste ist Version 2.0. In der Liste steht eine von Hand geschriebene Zeile: @Ava mit Doppelpunkt, die Aufgabe, der Kanal #releases, die Rolle @Moderatoren und ein Link zum Verantwortlichen für die Version. Unter dem Feld der Hinweis zu neuen Personen und der Link dazu, wie man die Liste schreibt. Der Zeiger ist auf Senden. Dann die Liste, die daraus entsteht, Version 2.0, mit der Aufgabe 1: am Anfang der Name des Besitzers @Ava, #releases und @Moderatoren als Erwähnungen, der Verantwortliche für die Version als Link." />
 </picture>
 
 Eine einzelne Aufgabe kann all das verbinden:

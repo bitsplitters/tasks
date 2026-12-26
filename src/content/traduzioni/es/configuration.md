@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personaliza notificaciones, historial, recordatorios, zona horaria y permisos con /config app."
-fonte: c8d8e0128c6e
+fonte: 80ec31cada57
 ---
 
 Ejecuta el comando:
@@ -35,7 +35,7 @@ Activados por defecto: útiles mientras el equipo aprende los botones, fáciles 
 - las listas terminan sin la línea de ayuda;
 - las listas nuevas publican su primera notificación sin la explicación.
 
-Una lista recoge el cambio la próxima vez que se actualiza. En cualquier caso, la [barra de progreso](/docs/the-task-list/#under-the-list) se mantiene, y una lista bloqueada sigue terminando con la línea que dice quién la está editando: consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+Una lista recoge el cambio la próxima vez que se actualiza. En cualquier caso, la [barra de progreso](/docs/the-task-list/#under-the-list) se mantiene.
 
 ## Modo de notificación
 

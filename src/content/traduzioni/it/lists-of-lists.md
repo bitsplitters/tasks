@@ -1,7 +1,7 @@
 ---
 title: "Lista di liste nel canale"
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: d50b72f8357e
+fonte: 8100489f91a7
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](/docs/activity-lists-of-lists/) la disponi trascinando le righe.
@@ -79,9 +79,9 @@ Il messaggio si ridisegna anche quando nasce, quando qualcuno salva **Modifica**
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Apre la lista di liste nell'Activity, per disporla trascinando: vedi [Lista di liste nell'Activity](/docs/activity-lists-of-lists/). |
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Modifica** | Il titolo e le liste, nella stessa form della creazione, con le righe che contiene adesso. |
 | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Aggiorna** | Ridisegna il messaggio con le liste come sono adesso, titoli e avanzamento. Non cambia niente, quindi lo può premere chiunque veda il messaggio. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Altro** | La Guida e le novità, poi **Sblocca** ed **Elimina** quando servono. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Altro** | Le novità e la Guida, poi **Elimina** se la puoi usare. |
 
-Una lista di liste la modifica una persona alla volta, nel canale o nell'Activity. Finché non ha finito, gli altri non possono modificarla.
+Nel canale **Modifica** resta acceso anche mentre qualcun altro sta modificando: vedi [Modificare ed eliminare](#editing-and-deleting). Nell'Activity la dispone una persona alla volta: vedi [Chi la sta modificando](/docs/activity-lists-of-lists/#who-is-editing).
 
 **Elimina**, in **Altro**, chiede una conferma, poi toglie il messaggio e la lista di liste. Le liste raccolte restano intatte nei loro canali.
 
@@ -113,8 +113,7 @@ TTM non salva niente ed elenca ogni problema con la sua riga. Il messaggio ti re
 
 ### Modificare ed eliminare
 
-- Se la form di **Modifica** si è chiusa senza salvare, chiunque può riaccendere **Modifica** con **Sblocca**, in **Altro**.
-- Se la lista di liste è cambiata mentre la tua form era aperta, TTM non la salva: il messaggio mostra la lista di liste com'è adesso. Riapri **Modifica** e rifai le tue modifiche da lì.
+- Se la lista di liste è cambiata mentre la tua form era aperta, TTM non la salva e ti restituisce il tuo testo. Il messaggio mostra la lista di liste com'è adesso: riapri **Modifica** e rifai le tue modifiche da lì.
 - Chi può modificare una lista di task nel canale può modificare anche una lista di liste, secondo i [permessi](/docs/configuration/#sync-permissions) del server.
 - Per **Elimina** serve *Gestire messaggi*, come per una lista di task.
 - Eliminare il messaggio a mano non è come **Elimina**: la lista di liste resta in TTM. [`/config lists`](/docs/config-lists/) può riportarla con **Rigenera**, oppure eliminarla.

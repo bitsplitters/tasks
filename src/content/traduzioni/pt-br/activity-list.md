@@ -1,7 +1,7 @@
 ---
 title: "Trabalhando em uma lista na Activity"
 description: "As caixas, a primeira linha, o painel de uma tarefa (Chamar a atenção, Conteúdo, Proprietário, Tag, Lembrete e Webhook) e quem está editando o quê."
-fonte: 05c84a8a9ecc
+fonte: f057708c0470
 ---
 
 Dentro da Activity, a lista é uma página própria: uma caixa na frente de cada tarefa, uma linha de botões no alto e um painel para cada tarefa. As regras são as do canal: proprietários, configurações do servidor, limites do plano. O que cada recurso faz: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/), [Ações da lista](/docs/list-actions/).
@@ -20,7 +20,7 @@ Esses botões agem sobre a lista inteira.
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Reabrir tudo** | Devolve as tarefas concluídas para pendentes; **Nova data** move os lembretes delas. |
 | <img class="inline-ic" src="/icons/back.png" alt="" /> | **Sair** | Leva a lista de volta ao canal: veja [De volta ao canal](/docs/activity/#back-to-the-channel). |
 
-Acima da linha, **Início** leva você ao [início do canal](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre a última novidade do TTM, e a engrenagem abre [as suas configurações](/docs/activity/#your-settings). Clonar, Download, Selar, Excluir e Desbloquear não estão aqui: eles [ficam no canal](/docs/activity/#what-stays-in-the-channel).
+Acima da linha, **Início** leva você ao [início do canal](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> abre a última novidade do TTM, e a engrenagem abre [as suas configurações](/docs/activity/#your-settings). Clonar, Download, Selar e Excluir não estão aqui: eles [ficam no canal](/docs/activity/#what-stays-in-the-channel).
 
 ## Marcar uma tarefa
 
@@ -187,6 +187,8 @@ Duas pessoas nunca alteram a mesma coisa ao mesmo tempo:
 Uma edição deixada parada por 20 segundos pergunta *Ainda está aí? A edição fecha em 10 segundos*; aos 30 ela fecha, e o que não foi salvo se perde. A leitura não tem limite de tempo.
 
 Se alguém altera a mesma coisa logo antes de você salvar, você escolhe: **Sobrescrever**, que salva a sua alteração e perde a da outra pessoa; **Recarregar**, com o seu texto mantido abaixo para você copiar; ou **Cancelar**.
+
+Tudo isso vale só na Activity. No canal a lista nunca é bloqueada: todos continuam usando a lista, e quem salva em segundo lugar escolhe. Os dois lugares comparados: [Quando duas pessoas editam a mesma lista](/docs/the-task-list/#when-two-people-edit-the-same-list).
 
 ## Para onde ir depois
 

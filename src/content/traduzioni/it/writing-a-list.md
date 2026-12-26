@@ -1,7 +1,7 @@
 ---
 title: Modificare una lista a mano
 description: Modifica una lista scrivendo il suo testo, per cambiare molte cose insieme o incollare una lista da un'altra parte. Per tutto il resto usa i pulsanti, che sono più semplici e non fanno sbagliare.
-fonte: bd97456714e1
+fonte: 35a0a3c90ebd
 ---
 
 Usa prima i pulsanti: scrivono i codici per te. Scrivi il testo a mano per cambiare molte cose insieme o per incollare una lista che hai altrove.
@@ -274,7 +274,7 @@ Un codice resta nel testo in pochi casi:
 ## Mettere tutto insieme
 
 <picture class="screen-steps" data-schermata="writing-together">
-  <img alt="La form di Aggiornamento in blocco, Modifica la tua lista attività. Il titolo della lista è Rilascio 2.0. Nella lista c'è una riga scritta a mano: @Ava coi due punti, il task, il canale #rilasci, il ruolo @Moderatori e un link al responsabile del rilascio. Sotto il campo, le note sulle persone nuove e sulla chiusura della form. Il puntatore è su Invia. Poi la lista che ne esce, Rilascio 2.0, col task 1: all'inizio il nome del proprietario @Ava, #rilasci e @Moderatori come menzioni, il responsabile del rilascio come link." />
+  <img alt="La form di Aggiornamento in blocco, Modifica la tua lista attività. Il titolo della lista è Rilascio 2.0. Nella lista c'è una riga scritta a mano: @Ava coi due punti, il task, il canale #rilasci, il ruolo @Moderatori e un link al responsabile del rilascio. Sotto il campo, la nota sulle persone nuove e il link a come si scrive la lista. Il puntatore è su Invia. Poi la lista che ne esce, Rilascio 2.0, col task 1: all'inizio il nome del proprietario @Ava, #rilasci e @Moderatori come menzioni, il responsabile del rilascio come link." />
 </picture>
 
 Un singolo task può combinare tutto questo:

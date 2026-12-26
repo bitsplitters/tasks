@@ -1,7 +1,7 @@
 ---
 title: "Liste de listes dans le salon"
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: d50b72f8357e
+fonte: 8100489f91a7
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](/docs/activity-lists-of-lists/), tu l'organises en faisant glisser les lignes.
@@ -79,9 +79,9 @@ Le message est aussi redessiné à sa création, quand quelqu'un enregistre **Mo
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Ouvre la liste de listes dans l'Activity, pour l'organiser en faisant glisser les lignes : voir [Liste de listes dans l'Activity](/docs/activity-lists-of-lists/). |
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Modifier** | Le titre et les listes, dans le même formulaire qu'à la création, avec les lignes qu'elle contient maintenant. |
 | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Actualiser** | Redessine le message avec les listes telles qu'elles sont maintenant, titres et avancement. Il ne change rien, donc toute personne qui voit le message peut appuyer dessus. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Autre** | Le Guide et les nouveautés, puis **Déverrouiller** et **Supprimer** quand ils s'appliquent. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Autre** | Les nouveautés et le Guide, puis **Supprimer** si tu peux l'utiliser. |
 
-Une seule personne à la fois modifie une liste de listes, dans le salon ou dans l'Activity. Tant qu'elle n'a pas fini, les autres ne peuvent pas la modifier.
+Dans le salon, **Modifier** reste allumé même pendant que quelqu'un d'autre modifie : voir [Modifier et supprimer](#editing-and-deleting). Dans l'Activity, une seule personne à la fois l'organise : voir [Qui est en train de modifier](/docs/activity-lists-of-lists/#who-is-editing).
 
 **Supprimer**, dans **Autre**, demande une confirmation, puis retire le message et la liste de listes. Les listes rassemblées restent intactes dans leurs salons.
 
@@ -113,8 +113,7 @@ TTM n'enregistre rien et indique chaque problème avec sa ligne. Le message te r
 
 ### Modifier et supprimer
 
-- Si le formulaire de **Modifier** a été fermé sans enregistrer, n'importe qui peut rallumer **Modifier** avec **Déverrouiller**, dans **Autre**.
-- Si la liste de listes a changé pendant que ton formulaire était ouvert, TTM ne l'enregistre pas : le message montre la liste de listes telle qu'elle est maintenant. Rouvre **Modifier** et refais tes changements à partir de là.
+- Si la liste de listes a changé pendant que ton formulaire était ouvert, TTM ne l'enregistre pas et te rend ton texte. Le message montre la liste de listes telle qu'elle est maintenant : rouvre **Modifier** et refais tes changements à partir de là.
 - Qui peut modifier une liste de tâches dans le salon peut aussi modifier une liste de listes, selon les [permissions](/docs/configuration/#sync-permissions) du serveur.
 - Pour **Supprimer**, il faut *Gérer les messages*, comme pour une liste de tâches.
 - Supprimer le message à la main, ce n'est pas pareil que **Supprimer** : la liste de listes reste dans TTM. [`/config lists`](/docs/config-lists/) peut la faire revenir avec **Régénérer**, ou la supprimer.

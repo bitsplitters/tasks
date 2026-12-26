@@ -1,7 +1,7 @@
 ---
 title: "Listenaktionen"
 description: "Bereinigen, Alle wieder öffnen, Klonen, Herunterladen, Versiegeln und Löschen — was jede Aktion mit der ganzen Liste macht und wo du sie findest."
-fonte: 3958cc95541d
+fonte: aa29778645ff
 ---
 
 Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zwei gibt es an beiden Orten, die anderen nur im Kanal.
@@ -15,7 +15,7 @@ Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zw
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | [**Versiegeln**](#seal) | ja, und in `/config lists` | nur über `/config lists` |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | [**Löschen**](#delete) | ja, und in `/config lists` | nur über `/config lists` |
 
-<div class="howto" id="how-to-do-it"><div class="howto-t">So geht's</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Im Kanal</span><span class="howto-d">Die erste Reihe unter der Liste, und Mehr für Aktionen (Entsperren, Klonen, Herunterladen, Versiegeln, Löschen) und Infos (Anleitung, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In der Activity</span><span class="howto-d">Liste bereinigen und Alle wieder öffnen, oben in der Liste.</span></a></div></div>
+<div class="howto" id="how-to-do-it"><div class="howto-t">So geht's</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Im Kanal</span><span class="howto-d">Die erste Reihe unter der Liste, und Mehr für Klonen, Herunterladen, Versiegeln und Löschen.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In der Activity</span><span class="howto-d">Liste bereinigen und Alle wieder öffnen, oben in der Liste.</span></a></div></div>
 
 ## Bereinigen<img class="inline-ic" src="/icons/clean.png" alt="" />
 
@@ -46,16 +46,16 @@ Zuerst bittet dich der Bot, zu wählen:
 ## Klonen<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
-  <img alt="Der Zeiger auf Klonen, der ersten der Aktionen in dem Panel, das Mehr öffnet. Dann, unter der Liste, die Steuerung der Kopie. Das Menü fragt In welchem Kanal möchtest du diese Liste neu erstellen? Darunter: der Button zum Klonen, deaktiviert, bis du einen Kanal wählst; das Kästchen für die Haken, leer; die Glocke für die Erinnerungen, an; zuletzt Zurück. Der Klon beginnt also mit allen Aufgaben offen und behält die Erinnerungen." />
+  <img alt="Der Zeiger auf Klonen, der ersten der Aktionen in dem Panel, das Mehr öffnet. Dann die Nachricht, die nur du siehst: Kopie der Liste Samstagsturnier: Wähle den Kanal, dann drücke den Button mit seinem Namen. Darunter fragt das Menü In welchem Kanal möchtest du diese Liste neu erstellen? Dann drei Buttons: der zum Klonen, deaktiviert, bis du einen Kanal wählst; das Kästchen für die Haken, leer; die Glocke für die Erinnerungen, an. Der Klon beginnt also mit allen Aufgaben offen und behält die Erinnerungen." />
 </picture>
 
-**Klonen** kopiert die Liste als neue Liste in einen anderen Kanal. Du wählst:
+**Klonen** kopiert die Liste als neue Liste in einen anderen Kanal. In einer Nachricht, die nur du sehen kannst, wählst du:
 
 - den Kanal: Textkanäle und Sprachkanäle;
 - ob der Klon die Haken behält;
 - ob er die Erinnerungen behält.
 
-Nur im Kanal, auch wenn die Liste gesperrt ist.
+Nur im Kanal.
 
 ## Herunterladen<img class="inline-ic" src="/icons/download.png" alt="" />
 
@@ -114,6 +114,6 @@ Eine Discord-Nachricht ist auf 2000 Zeichen begrenzt, deshalb veröffentlicht He
 
 ### Versiegeln und Löschen: die Berechtigungen
 
-- Im Kanal, über **Mehr**, braucht das Versiegeln die Berechtigung *Nachrichten verwalten* im Kanal, und eine Liste, die gerade jemand bearbeitet, lässt sich nicht versiegeln. Über [`/config lists`](/docs/config-lists/) gelten die Berechtigungen von `/config`, und ein Admin kann auch eine Liste in der Activity versiegeln: Sie geht vorher zurück in den Kanal.
+- Im Kanal, über **Mehr**, braucht das Versiegeln die Berechtigung *Nachrichten verwalten* im Kanal. Über [`/config lists`](/docs/config-lists/) gelten die Berechtigungen von `/config`, und ein Admin kann auch eine Liste in der Activity versiegeln: Sie geht vorher zurück in den Kanal.
 - Die Berechtigungen für Löschen sind dieselben wie bei [Versiegeln](#seal).
 - Wenn du über `/config lists` eine Liste in der Activity löschst, verschwindet sie auch für die Leute, die gerade darin sind.

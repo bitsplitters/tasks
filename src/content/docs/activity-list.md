@@ -22,7 +22,7 @@ These buttons act on the whole list.
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Reopen all** | Brings the completed tasks back to to-do; **New date** moves their reminders. |
 | <img class="inline-ic" src="/icons/back.png" alt="" /> | **Exit** | Takes the list back to the channel: see [Back to the channel](/docs/activity/#back-to-the-channel). |
 
-Above the row, **Home** takes you to the [home of the channel](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> opens the latest news from TTM, and the gear opens [your settings](/docs/activity/#your-settings). Clone, Download, Seal, Delete and Unlock aren't here: they [stay in the channel](/docs/activity/#what-stays-in-the-channel).
+Above the row, **Home** takes you to the [home of the channel](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> opens the latest news from TTM, and the gear opens [your settings](/docs/activity/#your-settings). Clone, Download, Seal and Delete aren't here: they [stay in the channel](/docs/activity/#what-stays-in-the-channel).
 
 ## Tick a task
 
@@ -189,6 +189,8 @@ Two people never change the same thing at once:
 An edit left alone for 20 seconds asks *Still there? Editing closes in 10 seconds*; at 30 it closes, and what wasn't saved is lost. Reading has no time limit.
 
 If someone changes the same thing just before you save, you choose: **Overwrite**, which saves your change and loses theirs; **Reload**, with your text kept below to copy from; or **Cancel**.
+
+All this is only in the Activity. In the channel the list is never locked: everyone keeps using it, and whoever saves second chooses. The two compared: [When two people edit the same list](/docs/the-task-list/#when-two-people-edit-the-same-list).
 
 ## Where to go next
 

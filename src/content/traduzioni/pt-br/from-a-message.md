@@ -1,7 +1,7 @@
 ---
 title: Da mensagem à tarefa
 description: "Transforme uma mensagem em uma tarefa de uma lista, ou em uma lista nova, pelo menu Apps da mensagem."
-fonte: 2c55679d7679
+fonte: 554c9375cc00
 ---
 
 Os planos costumam começar no chat: alguém escreve o que precisa ser feito e a mensagem some para cima. O TTM transforma essa mensagem em uma tarefa, ou em uma lista inteira, sem copiar à mão. Clique com o botão direito na mensagem, ou mantenha-a pressionada no celular, e abra **Apps**: lá você encontra **Adicionar a uma lista** e **Criar lista da mensagem**.
@@ -65,7 +65,6 @@ O TTM diz por quê, em uma mensagem que só você vê:
 - **A mensagem não tem texto**, só uma imagem, um embed ou um sticker.
 - **A mensagem é uma lista do TTM.** Uma lista não pode virar uma tarefa.
 - **A lista está cheia**: não há espaço para outra tarefa.
-- **Outra pessoa está editando a lista.** Tente de novo quando ela terminar.
 - **A lista está aberta na Activity.** Adicione a tarefa lá, ou tente mais tarde.
 - **A lista não existe mais**: foi excluída ou selada depois que o menu a mostrou.
 - **O menu expirou.** Ele vale 15 minutos: use **Adicionar a uma lista** de novo na mensagem.

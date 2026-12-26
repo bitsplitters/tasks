@@ -1,7 +1,7 @@
 ---
 title: "Acciones sobre la lista"
 description: "Limpiar, Reabrir todo, Clonar, Descargar, Sellar y Eliminar: qué hace cada una con la lista completa y dónde la encuentras."
-fonte: 3958cc95541d
+fonte: aa29778645ff
 ---
 
 Estas acciones trabajan sobre la **lista completa**, nunca sobre una sola tarea. Dos existen en los dos lugares; las demás, solo en el canal.
@@ -15,7 +15,7 @@ Estas acciones trabajan sobre la **lista completa**, nunca sobre una sola tarea.
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | [**Sellar**](#seal) | sí, y en `/config lists` | solo desde `/config lists` |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | [**Eliminar**](#delete) | sí, y en `/config lists` | solo desde `/config lists` |
 
-<div class="howto" id="how-to-do-it"><div class="howto-t">Cómo se hace</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />En el canal</span><span class="howto-d">La primera fila debajo de la lista, y Más para Acciones (Desbloquear, Clonar, Descargar, Sellar, Eliminar) e Info (Guía, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />En la Activity</span><span class="howto-d">Limpiar la lista y Reabrir todo, arriba en la lista.</span></a></div></div>
+<div class="howto" id="how-to-do-it"><div class="howto-t">Cómo se hace</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />En el canal</span><span class="howto-d">La primera fila debajo de la lista, y Más para Clonar, Descargar, Sellar y Eliminar.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />En la Activity</span><span class="howto-d">Limpiar la lista y Reabrir todo, arriba en la lista.</span></a></div></div>
 
 ## Limpiar<img class="inline-ic" src="/icons/clean.png" alt="" />
 
@@ -46,16 +46,16 @@ Primero, el bot te pide que elijas:
 ## Clonar<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
-  <img alt="El puntero sobre Clonar, la primera de las Acciones del panel que abre Más. Luego, debajo de la lista, los controles de la copia. El menú pregunta ¿En qué canal quieres recrear esta lista? Debajo: el botón que clona, apagado hasta que elijas un canal; la casilla de las marcas, vacía; la campana de los recordatorios, encendida; por último Atrás. Así el clon empieza con todas las tareas pendientes y conserva los recordatorios." />
+  <img alt="El puntero sobre Clonar, la primera de las Acciones del panel que abre Más. Luego el mensaje que solo ves tú. Copia de la lista Torneo del sábado: elige el canal y luego presiona el botón con su nombre. Debajo, el menú pregunta ¿En qué canal quieres recrear esta lista? Luego tres botones: el que clona, apagado hasta que elijas un canal; la casilla de las marcas, vacía; la campana de los recordatorios, encendida. Así el clon empieza con todas las tareas pendientes y conserva los recordatorios." />
 </picture>
 
-**Clonar** copia la lista en otro canal, como una lista nueva. Tú eliges:
+**Clonar** copia la lista en otro canal, como una lista nueva. En un mensaje que solo tú puedes ver, eliges:
 
 - el canal: canales de texto y canales de voz;
 - si el clon conserva las marcas;
 - si conserva los recordatorios.
 
-Solo en el canal, incluso con la lista bloqueada.
+Solo en el canal.
 
 ## Descargar<img class="inline-ic" src="/icons/download.png" alt="" />
 
@@ -114,6 +114,6 @@ Un mensaje de Discord está limitado a 2000 caracteres, así que Descargar nunca
 
 ### Sellar y Eliminar: los permisos
 
-- En el canal, desde **Más**, sellar requiere *Gestionar mensajes* en el canal, y una lista que alguien está editando no se puede sellar. Desde [`/config lists`](/docs/config-lists/) se aplican los permisos de `/config`, y un administrador puede sellar incluso una lista que está en la Activity: antes vuelve al canal.
+- En el canal, desde **Más**, sellar requiere *Gestionar mensajes* en el canal. Desde [`/config lists`](/docs/config-lists/) se aplican los permisos de `/config`, y un administrador puede sellar incluso una lista que está en la Activity: antes vuelve al canal.
 - Los permisos de Eliminar son los mismos que para [Sellar](#seal).
 - Desde `/config lists`, eliminar una lista que está en la Activity se la quita también a quienes están dentro.

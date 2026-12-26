@@ -1,7 +1,7 @@
 ---
 title: Concetti di base
 description: Una lista in due posti, il vocabolario di TTM (task, gruppi, proprietari, tag, promemoria) e i permessi che chiede.
-fonte: 5ebc9755fba9
+fonte: 36831960a489
 ---
 
 Alcuni termini ricorrono in tutta l'app. Imparali una volta e il resto va a posto da solo.
@@ -18,13 +18,17 @@ Una lista sta in un posto alla volta. Finché è nell'Activity, il suo messaggio
 
 Ciò che una lista può fare è uguale nei due posti: proprietari, tag, promemoria, webhook, le impostazioni del tuo server e i limiti del tuo piano. Cambia il modo di farlo.
 
-Nel canale usi i menu e i pulsanti sotto il messaggio. Nell'Activity tocchi la casella di un task o il suo testo. Queste pagine sono divise allo stesso modo:
+Nel canale usi i menu e i pulsanti sotto il messaggio. Nell'Activity tocchi la casella di un task o il suo testo.
+
+Cambia anche il modo di lavorarci insieme. Nel canale la lista non si blocca mai: mentre la modifichi tutti continuano a usarla e chi salva per secondo sceglie che cosa tenere. Nell'Activity un task lo modifica una persona alla volta, mentre gli altri vedono chi è. Vedi [Quando due persone modificano la stessa lista](/docs/the-task-list/#when-two-people-edit-the-same-list).
+
+Queste pagine sono divise allo stesso modo:
 
 - **Funzioni** — che cosa fa ogni funzione e le sue regole, uguali nei due posti.
 - **Nel canale** — il messaggio della lista, i suoi menu e i suoi pulsanti.
 - **Nell'Activity** — la finestra, le caselle e il pannello di ogni task.
 
-Alcune azioni esistono solo nel canale: Clona, Download, Sigilla, Elimina, Sblocca e l'importazione da file. Vedi [Cosa resta nel canale](/docs/activity/#what-stays-in-the-channel).
+Alcune azioni esistono solo nel canale: Clona, Download, Sigilla, Elimina e l'importazione da file. Vedi [Cosa resta nel canale](/docs/activity/#what-stays-in-the-channel).
 
 ## Task, subtask e gruppi
 

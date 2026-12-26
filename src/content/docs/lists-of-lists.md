@@ -83,9 +83,9 @@ The message is also redrawn when it is created, when someone saves **Edit**, and
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Opens the list of lists in the Activity, to arrange it by dragging: see [List of lists in the Activity](/docs/activity-lists-of-lists/). |
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Edit** | The title and the lists, in the same form as at creation, with the lines it holds now. |
 | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Refresh** | Redraws the message with the lists as they are now, titles and progress. It changes nothing, so anyone who sees the message can press it. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **More** | The Guide and the news, then **Unlock** and **Delete** when they apply. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **More** | The news and the Guide, then **Delete** if you can use it. |
 
-One person at a time edits a list of lists, in the channel or in the Activity. Until they finish, the others can't edit it.
+In the channel **Edit** stays on even while someone else is editing: see [Editing and deleting](#editing-and-deleting). In the Activity one person at a time arranges it: see [Who is editing](/docs/activity-lists-of-lists/#who-is-editing).
 
 **Delete**, in **More**, asks for a confirmation, then removes the message and the list of lists. The lists it gathers stay untouched in their channels.
 
@@ -117,8 +117,7 @@ TTM saves nothing and lists every problem with its line. The message gives you b
 
 ### Editing and deleting
 
-- If the **Edit** form was closed without saving, anyone can turn **Edit** back on with **Unlock**, in **More**.
-- If the list of lists changed while your form was open, TTM doesn't save it: the message shows the list of lists as it is now. Open **Edit** again and redo your changes from there.
+- If the list of lists changed while your form was open, TTM doesn't save it and gives you back your text. The message shows the list of lists as it is now: open **Edit** again and redo your changes from there.
 - Whoever can edit a task list in the channel can edit a list of lists, by the server's [permissions](/docs/configuration/#sync-permissions).
 - **Delete** needs *Manage Messages*, as for a task list.
 - Deleting the message by hand is not the same as **Delete**: the list of lists stays in TTM, and [`/config lists`](/docs/config-lists/) can bring it back with **Regenerate**, or delete it.

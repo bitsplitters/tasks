@@ -2,7 +2,7 @@
 title: "Loslegen"
 seoTitle: "Einen To-do-Listen-Bot zu deinem Discord-Server hinzufügen"
 description: "Lade Team Tasks Manager auf deinen Discord-Server ein, erstelle mit /liste-erstellen eine To-do-Liste, hake eine Aufgabe ab und stelle eine Erinnerung ein."
-fonte: 4392d1c4900c
+fonte: 6701242278b1
 ---
 
 Team Tasks Manager (TTM) lässt dein Team Aufgaben teilen und verwalten, **ohne Discord zu verlassen**. Diese Seite führt dich von null zu einer funktionierenden Liste: erstellen, eine Aufgabe abhaken, eine Erinnerung einstellen. Lieber ein Video? [Das Tutorial](/videos/to-do-list-in-discord/) zeigt dieselben Schritte in 84 Sekunden.
@@ -96,8 +96,6 @@ In der zweiten Reihe:
 3. Sende es so ab, wie es ist. Hat dein Server wiederkehrende Erinnerungen eingeschaltet, folgt eine Übersichtskarte: Drücke **Speichern**.
 
 Die Aufgabe zeigt die Uhrzeit, und die Erinnerung kommt einmal an. Die Zeitzone im letzten Feld ist die deiner Discord-Sprache oder die des Servers: Ändere sie, wenn deine eine andere ist, und lege deine mit [/my timezone](/docs/my-timezone/) fest, damit sie dir immer vorgeschlagen wird.
-
-**Das Formular mit ✕ geschlossen?** Die Liste bleibt gesperrt: Öffne **Mehr** unter der Liste und drücke **Entsperren**. Siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked).
 
 Jeder Button unter der Liste: [Die Liste im Kanal](/docs/the-task-list/) und [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
 

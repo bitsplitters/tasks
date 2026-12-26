@@ -1,7 +1,7 @@
 ---
 title: Lavorare su una lista nell'Activity
 description: Le caselle, la prima riga, il pannello di un task (Trillo, Contenuto, Proprietario, Tag, Promemoria e Webhook) e chi sta modificando che cosa.
-fonte: 05c84a8a9ecc
+fonte: f057708c0470
 ---
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
@@ -20,7 +20,7 @@ Questi pulsanti agiscono sull'intera lista.
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Riapri tutti** | Riporta da fare i task completati; **Nuova data** sposta i loro promemoria. |
 | <img class="inline-ic" src="/icons/back.png" alt="" /> | **Esci** | Riporta la lista nel canale: vedi [Tornare al canale](/docs/activity/#back-to-the-channel). |
 
-Sopra la riga, **Home** ti porta alla [home del canale](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> apre l'ultima news di TTM e l'ingranaggio apre [le tue impostazioni](/docs/activity/#your-settings). Clona, Download, Sigilla, Elimina e Sblocca non sono qui: [restano nel canale](/docs/activity/#what-stays-in-the-channel).
+Sopra la riga, **Home** ti porta alla [home del canale](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> apre l'ultima news di TTM e l'ingranaggio apre [le tue impostazioni](/docs/activity/#your-settings). Clona, Download, Sigilla ed Elimina non sono qui: [restano nel canale](/docs/activity/#what-stays-in-the-channel).
 
 ## Spuntare un task
 
@@ -187,6 +187,8 @@ Due persone non cambiano mai la stessa cosa nello stesso momento:
 Una modifica lasciata ferma per 20 secondi chiede *Sei ancora lì? Fra 10 secondi la modifica si chiude*; a 30 si chiude e ciò che non è stato salvato va perso. La lettura non ha limiti di tempo.
 
 Se qualcuno cambia la stessa cosa subito prima che tu salvi, scegli tu: **Sovrascrivi**, che salva la tua modifica e perde la sua; **Ricarica**, con il tuo testo conservato sotto per copiarlo; oppure **Annulla**.
+
+Tutto questo vale solo nell'Activity. Nel canale la lista non si blocca mai: tutti continuano a usarla e chi salva per secondo sceglie. I due posti a confronto: [Quando due persone modificano la stessa lista](/docs/the-task-list/#when-two-people-edit-the-same-list).
 
 ## Dove andare dopo
 

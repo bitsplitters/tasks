@@ -9,6 +9,19 @@ releases: true
 
 Every change you can see in Discord is listed here, newest first. Each entry links to the page that explains it.
 
+## 2.13.0 — No more locked lists in the channel
+
+Released 2026-12-28
+
+- **[The list stays on while someone edits it](/docs/the-task-list/#when-two-people-edit-the-same-list)** — in the channel, **Bulk update**, a reminder and **Clone** no longer lock the list: everyone keeps ticking tasks and using every button. When you save **Bulk update**, the ticks, owners, tags, reminders and webhooks changed in the meantime stay, together with your text. Before, the list went off for everyone until someone saved or pressed **Unlock**.
+- **[You choose only when two changes clash](/docs/the-task-list/#in-the-channel)** — if someone changed a task you changed too, or added, removed or rewrote tasks, TTM says who updated the list and asks: **Overwrite**, **Reload** or **Cancel**.
+- **[Clone opens in a message only for you](/docs/the-task-list/#clone-options)** — the channel, the ticks and the reminders of the copy are in a message that only you can see. Before, they took the place of the list's buttons, for everyone.
+- **[A reminder follows its task](/docs/the-task-list/#when-the-list-changes-while-you-edit-it)** — if tasks are added or removed while you choose the date, the reminder still goes to the task you picked.
+- **[The Activity doesn't wait for the channel](/docs/the-task-list/#in-the-activity)** — you can take a list there even while someone is editing it in the channel. Inside, one person at a time still changes a task, and the others see who it is.
+- **[The same for lists of lists](/docs/lists-of-lists/#editing-and-deleting)** — in the channel, two people can open **Edit** at the same time. If the list of lists changed in the meantime, TTM doesn't save, gives you your text back and shows it as it is now.
+- **[More has three sections](/docs/the-task-list/#whats-inside-more)** — **News**, **Guide** and **Actions**. **Unlock** is gone, because there is nothing left to unlock.
+- **[Lists left locked turn back on](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — a list that an earlier version left locked gets its buttons back as soon as someone opens **More**, or at its first change.
+
 ## 2.12.1 — Reminders, nudges and tasks from a message, fixed
 
 Released 2026-12-26
@@ -198,14 +211,14 @@ Released 2026-11-03
 - **Space around groups** — a new option of `/config app`: switch it off and your lists lose the blank lines above and below the tasks that have subtasks, for a more compact list. On by default: see [Space around groups](/docs/configuration/#space-around-groups).
 - **[List appearance is one dropdown](/docs/configuration/#list-appearance)** — **Tips**, **Completed tasks dimmed** and **Space around groups** are now options of the same dropdown in `/config app`: tick the ones you want on.
 - **[The Guide says how to tick a task](/docs/the-task-list/#the-check-selector)** — its first page and the page of the task buttons now say it in bold: to tick or untick a task, every button in the second row must be off.
-- **[A locked list says who is editing it](/docs/the-task-list/#when-the-list-is-locked)** — while someone edits the list, its last line says who, and how to unlock it if it stays locked: **More → Unlock list**. It takes the place of the Tips line and shows even with Tips hidden.
+- **[A locked list says who is editing it](/docs/the-task-list/#when-two-people-edit-the-same-list)** — while someone edits the list, its last line says who, and how to unlock it if it stays locked: **More → Unlock list**. It takes the place of the Tips line and shows even with Tips hidden.
 
 ## 1.2.1 — Tick a task
 
 Released 2026-11-01
 
 - **[The task menu says *Tick a task](/docs/channel-tasks/#the-second-row)*** — with every task button grey, the menu above the buttons says what it is for, instead of showing the list title.
-- **[The forms that lock the list say how to unlock it](/docs/troubleshooting/#i-pressed-cancel-and-the-list-stays-locked)** — **Bulk update** and the form of a task's text end with a line: closing them with **Cancel** or the ✕ leaves the list locked, and **More → Unlock list** unlocks it.
+- **[The forms that lock the list say how to unlock it](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — **Bulk update** and the form of a task's text end with a line: closing them with **Cancel** or the ✕ leaves the list locked, and **More → Unlock list** unlocks it.
 
 ## 1.2.0 — Tips, progress bar, list completed
 
@@ -249,7 +262,7 @@ The first release of Team Tasks Manager by **bitsplitters**. What it brings:
 - **Clean list** removes the completed tasks, after a confirmation that tells you how many they are and what goes with them: see [Clean list](/docs/the-task-list/#clean-list).
 - **Reopen all** brings every completed task back to to-do, and can move the reminders to a new date: see [Reopen all](/docs/the-task-list/#reopen-all).
 - **Seal list** keeps a finished list in the channel as a record without buttons, and **Delete list** removes it permanently: see [What's inside More](/docs/the-task-list/#whats-inside-more).
-- **Unlock list** — a list left locked, because someone closed a form with the ✕, is unlocked from **More**: see [When the list is locked](/docs/the-task-list/#when-the-list-is-locked).
+- **Unlock list** — a list left locked, because someone closed a form with the ✕, is unlocked from **More**: see [When two people edit the same list](/docs/the-task-list/#when-two-people-edit-the-same-list).
 - **Owners** — a task's owner can be one person, one role, or several people who share a role that TTM creates (Premium): see [Owners and tags](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 - **[Only the owner ticks a task](/docs/core-concepts/#who-can-tick-a-task)** — or a member of the owner role, or whoever has *Manage messages* on the channel.
 - **[Every bulk update error at once](/docs/writing-a-list/#when-the-text-cant-be-saved)** — when a bulk update can't be saved, one message lists all the problems.

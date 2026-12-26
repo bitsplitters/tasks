@@ -1,8 +1,8 @@
 ---
 title: "Die Liste im Kanal"
 seoTitle: "Discord-Bot für Checklisten: die geteilte Aufgabenliste"
-description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, während jemand sie bearbeitet."
-fonte: 836e3c62a040
+description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, wenn zwei Personen sie gleichzeitig bearbeiten."
+fonte: 95c2885b1bca
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -21,8 +21,6 @@ Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei R
 Die Liste endet mit einem dünnen **Fortschrittsbalken**: dem Anteil der abgehakten Kästchen, Aufgaben und Unteraufgaben zusammen, in Schritten von 5 %. Er bewegt sich, sobald ein Kästchen abgehakt wird, und ist nur voll, wenn alle es sind. Eine versiegelte Liste behält ihn und zeigt, wo die Liste aufgehört hat.
 
 Über dem Balken hilft eine kleine Zeile allen, die neu sind: *Du weißt nicht, was die Buttons machen? Mehr → Anleitung*. Die **Anleitung** in [Mehr](#whats-inside-more) erklärt jeden Button, ohne Discord zu verlassen. Braucht dein Team sie nicht, blende die **Tipps** in [/config app](/docs/configuration/#tips) aus: Die Zeile verschwindet, der Balken bleibt.
-
-Solange die Liste gesperrt ist, sagt dieselbe Zeile, wer sie bearbeitet und wie man sie entsperrt, auch bei ausgeblendeten Tipps: Siehe [Wenn die Liste gesperrt ist](#when-the-list-is-locked).
 
 Solange die Liste in der [Activity](/docs/activity/) ist, sagt die Zeile es, und **Activity beitreten** ist der einzige Button unter der Liste.
 
@@ -51,7 +49,7 @@ Diese Buttons berühren nie eine einzelne Aufgabe: Sie wirken auf die **ganze Li
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Sammelbearbeitung** | Bearbeitet den Titel und die ganze Liste als Text, in einem Formular. Für den Besitzer, die Tags, die Erinnerung oder den Webhook einer einzelnen Aufgabe nutze die [zweite Reihe](#row-2--acts-on-a-single-task).
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Liste bereinigen** | Entfernt nach einer Bestätigung jede erledigte Aufgabe. |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Alle wieder öffnen** | Setzt jede erledigte Aufgabe wieder auf offen. Du kannst auch ihre Erinnerungen auf ein neues Datum verschieben. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mehr** | Öffnet ein Panel mit den Aktionen, die du seltener brauchst, in zwei Bereichen: **Infos** (die neueste Neuigkeit und die Anleitung in Discord) und **Aktionen** (die Liste klonen, herunterladen, versiegeln oder löschen). Wenn die Liste gesperrt ist, entsperrst du sie hier. Solange der Server eine ungeöffnete Neuigkeit hat, ist **Mehr** animiert. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mehr** | Öffnet ein Panel mit den Aktionen, die du seltener brauchst, in drei Bereichen: **News**, die **Anleitung** in Discord und **Aktionen** (die Liste klonen, herunterladen, versiegeln oder löschen). Solange der Server eine ungeöffnete Neuigkeit hat, ist **Mehr** animiert. |
 
 ### Sammelbearbeitung<img class="inline-ic" src="/icons/edit.png" alt="" />
 
@@ -59,7 +57,7 @@ Diese Buttons berühren nie eine einzelne Aufgabe: Sie wirken auf die **ganze Li
 
 - Personen, Rollen und Kanäle erscheinen mit Namen und Erinnerungsdaten in deiner Zeitzone.
 - Eine Zeile unter dem Text sagt, wie man jemand Neuen hinzufügt: Siehe [Personen, Rollen und Kanäle mit Namen](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- Solange das Formular offen ist, ist die Liste für alle anderen gesperrt.
+- Solange das Formular offen ist, nutzen alle anderen die Liste weiter: Siehe [Wenn zwei Personen dieselbe Liste bearbeiten](#when-two-people-edit-the-same-list).
 
 Lässt sich der Text nicht speichern, zeigt TTM ihn dir mit allen Problemen wieder an: Siehe [Wenn der Text sich nicht speichern lässt](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
@@ -74,12 +72,12 @@ Der Bot fragt dich in einer Nachricht, die nur du sehen kannst: **Wieder öffnen
 ### Was in Mehr steckt<img class="inline-ic" src="/icons/other.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-more">
-  <img alt="Der Zeiger auf Mehr, dem letzten Button der ersten Reihe. Dann das Panel, das nur du siehst: Infos, mit der neuesten Neuigkeit, schon gelesen, und der Anleitung; Aktionen für die Liste Samstagsturnier, mit Klonen, Herunterladen, Versiegeln und Löschen, jeweils mit einer Erklärung und ihrem Button." />
+  <img alt="Der Zeiger auf Mehr, dem letzten Button der ersten Reihe. Dann das Panel, das nur du siehst, in drei Bereichen: News, mit der neuesten Neuigkeit, schon gelesen; Anleitung; und Aktionen für die Liste Samstagsturnier, mit Klonen, Herunterladen, Versiegeln und Löschen, jeweils mit einer Erklärung und ihrem Button." />
 </picture>
 
-Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du seltener brauchst, in einem Panel, das nur du sehen kannst. Es hat zwei Bereiche, zuerst **Infos**, dann **Aktionen**, und zeigt nur die Einträge, die du nutzen kannst:
+Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du seltener brauchst, in einem Panel, das nur du sehen kannst. Es hat drei Bereiche, **News**, **Anleitung** und **Aktionen**, und zeigt nur die Einträge, die du nutzen kannst:
 
-**Infos**
+**News** und **Anleitung**
 
 |  | Button | Was er tut |
 | :---: | :--- | :--- |
@@ -90,48 +88,54 @@ Discord erlaubt fünf Buttons pro Reihe, deshalb stehen die Aktionen, die du sel
 
 |  | Button | Was er tut |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Entsperren** | Nur solange die Liste gesperrt ist. Es zeigt, wer sie bearbeitet, und schaltet die Buttons der Liste für alle wieder ein.
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Klonen** | Klont die Liste in einen anderen Kanal, auch wenn die Liste gesperrt ist.
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Klonen** | Kopiert die Liste in einen anderen Kanal. Siehe [Klon-Optionen](#clone-options). |
 | <img class="inline-ic" src="/icons/download.png" alt="" /> | **Herunterladen** | Eine `.txt`-Datei der Liste, **nur an dich** gesendet. Siehe [Herunterladen](/docs/list-actions/#download). |
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Versiegeln** | Behält eine fertige Liste als Protokoll im Kanal, ohne Buttons oder Menüs. Siehe [Versiegeln](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Löschen** | Löscht die Liste **endgültig**. Siehe [Löschen](/docs/list-actions/#delete). |
 
 **Versiegeln** und **Löschen** brauchen *Nachrichten verwalten* im Kanal: dieselbe Berechtigung, mit der du die Nachricht der Liste von Hand löschen könntest.
 
-Ohne sie fehlen diese zwei Einträge. Anleitung, Liste klonen und Herunterladen gibt es für alle, ebenso Liste entsperren, wenn die Liste gesperrt ist. News gibt es ebenfalls für alle, sobald es eine Neuigkeit gibt.
+Ohne sie fehlen diese zwei Einträge. Anleitung, Klonen und Herunterladen gibt es für alle, ebenso News, sobald es eine Neuigkeit gibt.
 
 ### Klon-Optionen<img class="inline-ic" src="/icons/clone.png" alt="" />
 
-Wenn du in **Mehr** **Klonen** drückst, ersetzen die Klon-Steuerelemente die erste Reihe unter der Liste und das Panel verlinkt dich auf die Liste:
+**Klonen** in **Mehr** öffnet eine Nachricht, die nur du sehen kannst. Die Liste behält währenddessen ihre Buttons, für dich und für alle anderen. In der Nachricht wählst du:
 
-- **Liste erstellen**: startet das Klonen in den Kanal, den du im Dropdown gewählt hast.
-- **Auswahloption**: behält die Haken im Klon oder nicht.
-- **Erinnerungsoption**: behält die Erinnerungen im Klon oder nicht.
-- **Verlassen**: geht zum Listen-Panel zurück, wie es war. Hat jemand die Liste bearbeitet, bleibt sie gesperrt.
+- **Den Kanal**, im Menü: Textkanäle und Sprachkanäle. Sobald du einen wählst, geht der erste Button <img class="inline-ic" src="/icons/clone.png" alt="" /> an und trägt seinen Namen. Drücke ihn, um die Liste dorthin zu klonen.
+- **Die Haken**, mit dem Kästchen <img class="inline-ic" src="/icons/ce_white.png" alt="" />: im Klon behalten oder nicht.
+- **Die Erinnerungen**, mit der Glocke <img class="inline-ic" src="/icons/alertW.png" alt="" />: im Klon behalten oder nicht. Die Glocke gibt es nur, wenn die Liste Erinnerungen hat.
 
-Das Dropdown bietet Textkanäle und Sprachkanäle an. Was ein Klon behält und die Grenzen deines Tarifs: [Klonen](/docs/list-actions/#clone).
+Was ein Klon behält und die Grenzen deines Tarifs: [Klonen](/docs/list-actions/#clone).
 
 ## Reihe 2: wirkt auf eine einzelne Aufgabe
 
 Die zweite Reihe hat fünf Buttons (Anstupser, Besitzer, Tag, Erinnerung und Webhook). Besitzer, Tag, Erinnerung und Webhook sind Schalter mit drei Zuständen: aus, bearbeiten oder löschen; der Anstupser hat nur aus und an. Schalte einen ein und wähle dann die Aufgabe. Um den Text einer Aufgabe zu ändern oder zu löschen, nimm **Sammelbearbeitung** (erste Reihe). Jeder Button, seine Formulare und seine Menüs: [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
 
-## Wenn die Liste gesperrt ist
+## Wenn zwei Personen dieselbe Liste bearbeiten
 
-<picture class="screen-steps" data-schermata="list-locked">
-  <img alt="Die Liste Samstagsturnier, während Sam sie bearbeitet, so wie alle anderen sie sehen. Ihre letzte Zeile steht an der Stelle der Tipps-Zeile: 🔒 @Sam bearbeitet gerade die Liste. Bleibt sie gesperrt? Mehr → Entsperren. Unter der Liste sind das Abhak-Menü und alle Buttons außer Mehr abgeblendet." />
-</picture>
+An den beiden Orten funktioniert es unterschiedlich. **Im Kanal wird die Liste nie gesperrt**: Alle nutzen sie weiter, während du sie bearbeitest. **In der Activity ändert immer nur eine Person** eine Aufgabe, und die anderen warten, bis sie an der Reihe sind.
 
-TTM sperrt die Liste, solange jemand sie bearbeitet:
+|  | Im Kanal | In der Activity |
+| :--- | :--- | :--- |
+| **Während jemand bearbeitet** | Die anderen nutzen die ganze Liste weiter: Haken, Menüs und Buttons. | Für die anderen ist diese Aufgabe gesperrt, bei **Liste bearbeiten** die ganze Liste. Sie sehen, wer gerade bearbeitet. |
+| **Zwei Personen an derselben Aufgabe** | Beide können sie ändern. Wer als Zweites speichert, entscheidet, was bleibt. | Die zweite wartet, bis die erste fertig ist. |
+| **Wie die Sperre endet** | Es gibt keine Sperre. | Von selbst: wenn diese Person speichert oder abbricht, nach 30 Sekunden ohne Berührung oder wenn sie geht. |
 
-- in der **Sammelbearbeitung**;
-- im Formular für den Text einer Aufgabe;
-- in einem Erinnerungsformular.
+Der Grund liegt darin, wie Discord funktioniert. Es teilt dem Bot nicht mit, wenn jemand ein Formular schließt, ohne es abzusenden. Im Kanal bliebe eine Sperre deshalb für alle bestehen. Die Activity ist eine eigene Seite und sagt TTM, wenn jemand aufhört oder geht.
 
-Für alle anderen gehen dann aus: das Abhak-Menü, der Activity-Button, **Sammelbearbeitung**, **Liste bereinigen**, **Alle wieder öffnen** und die Aufgaben-Buttons. **Mehr** bleibt an, mit **Klonen** darin. **Mehr** zeigt, wer bearbeitet, und eine gesperrte Liste lässt sich von dort nicht versiegeln oder löschen.
+### Im Kanal
 
-Auch die letzte Zeile der Liste sagt es: *🔒 @name bearbeitet gerade die Liste. Bleibt sie gesperrt? Mehr → Entsperren*. Sie tritt an die Stelle der Tipps-Zeile und erscheint auch, wenn dein Server die Tipps ausblendet.
+Während du in der **Sammelbearbeitung** schreibst oder das Datum einer Erinnerung wählst, arbeiten die anderen weiter an der Liste. Wenn du die **Sammelbearbeitung** speicherst, führt TTM beides zusammen: deinen Text und die Haken, Besitzer, Tags, Erinnerungen und Webhooks, die sich in der Zwischenzeit geändert haben.
 
-Das Formular zu speichern entsperrt die Liste. Es mit **Abbrechen** oder mit dem ✕ zu schließen entsperrt sie nicht, weil Discord es dem Bot nicht mitteilt: **Sammelbearbeitung** und das Formular für den Text einer Aufgabe sagen es in ihrer letzten Zeile. Dann kann jeder die Liste entsperren: Öffne **Mehr** und drücke **Entsperren** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
+TTM fragt dich nur, wenn es nicht beides behalten kann, weil jemand eine Aufgabe geändert hat, die du auch geändert hast, oder Aufgaben hinzugefügt, entfernt oder umgeschrieben hat. Dann wird noch nichts gespeichert: Eine Nachricht, die nur du sehen kannst, sagt, wer die Liste aktualisiert hat, zeigt den Text, den du geschrieben hast, und bietet drei Möglichkeiten an:
+
+- **Überschreiben**: speichert deinen Text. Die Aktualisierungen, die in der Zwischenzeit gemacht wurden, gehen verloren.
+- **Neu laden**: öffnet die **Sammelbearbeitung** mit der aktualisierten Liste wieder. Dein Text bleibt in der Nachricht, zum Kopieren.
+- **Abbrechen**: lässt die Liste, wie sie ist, mit den Aktualisierungen.
+
+### In der Activity
+
+Ab deiner ersten Änderung gehört eine Aufgabe dir, bis du speicherst oder abbrichst, und die anderen erfahren, wer sie bearbeitet. Was wartet und wie lange: [Wer bearbeitet was](/docs/activity-list/#who-is-editing-what).
 
 ## Grenzen und Sonderfälle
 
@@ -145,23 +149,13 @@ Das Formular zu speichern entsperrt die Liste. Es mit **Abbrechen** oder mit dem
 - Die Fußzeile des Panels zeigt die Zeile über ungelesene Neuigkeiten nicht: Die Neuigkeit steht schon ganz oben.
 - Auch der Button **Mehr** unter der Liste ist animiert, solange der Server eine Neuigkeit hat, die niemand geöffnet hat. Sobald jemand auf dem Server sie öffnet, steht der Button wieder still, aber erst bei der nächsten Aktion auf jeder Liste: Bis dahin behält eine Liste ihre Animation. Wenn du **Mehr** lieber immer ruhig hast, schalte [Hinweis auf Neuigkeiten](/docs/configuration/#news-notification) in `/config app` aus: Die Neuigkeit bleibt oben im Panel.
 
-### Gesperrte Listen
-
-- Die Erwähnung zeigt den Namen und benachrichtigt niemanden. Wenn die Liste entsperrt wird, kommt die Tipps-Zeile zurück, falls dein Server sie zeigt.
-- Die Liste zu sperren schaltet auch **Besitzer**, **Tag** und **Webhook** aus, wenn einer davon an war: Öffne ihn über seinen Button neu, wenn du ihn brauchst.
-- Ein Admin kann eine gesperrte Liste trotzdem über [`/config lists`](/docs/config-lists/) versiegeln, löschen oder regenerieren. Passiert das, während du bearbeitest, wird deine Änderung nicht gespeichert. Der Bot sagt es dir und gibt dir den Text zurück, den du geschrieben hast.
-
 ### Wenn sich die Liste ändert, während du sie bearbeitest
 
-Jemand hat vielleicht eine Aktion begonnen, bevor du die Liste gesperrt hast: eine Erinnerung oder den Text einer Aufgabe. Wenn die Person fertig ist, wird ihre Änderung übernommen, aber die Liste bleibt für dich gesperrt. **Mehr** sagt dann, wer sie in der Zwischenzeit aktualisiert hat.
-
-Wenn du die **Sammelbearbeitung** speicherst, prüft TTM, ob die Liste noch die ist, die du geöffnet hast. Hat sie sich geändert, wird noch nichts gespeichert. Eine Nachricht, die nur du sehen kannst, sagt es, zeigt den Text, den du geschrieben hast, und bietet drei Möglichkeiten an:
-
-- **Überschreiben**: speichert deinen Text. Die Aktualisierungen, die in der Zwischenzeit gemacht wurden, gehen verloren.
-- **Neu laden**: öffnet die **Sammelbearbeitung** mit der aktualisierten Liste wieder. Dein Text bleibt in der Nachricht, zum Kopieren.
-- **Abbrechen**: lässt die Liste, wie sie ist, mit den Aktualisierungen, und entsperrt sie.
-
-Wird die Liste gesperrt oder versiegelt, bevor du Bereinigen oder Wieder öffnen bestätigst, ändert sich nichts. Der Bot sagt es dir: *Diese Liste lässt sich gerade nicht ändern: Jemand bearbeitet sie, oder sie wurde versiegelt.*
+- TTM behält die Aktualisierungen der anderen nur dann ohne Nachfrage, wenn sie den Titel und den Text der Aufgaben gelassen haben, wie sie waren. Hat jemand eine Aufgabe hinzugefügt, entfernt, verschoben oder umgeschrieben, zum Beispiel mit **Liste bereinigen** oder aus einer Nachricht, fragt es nach.
+- Die Nachricht nennt die Person, die die Liste zuletzt aktualisiert hat. Weiß TTM es nicht, zum Beispiel weil es in der Zwischenzeit neu gestartet ist, sagt sie nur, dass die Liste aktualisiert wurde.
+- Wird die Liste versiegelt, gelöscht oder in die Activity gebracht, während du schreibst, wird nichts gespeichert. Der Bot sagt es dir und gibt dir den Text zurück, den du geschrieben hast.
+- Eine Erinnerung folgt ihrer Aufgabe: Werden andere Aufgaben hinzugefügt oder entfernt, während du das Datum wählst, geht sie trotzdem an die Aufgabe, die du gewählt hast. Wurde diese Aufgabe erledigt oder entfernt oder hat sich ihre Erinnerung geändert, wird deine nicht gespeichert, und TTM sagt dir, warum.
+- Wird die Liste versiegelt, bevor du **Liste bereinigen** oder **Alle wieder öffnen** bestätigst, ändert sich nichts, und TTM sagt es dir.
 
 ## Wie es weitergeht
 

@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Häufige Fragen: schnelle Antworten auf die häufigsten Probleme, jeweils mit einem Link zur Seite, die sie ausführlich erklärt."
-fonte: 7f3f6c303cf5
+fonte: 44ecb0b479b9
 ---
 
 Such dir unten das Problem heraus, das du hast. Jede Antwort ist kurz und verweist auf die Seite, die sie ausführlich erklärt. Die Probleme sind nach Ort aufgeteilt: [im Kanal](#in-the-channel) und [in der Activity](#in-the-activity).
@@ -20,15 +20,19 @@ Prüfe diese Punkte, in dieser Reihenfolge:
 
 - **Ein Button in der zweiten Reihe ist blau oder rot.** Klicke ihn so oft, bis er aus ist. Solange ein Button aktiv ist, wendet die Auswahl einer Aufgabe die Aktion dieses Buttons an. Siehe [Das Abhak-Menü](/docs/the-task-list/#the-check-selector).
 - **Die Aufgabe hat einen Besitzer.** Nur der Besitzer, die Mitglieder der Besitzerrolle und alle mit *Nachrichten verwalten* im Kanal können sie abhaken. Siehe [Wer eine Aufgabe abhaken darf](/docs/core-concepts/#who-can-tick-a-task).
-- **Das Menü ist deaktiviert.** Jemand bearbeitet die Liste, sie ist also gesperrt: Siehe unten [Ich habe Abbrechen gedrückt und die Liste bleibt gesperrt](#i-pressed-cancel-and-the-list-stays-locked).
+- **Das Menü ist deaktiviert.** Eine frühere Version von TTM hat die Liste gesperrt gelassen: Siehe unten [Die Buttons unter der Liste sind aus](#the-buttons-under-the-list-are-off).
 - **Der Bot sagt *Du darfst diese Funktion auf diesem Server nicht verwenden*.** Dein Server hat seine Berechtigungen synchronisiert und die Liste ist für dich schreibgeschützt. Frag einen Admin und siehe [Berechtigungen synchronisieren](/docs/configuration/#sync-permissions).
 - **Die Beta ist vorbei und dein Server hat den Free-Tarif.** Wenn alle Plätze deines Tarifs belegt sind, lehnt eine Liste außerhalb dieser Plätze das Abhaken ab.
 
   Eine Liste, die während der Beta erstellt wurde, ist die Ausnahme: Ihre Aufgaben lassen sich weiter abhaken. Siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work) und [Was eine Beta-Liste behält](/docs/beta/#what-a-beta-list-keeps).
 
-### Ich habe Abbrechen gedrückt und die Liste bleibt gesperrt
+### Die Buttons unter der Liste sind aus
 
-TTM sperrt eine Liste, solange jemand sie bearbeitet. Das Schließen des Formulars mit **Abbrechen** oder mit dem ✕ entsperrt sie nicht, weil Discord es dem Bot nicht mitteilt. Jeder kann sie entsperren: Öffne **Mehr** unter der Liste und drücke **Entsperren** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked).
+Früher hat TTM eine Liste im Kanal gesperrt, während jemand sie bearbeitet hat. Das passiert nicht mehr, aber bei einer damals gesperrten Liste können die Buttons noch aus sein. Öffne **Mehr** <img class="inline-ic" src="/icons/other.png" alt="" /> unter der Liste, und sie gehen wieder an. Die erste Änderung an der Liste bewirkt dasselbe.
+
+Stehen unter der Liste die Steuerelemente eines Klons statt ihrer Buttons, drücke ein beliebiges davon: Die Buttons kommen zurück.
+
+So funktioniert es jetzt: [Wenn zwei Personen dieselbe Liste bearbeiten](/docs/the-task-list/#when-two-people-edit-the-same-list).
 
 ### Meine Tags oder mein Besitzer wurden nicht gespeichert
 
@@ -61,7 +65,7 @@ Die Daten der Liste sind noch in TTM und ihre Erinnerungen kommen weiter an. Fü
 Prüfe diese Punkte, in dieser Reihenfolge:
 
 - **Der erste Button unter der Liste ist noch Liste klonen.** Die Liste wurde gepostet, bevor die Activity kam: Sie bekommt den Activity-Button, sobald sie sich das nächste Mal ändert.
-- **Der Activity-Button ist aus.** Jemand bearbeitet die Liste im Kanal. Der Button geht an, wenn die Liste entsperrt wird: Siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked).
+- **Der Activity-Button ist aus.** Eine frühere Version von TTM hat die Liste gesperrt gelassen: Siehe [Die Buttons unter der Liste sind aus](#the-buttons-under-the-list-are-off).
 - **Der Bot sagt, du brauchst *Aktivitäten verwenden*.** Das ist eine Discord-Berechtigung im Kanal, und ein Serveradministrator aktiviert sie dir unter *Berechtigungen* des Kanals.
 - **Der Bot sagt *Ich sehe die Activity noch nicht*.** Deine Discord-App unterstützt die Activity vielleicht nicht. Aktualisiere sie oder probiere ein anderes Gerät.
 

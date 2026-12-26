@@ -1,8 +1,8 @@
 ---
 title: "La liste dans le salon"
 seoTitle: "Bot Discord de checklist : la liste de tâches partagée"
-description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe pendant que quelqu'un la modifie."
-fonte: 836e3c62a040
+description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe quand deux personnes la modifient en même temps."
+fonte: 95c2885b1bca
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
@@ -21,8 +21,6 @@ Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deu
 La liste se termine par une fine **barre de progression** : la part de cases cochées, tâches et sous-tâches confondues, par pas de 5 %. Elle bouge dès qu'une case est cochée, et elle n'est pleine que quand toutes les cases le sont. Une liste scellée la garde, et elle montre où en était la liste à la fin.
 
 Au-dessus de la barre, une petite ligne aide qui débute : *Tu ne sais pas à quoi servent les boutons ? Autre → Guide*. **Guide**, dans [Autre](#whats-inside-more), explique chaque bouton sans quitter Discord. Si ton équipe n'en a pas besoin, masque les **Astuces** dans [/config app](/docs/configuration/#tips) : la ligne disparaît, la barre reste.
-
-Tant que la liste est verrouillée, la même ligne dit qui la modifie et comment la déverrouiller, même avec les Astuces masquées : voir [Quand la liste est verrouillée](#when-the-list-is-locked).
 
 Tant que la liste est dans l'[Activity](/docs/activity/), la ligne le dit, et **Rejoindre l'Activity** est le seul bouton sous la liste.
 
@@ -51,7 +49,7 @@ Ces boutons ne touchent jamais une seule tâche : ils agissent sur la **liste e
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Mise à jour<br>groupée** | Modifie le titre et toute la liste sous forme de texte, dans un seul formulaire. Pour le propriétaire, les tags, le rappel ou le webhook d'une seule tâche, utilise la [deuxième rangée](#row-2--acts-on-a-single-task).
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Nettoyer la liste** | Retire toutes les tâches terminées, après une confirmation. |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Tout rouvrir** | Remet à faire toutes les tâches terminées. Tu peux aussi déplacer leurs rappels à une nouvelle date. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Autre** | Ouvre un panneau avec les actions dont tu as moins souvent besoin, en deux sections : **Infos** (la dernière nouveauté et le guide dans Discord) et **Actions** (cloner, télécharger, sceller ou supprimer la liste). Quand la liste est verrouillée, c'est ici que tu la déverrouilles. Tant que le serveur a une nouveauté non ouverte, **Autre** est animé. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Autre** | Ouvre un panneau avec les actions dont tu as moins souvent besoin, en trois sections : **News**, le **Guide** dans Discord et **Actions** (cloner, télécharger, sceller ou supprimer la liste). Tant que le serveur a une nouveauté non ouverte, **Autre** est animé. |
 
 ### Mise à jour groupée<img class="inline-ic" src="/icons/edit.png" alt="" />
 
@@ -59,7 +57,7 @@ Ces boutons ne touchent jamais une seule tâche : ils agissent sur la **liste e
 
 - Les personnes, les rôles et les salons s'affichent par leur nom, et les dates de rappel dans ton fuseau horaire.
 - Une ligne sous le texte explique comment ajouter quelqu'un de nouveau : voir [Personnes, rôles et salons par leur nom](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- Tant que le formulaire est ouvert, la liste est verrouillée pour tous les autres.
+- Tant que le formulaire est ouvert, tous les autres continuent d'utiliser la liste : voir [Quand deux personnes modifient la même liste](#when-two-people-edit-the-same-list).
 
 Si le texte ne peut pas être enregistré, TTM te le montre de nouveau avec chaque problème : voir [Quand le texte ne peut pas être enregistré](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
@@ -74,12 +72,12 @@ Le bot te pose la question dans un message que toi seul peux voir : **Rouvrir**
 ### Ce qu'il y a dans Autre<img class="inline-ic" src="/icons/other.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-more">
-  <img alt="Le pointeur sur Autre, le dernier bouton de la première rangée. Puis le panneau que toi seul peux voir : Infos, avec la dernière nouveauté, déjà lue, et le Guide ; Actions sur la liste Tournoi du samedi, avec Cloner, Télécharger, Sceller et Supprimer, chacune avec ce qu'elle fait et son bouton." />
+  <img alt="Le pointeur sur Autre, le dernier bouton de la première rangée. Puis le panneau que toi seul peux voir, en trois sections : News, avec la dernière nouveauté, déjà lue ; Guide ; et Actions sur la liste Tournoi du samedi, avec Cloner, Télécharger, Sceller et Supprimer, chacune avec ce qu'elle fait et son bouton." />
 </picture>
 
-Discord autorise cinq boutons par rangée, donc les actions dont tu as moins souvent besoin se trouvent dans un panneau que toi seul peux voir. Il a deux sections, **Infos** d'abord, puis **Actions**, et n'affiche que les entrées que tu peux utiliser :
+Discord autorise cinq boutons par rangée, donc les actions dont tu as moins souvent besoin se trouvent dans un panneau que toi seul peux voir. Il a trois sections, **News**, **Guide** et **Actions**, et n'affiche que les entrées que tu peux utiliser :
 
-**Infos**
+**News** et **Guide**
 
 |  | Bouton | Ce qu'il fait |
 | :---: | :--- | :--- |
@@ -90,48 +88,54 @@ Discord autorise cinq boutons par rangée, donc les actions dont tu as moins sou
 
 |  | Bouton | Ce qu'il fait |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Déverrouiller** | Seulement quand la liste est verrouillée. Il montre qui la modifie et réactive les boutons de la liste pour tout le monde.
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Cloner** | Clone la liste dans un autre salon, même quand elle est verrouillée.
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Cloner** | Copie la liste dans un autre salon. Voir [Options de clonage](#clone-options). |
 | <img class="inline-ic" src="/icons/download.png" alt="" /> | **Télécharger** | Un fichier `.txt` de la liste, envoyé **à toi seul**. Voir [Télécharger](/docs/list-actions/#download). |
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Sceller** | Garde dans le salon une liste terminée comme compte rendu, sans boutons ni menus. Voir [Sceller](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Supprimer** | Supprime la liste **définitivement**. Voir [Supprimer](/docs/list-actions/#delete). |
 
 **Sceller** et **Supprimer** demandent *Gérer les messages* sur le salon : la même permission qui te permet de supprimer à la main le message de la liste.
 
-Sans elle, ces deux entrées ne sont pas là. Guide, Cloner la liste et Télécharger sont là pour tout le monde, et Déverrouiller la liste aussi quand la liste est verrouillée. News est là pour tout le monde aussi, tant qu'il y a une nouveauté.
+Sans elle, ces deux entrées ne sont pas là. Guide, Cloner et Télécharger sont là pour tout le monde, et News aussi, tant qu'il y a une nouveauté.
 
 ### Options de clonage<img class="inline-ic" src="/icons/clone.png" alt="" />
 
-Quand tu appuies sur **Cloner** dans **Autre**, les commandes de clonage remplacent la première rangée sous la liste, et le panneau te renvoie vers la liste :
+**Cloner**, dans **Autre**, ouvre un message que toi seul peux voir. Pendant ce temps, la liste garde ses boutons, pour toi et pour tous les autres. Dans le message, tu choisis :
 
-- **Créer la liste** : lance le clonage dans le salon choisi dans le menu déroulant.
-- **Option de sélection** : garde les cases cochées dans le clone, ou non.
-- **Option de rappel** : garde les rappels dans le clone, ou non.
-- **Quitter** : revient au panneau de la liste tel qu'il était. Si quelqu'un modifiait la liste, elle reste verrouillée.
+- **Le salon**, dans le menu : salons textuels et salons vocaux. Dès que tu en choisis un, le premier bouton <img class="inline-ic" src="/icons/clone.png" alt="" /> s'allume et prend son nom. Appuie dessus pour y cloner la liste.
+- **Les cases cochées**, avec la case <img class="inline-ic" src="/icons/ce_white.png" alt="" /> : garde-les dans le clone, ou non.
+- **Les rappels**, avec la cloche <img class="inline-ic" src="/icons/alertW.png" alt="" /> : garde-les dans le clone, ou non. La cloche n'est là que si la liste a des rappels.
 
-Le menu déroulant propose les salons textuels et les salons vocaux. Ce que garde un clone, et les limites de ton offre : [Cloner](/docs/list-actions/#clone).
+Ce que garde un clone, et les limites de ton offre : [Cloner](/docs/list-actions/#clone).
 
 ## Rangée 2 : agit sur une seule tâche
 
 La deuxième rangée a cinq boutons (Wizz, Propriétaire, Tag, Rappel et Webhook). Propriétaire, Tag, Rappel et Webhook sont des interrupteurs à trois états : éteint, modifier ou supprimer ; le Wizz n'a que éteint et allumé. Allume-en un, puis choisis la tâche. Pour changer ou supprimer le texte d'une tâche, utilise **Mise à jour groupée** (première rangée). Chaque bouton, ses formulaires et ses menus : [Modifier une tâche dans le salon](/docs/channel-tasks/).
 
-## Quand la liste est verrouillée
+## Quand deux personnes modifient la même liste
 
-<picture class="screen-steps" data-schermata="list-locked">
-  <img alt="La liste Tournoi du samedi pendant que Sam la modifie, telle que tous les autres la voient. Sa dernière ligne, à la place de celle des Astuces, dit : 🔒 @Sam modifie la liste. Elle est restée verrouillée ? Autre → Déverrouiller. Sous la liste, le menu de cochage et tous les boutons sauf Autre sont atténués." />
-</picture>
+Cela fonctionne différemment aux deux endroits. **Dans le salon, la liste n'est jamais verrouillée** : tout le monde continue de l'utiliser pendant que tu la modifies. **Dans l'Activity, une seule personne à la fois** modifie une tâche, et les autres attendent leur tour.
 
-TTM verrouille la liste pendant que quelqu'un la modifie :
+|  | Dans le salon | Dans l'Activity |
+| :--- | :--- | :--- |
+| **Pendant que quelqu'un modifie** | Les autres continuent d'utiliser toute la liste : cases, menus et boutons. | Cette tâche est verrouillée pour les autres, et toute la liste pendant **Modifier la liste**. Ils voient qui modifie. |
+| **Deux personnes sur la même tâche** | Les deux peuvent la modifier. Qui enregistre en second choisit ce qui reste. | La seconde attend que la première ait fini. |
+| **Comment se lève le verrou** | Il n'y a pas de verrou. | Tout seul : quand cette personne enregistre ou annule, après 30 secondes sans toucher à rien, ou quand elle part. |
 
-- dans **Mise à jour groupée** ;
-- dans le formulaire du texte d'une tâche ;
-- dans un formulaire de rappel.
+La raison tient au fonctionnement de Discord. Il ne dit pas au bot quand quelqu'un ferme un formulaire sans l'envoyer. Dans le salon, un verrou resterait donc en place pour tout le monde. L'Activity est une page à part : elle dit à TTM quand quelqu'un s'arrête ou s'en va.
 
-Pour tous les autres, ceci est désactivé : le menu de cochage, le bouton Activity, **Mise à jour groupée**, **Nettoyer la liste**, **Tout rouvrir** et les boutons de tâche. **Autre** reste actif, avec **Cloner** dedans. **Autre** montre qui modifie, et une liste verrouillée ne peut pas être scellée ni supprimée depuis là.
+### Dans le salon
 
-La dernière ligne de la liste le dit aussi : *🔒 @nom modifie la liste. Elle est restée verrouillée ? Autre → Déverrouiller*. Elle prend la place de la ligne des Astuces, et elle s'affiche même quand ton serveur masque les Astuces.
+Pendant que tu écris dans **Mise à jour groupée**, ou que tu choisis la date d'un rappel, les autres continuent de travailler sur la liste. Quand tu enregistres **Mise à jour groupée**, TTM réunit les deux : ton texte, et les cases, propriétaires, tags, rappels et webhooks qui ont changé entre-temps.
 
-Enregistrer le formulaire déverrouille la liste. Le fermer avec **Annuler** ou avec la ✕ ne le fait pas, parce que Discord ne le dit pas au bot : **Mise à jour groupée** et le formulaire du texte d'une tâche le disent dans leur dernière ligne. N'importe qui peut alors déverrouiller la liste : ouvre **Autre** et appuie sur **Déverrouiller** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
+Il ne te demande de choisir que s'il ne peut pas garder les deux, parce que quelqu'un a modifié une tâche que tu as modifiée aussi, ou a ajouté, retiré ou réécrit des tâches. Rien n'est encore enregistré à ce moment-là : un message que toi seul peux voir dit qui a mis à jour la liste, te montre le texte que tu avais écrit et propose trois choix :
+
+- **Écraser** : enregistre ton texte. Les mises à jour faites entre-temps sont perdues.
+- **Recharger** : rouvre **Mise à jour groupée** avec la liste mise à jour. Ton texte reste dans le message, pour que tu le copies.
+- **Annuler** : garde la liste telle qu'elle est, avec les mises à jour.
+
+### Dans l'Activity
+
+Dès ta première modification, une tâche est à toi jusqu'à ce que tu enregistres ou annules, et les autres apprennent qui la modifie. Ce qui attend, et combien de temps : [Qui modifie quoi](/docs/activity-list/#who-is-editing-what).
 
 ## Limites et cas particuliers
 
@@ -145,23 +149,13 @@ Enregistrer le formulaire déverrouille la liste. Le fermer avec **Annuler** ou 
 - Le pied de page du panneau n'affiche pas la ligne sur les nouveautés non lues : la nouveauté est déjà en haut.
 - Le bouton **Autre** sous la liste s'anime aussi, tant que le serveur a une nouveauté que personne n'a ouverte. Dès que quelqu'un du serveur l'ouvre, le bouton s'arrête, mais seulement à la prochaine action sur chaque liste : d'ici là, une liste garde son animation. Si tu préfères **Autre** toujours immobile, désactive [Notification des nouveautés](/docs/configuration/#news-notification) dans `/config app` : la nouveauté reste en haut du panneau.
 
-### Listes verrouillées
-
-- La mention montre le nom et ne prévient personne. Quand la liste est déverrouillée, la ligne des Astuces revient, si ton serveur l'affiche.
-- Verrouiller la liste désactive aussi **Propriétaire**, **Tag** et **Webhook** si l'un d'eux était actif : rouvre-le depuis son bouton quand tu en as besoin.
-- Un administrateur peut quand même sceller, supprimer ou régénérer une liste verrouillée depuis [`/config lists`](/docs/config-lists/). Si cela arrive pendant que tu modifies, ta modification n'est pas enregistrée. Le bot te le dit et te rend le texte que tu avais écrit.
-
 ### Quand la liste change pendant que tu la modifies
 
-Quelqu'un a peut-être commencé une action avant que tu verrouilles la liste : un rappel, ou le texte d'une tâche. Quand cette personne a fini, sa modification s'applique, mais la liste reste verrouillée pour toi. **Autre** dit alors qui l'a mise à jour entre-temps.
-
-Quand tu enregistres **Mise à jour groupée**, TTM vérifie que la liste est toujours celle que tu avais ouverte. Si elle a changé, rien n'est encore enregistré. Un message que toi seul peux voir le dit, te montre le texte que tu avais écrit et propose trois choix :
-
-- **Écraser** : enregistre ton texte. Les mises à jour faites entre-temps sont perdues.
-- **Recharger** : rouvre **Mise à jour groupée** avec la liste mise à jour. Ton texte reste dans le message, pour que tu le copies.
-- **Annuler** : garde la liste telle qu'elle est, avec les mises à jour, et la déverrouille.
-
-Si la liste est verrouillée ou scellée avant que tu confirmes Nettoyer ou Rouvrir, rien ne change. Le bot te le dit : *Cette liste ne peut pas être modifiée pour le moment*.
+- TTM garde les mises à jour des autres sans rien demander seulement s'ils ont laissé le titre et le texte des tâches tels quels. Si quelqu'un a ajouté, retiré, déplacé ou réécrit une tâche, par exemple avec **Nettoyer la liste** ou depuis un message, il te pose la question.
+- Le message nomme la dernière personne qui a mis à jour la liste. Quand TTM ne le sait pas, par exemple parce qu'il a redémarré entre-temps, il dit seulement que la liste a été mise à jour.
+- Si la liste est scellée, supprimée ou emmenée dans l'Activity pendant que tu écris, rien n'est enregistré. Le bot te le dit et te rend le texte que tu avais écrit.
+- Un rappel suit sa tâche : si d'autres tâches sont ajoutées ou retirées pendant que tu choisis la date, il va quand même à celle que tu avais choisie. Si cette tâche a été terminée ou retirée, ou si son rappel a changé, le tien n'est pas enregistré et TTM te dit pourquoi.
+- Si la liste est scellée avant que tu confirmes **Nettoyer la liste** ou **Tout rouvrir**, rien ne change, et TTM te le dit.
 
 ## Et ensuite
 

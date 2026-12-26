@@ -2,10 +2,10 @@
 title: "L'Activity"
 seoTitle: "Une liste de tâches en Activity Discord"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: a267be8fb6a4
+fonte: 78aa7cb8b30b
 ---
 
-L'**Activity** ouvre une liste dans une fenêtre à l'intérieur de Discord, sur ordinateur et sur mobile. Plusieurs personnes travaillent dessus en même temps et voient chaque changement en direct. Quand la dernière personne part, la liste retourne dans son salon avec un récapitulatif de ce qui a changé. Elle parle la langue de ton Discord si TTM la parle, l'anglais sinon.
+L'**Activity** ouvre une liste dans une fenêtre à l'intérieur de Discord, sur ordinateur et sur mobile. Plusieurs personnes travaillent dessus en même temps, une seule à la fois sur la même tâche, et voient chaque changement en direct. Quand la dernière personne part, la liste retourne dans son salon avec un récapitulatif de ce qui a changé. Elle parle la langue de ton Discord si TTM la parle, l'anglais sinon.
 
 Cette page parle de l'entrée et de la sortie. Comment tu travailles sur la liste une fois dedans : [Travailler sur une liste dans l'Activity](/docs/activity-list/).
 
@@ -56,7 +56,7 @@ Quand tu pars du **Lanceur d'applications** ou d'un **appel vocal** (voir [Quatr
 
   Le récapitulatif qui la suit dans le salon commence par sa création, et peut mentionner les propriétaires de ses tâches : voir [Quand une liste est créée](/docs/configuration/#when-a-list-is-created). Les fichiers s'importent avec `/creer-liste`, dans le salon.
 - **En ce moment dans l'Activity** : les listes déjà ouvertes, et qui est en train de les modifier. Touches-en une pour la rejoindre.
-- **Dans le salon** : les listes, les plus récentes d'abord. Quand le salon a des listes de listes, cette partie se divise en deux : d'abord **Listes de listes**, par titre, puis **Listes de tâches**. Chaque ligne montre ce qui est fait, avec l'icône au début et les tâches faites à la fin. Touche une liste pour la lire, puis **Emmener dans l'Activity**, qui attend tant que quelqu'un la modifie dans le salon. Une liste de listes s'ouvre en lecture seule, avec **Modifier** pour l'organiser : voir [Liste de listes dans l'Activity](/docs/activity-lists-of-lists/).
+- **Dans le salon** : les listes, les plus récentes d'abord. Quand le salon a des listes de listes, cette partie se divise en deux : d'abord **Listes de listes**, par titre, puis **Listes de tâches**. Chaque ligne montre ce qui est fait, avec l'icône au début et les tâches faites à la fin. Touche une liste pour la lire, puis **Emmener dans l'Activity**. Une liste de listes s'ouvre en lecture seule, avec **Modifier** pour l'organiser : voir [Liste de listes dans l'Activity](/docs/activity-lists-of-lists/).
 
 Le bouton **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" />, en haut à gauche de chaque liste, te ramène là.
 
@@ -65,7 +65,7 @@ En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src
 ## Retour dans le salon
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="La liste dans l'Activity, avec le pointeur sur Quitter, le dernier bouton de la première rangée. Puis la fenêtre Quitter l'Activity : Une autre personne travaille sur la liste avec toi. Tu peux sortir de ton côté et laisser les autres continuer, ou ramener la liste dans le salon pour tout le monde. Dessous, ce qui reste dans le salon : Cloner, Télécharger, Sceller, Supprimer, Déverrouiller et l'import depuis un fichier. En bas, Ramener dans le salon pour tous et, en bleu, Partir sans les autres." />
+  <img alt="La liste dans l'Activity, avec le pointeur sur Quitter, le dernier bouton de la première rangée. Puis la fenêtre Quitter l'Activity : Une autre personne travaille sur la liste avec toi. Tu peux sortir de ton côté et laisser les autres continuer, ou ramener la liste dans le salon pour tout le monde. Dessous, ce qui reste dans le salon : Cloner, Télécharger, Sceller, Supprimer et l'import depuis un fichier. En bas, Ramener dans le salon pour tous et, en bleu, Partir sans les autres." />
 </picture>
 
 **Quitter** ramène la liste quand tu es seul. Avec d'autres personnes, tu choisis :
@@ -79,7 +79,7 @@ Ensuite, un **récapitulatif** suit, une ligne par changement avec la personne q
 
 ## Ce qui reste dans le salon
 
-**Cloner**, **Télécharger**, **Sceller**, **Supprimer**, **Déverrouiller** et l'import depuis un fichier : voir [Actions sur la liste](/docs/list-actions/). Dans l'Activity, une liste se déverrouille toute seule.
+**Cloner**, **Télécharger**, **Sceller**, **Supprimer** et l'import depuis un fichier : voir [Actions sur la liste](/docs/list-actions/).
 
 Un administrateur peut quand même **Supprimer**, **Sceller** ou **Régénérer** une liste dans l'Activity depuis [`/config lists`](/docs/config-lists/). Supprimer la retire aussi pour les personnes qui sont dedans ; Sceller la ramène d'abord dans le salon.
 
@@ -104,7 +104,6 @@ Le bouton suit les règles du reste de la liste, comme les [permissions synchron
 - sans la permission Discord *Utiliser les Activités* sur le salon, qu'un administrateur accorde dans les *Permissions* du salon ;
 - tant que la base de données ne répond pas ;
 - là où Discord ne propose pas l'Activity dans ta région : la liste continue de marcher dans le salon ;
-- tant que quelqu'un modifie la liste dans le salon : voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked) ;
 - quand ton offre n'a plus de place libre : voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work).
 
 ### Inviter d'autres personnes

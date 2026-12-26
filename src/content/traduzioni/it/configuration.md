@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: c8d8e0128c6e
+fonte: 80ec31cada57
 ---
 
 Esegui il comando:
@@ -35,7 +35,7 @@ Attivi di default: comodi mentre il team impara i pulsanti, facili da spegnere q
 - le liste finiscono senza la riga di aiuto;
 - le liste nuove pubblicano la prima notifica senza la spiegazione.
 
-Una lista recepisce la modifica al suo prossimo aggiornamento. In ogni caso la [barra di avanzamento](/docs/the-task-list/#under-the-list) resta e una lista bloccata finisce comunque con la riga che dice chi la sta modificando: vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
+Una lista recepisce la modifica al suo prossimo aggiornamento. In ogni caso la [barra di avanzamento](/docs/the-task-list/#under-the-list) resta.
 
 ## Modalità notifica
 

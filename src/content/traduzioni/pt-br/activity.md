@@ -2,10 +2,10 @@
 title: "A Activity"
 seoTitle: "Uma lista de tarefas como Activity do Discord"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: a267be8fb6a4
+fonte: 78aa7cb8b30b
 ---
 
-A **Activity** abre uma lista em uma janela dentro do Discord, no computador e no celular. Várias pessoas trabalham nela ao mesmo tempo e veem cada mudança ao vivo. Quando a última pessoa sai, a lista volta para o canal dela com um resumo do que mudou. Ela fala o idioma do seu Discord se o TTM o falar, e inglês caso contrário.
+A **Activity** abre uma lista em uma janela dentro do Discord, no computador e no celular. Várias pessoas trabalham nela ao mesmo tempo, uma por vez na mesma tarefa, e veem cada mudança ao vivo. Quando a última pessoa sai, a lista volta para o canal dela com um resumo do que mudou. Ela fala o idioma do seu Discord se o TTM o falar, e inglês caso contrário.
 
 Esta página trata de entrar e sair. Como você trabalha na lista lá dentro: [Trabalhando em uma lista na Activity](/docs/activity-list/).
 
@@ -56,7 +56,7 @@ Quando você começa pelo **Iniciador de apps** ou por uma **chamada de voz** (v
 
   O resumo que a acompanha de volta ao canal começa com a criação dela e pode mencionar os proprietários das tarefas: veja [Quando uma lista é criada](/docs/configuration/#when-a-list-is-created). Os arquivos são importados com `/criar-lista`, no canal.
 - **Agora na Activity** — as listas já abertas e quem está editando. Toque em uma para entrar.
-- **No canal** — as listas, as mais novas primeiro. Quando o canal tem listas de listas, essa parte se divide em duas: primeiro **Listas de listas**, por título, depois **Listas de tarefas**. Cada linha mostra quanto está feito, com o ícone no começo e as tarefas feitas no final. Toque em uma lista para lê-la e depois em **Levar para a Activity**, que espera enquanto alguém a edita no canal. Uma lista de listas abre só para leitura, com **Editar** para você organizá-la: veja [Lista de listas na Activity](/docs/activity-lists-of-lists/).
+- **No canal** — as listas, as mais novas primeiro. Quando o canal tem listas de listas, essa parte se divide em duas: primeiro **Listas de listas**, por título, depois **Listas de tarefas**. Cada linha mostra quanto está feito, com o ícone no começo e as tarefas feitas no final. Toque em uma lista para lê-la e depois em **Levar para a Activity**. Uma lista de listas abre só para leitura, com **Editar** para você organizá-la: veja [Lista de listas na Activity](/docs/activity-lists-of-lists/).
 
 O botão **Início** <img class="inline-ic" src="/icons/home.png" alt="" />, no canto superior esquerdo de cada lista, leva você de volta para lá.
 
@@ -65,7 +65,7 @@ No canto superior direito, aqui e em cada lista, **News** <img class="inline-ic"
 ## De volta ao canal
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="A lista na Activity, com o ponteiro em Sair, o último botão da primeira linha. Depois a janela Sair da Activity: Outra pessoa está trabalhando na lista com você. Você pode sair por conta própria e deixar os outros continuarem, ou levar a lista de volta para o canal para todos. Embaixo, o que fica no canal: Clonar, Download, Selar, Excluir, Desbloquear e a importação de um arquivo. No fim, Levar de volta ao canal para todos e, em azul, Sair sem os outros." />
+  <img alt="A lista na Activity, com o ponteiro em Sair, o último botão da primeira linha. Depois a janela Sair da Activity: Outra pessoa está trabalhando na lista com você. Você pode sair por conta própria e deixar os outros continuarem, ou levar a lista de volta para o canal para todos. Embaixo, o que fica no canal: Clonar, Download, Selar, Excluir e a importação de um arquivo. No fim, Levar de volta ao canal para todos e, em azul, Sair sem os outros." />
 </picture>
 
 **Sair** traz a lista de volta quando você está sozinho. Com outras pessoas, você escolhe:
@@ -79,7 +79,7 @@ Depois vem um **resumo**, uma linha por mudança com quem a fez: no canal como d
 
 ## O que fica no canal
 
-**Clonar**, **Download**, **Selar**, **Excluir**, **Desbloquear** e a importação de um arquivo: veja [Ações da lista](/docs/list-actions/). Na Activity uma lista se desbloqueia sozinha.
+**Clonar**, **Download**, **Selar**, **Excluir** e a importação de um arquivo: veja [Ações da lista](/docs/list-actions/).
 
 Um administrador ainda pode **Excluir**, **Selar** ou **Regenerar** uma lista na Activity pelo [`/config lists`](/docs/config-lists/). Excluir a remove também para quem está dentro; Selar a leva de volta ao canal primeiro.
 
@@ -104,7 +104,6 @@ O botão segue as regras do resto da lista, como as [permissões sincronizadas](
 - sem a permissão *Usar atividades* do Discord no canal, que um administrador concede em *Permissões* do canal;
 - enquanto o banco de dados não responde;
 - onde o Discord não oferece a Activity na sua região: a lista continua funcionando no canal;
-- enquanto alguém está editando a lista no canal: veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked);
 - quando o seu plano não tem uma vaga livre: veja [Como funcionam as três vagas](/docs/premium/#how-the-three-places-work).
 
 ### Convidar outras pessoas

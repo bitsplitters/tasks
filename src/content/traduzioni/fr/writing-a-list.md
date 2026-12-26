@@ -1,7 +1,7 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: bd97456714e1
+fonte: 35a0a3c90ebd
 ---
 
 Utilise d'abord les boutons : ils écrivent les codes pour toi. Écris le texte à la main pour changer beaucoup de choses d'un coup, ou pour coller une liste venue d'ailleurs.
@@ -274,7 +274,7 @@ Un code reste dans le texte dans quelques cas :
 ## Tout assembler
 
 <picture class="screen-steps" data-schermata="writing-together">
-  <img alt="Le formulaire de Mise à jour groupée, Modifie ta liste d'activités. Le titre de la liste est Version 2.0. La liste contient une ligne écrite à la main : @Ava avec les deux-points, la tâche, le salon #versions, le rôle @Modérateurs et un lien vers le responsable de la version. Sous le champ, les notes sur les nouvelles personnes et sur la fermeture du formulaire. Le pointeur est sur Envoyer. Puis la liste qui en sort, Version 2.0, avec la tâche 1 : au début le nom du propriétaire @Ava, #versions et @Modérateurs comme mentions, le responsable de la version comme lien." />
+  <img alt="Le formulaire de Mise à jour groupée, Modifie ta liste d'activités. Le titre de la liste est Version 2.0. La liste contient une ligne écrite à la main : @Ava avec les deux-points, la tâche, le salon #versions, le rôle @Modérateurs et un lien vers le responsable de la version. Sous le champ, la note sur les nouvelles personnes et le lien qui explique comment écrire la liste. Le pointeur est sur Envoyer. Puis la liste qui en sort, Version 2.0, avec la tâche 1 : au début le nom du propriétaire @Ava, #versions et @Modérateurs comme mentions, le responsable de la version comme lien." />
 </picture>
 
 Une seule tâche peut combiner tout cela :

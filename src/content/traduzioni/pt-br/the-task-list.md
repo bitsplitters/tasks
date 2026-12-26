@@ -1,8 +1,8 @@
 ---
 title: "A lista no canal"
 seoTitle: "Bot de checklist para Discord: a lista de tarefas compartilhada"
-description: "A mensagem da lista em um canal do Discord: o seletor de marcação, a primeira linha de botões, Mais e o que acontece enquanto alguém a edita."
-fonte: 836e3c62a040
+description: "A mensagem da lista em um canal do Discord: o seletor de marcação, a primeira linha de botões, Mais e o que acontece quando duas pessoas a editam ao mesmo tempo."
+fonte: 95c2885b1bca
 ---
 
 Quando uma lista existe, o TTM mostra um **seletor de marcação** e **duas linhas de botões** embaixo dela. Quase nada aqui precisa de um comando: basta clicar. A primeira linha age sobre a lista inteira e é explicada aqui. A segunda age sobre uma única tarefa: veja [Editando uma tarefa no canal](/docs/channel-tasks/).
@@ -21,8 +21,6 @@ Quando uma lista existe, o TTM mostra um **seletor de marcação** e **duas linh
 A lista termina com uma **barra de progresso** fina: a parcela de caixas marcadas, tarefas e subtarefas juntas, em passos de 5%. Ela se move assim que uma caixa é marcada e só fica cheia quando todas estão. Uma lista selada a mantém, mostrando onde a lista parou.
 
 Acima da barra, uma linha pequena ajuda quem é novo: *Não sabe o que os botões fazem? Mais → Guia*. **Guia**, em [Mais](#whats-inside-more), explica cada botão sem sair do Discord. Se a sua equipe não precisa dela, oculte as **Dicas** em [/config app](/docs/configuration/#tips): a linha some e a barra fica.
-
-Enquanto a lista está bloqueada, a mesma linha diz quem a está editando e como desbloqueá-la, mesmo com as Dicas ocultas: veja [Quando a lista está bloqueada](#when-the-list-is-locked).
 
 Enquanto a lista está na [Activity](/docs/activity/), a linha avisa, e **Entrar na Activity** é o único botão embaixo da lista.
 
@@ -51,7 +49,7 @@ Esses botões nunca tocam em uma única tarefa: eles agem sobre a **lista inteir
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Atualização<br>em bloco** | Edita o título e a lista inteira como texto, em um só formulário. Para o proprietário, as tags, o lembrete ou o webhook de uma única tarefa, use a [segunda linha](#row-2--acts-on-a-single-task).
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Limpar lista** | Remove todas as tarefas concluídas, depois de uma confirmação. |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Reabrir tudo** | Devolve todas as tarefas concluídas para pendentes. Você também pode mover os lembretes delas para uma nova data. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mais** | Abre um painel com as ações de que você precisa menos, em duas seções: **Info** (a última novidade e o guia dentro do Discord) e **Ações** (clonar, baixar, selar ou excluir a lista). Quando a lista está bloqueada, você a desbloqueia por aqui. Enquanto o servidor tem uma novidade sem abrir, **Mais** fica animado. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mais** | Abre um painel com as ações de que você precisa menos, em três seções: **News**, o **Guia** dentro do Discord e **Ações** (clonar, baixar, selar ou excluir a lista). Enquanto o servidor tem uma novidade sem abrir, **Mais** fica animado. |
 
 ### Atualização em bloco<img class="inline-ic" src="/icons/edit.png" alt="" />
 
@@ -59,7 +57,7 @@ Esses botões nunca tocam em uma única tarefa: eles agem sobre a **lista inteir
 
 - Pessoas, cargos e canais aparecem pelo nome, e as datas dos lembretes no seu fuso horário.
 - Uma linha embaixo do texto diz como adicionar alguém novo: veja [Pessoas, cargos e canais pelo nome](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- Enquanto o formulário está aberto, a lista fica bloqueada para todos os outros.
+- Enquanto o formulário está aberto, todos os outros continuam usando a lista: veja [Quando duas pessoas editam a mesma lista](#when-two-people-edit-the-same-list).
 
 Se o texto não pode ser salvo, o TTM o mostra de volta com todos os problemas: veja [Quando o texto não pode ser salvo](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
@@ -74,12 +72,12 @@ O bot pergunta em uma mensagem que só você vê: **Reabrir**, **Nova data** ou 
 ### O que há dentro de Mais<img class="inline-ic" src="/icons/other.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-more">
-  <img alt="O ponteiro em Mais, o último botão da primeira linha. Depois o painel que só você vê: Info, com a última novidade, já lida, e o Guia; Ações na lista Torneio de sábado, com Clonar, Download, Selar e Excluir, cada uma com o que faz e o seu botão." />
+  <img alt="O ponteiro em Mais, o último botão da primeira linha. Depois o painel que só você vê, em três seções: News, com a última novidade, já lida; Guia; e Ações na lista Torneio de sábado, com Clonar, Download, Selar e Excluir, cada uma com o que faz e o seu botão." />
 </picture>
 
-O Discord permite cinco botões por linha, então as ações de que você precisa menos ficam em um painel que só você vê. Ele tem duas seções, primeiro **Info** e depois **Ações**, e mostra só as opções que você pode usar:
+O Discord permite cinco botões por linha, então as ações de que você precisa menos ficam em um painel que só você vê. Ele tem três seções, **News**, **Guia** e **Ações**, e mostra só as opções que você pode usar:
 
-**Info**
+**News** e **Guia**
 
 |  | Botão | O que faz |
 | :---: | :--- | :--- |
@@ -90,48 +88,54 @@ O Discord permite cinco botões por linha, então as ações de que você precis
 
 |  | Botão | O que faz |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Desbloquear** | Só enquanto a lista está bloqueada. Mostra quem está editando e liga de novo os botões da lista para todos.
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clonar** | Clona a lista para outro canal, mesmo com a lista bloqueada.
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clonar** | Copia a lista para outro canal. Veja [Opções de clonagem](#clone-options). |
 | <img class="inline-ic" src="/icons/download.png" alt="" /> | **Download** | Um arquivo `.txt` da lista, enviado **só para você**. Veja [Download](/docs/list-actions/#download). |
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Selar** | Mantém uma lista terminada no canal como registro, sem botões nem menus. Veja [Selar](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Excluir** | Exclui a lista **permanentemente**. Veja [Excluir](/docs/list-actions/#delete). |
 
 **Selar** e **Excluir** exigem *Gerenciar mensagens* no canal: a mesma permissão que permite excluir a mensagem da lista à mão.
 
-Sem ela, essas duas opções não aparecem. Guia, Clonar lista e Download aparecem para todos, e Desbloquear lista também quando a lista está bloqueada. News também aparece para todos, quando há uma novidade.
+Sem ela, essas duas opções não aparecem. Guia, Clonar e Download aparecem para todos, e News também, quando há uma novidade.
 
 ### Opções de clonagem<img class="inline-ic" src="/icons/clone.png" alt="" />
 
-Quando você pressiona **Clonar** em **Mais**, os controles de clonagem substituem a primeira linha embaixo da lista, e o painel leva você até a lista:
+**Clonar**, em **Mais**, abre uma mensagem que só você vê. Enquanto isso, a lista mantém os botões, para você e para todos os outros. Na mensagem você escolhe:
 
-- **Criar lista**: inicia a clonagem no canal que você escolheu no menu suspenso.
-- **Opção de seleção**: mantém as marcações na cópia, ou não.
-- **Opção de lembrete**: mantém os lembretes na cópia, ou não.
-- **Sair**: volta ao painel da lista como estava. Se alguém estava editando a lista, ela continua bloqueada.
+- **O canal**, no menu: canais de texto e canais de voz. Assim que você escolhe um, o primeiro botão <img class="inline-ic" src="/icons/clone.png" alt="" /> acende e ganha o nome dele. Pressione-o para clonar a lista ali.
+- **As marcações**, com a caixa <img class="inline-ic" src="/icons/ce_white.png" alt="" />: mantenha-as na cópia, ou não.
+- **Os lembretes**, com o sino <img class="inline-ic" src="/icons/alertW.png" alt="" />: mantenha-os na cópia, ou não. O sino só aparece quando a lista tem lembretes.
 
-O menu suspenso oferece canais de texto e canais de voz. O que uma clonagem mantém e os limites do seu plano: [Clonar](/docs/list-actions/#clone).
+O que uma clonagem mantém e os limites do seu plano: [Clonar](/docs/list-actions/#clone).
 
 ## Linha 2: age sobre uma única tarefa
 
 A segunda linha tem cinco botões (Chamar a atenção, Proprietário, Tag, Lembrete e Webhook). Proprietário, Tag, Lembrete e Webhook são interruptores de três estados: desligado, editar ou excluir; Chamar a atenção tem só desligado e ligado. Ligue um e depois escolha a tarefa. Para mudar ou excluir o texto de uma tarefa, use **Atualização em bloco** (primeira linha). Cada botão, seus formulários e seus menus: [Editando uma tarefa no canal](/docs/channel-tasks/).
 
-## Quando a lista está bloqueada
+## Quando duas pessoas editam a mesma lista
 
-<picture class="screen-steps" data-schermata="list-locked">
-  <img alt="A lista Torneio de sábado enquanto Sam a edita, como todos os outros a veem. A última linha, no lugar da linha das Dicas, diz: 🔒 @Sam está editando a lista. Ficou bloqueada? Mais → Desbloquear. Sob a lista, o seletor de marcação e todos os botões menos Mais estão esmaecidos." />
-</picture>
+Nos dois lugares funciona de um jeito diferente. **No canal a lista nunca é bloqueada**: todos continuam usando a lista enquanto você a edita. **Na Activity, uma pessoa por vez** muda uma tarefa, e os outros esperam a vez deles.
 
-O TTM bloqueia a lista enquanto alguém a edita:
+|  | No canal | Na Activity |
+| :--- | :--- | :--- |
+| **Enquanto alguém edita** | Os outros continuam usando a lista inteira: marcações, menus e botões. | Os outros não podem mexer nessa tarefa, ou na lista inteira durante **Editar a lista**. Eles veem quem está editando. |
+| **Duas pessoas na mesma tarefa** | As duas podem mudá-la. Quem salva em segundo lugar escolhe o que fica. | A segunda espera a primeira terminar. |
+| **Como o bloqueio acaba** | Não há bloqueio. | Sozinho: quando essa pessoa salva ou cancela, depois de 30 segundos sem nenhum toque, ou quando ela sai. |
 
-- na **Atualização em bloco**;
-- no formulário do texto de uma tarefa;
-- em um formulário de lembrete.
+O motivo está em como o Discord funciona. Ele não avisa o bot quando alguém fecha um formulário sem enviar, então no canal um bloqueio ficaria ali para todos. A Activity é uma página à parte, e avisa o TTM quando alguém para ou sai.
 
-Para todos os outros, estes ficam desligados: o seletor de marcação, o botão Activity, **Atualização em bloco**, **Limpar lista**, **Reabrir tudo** e os botões das tarefas. **Mais** continua ligado, com **Clonar** dentro. **Mais** mostra quem está editando, e uma lista bloqueada não pode ser selada nem excluída por lá.
+### No canal
 
-A última linha da lista também avisa: *🔒 @nome está editando a lista. Ficou bloqueada? Mais → Desbloquear*. Ela toma o lugar da linha das Dicas e aparece mesmo quando o seu servidor oculta as Dicas.
+Enquanto você escreve na **Atualização em bloco**, ou escolhe a data de um lembrete, os outros continuam trabalhando na lista. Quando você salva a **Atualização em bloco**, o TTM junta as duas coisas: o seu texto e as marcações, os proprietários, as tags, os lembretes e os webhooks que mudaram nesse meio-tempo.
 
-Salvar o formulário desbloqueia a lista. Fechá-lo com **Cancelar** ou com o ✕ não desbloqueia, porque o Discord não avisa o bot: a **Atualização em bloco** e o formulário do texto de uma tarefa avisam isso na última linha. Então qualquer pessoa pode desbloquear a lista: abra **Mais** e pressione **Desbloquear** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
+Ele só pergunta quando não consegue manter as duas, porque alguém mudou uma tarefa que você também mudou, ou adicionou, removeu ou reescreveu tarefas. Nesse caso nada é salvo ainda: uma mensagem que só você vê diz quem atualizou a lista, mostra o texto que você escreveu e oferece três opções:
+
+- **Sobrescrever**: salva o seu texto. As atualizações feitas nesse meio-tempo se perdem.
+- **Recarregar**: reabre a **Atualização em bloco** com a lista atualizada. O seu texto continua na mensagem, para você copiar.
+- **Cancelar**: mantém a lista como está, com as atualizações.
+
+### Na Activity
+
+A partir da sua primeira mudança, uma tarefa fica com você até salvar ou cancelar, e os outros ficam sabendo quem está editando. O que espera, e por quanto tempo: [Quem está editando o quê](/docs/activity-list/#who-is-editing-what).
 
 ## Limites e casos particulares
 
@@ -145,23 +149,13 @@ Salvar o formulário desbloqueia a lista. Fechá-lo com **Cancelar** ou com o �
 - O rodapé do painel não traz a linha das novidades não lidas: a novidade já está no topo.
 - O botão **Mais** sob a lista também se anima, enquanto o servidor tem uma novidade que ninguém abriu. Assim que alguém do servidor a abre, o botão para, mas só na próxima ação em cada lista: até lá, uma lista mantém a animação. Se você prefere **Mais** sempre parado, desligue [Aviso de novidades](/docs/configuration/#news-notification) em `/config app`: a novidade continua no topo do painel.
 
-### Listas bloqueadas
-
-- A menção mostra o nome e não avisa ninguém. Quando a lista é desbloqueada, a linha das Dicas volta, se o seu servidor a mostra.
-- Bloquear a lista também desliga **Proprietário**, **Tag** e **Webhook** se algum deles estava ligado: abra-o de novo pelo botão dele quando precisar.
-- Um administrador ainda pode selar, excluir ou regenerar uma lista bloqueada em [`/config lists`](/docs/config-lists/). Se isso acontecer enquanto você edita, a sua alteração não é salva. O bot avisa você e devolve o texto que você escreveu.
-
 ### Quando a lista muda enquanto você a edita
 
-Alguém pode ter começado uma ação antes de você bloquear a lista: um lembrete ou o texto de uma tarefa. Quando essa pessoa termina, a alteração dela é aplicada, mas a lista continua bloqueada para você. **Mais** então diz quem a atualizou nesse meio-tempo.
-
-Quando você salva a **Atualização em bloco**, o TTM confere se a lista ainda é a que você abriu. Se ela mudou, nada é salvo ainda. Uma mensagem que só você vê avisa, mostra o texto que você escreveu e oferece três opções:
-
-- **Sobrescrever**: salva o seu texto. As atualizações feitas nesse meio-tempo se perdem.
-- **Recarregar**: reabre a **Atualização em bloco** com a lista atualizada. O seu texto continua na mensagem, para você copiar.
-- **Cancelar**: mantém a lista como está, com as atualizações, e a desbloqueia.
-
-Se a lista for bloqueada ou selada antes de você confirmar Limpar ou Reabrir, nada muda. O bot avisa: *Agora esta lista não pode ser alterada*
+- O TTM mantém as atualizações dos outros sem perguntar só quando eles deixaram o título e o texto das tarefas como estavam. Se alguém adicionou, removeu, moveu ou reescreveu uma tarefa, por exemplo com **Limpar lista** ou a partir de uma mensagem, ele pergunta.
+- A mensagem diz o nome da última pessoa que atualizou a lista. Quando o TTM não sabe, por exemplo porque reiniciou nesse meio-tempo, ela só diz que a lista foi atualizada.
+- Se a lista for selada, excluída ou levada para a Activity enquanto você escreve, nada é salvo. O bot avisa você e devolve o texto que você escreveu.
+- Um lembrete segue a tarefa dele: se outras tarefas forem adicionadas ou removidas enquanto você escolhe a data, ele vai mesmo assim para a que você escolheu. Se essa tarefa foi concluída ou removida, ou se o lembrete dela mudou, o seu não é salvo e o TTM diz por quê.
+- Se a lista for selada antes de você confirmar **Limpar lista** ou **Reabrir tudo**, nada muda, e o TTM avisa você.
 
 ## Para onde ir depois
 

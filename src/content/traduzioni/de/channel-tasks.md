@@ -1,7 +1,7 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
 description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: ca162cb41e2e
+fonte: 7acf8e8a1b98
 ---
 
 Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -109,7 +109,7 @@ Klicke **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" />, 
 | **Uhrzeit** | `HH:mm`, 24 Stunden | z. B. `15:30` |
 | **Zeitzone** | ein offizieller Zonenname | vorausgefüllt mit *deiner* Zone (bis du eine mit `/my timezone` wählst, die deiner Discord-Sprache oder die des Servers) |
 
-Alles kommt vorausgefüllt mit **zehn Minuten ab jetzt**. Sende es ab, und die Aufgabe zeigt die geplante Zeit. Solange das Formular offen ist, ist die Liste für die anderen gesperrt. Wer die Erinnerung bekommt und was zur Zeitzone gilt: Siehe [Erinnerungen](/docs/reminders/#the-rules).
+Alles kommt vorausgefüllt mit **zehn Minuten ab jetzt**. Sende es ab, und die Aufgabe zeigt die geplante Zeit. Solange das Formular offen ist, nutzen die anderen die Liste weiter. Wer die Erinnerung bekommt und was zur Zeitzone gilt: Siehe [Erinnerungen](/docs/reminders/#the-rules).
 
 ### Bearbeiten oder Entfernen
 
@@ -119,7 +119,7 @@ Alles kommt vorausgefüllt mit **zehn Minuten ab jetzt**. Sende es ab, und die A
   - dasselbe Datum und dieselbe Wiederholung, die die Erinnerung schon hat, ändern nichts: TTM sagt es dir und sendet keine Benachrichtigung.
 - **Entfernen** — klicke **Erinnerung**, bis er **rot** wird (Löschen-Modus), und wähle dann die Aufgabe. Die Erinnerung wird entfernt.
 
-<div class="callout"><div class="callout-t">Ein Formular zu schließen heißt nicht abbrechen</div>Ein mit dem ✕ geschlossenes Formular lässt die Liste gesperrt. Nimm <strong>Abbrechen</strong> auf der <a href="#the-summary-card">Übersichtskarte</a>, wenn es sie gibt; sonst siehe <a href="/docs/the-task-list/#when-the-list-is-locked">Wenn die Liste gesperrt ist</a>.</div>
+<div class="callout"><div class="callout-t">Hast du es dir anders überlegt?</div>Schließe das Formular mit <strong>Abbrechen</strong> oder mit dem ✕: Es wird nichts gespeichert, und die Liste bleibt, wie sie war. Um neu anzufangen, klicke auf <strong>Erinnerung</strong> und wähle die Aufgabe.</div>
 
 ## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
@@ -195,7 +195,7 @@ Sind [wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders) an (ein
 | **Speichern** | Die Erinnerung genau so speichern, wie die Karte sie zeigt. Bearbeitest du eine bestehende Erinnerung, wird er aktiv, sobald du etwas änderst. |
 | **Datum ändern** | **Wann** wieder öffnen, mit den aktuellen Werten vorausgefüllt. |
 | **Wiederholung bearbeiten** | Das Wiederholungsformular mit seinen drei Menüs öffnen: Siehe [Die Wiederholungsfelder](/docs/reminders/#the-repetition-fields). Bei einer einzelnen Erinnerung öffnet es sich auf 2-mal, alle 1 Tage. Mit **1-mal** bleibt die Erinnerung einzeln. |
-| **Abbrechen** | Das Ganze verwerfen — die Liste wird entsperrt. |
+| **Abbrechen** | Das Ganze verwerfen: Die Aufgabe bleibt, wie sie war. |
 
 <div class="callout"><div class="callout-t">Nichts wird gespeichert, bis du Speichern drückst</div>Das Ändern von Datum oder Wiederholung aktualisiert nur die Karte. Du kannst sie so oft ändern, wie du willst, und <strong>Abbrechen</strong> bricht wirklich ab.</div>
 

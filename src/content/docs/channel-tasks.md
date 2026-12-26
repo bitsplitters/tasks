@@ -112,7 +112,7 @@ Click **Reminder** <img class="inline-ic" src="/icons/alertW.png" alt="" /> unti
 | **Time** | `HH:mm`, 24-hour | e.g. `15:30` |
 | **Time zone** | an official zone name | pre-filled with *your* zone (until you choose one with `/my timezone`, the one of your Discord language, or the server's) |
 
-Everything arrives pre-filled with **ten minutes from now**. Submit it, and the task shows the scheduled time. While the form is open, the list is locked for the others. Who gets the reminder, and the time zone: see [Reminders](/docs/reminders/#the-rules).
+Everything arrives pre-filled with **ten minutes from now**. Submit it, and the task shows the scheduled time. While the form is open, the others keep using the list. Who gets the reminder, and the time zone: see [Reminders](/docs/reminders/#the-rules).
 
 ### Editing or removing
 
@@ -122,7 +122,7 @@ Everything arrives pre-filled with **ten minutes from now**. Submit it, and the 
   - the same date and recurrence the reminder already has change nothing: TTM tells you, and sends no notification.
 - **Remove** — click **Reminder** until it turns **red** (delete mode), then pick the task. The reminder is removed.
 
-<div class="callout"><div class="callout-t">Closing a form is not cancelling</div>A form closed with the ✕ leaves the list locked. Use <strong>Cancel</strong> on the <a href="#the-summary-card">summary card</a> when it's there; otherwise see <a href="/docs/the-task-list/#when-the-list-is-locked">When the list is locked</a>.</div>
+<div class="callout"><div class="callout-t">Changed your mind?</div>Close the form with <strong>Cancel</strong> or the ✕: nothing is saved, and the list stays as it was. To start again, click <strong>Reminder</strong> and pick the task.</div>
 
 ## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
@@ -198,7 +198,7 @@ With [recurring reminders](/docs/reminders/#repeating-reminders) on (a Premium f
 | **Save** | Store the reminder exactly as the card shows it. When you edit an existing reminder, it turns on once you change something. |
 | **Edit date** | Reopen **When**, pre-filled with the current values. |
 | **Edit recurrence** | Open the repetition form, with its three menus: see [The repetition fields](/docs/reminders/#the-repetition-fields). For a single reminder it opens on 2 times, every 1 day. With **1 time** the reminder stays single. |
-| **Cancel** | Drop the whole thing — the list is unlocked. |
+| **Cancel** | Drop the whole thing: the task stays as it was. |
 
 <div class="callout"><div class="callout-t">Nothing is saved until you press Save</div>Editing the date or the recurrence only updates the card. You can change them as often as you need, and <strong>Cancel</strong> really cancels.</div>
 

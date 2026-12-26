@@ -1,7 +1,7 @@
 ---
 title: "Concepts de base"
 description: "Une liste à deux endroits, le vocabulaire de TTM (tâches, groupes, propriétaires, tags, rappels) et les permissions qu'il demande."
-fonte: 5ebc9755fba9
+fonte: 36831960a489
 ---
 
 Quelques termes reviennent dans toute l'app. Apprends-les une fois et le reste devient clair.
@@ -18,13 +18,17 @@ Une liste est à un seul endroit à la fois. Tant qu'elle est dans l'Activity, s
 
 Ce qu'une liste peut faire est identique dans les deux endroits : propriétaires, tags, rappels, webhooks, les réglages de ton serveur et les limites de ton offre. Ce qui change, c'est la façon de le faire.
 
-Dans le salon, tu utilises les menus et les boutons sous le message. Dans l'Activity, tu touches la case d'une tâche, ou son texte. Ces pages sont divisées de la même façon :
+Dans le salon, tu utilises les menus et les boutons sous le message. Dans l'Activity, tu touches la case d'une tâche, ou son texte.
+
+Modifier à plusieurs change aussi. Dans le salon, la liste n'est jamais verrouillée : tout le monde continue de l'utiliser pendant que tu la modifies, et qui enregistre en second choisit ce qui reste. Dans l'Activity, une seule personne à la fois modifie une tâche, et les autres voient qui c'est. Voir [Quand deux personnes modifient la même liste](/docs/the-task-list/#when-two-people-edit-the-same-list).
+
+Ces pages sont divisées de la même façon :
 
 - **Fonctionnalités** : ce que fait chaque fonctionnalité et ses règles, les mêmes dans les deux endroits.
 - **Dans le salon** : le message de la liste, ses menus et ses boutons.
 - **Dans l'Activity** : la fenêtre, les cases et le panneau de chaque tâche.
 
-Quelques actions n'existent que dans le salon : Cloner, Télécharger, Sceller, Supprimer, Déverrouiller et l'import depuis un fichier. Voir [Ce qui reste dans le salon](/docs/activity/#what-stays-in-the-channel).
+Quelques actions n'existent que dans le salon : Cloner, Télécharger, Sceller, Supprimer et l'import depuis un fichier. Voir [Ce qui reste dans le salon](/docs/activity/#what-stays-in-the-channel).
 
 ## Tâches, sous-tâches et groupes
 

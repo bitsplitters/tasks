@@ -1,7 +1,7 @@
 ---
 title: "An einer Liste in der Activity arbeiten"
 description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser, Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
-fonte: 05c84a8a9ecc
+fonte: f057708c0470
 ---
 
 In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
@@ -20,7 +20,7 @@ Diese Buttons wirken auf die ganze Liste.
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Alle wieder öffnen** | Setzt die erledigten Aufgaben wieder auf offen; **Neues Datum** verschiebt ihre Erinnerungen. |
 | <img class="inline-ic" src="/icons/back.png" alt="" /> | **Verlassen** | Bringt die Liste in den Kanal zurück: Siehe [Zurück in den Kanal](/docs/activity/#back-to-the-channel). |
 
-Über der Reihe führt dich **Startseite** zur [Startseite des Kanals](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> öffnet die letzte Neuigkeit von TTM und das Zahnrad öffnet [deine Einstellungen](/docs/activity/#your-settings). Klonen, Herunterladen, Versiegeln, Löschen und Entsperren sind nicht hier: Sie [bleiben im Kanal](/docs/activity/#what-stays-in-the-channel).
+Über der Reihe führt dich **Startseite** zur [Startseite des Kanals](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> öffnet die letzte Neuigkeit von TTM und das Zahnrad öffnet [deine Einstellungen](/docs/activity/#your-settings). Klonen, Herunterladen, Versiegeln und Löschen sind nicht hier: Sie [bleiben im Kanal](/docs/activity/#what-stays-in-the-channel).
 
 ## Eine Aufgabe abhaken
 
@@ -187,6 +187,8 @@ Zwei Personen ändern nie dasselbe gleichzeitig:
 Eine Bearbeitung, die 20 Sekunden liegen bleibt, fragt *Noch da? In 10 Sekunden wird die Bearbeitung geschlossen*; bei 30 schließt sie und was nicht gespeichert wurde, geht verloren. Lesen hat keine Zeitgrenze.
 
 Ändert jemand dasselbe kurz bevor du speicherst, entscheidest du: **Überschreiben**, was deine Änderung speichert und die der anderen Person verliert; **Neu laden**, mit deinem Text unten zum Kopieren; oder **Abbrechen**.
+
+All das gilt nur in der Activity. Im Kanal wird die Liste nie gesperrt: Alle nutzen sie weiter, und wer als Zweites speichert, entscheidet. Beides im Vergleich: [Wenn zwei Personen dieselbe Liste bearbeiten](/docs/the-task-list/#when-two-people-edit-the-same-list).
 
 ## Wie es weitergeht
 

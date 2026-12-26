@@ -17,7 +17,7 @@ These actions work on the **whole list**, never on a single task. Two of them ex
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | [**Seal**](#seal) | yes, and in `/config lists` | only from `/config lists` |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | [**Delete**](#delete) | yes, and in `/config lists` | only from `/config lists` |
 
-<div class="howto" id="how-to-do-it"><div class="howto-t">How to do it</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />In the channel</span><span class="howto-d">The first row under the list, and More for Actions (Unlock, Clone, Download, Seal, Delete) and Info (Guide, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In the Activity</span><span class="howto-d">Clean the list and Reopen all, at the top of the list.</span></a></div></div>
+<div class="howto" id="how-to-do-it"><div class="howto-t">How to do it</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />In the channel</span><span class="howto-d">The first row under the list, and More for Clone, Download, Seal and Delete.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />In the Activity</span><span class="howto-d">Clean the list and Reopen all, at the top of the list.</span></a></div></div>
 
 ## Clean<img class="inline-ic" src="/icons/clean.png" alt="" />
 
@@ -48,16 +48,16 @@ First, the bot asks you to choose:
 ## Clone<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
-  <img alt="The pointer on Clone, the first of the Actions in the panel that More opens. Then, under the list, the controls of the copy. The menu asks In which channel do you want to recreate this list? Below it: the button that clones, off until you pick a channel; the box for the ticks, empty; the bell for the reminders, on; then Back. So the clone starts with every task to do and keeps the reminders." />
+  <img alt="The pointer on Clone, the first of the Actions in the panel that More opens. Then the message that only you can see: Copying the list Saturday tournament: pick the channel, then press the button with its name. Below it, the menu asks In which channel do you want to recreate this list? Then three buttons: the one that clones, off until you pick a channel; the box for the ticks, empty; the bell for the reminders, on. So the clone starts with every task to do and keeps the reminders." />
 </picture>
 
-**Clone** copies the list into another channel, as a new list. You choose:
+**Clone** copies the list into another channel, as a new list. In a message that only you can see, you choose:
 
 - the channel: text channels and voice channels;
 - whether the clone keeps the ticks;
 - whether it keeps the reminders.
 
-Only in the channel, even while the list is locked.
+Only in the channel.
 
 ## Download<img class="inline-ic" src="/icons/download.png" alt="" />
 
@@ -116,6 +116,6 @@ A Discord message is capped at 2000 characters, so Download never posts the list
 
 ### Seal and Delete: permissions
 
-- In the channel, from **More**, sealing needs *Manage messages* on the channel, and a list that someone is editing can't be sealed. From [`/config lists`](/docs/config-lists/) the `/config` permissions apply, and an admin can seal even a list in the Activity: it goes back to the channel first.
+- In the channel, from **More**, sealing needs *Manage messages* on the channel. From [`/config lists`](/docs/config-lists/) the `/config` permissions apply, and an admin can seal even a list in the Activity: it goes back to the channel first.
 - The permissions of Delete are the same as for [Seal](#seal).
 - From `/config lists`, deleting a list in the Activity removes it for the people inside too.

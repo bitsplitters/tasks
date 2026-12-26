@@ -2,10 +2,10 @@
 title: L'Activity
 seoTitle: "Una to-do list come Activity di Discord"
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: a267be8fb6a4
+fonte: 78aa7cb8b30b
 ---
 
-L'**Activity** apre una lista in una finestra dentro Discord, su desktop e su mobile. Più persone ci lavorano insieme e vedono ogni modifica in tempo reale. Quando l'ultima esce, la lista torna nel suo canale con un riepilogo di ciò che è cambiato. Parla la lingua del tuo Discord se TTM la supporta, altrimenti l'inglese.
+L'**Activity** apre una lista in una finestra dentro Discord, su desktop e su mobile. Più persone ci lavorano insieme (una alla volta sullo stesso task) e vedono ogni modifica in tempo reale. Quando l'ultima esce, la lista torna nel suo canale con un riepilogo di ciò che è cambiato. Parla la lingua del tuo Discord se TTM la supporta, altrimenti l'inglese.
 
 Questa pagina parla di come entrare e uscire. Come lavori sulla lista una volta dentro: [Lavorare su una lista nell'Activity](/docs/activity-list/).
 
@@ -56,7 +56,7 @@ Quando parti dall'**Avvio app** o da una **chiamata vocale** (vedi [Quattro modi
 
   Il riepilogo che la riporta nel canale comincia con la sua creazione e può menzionare i proprietari dei suoi task: vedi [Quando una lista viene creata](/docs/configuration/#when-a-list-is-created). I file si importano con `/crea-lista`, nel canale.
 - **Ora nell'Activity** — le liste già aperte e chi le sta modificando. Tocca una lista per unirti.
-- **Nel canale** — le liste, dalla più recente. Quando nel canale ci sono liste di liste, questa parte si divide in due: prima **Liste di liste**, per titolo, poi **Liste di task**. Ogni riga dice quanto è fatto, con l'icona all'inizio e i task fatti in fondo. Tocca una lista per leggerla, poi **Porta nell'Activity**, che resta in attesa finché qualcuno la modifica nel canale. Una lista di liste si apre in sola lettura, con **Modifica** per disporla: vedi [Lista di liste nell'Activity](/docs/activity-lists-of-lists/).
+- **Nel canale** — le liste, dalla più recente. Quando nel canale ci sono liste di liste, questa parte si divide in due: prima **Liste di liste**, per titolo, poi **Liste di task**. Ogni riga dice quanto è fatto, con l'icona all'inizio e i task fatti in fondo. Tocca una lista per leggerla, poi **Porta nell'Activity**. Una lista di liste si apre in sola lettura, con **Modifica** per disporla: vedi [Lista di liste nell'Activity](/docs/activity-lists-of-lists/).
 
 Il pulsante **Home** <img class="inline-ic" src="/icons/home.png" alt="" />, in alto a sinistra in ogni lista, ti riporta lì.
 
@@ -65,7 +65,7 @@ In alto a destra, qui e in ogni lista, **News** <img class="inline-ic" src="/ico
 ## Tornare nel canale
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="La lista nell'Activity, col puntatore su Esci, l'ultimo pulsante della prima riga. Poi la finestra Esci dall'Activity: Sulla lista sta lavorando anche un'altra persona. Puoi uscire solo tu, lasciando lavorare gli altri, o riportare la lista nel canale per tutti. Sotto c'è quello che resta nel canale: Clona, Download, Sigilla, Elimina, Sblocca e l'import da file. In fondo ci sono Riporta nel canale per tutti ed Esci solo tu, in blu." />
+  <img alt="La lista nell'Activity, col puntatore su Esci, l'ultimo pulsante della prima riga. Poi la finestra Esci dall'Activity: Sulla lista sta lavorando anche un'altra persona. Puoi uscire solo tu, lasciando lavorare gli altri, o riportare la lista nel canale per tutti. Sotto c'è quello che resta nel canale: Clona, Download, Sigilla, Elimina e l'import da file. In fondo ci sono Riporta nel canale per tutti ed Esci solo tu, in blu." />
 </picture>
 
 **Esci** riporta la lista quando sei solo. Con altre persone scegli tu:
@@ -79,7 +79,7 @@ Poi segue un **riepilogo**, una riga per modifica con chi l'ha fatta: nel canale
 
 ## Cosa resta nel canale
 
-**Clona**, **Download**, **Sigilla**, **Elimina**, **Sblocca** e l'importazione da file: vedi [Azioni sulla lista](/docs/list-actions/). Nell'Activity una lista si sblocca da sola.
+**Clona**, **Download**, **Sigilla**, **Elimina** e l'importazione da file: vedi [Azioni sulla lista](/docs/list-actions/).
 
 Un amministratore può comunque **Eliminare**, **Sigillare** o **Rigenerare** una lista nell'Activity da [`/config lists`](/docs/config-lists/). Elimina la rimuove anche per chi è dentro; Sigilla la riporta prima nel canale.
 
@@ -104,7 +104,6 @@ Il pulsante segue le regole del resto della lista, come i [permessi sincronizzat
 - senza il permesso di Discord *Usare le attività* sul canale, che un amministratore concede in *Permessi* del canale;
 - mentre il database non risponde;
 - dove Discord non offre l'Activity nella tua regione: la lista continua a funzionare nel canale;
-- mentre qualcuno sta modificando la lista nel canale: vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked);
 - quando il tuo piano non ha posti liberi: vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work).
 
 ### Invitare altre persone

@@ -1,7 +1,7 @@
 ---
 title: FAQ
 description: Domande frequenti — risposte rapide ai problemi più comuni, ognuna con il link alla pagina che la spiega per intero.
-fonte: 7f3f6c303cf5
+fonte: 44ecb0b479b9
 ---
 
 Trova qui sotto il problema che hai. Ogni risposta è breve e rimanda alla pagina che la spiega per intero. I problemi della lista sono divisi per luogo: [nel canale](#in-the-channel) e [nell'Activity](#in-the-activity).
@@ -20,15 +20,19 @@ Controlla questi punti, in quest'ordine:
 
 - **Un pulsante della seconda riga è blu o rosso.** Cliccalo finché è spento. Finché un pulsante è attivo, scegliere un task applica l'azione di quel pulsante. Vedi [Il menu di spunta](/docs/the-task-list/#the-check-selector).
 - **Il task ha un proprietario.** Possono spuntarlo solo il proprietario, i membri del ruolo proprietario e chi ha *Gestire messaggi* sul canale. Vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
-- **Il menu è disattivato.** Qualcuno sta modificando la lista, quindi è bloccata: vedi [Ho premuto Annulla e la lista resta bloccata](#i-pressed-cancel-and-the-list-stays-locked) più sotto.
+- **Il menu è disattivato.** Una versione precedente di TTM ha lasciato la lista bloccata: vedi [I pulsanti sotto la lista sono spenti](#the-buttons-under-the-list-are-off) più sotto.
 - **Il bot dice *Non sei abilitato a usare questa funzione su questo server*.** Il tuo server ha sincronizzato i permessi e per te la lista è in sola lettura. Chiedi a un admin e vedi [Sincronizza permessi](/docs/configuration/#sync-permissions).
 - **La beta è finita e il tuo server è sul piano Free.** Quando tutti i posti del tuo piano sono occupati, una lista fuori da quei posti rifiuta la spunta.
 
   Una lista creata durante la beta fa eccezione: i suoi task si possono ancora spuntare. Vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work) e [Cosa conserva una lista della beta](/docs/beta/#what-a-beta-list-keeps).
 
-### Ho premuto Annulla e la lista resta bloccata
+### I pulsanti sotto la lista sono spenti
 
-TTM blocca una lista mentre qualcuno la modifica e chiudere la finestra con **Annulla** o con la ✕ non la sblocca, perché Discord non lo dice al bot. Chiunque può sbloccarla: apri **Altro** sotto la lista e premi **Sblocca** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
+Prima TTM bloccava una lista nel canale mentre qualcuno la modificava. Ora non lo fa più, ma una lista bloccata allora può avere ancora i pulsanti spenti. Apri **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> sotto la lista e si riaccendono. Fa lo stesso la prima modifica alla lista.
+
+Se sotto la lista ci sono i controlli di una copia al posto dei suoi pulsanti, premine uno qualunque: i pulsanti tornano.
+
+Come funziona adesso: [Quando due persone modificano la stessa lista](/docs/the-task-list/#when-two-people-edit-the-same-list).
 
 ### I miei tag o il mio proprietario non si sono salvati
 
@@ -61,7 +65,7 @@ I dati della lista sono ancora in TTM e i suoi promemoria continuano ad arrivare
 Controlla questi punti, in quest'ordine:
 
 - **Il primo pulsante sotto la lista è ancora Clona lista.** La lista è stata pubblicata prima che arrivasse l'Activity: avrà il pulsante dell'Activity alla sua prossima modifica.
-- **Il pulsante dell'Activity è spento.** Qualcuno sta modificando la lista nel canale. Il pulsante si accende quando la lista viene sbloccata: vedi [Quando la lista è bloccata](/docs/the-task-list/#when-the-list-is-locked).
+- **Il pulsante dell'Activity è spento.** Una versione precedente di TTM ha lasciato la lista bloccata: vedi [I pulsanti sotto la lista sono spenti](#the-buttons-under-the-list-are-off).
 - **Il bot dice che ti serve *Usa attività*.** È un permesso di Discord sul canale e un amministratore del server te lo abilita in *Permessi* del canale.
 - **Il bot dice *Non vedo ancora l'Activity*.** La tua app Discord potrebbe non supportare l'Activity. Aggiornala oppure prova un altro dispositivo.
 

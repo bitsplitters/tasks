@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: c8d8e0128c6e
+fonte: 80ec31cada57
 ---
 
 Lance la commande :
@@ -35,7 +35,7 @@ Activées par défaut : pratiques tant que l'équipe apprend les boutons, facil
 - les listes se terminent sans la ligne d'aide ;
 - les nouvelles listes publient leur première notification sans l'explication.
 
-Une liste prend en compte le changement à sa prochaine mise à jour. Dans les deux cas, la [barre de progression](/docs/the-task-list/#under-the-list) reste, et une liste verrouillée se termine toujours par la ligne qui dit qui la modifie : voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked).
+Une liste prend en compte le changement à sa prochaine mise à jour. Dans les deux cas, la [barre de progression](/docs/the-task-list/#under-the-list) reste.
 
 ## Mode de notification
 

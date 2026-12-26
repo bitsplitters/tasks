@@ -1,8 +1,8 @@
 ---
 title: La lista nel canale
 seoTitle: "Bot Discord per checklist: la lista condivisa"
-description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede mentre qualcuno la modifica."
-fonte: 836e3c62a040
+description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede quando due persone modificano la stessa lista."
+fonte: 95c2885b1bca
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -21,8 +21,6 @@ Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsa
 La lista termina con una sottile **barra di avanzamento**: la quota di caselle spuntate, task e subtask insieme, a passi del 5%. Si muove appena spunti una casella ed è piena solo quando lo sono tutte. Una lista sigillata la conserva e mostra dove la lista si è fermata.
 
 Sopra la barra, una piccola riga aiuta chi è nuovo: *Non sai cosa fanno i pulsanti? Altro → Guida*. **Guida**, in [Altro](#whats-inside-more), spiega ogni pulsante senza uscire da Discord. Se il tuo team non ne ha bisogno, nascondi i **Suggerimenti** in [/config app](/docs/configuration/#tips): la riga sparisce e la barra resta.
-
-Mentre la lista è bloccata, la stessa riga dice chi la sta modificando e come sbloccarla, anche con i Suggerimenti nascosti: vedi [Quando la lista è bloccata](#when-the-list-is-locked).
 
 Mentre la lista è nell'[Activity](/docs/activity/), la riga lo dice e **Entra nell'Activity** è l'unico pulsante sotto la lista.
 
@@ -51,7 +49,7 @@ Questi pulsanti non toccano mai un singolo task: agiscono sull'**intera lista**.
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Aggiornamento<br>in blocco** | Modifica il titolo e l'intera lista come testo, in un unico modulo. Per il proprietario, i tag, il promemoria o il webhook di un solo task usa la [seconda riga](#row-2--acts-on-a-single-task).
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Pulisci lista** | Rimuove ogni task completato, dopo una conferma. |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Riapri tutti** | Riporta da fare ogni task completato. Puoi anche spostare i loro promemoria a una nuova data. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Altro** | Apre un pannello con le azioni che ti servono meno spesso, in due sezioni: **Info** (l'ultima novità e la guida dentro Discord) e **Azioni** (clonare, scaricare, sigillare o eliminare la lista). Quando la lista è bloccata, la sblocchi da qui. Finché il server ha una novità non aperta, **Altro** è animato. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Altro** | Apre un pannello con le azioni che ti servono meno spesso, in tre sezioni: **News**, la **Guida** dentro Discord e **Azioni** (clonare, scaricare, sigillare o eliminare la lista). Finché il server ha una novità non aperta, **Altro** è animato. |
 
 ### Aggiornamento in blocco<img class="inline-ic" src="/icons/edit.png" alt="" />
 
@@ -59,7 +57,7 @@ Questi pulsanti non toccano mai un singolo task: agiscono sull'**intera lista**.
 
 - Persone, ruoli e canali compaiono per nome e le date dei promemoria nel tuo fuso orario.
 - Una riga sotto il testo spiega come aggiungere qualcuno di nuovo: vedi [Persone, ruoli e canali per nome](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- Mentre il modulo è aperto, la lista è bloccata per tutti gli altri.
+- Mentre il modulo è aperto, tutti gli altri continuano a usare la lista: vedi [Quando due persone modificano la stessa lista](#when-two-people-edit-the-same-list).
 
 Se il testo non si può salvare, TTM te lo mostra di nuovo con tutti i problemi: vedi [Quando il testo non si può salvare](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
@@ -74,12 +72,12 @@ Il bot ti chiede in un messaggio che solo tu puoi vedere: **Riapri**, **Nuova da
 ### Che cosa c'è in Altro<img class="inline-ic" src="/icons/other.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-more">
-  <img alt="Il puntatore su Altro, l'ultimo pulsante della prima riga. Poi il pannello che vedi solo tu: Info, con l'ultima news già letta e la Guida; Azioni sulla lista Torneo del sabato, con Clona, Download, Sigilla ed Elimina. Ogni voce dice che cosa fa e ha il suo pulsante." />
+  <img alt="Il puntatore su Altro, l'ultimo pulsante della prima riga. Poi il pannello che vedi solo tu, in tre sezioni: News, con l'ultima news già letta; Guida; Azioni sulla lista Torneo del sabato, con Clona, Download, Sigilla ed Elimina. Ogni voce dice che cosa fa e ha il suo pulsante." />
 </picture>
 
-Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno spesso stanno in un pannello che solo tu puoi vedere. Ha due sezioni, prima **Info** e poi **Azioni**. Mostra solo le voci che puoi usare:
+Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno spesso stanno in un pannello che solo tu puoi vedere. Ha tre sezioni: **News**, **Guida** e **Azioni**. Mostra solo le voci che puoi usare:
 
-**Info**
+**News** e **Guida**
 
 |  | Pulsante | Che cosa fa |
 | :---: | :--- | :--- |
@@ -90,48 +88,54 @@ Discord permette cinque pulsanti per riga, quindi le azioni che ti servono meno 
 
 |  | Pulsante | Che cosa fa |
 | :---: | :--- | :--- |
-| <img class="inline-ic" src="/icons/unlock.png" alt="" /> | **Sblocca** | Solo mentre la lista è bloccata. Mostra chi la sta modificando e riaccende i pulsanti della lista per tutti.
-| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clona** | Clona la lista in un altro canale, anche mentre la lista è bloccata.
+| <img class="inline-ic" src="/icons/clone.png" alt="" /> | **Clona** | Copia la lista in un altro canale. Vedi [Opzioni di clonazione](#clone-options). |
 | <img class="inline-ic" src="/icons/download.png" alt="" /> | **Download** | Un file `.txt` della lista, inviato **solo a te**. Vedi [Download](/docs/list-actions/#download). |
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | **Sigilla** | Conserva nel canale una lista finita come resoconto, senza pulsanti né menu. Vedi [Sigilla](/docs/list-actions/#seal). |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | **Elimina** | Elimina la lista **in modo definitivo**. Vedi [Elimina](/docs/list-actions/#delete). |
 
 **Sigilla** ed **Elimina** richiedono *Gestire messaggi* sul canale: lo stesso permesso che ti permette di eliminare a mano il messaggio della lista.
 
-Senza, queste due voci non ci sono. Guida, Clona lista e Download ci sono per tutti e così Sblocca lista quando la lista è bloccata. News c'è per tutti, quando c'è una novità.
+Senza, queste due voci non ci sono. Guida, Clona e Download ci sono per tutti. News c'è per tutti, quando c'è una novità.
 
 ### Opzioni di clonazione<img class="inline-ic" src="/icons/clone.png" alt="" />
 
-Quando premi **Clona** in **Altro**, i controlli della clonazione prendono il posto della prima riga sotto la lista e il pannello ti rimanda alla lista:
+**Clona**, in **Altro**, apre un messaggio che solo tu puoi vedere. Intanto la lista tiene i suoi pulsanti, per te e per tutti gli altri. Nel messaggio scegli:
 
-- **Crea lista**: avvia la clonazione nel canale scelto nel menu a tendina.
-- **Opzione selezione**: mantieni le spunte nella copia, oppure no.
-- **Opzione promemoria**: mantieni i promemoria nella copia, oppure no.
-- **Esci**: torna al pannello della lista com'era. Se qualcuno stava modificando la lista, resta bloccata.
+- **Il canale**, nel menu: canali di testo e canali vocali. Quando ne scegli uno, il primo pulsante <img class="inline-ic" src="/icons/clone.png" alt="" /> si accende e ne prende il nome. Premilo per clonare lì la lista.
+- **Le spunte**, con la casella <img class="inline-ic" src="/icons/ce_white.png" alt="" />: mantienile nella copia, oppure no.
+- **I promemoria**, con la campanella <img class="inline-ic" src="/icons/alertW.png" alt="" />: mantienili nella copia, oppure no. La campanella c'è solo quando la lista ha promemoria.
 
-Il menu a tendina offre i canali di testo e i canali vocali. Che cosa conserva una copia e i limiti del tuo piano: [Clona](/docs/list-actions/#clone).
+Che cosa conserva una copia e i limiti del tuo piano: [Clona](/docs/list-actions/#clone).
 
 ## Riga 2: agisce su un singolo task
 
 La seconda riga ha cinque pulsanti (Trillo, Proprietario, Tag, Promemoria e Webhook). Proprietario, Tag, Promemoria e Webhook sono interruttori a tre stati: spento, modifica o elimina; il Trillo ha solo spento e acceso. Accendine uno e poi scegli il task. Per cambiare o eliminare il testo di un task usa **Aggiornamento in blocco** (prima riga). Ogni pulsante, i suoi moduli e i suoi menu: [Modificare un task nel canale](/docs/channel-tasks/).
 
-## Quando la lista è bloccata
+## Quando due persone modificano la stessa lista
 
-<picture class="screen-steps" data-schermata="list-locked">
-  <img alt="La lista Torneo del sabato mentre Sam la modifica, come la vedono tutti gli altri. L'ultima riga, al posto di quella dei Suggerimenti, dice: 🔒 @Sam sta modificando la lista. Se è rimasta bloccata: Altro → Sblocca. Sotto la lista sono spenti il menu di spunta e tutti i pulsanti tranne Altro." />
-</picture>
+Nei due posti funziona in modo diverso. **Nel canale la lista non si blocca mai**: mentre la modifichi, tutti continuano a usarla. **Nell'Activity un task lo modifica una persona alla volta**: gli altri aspettano il loro turno.
 
-TTM blocca la lista mentre qualcuno la modifica:
+|  | Nel canale | Nell'Activity |
+| :--- | :--- | :--- |
+| **Mentre qualcuno modifica** | Gli altri continuano a usare tutta la lista: spunte, menu e pulsanti. | Gli altri non possono toccare quel task, oppure tutta la lista durante **Modifica la lista**. Vedono chi sta modificando. |
+| **Due persone sullo stesso task** | Lo possono cambiare tutte e due. Chi salva per secondo sceglie che cosa tenere. | La seconda aspetta che la prima finisca. |
+| **Come finisce il blocco** | Il blocco non c'è. | Da solo: quando quella persona salva o annulla, dopo 30 secondi senza tocchi, oppure quando esce. |
 
-- in **Aggiornamento in blocco**;
-- nel modulo del testo di un task;
-- in un modulo di promemoria.
+Il motivo sta in come funziona Discord. Non dice al bot quando qualcuno chiude una finestra senza inviarla, quindi nel canale un blocco resterebbe lì per tutti. L'Activity è una pagina a sé: dice a TTM quando qualcuno smette o esce.
 
-Per tutti gli altri si spengono: il menu di spunta, il pulsante Activity, **Aggiornamento in blocco**, **Pulisci lista**, **Riapri tutti** e i pulsanti dei task. **Altro** resta acceso, con **Clona** dentro. **Altro** mostra chi sta modificando e una lista bloccata non si può sigillare né eliminare da lì.
+### Nel canale
 
-Lo dice anche l'ultima riga della lista: *🔒 @nome sta modificando la lista. Se è rimasta bloccata: Altro → Sblocca*. Prende il posto della riga dei Suggerimenti e compare anche quando il tuo server nasconde i Suggerimenti.
+Mentre scrivi in **Aggiornamento in blocco**, o scegli la data di un promemoria, gli altri continuano a lavorare sulla lista. Quando salvi **Aggiornamento in blocco**, TTM mette insieme le due cose: il tuo testo e le spunte, i proprietari, i tag, i promemoria e i webhook cambiati nel frattempo.
 
-Salvare il modulo sblocca la lista. Chiuderlo con **Annulla** o con la ✕ no, perché Discord non lo comunica al bot: **Aggiornamento in blocco** e il modulo del testo di un task lo dicono nell'ultima riga. Allora chiunque può sbloccare la lista: apri **Altro** e premi **Sblocca** <img class="inline-ic" src="/icons/unlock.png" alt="" />.
+Ti chiede che cosa fare solo quando non può tenere tutte e due le cose, perché qualcuno ha cambiato un task che hai cambiato anche tu, oppure ha aggiunto, tolto o riscritto dei task. In quel caso non viene salvato ancora niente: un messaggio che solo tu puoi vedere dice chi ha aggiornato la lista, mostra il testo che hai scritto e offre tre scelte:
+
+- **Sovrascrivi**: salva il tuo testo. Gli aggiornamenti fatti nel frattempo si perdono.
+- **Ricarica**: riapre **Aggiornamento in blocco** con la lista aggiornata. Il tuo testo resta nel messaggio, per copiarlo.
+- **Annulla**: lascia la lista com'è, con gli aggiornamenti.
+
+### Nell'Activity
+
+Dalla tua prima modifica un task resta tuo finché non salvi o annulli. Gli altri leggono chi lo sta modificando. Che cosa aspetta e per quanto: [Chi sta modificando che cosa](/docs/activity-list/#who-is-editing-what).
 
 ## Limiti e casi particolari
 
@@ -145,23 +149,13 @@ Salvare il modulo sblocca la lista. Chiuderlo con **Annulla** o con la ✕ no, p
 - Il piè di pagina del pannello non porta la riga sulle novità non lette: la novità è già in cima.
 - Anche il pulsante **Altro** sotto la lista si anima, finché il server ha una novità che nessuno ha aperto. Appena qualcuno del server la apre, il pulsante si ferma, ma solo alla prossima azione su ogni lista: fino ad allora una lista tiene la sua animazione. Se preferisci **Altro** sempre fermo, spegni [Notifica news](/docs/configuration/#news-notification) in `/config app`: la novità resta in cima al pannello.
 
-### Liste bloccate
-
-- La menzione mostra il nome e non avvisa nessuno. Quando la lista viene sbloccata, la riga dei Suggerimenti torna, se il tuo server la mostra.
-- Bloccare la lista spegne anche **Proprietario**, **Tag** e **Webhook** se uno di loro era acceso: riaprilo dal suo pulsante quando ti serve.
-- Un amministratore può comunque sigillare, eliminare o rigenerare una lista bloccata da [`/config lists`](/docs/config-lists/). Se succede mentre la stai modificando, la tua modifica non viene salvata. Il bot te lo dice e ti restituisce il testo che avevi scritto.
-
 ### Quando la lista cambia mentre la modifichi
 
-Qualcuno può aver iniziato un'azione prima che tu bloccassi la lista: un promemoria o il testo di un task. Quando finisce, la sua modifica si applica ma la lista resta bloccata per te. **Altro** allora dice chi l'ha aggiornata nel frattempo.
-
-Quando salvi **Aggiornamento in blocco**, TTM controlla se la lista è ancora quella che hai aperto. Se è cambiata, non viene salvato ancora niente. Un messaggio che solo tu puoi vedere lo dice, mostra il testo che hai scritto e offre tre scelte:
-
-- **Sovrascrivi**: salva il tuo testo. Gli aggiornamenti fatti nel frattempo si perdono.
-- **Ricarica**: riapre **Aggiornamento in blocco** con la lista aggiornata. Il tuo testo resta nel messaggio, per copiarlo.
-- **Annulla**: lascia la lista com'è, con gli aggiornamenti e la sblocca.
-
-Se la lista viene bloccata o sigillata prima che tu confermi Pulisci o Riapri, non cambia niente. Il bot te lo dice: *Adesso questa lista non si può toccare: qualcuno la sta modificando, oppure è stata sigillata.*
+- TTM tiene gli aggiornamenti degli altri senza chiedere solo quando hanno lasciato com'erano il titolo e il testo dei task. Se qualcuno ha aggiunto, tolto, spostato o riscritto un task, per esempio con **Pulisci lista** o da un messaggio, te lo chiede.
+- Il messaggio dice il nome di chi ha aggiornato la lista per ultimo. Quando TTM non lo sa, per esempio perché nel frattempo si è riavviato, dice solo che la lista è stata aggiornata.
+- Se la lista viene sigillata, eliminata o portata nell'Activity mentre scrivi, non viene salvato niente. Il bot te lo dice e ti restituisce il testo che avevi scritto.
+- Un promemoria segue il suo task: se mentre scegli la data altri task vengono aggiunti o tolti, va comunque a quello che avevi scelto. Se quel task è stato completato o tolto, oppure il suo promemoria è cambiato, il tuo non viene salvato e TTM ti dice perché.
+- Se la lista viene sigillata prima che tu confermi **Pulisci lista** o **Riapri tutti**, non cambia niente e TTM te lo dice.
 
 ## Dove andare dopo
 

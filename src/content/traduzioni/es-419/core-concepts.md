@@ -1,7 +1,7 @@
 ---
 title: "Conceptos básicos"
 description: "Una lista en dos lugares, el vocabulario de TTM (tareas, grupos, propietarios, etiquetas, recordatorios) y los permisos que pide."
-fonte: 5ebc9755fba9
+fonte: 36831960a489
 ---
 
 Unos cuantos términos aparecen por toda la app. Apréndelos una vez y todo lo demás encaja.
@@ -18,13 +18,17 @@ Una lista está en un solo lugar a la vez. Mientras está en la Activity, su men
 
 Lo que puede hacer una lista es igual en los dos lugares: propietarios, etiquetas, recordatorios, webhooks, la configuración de tu servidor y los límites de tu plan. Lo que cambia es cómo lo haces.
 
-En el canal usas los menús y botones debajo del mensaje. En la Activity tocas la casilla de una tarea, o su texto. Estas páginas están divididas igual:
+En el canal usas los menús y botones debajo del mensaje. En la Activity tocas la casilla de una tarea, o su texto.
+
+También cambia la edición entre varios. En el canal la lista nunca se bloquea: todos siguen usándola mientras la editas, y quien guarda en segundo lugar elige qué se queda. En la Activity una sola persona a la vez cambia una tarea, y los demás ven quién es. Consulta [Cuando dos personas editan la misma lista](/docs/the-task-list/#when-two-people-edit-the-same-list).
+
+Estas páginas están divididas igual:
 
 - **Funciones**: qué hace cada función y sus reglas, igual en los dos lugares.
 - **En el canal**: el mensaje de la lista, sus menús y sus botones.
 - **En la Activity**: la ventana, las casillas y el panel de cada tarea.
 
-Algunas acciones existen solo en el canal: Clonar, Descargar, Sellar, Eliminar, Desbloquear y la importación desde un archivo. Consulta [Qué se queda en el canal](/docs/activity/#what-stays-in-the-channel).
+Algunas acciones existen solo en el canal: Clonar, Descargar, Sellar, Eliminar y la importación desde un archivo. Consulta [Qué se queda en el canal](/docs/activity/#what-stays-in-the-channel).
 
 ## Tareas, subtareas y grupos
 

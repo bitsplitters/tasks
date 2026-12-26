@@ -1,7 +1,7 @@
 ---
 title: Azioni sulla lista
 description: Pulisci, Riapri tutti, Clona, Download, Sigilla ed Elimina — cosa fa ognuna all'intera lista e dove la trovi.
-fonte: 3958cc95541d
+fonte: aa29778645ff
 ---
 
 Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esistono in entrambi i posti; le altre solo nel canale.
@@ -15,7 +15,7 @@ Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esisto
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | [**Sigilla**](#seal) | sì e in `/config lists` | solo da `/config lists` |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | [**Elimina**](#delete) | sì e in `/config lists` | solo da `/config lists` |
 
-<div class="howto" id="how-to-do-it"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">La prima riga sotto la lista e Altro per le Azioni (Sblocca, Clona, Download, Sigilla, Elimina) e le Info (Guida, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Pulisci la lista e Riapri tutti, in alto nella lista.</span></a></div></div>
+<div class="howto" id="how-to-do-it"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">La prima riga sotto la lista. In Altro ci sono Clona, Download, Sigilla ed Elimina.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Pulisci la lista e Riapri tutti, in alto nella lista.</span></a></div></div>
 
 ## Pulisci<img class="inline-ic" src="/icons/clean.png" alt="" />
 
@@ -46,16 +46,16 @@ Prima, il bot ti chiede di scegliere:
 ## Clona<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
-  <img alt="Il puntatore su Clona, la prima delle Azioni nel pannello aperto da Altro. Poi, sotto la lista, i comandi della copia. Il menu chiede In quale canale vuoi ricreare questa lista? Sotto ci sono il pulsante che clona, spento finché non scegli un canale; la casella delle spunte, vuota; la campanella dei promemoria, accesa; infine Indietro. Così la copia riparte con tutti i task da fare e mantiene i promemoria." />
+  <img alt="Il puntatore su Clona, la prima delle Azioni nel pannello aperto da Altro. Poi il messaggio che vedi solo tu: Copia della lista Torneo del sabato: scegli il canale, poi premi il pulsante col suo nome. Sotto, il menu chiede In quale canale vuoi ricreare questa lista? Infine tre pulsanti: quello che clona, spento finché non scegli un canale; la casella delle spunte, vuota; la campanella dei promemoria, accesa. Così la copia riparte con tutti i task da fare e mantiene i promemoria." />
 </picture>
 
-**Clona** copia la lista in un altro canale, come lista nuova. Scegli:
+**Clona** copia la lista in un altro canale, come lista nuova. In un messaggio che solo tu puoi vedere, scegli:
 
 - il canale: canali di testo e canali vocali;
 - se la copia mantiene le spunte;
 - se mantiene i promemoria.
 
-Solo nel canale, anche quando la lista è bloccata.
+Solo nel canale.
 
 ## Download<img class="inline-ic" src="/icons/download.png" alt="" />
 
@@ -114,6 +114,6 @@ Un messaggio di Discord è limitato a 2000 caratteri, quindi Download non pubbli
 
 ### Sigilla ed Elimina: i permessi
 
-- Nel canale, da **Altro**, sigillare richiede *Gestire messaggi* sul canale e una lista che qualcuno sta modificando non si può sigillare. Da [`/config lists`](/docs/config-lists/) valgono i permessi di `/config` e un admin può sigillare anche una lista nell'Activity: prima torna nel canale.
+- Nel canale, da **Altro**, sigillare richiede *Gestire messaggi* sul canale. Da [`/config lists`](/docs/config-lists/) valgono i permessi di `/config` e un admin può sigillare anche una lista nell'Activity: prima torna nel canale.
 - I permessi di Elimina sono gli stessi di [Sigilla](#seal).
 - Da `/config lists`, eliminare una lista nell'Activity la toglie anche a chi ci sta dentro.

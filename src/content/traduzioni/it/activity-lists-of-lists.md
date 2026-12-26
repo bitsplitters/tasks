@@ -1,7 +1,7 @@
 ---
 title: Lista di liste nell'Activity
 description: Disponi una lista di liste trascinando le sue righe, oppure creane una dalla home del canale.
-fonte: ecd56719dd1f
+fonte: 09ef9c1dbf75
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** le raccoglie in un posto solo, da sole o in gruppi, con quanto è fatto in ognuna. Nell'Activity la disponi senza scrivere: trascini le righe al loro posto. Per leggerla basta il messaggio nel canale: vedi [Lista di liste nel canale](/docs/lists-of-lists/).
@@ -32,7 +32,7 @@ Con [Task e liste completati in secondo piano](/docs/configuration/#completed-ta
   <img alt="La pagina di Eventi col puntatore su Modifica. Poi l'editor: il campo Titolo con Eventi, poi una riga per voce, ognuna coi sei puntini della maniglia a sinistra e × a destra. Tornei, col nome in grassetto, poi Torneo del sabato e Lega mensile rientrate sotto; poi Premi e sponsor. In fondo due pulsanti grigi con un'icona, una cartella con un più e un foglio con un più, poi Annulla e Salva, spento." />
 </picture>
 
-**Modifica** trasforma la pagina nell'editor. Una lista di liste la dispone una persona alla volta, nel canale o nell'Activity: gli altri la vedono in sola lettura, sempre aggiornata, finché non torna libera. **Salva** ridisegna il messaggio nel canale; **Annulla** lo lascia com'era.
+**Modifica** trasforma la pagina nell'editor. Nell'Activity una lista di liste la dispone una persona alla volta: gli altri la vedono in sola lettura, sempre aggiornata, finché non torna libera. **Salva** ridisegna il messaggio nel canale; **Annulla** lo lascia com'era.
 
 ## Disporla
 
@@ -77,9 +77,11 @@ Il messaggio nel canale aspetta **Aggiorna**: vedi [Non si aggiorna da sola](/do
 
 ### Chi la sta modificando
 
-Chi apre una lista di liste libera da **Activity** sotto il suo messaggio, o preme **Modifica**, la prende. Gli altri vedono le sue righe in sola lettura, con *In modifica: Marco* sotto. Intanto il messaggio nel canale tiene le sue righe e i link, con sotto solo **Entra nell'Activity**; l'ultima riga dice *In modifica nell'Activity: Marco*. Una lista di liste in modifica nel canale si vede nella home, ma non si apre.
+Chi apre una lista di liste libera da **Activity** sotto il suo messaggio, o preme **Modifica**, la prende. Gli altri vedono le sue righe in sola lettura, con *In modifica: Marco* sotto. Intanto il messaggio nel canale tiene le sue righe e i link, con sotto solo **Entra nell'Activity**; l'ultima riga dice *In modifica nell'Activity: Marco*.
 
-Quando la lista di liste torna libera, **Modifica** si accende per tutti quelli che la guardano: il primo che lo preme la prende. Il turno finisce con **Salva** o **Annulla**, dopo 30 secondi senza tocchi (un avviso arriva a 20), oppure quando la connessione cade e non torna entro 30 secondi. Per questo blocco non c'è **Sblocca**: finisce da solo. Chi ha finito resta sulla lista di liste; **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> riporta alla home.
+Quando la lista di liste torna libera, **Modifica** si accende per tutti quelli che la guardano: il primo che lo preme la prende. Il turno finisce con **Salva** o **Annulla**, dopo 30 secondi senza tocchi (un avviso arriva a 20), oppure quando la connessione cade e non torna entro 30 secondi. Chi ha finito resta sulla lista di liste; **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> riporta alla home.
+
+Nel canale non ci sono turni: due persone possono aprire **Modifica** insieme e TTM avvisa chi salva per secondo. Vedi [Modificare ed eliminare](/docs/lists-of-lists/#editing-and-deleting).
 
 ### Righe e titoli
 

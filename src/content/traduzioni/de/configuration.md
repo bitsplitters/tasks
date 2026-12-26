@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Passe Benachrichtigungen, Verlauf, Erinnerungen, Zeitzone und Berechtigungen mit /config app an."
-fonte: c8d8e0128c6e
+fonte: 80ec31cada57
 ---
 
 Führe den Befehl aus:
@@ -35,7 +35,7 @@ Standardmäßig an: praktisch, solange das Team die Buttons lernt, leicht auszus
 - enden Listen ohne die Hilfezeile;
 - posten neue Listen ihre erste Benachrichtigung ohne die Erklärung.
 
-Eine Liste übernimmt die Änderung bei ihrer nächsten Aktualisierung. In jedem Fall bleibt der [Fortschrittsbalken](/docs/the-task-list/#under-the-list) und eine gesperrte Liste endet weiter mit der Zeile, die sagt, wer sie bearbeitet: Siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked).
+Eine Liste übernimmt die Änderung bei ihrer nächsten Aktualisierung. In jedem Fall bleibt der [Fortschrittsbalken](/docs/the-task-list/#under-the-list).
 
 ## Benachrichtigungsmodus
 
