@@ -84,6 +84,8 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.btn.clone.desc': 'Copia la lista in un altro canale: il canale si sceglie dal menu che compare sotto la lista.',
   'tasklist.btn.other.download': 'Download',
   'tasklist.btn.download.desc': 'Scarica la lista in un file .txt, che puoi reimportare con /crea-lista.',
+  'tasklist.btn.download.ready': '{0} *Ecco la lista in un file: puoi reimportarla con /crea-lista.*',
+  'tasklist.btn.download.file.warning': 'File generato da Team Tasks Manager: puoi importarlo con /crea-lista. Modificarlo a mano può impedirne il caricamento.',
   'tasklist.btn.other.seal': 'Sigilla',
   'tasklist.btn.seal.desc': 'La lista resta nel canale come resoconto, senza pulsanti; esce dal database e libera il suo posto.',
   'tasklist.btn.other.delete': 'Elimina',

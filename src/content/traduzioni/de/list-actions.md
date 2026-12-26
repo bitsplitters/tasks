@@ -1,7 +1,7 @@
 ---
 title: "Listenaktionen"
 description: "Bereinigen, Alle wieder öffnen, Klonen, Herunterladen, Versiegeln und Löschen — was jede Aktion mit der ganzen Liste macht und wo du sie findest."
-fonte: 7e3d6debf2d5
+fonte: 3958cc95541d
 ---
 
 Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zwei gibt es an beiden Orten, die anderen nur im Kanal.
@@ -58,6 +58,10 @@ Zuerst bittet dich der Bot, zu wählen:
 Nur im Kanal, auch wenn die Liste gesperrt ist.
 
 ## Herunterladen<img class="inline-ic" src="/icons/download.png" alt="" />
+
+<picture class="screen-steps" data-schermata="action-download">
+  <img alt="Der Zeiger auf Herunterladen, dem Button mit dem Pfeil nach unten unter den Aktionen. Dann die Nachricht, die nur du sehen kannst, mit der Datei Samstagsturnier.txt und einer Vorschau ihrer ersten Zeilen. Der Text darunter sagt, dass du die Liste mit /liste-erstellen wieder importieren kannst." />
+</picture>
 
 **Herunterladen** gibt dir eine `.txt`-Datei der Liste, geschrieben wie in [Eine Liste von Hand bearbeiten](/docs/writing-a-list/) erklärt, und **nur an dich** gesendet. Die Datei behält die Codes von Discord anstelle der Namen: siehe [Die Codes hinter den Namen](/docs/writing-a-list/#the-codes-behind-the-names).
 

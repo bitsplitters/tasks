@@ -84,6 +84,8 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.btn.clone.desc': 'Copie la liste dans un autre salon : le salon se choisit dans le menu qui apparaît sous la liste.',
   'tasklist.btn.other.download': 'Télécharger',
   'tasklist.btn.download.desc': 'Télécharge la liste dans un fichier .txt, que tu peux importer de nouveau avec /creer-liste.',
+  'tasklist.btn.download.ready': '{0} *Voici la liste dans un fichier : tu peux l\'importer de nouveau avec /creer-liste.*',
+  'tasklist.btn.download.file.warning': 'Fichier généré par Team Tasks Manager : tu peux l\'importer avec /creer-liste. Le modifier à la main peut empêcher son chargement.',
   'tasklist.btn.other.seal': 'Sceller',
   'tasklist.btn.seal.desc': 'La liste reste dans le salon comme compte rendu, sans boutons ; elle sort de la base de données et libère sa place.',
   'tasklist.btn.other.delete': 'Supprimer',

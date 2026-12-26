@@ -157,6 +157,11 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     'Copies the list into another channel: you pick the channel from the menu that appears under the list.',
   'tasklist.btn.other.download': 'Download',
   'tasklist.btn.download.desc': 'Downloads the list as a .txt file, which you can import again with /create-list.',
+  // La risposta a Download (le immagini del sito): il messaggio e l'avviso in testa al file
+  'tasklist.btn.download.ready':
+    '{0} *Here is the list as a file: you can import it again with /create-list.*',
+  'tasklist.btn.download.file.warning':
+    'File made by Team Tasks Manager: import it with /create-list. Editing it by hand may prevent it from loading.',
   'tasklist.btn.other.seal': 'Seal',
   'tasklist.btn.seal.desc':
     'The list stays in the channel as a record, without buttons; it leaves the database and frees its slot.',

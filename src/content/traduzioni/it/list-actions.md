@@ -1,7 +1,7 @@
 ---
 title: Azioni sulla lista
 description: Pulisci, Riapri tutti, Clona, Download, Sigilla ed Elimina — cosa fa ognuna all'intera lista e dove la trovi.
-fonte: 7e3d6debf2d5
+fonte: 3958cc95541d
 ---
 
 Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esistono in entrambi i posti; le altre solo nel canale.
@@ -58,6 +58,10 @@ Prima, il bot ti chiede di scegliere:
 Solo nel canale, anche quando la lista è bloccata.
 
 ## Download<img class="inline-ic" src="/icons/download.png" alt="" />
+
+<picture class="screen-steps" data-schermata="action-download">
+  <img alt="Il puntatore su Download, il pulsante con la freccia in giù fra le Azioni. Poi il messaggio che vedi solo tu, col file Torneo del sabato.txt e l'anteprima delle prime righe. Il testo sotto dice che puoi reimportare la lista con /crea-lista." />
+</picture>
 
 **Download** ti dà un file `.txt` della lista, scritto come spiegato in [Modificare una lista a mano](/docs/writing-a-list/) e inviato **solo a te**. Il file mantiene i codici di Discord al posto dei nomi: vedi [I codici dietro i nomi](/docs/writing-a-list/#the-codes-behind-the-names).
 
