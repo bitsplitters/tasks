@@ -10,6 +10,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.owner.remove.title': 'Togliere il proprietario?',
   'tasklist.modal.owner.remove.question': '{0} Il task **{1}** ha un promemoria: senza proprietario non arriverebbe a nessuno, quindi si elimina anche il promemoria.\n\nInvia per eliminare il proprietario e il suo promemoria, oppure chiudi la finestra per lasciare tutto com\'è.',
   'tasklist.btn.nudge.none.warning': 'Nessun task da ricordare. Un trillo va a un task con un proprietario, non ancora completato.',
+  'tasklist.btn.nudge.howto.warning': 'Nessun task da ricordare: un trillo avvisa il proprietario di un task ancora da fare.\n\nPer dare un proprietario a un task premi {0} **Proprietario**, scegli la persona nel menu che compare sotto i pulsanti e poi il task nel menu in alto.',
   'tasklist.slct.nudge.self.warning': 'Il task è tuo. Un trillo serve a ricordare un task a qualcun altro.',
   'tasklist.slct.nudge.wait.warning': '{0} ha già ricevuto un trillo per questa lista. Puoi mandarne un altro <t:{1}:R>.',
   'tasklist.slct.nudge.message': '{0}, un trillo da **{1}** per questo task…',

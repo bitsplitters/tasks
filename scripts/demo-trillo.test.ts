@@ -15,7 +15,7 @@ import { idoneo, pulsantiAccesi } from '../src/components/home/demo/regole.ts';
 import { contestoDelCanale } from '../src/components/home/demo/righe.ts';
 import { testo, testoDi } from '../src/components/home/demo/testi.ts';
 import {
-  TETTO_SECONDI, cEUnTaskDaTrillare, htmlDeiTrilli, htmlDelTrillo, menzioneDi, trilla,
+  TETTO_SECONDI, avvisoSenzaTask, cEUnTaskDaTrillare, htmlDeiTrilli, htmlDelTrillo, menzioneDi, trilla,
 } from '../src/components/home/demo/trillo.ts';
 import { frasi, prossimoColore, tasti, tastiDelPannello } from '../src/components/home/scene-data.ts';
 
@@ -53,6 +53,22 @@ test('senza owner o con il task completato: l\'avviso del Trillo senza task da t
   assert.deepEqual(trilla(S0, '2'), nessuno);
   assert.deepEqual(trilla(S0, '1'), nessuno);
   assert.deepEqual(trilla(con(S0, '3', { fatto: true }), '3'), nessuno);
+});
+
+test('il pulsante senza task da trillare: l\'avviso dice come dare un proprietario, con l\'icona di Owner', () => {
+  assert.equal(avvisoSenzaTask(),
+    "<:tip:0> No task to nudge: a nudge reminds the owner of a task that isn't done yet.\n\nTo give a task an owner, " +
+    'press <:owner_border:0> **Owner**, choose the person in the menu that appears under the buttons, then pick the ' +
+    'task in the menu above.');
+  const c = contestoDelCanale(S0);
+  assert.match(markdown(avvisoSenzaTask(), c),
+    /<img class="sc-emoji" src="\/icons\/owner_border\.png" alt=""> <strong>Owner<\/strong>/);
+  usaLingua('it');
+  try {
+    assert.match(avvisoSenzaTask(), /premi <:owner_border:0> \*\*Proprietario\*\*, scegli la persona nel menu/);
+  } finally {
+    usaLingua('en');
+  }
 });
 
 test('un task tuo non si trilla: l\'avviso dice che è tuo', () => {

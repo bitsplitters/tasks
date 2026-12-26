@@ -10,6 +10,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.owner.remove.title': 'Remover o proprietário?',
   'tasklist.modal.owner.remove.question': '{0} A tarefa **{1}** tem um lembrete: sem proprietário ele não chegaria a ninguém, então o lembrete também é removido.\n\nEnvie para remover o proprietário e o lembrete dele, ou feche a janela para deixar tudo como está.',
   'tasklist.btn.nudge.none.warning': 'Nenhuma tarefa para chamar a atenção. A chamada vai para uma tarefa com proprietário que ainda não foi concluída.',
+  'tasklist.btn.nudge.howto.warning': 'Nenhuma tarefa para chamar a atenção: a chamada avisa o proprietário de uma tarefa que ainda não foi concluída.\n\nPara dar um proprietário a uma tarefa, clique em {0} **Proprietário**, escolha a pessoa no menu que aparece embaixo dos botões e depois a tarefa no menu acima.',
   'tasklist.slct.nudge.self.warning': 'Esta tarefa é sua. A chamada de atenção serve para lembrar uma tarefa a outra pessoa.',
   'tasklist.slct.nudge.wait.warning': '{0} já recebeu uma chamada de atenção nesta lista. Você poderá mandar outra <t:{1}:R>.',
   'tasklist.slct.nudge.message': '{0}, uma chamada de atenção de **{1}** sobre esta tarefa…',

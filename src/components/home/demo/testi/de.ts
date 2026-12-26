@@ -10,6 +10,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.owner.remove.title': 'Besitzer entfernen?',
   'tasklist.modal.owner.remove.question': '{0} Die Aufgabe **{1}** hat eine Erinnerung: Ohne Besitzer käme sie bei niemandem an, deshalb wird auch die Erinnerung entfernt.\n\nSende ab, um den Besitzer und seine Erinnerung zu entfernen, oder schließe das Fenster, um alles so zu lassen.',
   'tasklist.btn.nudge.none.warning': 'Keine Aufgabe zum Anstupsen. Ein Anstupser geht an eine Aufgabe mit Besitzer, die noch nicht erledigt ist.',
+  'tasklist.btn.nudge.howto.warning': 'Keine Aufgabe zum Anstupsen: Ein Anstupser erinnert den Besitzer an eine Aufgabe, die noch nicht erledigt ist.\n\nUm einer Aufgabe einen Besitzer zu geben, klicke auf {0} **Besitzer**, wähle die Person im Menü, das unter den Buttons erscheint, und dann die Aufgabe im Menü oben.',
   'tasklist.slct.nudge.self.warning': 'Diese Aufgabe gehört dir. Ein Anstupser erinnert jemand anderen an seine Aufgabe.',
   'tasklist.slct.nudge.wait.warning': '{0} hat für diese Liste schon einen Anstupser bekommen. Du kannst <t:{1}:R> wieder einen senden.',
   'tasklist.slct.nudge.message': '{0}, ein Anstupser von **{1}** zu dieser Aufgabe…',

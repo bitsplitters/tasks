@@ -10,6 +10,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.owner.remove.title': '¿Quitar el propietario?',
   'tasklist.modal.owner.remove.question': '{0} La tarea **{1}** tiene un recordatorio: sin propietario no llegaría a nadie, así que también se elimina el recordatorio.\n\nEnvía para quitar el propietario y su recordatorio, o cierra la ventana para dejarlo todo como está.',
   'tasklist.btn.nudge.none.warning': 'Ninguna tarea a la que enviar un zumbido. Un zumbido va a una tarea con propietario que aún no está completada.',
+  'tasklist.btn.nudge.howto.warning': 'Ninguna tarea a la que enviar un zumbido: un zumbido avisa al propietario de una tarea que aún no está completada.\n\nPara darle un propietario a una tarea, haz clic en {0} **Propietario**, elige a la persona en el menú que aparece debajo de los botones y después la tarea en el menú de arriba.',
   'tasklist.slct.nudge.self.warning': 'Esta tarea es tuya. Un zumbido sirve para recordarle una tarea a otra persona.',
   'tasklist.slct.nudge.wait.warning': '{0} ya ha recibido un zumbido en esta lista. Podrás enviar otro <t:{1}:R>.',
   'tasklist.slct.nudge.message': '{0}, un zumbido de **{1}** sobre esta tarea…',

@@ -10,6 +10,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.owner.remove.title': 'Retirer le propriétaire ?',
   'tasklist.modal.owner.remove.question': '{0} La tâche **{1}** a un rappel : sans propriétaire, il n\'arriverait à personne, donc le rappel est supprimé aussi.\n\nEnvoie pour retirer le propriétaire et son rappel, ou ferme la fenêtre pour tout laisser tel quel.',
   'tasklist.btn.nudge.none.warning': 'Aucune tâche à rappeler. Un Wizz va à une tâche qui a un propriétaire et qui n\'est pas encore terminée.',
+  'tasklist.btn.nudge.howto.warning': 'Aucune tâche à rappeler : un Wizz prévient le propriétaire d\'une tâche qui n\'est pas encore terminée.\n\nPour donner un propriétaire à une tâche, clique sur {0} **Propriétaire**, choisis la personne dans le menu qui apparaît sous les boutons, puis la tâche dans le menu au-dessus.',
   'tasklist.slct.nudge.self.warning': 'Cette tâche est à toi. Un Wizz sert à rappeler une tâche à quelqu\'un d\'autre.',
   'tasklist.slct.nudge.wait.warning': '{0} a déjà reçu un Wizz pour cette liste. Tu pourras en envoyer un autre <t:{1}:R>.',
   'tasklist.slct.nudge.message': '{0}, un Wizz de **{1}** à propos de cette tâche…',
