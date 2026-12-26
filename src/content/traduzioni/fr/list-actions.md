@@ -1,7 +1,7 @@
 ---
 title: "Actions sur la liste"
 description: "Nettoyer, Tout rouvrir, Cloner, Télécharger, Sceller et Supprimer : ce que chacune fait à la liste entière, et où la trouver."
-fonte: 7e3d6debf2d5
+fonte: 3958cc95541d
 ---
 
 Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deux existent aux deux endroits ; les autres seulement dans le salon.
@@ -58,6 +58,10 @@ D'abord, le bot te demande de choisir :
 Seulement dans le salon, même quand la liste est verrouillée.
 
 ## Télécharger<img class="inline-ic" src="/icons/download.png" alt="" />
+
+<picture class="screen-steps" data-schermata="action-download">
+  <img alt="Le pointeur sur Télécharger, le bouton avec la flèche vers le bas parmi les Actions. Puis le message que toi seul peux voir, avec le fichier Tournoi du samedi.txt et un aperçu de ses premières lignes. Le texte en dessous dit que tu peux importer de nouveau la liste avec /creer-liste." />
+</picture>
 
 **Télécharger** te donne un fichier `.txt` de la liste, écrit comme expliqué dans [Modifier une liste à la main](/docs/writing-a-list/) et envoyé **à toi seul**. Le fichier garde les codes de Discord à la place des noms : voir [Les codes derrière les noms](/docs/writing-a-list/#the-codes-behind-the-names).
 

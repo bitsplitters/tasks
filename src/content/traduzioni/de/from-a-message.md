@@ -1,7 +1,7 @@
 ---
 title: Von der Nachricht zur Aufgabe
 description: "Mach aus einer Nachricht eine Aufgabe einer Liste oder eine neue Liste, über das Apps-Menü der Nachricht."
-fonte: d91c00022da6
+fonte: 2c55679d7679
 ---
 
 Pläne beginnen oft im Chat: Jemand schreibt, was zu tun ist, und die Nachricht rutscht nach oben weg. TTM macht aus dieser Nachricht eine Aufgabe oder eine ganze Liste, ohne dass du sie von Hand abtippst. Klicke die Nachricht mit der rechten Maustaste an, oder halte sie auf dem Handy gedrückt, und öffne **Apps**: Dort findest du **Zu einer Liste hinzufügen** und **Neue Liste aus Nachricht**.
@@ -22,7 +22,7 @@ Mit **einer einzigen Liste** im Kanal geht die Aufgabe direkt dorthin. Bei **meh
 
 Die Aufgabe ist der Text der Nachricht:
 
-- **In einer Zeile.** Zeilenumbrüche werden zu Leerzeichen.
+- **In einer Zeile.** Zeilenumbrüche werden zu Leerzeichen. Überschriften, Zitate und kleiner Text verlieren ihr Zeichen.
 - **Mit einem Link zurück.** Die Aufgabe endet mit *(link)*: Klicke darauf, um die Nachricht zu öffnen. In der **Sammelbearbeitung** steht `[link](🔗1)`, wie bei jedem anderen [Link](/docs/writing-a-list/#links-and-emoji-by-name).
 - **So, wie sie geschrieben wurde.** Ein von Hand getipptes `@Name`, ein `#` oder ein Datum bleiben Text: Die Aufgabe hat weder Besitzer noch Erinnerung. Echte Erwähnungen von Personen und Rollen werden zu [Tags](/docs/owners-and-tags/#tags), und niemand wird benachrichtigt.
 - **Discord-Daten ausgeschrieben.** Ein Discord-Datum in der Nachricht, wie `<t:1765213200:F>`, wird zu einem geschriebenen Datum in deiner Zeitzone, damit es nicht verschwindet.
@@ -44,7 +44,7 @@ So wird das Formular ausgefüllt:
 - **Der Titel.** Hat die Nachricht mehrere Zeilen und ist die erste kein Listeneintrag, wird die erste Zeile zum Titel, ohne den Doppelpunkt am Ende. Sonst ist der Titel leer: Schreib einen, das Formular verlangt ihn.
 - **Die Aufgaben.** Jede andere nicht leere Zeile wird zu einer Aufgabe. Die Aufzählungszeichen `*` und `•` und die Nummern `1.` und `1)` werden zu einem Bindestrich `-`; eine Zeile ohne ihn bekommt einen.
 - **Unteraufgaben.** Ein eingerückter Eintrag wird zur Unteraufgabe des Eintrags darüber, wie in [Aufgaben und Unteraufgaben](/docs/writing-a-list/#tasks-and-subtasks). Die erste Aufgabe kann keine Unteraufgabe sein.
-- **Überschriften und Zitate** verlieren ihr Zeichen. Leere Zeilen fallen weg.
+- **Überschriften, Zitate und kleiner Text** verlieren ihr Zeichen. Leere Zeilen fallen weg.
 - **Erwähnungen** von Personen und Rollen werden zu Tags. Eine Erwähnung mit Doppelpunkt am Zeilenanfang, wie `@Ava: Raum buchen`, macht diese Person zum [Besitzer](/docs/writing-a-list/#owners-the-mention-with-a-colon): Prüfe das im Formular, bevor du speicherst.
 - **Der Link zurück** zur Nachricht schließt die erste Aufgabe ab.
 

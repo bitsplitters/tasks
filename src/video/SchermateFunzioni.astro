@@ -53,6 +53,7 @@ import { rigaInsiemeDi } from './riga-insieme.ts';
 import { esempioDelWebhookDi } from './esempio-del-webhook.ts';
 import { htmlDelMenuDeiComandi, htmlDelleScelte } from './menu-dei-comandi.ts';
 import { htmlDelMessaggioDiretto } from './messaggio-diretto.ts';
+import { htmlDelDownload } from './allegato.ts';
 
 export function getStaticPaths() {
   return LINGUE_PUBBLICATE.map((l) => ({ params: { lingua: l.prefisso || undefined }, props: { lingua: l.codice } }));
@@ -1070,6 +1071,12 @@ const COMPOSIZIONI: Composizione[] = [
     b: { tipo: 'canale', lista: conIlPromemoria, prepara: 'clone' },
   },
   {
+    // Download nel pannello More → il messaggio col file, che vede solo chi l'ha chiesto.
+    nome: 'action-download',
+    a: azioneDelPannello('download'),
+    b: { tipo: 'html', classe: 'sf-effimero', html: htmlDelDownload(lista) },
+  },
+  {
     // Seal nel pannello More → la lista sigillata (la conferma in mezzo la dice il testo).
     nome: 'action-seal',
     a: azioneDelPannello('seal'),
@@ -1294,6 +1301,41 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       .sf-snooze { position: relative; max-width: 400px; margin-top: 8px; }
       .sf-dm .sf-snooze .ui-scmenu { position: static; margin-top: 9px; }
       .sf-dm .ui-scvoce.is-hover { background: var(--dc-bg-option-hover); }
+      /* Il file allegato (allegato.ts), con le misure del riquadro di Discord: il testo a 17 px dal bordo, 8 px a
+         destra per la barra di scorrimento, 4 px fra il file e l'embed. */
+      .al-testo {
+        position: relative; height: 126px; overflow: hidden; padding: 16px 24px 0 16px; background: var(--dc-bg-chat);
+        border: 1px solid var(--dc-border); border-radius: 8px 8px 0 0;
+      }
+      .al-testo::after {
+        content: ''; position: absolute; top: 8px; right: 2px; width: 4px; height: 100px; border-radius: 2px;
+        background: var(--dc-text-faint);
+      }
+      .al-testo code {
+        display: block; font-size: 14px; line-height: 16px; white-space: pre-wrap; overflow-wrap: break-word;
+        color: var(--dc-text-title);
+      }
+      .al-riga {
+        display: flex; align-items: center; gap: 16px; height: 65px; padding: 0 16px 0 12px;
+        background: var(--dc-bg-embed); border: solid var(--dc-border); border-width: 0 1px 1px;
+        border-radius: 0 0 8px 8px;
+      }
+      .al-riga svg {
+        flex: none; width: 18px; height: 18px; fill: none; stroke: var(--dc-text-strong); stroke-width: 1.6;
+        stroke-linecap: round; stroke-linejoin: round;
+      }
+      .al-riga .al-punti { stroke-width: 3; }
+      .al-apri {
+        display: grid; flex: none; place-items: center; width: 40px; height: 40px; margin-right: -8px;
+        border: 1px solid var(--dc-border); border-radius: 8px; background: rgba(148, 148, 156, .12);
+      }
+      .al-riga .al-apri svg { width: 20px; height: 20px; }
+      .al-nome {
+        display: flex; flex: 1; flex-direction: column; min-width: 0; font-size: 14px; line-height: 18px;
+        color: var(--dc-text-strong);
+      }
+      .al-peso { font-size: 12px; line-height: 16px; color: var(--dc-text-secondary); }
+      .al-file + .sc-embed { margin-top: 4px; }
       /* La modale da sola, senza il velo; senza ombra, che l'immagine taglierebbe sul bordo. */
       .sf-comp .sf-modale { border: 0; background: transparent; }
       .sf-modale .sc-modal { margin: 0; box-shadow: none; }

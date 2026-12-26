@@ -25,7 +25,7 @@ With **one list** in the channel, the task goes straight into it. With **more li
 
 The task is the text of the message:
 
-- **On one line.** Line breaks become spaces.
+- **On one line.** Line breaks become spaces. Headings, quotes and small text lose their sign.
 - **With a link back.** The task ends with *(link)*: click it to open the message. In **Bulk update** it reads `[link](🔗1)`, like any other [link](/docs/writing-a-list/#links-and-emoji-by-name).
 - **As it was written.** An `@name` typed by hand, a `#` or a date stay text: the task gets no owner and no reminder. Real mentions of people and roles become [tags](/docs/owners-and-tags/#tags), and nobody is notified.
 - **Discord dates written out.** A Discord date in the message, such as `<t:1765213200:F>`, becomes a written date in your time zone, so it doesn't vanish.
@@ -47,7 +47,7 @@ How the form is filled in:
 - **The title.** If the message has several lines and the first isn't an item of a list, the first line becomes the title, without a colon at the end. Otherwise the title is empty: write one, the form needs it.
 - **The tasks.** Every other line that isn't empty becomes a task. The bullets `*` and `•` and the numbers `1.` and `1)` become a dash `-`; a line without one gets it.
 - **Subtasks.** An indented item becomes a subtask of the one above, as in [Tasks and subtasks](/docs/writing-a-list/#tasks-and-subtasks). The first task can't be a subtask.
-- **Headings and quotes** lose their sign. Empty lines go.
+- **Headings, quotes and small text** lose their sign. Empty lines go.
 - **Mentions** of people and roles become tags. A mention followed by a colon at the start of a line, like `@Ava: book the room`, makes that person the [owner](/docs/writing-a-list/#owners-the-mention-with-a-colon): check it in the form before you save.
 - **The link back** to the message ends the first task.
 

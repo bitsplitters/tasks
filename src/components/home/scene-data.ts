@@ -43,8 +43,12 @@ const I_TASTI: readonly { k: Tasto; icona: string }[] = [
 
 type PulsanteDelTask = { k: Tasto; icona: string; nome: string };
 
+/**
+ * Il nome di un pulsante, quello della sua scheda nella Guida del bot. Content una scheda non ce l'ha più (2.12.0) e la
+ * pagina dell'Activity ne mostra solo l'icona: il suo nome è del sito.
+ */
 const conNome = (t: { k: Tasto; icona: string }): PulsanteDelTask =>
-  ({ ...t, nome: testo(`tasklist.guide.card.${t.k}`) });
+  ({ ...t, nome: t.k === 'content' ? delSito('tooltip.content.nome') : testo(`tasklist.guide.card.${t.k}`) });
 
 /** La seconda riga del canale (nomi: tasklist.guide.card.*): senza Content, che nel canale non c'è più. */
 export const tasti = (): PulsanteDelTask[] => I_TASTI.filter((t) => t.k !== 'content').map(conNome);

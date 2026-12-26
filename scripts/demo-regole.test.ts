@@ -95,7 +95,7 @@ test('il gruppo segue i suoi subtask; un task senza subtask non cambia (updateTa
   assert.equal(tasks[1].fatto, false);
 });
 
-test("l'eliminazione: subito un task senza subtask, con una domanda un gruppo che ne ha (TaskLogic)", () => {
+test("l'eliminazione: subito un task senza subtask, con una domanda un gruppo che ne ha (pannello dell'Activity)", () => {
   const s0 = statoIniziale();
   assert.deepEqual(elenco(statoDi(eliminaTask(s0, '4'))), ['1 Confirm', '2 Lock', '2.1 Clip', '3 VOD']);
   const senzaSub = statoDi(eliminaTask(s0, '2.1'));
@@ -117,7 +117,7 @@ test("dopo l'eliminazione il gruppo segue i subtask che restano; l'ultimo task n
   const s = conTasks([task(1, 0, 'a'), task(1, 1, 'b', true), task(1, 2, 'c'), task(2, 0, 'd')]);
   assert.deepEqual(fatti(statoDi(eliminaTask(s, '1.2'))), ['1', '1.1']);
   assert.deepEqual(eliminaTask(conTasks([task(1, 0, 'a')]), '1'),
-    { tipo: 'rifiuto', testo: { chiave: 'tasklist.slct.task.last.error' } });
+    { tipo: 'rifiuto', testo: { chiave: 'activity.content.last' } });
 });
 
 // 5b — Il testo del task

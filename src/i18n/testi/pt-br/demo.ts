@@ -1,6 +1,6 @@
 // Os textos da demo da home em português do Brasil: as chaves de src/i18n/testi/en/demo.ts. `fonte` é a impressão
 // digital do inglês traduzido (npm run traduzioni -- --firma).
-export const fonte = '0f788b85f71b';
+export const fonte = 'e198539659df';
 
 export const testi = {
   // O que os botões fazem, nos tooltips: a primeira linha do canal
@@ -11,6 +11,7 @@ export const testi = {
   'tooltip.more': 'A última novidade e o guia de todos os botões; depois clonar, baixar, selar ou excluir a lista.',
   // A segunda linha e o painel da Activity
   'tooltip.nudge': 'Lembre a tarefa ao proprietário dela: uma mensagem no canal o menciona e a lista não muda.',
+  'tooltip.content.nome': 'Conteúdo',
   'tooltip.content': 'Edita ou exclui uma tarefa.',
   'tooltip.owner': 'Dá um proprietário a uma tarefa: uma pessoa, um cargo ou várias pessoas.',
   'tooltip.tag': 'Escolhe quem fica sabendo quando a tarefa é concluída.',

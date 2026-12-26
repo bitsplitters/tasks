@@ -3,10 +3,12 @@
  * che ricorda a un owner il suo task con un messaggio nel canale, senza toccare la lista. Funzioni pure sullo stato,
  * come regole.ts: idoneo, la regola (Trillo.prepara del bot) e il messaggio che ne esce (MessaggioDelTrillo).
  *
- * Le regole: un task senza owner o completato non si trilla (tasklist.btn.nudge.none.warning); a un owner si manda
- * un trillo ogni 30 minuti per lista, quindi un secondo trillo alla stessa persona dice quando si potrà rimandare
- * (tasklist.slct.nudge.wait.warning); il task di chi guarda è suo (tasklist.slct.nudge.self.warning). Il trillo non
- * cambia i task: lo stato nuovo ha solo il trillo in più, da cui il canale disegna il messaggio.
+ * Le regole: un task senza owner o completato non si trilla (tasklist.btn.nudge.none.warning); se la lista non ha
+ * nessun task da trillare il pulsante non si accende, e l'avviso dice come dare un proprietario a un task
+ * (tasklist.btn.nudge.howto.warning); a un owner si manda un trillo ogni 30 minuti per lista, quindi un secondo trillo
+ * alla stessa persona dice quando si potrà rimandare (tasklist.slct.nudge.wait.warning); il task di chi guarda è suo
+ * (tasklist.slct.nudge.self.warning). Il trillo non cambia i task: lo stato nuovo ha solo il trillo in più, da cui il
+ * canale disegna il messaggio.
  */
 import { ADESSO, SAM } from './modello.ts';
 import type { Owner, Stato } from './modello.ts';
@@ -47,8 +49,11 @@ export function trilla(stato: Stato, pos: string): Esito {
   return { tipo: 'fatto', stato: { ...stato, trilli: [...stato.trilli, { pos, owner }] } };
 }
 
-/** Il rifiuto del Trillo blu sulla seconda riga senza un task da trillare: l'avviso, come la risposta del bot. */
-export const avvisoSenzaTask = (): string => avviso(testo('tasklist.btn.nudge.none.warning'));
+/**
+ * Il rifiuto del pulsante Trillo senza un task da trillare: l'avviso del bot (TaskListBtnNudge), che dice come dare un
+ * proprietario a un task, con l'icona di Proprietario da spento, quella che ha sotto la lista.
+ */
+export const avvisoSenzaTask = (): string => avviso(testo('tasklist.btn.nudge.howto.warning', emoji('owner_border')));
 
 /** C'è almeno un task da trillare. */
 export const cEUnTaskDaTrillare = (stato: Stato): boolean => stato.lista.tasks.some(idoneo);

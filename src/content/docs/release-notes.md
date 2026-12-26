@@ -9,6 +9,15 @@ releases: true
 
 Every change you can see in Discord is listed here, newest first. Each entry links to the page that explains it.
 
+## 2.12.1 — Reminders, nudges and tasks from a message, fixed
+
+Released 2026-12-26
+
+- **[A reminder doesn't cover someone else's change](/docs/channel-tasks/#reminder)** — if the task is completed while you choose the date, or someone sets, changes or removes its reminder, yours isn't saved and TTM tells you what changed. Before, yours replaced theirs, or stayed on a completed task, where it never rings.
+- **[Nudge shows how to give a task an owner](/docs/channel-tasks/#nudge-rules)** — when the list has no task to nudge, TTM's message gives you the steps, with the button to press.
+- **[Nudge in the Activity, when nobody is notified](/docs/channel-tasks/#nudge-rules)** — if the owner is a role nobody can mention in that channel, the panel now says that nobody was notified, and how to fix it. Before, it only said *Nudge sent*.
+- **[Add to a list, without the signs of headings and quotes](/docs/from-a-message/#add-to-a-list)** — the `#` of a heading, the `>` of a quote and the `-#` of small text no longer end up in the task. **New list from message** now drops the last one too.
+
 ## 2.11.0 — TTM now speaks Japanese
 
 Released 2026-12-21

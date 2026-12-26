@@ -1,7 +1,7 @@
 ---
 title: "Ações da lista"
 description: "Limpar, Reabrir tudo, Clonar, Download, Selar e Excluir: o que cada uma faz com a lista inteira e onde encontrá-la."
-fonte: 7e3d6debf2d5
+fonte: 3958cc95541d
 ---
 
 Estas ações agem sobre a **lista inteira**, nunca sobre uma única tarefa. Duas existem nos dois lugares; as outras, só no canal.
@@ -58,6 +58,10 @@ Primeiro, o bot pede que você escolha:
 Só no canal, mesmo com a lista bloqueada.
 
 ## Download<img class="inline-ic" src="/icons/download.png" alt="" />
+
+<picture class="screen-steps" data-schermata="action-download">
+  <img alt="O ponteiro em Download, o botão com a seta para baixo entre as Ações. Depois a mensagem que só você pode ver, com o arquivo Torneio de sábado.txt e uma prévia das primeiras linhas. O texto embaixo diz que você pode importar a lista de novo com /criar-lista." />
+</picture>
 
 **Download** entrega um arquivo `.txt` da lista, escrito como explicado em [Editando uma lista à mão](/docs/writing-a-list/) e enviado **só para você**. O arquivo mantém os códigos do Discord no lugar dos nomes: veja [Os códigos por trás dos nomes](/docs/writing-a-list/#the-codes-behind-the-names).
 

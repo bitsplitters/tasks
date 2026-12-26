@@ -166,7 +166,7 @@ export function elencoDeiTolti(tolti: string[]): string {
 
 /**
  * Il testo di una domanda del bot, con l'emoji che il bot le passa: TaskListMdlOwnerRemoveConfirm (l'owner di un task
- * col promemoria), TaskListMdlTaskDeleteConfirm (un gruppo: i subtask vanno sotto quello sopra, o diventano
+ * col promemoria), ContentAction nell'Activity (un gruppo: i subtask vanno sotto quello sopra, o diventano
  * principali), TaskListMdlCleanConfirm (Pulisci: la domanda, poi l'avvertenza), ReopenUI.testo (Riapri tutti: la
  * domanda, poi la nota su New date se c'è un promemoria da spostare). Il ramo generico di Pulisci, per un titolo vuoto
  * o un embed che non si legge, non serve: nella demo il titolo c'è sempre.

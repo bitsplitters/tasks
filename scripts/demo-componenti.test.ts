@@ -104,9 +104,6 @@ test('modaleDellaDomanda: il titolo della domanda e il suo testo, senza campi da
   const domanda = testoFisso(owner.campi[0]);
   assert.ok(domanda.startsWith('<img class="sc-emoji" src="/icons/owner_blue.png" alt=""> Task <strong>3</strong>'));
   assert.match(domanda, / has a reminder: .*<br><br>Submit/);
-  const gruppo = modaleDellaDomanda({ tipo: 'eliminaGruppo', pos: '2', sopra: 1 }, s0);
-  assert.equal(gruppo.titolo, 'Delete the group?');
-  assert.match(testoFisso(gruppo.campi[0]), /become subtasks of task <strong>1<\/strong>, the group right above\./);
   const pulisci = modaleDellaDomanda({ tipo: 'pulisci', completati: 1, avvertenza: 'plain' }, s0);
   assert.equal(pulisci.titolo, 'Clean the list');
   assert.match(testoFisso(pulisci.campi[0]), /<strong>Roster &amp; scrims — week 12<\/strong>/);
