@@ -107,7 +107,7 @@ Without it, those two entries aren't there. Guide, Clone and Download are there 
 - **The ticks**, with the box <img class="inline-ic" src="/icons/ce_white.png" alt="" />: keep them in the clone, or not.
 - **The reminders**, with the bell <img class="inline-ic" src="/icons/alertW.png" alt="" />: keep them in the clone, or not. The bell is there only when the list has reminders.
 
-With [tips](/docs/configuration/#tips) on, two small lines in the message explain the box and the bell.
+Under **Configuration**, the message shows how the clone will turn out, and it changes with every choice.
 
 What a clone keeps, and the limits of your plan: [Clone](/docs/list-actions/#clone).
 

@@ -2,7 +2,7 @@
 title: "La liste dans le salon"
 seoTitle: "Bot Discord de checklist : la liste de tâches partagée"
 description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe quand deux personnes la modifient en même temps."
-fonte: 00081eadf92f
+fonte: b09222909135
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
@@ -105,7 +105,7 @@ Sans elle, ces deux entrées ne sont pas là. Guide, Cloner et Télécharger son
 - **Les cases cochées**, avec la case <img class="inline-ic" src="/icons/ce_white.png" alt="" /> : garde-les dans le clone, ou non.
 - **Les rappels**, avec la cloche <img class="inline-ic" src="/icons/alertW.png" alt="" /> : garde-les dans le clone, ou non. La cloche n'est là que si la liste a des rappels.
 
-Avec les [astuces](/docs/configuration/#tips) activées, deux petites lignes du message expliquent la case et la cloche.
+Sous **Configuration**, le message montre comment sera le clone et change à chaque choix.
 
 Ce que garde un clone, et les limites de ton offre : [Cloner](/docs/list-actions/#clone).
 

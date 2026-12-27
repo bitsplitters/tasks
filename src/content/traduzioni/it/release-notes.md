@@ -1,7 +1,7 @@
 ---
 title: Note di rilascio
 description: Le novità di Team Tasks Manager, dalla più recente.
-fonte: 0592d67792c7
+fonte: 706c8aa7a51b
 ---
 
 Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voce rimanda alla pagina che lo spiega.
@@ -12,7 +12,7 @@ Released 2026-12-28
 
 - **[La lista resta accesa mentre qualcuno la modifica](/docs/the-task-list/#when-two-people-edit-the-same-list)** — nel canale **Aggiornamento in blocco**, un promemoria e **Clona** non bloccano più la lista: tutti continuano a spuntare i task e a usare ogni pulsante. Quando salvi **Aggiornamento in blocco**, restano insieme al tuo testo le spunte, i proprietari, i tag, i promemoria e i webhook cambiati nel frattempo. Prima la lista si spegneva per tutti finché qualcuno non salvava o premeva **Sblocca**.
 - **[Scegli solo quando due modifiche si scontrano](/docs/the-task-list/#in-the-channel)** — se qualcuno ha cambiato un task che hai cambiato anche tu, oppure ha aggiunto, tolto o riscritto dei task, TTM dice chi ha aggiornato la lista e chiede: **Sovrascrivi**, **Ricarica** o **Annulla**.
-- **[Clona si apre in un messaggio solo per te](/docs/the-task-list/#clone-options)** — il canale, le spunte e i promemoria della copia stanno in un messaggio che solo tu puoi vedere. Prima prendevano il posto dei pulsanti della lista, per tutti. Con i [suggerimenti](/docs/configuration/#tips) attivi, il messaggio spiega anche le sue icone.
+- **[Clona si apre in un messaggio solo per te](/docs/the-task-list/#clone-options)** — il canale, le spunte e i promemoria della copia stanno in un messaggio che solo tu puoi vedere. Prima prendevano il posto dei pulsanti della lista, per tutti. Il messaggio mostra come sarà la copia e cambia a ogni clic.
 - **[Un promemoria segue il suo task](/docs/the-task-list/#when-the-list-changes-while-you-edit-it)** — se mentre scegli la data altri task vengono aggiunti o tolti, il promemoria va comunque a quello che avevi scelto.
 - **[L'Activity non aspetta il canale](/docs/the-task-list/#in-the-activity)** — puoi portarci una lista anche mentre qualcuno la modifica nel canale. Lì dentro un task lo modifica ancora una persona alla volta, mentre gli altri vedono chi è.
 - **[Lo stesso per le liste di liste](/docs/lists-of-lists/#editing-and-deleting)** — nel canale due persone possono aprire **Modifica** insieme. Se nel frattempo la lista di liste è cambiata, TTM non salva, ti restituisce il tuo testo e la mostra com'è adesso.

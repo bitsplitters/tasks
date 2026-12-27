@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Passe Benachrichtigungen, Verlauf, Erinnerungen, Zeitzone und Berechtigungen mit /config app an."
-fonte: a9b620b7ae9a
+fonte: 80ec31cada57
 ---
 
 Führe den Befehl aus:
@@ -22,19 +22,17 @@ Die Einstellungen gelten für die Listen im Kanal und in der [Activity](/docs/ac
 
 Die erste Gruppe des Panels ist ein Button, der zeigt, ob die Tipps an sind: grün mit **An**, wenn sie es sind, grau mit **Aus**, wenn nicht. Klicke ihn, um sie umzuschalten. Tipps gelten im Kanal und in der Activity.
 
-Tipps sind Hilfe für alle, die neu bei TTM sind, an fünf Stellen:
+Tipps sind Hilfe für alle, die neu bei TTM sind, an vier Stellen:
 
 - Wenn jemand `/liste-erstellen` ausführt, eine kurze Erklärung, wie man eine Liste schreibt, und eine Einladung, den Activity-Modus auszuprobieren, mit den Buttons **Erstelle deine Liste** und **Tutorial**: Die neue Liste tritt an die Stelle der Erklärung;
 - unter jeder Liste im Kanal eine kleine Zeile, die auf die Anleitung in Discord verweist: *Du weißt nicht, was die Buttons machen? Mehr → Anleitung*, mit einem Link zu [Die Liste im Kanal](/docs/the-task-list/);
 - unter der Liste in der Activity eine Zeile, die sagt, wo man tippt: *Du weißt nicht, wo du anfangen sollst? Tippe auf ein Kästchen, um eine Aufgabe abzuhaken, und auf ihren Text für alles andere.* Siehe [An einer Liste in der Activity arbeiten](/docs/activity-list/);
-- in der Nachricht, die **Klonen** öffnet, zwei kleine Zeilen, die sagen, was das Kästchen und die Glocke machen. Siehe [Klon-Optionen](/docs/the-task-list/#clone-options);
 - in einer neuen Liste endet die erste Benachrichtigung im Kanal mit einer kurzen Erklärung: warum TTM Benachrichtigungen postet, wo der Verlauf liegt und wo man sie einrichtet. Sie erscheint einmal pro Liste.
 
 Standardmäßig an: praktisch, solange das Team die Buttons lernt, leicht auszuschalten, wenn alle sie kennen. Bei ausgeblendeten Tipps:
 
 - öffnet `/liste-erstellen` gleich das Erstellungsformular, ohne den Button **Tutorial**: Siehe [Erste Schritte](/docs/getting-started/#2-create-your-first-list);
 - enden Listen ohne die Hilfezeile;
-- erklärt die Nachricht von **Klonen** ihre Buttons nicht;
 - posten neue Listen ihre erste Benachrichtigung ohne die Erklärung.
 
 Eine Liste übernimmt die Änderung bei ihrer nächsten Aktualisierung. In jedem Fall bleibt der [Fortschrittsbalken](/docs/the-task-list/#under-the-list).

@@ -1,7 +1,7 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: 0592d67792c7
+fonte: 706c8aa7a51b
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
@@ -12,7 +12,7 @@ Released 2026-12-28
 
 - **[La liste reste allumée pendant que quelqu'un la modifie](/docs/the-task-list/#when-two-people-edit-the-same-list)** — dans le salon, **Mise à jour groupée**, un rappel et **Cloner** ne verrouillent plus la liste : tout le monde continue de cocher des tâches et d'utiliser tous les boutons. Quand tu enregistres **Mise à jour groupée**, les cases, propriétaires, tags, rappels et webhooks qui ont changé entre-temps restent, avec ton texte. Avant, la liste s'éteignait pour tout le monde jusqu'à ce que quelqu'un enregistre ou appuie sur **Déverrouiller**.
 - **[Tu choisis seulement quand deux modifications se contredisent](/docs/the-task-list/#in-the-channel)** — si quelqu'un a modifié une tâche que tu as modifiée aussi, ou a ajouté, retiré ou réécrit des tâches, TTM dit qui a mis à jour la liste et demande : **Écraser**, **Recharger** ou **Annuler**.
-- **[Cloner s'ouvre dans un message rien que pour toi](/docs/the-task-list/#clone-options)** — le salon, les cases et les rappels du clone sont dans un message que toi seul peux voir. Avant, ils prenaient la place des boutons de la liste, pour tout le monde. Avec les [astuces](/docs/configuration/#tips) activées, le message explique aussi ses icônes.
+- **[Cloner s'ouvre dans un message rien que pour toi](/docs/the-task-list/#clone-options)** — le salon, les cases et les rappels du clone sont dans un message que toi seul peux voir. Avant, ils prenaient la place des boutons de la liste, pour tout le monde. Le message montre comment sera le clone et change à chaque clic.
 - **[Un rappel suit sa tâche](/docs/the-task-list/#when-the-list-changes-while-you-edit-it)** — si des tâches sont ajoutées ou retirées pendant que tu choisis la date, le rappel va quand même à celle que tu avais choisie.
 - **[L'Activity n'attend plus le salon](/docs/the-task-list/#in-the-activity)** — tu peux y emmener une liste même pendant que quelqu'un la modifie dans le salon. Là, une tâche n'est toujours modifiée que par une personne à la fois, et les autres voient qui c'est.
 - **[Pareil pour les listes de listes](/docs/lists-of-lists/#editing-and-deleting)** — dans le salon, deux personnes peuvent ouvrir **Modifier** en même temps. Si la liste de listes a changé entre-temps, TTM n'enregistre pas, te rend ton texte et la montre telle qu'elle est maintenant.

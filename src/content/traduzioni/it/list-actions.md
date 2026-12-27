@@ -1,7 +1,7 @@
 ---
 title: Azioni sulla lista
 description: Pulisci, Riapri tutti, Clona, Download, Sigilla ed Elimina — cosa fa ognuna all'intera lista e dove la trovi.
-fonte: 01f9198307dc
+fonte: 140025072b46
 ---
 
 Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esistono in entrambi i posti; le altre solo nel canale.
@@ -46,7 +46,7 @@ Prima, il bot ti chiede di scegliere:
 ## Clona<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
-  <img alt="Il puntatore su Clona, la prima delle Azioni nel pannello aperto da Altro. Poi il messaggio che vedi solo tu: Copia della lista Torneo del sabato: scegli il canale, poi premi il pulsante col suo nome. Due piccole righe spiegano le icone: casella vuota, copia senza spunte; casella spuntata, copia con le spunte; campanella, copia con i promemoria, da una data che scegli; campanella vuota, senza. Sotto, il menu chiede In quale canale vuoi ricreare questa lista? Infine tre pulsanti: quello che clona, spento finché non scegli un canale; la casella delle spunte, vuota; la campanella dei promemoria, accesa. Così la copia riparte con tutti i task da fare e mantiene i promemoria." />
+  <img alt="Il puntatore su Clona, la prima delle Azioni nel pannello aperto da Altro. Poi il messaggio che vedi solo tu: Clonazione lista, col nome Torneo del sabato. Sotto Configurazione dice come sarà la copia, una riga per scelta: Canale, da scegliere; Spunte, non copiate, i task della copia sono tutti da fare; Promemoria, copiati, a partire dalla data che scegli dopo. Sotto, il menu chiede In quale canale vuoi ricreare questa lista? Infine tre pulsanti: quello che clona, spento finché non scegli un canale; la casella delle spunte, vuota; la campanella dei promemoria, accesa." />
 </picture>
 
 **Clona** copia la lista in un altro canale, come lista nuova. In un messaggio che solo tu puoi vedere, scegli:

@@ -488,12 +488,11 @@ export function htmlDelPannello(stato: Stato, comeNelBot = false): string {
 }
 
 /**
- * Il messaggio di Clone (CloneUI, 2.13.0), che vede solo chi copia: l'embed col titolo della lista, il menu dei canali
- * col suo suggerimento, poi i pulsanti. Aggiungi è spento finché non si sceglie il canale, di cui prende il nome; le
- * spunte da copiare, di partenza no; i promemoria da copiare, accesi, solo se la lista ne ha. I Tips della demo sono
- * accesi, quindi sotto il testo c'è la legenda delle due icone. È per le immagini del sito
- * (src/video/SchermateFunzioni.astro): nella demo Clone è spento, quindi i pulsanti non hanno un nome. I due spazi dopo
- * l'emoji, che in Discord restano, qui sono uno unificatore e uno normale.
+ * Il messaggio di Clone (CloneUI, 2.13.0), che vede solo chi copia, appena aperto: l'embed col titolo, il nome della
+ * lista e la configurazione, una riga per opzione; poi il menu dei canali col suo suggerimento e i pulsanti. Aggiungi è
+ * spento finché non si sceglie il canale, di cui prende il nome; le spunte da copiare, di partenza no; i promemoria da
+ * copiare, accesi, solo se la lista ne ha. Nel bot ogni scelta cambia anche la sua riga. È per le immagini del sito
+ * (src/video/SchermateFunzioni.astro): nella demo Clone è spento, quindi i pulsanti non hanno un nome.
  */
 export function htmlDellaCopia(stato: Stato): string {
   const { titolo, tasks } = stato.lista;
@@ -502,12 +501,16 @@ export function htmlDellaCopia(stato: Stato): string {
     { id: 'copia-check', stile: 'primario', nome: '', icona: 'ce_white' },
   ];
   const righe = [
-    `${emoji('clone_blue')}\u00a0 ${testo('tasklist.clone.panel.description', titolo.trim())}`,
-    testo('tasklist.clone.panel.legend.ticks', emoji('checkbox_empty'), emoji('checkbox_marked')),
+    `# ${emoji('clone_blue')} ${testo('tasklist.clone.panel.title')}`,
+    `-# ${titolo.trim()}`,
+    `### ${testo('tasklist.clone.panel.config')}`,
+    `${testo('tasklist.clone.panel.config.description')}\n`,
+    `#\uFE0F\u20E3 ${testo('tasklist.clone.panel.channel.none')}`,
+    `${emoji('checkbox_empty')} ${testo('tasklist.clone.panel.ticks.off')}`,
   ];
   if (tasks.some((t) => t.promemoria)) {
     pulsanti.push({ id: 'copia-alert', stile: 'primario', nome: '', icona: 'alertW' });
-    righe.push(testo('tasklist.clone.panel.legend.reminders', emoji('alert_blue')));
+    righe.push(`${emoji('alert_blue')} ${testo('tasklist.clone.panel.reminders.on')}`);
   }
   return embed(righe.join('\n'), stato) +
     '<div class="sc-comps"><div class="sc-selwrap"><span class="sc-sel">' +

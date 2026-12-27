@@ -157,6 +157,10 @@
 .sc-h2, .sc-h3 { display: block; line-height: 1.375; font-weight: 700; color: var(--dc-text-title); }
 .sc-h2 { font-size: 1.25em; }
 .sc-h3 { font-size: 1em; }
+/* Il pannello di Clona (2.13.0): il titolo, il nome della lista in piccolo, poi `### Configurazione`. Margini e grandezza
+   sono quelli di Discord, misurati sul messaggio vero il 2026-12-27. */
+.sc-h1 + .sc-subtext { margin-top: calc(8 * var(--u)); }
+.sc-h1 + .sc-subtext + .sc-h3 { margin: calc(16 * var(--u)) 0 calc(8 * var(--u)); font-size: calc(16 * var(--u)); }
 .sc-quote {
   display: block; padding-left: calc(10 * var(--u)); border-left: calc(4 * var(--u)) solid var(--dc-text-faint);
   border-radius: calc(2 * var(--u));

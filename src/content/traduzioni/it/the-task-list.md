@@ -2,7 +2,7 @@
 title: La lista nel canale
 seoTitle: "Bot Discord per checklist: la lista condivisa"
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede quando due persone modificano la stessa lista."
-fonte: 00081eadf92f
+fonte: b09222909135
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -105,7 +105,7 @@ Senza, queste due voci non ci sono. Guida, Clona e Download ci sono per tutti. N
 - **Le spunte**, con la casella <img class="inline-ic" src="/icons/ce_white.png" alt="" />: mantienile nella copia, oppure no.
 - **I promemoria**, con la campanella <img class="inline-ic" src="/icons/alertW.png" alt="" />: mantienili nella copia, oppure no. La campanella c'è solo quando la lista ha promemoria.
 
-Con i [suggerimenti](/docs/configuration/#tips) attivi, due piccole righe nel messaggio spiegano la casella e la campanella.
+Sotto **Configurazione** il messaggio mostra come sarà la copia e cambia a ogni scelta.
 
 Che cosa conserva una copia e i limiti del tuo piano: [Clona](/docs/list-actions/#clone).
 

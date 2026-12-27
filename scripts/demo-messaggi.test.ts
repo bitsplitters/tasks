@@ -115,24 +115,24 @@ test("More com'è nel bot, per le immagini del sito: senza l'avviso della demo, 
   assert.doesNotMatch(html, /aria-disabled/);
 });
 
-test('il messaggio di Clone (CloneUI): il titolo della lista, la legenda, il menu dei canali e i pulsanti', () => {
+test('il messaggio di Clone (CloneUI): il titolo, il nome della lista, una riga per opzione, il menu e i pulsanti', () => {
   const s0 = statoIniziale();
   const html = htmlDellaCopia(s0);
   const icona = (nome: string) => `<img class="sc-emoji" src="/icons/${nome}.png" alt="">`;
-  const spunte = `<span class="sc-subtext">${icona('checkbox_empty')} Copy without the ticks · ` +
-    `${icona('checkbox_marked')} Copy with the ticks</span>`;
-  assert.ok(html.startsWith(`${EMBED}<img class="sc-emoji" src="/icons/clone_blue.png" alt="">\u00a0 Copying the list ` +
-    `<strong>Roster &amp; scrims — week 12</strong>: pick the channel, then press the button with its name.${spunte}` +
-    `<span class="sc-subtext">${icona('alert_blue')} Copy with the reminders, from a date you pick · ` +
-    'Empty bell: no reminders</span></div></div>'),
-  html);
+  const configurazione = `<span class="sc-h1">${icona('clone_blue')} Clone list</span>` +
+    '<span class="sc-subtext">Roster &amp; scrims — week 12</span><span class="sc-h3">Configuration</span>' +
+    "Here's how the copy will turn out: use the menu and the buttons below to change it.<br><br>" +
+    '#\uFE0F\u20E3 <strong>Channel</strong>: not chosen yet<br>' +
+    `${icona('checkbox_empty')} <strong>Ticks</strong>: not copied, every task in the copy is still to do`;
+  assert.ok(html.startsWith(`${EMBED}${configurazione}<br>${icona('alert_blue')} <strong>Reminders</strong>: copied, ` +
+    'starting from a date you pick next</div></div>'), html);
   assert.match(html, /<span class="sc-sel"><span>In which channel do you want to recreate this list\?<\/span>/);
   assert.match(html, /data-k="e-copia-add" aria-label="" aria-disabled="true"><img src="\/icons\/clone.png"/);
-  // La lista della demo ha un promemoria: c'è anche la campanella, che senza promemoria non si mostra e non si spiega.
+  // La lista della demo ha un promemoria: c'è anche la campanella, che senza promemoria non c'è, e nemmeno la sua riga.
   assert.equal(quante(html, 'data-k="e-copia-'), 3);
   const senza = { ...s0, lista: { ...s0.lista, tasks: s0.lista.tasks.map((t) => ({ ...t, promemoria: undefined })) } };
   assert.equal(quante(htmlDellaCopia(senza), 'data-k="e-copia-'), 2);
-  assert.ok(htmlDellaCopia(senza).includes(`${spunte}</div></div>`), htmlDellaCopia(senza));
+  assert.ok(htmlDellaCopia(senza).startsWith(`${EMBED}${configurazione}</div></div>`), htmlDellaCopia(senza));
   assert.doesNotMatch(htmlDellaCopia(senza), /alertW|alert_blue/);
 });
 
