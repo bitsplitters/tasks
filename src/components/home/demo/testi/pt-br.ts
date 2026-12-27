@@ -287,7 +287,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'reminder.dm.snoozed': '⏰ Eu te lembro de novo {0}.',
   'tasklist.clone.panel.title': 'Clonar lista',
   'tasklist.clone.panel.config': 'Configuração',
-  'tasklist.clone.panel.config.description': 'A cópia vai ficar assim: para mudar, use o menu e os botões abaixo.',
+  'tasklist.clone.panel.config.description': 'Escolha o canal em que a lista será clonada e clique no botão {0} para continuar.\nAbaixo, o resumo das configurações escolhidas:',
   'tasklist.clone.panel.channel.none': '**Canal**: a escolher',
   'tasklist.clone.panel.ticks.off': '**Marcações**: não copiadas, todas as tarefas ficam pendentes',
   'tasklist.clone.panel.reminders.on': '**Lembretes**: copiados, a partir de uma data que você escolhe depois',

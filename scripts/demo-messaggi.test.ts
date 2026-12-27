@@ -120,8 +120,9 @@ test('il messaggio di Clone (CloneUI): il titolo, il nome della lista, una riga 
   const html = htmlDellaCopia(s0);
   const icona = (nome: string) => `<img class="sc-emoji" src="/icons/${nome}.png" alt="">`;
   const configurazione = `<span class="sc-h1">${icona('clone_blue')} Clone list</span>` +
-    '<span class="sc-subtext">Roster &amp; scrims — week 12</span><span class="sc-h3">Configuration</span>' +
-    "Here's how the copy will turn out: use the menu and the buttons below to change it.<br><br>" +
+    '<span class="sc-subtext">Roster &amp; scrims — week 12</span><span class="sc-h2">Configuration</span>' +
+    `Choose the channel to clone the list into, then press the ${icona('clone_blue')} button to continue.<br>` +
+    "Here's a summary of your settings:<br><br>" +
     '#\uFE0F\u20E3 <strong>Channel</strong>: not chosen yet<br>' +
     `${icona('checkbox_empty')} <strong>Ticks</strong>: not copied, every task in the copy is still to do`;
   assert.ok(html.startsWith(`${EMBED}${configurazione}<br>${icona('alert_blue')} <strong>Reminders</strong>: copied, ` +

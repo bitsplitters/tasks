@@ -424,7 +424,8 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.clone.panel.title': 'Clone list',
   'tasklist.clone.panel.config': 'Configuration',
   'tasklist.clone.panel.config.description':
-    'Here\'s how the copy will turn out: use the menu and the buttons below to change it.',
+    'Choose the channel to clone the list into, then press the {0} button to continue.\n' +
+    'Here\'s a summary of your settings:',
   'tasklist.clone.panel.channel.none': '**Channel**: not chosen yet',
   'tasklist.clone.panel.ticks.off': '**Ticks**: not copied, every task in the copy is still to do',
   'tasklist.clone.panel.reminders.on': '**Reminders**: copied, starting from a date you pick next',

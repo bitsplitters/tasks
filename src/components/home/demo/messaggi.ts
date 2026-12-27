@@ -503,8 +503,8 @@ export function htmlDellaCopia(stato: Stato): string {
   const righe = [
     `# ${emoji('clone_blue')} ${testo('tasklist.clone.panel.title')}`,
     `-# ${titolo.trim()}`,
-    `### ${testo('tasklist.clone.panel.config')}`,
-    `${testo('tasklist.clone.panel.config.description')}\n`,
+    `## ${testo('tasklist.clone.panel.config')}`,
+    `${testo('tasklist.clone.panel.config.description', emoji('clone_blue'))}\n`,
     `#\uFE0F\u20E3 ${testo('tasklist.clone.panel.channel.none')}`,
     `${emoji('checkbox_empty')} ${testo('tasklist.clone.panel.ticks.off')}`,
   ];
