@@ -1,7 +1,7 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: '4138e553008e'
+fonte: 0592d67792c7
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
@@ -18,6 +18,7 @@ Released 2026-12-28
 - **[Dasselbe für Listen von Listen](/docs/lists-of-lists/#editing-and-deleting)** — im Kanal können zwei Personen **Bearbeiten** gleichzeitig öffnen. Hat sich die Liste von Listen in der Zwischenzeit geändert, speichert TTM nicht, gibt dir deinen Text zurück und zeigt sie, wie sie jetzt ist.
 - **[Mehr hat drei Bereiche](/docs/the-task-list/#whats-inside-more)** — **News**, **Anleitung** und **Aktionen**. **Entsperren** gibt es nicht mehr, weil nichts mehr zu entsperren ist.
 - **[Gesperrt gebliebene Listen gehen wieder an](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — eine Liste, die eine frühere Version gesperrt gelassen hat, bekommt ihre Buttons zurück, sobald jemand **Mehr** öffnet, oder bei ihrer ersten Änderung.
+- **[Auch Kästchen wie auf GitHub gelten](/docs/writing-a-list/#tasks-and-subtasks)** — `- [ ]` ist jetzt eine offene Aufgabe, wie `- []`. Vorher blieben die eckigen Klammern im Text der Aufgabe.
 
 ## 2.12.1 — Erinnerungen, Anstupser und Aufgaben aus einer Nachricht, korrigiert
 

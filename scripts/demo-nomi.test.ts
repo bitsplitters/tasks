@@ -55,6 +55,13 @@ test("in testa, un owner che il dizionario non conosce si rifiuta, anche più lu
   assert.deepEqual(coiCodici('@Bea:ask, @Bea', R, CON_LEO), { testo: '@Bea:ask, @Bea', owner: null });
   // La barra lo lascia testo, e resta.
   assert.deepEqual(coiCodici(String.raw`\@Bea: ask`, R, CON_LEO), { testo: String.raw`\@Bea: ask`, owner: null });
+  // La casella non sposta la testa, nemmeno con lo spazio dentro, come la scrive GitHub (2.13.0).
+  for (const casella of ['[]', '[X]', '[ ]', '[ x ]']) {
+    assert.deepEqual(coiCodici(`- ${casella} @leo: ask`, R, CON_LEO),
+      { testo: `- ${casella} <@${LEO}>: ask`, owner: null });
+    assert.deepEqual(coiCodici(`- ${casella} @Bea: ask`, R, CON_LEO),
+      { testo: `- ${casella} @Bea: ask`, owner: '@Bea' });
+  }
 });
 
 test("nel contenuto di un task solo `@nome:` in testa è testo: lì l'owner non c'è", () => {

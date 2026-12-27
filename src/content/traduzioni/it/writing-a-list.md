@@ -1,7 +1,7 @@
 ---
 title: Modificare una lista a mano
 description: Modifica una lista scrivendo il suo testo, per cambiare molte cose insieme o incollare una lista da un'altra parte. Per tutto il resto usa i pulsanti, che sono più semplici e non fanno sbagliare.
-fonte: 35a0a3c90ebd
+fonte: c7d0f2a47a53
 ---
 
 Usa prima i pulsanti: scrivono i codici per te. Scrivi il testo a mano per cambiare molte cose insieme o per incollare una lista che hai altrove.
@@ -50,7 +50,7 @@ Nella form **Contenuto** del pannello del task nell'Activity, proprietario, tag,
 - **Una riga che inizia con `-` è un task.**
 - **Gli spazi prima del trattino ne fanno un subtask** del task sopra. Un task con dei subtask diventa un **gruppo**.
 - **La prima riga non può essere un subtask.**
-- **La casella va dopo il trattino**: `[]` per un task da fare, `[X]` per uno completato. Cambiala per spuntare o togliere la spunta al task. Una riga nuova senza casella è un task da fare.
+- **La casella va dopo il trattino**: `[]` per un task da fare, `[X]` per uno completato. Valgono anche `[ ]` e `[x]`, come le scrive GitHub. Cambia la casella per spuntare o togliere la spunta al task. Una riga nuova senza casella è un task da fare.
 
 ## Persone, ruoli e canali per nome
 

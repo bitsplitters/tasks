@@ -1,7 +1,7 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: '4138e553008e'
+fonte: 0592d67792c7
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
@@ -18,6 +18,7 @@ Released 2026-12-28
 - **[O mesmo para as listas de listas](/docs/lists-of-lists/#editing-and-deleting)** — no canal, duas pessoas podem abrir **Editar** ao mesmo tempo. Se nesse meio-tempo a lista de listas mudou, o TTM não salva, devolve o seu texto e mostra como ela está agora.
 - **[Mais tem três seções](/docs/the-task-list/#whats-inside-more)** — **News**, **Guia** e **Ações**. **Desbloquear** não existe mais, porque não resta nada para desbloquear.
 - **[As listas que ficaram bloqueadas voltam a acender](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — uma lista que uma versão anterior deixou bloqueada recupera os botões assim que alguém abre **Mais**, ou na primeira mudança.
+- **[Caixas escritas como no GitHub também valem](/docs/writing-a-list/#tasks-and-subtasks)** — `- [ ]` agora é uma tarefa a fazer, como `- []`. Antes, os colchetes ficavam no texto da tarefa.
 
 ## 2.12.1 — Lembretes, chamadas de atenção e tarefas de uma mensagem, corrigidos
 

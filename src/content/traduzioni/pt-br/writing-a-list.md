@@ -1,7 +1,7 @@
 ---
 title: "Editando uma lista à mão"
 description: "Edite uma lista escrevendo o texto dela, para mudar muitas coisas de uma vez ou colar uma lista de outro lugar. Para todo o resto, use os botões, que são mais simples e evitam erros."
-fonte: 35a0a3c90ebd
+fonte: c7d0f2a47a53
 ---
 
 Use primeiro os botões: eles escrevem os códigos para você. Escreva o texto à mão para mudar muitas coisas de uma vez ou para colar uma lista de outro lugar.
@@ -50,7 +50,7 @@ No formulário **Conteúdo** do painel de uma tarefa na Activity, proprietário,
 - **Uma linha que começa com `-` é uma tarefa.**
 - **Espaços antes do traço fazem dela uma subtarefa** da tarefa acima. Uma tarefa com subtarefas vira um **grupo**.
 - **A primeira linha não pode ser uma subtarefa.**
-- **A caixa vem depois do traço**: `[]` para uma tarefa a fazer, `[X]` para uma concluída. Mude-a para marcar ou desmarcar a tarefa. Uma linha nova sem caixa é uma tarefa a fazer.
+- **A caixa vem depois do traço**: `[]` para uma tarefa a fazer, `[X]` para uma concluída. `[ ]` e `[x]`, como o GitHub escreve, também valem. Mude a caixa para marcar ou desmarcar a tarefa. Uma linha nova sem caixa é uma tarefa a fazer.
 
 ## Pessoas, cargos e canais pelo nome
 

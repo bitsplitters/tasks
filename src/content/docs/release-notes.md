@@ -21,6 +21,7 @@ Released 2026-12-28
 - **[The same for lists of lists](/docs/lists-of-lists/#editing-and-deleting)** — in the channel, two people can open **Edit** at the same time. If the list of lists changed in the meantime, TTM doesn't save, gives you your text back and shows it as it is now.
 - **[More has three sections](/docs/the-task-list/#whats-inside-more)** — **News**, **Guide** and **Actions**. **Unlock** is gone, because there is nothing left to unlock.
 - **[Lists left locked turn back on](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — a list that an earlier version left locked gets its buttons back as soon as someone opens **More**, or at its first change.
+- **[Boxes written as on GitHub work too](/docs/writing-a-list/#tasks-and-subtasks)** — `- [ ]` is now a task to do, like `- []`. Before, the brackets stayed in the task's text.
 
 ## 2.12.1 — Reminders, nudges and tasks from a message, fixed
 

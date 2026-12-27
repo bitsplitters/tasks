@@ -1,7 +1,7 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: 35a0a3c90ebd
+fonte: c7d0f2a47a53
 ---
 
 Utilise d'abord les boutons : ils écrivent les codes pour toi. Écris le texte à la main pour changer beaucoup de choses d'un coup, ou pour coller une liste venue d'ailleurs.
@@ -50,7 +50,7 @@ Dans le formulaire **Contenu** du panneau d'une tâche dans l'Activity, le propr
 - **Une ligne qui commence par `-` est une tâche.**
 - **Des espaces avant le tiret en font une sous-tâche** de la tâche au-dessus. Une tâche qui a des sous-tâches devient un **groupe**.
 - **La première ligne ne peut pas être une sous-tâche.**
-- **La case vient après le tiret** : `[]` pour une tâche à faire, `[X]` pour une tâche terminée. Change-la pour cocher ou décocher la tâche. Une nouvelle ligne sans case est une tâche à faire.
+- **La case vient après le tiret** : `[]` pour une tâche à faire, `[X]` pour une tâche terminée. `[ ]` et `[x]`, comme les écrit GitHub, marchent aussi. Change la case pour cocher ou décocher la tâche. Une nouvelle ligne sans case est une tâche à faire.
 
 ## Personnes, rôles et salons par leur nom
 
