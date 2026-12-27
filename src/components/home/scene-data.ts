@@ -21,9 +21,6 @@ import { testo } from './demo/testi.ts';
 export type Tasto = 'nudge' | 'content' | 'owner' | 'tag' | 'reminder' | 'webhook';
 export type Colore = 'blue' | 'red';
 
-/** I pulsanti che hanno anche il rosso: il Trillo non ha niente da togliere. */
-export type TastoConRosso = Exclude<Tasto, 'nudge'>;
-
 /**
  * Grigio, blu, rosso, di nuovo grigio: un clic alla volta, come nel bot. Il Trillo ha solo grigio e blu: dal blu si
  * torna al grigio.
