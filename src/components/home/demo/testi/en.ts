@@ -423,6 +423,9 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   // lista sigillata, la ricevuta di Delete
   'tasklist.clone.panel.description':
     'Copying the list **{0}**: pick the channel, then press the button with its name.',
+  'tasklist.clone.panel.legend.ticks': '-# {0} Copy without the ticks · {1} Copy with the ticks',
+  'tasklist.clone.panel.legend.reminders':
+    '-# {0} Copy with the reminders, from a date you pick · Empty bell: no reminders',
   'tasklist.slct.clone': 'In which channel do you want to recreate this list?',
   'tasklist.seal.mark': 'Sealed list',
   'tasklist.delete.receipt': '> {0}  *I deleted the list **{1}***',

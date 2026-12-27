@@ -1,7 +1,7 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: c11e572969b9
+fonte: '4138e553008e'
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
@@ -12,7 +12,7 @@ Released 2026-12-28
 
 - **[A lista continua acesa enquanto alguém a edita](/docs/the-task-list/#when-two-people-edit-the-same-list)** — no canal, **Atualização em bloco**, um lembrete e **Clonar** não bloqueiam mais a lista: todos continuam marcando tarefas e usando todos os botões. Quando você salva a **Atualização em bloco**, as marcações, os proprietários, as tags, os lembretes e os webhooks que mudaram nesse meio-tempo ficam, junto com o seu texto. Antes, a lista apagava para todos até alguém salvar ou pressionar **Desbloquear**.
 - **[Você só escolhe quando duas mudanças se chocam](/docs/the-task-list/#in-the-channel)** — se alguém mudou uma tarefa que você também mudou, ou adicionou, removeu ou reescreveu tarefas, o TTM diz quem atualizou a lista e pergunta: **Sobrescrever**, **Recarregar** ou **Cancelar**.
-- **[Clonar abre em uma mensagem só para você](/docs/the-task-list/#clone-options)** — o canal, as marcações e os lembretes da cópia ficam em uma mensagem que só você vê. Antes eles ocupavam o lugar dos botões da lista, para todos.
+- **[Clonar abre em uma mensagem só para você](/docs/the-task-list/#clone-options)** — o canal, as marcações e os lembretes da cópia ficam em uma mensagem que só você vê. Antes eles ocupavam o lugar dos botões da lista, para todos. Com as [dicas](/docs/configuration/#tips) ativadas, a mensagem também explica os ícones dela.
 - **[Um lembrete segue a tarefa dele](/docs/the-task-list/#when-the-list-changes-while-you-edit-it)** — se tarefas forem adicionadas ou removidas enquanto você escolhe a data, o lembrete vai mesmo assim para a que você escolheu.
 - **[A Activity não espera o canal](/docs/the-task-list/#in-the-activity)** — você pode levar uma lista para lá mesmo enquanto alguém a edita no canal. Lá dentro, cada tarefa continua sendo editada por uma pessoa de cada vez, e os outros veem quem é.
 - **[O mesmo para as listas de listas](/docs/lists-of-lists/#editing-and-deleting)** — no canal, duas pessoas podem abrir **Editar** ao mesmo tempo. Se nesse meio-tempo a lista de listas mudou, o TTM não salva, devolve o seu texto e mostra como ela está agora.

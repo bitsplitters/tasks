@@ -48,7 +48,7 @@ First, the bot asks you to choose:
 ## Clone<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
-  <img alt="The pointer on Clone, the first of the Actions in the panel that More opens. Then the message that only you can see: Copying the list Saturday tournament: pick the channel, then press the button with its name. Below it, the menu asks In which channel do you want to recreate this list? Then three buttons: the one that clones, off until you pick a channel; the box for the ticks, empty; the bell for the reminders, on. So the clone starts with every task to do and keeps the reminders." />
+  <img alt="The pointer on Clone, the first of the Actions in the panel that More opens. Then the message that only you can see: Copying the list Saturday tournament: pick the channel, then press the button with its name. Two small lines explain the icons: empty box, copy without the ticks; ticked box, copy with the ticks; bell, copy with the reminders, from a date you pick; empty bell, no reminders. Below it, the menu asks In which channel do you want to recreate this list? Then three buttons: the one that clones, off until you pick a channel; the box for the ticks, empty; the bell for the reminders, on. So the clone starts with every task to do and keeps the reminders." />
 </picture>
 
 **Clone** copies the list into another channel, as a new list. In a message that only you can see, you choose:

@@ -286,6 +286,8 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'reminder.dm.slct.snooze.1d': '1 día',
   'reminder.dm.snoozed': '⏰ Te lo recuerdo de nuevo {0}.',
   'tasklist.clone.panel.description': 'Copia de la lista **{0}**: elige el canal y luego presiona el botón con su nombre.',
+  'tasklist.clone.panel.legend.ticks': '-# {0} Copia sin marcas · {1} Copia con las marcas',
+  'tasklist.clone.panel.legend.reminders': '-# {0} Copia con los recordatorios, a partir de la fecha que elijas · Campana vacía: sin ellos',
   'tasklist.slct.clone': '¿En qué canal quieres recrear esta lista?',
   'tasklist.seal.mark': 'Lista sellada',
   'tasklist.delete.receipt': '> {0}  *eliminé la lista **{1}***',

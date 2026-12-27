@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: 80ec31cada57
+fonte: a9b620b7ae9a
 ---
 
 Esegui il comando:
@@ -22,17 +22,19 @@ Le impostazioni valgono per le liste nel canale e nell'[Activity](/docs/activity
 
 Il primo gruppo del pannello è un pulsante che mostra se i suggerimenti sono attivi: verde con **Attivi** quando lo sono, grigio con **Disattivati** quando non lo sono. Cliccalo per cambiare. I suggerimenti valgono nel canale e nell'Activity.
 
-I suggerimenti aiutano chi è nuovo in TTM, in quattro posti:
+I suggerimenti aiutano chi è nuovo in TTM, in cinque posti:
 
 - quando qualcuno esegue `/crea-lista`, una breve spiegazione su come scrivere una lista e un invito a provare la modalità Activity, con i pulsanti **Crea la tua lista** e **Tutorial**: la lista nuova prende il posto della spiegazione;
 - sotto ogni lista nel canale, una piccola riga che rimanda alla guida in Discord: *Non sai cosa fanno i pulsanti? Altro → Guida*, con un link a [La lista nel canale](/docs/the-task-list/);
 - sotto la lista nell'Activity, una riga che dice dove toccare: *Non sai da dove partire? Tocca una casella per spuntare un task, il suo testo per il resto.* Vedi [Lavorare su una lista nell'Activity](/docs/activity-list/);
+- nel messaggio che apre **Clona**, due piccole righe che dicono che cosa fanno la casella e la campanella. Vedi [Opzioni di clonazione](/docs/the-task-list/#clone-options);
 - in una lista nuova, la prima notifica nel canale finisce con una breve spiegazione: perché TTM pubblica le notifiche, dove sta la cronologia e dove si impostano. Compare una volta per lista.
 
 Attivi di default: comodi mentre il team impara i pulsanti, facili da spegnere quando tutti li conoscono. Con i suggerimenti nascosti:
 
 - `/crea-lista` apre subito la finestra di creazione, senza il pulsante **Tutorial**: vedi [Per cominciare](/docs/getting-started/#2-create-your-first-list);
 - le liste finiscono senza la riga di aiuto;
+- il messaggio di **Clona** non spiega i suoi pulsanti;
 - le liste nuove pubblicano la prima notifica senza la spiegazione.
 
 Una lista recepisce la modifica al suo prossimo aggiornamento. In ogni caso la [barra di avanzamento](/docs/the-task-list/#under-the-list) resta.
