@@ -1,7 +1,7 @@
 ---
 title: "Acciones sobre la lista"
 description: "Limpiar, Reabrir todo, Clonar, Descargar, Sellar y Eliminar: qué hace cada una con la lista entera y dónde la encuentras."
-fonte: 140025072b46
+fonte: 8156d2e0c3e5
 ---
 
 Estas acciones trabajan sobre la **lista entera**, nunca sobre una sola tarea. Dos existen en los dos sitios; las demás, solo en el canal.
@@ -46,7 +46,7 @@ Primero, el bot te pide que elijas:
 ## Clonar<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
-  <img alt="El puntero sobre Clonar, la primera de las Acciones del panel que abre Más. Luego el mensaje que solo ves tú: Clonar lista, con el nombre Torneo del sábado. En Configuración dice cómo será la copia, una línea por elección: Canal, por elegir; Marcas, no se copian, todas las tareas quedan pendientes; Recordatorios, se copian, desde una fecha que eliges después. Debajo, el menú pregunta ¿En qué canal quieres recrear esta lista? Luego tres botones: el que clona, apagado hasta que elijas un canal; la casilla de las marcas, vacía; la campana de los recordatorios, encendida." />
+  <img alt="El puntero sobre Clonar, la primera de las Acciones del panel que abre Más. Luego el mensaje que solo ves tú: Clonar lista, con el nombre Torneo del sábado. En Configuración dice que elijas el canal y hagas clic en el botón con el icono de Clonar, y luego resume lo elegido, una línea por elección: Canal, por elegir; Marcas, no se copian, todas las tareas quedan pendientes; Recordatorios, se copian, desde una fecha que eliges después. Debajo, el menú pregunta ¿En qué canal quieres recrear esta lista? Luego tres botones: el que clona, apagado hasta que elijas un canal; la casilla de las marcas, vacía; la campana de los recordatorios, encendida." />
 </picture>
 
 **Clonar** copia la lista en otro canal, como una lista nueva. En un mensaje que solo tú puedes ver, eliges:

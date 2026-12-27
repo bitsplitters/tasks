@@ -1,7 +1,7 @@
 ---
 title: "Ações da lista"
 description: "Limpar, Reabrir tudo, Clonar, Download, Selar e Excluir: o que cada uma faz com a lista inteira e onde encontrá-la."
-fonte: 140025072b46
+fonte: 8156d2e0c3e5
 ---
 
 Estas ações agem sobre a **lista inteira**, nunca sobre uma única tarefa. Duas existem nos dois lugares; as outras, só no canal.
@@ -46,7 +46,7 @@ Primeiro, o bot pede que você escolha:
 ## Clonar<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
-  <img alt="O ponteiro em Clonar, a primeira das Ações no painel que Mais abre. Depois a mensagem que só você vê: Clonar lista, com o nome Torneio de sábado. Em Configuração ela diz como a cópia vai ficar, uma linha por escolha: Canal, a escolher; Marcações, não copiadas, todas as tarefas ficam pendentes; Lembretes, copiados, a partir de uma data que você escolhe depois. Embaixo, o menu pergunta Em qual canal você quer recriar esta lista? Depois três botões: o que clona, desligado até você escolher um canal; a caixa das marcações, vazia; o sino dos lembretes, ligado." />
+  <img alt="O ponteiro em Clonar, a primeira das Ações no painel que Mais abre. Depois a mensagem que só você vê: Clonar lista, com o nome Torneio de sábado. Em Configuração ela diz para escolher o canal e clicar no botão com o ícone de Clonar, e depois resume as escolhas, uma por linha: Canal, a escolher; Marcações, não copiadas, todas as tarefas ficam pendentes; Lembretes, copiados, a partir de uma data que você escolhe depois. Embaixo, o menu pergunta Em qual canal você quer recriar esta lista? Depois três botões: o que clona, desligado até você escolher um canal; a caixa das marcações, vazia; o sino dos lembretes, ligado." />
 </picture>
 
 **Clonar** copia a lista em outro canal, como uma lista nova. Em uma mensagem que só você vê, você escolhe:
