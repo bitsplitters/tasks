@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: a9b620b7ae9a
+fonte: 80ec31cada57
 ---
 
 Lance la commande :
@@ -22,19 +22,17 @@ Les réglages s'appliquent aux listes du salon comme à celles de l'[Activity](/
 
 Le premier groupe du panneau est un bouton qui montre si les astuces sont activées : vert avec **Activées** quand elles le sont, gris avec **Désactivées** quand elles ne le sont pas. Clique dessus pour les basculer. Les astuces comptent dans le salon et dans l'Activity.
 
-Les astuces sont une aide pour qui découvre TTM, à cinq endroits :
+Les astuces sont une aide pour qui découvre TTM, à quatre endroits :
 
 - quand quelqu'un lance `/creer-liste`, une courte explication sur la façon d'écrire une liste et une invitation à essayer le mode Activity, avec les boutons **Crée ta liste** et **Tutoriel** : la nouvelle liste prend la place de l'explication ;
 - sous chaque liste du salon, une petite ligne qui renvoie au guide dans Discord : *Tu ne sais pas à quoi servent les boutons ? Autre → Guide*, avec un lien vers [La liste dans le salon](/docs/the-task-list/) ;
 - sous la liste dans l'Activity, une ligne qui dit où toucher : *Tu ne sais pas par où commencer ? Touche une case pour cocher une tâche, son texte pour le reste.* Voir [Travailler sur une liste dans l'Activity](/docs/activity-list/) ;
-- dans le message qu'ouvre **Cloner**, deux petites lignes qui disent à quoi servent la case et la cloche. Voir [Options de clonage](/docs/the-task-list/#clone-options) ;
 - dans une nouvelle liste, la première notification dans le salon se termine par une courte explication : pourquoi TTM publie des notifications, où se trouve l'historique et où les configurer. Elle apparaît une seule fois par liste.
 
 Activées par défaut : pratiques tant que l'équipe apprend les boutons, faciles à désactiver quand tout le monde les connaît. Avec les astuces masquées :
 
 - `/creer-liste` ouvre tout de suite le formulaire de création, sans le bouton **Tutoriel** : voir [Pour commencer](/docs/getting-started/#2-create-your-first-list) ;
 - les listes se terminent sans la ligne d'aide ;
-- le message de **Cloner** n'explique pas ses boutons ;
 - les nouvelles listes publient leur première notification sans l'explication.
 
 Une liste prend en compte le changement à sa prochaine mise à jour. Dans les deux cas, la [barre de progression](/docs/the-task-list/#under-the-list) reste.

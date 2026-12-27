@@ -2,7 +2,7 @@
 title: "Die Liste im Kanal"
 seoTitle: "Discord-Bot für Checklisten: die geteilte Aufgabenliste"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, wenn zwei Personen sie gleichzeitig bearbeiten."
-fonte: 00081eadf92f
+fonte: b09222909135
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -105,7 +105,7 @@ Ohne sie fehlen diese zwei Einträge. Anleitung, Klonen und Herunterladen gibt e
 - **Die Haken**, mit dem Kästchen <img class="inline-ic" src="/icons/ce_white.png" alt="" />: im Klon behalten oder nicht.
 - **Die Erinnerungen**, mit der Glocke <img class="inline-ic" src="/icons/alertW.png" alt="" />: im Klon behalten oder nicht. Die Glocke gibt es nur, wenn die Liste Erinnerungen hat.
 
-Sind die [Tipps](/docs/configuration/#tips) an, erklären zwei kleine Zeilen in der Nachricht das Kästchen und die Glocke.
+Unter **Konfiguration** zeigt die Nachricht, wie der Klon wird, und ändert sich mit jeder Wahl.
 
 Was ein Klon behält und die Grenzen deines Tarifs: [Klonen](/docs/list-actions/#clone).
 

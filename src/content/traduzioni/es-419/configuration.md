@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personaliza notificaciones, historial, recordatorios, zona horaria y permisos con /config app."
-fonte: a9b620b7ae9a
+fonte: 80ec31cada57
 ---
 
 Ejecuta el comando:
@@ -22,19 +22,17 @@ Los ajustes se aplican igual a las listas del canal y de la [Activity](/docs/act
 
 El primer grupo del panel es un botón que muestra si los consejos están activados: verde con **Activados** cuando lo están, gris con **Desactivados** cuando no. Haz clic en él para cambiarlo. Los consejos se aplican en el canal y en la Activity.
 
-Los consejos ayudan a quien empieza con TTM, en cinco lugares:
+Los consejos ayudan a quien empieza con TTM, en cuatro lugares:
 
 - cuando alguien ejecuta `/crear-lista`, una breve explicación de cómo escribir una lista y una invitación a probar el modo Activity, con los botones **Crea tu lista** y **Tutorial**: la lista nueva ocupa el lugar de la explicación;
 - bajo cada lista del canal, una pequeña línea que remite a la guía de Discord: *¿No sabes qué hacen los botones? Más → Guía*, con un enlace a [La lista en el canal](/docs/the-task-list/);
 - bajo la lista en la Activity, una línea que dice dónde tocar: *¿No sabes por dónde empezar? Toca una casilla para marcar una tarea, su texto para lo demás.* Consulta [Trabajar con una lista en la Activity](/docs/activity-list/);
-- en el mensaje que abre **Clonar**, dos líneas pequeñas que dicen qué hacen la casilla y la campana. Consulta [Opciones de clonación](/docs/the-task-list/#clone-options);
 - en una lista nueva, la primera notificación del canal termina con una breve explicación: por qué TTM publica notificaciones, dónde está el historial y dónde se configuran. Aparece una vez por lista.
 
 Activados por defecto: útiles mientras el equipo aprende los botones, fáciles de desactivar cuando todos ya los conocen. Con los consejos ocultos:
 
 - `/crear-lista` abre directamente el formulario de creación, sin el botón **Tutorial**: consulta [Primeros pasos](/docs/getting-started/#2-create-your-first-list);
 - las listas terminan sin la línea de ayuda;
-- el mensaje de **Clonar** no explica sus botones;
 - las listas nuevas publican su primera notificación sin la explicación.
 
 Una lista recoge el cambio la próxima vez que se actualiza. En cualquier caso, la [barra de progreso](/docs/the-task-list/#under-the-list) se mantiene.

@@ -421,11 +421,13 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'reminder.dm.snoozed': '⏰ I\'ll remind you again {0}.',
   // Le azioni sulla lista (le immagini del sito): il messaggio di Clone col suo menu dei canali, la marcatura della
   // lista sigillata, la ricevuta di Delete
-  'tasklist.clone.panel.description':
-    'Copying the list **{0}**: pick the channel, then press the button with its name.',
-  'tasklist.clone.panel.legend.ticks': '-# {0} Copy without the ticks · {1} Copy with the ticks',
-  'tasklist.clone.panel.legend.reminders':
-    '-# {0} Copy with the reminders, from a date you pick · Empty bell: no reminders',
+  'tasklist.clone.panel.title': 'Clone list',
+  'tasklist.clone.panel.config': 'Configuration',
+  'tasklist.clone.panel.config.description':
+    'Here\'s how the copy will turn out: use the menu and the buttons below to change it.',
+  'tasklist.clone.panel.channel.none': '**Channel**: not chosen yet',
+  'tasklist.clone.panel.ticks.off': '**Ticks**: not copied, every task in the copy is still to do',
+  'tasklist.clone.panel.reminders.on': '**Reminders**: copied, starting from a date you pick next',
   'tasklist.slct.clone': 'In which channel do you want to recreate this list?',
   'tasklist.seal.mark': 'Sealed list',
   'tasklist.delete.receipt': '> {0}  *I deleted the list **{1}***',
