@@ -1,7 +1,7 @@
 ---
 title: "Actions sur la liste"
 description: "Nettoyer, Tout rouvrir, Cloner, Télécharger, Sceller et Supprimer : ce que chacune fait à la liste entière, et où la trouver."
-fonte: aa29778645ff
+fonte: 01f9198307dc
 ---
 
 Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deux existent aux deux endroits ; les autres seulement dans le salon.
@@ -46,7 +46,7 @@ D'abord, le bot te demande de choisir :
 ## Cloner<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
-  <img alt="Le pointeur sur Cloner, la première des Actions dans le panneau qu'ouvre Autre. Puis le message que toi seul peux voir. Copie de la liste Tournoi du samedi : choisis le salon, puis appuie sur le bouton qui porte son nom. Dessous, le menu demande Dans quel salon veux-tu recréer cette liste ? Puis trois boutons : celui qui clone, éteint tant que tu n'as pas choisi de salon ; la case des coches, vide ; la cloche des rappels, allumée. Le clone repart donc avec toutes les tâches à faire et garde les rappels." />
+  <img alt="Le pointeur sur Cloner, la première des Actions dans le panneau qu'ouvre Autre. Puis le message que toi seul peux voir. Copie de la liste Tournoi du samedi : choisis le salon, puis appuie sur le bouton qui porte son nom. Deux petites lignes expliquent les icônes : case vide, copie sans case cochée ; case cochée, copie avec les cases cochées ; cloche, copie avec les rappels, à partir d'une date que tu choisis ; cloche vide, sans rappels. Dessous, le menu demande Dans quel salon veux-tu recréer cette liste ? Puis trois boutons : celui qui clone, éteint tant que tu n'as pas choisi de salon ; la case des coches, vide ; la cloche des rappels, allumée. Le clone repart donc avec toutes les tâches à faire et garde les rappels." />
 </picture>
 
 **Cloner** copie la liste dans un autre salon, comme une nouvelle liste. Dans un message que toi seul peux voir, tu choisis :

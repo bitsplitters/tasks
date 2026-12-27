@@ -1,7 +1,7 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: c11e572969b9
+fonte: '4138e553008e'
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
@@ -12,7 +12,7 @@ Released 2026-12-28
 
 - **[Die Liste bleibt an, während jemand sie bearbeitet](/docs/the-task-list/#when-two-people-edit-the-same-list)** — im Kanal sperren **Sammelbearbeitung**, eine Erinnerung und **Klonen** die Liste nicht mehr: Alle haken weiter Aufgaben ab und nutzen jeden Button. Wenn du die **Sammelbearbeitung** speicherst, bleiben die Haken, Besitzer, Tags, Erinnerungen und Webhooks, die sich in der Zwischenzeit geändert haben, zusammen mit deinem Text erhalten. Vorher ging die Liste für alle aus, bis jemand speicherte oder **Entsperren** drückte.
 - **[Du entscheidest nur, wenn sich zwei Änderungen widersprechen](/docs/the-task-list/#in-the-channel)** — hat jemand eine Aufgabe geändert, die du auch geändert hast, oder Aufgaben hinzugefügt, entfernt oder umgeschrieben, sagt TTM, wer die Liste aktualisiert hat, und fragt: **Überschreiben**, **Neu laden** oder **Abbrechen**.
-- **[Klonen öffnet sich in einer Nachricht nur für dich](/docs/the-task-list/#clone-options)** — der Kanal, die Haken und die Erinnerungen des Klons stehen in einer Nachricht, die nur du sehen kannst. Vorher nahmen sie für alle den Platz der Buttons der Liste ein.
+- **[Klonen öffnet sich in einer Nachricht nur für dich](/docs/the-task-list/#clone-options)** — der Kanal, die Haken und die Erinnerungen des Klons stehen in einer Nachricht, die nur du sehen kannst. Vorher nahmen sie für alle den Platz der Buttons der Liste ein. Sind die [Tipps](/docs/configuration/#tips) an, erklärt die Nachricht auch ihre Symbole.
 - **[Eine Erinnerung folgt ihrer Aufgabe](/docs/the-task-list/#when-the-list-changes-while-you-edit-it)** — werden Aufgaben hinzugefügt oder entfernt, während du das Datum wählst, geht die Erinnerung trotzdem an die Aufgabe, die du gewählt hast.
 - **[Die Activity wartet nicht auf den Kanal](/docs/the-task-list/#in-the-activity)** — du kannst eine Liste dorthin bringen, auch während jemand sie im Kanal bearbeitet. Dort ändert weiterhin immer nur eine Person eine Aufgabe, und die anderen sehen, wer es ist.
 - **[Dasselbe für Listen von Listen](/docs/lists-of-lists/#editing-and-deleting)** — im Kanal können zwei Personen **Bearbeiten** gleichzeitig öffnen. Hat sich die Liste von Listen in der Zwischenzeit geändert, speichert TTM nicht, gibt dir deinen Text zurück und zeigt sie, wie sie jetzt ist.

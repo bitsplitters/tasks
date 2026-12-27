@@ -23,17 +23,19 @@ The settings apply to the lists in the channel and in the [Activity](/docs/activ
 
 The first group of the panel is a button that shows whether tips are on: green with **On** when they are, grey with **Off** when they aren't. Click it to switch them. Tips count in the channel and in the Activity.
 
-Tips are help for whoever is new to TTM, in four places:
+Tips are help for whoever is new to TTM, in five places:
 
 - when someone runs `/create-list`, a short explanation of how to write a list and an invite to try Activity mode, with the **Create your list** and **Tutorial** buttons: the new list takes the place of the explanation;
 - under every list in the channel, a small line that points to the guide in Discord: *Not sure what the buttons do? More → Guide*, with a link to [The list in the channel](/docs/the-task-list/);
 - under the list in the Activity, a line that says where to tap: *Not sure where to start? Tap a box to tick a task, tap its text for the rest.* See [Working on a list in the Activity](/docs/activity-list/);
+- in the message that **Clone** opens, two small lines that say what its box and its bell do. See [Clone options](/docs/the-task-list/#clone-options);
 - in a new list, the first notification in the channel ends with a short explanation: why TTM posts notifications, where the history is kept, and where to set them up. It appears once per list.
 
 On by default: handy while the team is learning the buttons, easy to switch off once everyone knows them. With tips hidden:
 
 - `/create-list` opens the creation form straight away, without the **Tutorial** button: see [Getting started](/docs/getting-started/#2-create-your-first-list);
 - lists end without the help line;
+- the message of **Clone** doesn't explain its buttons;
 - new lists post their first notification without the explanation.
 
 A list picks up the change the next time it's updated. Either way the [progress bar](/docs/the-task-list/#under-the-list) stays.

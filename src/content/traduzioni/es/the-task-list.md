@@ -2,7 +2,7 @@
 title: "La lista en el canal"
 seoTitle: "Bot de checklist para Discord: la lista de tareas compartida"
 description: "El mensaje de la lista en un canal de Discord: el menú de marcado, la primera fila de botones, Más y qué pasa cuando dos personas la editan a la vez."
-fonte: 95c2885b1bca
+fonte: 00081eadf92f
 ---
 
 Cuando una lista existe, TTM muestra un **menú de marcado** y **dos filas de botones** debajo. Casi nada aquí necesita un comando: basta con hacer clic. La primera fila actúa sobre toda la lista y se explica aquí. La segunda actúa sobre una sola tarea: consulta [Editar una tarea en el canal](/docs/channel-tasks/).
@@ -104,6 +104,8 @@ Sin él, esas dos entradas no aparecen. Guía, Clonar y Descargar están para to
 - **El canal**, en el menú: canales de texto y canales de voz. En cuanto eliges uno, el primer botón <img class="inline-ic" src="/icons/clone.png" alt="" /> se enciende y toma su nombre. Púlsalo para clonar la lista ahí.
 - **Las marcas**, con la casilla <img class="inline-ic" src="/icons/ce_white.png" alt="" />: consérvalas en la copia, o no.
 - **Los recordatorios**, con la campana <img class="inline-ic" src="/icons/alertW.png" alt="" />: consérvalos en la copia, o no. La campana solo está cuando la lista tiene recordatorios.
+
+Con los [consejos](/docs/configuration/#tips) activados, dos líneas pequeñas del mensaje explican la casilla y la campana.
 
 Qué conserva una copia y los límites de tu plan: [Clonar](/docs/list-actions/#clone).
 

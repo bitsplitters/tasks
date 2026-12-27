@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Personalize notificações, histórico, lembretes, fuso horário e permissões com /config app."
-fonte: 80ec31cada57
+fonte: a9b620b7ae9a
 ---
 
 Execute o comando:
@@ -22,17 +22,19 @@ As configurações valem para as listas no canal e na [Activity](/docs/activity/
 
 O primeiro grupo do painel é um botão que mostra se as dicas estão ativadas: verde com **Ativadas** quando estão, cinza com **Desativadas** quando não estão. Clique nele para alternar. As dicas valem no canal e na Activity.
 
-As dicas ajudam quem é novo no TTM, em quatro lugares:
+As dicas ajudam quem é novo no TTM, em cinco lugares:
 
 - quando alguém executa `/criar-lista`, uma explicação curta de como escrever uma lista e um convite para experimentar o modo Activity, com os botões **Crie sua lista** e **Tutorial**: a lista nova ocupa o lugar da explicação;
 - embaixo de cada lista no canal, uma linha pequena que aponta para o guia no Discord: *Não sabe o que os botões fazem? Mais → Guia*, com um link para [A lista no canal](/docs/the-task-list/);
 - embaixo da lista na Activity, uma linha que diz onde tocar: *Não sabe por onde começar? Toque em uma caixa para marcar uma tarefa e no texto dela para o resto.* Veja [Trabalhando em uma lista na Activity](/docs/activity-list/);
+- na mensagem que **Clonar** abre, duas linhas pequenas que dizem o que fazem a caixa e o sino. Veja [Opções de clonagem](/docs/the-task-list/#clone-options);
 - em uma lista nova, a primeira notificação no canal termina com uma explicação curta: por que o TTM publica notificações, onde fica o histórico e onde configurá-los. Ela aparece uma vez por lista.
 
 Ativadas por padrão: úteis enquanto a equipe aprende os botões, fáceis de desativar quando todos já os conhecem. Com as dicas ocultas:
 
 - `/criar-lista` abre o formulário de criação direto, sem o botão **Tutorial**: veja [Primeiros passos](/docs/getting-started/#2-create-your-first-list);
 - as listas terminam sem a linha de ajuda;
+- a mensagem de **Clonar** não explica os botões dela;
 - as listas novas publicam a primeira notificação sem a explicação.
 
 Uma lista assume a mudança na próxima vez que for atualizada. De qualquer modo, a [barra de progresso](/docs/the-task-list/#under-the-list) continua.

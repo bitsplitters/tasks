@@ -490,7 +490,8 @@ export function htmlDelPannello(stato: Stato, comeNelBot = false): string {
 /**
  * Il messaggio di Clone (CloneUI, 2.13.0), che vede solo chi copia: l'embed col titolo della lista, il menu dei canali
  * col suo suggerimento, poi i pulsanti. Aggiungi è spento finché non si sceglie il canale, di cui prende il nome; le
- * spunte da copiare, di partenza no; i promemoria da copiare, accesi, solo se la lista ne ha. È per le immagini del sito
+ * spunte da copiare, di partenza no; i promemoria da copiare, accesi, solo se la lista ne ha. I Tips della demo sono
+ * accesi, quindi sotto il testo c'è la legenda delle due icone. È per le immagini del sito
  * (src/video/SchermateFunzioni.astro): nella demo Clone è spento, quindi i pulsanti non hanno un nome. I due spazi dopo
  * l'emoji, che in Discord restano, qui sono uno unificatore e uno normale.
  */
@@ -500,9 +501,15 @@ export function htmlDellaCopia(stato: Stato): string {
     { id: 'copia-add', stile: 'primario', nome: '', icona: 'clone', spento: true },
     { id: 'copia-check', stile: 'primario', nome: '', icona: 'ce_white' },
   ];
-  if (tasks.some((t) => t.promemoria)) pulsanti.push({ id: 'copia-alert', stile: 'primario', nome: '', icona: 'alertW' });
-  const descrizione = testo('tasklist.clone.panel.description', titolo.trim());
-  return embed(`${emoji('clone_blue')}\u00a0 ${descrizione}`, stato) +
+  const righe = [
+    `${emoji('clone_blue')}\u00a0 ${testo('tasklist.clone.panel.description', titolo.trim())}`,
+    testo('tasklist.clone.panel.legend.ticks', emoji('checkbox_empty'), emoji('checkbox_marked')),
+  ];
+  if (tasks.some((t) => t.promemoria)) {
+    pulsanti.push({ id: 'copia-alert', stile: 'primario', nome: '', icona: 'alertW' });
+    righe.push(testo('tasklist.clone.panel.legend.reminders', emoji('alert_blue')));
+  }
+  return embed(righe.join('\n'), stato) +
     '<div class="sc-comps"><div class="sc-selwrap"><span class="sc-sel">' +
     `<span>${escape(testo('tasklist.slct.clone'))}</span><svg class="sc-chev" viewBox="0 0 24 24" aria-hidden="true">` +
     `<path d="${CHEV}" fill="currentColor" /></svg></span></div>` +

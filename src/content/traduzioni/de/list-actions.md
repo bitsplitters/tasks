@@ -1,7 +1,7 @@
 ---
 title: "Listenaktionen"
 description: "Bereinigen, Alle wieder öffnen, Klonen, Herunterladen, Versiegeln und Löschen — was jede Aktion mit der ganzen Liste macht und wo du sie findest."
-fonte: aa29778645ff
+fonte: 01f9198307dc
 ---
 
 Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zwei gibt es an beiden Orten, die anderen nur im Kanal.
@@ -46,7 +46,7 @@ Zuerst bittet dich der Bot, zu wählen:
 ## Klonen<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
-  <img alt="Der Zeiger auf Klonen, der ersten der Aktionen in dem Panel, das Mehr öffnet. Dann die Nachricht, die nur du siehst: Kopie der Liste Samstagsturnier: Wähle den Kanal, dann drücke den Button mit seinem Namen. Darunter fragt das Menü In welchem Kanal möchtest du diese Liste neu erstellen? Dann drei Buttons: der zum Klonen, deaktiviert, bis du einen Kanal wählst; das Kästchen für die Haken, leer; die Glocke für die Erinnerungen, an. Der Klon beginnt also mit allen Aufgaben offen und behält die Erinnerungen." />
+  <img alt="Der Zeiger auf Klonen, der ersten der Aktionen in dem Panel, das Mehr öffnet. Dann die Nachricht, die nur du siehst: Kopie der Liste Samstagsturnier: Wähle den Kanal, dann drücke den Button mit seinem Namen. Zwei kleine Zeilen erklären die Symbole: leeres Kästchen, Kopie ohne Haken; Kästchen mit Haken, Kopie mit den Haken; Glocke, Kopie mit den Erinnerungen, ab einem Datum deiner Wahl; leere Glocke, ohne. Darunter fragt das Menü In welchem Kanal möchtest du diese Liste neu erstellen? Dann drei Buttons: der zum Klonen, deaktiviert, bis du einen Kanal wählst; das Kästchen für die Haken, leer; die Glocke für die Erinnerungen, an. Der Klon beginnt also mit allen Aufgaben offen und behält die Erinnerungen." />
 </picture>
 
 **Klonen** kopiert die Liste als neue Liste in einen anderen Kanal. In einer Nachricht, die nur du sehen kannst, wählst du:

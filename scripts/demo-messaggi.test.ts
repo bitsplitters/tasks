@@ -115,19 +115,25 @@ test("More com'è nel bot, per le immagini del sito: senza l'avviso della demo, 
   assert.doesNotMatch(html, /aria-disabled/);
 });
 
-test('il messaggio di Clone (CloneUI): il titolo della lista, il menu dei canali, Aggiungi spento e le spunte', () => {
+test('il messaggio di Clone (CloneUI): il titolo della lista, la legenda, il menu dei canali e i pulsanti', () => {
   const s0 = statoIniziale();
   const html = htmlDellaCopia(s0);
+  const icona = (nome: string) => `<img class="sc-emoji" src="/icons/${nome}.png" alt="">`;
+  const spunte = `<span class="sc-subtext">${icona('checkbox_empty')} Copy without the ticks · ` +
+    `${icona('checkbox_marked')} Copy with the ticks</span>`;
   assert.ok(html.startsWith(`${EMBED}<img class="sc-emoji" src="/icons/clone_blue.png" alt="">\u00a0 Copying the list ` +
-    '<strong>Roster &amp; scrims — week 12</strong>: pick the channel, then press the button with its name.</div></div>'),
+    `<strong>Roster &amp; scrims — week 12</strong>: pick the channel, then press the button with its name.${spunte}` +
+    `<span class="sc-subtext">${icona('alert_blue')} Copy with the reminders, from a date you pick · ` +
+    'Empty bell: no reminders</span></div></div>'),
   html);
   assert.match(html, /<span class="sc-sel"><span>In which channel do you want to recreate this list\?<\/span>/);
   assert.match(html, /data-k="e-copia-add" aria-label="" aria-disabled="true"><img src="\/icons\/clone.png"/);
-  // La lista della demo ha un promemoria: c'è anche la campanella, che senza promemoria non si mostra.
+  // La lista della demo ha un promemoria: c'è anche la campanella, che senza promemoria non si mostra e non si spiega.
   assert.equal(quante(html, 'data-k="e-copia-'), 3);
   const senza = { ...s0, lista: { ...s0.lista, tasks: s0.lista.tasks.map((t) => ({ ...t, promemoria: undefined })) } };
   assert.equal(quante(htmlDellaCopia(senza), 'data-k="e-copia-'), 2);
-  assert.doesNotMatch(htmlDellaCopia(senza), /alertW/);
+  assert.ok(htmlDellaCopia(senza).includes(`${spunte}</div></div>`), htmlDellaCopia(senza));
+  assert.doesNotMatch(htmlDellaCopia(senza), /alertW|alert_blue/);
 });
 
 test("More con la news letta: «✓ Read» sopra il titolo, News grigio con l'icona col bordo", () => {
