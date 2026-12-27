@@ -51,7 +51,7 @@ In the **Content** form of the task panel in the Activity, owner, tags, reminder
 - **A line that starts with `-` is a task.**
 - **Spaces before the dash make it a subtask** of the task above. A task with subtasks becomes a **group**.
 - **The first line can't be a subtask.**
-- **The box comes after the dash**: `[]` for a task to do, `[X]` for a completed one. Change it to tick or untick the task. A new line without a box is a task to do.
+- **The box comes after the dash**: `[]` for a task to do, `[X]` for a completed one. `[ ]` and `[x]`, as GitHub writes them, work too. Change the box to tick or untick the task. A new line without a box is a task to do.
 
 ## People, roles and channels by name
 

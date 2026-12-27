@@ -1,7 +1,7 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: '4138e553008e'
+fonte: 0592d67792c7
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
@@ -18,6 +18,7 @@ Released 2026-12-28
 - **[Pareil pour les listes de listes](/docs/lists-of-lists/#editing-and-deleting)** — dans le salon, deux personnes peuvent ouvrir **Modifier** en même temps. Si la liste de listes a changé entre-temps, TTM n'enregistre pas, te rend ton texte et la montre telle qu'elle est maintenant.
 - **[Autre a trois sections](/docs/the-task-list/#whats-inside-more)** — **News**, **Guide** et **Actions**. **Déverrouiller** a disparu, parce qu'il n'y a plus rien à déverrouiller.
 - **[Les listes restées verrouillées se rallument](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — une liste qu'une version précédente a laissée verrouillée retrouve ses boutons dès que quelqu'un ouvre **Autre**, ou à son premier changement.
+- **[Les cases écrites comme sur GitHub marchent aussi](/docs/writing-a-list/#tasks-and-subtasks)** — `- [ ]` est maintenant une tâche à faire, comme `- []`. Avant, les crochets restaient dans le texte de la tâche.
 
 ## 2.12.1 — Rappels, Wizz et tâches à partir d'un message, corrigés
 

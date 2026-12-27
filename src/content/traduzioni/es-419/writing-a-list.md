@@ -1,7 +1,7 @@
 ---
 title: "Editar una lista a mano"
 description: "Edita una lista escribiendo su texto, para cambiar muchas cosas a la vez o pegar una lista de otro lugar. Para todo lo demás usa los botones, que son más sencillos y evitan errores."
-fonte: 35a0a3c90ebd
+fonte: c7d0f2a47a53
 ---
 
 Usa primero los botones: escriben los códigos por ti. Escribe el texto a mano para cambiar muchas cosas a la vez o para pegar una lista de otro lugar.
@@ -50,7 +50,7 @@ En el formulario **Contenido** del panel de una tarea en la Activity, el propiet
 - **Una línea que empieza por `-` es una tarea.**
 - **Los espacios antes del guion la convierten en una subtarea** de la tarea de arriba. Una tarea con subtareas se convierte en un **grupo**.
 - **La primera línea no puede ser una subtarea.**
-- **La casilla va después del guion**: `[]` para una tarea pendiente, `[X]` para una completada. Cámbiala para marcar o desmarcar la tarea. Una línea nueva sin casilla es una tarea pendiente.
+- **La casilla va después del guion**: `[]` para una tarea pendiente, `[X]` para una completada. También sirven `[ ]` y `[x]`, como las escribe GitHub. Cambia la casilla para marcar o desmarcar la tarea. Una línea nueva sin casilla es una tarea pendiente.
 
 ## Personas, roles y canales por su nombre
 

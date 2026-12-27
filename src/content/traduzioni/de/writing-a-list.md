@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: 35a0a3c90ebd
+fonte: c7d0f2a47a53
 ---
 
 Nutze zuerst die Buttons: Sie schreiben die Codes für dich. Schreib den Text von Hand, um vieles auf einmal zu ändern oder eine Liste von anderswo einzufügen.
@@ -50,7 +50,7 @@ Im Formular **Inhalt** des Aufgaben-Panels in der Activity haben Besitzer, Tags,
 - **Eine Zeile, die mit `-` beginnt, ist eine Aufgabe.**
 - **Leerzeichen vor dem Strich machen sie zur Unteraufgabe** der Aufgabe darüber. Eine Aufgabe mit Unteraufgaben wird zu einer **Gruppe**.
 - **Die erste Zeile kann keine Unteraufgabe sein.**
-- **Das Kästchen steht nach dem Strich**: `[]` für eine offene Aufgabe, `[X]` für eine erledigte. Ändere es, um die Aufgabe abzuhaken oder den Haken zu entfernen. Eine neue Zeile ohne Kästchen ist eine offene Aufgabe.
+- **Das Kästchen steht nach dem Strich**: `[]` für eine offene Aufgabe, `[X]` für eine erledigte. `[ ]` und `[x]`, wie GitHub sie schreibt, gelten auch. Ändere das Kästchen, um die Aufgabe abzuhaken oder den Haken zu entfernen. Eine neue Zeile ohne Kästchen ist eine offene Aufgabe.
 
 ## Personen, Rollen und Kanäle mit Namen
 
