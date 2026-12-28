@@ -73,11 +73,11 @@ export function copioneDelCanale(): Copione {
     fatto(c, comeAtteso(applicaOwner(S1, '3', persone, ruoli), S2, 'il menu di Owner'));
   };
   /**
-   * Il task 3 scelto con Reminder blu: la lista si blocca e la modale si apre coi campi proposti (scriviIlPromemoria).
-   * Submit manda i valori; il bot sblocca la lista quando risponde, con quella nuova (dallaModale).
+   * Il task 3 scelto con Reminder blu: la lista torna coi pulsanti grigi e la modale si apre coi campi proposti
+   * (scriviIlPromemoria). Submit manda i valori; il bot risponde con la lista nuova (dallaModale).
    */
   const promemoria = (c: HTMLElement) => {
-    disegnaLista(c, { ...S2, bloccata: true });
+    fatto(c, S2);
     mandati = null;
     chiudiModale = apriModale(c, modaleDelPromemoria('3', campi), q(c, 'sel'), {
       invio: (valori) => {

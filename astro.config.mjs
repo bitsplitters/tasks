@@ -56,7 +56,7 @@ const registrazioneVideo = {
       if (command !== 'dev') return;
       const pagina = (nome) => fileURLToPath(new URL(`./src/video/${nome}.astro`, import.meta.url));
       injectRoute({ pattern: '/registrazione-video/[...lingua]', entrypoint: pagina('Registrazione') });
-      injectRoute({ pattern: '/registrazione-esplora', entrypoint: pagina('RegistrazioneEsplora') });
+      injectRoute({ pattern: '/registrazione-esplora/[...lingua]', entrypoint: pagina('RegistrazioneEsplora') });
       injectRoute({ pattern: '/registrazione-capodanno/[...lingua]', entrypoint: pagina('RegistrazioneCapodanno') });
       injectRoute({ pattern: '/schermate-lista/[...lingua]', entrypoint: pagina('Schermate') });
       injectRoute({ pattern: '/schermate-messaggio/[...lingua]', entrypoint: pagina('SchermateMessaggio') });

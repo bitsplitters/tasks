@@ -1,7 +1,7 @@
 ---
 title: "Liste von Listen in der Activity"
 description: "Ordne eine Liste von Listen an, indem du ihre Zeilen ziehst, oder erstelle eine auf der Startseite des Kanals."
-fonte: ecd56719dd1f
+fonte: 09ef9c1dbf75
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** sammelt sie an einem Ort, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. In der Activity ordnest du sie an, ohne zu schreiben: Du ziehst ihre Zeilen an ihren Platz. Zum Lesen reicht die Nachricht im Kanal: siehe [Liste von Listen im Kanal](/docs/lists-of-lists/).
@@ -32,7 +32,7 @@ Ist [Erledigte Aufgaben und Listen abgedunkelt](/docs/configuration/#completed-t
   <img alt="Die Seite von Events mit dem Zeiger auf Bearbeiten. Dann der Editor: das Feld Titel mit Events, dann eine Zeile pro Eintrag, jede mit den sechs Punkten ihres Griffs links und × rechts. Turniere, mit ihrem Namen in Fett, dann Samstagsturnier und Monatsliga darunter eingerückt, dann Preise und Sponsoren. Unten zwei graue Buttons mit einem Symbol, ein Ordner mit einem Plus und ein Blatt mit einem Plus, dann Abbrechen und Speichern, das aus ist." />
 </picture>
 
-**Bearbeiten** macht die Seite zum Editor. Eine Liste von Listen bearbeitet immer nur eine Person, im Kanal oder in der Activity: Die anderen sehen sie schreibgeschützt, immer aktuell, bis sie wieder frei ist. **Speichern** zeichnet die Nachricht im Kanal neu; **Abbrechen** lässt sie, wie sie war.
+**Bearbeiten** macht die Seite zum Editor. In der Activity bearbeitet immer nur eine Person eine Liste von Listen: Die anderen sehen sie schreibgeschützt, immer aktuell, bis sie wieder frei ist. **Speichern** zeichnet die Nachricht im Kanal neu; **Abbrechen** lässt sie, wie sie war.
 
 ## Anordnen
 
@@ -77,9 +77,11 @@ Die Nachricht im Kanal wartet auf **Aktualisieren**: siehe [Sie aktualisiert sic
 
 ### Wer gerade bearbeitet
 
-Wer eine freie Liste von Listen über **Activity** unter ihrer Nachricht öffnet oder **Bearbeiten** drückt, übernimmt sie. Die anderen sehen ihre Zeilen schreibgeschützt, darunter *Marco bearbeitet sie gerade*. Währenddessen behält die Nachricht im Kanal ihre Zeilen und Links, darunter nur **Activity beitreten**, und ihre letzte Zeile sagt *In der Activity in Bearbeitung: Marco*. Eine Liste von Listen, die gerade im Kanal bearbeitet wird, ist auf der Startseite zu sehen, öffnet sich aber nicht.
+Wer eine freie Liste von Listen über **Activity** unter ihrer Nachricht öffnet oder **Bearbeiten** drückt, übernimmt sie. Die anderen sehen ihre Zeilen schreibgeschützt, darunter *Marco bearbeitet sie gerade*. Währenddessen behält die Nachricht im Kanal ihre Zeilen und Links, darunter nur **Activity beitreten**, und ihre letzte Zeile sagt *In der Activity in Bearbeitung: Marco*.
 
-Wird die Liste von Listen wieder frei, geht **Bearbeiten** bei allen an, die sie ansehen: Wer zuerst drückt, übernimmt sie. Die Bearbeitung endet mit **Speichern** oder **Abbrechen**, nach 30 Sekunden ohne Berührung (bei 20 kommt eine Warnung) oder wenn die Verbindung abreißt und nicht innerhalb von 30 Sekunden zurückkommt. Für diese Sperre gibt es kein **Entsperren**: Sie endet von selbst. Wer fertig ist, bleibt auf der Liste von Listen, und **Startseite** <img class="inline-ic" src="/icons/home.png" alt="" /> führt zurück zur Startseite.
+Wird die Liste von Listen wieder frei, geht **Bearbeiten** bei allen an, die sie ansehen: Wer zuerst drückt, übernimmt sie. Die Bearbeitung endet mit **Speichern** oder **Abbrechen**, nach 30 Sekunden ohne Berührung (bei 20 kommt eine Warnung) oder wenn die Verbindung abreißt und nicht innerhalb von 30 Sekunden zurückkommt. Wer fertig ist, bleibt auf der Liste von Listen, und **Startseite** <img class="inline-ic" src="/icons/home.png" alt="" /> führt zurück zur Startseite.
+
+Im Kanal wechselt man sich nicht ab: Zwei Personen können **Bearbeiten** gleichzeitig öffnen, und wer als Zweites speichert, erfährt es. Siehe [Bearbeiten und Löschen](/docs/lists-of-lists/#editing-and-deleting).
 
 ### Zeilen und Titel
 

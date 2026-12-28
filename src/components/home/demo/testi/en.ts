@@ -87,8 +87,6 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.edit.title': 'Edit your activities list',
   'tasklist.modal.edit.txt.title.label': 'List title',
   'tasklist.modal.edit.txt.list.label': 'List of activities',
-  'tasklist.modal.lock.hint':
-    '-# Closing this form with *Cancel* or ✕ leaves the list locked: unlock it from **More → Unlock**.',
   'tasklist.btn.clean.noselection': 'No tasks selected.',
   'tasklist.btn.clean.emptylist':
     'Unable to proceed! Please deselect at least one task, or delete the list with **Delete**.',
@@ -138,23 +136,16 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'tasklist.modal.activity.error':
     'In the meantime the list moved into the Activity: the change was not saved. To continue there, use ' +
     '**Join the Activity** under the list.',
-  'tasklist.action.unavailable.error':
-    "{0} This list can't be changed right now: someone is editing it, or it has been sealed.",
   // More
-  'tasklist.btn.other.section.info': 'Info',
+  'tasklist.btn.other.section.news': 'News',
   'tasklist.btn.other.section.actions': 'Actions',
   'tasklist.btn.other.section.actions.of': 'on the list **{0}**',
-  'tasklist.btn.other.listunlock': 'Unlock',
-  'tasklist.btn.listunlock.desc.who':
-    '{0} is editing the list: its buttons are off. If they closed without saving, turn it back on for everyone here.',
-  'tasklist.btn.listunlock.done': 'List unlocked: its buttons work again.',
   'tasklist.tips.line':
     '-# Not sure what the buttons do? {0} More → {1} Guide · [Full docs](https://tasks.bitsplitters.app/docs/the-task-list/)',
   'tasklist.btn.other.guide': 'Guide',
   'tasklist.btn.other.guide.desc': 'How every button of the list works, in short.',
   'tasklist.btn.other.clone': 'Clone',
-  'tasklist.btn.clone.desc':
-    'Copies the list into another channel: you pick the channel from the menu that appears under the list.',
+  'tasklist.btn.clone.desc': 'Copies the list into another channel: you pick it in the message that opens.',
   'tasklist.btn.other.download': 'Download',
   'tasklist.btn.download.desc': 'Downloads the list as a .txt file, which you can import again with /create-list.',
   // La risposta a Download (le immagini del sito): il messaggio e l'avviso in testa al file
@@ -252,7 +243,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
     'with you.}} You can leave on your own and let the others carry on, or bring the list back to the channel for ' +
     'everyone.',
   'activity.exit.channel.only':
-    '-# Only in the channel: Clone, Download, Seal, Delete, Unlock and the import from a file.',
+    '-# Only in the channel: Clone, Download, Seal, Delete and the import from a file.',
   'activity.exit.me': 'Leave on your own',
   'activity.exit.all': 'Bring back to the channel for everyone',
   'activity.exit.hint':
@@ -281,8 +272,8 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.guide.4.back': 'exit',
   'activity.guide.5':
     '**Exit** brings the list back to the channel when you are alone.\n\nWith others you choose: leave on your own, ' +
-    'or bring the list back for everyone.\n\n**Only in the channel:** Clone, Download, Seal, Delete, Unlock and the ' +
-    'import from a file.\n\n[The guide on our site](https://tasks.bitsplitters.app/docs/activity/) covers everything.',
+    'or bring the list back for everyone.\n\n**Only in the channel:** Clone, Download, Seal, Delete and the import ' +
+    'from a file.\n\n[The guide on our site](https://tasks.bitsplitters.app/docs/activity/) covers everything.',
   'activity.edit.locked': '-# 🔒 The list is locked for the others until you save or cancel.',
   'activity.clean.note': '-# The summary at the end of the session records how many tasks you removed.',
   'activity.clean.confirm': 'Clean',
@@ -428,8 +419,16 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'reminder.dm.slct.snooze.3h': '3 hours',
   'reminder.dm.slct.snooze.1d': '1 day',
   'reminder.dm.snoozed': '⏰ I\'ll remind you again {0}.',
-  // Le azioni sulla lista (le immagini del sito): il menu dei canali di Clone, la marcatura della lista sigillata, la
-  // ricevuta di Delete
+  // Le azioni sulla lista (le immagini del sito): il messaggio di Clone col suo menu dei canali, la marcatura della
+  // lista sigillata, la ricevuta di Delete
+  'tasklist.clone.panel.title': 'Clone list',
+  'tasklist.clone.panel.config': 'Configuration',
+  'tasklist.clone.panel.config.description':
+    'Choose the channel to clone the list into, then press the {0} button to continue.\n' +
+    'Here\'s a summary of your settings:',
+  'tasklist.clone.panel.channel.none': '**Channel**: not chosen yet',
+  'tasklist.clone.panel.ticks.off': '**Ticks**: not copied, every task in the copy is still to do',
+  'tasklist.clone.panel.reminders.on': '**Reminders**: copied, starting from a date you pick next',
   'tasklist.slct.clone': 'In which channel do you want to recreate this list?',
   'tasklist.seal.mark': 'Sealed list',
   'tasklist.delete.receipt': '> {0}  *I deleted the list **{1}***',
@@ -454,9 +453,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'news.btn.notes': 'Release notes',
   'news.btn.prev': 'Previous',
   'news.btn.next': 'Next',
-  // La lista bloccata e il webhook fallito (le immagini del sito): la riga del blocco, che prende il posto dei Tips, e
-  // l'avviso nel canale con la frase di una delle sue cause
-  'tasklist.lock.line': '-# 🔒 {0} is editing this list. Stuck? {1} More → Unlock',
+  // Il webhook fallito (le immagini del sito): l'avviso nel canale con la frase di una delle sue cause
   'tasklist.webhook.failed.error': 'The webhook **{0}** was not executed for task **{1}**:\n{2}\n\n**Error:**\n{3}\nThe list is up to date, but the external system was **not** notified.\nCheck the configuration with `/config webhook` → **modify**.',
   'tasklist.webhook.failed.detail.http.notfound': "The address doesn't exist on the server (HTTP {0}): check the URL.",
   // La lista di liste (le immagini del sito): l'opzione type di /create-list con le sue scelte, la modale della

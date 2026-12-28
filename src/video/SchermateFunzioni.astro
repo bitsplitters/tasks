@@ -21,8 +21,8 @@ import { modaleDelPromemoria, modaleDellaDomanda } from '../components/home/demo
 import { usaLingua } from '../components/home/demo/lingua.ts';
 import { escape, markdown, type Contesto } from '../components/home/demo/markdown.ts';
 import {
-  htmlDellAvvisoDelWebhook, htmlDellaConfermaDelleListe, htmlDellaHomeDiHelp, htmlDellaLegenda, htmlDellaListaDiListe,
-  htmlDellaRicevuta, htmlDelPannello,
+  htmlDellAvvisoDelWebhook, htmlDellaConfermaDelleListe, htmlDellaCopia, htmlDellaHomeDiHelp, htmlDellaLegenda,
+  htmlDellaListaDiListe, htmlDellaRicevuta, htmlDelPannello,
   htmlDelPannelloDelleListe, htmlDelPannelloDelleNews, htmlDelPannelloDiConfig, htmlDelPonte,
   type CronologiaDelPannello, type RigaDelleListe,
 } from '../components/home/demo/messaggi.ts';
@@ -99,8 +99,6 @@ interface Finestra { da: string; a: string; sotto?: number }
 type Scena =
   | ({
     tipo: 'canale'; lista: Lista; nellActivity?: true; spazi?: true; pieni?: true; soloLista?: true; contesto?: Contesto;
-    /** La lista bloccata da questa persona, come la vedono gli altri (ChannelScene). */
-    bloccataDa?: string;
   } & Puntata)
   | ({ tipo: 'activity'; lista: Lista; taglio?: Taglio; bolla?: Bolla } & Puntata)
   | ({ tipo: 'html'; html: string; classe: string; finestra?: Finestra } & Omit<Puntata, 'prepara'>);
@@ -236,7 +234,7 @@ const bollaDelBlocco = markdown(testo('activity.lock.task', emoji('tip'), `<@${S
  * Il pannello More dalle Azioni in giù, col puntatore sul pulsante dell'azione (spec §10.6): le Azioni le dice la
  * pagina. Quanto della coda si vede lo decide lo script, dal titolo della sezione, che cambia altezza con la lingua.
  */
-const pannelloDelleAzioni = htmlDellEffimero(htmlDelPannello({ ...statoIniziale(lista), newsLetta: true }, false, true));
+const pannelloDelleAzioni = htmlDellEffimero(htmlDelPannello({ ...statoIniziale(lista), newsLetta: true }, true));
 const azioneDelPannello = (azione: string): Scena => ({
   tipo: 'html', classe: 'sf-effimero sf-coda sf-azioni', html: pannelloDelleAzioni, punta: `[data-k="e-${azione}"]`,
   modo: 'icona',
@@ -665,7 +663,7 @@ const contestoInsieme: Contesto = {
   canale: (id) => (id === CANALE_INSIEME ? insieme.canale : undefined),
   data: dataDelCanale,
 };
-/** La modale di Bulk update (TaskListMdlEdit) con la riga scritta a mano: sotto il campo la legenda e l'avviso. */
+/** La modale di Bulk update (TaskListMdlEdit) con la riga scritta a mano: sotto il campo la legenda. */
 const modaleInsieme = modale({
   titolo: testo('tasklist.modal.edit.title'),
   campi: [
@@ -678,7 +676,6 @@ const modaleInsieme = modale({
       obbligatorio: true, paragrafo: true,
     },
     { tipo: 'testoFisso', html: markdown(legendaDeiNomi(), contestoInsieme) },
-    { tipo: 'testoFisso', html: markdown(testo('tasklist.modal.lock.hint'), contestoInsieme) },
   ],
 });
 
@@ -686,8 +683,7 @@ interface Composizione {
   /** Il nome dei file: <nome>-desktop.png e <nome>-mobile.png. */
   nome: string;
   a: Scena;
-  /** La seconda scena: senza, l'immagine è la prima da sola, come la lista bloccata. */
-  b?: Scena;
+  b: Scena;
   /**
    * Sul telefono la seconda scena copre gli ultimi 44 px della prima. Con `puntatore` la copre fin sotto il puntatore:
    * quando sotto non c'è niente che serva, e la prima è alta, come l'Activity intera, o quando il pulsante da
@@ -748,7 +744,7 @@ const COMPOSIZIONI: Composizione[] = [
     a: { tipo: 'canale', lista, punta: '[data-k="b-more"]', modo: 'icona' },
     b: {
       tipo: 'html', classe: 'sf-effimero',
-      html: htmlDellEffimero(htmlDelPannello({ ...statoIniziale(lista), newsLetta: true }, false, true)),
+      html: htmlDellEffimero(htmlDelPannello({ ...statoIniziale(lista), newsLetta: true }, true)),
     },
   },
   {
@@ -1065,10 +1061,11 @@ const COMPOSIZIONI: Composizione[] = [
     },
   },
   {
-    // Clone nel pannello More → i controlli della copia sotto la lista.
+    // Clone nel pannello More → il messaggio della copia, che vede solo chi l'ha chiesta: Stream the final ha un
+    // promemoria, quindi c'è anche la campanella.
     nome: 'action-clone',
     a: azioneDelPannello('clone'),
-    b: { tipo: 'canale', lista: conIlPromemoria, prepara: 'clone' },
+    b: { tipo: 'html', classe: 'sf-effimero', html: htmlDellEffimero(htmlDellaCopia(statoIniziale(conIlPromemoria))) },
   },
   {
     // Download nel pannello More → il messaggio col file, che vede solo chi l'ha chiesto.
@@ -1087,11 +1084,6 @@ const COMPOSIZIONI: Composizione[] = [
     nome: 'action-delete',
     a: azioneDelPannello('delete'),
     b: { tipo: 'html', classe: 'sf-effimero sf-trillo', html: htmlDellaRicevuta(statoIniziale(lista)) },
-  },
-  {
-    // The list in the channel › When the list is locked: la lista mentre Sam la modifica, come la vedono gli altri.
-    nome: 'list-locked',
-    a: { tipo: 'canale', lista, bloccataDa: SAM },
   },
   {
     // List of lists › Create one: le scelte di type sopra il campo del messaggio, col puntatore su List of lists → la
@@ -1524,7 +1516,7 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
   <body>
     {COMPOSIZIONI.map((c) => MISURE.map((m) => (
       <div class="sf-comp" data-composto={`${c.nome}-${m}`} data-misura={m} data-copre={c.copre}>
-        {([['a', c.a], ...(c.b ? [['b', c.b]] : [])] as ['a' | 'b', Scena][]).map(([ruolo, s]) => s.tipo === 'canale' ? (
+        {([['a', c.a], ['b', c.b]] as ['a' | 'b', Scena][]).map(([ruolo, s]) => s.tipo === 'canale' ? (
           <div
             class={`sf-canale${s.soloLista ? ' sf-solo-lista' : ''}`} data-ruolo={ruolo} data-prepara={s.prepara}
             data-punta={s.punta} data-modo={s.modo} data-lista={JSON.stringify(s.lista)}
@@ -1532,7 +1524,7 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
             <div class="scene">
               <ChannelScene
                 lista={s.lista} lingua={lingua} newsLetta inActivity={s.nellActivity ?? false} spazi={s.spazi ?? false}
-                attenuati={!s.pieni} contesto={s.contesto} bloccataDa={s.bloccataDa}
+                attenuati={!s.pieni} contesto={s.contesto}
               />
             </div>
           </div>
@@ -1582,7 +1574,6 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
     <script>
       import { opzioniDeiWebhook, vociDelMenu } from '../components/home/demo/componenti';
       import { linguaDellaPagina, usaLingua } from '../components/home/demo/lingua';
-      import { escape } from '../components/home/demo/markdown';
       import { SAM, statoIniziale, type Lista } from '../components/home/demo/modello';
       import { montaAzione } from '../components/home/demo/pannello';
       import { tagDelTesto, type Menzione } from '../components/home/demo/regole';
@@ -1593,30 +1584,9 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
       import {
         accendiNelCanale, apriPannello, apriSelettore, bloccaLaPrimaRiga, posizionaPannello, salva, tastoDelPannello,
       } from '../components/home/scene-dom';
-      import { CHEV, type Colore, type Tasto } from '../components/home/scene-data';
+      import type { Colore, Tasto } from '../components/home/scene-data';
 
       usaLingua(linguaDellaPagina());
-
-      /**
-       * Clone dal pannello More (CloneUI.righe): il menu dei task spento, col titolo della lista al posto della frase
-       * (SuggerimentoNelMenu.conIlTitolo); sotto, il menu dei canali col suo suggerimento, poi Aggiungi, spento finché
-       * non si sceglie il canale, le spunte da copiare, i promemoria da copiare, accesi perché la lista ne ha, e
-       * Indietro, grigio.
-       */
-      function preparaIlClone(chan: HTMLElement, titolo: string) {
-        chan.querySelector('[data-k="sel"]')!.setAttribute('aria-disabled', 'true');
-        chan.querySelector('[data-k="sel-text"]')!.textContent = titolo;
-        const [prima, seconda] = chan.querySelectorAll<HTMLElement>('.sc-comps > .sc-btns');
-        prima.outerHTML = '<div class="sc-selwrap"><button type="button" class="sc-sel">' +
-          `<span>${escape(testo('tasklist.slct.clone'))}</span>` +
-          `<svg class="sc-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="${CHEV}" fill="currentColor" /></svg>` +
-          '</button></div>';
-        const tasto = (icona: string, blu: boolean, spento = false) =>
-          `<button type="button" class="sc-btn${blu ? ' sc-blue' : ''}"${spento ? ' aria-disabled="true"' : ''}>` +
-          `<img src="/icons/${icona}.png" alt="" /></button>`;
-        seconda.outerHTML = `<div class="sc-btns">${tasto('clone', true, true)}${tasto('ce_white', true)}` +
-          `${tasto('alertW', true)}${tasto('back', false)}</div>`;
-      }
 
       /**
        * La lista sigillata (FineDellaListaSuDiscord.sigillati): senza pulsanti né menu, senza la riga dei Tips, con la
@@ -1847,7 +1817,6 @@ const CURSORE = 'M5 2.5v17l4.3-4.1 2.9 6.4 3-1.4-2.9-6.3h6.1z';
             const [primo, secondo] = p.split(':');
             const posto = (k: string) => chan!.querySelector<HTMLElement>(`[data-k="${k}"]`)!;
             if (p === 'menu') apriSelettore(chan!, true);
-            else if (p === 'clone') preparaIlClone(chan!, (JSON.parse(s.dataset.lista!) as Lista).titolo);
             else if (p === 'sigillata') sigilla(chan!);
             else if (primo === 'persone') {
               // Il menu di menzioni di Owner o Tag sotto i pulsanti, chiuso con la scelta fatta, come in demo/canale.ts.

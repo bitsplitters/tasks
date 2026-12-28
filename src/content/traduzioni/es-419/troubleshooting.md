@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Preguntas frecuentes: respuestas rápidas a los problemas más comunes, cada una con un enlace a la página que lo explica por completo."
-fonte: 7f3f6c303cf5
+fonte: 44ecb0b479b9
 ---
 
 Busca abajo el problema que tienes. Cada respuesta es breve y te lleva a la página que lo explica por completo. Los problemas de la lista están divididos por lugar: [en el canal](#in-the-channel) y [en la Activity](#in-the-activity).
@@ -20,15 +20,19 @@ Revisa estos puntos, por orden:
 
 - **Un botón de la segunda fila está azul o rojo.** Haz clic en él hasta que quede apagado. Mientras un botón está activo, elegir una tarea aplica la acción de ese botón. Consulta [El selector de marcado](/docs/the-task-list/#the-check-selector).
 - **La tarea tiene un propietario.** Solo pueden marcarla el propietario, los miembros del rol propietario y quien tenga *Gestionar mensajes* en el canal. Consulta [Quién puede marcar una tarea](/docs/core-concepts/#who-can-tick-a-task).
-- **El menú está desactivado.** Alguien está editando la lista, así que está bloqueada: consulta [Presioné Cancelar y la lista sigue bloqueada](#i-pressed-cancel-and-the-list-stays-locked) más abajo.
+- **El menú está desactivado.** Una versión anterior de TTM dejó la lista bloqueada: consulta [Los botones debajo de la lista están apagados](#the-buttons-under-the-list-are-off) más abajo.
 - **El bot dice *No tienes permiso para usar esta función en este servidor*.** Tu servidor sincronizó sus permisos y para ti la lista es de solo lectura. Pídeselo a un administrador y consulta [Sincronizar permisos](/docs/configuration/#sync-permissions).
 - **La beta terminó y tu servidor está en el plan Free.** Cuando todos los lugares de tu plan están ocupados, una lista que no ocupa ninguno rechaza el marcado.
 
   Una lista creada durante la beta es la excepción: sus tareas se pueden seguir marcando. Consulta [Cómo funcionan los tres lugares](/docs/premium/#how-the-three-places-work) y [Qué conserva una lista de la beta](/docs/beta/#what-a-beta-list-keeps).
 
-### Presioné Cancelar y la lista sigue bloqueada
+### Los botones debajo de la lista están apagados
 
-TTM bloquea una lista mientras alguien la edita, y cerrar el formulario con **Cancelar** o con la ✕ no la desbloquea, porque Discord no se lo comunica al bot. Cualquiera puede desbloquearla: abre **Más** bajo la lista y presiona **Desbloquear** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+Antes, TTM bloqueaba una lista en el canal mientras alguien la editaba. Ya no lo hace, pero una lista bloqueada entonces puede tener todavía los botones apagados. Abre **Más** <img class="inline-ic" src="/icons/other.png" alt="" /> debajo de la lista, y vuelven a encenderse. El primer cambio de la lista hace lo mismo.
+
+Si debajo de la lista están los controles de una copia en lugar de sus botones, presiona cualquiera de ellos: los botones vuelven.
+
+Cómo funciona ahora: [Cuando dos personas editan la misma lista](/docs/the-task-list/#when-two-people-edit-the-same-list).
 
 ### Mis etiquetas o mi propietario no se guardaron
 
@@ -61,7 +65,7 @@ Los datos de la lista siguen en TTM y sus recordatorios siguen llegando. Ejecuta
 Revisa estos puntos, por orden:
 
 - **El primer botón bajo la lista sigue siendo Clonar lista.** La lista se publicó antes de que llegara la Activity: tendrá el botón de la Activity la próxima vez que cambie.
-- **El botón de la Activity está apagado.** Alguien está editando la lista en el canal. El botón se enciende cuando la lista se desbloquea: consulta [Cuando la lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+- **El botón de la Activity está apagado.** Una versión anterior de TTM dejó la lista bloqueada: consulta [Los botones debajo de la lista están apagados](#the-buttons-under-the-list-are-off).
 - **El bot dice que necesitas *Usar actividades*.** Es un permiso de Discord en el canal, y un administrador del servidor te lo activa en los *Permisos* del canal.
 - **El bot dice *Todavía no veo la Activity*.** Puede que tu app de Discord no admita la Activity. Actualízala o prueba con otro dispositivo.
 

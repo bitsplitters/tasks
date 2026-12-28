@@ -23,7 +23,8 @@
  * dove HeroVideo.astro li cerca per le pagine di quella lingua (spec 2026-11-19-sito-multilingua-design.md, §10).
  * Il video di Esplora non è del sito: va dove gli si dice, a 1920 × 1080 e CRF 16 come il primo video. Nemmeno lo
  * Short di Capodanno (src/video/RegistrazioneCapodanno.astro): 1080 × 1920, CRF 16, in inglese o, con --lingua, in
- * portoghese brasiliano e spagnolo d'America Latina, le lingue degli Shorts (src/video/capodanno-testi.ts).
+ * portoghese brasiliano, spagnolo d'America Latina, tedesco e francese, le lingue degli Shorts
+ * (src/video/capodanno-testi.ts).
  *
  * Quando rifarli: i video della home a ogni cambio dell'interfaccia del canale o dell'Activity che si vede nei video
  * (fino al 2026-11-20 lo diceva il tracker). Le date del promemoria vengono da src/components/home/demo/modello.ts

@@ -89,7 +89,7 @@ function delTesto(conId: string, r: Rubrica): Rubrica {
  * Le date scritte non servono: la demo legge coi nomi i testi salvati, che le hanno come codici, e scrive solo i
  * Contenuti, che non ne hanno.
  */
-const PREFISSO = /[^\S\n]*-?[^\S\n]*(?:\[[xX]?\][^\S\n]*)?(?:(?:\{\{wb=[^{}]*\}\}|<t:\d+(?::[a-zA-Z])?>|\[[0-9dhmM]+,[0-9dhmM]+,\d+\])[^\S\n]*)*/y;
+const PREFISSO = /[^\S\n]*-?[^\S\n]*(?:\[[^\S\n]*(?:[xX][^\S\n]*)?\][^\S\n]*)?(?:(?:\{\{wb=[^{}]*\}\}|<t:\d+(?::[a-zA-Z])?>|\[[0-9dhmM]+,[0-9dhmM]+,\d+\])[^\S\n]*)*/y;
 
 /**
  * Che cosa ha il campo (NomiNellaModale.Campo): le righe di una lista, con l'owner in testa a ogni task, o il contenuto

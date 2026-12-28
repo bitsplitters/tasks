@@ -1,7 +1,7 @@
 ---
 title: "Travailler sur une liste dans l'Activity"
 description: "Les cases, la première rangée, le panneau d'une tâche (Wizz, Contenu, Propriétaire, Tag, Rappel et Webhook) et qui modifie quoi."
-fonte: 05c84a8a9ecc
+fonte: f057708c0470
 ---
 
 Dans l'Activity, la liste est une page à part : une case devant chaque tâche, une rangée de boutons en haut et un panneau pour chaque tâche. Les règles sont celles du salon : propriétaires, réglages du serveur, limites de l'offre. Ce que fait chaque fonctionnalité : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/), [Actions sur la liste](/docs/list-actions/).
@@ -20,7 +20,7 @@ Ces boutons agissent sur toute la liste.
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Tout rouvrir** | Remet à faire les tâches terminées ; **Nouvelle date** déplace leurs rappels. |
 | <img class="inline-ic" src="/icons/back.png" alt="" /> | **Quitter** | Ramène la liste dans le salon : voir [Revenir dans le salon](/docs/activity/#back-to-the-channel). |
 
-Au-dessus de la rangée, **Accueil** t'emmène à l'[accueil du salon](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM, et l'engrenage ouvre [tes paramètres](/docs/activity/#your-settings). Cloner, Télécharger, Sceller, Supprimer et Déverrouiller ne sont pas ici : ils [restent dans le salon](/docs/activity/#what-stays-in-the-channel).
+Au-dessus de la rangée, **Accueil** t'emmène à l'[accueil du salon](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM, et l'engrenage ouvre [tes paramètres](/docs/activity/#your-settings). Cloner, Télécharger, Sceller et Supprimer ne sont pas ici : ils [restent dans le salon](/docs/activity/#what-stays-in-the-channel).
 
 ## Cocher une tâche
 
@@ -187,6 +187,8 @@ Deux personnes ne changent jamais la même chose en même temps :
 Une modification laissée seule pendant 20 secondes demande *Tu es toujours là ? La modification se ferme dans 10 secondes* ; à 30, elle se ferme, et ce qui n'a pas été enregistré est perdu. La lecture n'a pas de limite de temps.
 
 Si quelqu'un change la même chose juste avant que tu enregistres, tu choisis : **Écraser**, qui enregistre ta modification et perd la sienne ; **Recharger**, avec ton texte conservé en dessous pour le copier ; ou **Annuler**.
+
+Tout cela ne vaut que dans l'Activity. Dans le salon, la liste n'est jamais verrouillée : tout le monde continue de l'utiliser, et qui enregistre en second choisit. La comparaison des deux : [Quand deux personnes modifient la même liste](/docs/the-task-list/#when-two-people-edit-the-same-list).
 
 ## Et ensuite
 

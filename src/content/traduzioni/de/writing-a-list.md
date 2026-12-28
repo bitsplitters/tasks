@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: bd97456714e1
+fonte: c7d0f2a47a53
 ---
 
 Nutze zuerst die Buttons: Sie schreiben die Codes für dich. Schreib den Text von Hand, um vieles auf einmal zu ändern oder eine Liste von anderswo einzufügen.
@@ -50,7 +50,7 @@ Im Formular **Inhalt** des Aufgaben-Panels in der Activity haben Besitzer, Tags,
 - **Eine Zeile, die mit `-` beginnt, ist eine Aufgabe.**
 - **Leerzeichen vor dem Strich machen sie zur Unteraufgabe** der Aufgabe darüber. Eine Aufgabe mit Unteraufgaben wird zu einer **Gruppe**.
 - **Die erste Zeile kann keine Unteraufgabe sein.**
-- **Das Kästchen steht nach dem Strich**: `[]` für eine offene Aufgabe, `[X]` für eine erledigte. Ändere es, um die Aufgabe abzuhaken oder den Haken zu entfernen. Eine neue Zeile ohne Kästchen ist eine offene Aufgabe.
+- **Das Kästchen steht nach dem Strich**: `[]` für eine offene Aufgabe, `[X]` für eine erledigte. `[ ]` und `[x]`, wie GitHub sie schreibt, gelten auch. Ändere das Kästchen, um die Aufgabe abzuhaken oder den Haken zu entfernen. Eine neue Zeile ohne Kästchen ist eine offene Aufgabe.
 
 ## Personen, Rollen und Kanäle mit Namen
 
@@ -274,7 +274,7 @@ In einigen Fällen bleibt ein Code im Text:
 ## Alles zusammen
 
 <picture class="screen-steps" data-schermata="writing-together">
-  <img alt="Das Formular der Sammelbearbeitung, Bearbeite deine Aufgabenliste. Der Titel der Liste ist Version 2.0. In der Liste steht eine von Hand geschriebene Zeile: @Ava mit Doppelpunkt, die Aufgabe, der Kanal #releases, die Rolle @Moderatoren und ein Link zum Verantwortlichen für die Version. Unter dem Feld die Hinweise zu neuen Personen und zum Schließen des Formulars. Der Zeiger ist auf Senden. Dann die Liste, die daraus entsteht, Version 2.0, mit der Aufgabe 1: am Anfang der Name des Besitzers @Ava, #releases und @Moderatoren als Erwähnungen, der Verantwortliche für die Version als Link." />
+  <img alt="Das Formular der Sammelbearbeitung, Bearbeite deine Aufgabenliste. Der Titel der Liste ist Version 2.0. In der Liste steht eine von Hand geschriebene Zeile: @Ava mit Doppelpunkt, die Aufgabe, der Kanal #releases, die Rolle @Moderatoren und ein Link zum Verantwortlichen für die Version. Unter dem Feld der Hinweis zu neuen Personen und der Link dazu, wie man die Liste schreibt. Der Zeiger ist auf Senden. Dann die Liste, die daraus entsteht, Version 2.0, mit der Aufgabe 1: am Anfang der Name des Besitzers @Ava, #releases und @Moderatoren als Erwähnungen, der Verantwortliche für die Version als Link." />
 </picture>
 
 Eine einzelne Aufgabe kann all das verbinden:

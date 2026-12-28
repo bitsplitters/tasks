@@ -15,7 +15,7 @@ import {
   campiDelPromemoria, campiDellaNuovaData, carrello, conTuttiRiaperti, eliminaTask, eliminaTaskConfermato,
   invertiSpunta, nelCanale, nellActivity, prosa, prosaDelTask, pulisci, pulisciConfermato, pulsantiAccesi, riapri,
   riapriConfermato, rifiutoDelCarrello, rinumera,
-  salvaTesto, salvaTestoActivity, sceltaDellOwner, spunta, statoDeiGruppi, tagDelTesto, testoDellaLista, togliOwner,
+  salvaTestoActivity, sceltaDellOwner, spunta, statoDeiGruppi, tagDelTesto, testoDellaLista, togliOwner,
   togliOwnerConfermato, togliPromemoria, togliTag, togliWebhook, tokenTolti, validaNuovaData, validaPromemoria,
 } from '../src/components/home/demo/regole.ts';
 import type { Campi, Domanda, Esito } from '../src/components/home/demo/regole.ts';
@@ -150,30 +150,6 @@ test('i token tolti: una volta ciascuno, nell\'ordine, anche quelli che si forma
   assert.deepEqual(tokenTolti(`Hi ${LEO_TAG}`), []);
 });
 
-test('la modale del canale toglie anche i tag scritti; quelli del task restano in coda, owner e promemoria pure (TaskListMdlTask)', () => {
-  const s0 = statoIniziale();
-  assert.deepEqual(salvaTesto(s0, '2', 'New text'), { tipo: 'fatto', stato: conTesto(1, 'New text') });
-  assert.deepEqual(salvaTesto(s0, '2', 'New <t:5> text'),
-    { tipo: 'fatto', stato: conTesto(1, 'New text'), avviso: filtrati('`<t:5>`') });
-  // Dalla 2.5.0 i tag non sono nel campo, come nell'Activity: uno scritto si toglie, e l'avviso lo dice.
-  assert.deepEqual(salvaTesto(s0, '2', `New text ${LEO_TAG}`),
-    { tipo: 'fatto', stato: conTesto(1, 'New text'), avviso: filtrati(`\`${LEO_TAG}\``) });
-  assert.deepEqual(salvaTesto(s0, '2', LEO_TAG),
-    { tipo: 'rifiuto', testo: { chiave: 'tasklist.modal.task.blank.error' } });
-  const conTag = conTesto(1, `Lock the scrim block vs. Nova Collective ${LEO_TAG}`);
-  assert.deepEqual(salvaTesto(conTag, '2', 'Other'), { tipo: 'fatto', stato: conTesto(1, `Other ${LEO_TAG}`) });
-  assert.deepEqual(salvaTesto(conTag, '2', 'Lock the scrim block vs. Nova Collective'), { tipo: 'fatto', stato: conTag });
-  assert.deepEqual(salvaTesto(s0, '3', 'VOD review'), { tipo: 'fatto', stato: conTesto(3, 'VOD review') });
-  // Uguale a prima: niente cambia, ma i token tolti si dicono lo stesso.
-  assert.deepEqual(salvaTesto(s0, '2', ' Lock the scrim block vs. Nova Collective <t:5>'),
-    { tipo: 'fatto', stato: s0, avviso: filtrati('`<t:5>`') });
-  assert.deepEqual(salvaTesto(s0, '2', '<t:5>'),
-    { tipo: 'rifiuto', testo: { chiave: 'tasklist.modal.task.blank.error' } });
-  assert.deepEqual(salvaTesto(s0, '2', 'Plan [1M,0m,0]'),
-    { tipo: 'rifiuto', testo: { chiave: 'tasklist.modal.task.months.error' } });
-  assert.deepEqual(s0, statoIniziale());
-});
-
 test("il pannello dell'Activity toglie anche i tag scritti; quelli del task restano in coda (PannelloDelTask)", () => {
   const s0 = statoIniziale();
   assert.deepEqual(salvaTestoActivity(s0, '2', `New ${LEO_TAG}`),
@@ -189,6 +165,12 @@ test("il pannello dell'Activity toglie anche i tag scritti; quelli del task rest
   const vuoto = { tipo: 'rifiuto', testo: { chiave: 'tasklist.modal.task.blank.error' } };
   assert.deepEqual(salvaTestoActivity(s0, '2', '<t:5>'), vuoto);
   assert.deepEqual(salvaTestoActivity(s0, '2', LEO_TAG), vuoto);
+  // Uguale a prima: niente cambia, ma i token tolti si dicono lo stesso.
+  assert.deepEqual(salvaTestoActivity(s0, '2', ' Lock the scrim block vs. Nova Collective <t:5>'),
+    { tipo: 'fatto', stato: s0, avviso: filtrati('`<t:5>`') });
+  assert.deepEqual(salvaTestoActivity(s0, '2', 'Plan [1M,0m,0]'),
+    { tipo: 'rifiuto', testo: { chiave: 'tasklist.modal.task.months.error' } });
+  assert.deepEqual(s0, statoIniziale());
 });
 
 test("i tag del testo: nell'ordine, senza doppioni, senza l'owner; la prosa del task senza tag", () => {
@@ -554,13 +536,12 @@ test('Reopen riapre tutto e lascia i promemoria dove stavano (Riapertura.riapert
   assert.deepEqual(statoDi(riapriConfermato(s0, { at: DOMANI, zona: ZONA })), daFare);
 });
 
-test("Reopen rifiuta la lista cambiata col ponte aperto: nell'Activity, bloccata, senza completati", () => {
+test("Reopen rifiuta la lista cambiata col ponte aperto: nell'Activity, senza completati", () => {
   const s0 = statoIniziale();
   assert.deepEqual(riapriConfermato(spunta(s0, '1', false)), rifiutoDi('tasklist.reopen.none.error'));
-  assert.deepEqual(riapriConfermato({ ...s0, bloccata: true }), rifiutoDi('tasklist.action.unavailable.error'));
   assert.deepEqual(riapriConfermato({ ...s0, inActivity: true }), rifiutoDi('tasklist.modal.activity.error'));
-  const tutte = { ...s0, inActivity: true, bloccata: true };
-  assert.deepEqual(riapriConfermato(tutte, { at: DOMANI, zona: ZONA }), rifiutoDi('tasklist.modal.activity.error'));
+  const conAncora = riapriConfermato({ ...s0, inActivity: true }, { at: DOMANI, zona: ZONA });
+  assert.deepEqual(conAncora, rifiutoDi('tasklist.modal.activity.error'));
 });
 
 test("nell'Activity Reopen non ha i controlli del ponte; il fuso dell'ancora va ai promemoria spostati", () => {
@@ -597,19 +578,17 @@ test('New date: adesso più dieci minuti; la data troppo vicina ha il testo del 
   assert.deepEqual(validaPromemoria(conCampi({ ora: '18:08' })), { errori: [E_MINUTI] });
 });
 
-test("la lista libera ha tutto acceso; bloccata, solo More; nell'Activity, solo Join (BloccoLista)", () => {
+test("nel canale la lista ha tutto acceso; nell'Activity, solo Join", () => {
   const s0 = statoIniziale();
   const tutti = [...primaRiga().map((p) => p.k), ...tasti().map((t) => t.k), 'sel'];
   assert.equal(new Set(tutti).size, 11);
   assert.deepEqual([...pulsantiAccesi(s0)].sort(), tutti.sort());
-  assert.deepEqual([...pulsantiAccesi({ ...s0, bloccata: true })], ['more']);
   assert.deepEqual([...pulsantiAccesi({ ...s0, inActivity: true })], ['join']);
 });
 
-test("i tab della demo: la lista entra nell'Activity sbloccata, il canale la riporta indietro (piano, §1.2.11)", () => {
+test("i tab della demo: la lista entra nell'Activity, il canale la riporta indietro (piano, §1.2.11)", () => {
   const s0 = statoIniziale();
   assert.deepEqual(nellActivity(s0), { ...s0, inActivity: true });
-  assert.deepEqual(nellActivity({ ...s0, bloccata: true }), { ...s0, inActivity: true });
   assert.deepEqual(nelCanale(nellActivity(s0)), s0);
   assert.deepEqual(nelCanale(s0), s0);
   const conOwner = statoDi(applicaOwner(s0, '2', [MIA, LEO], []));

@@ -48,10 +48,9 @@ test('la lista dei video parte senza owner e senza promemoria, col task 1 comple
   ]);
 });
 
-test('lo stato iniziale ha @Coaches con Mia e Leo, nessun ruolo di TTM, la lista sbloccata nel canale', () => {
+test('lo stato iniziale ha @Coaches con Mia e Leo, nessun ruolo di TTM, la lista nel canale', () => {
   const stato = statoIniziale();
   assert.deepEqual(stato.ruoli, [{ id: COACHES, nome: 'Coaches', membri: [MIA, LEO], diTtm: false }]);
-  assert.equal(stato.bloccata, false);
   assert.equal(stato.inActivity, false);
   assert.deepEqual(inBreve(statoIniziale(listaDeiVideo()).lista), inBreve(listaDeiVideo()));
 });

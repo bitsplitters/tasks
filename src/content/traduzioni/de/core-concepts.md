@@ -1,7 +1,7 @@
 ---
 title: "Grundbegriffe"
 description: "Eine Liste an zwei Orten, das Vokabular von TTM (Aufgaben, Gruppen, Besitzer, Tags, Erinnerungen) und die Berechtigungen, die es anfragt."
-fonte: 5ebc9755fba9
+fonte: 36831960a489
 ---
 
 Ein paar Begriffe tauchen in der ganzen App auf. Lerne sie einmal, und alles andere fügt sich zusammen.
@@ -18,13 +18,17 @@ Eine Liste ist immer nur an einem Ort. Solange sie in der Activity ist, behält 
 
 Was eine Liste kann, ist an beiden Orten gleich: Besitzer, Tags, Erinnerungen, Webhooks, die Einstellungen deines Servers und die Grenzen deines Tarifs. Anders ist, wie du es machst.
 
-Im Kanal nutzt du die Menüs und Buttons unter der Nachricht. In der Activity tippst du auf das Kästchen einer Aufgabe oder auf ihren Text. Diese Seiten sind genauso aufgeteilt:
+Im Kanal nutzt du die Menüs und Buttons unter der Nachricht. In der Activity tippst du auf das Kästchen einer Aufgabe oder auf ihren Text.
+
+Auch das gemeinsame Bearbeiten ist anders. Im Kanal wird die Liste nie gesperrt: Alle nutzen sie weiter, während du sie bearbeitest, und wer als Zweites speichert, entscheidet, was bleibt. In der Activity ändert immer nur eine Person eine Aufgabe, und die anderen sehen, wer es ist. Siehe [Wenn zwei Personen dieselbe Liste bearbeiten](/docs/the-task-list/#when-two-people-edit-the-same-list).
+
+Diese Seiten sind genauso aufgeteilt:
 
 - **Funktionen**: was jede Funktion macht und ihre Regeln, an beiden Orten gleich.
 - **Im Kanal**: die Nachricht der Liste, ihre Menüs und ihre Buttons.
 - **In der Activity**: das Fenster, die Kästchen und das Panel jeder Aufgabe.
 
-Ein paar Aktionen gibt es nur im Kanal: Klonen, Herunterladen, Versiegeln, Löschen, Entsperren und den Import aus einer Datei. Siehe [Was im Kanal bleibt](/docs/activity/#what-stays-in-the-channel).
+Ein paar Aktionen gibt es nur im Kanal: Klonen, Herunterladen, Versiegeln, Löschen und den Import aus einer Datei. Siehe [Was im Kanal bleibt](/docs/activity/#what-stays-in-the-channel).
 
 ## Aufgaben, Unteraufgaben und Gruppen
 

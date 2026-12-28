@@ -1,7 +1,7 @@
 ---
 title: "Modifier une tâche dans le salon"
 description: "La deuxième rangée de boutons sous la liste — Wizz, Propriétaire, Tag, Rappel et Webhook — avec leurs formulaires et leurs menus."
-fonte: ca162cb41e2e
+fonte: 7acf8e8a1b98
 ---
 
 La deuxième rangée sous la liste agit sur **une seule tâche à la fois** : un Wizz à son propriétaire, son propriétaire, ses tags, son rappel et son webhook. Cette page montre où cliquer. Ce que fait chaque fonctionnalité, et ses règles : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -109,7 +109,7 @@ Clique sur **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> j
 | **Heure** | `HH:mm`, format 24 heures | p. ex. `15:30` |
 | **Fuseau horaire** | un nom de fuseau officiel | prérempli avec *ton* fuseau (tant que tu n'en as pas choisi un avec `/my timezone`, celui de ta langue Discord, ou celui du serveur) |
 
-Tout arrive prérempli avec **dix minutes à partir de maintenant**. Envoie-le, et la tâche affiche l'heure programmée. Tant que le formulaire est ouvert, la liste est verrouillée pour les autres. Qui reçoit le rappel, et le fuseau horaire : voir [Rappels](/docs/reminders/#the-rules).
+Tout arrive prérempli avec **dix minutes à partir de maintenant**. Envoie-le, et la tâche affiche l'heure programmée. Tant que le formulaire est ouvert, les autres continuent d'utiliser la liste. Qui reçoit le rappel, et le fuseau horaire : voir [Rappels](/docs/reminders/#the-rules).
 
 ### Modifier ou retirer
 
@@ -119,7 +119,7 @@ Tout arrive prérempli avec **dix minutes à partir de maintenant**. Envoie-le, 
   - la même date et la même récurrence que celles du rappel ne changent rien : TTM te le dit, et n'envoie aucune notification.
 - **Retirer** — clique sur **Rappel** jusqu'à ce qu'il soit **rouge** (mode suppression), puis choisis la tâche. Le rappel est retiré.
 
-<div class="callout"><div class="callout-t">Fermer un formulaire, ce n'est pas annuler</div>Un formulaire fermé avec la ✕ laisse la liste verrouillée. Utilise <strong>Annuler</strong> sur la <a href="#the-summary-card">carte récapitulative</a> quand elle est là ; sinon voir <a href="/docs/the-task-list/#when-the-list-is-locked">Quand la liste est verrouillée</a>.</div>
+<div class="callout"><div class="callout-t">Tu as changé d'avis ?</div>Ferme le formulaire avec <strong>Annuler</strong> ou avec la ✕ : rien n'est enregistré, et la liste reste telle qu'elle était. Pour recommencer, clique sur <strong>Rappel</strong> et choisis la tâche.</div>
 
 ## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
@@ -195,7 +195,7 @@ Avec les [rappels récurrents](/docs/reminders/#repeating-reminders) activés (u
 | **Enregistrer** | Stocke le rappel exactement comme la carte l'affiche. Quand tu modifies un rappel existant, il s'active dès que tu changes quelque chose. |
 | **Modifier la date** | Rouvre **Quand**, prérempli avec les valeurs actuelles. |
 | **Modifier la récurrence** | Ouvre le formulaire de répétition, avec ses trois menus : voir [Les champs de la répétition](/docs/reminders/#the-repetition-fields). Pour un rappel unique, il s'ouvre sur 2 fois, tous les 1 jour. Avec **1 fois**, le rappel reste unique. |
-| **Annuler** | Abandonne tout — la liste est déverrouillée. |
+| **Annuler** | Abandonne tout : la tâche reste telle qu'elle était. |
 
 <div class="callout"><div class="callout-t">Rien n'est enregistré tant que tu n'appuies pas sur Enregistrer</div>Modifier la date ou la récurrence ne met à jour que la carte. Tu peux les changer autant de fois que nécessaire, et <strong>Annuler</strong> annule vraiment.</div>
 

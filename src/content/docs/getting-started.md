@@ -98,8 +98,6 @@ In the second row:
 
 The task shows the time, and the reminder arrives once. The time zone in the last field is the one of your Discord language, or the server's: change it if yours is different, and set yours with [/my timezone](/docs/my-timezone/) to have it proposed every time.
 
-**Closed the form with ✕?** The list stays locked: open **More** under the list and press **Unlock**. See [When the list is locked](/docs/the-task-list/#when-the-list-is-locked).
-
 Every button under the list: [The list in the channel](/docs/the-task-list/) and [Editing a task in the channel](/docs/channel-tasks/).
 
 ## <img class="place-ic is-activity" src="/icons/activity.png" alt="" />4. In the Activity

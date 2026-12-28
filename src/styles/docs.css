@@ -99,9 +99,6 @@
   margin: 0 0 2.75rem;
   font-size: clamp(1.1rem, 1.8vw, 1.25rem); line-height: 1.5; color: var(--muted); text-wrap: pretty;
 }
-/* Il sottotitolo perde il suo margine basso quando lo segue il cambio di lingua delle pagine legali. */
-.prose .subtitle:has(+ .lang-switch) { margin-bottom: .5rem; }
-.prose .lang-switch { margin: 0 0 2.75rem; font-size: .95rem; }
 /* Niente riga sopra gli H2: separa lo spazio. */
 .prose h2 {
   margin: 3.25rem 0 1rem;
@@ -267,7 +264,6 @@
 }
 .prose a.howto-go:hover { border-color: var(--dc-grey); }
 .prose a.howto-go.is-activity:hover { border-color: var(--dc-blurple); }
-.prose .howto-go.is-none { opacity: .75; }
 .howto-go .howto-k { display: flex; align-items: center; font-size: 1rem; font-weight: 700; color: var(--text); }
 .howto-go .howto-d { line-height: 1.55; }
 .prose a.howto-go .howto-d {

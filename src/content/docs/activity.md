@@ -7,7 +7,7 @@ place: activity
 order: 1
 ---
 
-The **Activity** opens a list in a window inside Discord, on desktop and on mobile. Several people work on it at once and see every change live. When the last one leaves, the list goes back to its channel with a summary of what changed. It speaks your Discord language if TTM does, English otherwise.
+The **Activity** opens a list in a window inside Discord, on desktop and on mobile. Several people work on it at once, one at a time on the same task, and see every change live. When the last one leaves, the list goes back to its channel with a summary of what changed. It speaks your Discord language if TTM does, English otherwise.
 
 This page is about getting in and out. How you work on the list once inside: [Working on a list in the Activity](/docs/activity-list/).
 
@@ -58,7 +58,7 @@ When you start from the **App Launcher** or from a **voice call** (see [Four way
 
   The summary that follows it back to the channel starts with its creation, and can mention the owners of its tasks: see [When a list is created](/docs/configuration/#when-a-list-is-created). Files are imported with `/create-list`, in the channel.
 - **Now in the Activity** — the lists already open, and who is editing them. Tap one to join.
-- **In the channel** — the lists, newest first. When the channel has lists of lists, this part splits in two: **Lists of lists** first, by title, then **Task lists**. Every line shows how much is done, with the icon at the start and the tasks done at the end. Tap a list to read it, then **Bring into the Activity**, which waits while someone edits it in the channel. A list of lists opens read-only, with **Edit** to arrange it: see [List of lists in the Activity](/docs/activity-lists-of-lists/).
+- **In the channel** — the lists, newest first. When the channel has lists of lists, this part splits in two: **Lists of lists** first, by title, then **Task lists**. Every line shows how much is done, with the icon at the start and the tasks done at the end. Tap a list to read it, then **Bring into the Activity**. A list of lists opens read-only, with **Edit** to arrange it: see [List of lists in the Activity](/docs/activity-lists-of-lists/).
 
 The **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> button, at the top left of every list, takes you back there.
 
@@ -67,7 +67,7 @@ At the top right, here and on every list, **News** <img class="inline-ic" src="/
 ## Back to the channel
 
 <picture class="screen-steps" data-schermata="activity-exit">
-  <img alt="The list in the Activity, with the pointer on Exit, the last button of the first row. Then the window Exit the Activity: Someone else is working on the list with you. You can leave on your own and let the others carry on, or bring the list back to the channel for everyone. Under it, what stays in the channel: Clone, Download, Seal, Delete, Unlock and the import from a file. At the bottom, Bring back to the channel for everyone and, in blue, Leave on your own." />
+  <img alt="The list in the Activity, with the pointer on Exit, the last button of the first row. Then the window Exit the Activity: Someone else is working on the list with you. You can leave on your own and let the others carry on, or bring the list back to the channel for everyone. Under it, what stays in the channel: Clone, Download, Seal, Delete and the import from a file. At the bottom, Bring back to the channel for everyone and, in blue, Leave on your own." />
 </picture>
 
 **Exit** brings the list back when you are alone. With others, you choose:
@@ -81,7 +81,7 @@ Then a **summary** follows, one line per change with who made it: in the channel
 
 ## What stays in the channel
 
-**Clone**, **Download**, **Seal**, **Delete**, **Unlock** and the import from a file: see [List actions](/docs/list-actions/). In the Activity a list unlocks by itself.
+**Clone**, **Download**, **Seal**, **Delete** and the import from a file: see [List actions](/docs/list-actions/).
 
 An admin can still **Delete**, **Seal** or **Regenerate** a list in the Activity from [`/config lists`](/docs/config-lists/). Delete removes it for the people inside too; Seal brings it back to the channel first.
 
@@ -106,7 +106,6 @@ The button follows the rules of the rest of the list, such as the [permissions s
 - without Discord's *Use Activities* permission on the channel, which an administrator grants in the channel's *Permissions*;
 - while the database isn't responding;
 - where Discord doesn't offer the Activity in your region: the list keeps working in the channel;
-- while someone is editing the list in the channel: see [When the list is locked](/docs/the-task-list/#when-the-list-is-locked);
 - when your plan has no free place: see [How the three places work](/docs/premium/#how-the-three-places-work).
 
 ### Inviting others

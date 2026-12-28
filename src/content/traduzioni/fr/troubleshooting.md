@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Questions fréquentes : des réponses rapides aux problèmes les plus courants, chacune avec un lien vers la page qui l'explique en entier."
-fonte: 7f3f6c303cf5
+fonte: 44ecb0b479b9
 ---
 
 Trouve ci-dessous le problème que tu rencontres. Chaque réponse est courte et renvoie à la page qui l'explique en entier. Les problèmes de la liste sont répartis par endroit : [dans le salon](#in-the-channel) et [dans l'Activity](#in-the-activity).
@@ -20,15 +20,19 @@ Vérifie ces points, dans cet ordre :
 
 - **Un bouton de la deuxième rangée est bleu ou rouge.** Clique dessus jusqu'à ce qu'il soit éteint. Tant qu'un bouton est actif, choisir une tâche applique l'action de ce bouton. Voir [Le menu de cochage](/docs/the-task-list/#the-check-selector).
 - **La tâche a un propriétaire.** Seuls le propriétaire, les membres du rôle propriétaire et ceux qui ont *Gérer les messages* sur le salon peuvent la cocher. Voir [Qui peut cocher une tâche](/docs/core-concepts/#who-can-tick-a-task).
-- **Le menu est désactivé.** Quelqu'un est en train de modifier la liste, elle est donc verrouillée : voir [J'ai appuyé sur Annuler et la liste reste verrouillée](#i-pressed-cancel-and-the-list-stays-locked) plus bas.
+- **Le menu est désactivé.** Une version précédente de TTM a laissé la liste verrouillée : voir [Les boutons sous la liste sont éteints](#the-buttons-under-the-list-are-off) plus bas.
 - **Le bot dit *Tu n'es pas autorisé à utiliser cette fonction sur ce serveur*.** Ton serveur a synchronisé ses permissions et, pour toi, la liste est en lecture seule. Demande à un administrateur. Voir [Synchroniser les permissions](/docs/configuration/#sync-permissions).
 - **La bêta est terminée et ton serveur est sur l'offre Free.** Quand toutes les places de ton offre sont prises, une liste qui n'en fait pas partie refuse le cochage.
 
   Une liste créée pendant la bêta fait exception : ses tâches peuvent toujours être cochées. Voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work) et [Ce que garde une liste de la bêta](/docs/beta/#what-a-beta-list-keeps).
 
-### J'ai appuyé sur Annuler et la liste reste verrouillée
+### Les boutons sous la liste sont éteints
 
-TTM verrouille une liste pendant que quelqu'un la modifie, et fermer le formulaire avec **Annuler** ou avec la ✕ ne la déverrouille pas, parce que Discord ne le dit pas au bot. N'importe qui peut la déverrouiller : ouvre **Autre** sous la liste et appuie sur **Déverrouiller** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked).
+Avant, TTM verrouillait une liste dans le salon pendant que quelqu'un la modifiait. Il ne le fait plus, mais une liste verrouillée à ce moment-là peut encore avoir ses boutons éteints. Ouvre **Autre** <img class="inline-ic" src="/icons/other.png" alt="" /> sous la liste, et ils se rallument. Le premier changement de la liste fait la même chose.
+
+Si les commandes d'un clone sont sous la liste à la place de ses boutons, appuie sur n'importe laquelle : les boutons reviennent.
+
+Comment ça marche maintenant : [Quand deux personnes modifient la même liste](/docs/the-task-list/#when-two-people-edit-the-same-list).
 
 ### Mes tags ou mon propriétaire n'ont pas été enregistrés
 
@@ -61,7 +65,7 @@ Les données de la liste sont toujours dans TTM et ses rappels continuent d'arri
 Vérifie ces points, dans cet ordre :
 
 - **Le premier bouton sous la liste est encore Cloner la liste.** La liste a été publiée avant l'arrivée de l'Activity : elle aura le bouton de l'Activity à sa prochaine modification.
-- **Le bouton de l'Activity est éteint.** Quelqu'un est en train de modifier la liste dans le salon. Le bouton s'allume quand la liste est déverrouillée : voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked).
+- **Le bouton de l'Activity est éteint.** Une version précédente de TTM a laissé la liste verrouillée : voir [Les boutons sous la liste sont éteints](#the-buttons-under-the-list-are-off).
 - **Le bot dit qu'il te faut *Utiliser les Activités*.** C'est une permission Discord sur le salon, qu'un administrateur du serveur active pour toi dans les *Permissions* du salon.
 - **Le bot dit *Je ne vois pas encore l'Activity*.** Ton app Discord ne prend peut-être pas en charge l'Activity. Mets-la à jour ou essaie un autre appareil.
 

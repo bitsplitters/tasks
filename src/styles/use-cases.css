@@ -210,7 +210,6 @@
 /* ── L'indice ────────────────────────────────────────────────────────────────────────────────────────── */
 /* Un caso è tutto un link: il nome, la descrizione, cosa usa. Niente riquadri: sotto il cursore il fondo. */
 .prose.uc-index > :is(h1, .subtitle) { max-width: 44rem; }
-.uc-nobr { white-space: nowrap; }
 /* La griglia prende tutta la colonna dell'indice: due casi per riga, tre dove c'è spazio. */
 .prose.uc-index > .uc-cases { max-width: none; }
 .uc-cases { display: grid; gap: 1.25rem 2.5rem; margin: 2.25rem 0 0; padding: 0; list-style: none; }

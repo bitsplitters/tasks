@@ -68,7 +68,6 @@
 }
 .h-acc .h-mark { color: var(--accent-text); }
 .h-dim .h-mark { color: var(--line-2); }
-.h-cell-col { display: none; }
 @media (max-width: 719px) {
   .h-table, .h-table tbody, .h-table tr, .h-table th, .h-table td { display: block; width: auto; }
   .h-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -82,6 +81,4 @@
   .h-table .h-dim { background: var(--surface); }
   /* La seconda cella della riga, quale che sia: nella home è la spenta, nella pagina dei piani l'accesa. */
   .h-table td + td { margin-top: .4rem; }
-  .h-cell-col { display: block; margin-bottom: .2rem; font-size: .85rem; font-weight: 650; }
-  .h-acc .h-cell-col { color: var(--accent-text); }
 }

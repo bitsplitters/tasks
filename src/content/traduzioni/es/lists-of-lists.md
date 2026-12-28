@@ -1,7 +1,7 @@
 ---
 title: "Lista de listas en el canal"
 description: "Un mensaje que reúne listas de tareas del servidor, también de otros canales, con cuánto está hecho en cada una."
-fonte: d50b72f8357e
+fonte: 8100489f91a7
 ---
 
 Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** es un mensaje que las reúne, sueltas o en grupos, con cuánto está hecho en cada una. Cada línea te lleva a su lista con un clic. En la [Activity](/docs/activity-lists-of-lists/) la ordenas arrastrando las líneas.
@@ -79,9 +79,9 @@ El mensaje también se redibuja cuando se crea, cuando alguien guarda **Editar**
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Abre la lista de listas en la Activity, para ordenarla arrastrando: consulta [Lista de listas en la Activity](/docs/activity-lists-of-lists/). |
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Editar** | El título y las listas, en el mismo formulario que al crearla, con las líneas que tiene ahora. |
 | <img class="inline-ic" src="/icons/refresh.png" alt="" /> | **Actualizar** | Redibuja el mensaje con las listas como están ahora, títulos y progreso. No cambia nada, así que puede pulsarlo cualquiera que vea el mensaje. |
-| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Más** | La Guía y las novedades, y luego **Desbloquear** y **Eliminar** cuando corresponden. |
+| <img class="inline-ic" src="/icons/other.png" alt="" /> | **Más** | Las novedades y la Guía, y luego **Eliminar** si lo puedes usar. |
 
-Una lista de listas la edita una sola persona cada vez, en el canal o en la Activity. Hasta que termina, los demás no pueden editarla.
+En el canal **Editar** sigue encendido aunque otra persona esté editando: consulta [Editar y eliminar](#editing-and-deleting). En la Activity la ordena una sola persona cada vez: consulta [Quién la está editando](/docs/activity-lists-of-lists/#who-is-editing).
 
 **Eliminar**, en **Más**, pide una confirmación y luego quita el mensaje y la lista de listas. Las listas reunidas quedan intactas en sus canales.
 
@@ -113,8 +113,7 @@ TTM no guarda nada e indica cada problema con su línea. El mensaje te devuelve 
 
 ### Editar y eliminar
 
-- Si el formulario de **Editar** se cerró sin guardar, cualquiera puede volver a encender **Editar** con **Desbloquear**, en **Más**.
-- Si la lista de listas cambió mientras tu formulario estaba abierto, TTM no lo guarda: el mensaje muestra la lista de listas como está ahora. Abre **Editar** otra vez y rehaz tus cambios desde ahí.
+- Si la lista de listas cambió mientras tu formulario estaba abierto, TTM no lo guarda y te devuelve tu texto. El mensaje muestra la lista de listas como está ahora: abre **Editar** otra vez y rehaz tus cambios desde ahí.
 - Quien puede editar una lista de tareas en el canal puede editar también una lista de listas, según los [permisos](/docs/configuration/#sync-permissions) del servidor.
 - **Eliminar** necesita *Gestionar mensajes*, como en una lista de tareas.
 - Eliminar el mensaje a mano no es lo mismo que **Eliminar**: la lista de listas se queda en TTM. [`/config lists`](/docs/config-lists/) puede recuperarla con **Regenerar**, o eliminarla.

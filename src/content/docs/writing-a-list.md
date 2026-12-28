@@ -51,7 +51,7 @@ In the **Content** form of the task panel in the Activity, owner, tags, reminder
 - **A line that starts with `-` is a task.**
 - **Spaces before the dash make it a subtask** of the task above. A task with subtasks becomes a **group**.
 - **The first line can't be a subtask.**
-- **The box comes after the dash**: `[]` for a task to do, `[X]` for a completed one. Change it to tick or untick the task. A new line without a box is a task to do.
+- **The box comes after the dash**: `[]` for a task to do, `[X]` for a completed one. `[ ]` and `[x]`, as GitHub writes them, work too. Change the box to tick or untick the task. A new line without a box is a task to do.
 
 ## People, roles and channels by name
 
@@ -275,7 +275,7 @@ A code stays in the text in a few cases:
 ## Putting it together
 
 <picture class="screen-steps" data-schermata="writing-together">
-  <img alt="The Bulk update form, Edit your activities list. The list title is Release 2.0. The list holds one line written by hand: @Ava and a colon, the task, the #releases channel, the @Moderators role and a link to the release owner. Under the field, the notes on new people and on closing the form. The pointer is on Submit. Then the list that comes out, Release 2.0, with task 1: the owner's name @Ava at the start, #releases and @Moderators as mentions, the release owner as a link." />
+  <img alt="The Bulk update form, Edit your activities list. The list title is Release 2.0. The list holds one line written by hand: @Ava and a colon, the task, the #releases channel, the @Moderators role and a link to the release owner. Under the field, the note on new people and the link to how the list is written. The pointer is on Submit. Then the list that comes out, Release 2.0, with task 1: the owner's name @Ava at the start, #releases and @Moderators as mentions, the release owner as a link." />
 </picture>
 
 A single task can combine all of these:

@@ -1,7 +1,7 @@
 ---
 title: "Editar una lista a mano"
 description: "Edita una lista escribiendo su texto, para cambiar muchas cosas a la vez o pegar una lista de otro lugar. Para todo lo demás usa los botones, que son más sencillos y evitan errores."
-fonte: bd97456714e1
+fonte: c7d0f2a47a53
 ---
 
 Usa primero los botones: escriben los códigos por ti. Escribe el texto a mano para cambiar muchas cosas a la vez o para pegar una lista de otro lugar.
@@ -50,7 +50,7 @@ En el formulario **Contenido** del panel de una tarea en la Activity, el propiet
 - **Una línea que empieza por `-` es una tarea.**
 - **Los espacios antes del guion la convierten en una subtarea** de la tarea de arriba. Una tarea con subtareas se convierte en un **grupo**.
 - **La primera línea no puede ser una subtarea.**
-- **La casilla va después del guion**: `[]` para una tarea pendiente, `[X]` para una completada. Cámbiala para marcar o desmarcar la tarea. Una línea nueva sin casilla es una tarea pendiente.
+- **La casilla va después del guion**: `[]` para una tarea pendiente, `[X]` para una completada. También sirven `[ ]` y `[x]`, como las escribe GitHub. Cambia la casilla para marcar o desmarcar la tarea. Una línea nueva sin casilla es una tarea pendiente.
 
 ## Personas, roles y canales por su nombre
 
@@ -274,7 +274,7 @@ Un código se queda en el texto en unos pocos casos:
 ## Todo junto
 
 <picture class="screen-steps" data-schermata="writing-together">
-  <img alt="El formulario de Actualización en bloque, Edita tu lista de actividades. El título de la lista es Versión 2.0. En la lista hay una línea escrita a mano: @Ava con los dos puntos, la tarea, el canal #lanzamientos, el rol @Moderadores y un enlace al responsable de la versión. Debajo del campo, las notas sobre las personas nuevas y sobre el cierre del formulario. El puntero está sobre Enviar. Luego la lista que sale, Versión 2.0, con la tarea 1: al principio el nombre del propietario @Ava, #lanzamientos y @Moderadores como menciones, el responsable de la versión como enlace." />
+  <img alt="El formulario de Actualización en bloque, Edita tu lista de actividades. El título de la lista es Versión 2.0. En la lista hay una línea escrita a mano: @Ava con los dos puntos, la tarea, el canal #lanzamientos, el rol @Moderadores y un enlace al responsable de la versión. Debajo del campo, la nota sobre las personas nuevas y el enlace a cómo se escribe la lista. El puntero está sobre Enviar. Luego la lista que sale, Versión 2.0, con la tarea 1: al principio el nombre del propietario @Ava, #lanzamientos y @Moderadores como menciones, el responsable de la versión como enlace." />
 </picture>
 
 Una sola tarea puede combinar todo esto:

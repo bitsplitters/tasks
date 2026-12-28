@@ -36,7 +36,7 @@ On by default: handy while the team is learning the buttons, easy to switch off 
 - lists end without the help line;
 - new lists post their first notification without the explanation.
 
-A list picks up the change the next time it's updated. Either way the [progress bar](/docs/the-task-list/#under-the-list) stays, and a locked list still ends with the line that says who is editing it: see [When the list is locked](/docs/the-task-list/#when-the-list-is-locked).
+A list picks up the change the next time it's updated. Either way the [progress bar](/docs/the-task-list/#under-the-list) stays.
 
 ## Notification mode
 

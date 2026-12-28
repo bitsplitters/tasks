@@ -1,7 +1,7 @@
 ---
 title: "Actions sur la liste"
 description: "Nettoyer, Tout rouvrir, Cloner, Télécharger, Sceller et Supprimer : ce que chacune fait à la liste entière, et où la trouver."
-fonte: 3958cc95541d
+fonte: 8156d2e0c3e5
 ---
 
 Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deux existent aux deux endroits ; les autres seulement dans le salon.
@@ -15,7 +15,7 @@ Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deu
 | <img class="inline-ic" src="/icons/seal.png" alt="" /> | [**Sceller**](#seal) | oui, et dans `/config lists` | seulement depuis `/config lists` |
 | <img class="inline-ic" src="/icons/delete.png" alt="" /> | [**Supprimer**](#delete) | oui, et dans `/config lists` | seulement depuis `/config lists` |
 
-<div class="howto" id="how-to-do-it"><div class="howto-t">Comment faire</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Dans le salon</span><span class="howto-d">La première rangée sous la liste, et Autre pour les Actions (Déverrouiller, Cloner, Télécharger, Sceller, Supprimer) et les Infos (Guide, News).</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Dans l'Activity</span><span class="howto-d">Nettoyer la liste et Tout rouvrir, en haut de la liste.</span></a></div></div>
+<div class="howto" id="how-to-do-it"><div class="howto-t">Comment faire</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#row-1--acts-on-the-whole-list"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Dans le salon</span><span class="howto-d">La première rangée sous la liste, et Autre pour Cloner, Télécharger, Sceller et Supprimer.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#the-first-row"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Dans l'Activity</span><span class="howto-d">Nettoyer la liste et Tout rouvrir, en haut de la liste.</span></a></div></div>
 
 ## Nettoyer<img class="inline-ic" src="/icons/clean.png" alt="" />
 
@@ -46,16 +46,16 @@ D'abord, le bot te demande de choisir :
 ## Cloner<img class="inline-ic" src="/icons/clone.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clone">
-  <img alt="Le pointeur sur Cloner, la première des Actions dans le panneau qu'ouvre Autre. Puis, sous la liste, les commandes de la copie. Le menu demande Dans quel salon veux-tu recréer cette liste ? Dessous : le bouton qui clone, éteint tant que tu n'as pas choisi de salon ; la case des coches, vide ; la cloche des rappels, allumée ; enfin Retour. Le clone repart donc avec toutes les tâches à faire et garde les rappels." />
+  <img alt="Le pointeur sur Cloner, la première des Actions dans le panneau qu'ouvre Autre. Puis le message que toi seul peux voir : Cloner la liste, avec le nom Tournoi du samedi. Sous Configuration, il dit de choisir le salon et de cliquer sur le bouton avec l'icône de Cloner, puis il résume les choix, un par ligne : Salon, à choisir ; Cases cochées, non copiées, toutes les tâches sont à faire ; Rappels, copiés, à partir d'une date que tu choisis ensuite. Dessous, le menu demande Dans quel salon veux-tu recréer cette liste ? Puis trois boutons : celui qui clone, éteint tant que tu n'as pas choisi de salon ; la case des coches, vide ; la cloche des rappels, allumée." />
 </picture>
 
-**Cloner** copie la liste dans un autre salon, comme une nouvelle liste. Tu choisis :
+**Cloner** copie la liste dans un autre salon, comme une nouvelle liste. Dans un message que toi seul peux voir, tu choisis :
 
 - le salon : salons textuels et salons vocaux ;
 - si le clone garde les cases cochées ;
 - s'il garde les rappels.
 
-Seulement dans le salon, même quand la liste est verrouillée.
+Seulement dans le salon.
 
 ## Télécharger<img class="inline-ic" src="/icons/download.png" alt="" />
 
@@ -114,6 +114,6 @@ Un message Discord est limité à 2000 caractères, donc Télécharger ne publie
 
 ### Sceller et Supprimer : les permissions
 
-- Dans le salon, depuis **Autre**, sceller demande *Gérer les messages* sur le salon, et une liste que quelqu'un est en train de modifier ne peut pas être scellée. Depuis [`/config lists`](/docs/config-lists/), ce sont les permissions de `/config` qui comptent, et un administrateur peut sceller même une liste dans l'Activity : elle revient d'abord dans le salon.
+- Dans le salon, depuis **Autre**, sceller demande *Gérer les messages* sur le salon. Depuis [`/config lists`](/docs/config-lists/), ce sont les permissions de `/config` qui comptent, et un administrateur peut sceller même une liste dans l'Activity : elle revient d'abord dans le salon.
 - Les permissions de Supprimer sont les mêmes que pour [Sceller](#seal).
 - Depuis `/config lists`, supprimer une liste dans l'Activity la retire aussi pour les personnes qui y sont.

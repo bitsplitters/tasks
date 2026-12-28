@@ -1,7 +1,7 @@
 ---
 title: "Editando uma tarefa no canal"
 description: "A segunda linha de botões sob a lista — Chamar a atenção, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
-fonte: ca162cb41e2e
+fonte: 7acf8e8a1b98
 ---
 
 A segunda linha sob a lista age sobre **uma tarefa por vez**: uma chamada de atenção ao proprietário, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -109,7 +109,7 @@ Clique em **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" /> 
 | **Hora** | `HH:mm`, 24 horas | por exemplo `15:30` |
 | **Fuso horário** | o nome oficial de um fuso | já preenchido com o *seu* fuso (até você escolher um com `/my timezone`, o do seu idioma do Discord, ou o do servidor) |
 
-Tudo chega já preenchido com **dez minutos a partir de agora**. Envie, e a tarefa mostra o horário agendado. Enquanto o formulário está aberto, a lista fica bloqueada para os outros. Quem recebe o lembrete, e o fuso horário: veja [Lembretes](/docs/reminders/#the-rules).
+Tudo chega já preenchido com **dez minutos a partir de agora**. Envie, e a tarefa mostra o horário agendado. Enquanto o formulário está aberto, os outros continuam usando a lista. Quem recebe o lembrete, e o fuso horário: veja [Lembretes](/docs/reminders/#the-rules).
 
 ### Editando ou removendo
 
@@ -119,7 +119,7 @@ Tudo chega já preenchido com **dez minutos a partir de agora**. Envie, e a tare
   - a mesma data e a mesma recorrência que o lembrete já tem não mudam nada: o TTM avisa e não envia notificação.
 - **Remover** — clique em **Lembrete** até ficar **vermelho** (modo exclusão) e escolha a tarefa. O lembrete é removido.
 
-<div class="callout"><div class="callout-t">Fechar um formulário não é cancelar</div>Um formulário fechado com o ✕ deixa a lista bloqueada. Use <strong>Cancelar</strong> no <a href="#the-summary-card">cartão de resumo</a> quando ele estiver ali; caso contrário, veja <a href="/docs/the-task-list/#when-the-list-is-locked">Quando a lista está bloqueada</a>.</div>
+<div class="callout"><div class="callout-t">Mudou de ideia?</div>Feche o formulário com <strong>Cancelar</strong> ou com o ✕: nada é salvo, e a lista fica como estava. Para começar de novo, clique em <strong>Lembrete</strong> e escolha a tarefa.</div>
 
 ## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
@@ -195,7 +195,7 @@ Com os [lembretes recorrentes](/docs/reminders/#repeating-reminders) ligados (um
 | **Salvar** | Guarda o lembrete exatamente como o cartão mostra. Ao editar um lembrete existente, ele só liga depois que você muda alguma coisa. |
 | **Editar data** | Reabre o **Quando**, já preenchido com os valores atuais. |
 | **Editar recorrência** | Abre o formulário de repetição, com os três menus: veja [Os campos da repetição](/docs/reminders/#the-repetition-fields). Para um lembrete único, ele abre em 2 vezes, a cada 1 dia. Com **1 vez**, o lembrete continua único. |
-| **Cancelar** | Descarta tudo — a lista é desbloqueada. |
+| **Cancelar** | Descarta tudo: a tarefa fica como estava. |
 
 <div class="callout"><div class="callout-t">Nada é salvo até você apertar Salvar</div>Editar a data ou a recorrência só atualiza o cartão. Você pode mudá-las quantas vezes precisar, e <strong>Cancelar</strong> cancela de verdade.</div>
 

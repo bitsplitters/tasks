@@ -36,7 +36,7 @@ With [Completed tasks and lists dimmed](/docs/configuration/#completed-tasks-and
   <img alt="The page of Events with the pointer on Edit. Then the editor: the Title field with Events, then one line per row, each with the six dots of its handle at the left and × at the right. Tournaments, with its name in bold, then Saturday tournament and Monthly league indented under it, then Prizes and sponsors. At the bottom, two grey buttons with an icon, a folder with a plus and a sheet with a plus, then Cancel and Save, which is off." />
 </picture>
 
-**Edit** turns the page into the editor. One person at a time arranges a list of lists, in the channel or in the Activity: the others see it read-only, kept up to date, until it is free again. **Save** redraws the message in the channel; **Cancel** leaves it as it was.
+**Edit** turns the page into the editor. In the Activity one person at a time arranges a list of lists: the others see it read-only, kept up to date, until it is free again. **Save** redraws the message in the channel; **Cancel** leaves it as it was.
 
 ## Arrange it
 
@@ -81,9 +81,11 @@ The message in the channel waits for **Refresh**: see [It doesn't update by itse
 
 ### Who is editing
 
-Whoever opens a free list of lists from **Activity** under its message, or presses **Edit**, takes it. The others see its lines read-only, with *Editing: Marco* under them. Meanwhile the message in the channel keeps its lines and links, with only **Join the Activity** under them, and its last line says *Being edited in the Activity: Marco*. A list of lists being edited in the channel shows in the home, but doesn't open.
+Whoever opens a free list of lists from **Activity** under its message, or presses **Edit**, takes it. The others see its lines read-only, with *Editing: Marco* under them. Meanwhile the message in the channel keeps its lines and links, with only **Join the Activity** under them, and its last line says *Being edited in the Activity: Marco*.
 
-When the list of lists is free again, **Edit** lights up for everyone looking at it: the first who presses it takes it. The turn ends with **Save** or **Cancel**, after 30 seconds without a touch (a warning comes at 20), or when the connection drops and doesn't come back within 30 seconds. There is no **Unlock** for this lock: it ends by itself. Whoever is done stays on the list of lists, and **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> goes back to the home.
+When the list of lists is free again, **Edit** lights up for everyone looking at it: the first who presses it takes it. The turn ends with **Save** or **Cancel**, after 30 seconds without a touch (a warning comes at 20), or when the connection drops and doesn't come back within 30 seconds. Whoever is done stays on the list of lists, and **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> goes back to the home.
+
+In the channel there are no turns: two people can open **Edit** together, and whoever saves second is told. See [Editing and deleting](/docs/lists-of-lists/#editing-and-deleting).
 
 ### Lines and titles
 

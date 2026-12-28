@@ -1,10 +1,24 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: e72cbadcd325
+fonte: 706c8aa7a51b
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
+
+## 2.13.0 — Dans le salon, la liste n'est plus verrouillée
+
+Released 2026-12-28
+
+- **[La liste reste allumée pendant que quelqu'un la modifie](/docs/the-task-list/#when-two-people-edit-the-same-list)** — dans le salon, **Mise à jour groupée**, un rappel et **Cloner** ne verrouillent plus la liste : tout le monde continue de cocher des tâches et d'utiliser tous les boutons. Quand tu enregistres **Mise à jour groupée**, les cases, propriétaires, tags, rappels et webhooks qui ont changé entre-temps restent, avec ton texte. Avant, la liste s'éteignait pour tout le monde jusqu'à ce que quelqu'un enregistre ou appuie sur **Déverrouiller**.
+- **[Tu choisis seulement quand deux modifications se contredisent](/docs/the-task-list/#in-the-channel)** — si quelqu'un a modifié une tâche que tu as modifiée aussi, ou a ajouté, retiré ou réécrit des tâches, TTM dit qui a mis à jour la liste et demande : **Écraser**, **Recharger** ou **Annuler**.
+- **[Cloner s'ouvre dans un message rien que pour toi](/docs/the-task-list/#clone-options)** — le salon, les cases et les rappels du clone sont dans un message que toi seul peux voir. Avant, ils prenaient la place des boutons de la liste, pour tout le monde. Le message montre comment sera le clone et change à chaque clic.
+- **[Un rappel suit sa tâche](/docs/the-task-list/#when-the-list-changes-while-you-edit-it)** — si des tâches sont ajoutées ou retirées pendant que tu choisis la date, le rappel va quand même à celle que tu avais choisie.
+- **[L'Activity n'attend plus le salon](/docs/the-task-list/#in-the-activity)** — tu peux y emmener une liste même pendant que quelqu'un la modifie dans le salon. Là, une tâche n'est toujours modifiée que par une personne à la fois, et les autres voient qui c'est.
+- **[Pareil pour les listes de listes](/docs/lists-of-lists/#editing-and-deleting)** — dans le salon, deux personnes peuvent ouvrir **Modifier** en même temps. Si la liste de listes a changé entre-temps, TTM n'enregistre pas, te rend ton texte et la montre telle qu'elle est maintenant.
+- **[Autre a trois sections](/docs/the-task-list/#whats-inside-more)** — **News**, **Guide** et **Actions**. **Déverrouiller** a disparu, parce qu'il n'y a plus rien à déverrouiller.
+- **[Les listes restées verrouillées se rallument](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — une liste qu'une version précédente a laissée verrouillée retrouve ses boutons dès que quelqu'un ouvre **Autre**, ou à son premier changement.
+- **[Les cases écrites comme sur GitHub marchent aussi](/docs/writing-a-list/#tasks-and-subtasks)** — `- [ ]` est maintenant une tâche à faire, comme `- []`. Avant, les crochets restaient dans le texte de la tâche.
 
 ## 2.12.1 — Rappels, Wizz et tâches à partir d'un message, corrigés
 
@@ -195,14 +209,14 @@ Released 2026-11-03
 - **Espace autour des groupes** — une nouvelle option de `/config app` : désactive-la et tes listes perdent les lignes vides au-dessus et en dessous des tâches qui ont des sous-tâches, pour une liste plus compacte. Activée par défaut : voir [Espace autour des groupes](/docs/configuration/#space-around-groups).
 - **[L'apparence des listes est un seul menu déroulant](/docs/configuration/#list-appearance)** — **Astuces**, **Tâches terminées estompées** et **Espace autour des groupes** sont maintenant des options du même menu déroulant de `/config app` : coche celles que tu veux activer.
 - **[Le Guide dit comment cocher une tâche](/docs/the-task-list/#the-check-selector)** — sa première page et la page des boutons de tâche le disent maintenant en gras : pour cocher ou décocher une tâche, tous les boutons de la deuxième rangée doivent être éteints.
-- **[Une liste verrouillée dit qui la modifie](/docs/the-task-list/#when-the-list-is-locked)** — pendant que quelqu'un modifie la liste, sa dernière ligne dit qui, et comment la déverrouiller si elle reste verrouillée : **Autre → Déverrouiller la liste**. Elle prend la place de la ligne d'astuces et s'affiche même avec les astuces masquées.
+- **[Une liste verrouillée dit qui la modifie](/docs/the-task-list/#when-two-people-edit-the-same-list)** — pendant que quelqu'un modifie la liste, sa dernière ligne dit qui, et comment la déverrouiller si elle reste verrouillée : **Autre → Déverrouiller la liste**. Elle prend la place de la ligne d'astuces et s'affiche même avec les astuces masquées.
 
 ## 1.2.1 — Cocher une tâche
 
 Released 2026-11-01
 
 - **[Le menu des tâches dit *Cocher une tâche](/docs/channel-tasks/#the-second-row)*** — quand tous les boutons de tâche sont gris, le menu au-dessus des boutons dit à quoi il sert, au lieu d'afficher le titre de la liste.
-- **[Les formulaires qui verrouillent la liste disent comment la déverrouiller](/docs/troubleshooting/#i-pressed-cancel-and-the-list-stays-locked)** — **Mise à jour groupée** et le formulaire du texte d'une tâche se terminent par une ligne : les fermer avec **Annuler** ou la ✕ laisse la liste verrouillée, et **Autre → Déverrouiller la liste** la déverrouille.
+- **[Les formulaires qui verrouillent la liste disent comment la déverrouiller](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — **Mise à jour groupée** et le formulaire du texte d'une tâche se terminent par une ligne : les fermer avec **Annuler** ou la ✕ laisse la liste verrouillée, et **Autre → Déverrouiller la liste** la déverrouille.
 
 ## 1.2.0 — Astuces, barre de progression, liste terminée
 
@@ -246,7 +260,7 @@ La première version de Team Tasks Manager par **bitsplitters**. Ce qu'elle appo
 - **Nettoyer la liste** retire les tâches terminées, après une confirmation qui te dit combien elles sont et ce qui part avec elles : voir [Nettoyer la liste](/docs/the-task-list/#clean-list).
 - **Tout rouvrir** remet toutes les tâches terminées à faire, et peut déplacer les rappels à une nouvelle date : voir [Tout rouvrir](/docs/the-task-list/#reopen-all).
 - **Sceller la liste** garde une liste terminée dans le salon comme compte rendu, sans boutons, et **Supprimer la liste** la retire définitivement : voir [Ce qu'il y a dans Autre](/docs/the-task-list/#whats-inside-more).
-- **Déverrouiller la liste** — une liste restée verrouillée, parce que quelqu'un a fermé un formulaire avec la ✕, se déverrouille depuis **Autre** : voir [Quand la liste est verrouillée](/docs/the-task-list/#when-the-list-is-locked).
+- **Déverrouiller la liste** — une liste restée verrouillée, parce que quelqu'un a fermé un formulaire avec la ✕, se déverrouille depuis **Autre** : voir [Quand deux personnes modifient la même liste](/docs/the-task-list/#when-two-people-edit-the-same-list).
 - **Propriétaires** — le propriétaire d'une tâche peut être une personne, un rôle, ou plusieurs personnes qui partagent un rôle que TTM crée (Premium) : voir [Propriétaires et tags](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 - **[Seul le propriétaire coche une tâche](/docs/core-concepts/#who-can-tick-a-task)** — ou un membre du rôle propriétaire, ou celui qui a *Gérer les messages* sur le salon.
 - **[Toutes les erreurs d'une mise à jour groupée d'un coup](/docs/writing-a-list/#when-the-text-cant-be-saved)** — quand une mise à jour groupée ne peut pas être enregistrée, un seul message liste tous les problèmes.

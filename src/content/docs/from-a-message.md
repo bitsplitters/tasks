@@ -68,7 +68,6 @@ TTM tells you why, in a message only you can see:
 - **The message has no text**, only an image, an embed or a sticker.
 - **The message is a TTM list.** A list can't become a task.
 - **The list is full**: there's no room for another task.
-- **Someone else is editing the list.** Try again when they're done.
 - **The list is open in the Activity.** Add the task there, or try again later.
 - **The list isn't there any more**: it was deleted or sealed after the menu showed it.
 - **The menu has expired.** It lasts 15 minutes: use **Add to a list** on the message again.

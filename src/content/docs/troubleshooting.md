@@ -21,15 +21,19 @@ Check these points, in this order:
 
 - **A button in the second row is blue or red.** Click it until it's off. While a button is active, picking a task applies that button's action. See [The check selector](/docs/the-task-list/#the-check-selector).
 - **The task has an owner.** Only the owner, the members of the owner role and whoever has *Manage messages* on the channel can tick it. See [Who can tick a task](/docs/core-concepts/#who-can-tick-a-task).
-- **The menu is disabled.** Someone is editing the list, so it is locked: see [I pressed Cancel and the list stays locked](#i-pressed-cancel-and-the-list-stays-locked) below.
+- **The menu is disabled.** An earlier version of TTM left the list locked: see [The buttons under the list are off](#the-buttons-under-the-list-are-off) below.
 - **The bot says *You're not allowed to use this feature on this server*.** Your server has synced its permissions, and the list is read-only for you. Ask an admin, and see [Sync permissions](/docs/configuration/#sync-permissions).
 - **The beta is over and your server is on the Free plan.** When all the places of your plan are taken, a list outside them refuses the tick.
 
   A list created during the beta is the exception: its tasks can still be ticked. See [How the three places work](/docs/premium/#how-the-three-places-work) and [What a beta list keeps](/docs/beta/#what-a-beta-list-keeps).
 
-### I pressed Cancel and the list stays locked
+### The buttons under the list are off
 
-TTM locks a list while someone edits it, and closing the form with **Cancel** or the ✕ doesn't unlock it, because Discord doesn't tell the bot. Anyone can unlock it: open **More** under the list and press **Unlock** <img class="inline-ic" src="/icons/unlock.png" alt="" />. See [When the list is locked](/docs/the-task-list/#when-the-list-is-locked).
+TTM used to lock a list in the channel while someone edited it. It doesn't any more, but a list locked back then can still have its buttons off. Open **More** <img class="inline-ic" src="/icons/other.png" alt="" /> under it, and they turn back on. The first change to the list does the same.
+
+If the controls of a clone are under the list instead of its buttons, press any of them: the buttons come back.
+
+How it works now: [When two people edit the same list](/docs/the-task-list/#when-two-people-edit-the-same-list).
 
 ### My tags or owner didn't save
 
@@ -62,7 +66,7 @@ The data of the list is still in TTM, and its reminders keep arriving. Run `/con
 Check these points, in this order:
 
 - **The first button under the list is still Clone list.** The list was posted before the Activity arrived: it gets the Activity button the next time it changes.
-- **The Activity button is off.** Someone is editing the list in the channel. The button turns on when the list is unlocked: see [When the list is locked](/docs/the-task-list/#when-the-list-is-locked).
+- **The Activity button is off.** An earlier version of TTM left the list locked: see [The buttons under the list are off](#the-buttons-under-the-list-are-off).
 - **The bot says you need *Use Activities*.** It is a Discord permission on the channel, and a server administrator enables it for you in the channel's *Permissions*.
 - **The bot says *I can't see the Activity yet*.** Your Discord app may not support the Activity. Update it, or try another device.
 

@@ -1,10 +1,24 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: e72cbadcd325
+fonte: 706c8aa7a51b
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
+
+## 2.13.0 — No canal a lista não é mais bloqueada
+
+Released 2026-12-28
+
+- **[A lista continua acesa enquanto alguém a edita](/docs/the-task-list/#when-two-people-edit-the-same-list)** — no canal, **Atualização em bloco**, um lembrete e **Clonar** não bloqueiam mais a lista: todos continuam marcando tarefas e usando todos os botões. Quando você salva a **Atualização em bloco**, as marcações, os proprietários, as tags, os lembretes e os webhooks que mudaram nesse meio-tempo ficam, junto com o seu texto. Antes, a lista apagava para todos até alguém salvar ou pressionar **Desbloquear**.
+- **[Você só escolhe quando duas mudanças se chocam](/docs/the-task-list/#in-the-channel)** — se alguém mudou uma tarefa que você também mudou, ou adicionou, removeu ou reescreveu tarefas, o TTM diz quem atualizou a lista e pergunta: **Sobrescrever**, **Recarregar** ou **Cancelar**.
+- **[Clonar abre em uma mensagem só para você](/docs/the-task-list/#clone-options)** — o canal, as marcações e os lembretes da cópia ficam em uma mensagem que só você vê. Antes eles ocupavam o lugar dos botões da lista, para todos. A mensagem mostra como a cópia vai ficar e muda a cada clique.
+- **[Um lembrete segue a tarefa dele](/docs/the-task-list/#when-the-list-changes-while-you-edit-it)** — se tarefas forem adicionadas ou removidas enquanto você escolhe a data, o lembrete vai mesmo assim para a que você escolheu.
+- **[A Activity não espera o canal](/docs/the-task-list/#in-the-activity)** — você pode levar uma lista para lá mesmo enquanto alguém a edita no canal. Lá dentro, cada tarefa continua sendo editada por uma pessoa de cada vez, e os outros veem quem é.
+- **[O mesmo para as listas de listas](/docs/lists-of-lists/#editing-and-deleting)** — no canal, duas pessoas podem abrir **Editar** ao mesmo tempo. Se nesse meio-tempo a lista de listas mudou, o TTM não salva, devolve o seu texto e mostra como ela está agora.
+- **[Mais tem três seções](/docs/the-task-list/#whats-inside-more)** — **News**, **Guia** e **Ações**. **Desbloquear** não existe mais, porque não resta nada para desbloquear.
+- **[As listas que ficaram bloqueadas voltam a acender](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — uma lista que uma versão anterior deixou bloqueada recupera os botões assim que alguém abre **Mais**, ou na primeira mudança.
+- **[Caixas escritas como no GitHub também valem](/docs/writing-a-list/#tasks-and-subtasks)** — `- [ ]` agora é uma tarefa a fazer, como `- []`. Antes, os colchetes ficavam no texto da tarefa.
 
 ## 2.12.1 — Lembretes, chamadas de atenção e tarefas de uma mensagem, corrigidos
 
@@ -195,14 +209,14 @@ Released 2026-11-03
 - **Espaço entre grupos** — uma nova opção do `/config app`: desligue-a e as suas listas perdem as linhas em branco acima e abaixo das tarefas que têm subtarefas, para uma lista mais compacta. Ligada por padrão: veja [Espaço entre grupos](/docs/configuration/#space-around-groups).
 - **[A aparência da lista é um só menu suspenso](/docs/configuration/#list-appearance)** — **Dicas**, **Tarefas concluídas atenuadas** e **Espaço entre grupos** agora são opções do mesmo menu suspenso no `/config app`: marque as que você quer ligadas.
 - **[O Guia diz como marcar uma tarefa](/docs/the-task-list/#the-check-selector)** — a primeira página dele e a página dos botões da tarefa agora dizem isso em negrito: para marcar ou desmarcar uma tarefa, todos os botões da segunda linha precisam estar desligados.
-- **[Uma lista bloqueada diz quem a está editando](/docs/the-task-list/#when-the-list-is-locked)** — enquanto alguém edita a lista, a última linha dela diz quem, e como desbloqueá-la se ela continuar bloqueada: **Mais → Desbloquear lista**. Ela ocupa o lugar da linha de Dicas e aparece mesmo com as Dicas ocultas.
+- **[Uma lista bloqueada diz quem a está editando](/docs/the-task-list/#when-two-people-edit-the-same-list)** — enquanto alguém edita a lista, a última linha dela diz quem, e como desbloqueá-la se ela continuar bloqueada: **Mais → Desbloquear lista**. Ela ocupa o lugar da linha de Dicas e aparece mesmo com as Dicas ocultas.
 
 ## 1.2.1 — Marcar uma tarefa
 
 Released 2026-11-01
 
 - **[O menu de tarefas diz *Marcar tarefa](/docs/channel-tasks/#the-second-row)*** — com todos os botões de tarefa em cinza, o menu acima dos botões diz para que serve, em vez de mostrar o título da lista.
-- **[Os formulários que bloqueiam a lista dizem como desbloqueá-la](/docs/troubleshooting/#i-pressed-cancel-and-the-list-stays-locked)** — a **Atualização em bloco** e o formulário do texto de uma tarefa terminam com uma linha: fechá-los com **Cancelar** ou com o ✕ deixa a lista bloqueada, e **Mais → Desbloquear lista** a desbloqueia.
+- **[Os formulários que bloqueiam a lista dizem como desbloqueá-la](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — a **Atualização em bloco** e o formulário do texto de uma tarefa terminam com uma linha: fechá-los com **Cancelar** ou com o ✕ deixa a lista bloqueada, e **Mais → Desbloquear lista** a desbloqueia.
 
 ## 1.2.0 — Dicas, barra de progresso, lista concluída
 
@@ -246,7 +260,7 @@ A primeira versão do Team Tasks Manager da **bitsplitters**. O que ela traz:
 - **Limpar lista** remove as tarefas concluídas, depois de uma confirmação que diz quantas são e o que vai junto: veja [Limpar lista](/docs/the-task-list/#clean-list).
 - **Reabrir tudo** traz de volta para pendentes todas as tarefas concluídas e pode mover os lembretes para uma nova data: veja [Reabrir tudo](/docs/the-task-list/#reopen-all).
 - **Selar lista** mantém uma lista terminada no canal como registro, sem botões, e **Excluir lista** a remove de vez: veja [O que há dentro de Mais](/docs/the-task-list/#whats-inside-more).
-- **Desbloquear lista** — uma lista que ficou bloqueada, porque alguém fechou um formulário com o ✕, é desbloqueada em **Mais**: veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+- **Desbloquear lista** — uma lista que ficou bloqueada, porque alguém fechou um formulário com o ✕, é desbloqueada em **Mais**: veja [Quando duas pessoas editam a mesma lista](/docs/the-task-list/#when-two-people-edit-the-same-list).
 - **Proprietários** — o proprietário de uma tarefa pode ser uma pessoa, um cargo ou várias pessoas que compartilham um cargo que o TTM cria (Premium): veja [Proprietários e tags](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 - **[Só o proprietário marca uma tarefa](/docs/core-concepts/#who-can-tick-a-task)** — ou um membro do cargo proprietário, ou quem tem *Gerenciar mensagens* no canal.
 - **[Todos os erros da atualização em bloco de uma vez](/docs/writing-a-list/#when-the-text-cant-be-saved)** — quando uma atualização em bloco não pode ser salva, uma mensagem lista todos os problemas.

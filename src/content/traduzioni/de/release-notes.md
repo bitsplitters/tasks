@@ -1,10 +1,24 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: e72cbadcd325
+fonte: 706c8aa7a51b
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
+
+## 2.13.0 — Im Kanal wird die Liste nicht mehr gesperrt
+
+Released 2026-12-28
+
+- **[Die Liste bleibt an, während jemand sie bearbeitet](/docs/the-task-list/#when-two-people-edit-the-same-list)** — im Kanal sperren **Sammelbearbeitung**, eine Erinnerung und **Klonen** die Liste nicht mehr: Alle haken weiter Aufgaben ab und nutzen jeden Button. Wenn du die **Sammelbearbeitung** speicherst, bleiben die Haken, Besitzer, Tags, Erinnerungen und Webhooks, die sich in der Zwischenzeit geändert haben, zusammen mit deinem Text erhalten. Vorher ging die Liste für alle aus, bis jemand speicherte oder **Entsperren** drückte.
+- **[Du entscheidest nur, wenn sich zwei Änderungen widersprechen](/docs/the-task-list/#in-the-channel)** — hat jemand eine Aufgabe geändert, die du auch geändert hast, oder Aufgaben hinzugefügt, entfernt oder umgeschrieben, sagt TTM, wer die Liste aktualisiert hat, und fragt: **Überschreiben**, **Neu laden** oder **Abbrechen**.
+- **[Klonen öffnet sich in einer Nachricht nur für dich](/docs/the-task-list/#clone-options)** — der Kanal, die Haken und die Erinnerungen des Klons stehen in einer Nachricht, die nur du sehen kannst. Vorher nahmen sie für alle den Platz der Buttons der Liste ein. Die Nachricht zeigt, wie der Klon wird, und ändert sich mit jedem Klick.
+- **[Eine Erinnerung folgt ihrer Aufgabe](/docs/the-task-list/#when-the-list-changes-while-you-edit-it)** — werden Aufgaben hinzugefügt oder entfernt, während du das Datum wählst, geht die Erinnerung trotzdem an die Aufgabe, die du gewählt hast.
+- **[Die Activity wartet nicht auf den Kanal](/docs/the-task-list/#in-the-activity)** — du kannst eine Liste dorthin bringen, auch während jemand sie im Kanal bearbeitet. Dort ändert weiterhin immer nur eine Person eine Aufgabe, und die anderen sehen, wer es ist.
+- **[Dasselbe für Listen von Listen](/docs/lists-of-lists/#editing-and-deleting)** — im Kanal können zwei Personen **Bearbeiten** gleichzeitig öffnen. Hat sich die Liste von Listen in der Zwischenzeit geändert, speichert TTM nicht, gibt dir deinen Text zurück und zeigt sie, wie sie jetzt ist.
+- **[Mehr hat drei Bereiche](/docs/the-task-list/#whats-inside-more)** — **News**, **Anleitung** und **Aktionen**. **Entsperren** gibt es nicht mehr, weil nichts mehr zu entsperren ist.
+- **[Gesperrt gebliebene Listen gehen wieder an](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — eine Liste, die eine frühere Version gesperrt gelassen hat, bekommt ihre Buttons zurück, sobald jemand **Mehr** öffnet, oder bei ihrer ersten Änderung.
+- **[Auch Kästchen wie auf GitHub gelten](/docs/writing-a-list/#tasks-and-subtasks)** — `- [ ]` ist jetzt eine offene Aufgabe, wie `- []`. Vorher blieben die eckigen Klammern im Text der Aufgabe.
 
 ## 2.12.1 — Erinnerungen, Anstupser und Aufgaben aus einer Nachricht, korrigiert
 
@@ -195,14 +209,14 @@ Released 2026-11-03
 - **Abstand um Gruppen** — eine neue Option von `/config app`: Schalte sie aus, und deine Listen verlieren die Leerzeilen über und unter den Aufgaben mit Unteraufgaben, für eine kompaktere Liste. Standardmäßig an: Siehe [Abstand um Gruppen](/docs/configuration/#space-around-groups).
 - **[Die Darstellung der Listen ist ein Dropdown](/docs/configuration/#list-appearance)** — **Tipps**, **Erledigte Aufgaben abgedunkelt** und **Abstand um Gruppen** sind jetzt Optionen desselben Dropdowns in `/config app`: Hake die an, die du willst.
 - **[Die Anleitung sagt, wie man eine Aufgabe abhakt](/docs/the-task-list/#the-check-selector)** — ihre erste Seite und die Seite der Aufgaben-Buttons sagen es jetzt fett: Um eine Aufgabe abzuhaken oder den Haken zu entfernen, muss jeder Button der zweiten Reihe aus sein.
-- **[Eine gesperrte Liste sagt, wer sie bearbeitet](/docs/the-task-list/#when-the-list-is-locked)** — solange jemand die Liste bearbeitet, sagt ihre letzte Zeile, wer, und wie du sie entsperrst, wenn sie gesperrt bleibt: **Mehr → Liste entsperren**. Sie ersetzt die Tipps-Zeile und erscheint auch bei ausgeblendeten Tipps.
+- **[Eine gesperrte Liste sagt, wer sie bearbeitet](/docs/the-task-list/#when-two-people-edit-the-same-list)** — solange jemand die Liste bearbeitet, sagt ihre letzte Zeile, wer, und wie du sie entsperrst, wenn sie gesperrt bleibt: **Mehr → Liste entsperren**. Sie ersetzt die Tipps-Zeile und erscheint auch bei ausgeblendeten Tipps.
 
 ## 1.2.1 — Eine Aufgabe abhaken
 
 Released 2026-11-01
 
 - **[Das Aufgabenmenü sagt *Aufgabe abhaken](/docs/channel-tasks/#the-second-row)*** — sind alle Aufgaben-Buttons grau, sagt das Menü über den Buttons, wofür es da ist, statt den Titel der Liste zu zeigen.
-- **[Die Formulare, die die Liste sperren, sagen, wie man sie entsperrt](/docs/troubleshooting/#i-pressed-cancel-and-the-list-stays-locked)** — **Sammelbearbeitung** und das Formular für den Text einer Aufgabe enden mit einer Zeile: Schließt du sie mit **Abbrechen** oder dem ✕, bleibt die Liste gesperrt, und **Mehr → Liste entsperren** entsperrt sie.
+- **[Die Formulare, die die Liste sperren, sagen, wie man sie entsperrt](/docs/troubleshooting/#the-buttons-under-the-list-are-off)** — **Sammelbearbeitung** und das Formular für den Text einer Aufgabe enden mit einer Zeile: Schließt du sie mit **Abbrechen** oder dem ✕, bleibt die Liste gesperrt, und **Mehr → Liste entsperren** entsperrt sie.
 
 ## 1.2.0 — Tipps, Fortschrittsbalken, Liste abgeschlossen
 
@@ -246,7 +260,7 @@ Die erste Version von Team Tasks Manager von **bitsplitters**. Was sie bringt:
 - **Liste bereinigen** entfernt die erledigten Aufgaben, nach einer Bestätigung, die dir sagt, wie viele es sind und was mit ihnen geht: Siehe [Liste bereinigen](/docs/the-task-list/#clean-list).
 - **Alle wieder öffnen** bringt jede erledigte Aufgabe zurück auf offen und kann die Erinnerungen auf ein neues Datum verschieben: Siehe [Alle wieder öffnen](/docs/the-task-list/#reopen-all).
 - **Liste versiegeln** hält eine fertige Liste als Protokoll ohne Buttons im Kanal, und **Liste löschen** entfernt sie dauerhaft: Siehe [Was in Mehr steckt](/docs/the-task-list/#whats-inside-more).
-- **Liste entsperren** — eine gesperrte Liste, weil jemand ein Formular mit dem ✕ geschlossen hat, entsperrst du unter **Mehr**: Siehe [Wenn die Liste gesperrt ist](/docs/the-task-list/#when-the-list-is-locked).
+- **Liste entsperren** — eine gesperrte Liste, weil jemand ein Formular mit dem ✕ geschlossen hat, entsperrst du unter **Mehr**: Siehe [Wenn zwei Personen dieselbe Liste bearbeiten](/docs/the-task-list/#when-two-people-edit-the-same-list).
 - **Besitzer** — der Besitzer einer Aufgabe kann eine Person sein, eine Rolle oder mehrere Personen, die sich eine Rolle teilen, die TTM erstellt (Premium): Siehe [Besitzer und Tags](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 - **[Nur der Besitzer hakt eine Aufgabe ab](/docs/core-concepts/#who-can-tick-a-task)** — oder ein Mitglied der Besitzerrolle oder wer im Kanal *Nachrichten verwalten* hat.
 - **[Alle Fehler einer Sammelbearbeitung auf einmal](/docs/writing-a-list/#when-the-text-cant-be-saved)** — lässt sich eine Sammelbearbeitung nicht speichern, listet eine Nachricht alle Probleme auf.

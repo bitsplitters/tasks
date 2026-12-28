@@ -1,7 +1,7 @@
 ---
 title: "Lista de listas en la Activity"
 description: "Ordena una lista de listas arrastrando sus líneas, o crea una desde el inicio del canal."
-fonte: ecd56719dd1f
+fonte: 09ef9c1dbf75
 ---
 
 Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** las reúne en un solo sitio, sueltas o en grupos, con cuánto está hecho en cada una. En la Activity la ordenas sin escribir: arrastras sus líneas a su sitio. Para leerla basta con el mensaje del canal: consulta [Lista de listas en el canal](/docs/lists-of-lists/).
@@ -32,7 +32,7 @@ Con [Tareas y listas completadas atenuadas](/docs/configuration/#completed-tasks
   <img alt="La página de Eventos con el puntero sobre Editar. Luego el editor: el campo Título con Eventos y después una fila por línea, cada una con los seis puntos de su asa a la izquierda y × a la derecha. Torneos, con su nombre en negrita, luego Torneo del sábado y Liga mensual con sangría debajo, y después Premios y patrocinadores. Abajo, dos botones grises con un icono, una carpeta con un más y una hoja con un más, y luego Cancelar y Guardar, que está apagado." />
 </picture>
 
-**Editar** convierte la página en el editor. Una sola persona cada vez ordena una lista de listas, en el canal o en la Activity: los demás la ven en solo lectura, siempre al día, hasta que vuelve a estar libre. **Guardar** redibuja el mensaje del canal; **Cancelar** lo deja como estaba.
+**Editar** convierte la página en el editor. En la Activity, una sola persona cada vez ordena una lista de listas: los demás la ven en solo lectura, siempre al día, hasta que vuelve a estar libre. **Guardar** redibuja el mensaje del canal; **Cancelar** lo deja como estaba.
 
 ## Ordenarla
 
@@ -77,9 +77,11 @@ El mensaje del canal espera a **Actualizar**: consulta [No se actualiza sola](/d
 
 ### Quién la está editando
 
-Quien abre una lista de listas libre desde **Activity** bajo su mensaje, o pulsa **Editar**, se la queda. Los demás ven sus líneas en solo lectura, con *Marco la está editando* debajo. Mientras tanto, el mensaje del canal mantiene sus líneas y enlaces, con solo **Entrar en la Activity** debajo, y su última línea dice *En edición en la Activity: Marco*. Una lista de listas que se está editando en el canal se ve en el inicio, pero no se abre.
+Quien abre una lista de listas libre desde **Activity** bajo su mensaje, o pulsa **Editar**, se la queda. Los demás ven sus líneas en solo lectura, con *Marco la está editando* debajo. Mientras tanto, el mensaje del canal mantiene sus líneas y enlaces, con solo **Entrar en la Activity** debajo, y su última línea dice *En edición en la Activity: Marco*.
 
-Cuando la lista de listas vuelve a estar libre, **Editar** se enciende para todos los que la miran: el primero que lo pulsa se la queda. El turno termina con **Guardar** o **Cancelar**, tras 30 segundos sin tocar nada (a los 20 llega un aviso), o cuando la conexión se cae y no vuelve en 30 segundos. Este bloqueo no tiene **Desbloquear**: termina solo. Quien termina se queda en la lista de listas, e **Inicio** <img class="inline-ic" src="/icons/home.png" alt="" /> vuelve al inicio.
+Cuando la lista de listas vuelve a estar libre, **Editar** se enciende para todos los que la miran: el primero que lo pulsa se la queda. El turno termina con **Guardar** o **Cancelar**, tras 30 segundos sin tocar nada (a los 20 llega un aviso), o cuando la conexión se cae y no vuelve en 30 segundos. Quien termina se queda en la lista de listas, e **Inicio** <img class="inline-ic" src="/icons/home.png" alt="" /> vuelve al inicio.
+
+En el canal no hay turnos: dos personas pueden abrir **Editar** a la vez, y TTM avisa a quien guarda en segundo lugar. Consulta [Editar y eliminar](/docs/lists-of-lists/#editing-and-deleting).
 
 ### Líneas y títulos
 

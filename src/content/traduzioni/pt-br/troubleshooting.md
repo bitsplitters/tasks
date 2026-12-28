@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Perguntas frequentes: respostas rápidas para os problemas mais comuns, cada uma com um link para a página que a explica por completo."
-fonte: 7f3f6c303cf5
+fonte: 44ecb0b479b9
 ---
 
 Encontre abaixo o problema que você está tendo. Cada resposta é curta e leva à página que a explica por completo. Os problemas da lista estão separados por lugar: [no canal](#in-the-channel) e [na Activity](#in-the-activity).
@@ -20,15 +20,19 @@ Confira estes pontos, nesta ordem:
 
 - **Um botão da segunda linha está azul ou vermelho.** Clique nele até ficar desligado. Enquanto um botão está ativo, escolher uma tarefa aplica a ação desse botão. Veja [O seletor de marcação](/docs/the-task-list/#the-check-selector).
 - **A tarefa tem um proprietário.** Só podem marcá-la o proprietário, os membros do cargo proprietário e quem tem *Gerenciar mensagens* no canal. Veja [Quem pode marcar uma tarefa](/docs/core-concepts/#who-can-tick-a-task).
-- **O menu está desativado.** Alguém está editando a lista, então ela está bloqueada: veja [Pressionei Cancelar e a lista continua bloqueada](#i-pressed-cancel-and-the-list-stays-locked) mais abaixo.
+- **O menu está desativado.** Uma versão anterior do TTM deixou a lista bloqueada: veja [Os botões embaixo da lista estão desligados](#the-buttons-under-the-list-are-off) mais abaixo.
 - **O bot diz *Você não tem permissão para usar este recurso neste servidor*.** Seu servidor sincronizou as permissões, e para você a lista é somente leitura. Peça a um administrador e veja [Sincronizar permissões](/docs/configuration/#sync-permissions).
 - **A beta acabou e o seu servidor está no plano Free.** Quando todas as vagas do seu plano estão ocupadas, uma lista fora delas recusa a marcação.
 
   Uma lista criada durante a beta é a exceção: as tarefas dela ainda podem ser marcadas. Veja [Como funcionam as três vagas](/docs/premium/#how-the-three-places-work) e [O que uma lista da beta mantém](/docs/beta/#what-a-beta-list-keeps).
 
-### Pressionei Cancelar e a lista continua bloqueada
+### Os botões embaixo da lista estão desligados
 
-O TTM bloqueia uma lista enquanto alguém a edita, e fechar o formulário com **Cancelar** ou com o ✕ não a desbloqueia, porque o Discord não avisa o bot. Qualquer pessoa pode desbloqueá-la: abra **Mais** embaixo da lista e pressione **Desbloquear** <img class="inline-ic" src="/icons/unlock.png" alt="" />. Veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+Antes, o TTM bloqueava uma lista no canal enquanto alguém a editava. Agora não faz mais isso, mas uma lista bloqueada naquela época ainda pode estar com os botões desligados. Abra **Mais** <img class="inline-ic" src="/icons/other.png" alt="" /> embaixo da lista, e eles ligam de novo. A primeira mudança na lista faz o mesmo.
+
+Se embaixo da lista estão os controles de uma cópia no lugar dos botões dela, pressione qualquer um deles: os botões voltam.
+
+Como funciona agora: [Quando duas pessoas editam a mesma lista](/docs/the-task-list/#when-two-people-edit-the-same-list).
 
 ### Minhas tags ou meu proprietário não foram salvos
 
@@ -61,7 +65,7 @@ Os dados da lista ainda estão no TTM, e os lembretes dela continuam chegando. E
 Confira estes pontos, nesta ordem:
 
 - **O primeiro botão embaixo da lista ainda é Clonar lista.** A lista foi publicada antes de a Activity chegar: ela ganha o botão da Activity na próxima vez que mudar.
-- **O botão da Activity está desligado.** Alguém está editando a lista no canal. O botão liga quando a lista é desbloqueada: veja [Quando a lista está bloqueada](/docs/the-task-list/#when-the-list-is-locked).
+- **O botão da Activity está desligado.** Uma versão anterior do TTM deixou a lista bloqueada: veja [Os botões embaixo da lista estão desligados](#the-buttons-under-the-list-are-off).
 - **O bot diz que você precisa de *Usar atividades*.** É uma permissão do Discord no canal, e um administrador do servidor a ativa para você em *Permissões* do canal.
 - **O bot diz *Ainda não vejo a Activity*.** Seu app do Discord pode não ter suporte à Activity. Atualize-o ou tente outro dispositivo.
 

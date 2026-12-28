@@ -328,24 +328,6 @@ function avvisoDeiTolti(tolti: string[]): Testo | undefined {
 }
 
 /**
- * Il testo nuovo dalla modale del canale (TaskListMdlTask): la prosa di quello scritto, senza i tag, come nel pannello
- * dell'Activity. Uguale a quella di prima non cambia niente; vuota o con un promemoria in mesi non si salva. Owner,
- * promemoria e webhook sono campi del task, e i tag del task tornano in coda: restano. I token tolti, anche i tag
- * scritti, li dice l'avviso, anche quando il testo non cambia.
- */
-export function salvaTesto(stato: Stato, pos: string, scritto: string): Esito {
-  const i = indice(stato, pos);
-  const task = stato.lista.tasks[i];
-  const scritta = prosa(scritto);
-  const nuovo = conITag(scritta, []);
-  const avviso = avvisoDeiTolti([...new Set([...tokenTolti(scritto), ...tokenDeiTag(scritta)])]);
-  if (nuovo === prosaDelTask(task)) return fatto(stato, avviso);
-  const no = rifiutoDelTesto(nuovo);
-  if (no) return rifiuto(no);
-  return fatto(conTask(stato, i, { ...task, testo: conITag(nuovo, tokenDeiTag(task.testo)) }), avviso);
-}
-
-/**
  * Il testo nuovo dal pannello dell'Activity (PannelloDelTask.contenuto). Il campo ha la sola prosa: anche i tag scritti
  * si tolgono, dopo gli altri token; l'avviso li elenca. I tag del task restano, in fondo al testo.
  */
@@ -844,12 +826,10 @@ export function conTuttiRiaperti(stato: Stato, ancora?: Ancora): Stato {
 
 /**
  * Reopen, o il submit di New date (ReopenLogic.riapertura). Il ponte resta aperto sotto la lista, che intanto può
- * cambiare: passata nell'Activity, bloccata (Riapri tutti è spento), senza completati, il bot rifiuta. Altrimenti
- * conTuttiRiaperti.
+ * cambiare: passata nell'Activity o senza completati, il bot rifiuta. Altrimenti conTuttiRiaperti.
  */
 export function riapriConfermato(stato: Stato, ancora?: Ancora): Esito {
   if (stato.inActivity) return rifiuto('tasklist.modal.activity.error');
-  if (stato.bloccata) return rifiuto('tasklist.action.unavailable.error');
   if (!stato.lista.tasks.some((t) => t.fatto)) return rifiuto('tasklist.reopen.none.error');
   return fatto(conTuttiRiaperti(stato, ancora));
 }
@@ -877,22 +857,20 @@ export const idoneo = (task: Task): boolean => task.owner !== undefined && !task
 const PULSANTI = ['activity', 'bulk', 'clean', 'reopen', 'more', 'nudge', 'owner', 'tag', 'reminder', 'webhook'];
 
 /**
- * Ciò che è acceso sotto la lista, coi nomi della scena; `sel` è il selettore dei task. Libera, tutto. Bloccata, solo
- * More: BloccoLista.bloccate spegne ogni pulsante tranne Clona, che con l'Activity accesa sta in More
- * (CreateListUI.getFirstButtonsLine). Nell'Activity, solo Join the Activity: è l'unico pulsante sotto la lista.
+ * Ciò che è acceso sotto la lista, coi nomi della scena; `sel` è il selettore dei task. Nel canale tutto, sempre: dalla
+ * 2.13.0 non c'è niente che blocchi la lista. Nell'Activity, solo Join the Activity: è l'unico pulsante sotto la lista.
  */
 export function pulsantiAccesi(stato: Stato): ReadonlySet<string> {
   if (stato.inActivity) return new Set(['join']);
-  if (stato.bloccata) return new Set(['more']);
   return new Set([...PULSANTI, 'sel']);
 }
 
 /**
  * La lista che entra nell'Activity, da 🚀, da Join the Activity o dal tab della demo. I tab sono la navigazione della
- * demo e funzionano sempre: con la lista bloccata la sbloccano prima, come Unlock.
+ * demo e funzionano sempre.
  */
 export function nellActivity(stato: Stato): Stato {
-  return { ...stato, bloccata: false, inActivity: true };
+  return { ...stato, inActivity: true };
 }
 
 /** La lista che torna nel canale, dal tab della demo: il messaggio ha di nuovo i suoi pulsanti. */

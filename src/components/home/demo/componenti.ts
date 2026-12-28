@@ -111,8 +111,7 @@ export function modaleDellaNuovaData(campi: Campi): Modale {
  * La modale di Modifica in blocco (TaskListMdlEdit.modale) in sola lettura (spec §8.1): l'avviso della demo in cima,
  * «List title» col titolo, la legenda con le regole, «List of activities» col testo della lista nel formato del bot
  * (testoDellaLista), coi nomi al posto dei codici e le date nel fuso di chi guarda. I campi non si scrivono e Submit è
- * spento. Manca la riga del blocco (AvvisoDelBlocco): in sola lettura la lista non si
- * blocca.
+ * spento.
  */
 export function modaleDiModificaInBlocco(stato: Stato): Modale {
   const conId = testoDellaLista(stato.lista);

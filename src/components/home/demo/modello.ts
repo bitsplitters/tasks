@@ -74,7 +74,6 @@ export interface Webhook {
 export interface Stato {
   lista: Lista;
   ruoli: Ruolo[];
-  bloccata: boolean;
   inActivity: boolean;
   /**
    * I trilli mandati dal canale (regole del Trillo, demo/trillo.ts): il task e a chi sono andati, nell'ordine. Il
@@ -195,12 +194,11 @@ export function listaDeiVideo(): Lista {
   return listaDiPartenza(false);
 }
 
-/** La demo all'inizio o dopo «Start over»: nessun ruolo `TTM<n>`, la lista sbloccata nel canale. */
+/** La demo all'inizio o dopo «Start over»: nessun ruolo `TTM<n>`, la lista nel canale. */
 export function statoIniziale(lista: Lista = listaDellaDemo()): Stato {
   return {
     lista,
     ruoli: [{ id: COACHES, nome: delSito('lista.ruolo'), membri: [MIA, LEO], diTtm: false }],
-    bloccata: false,
     inActivity: false,
     trilli: [],
     newsLetta: false,

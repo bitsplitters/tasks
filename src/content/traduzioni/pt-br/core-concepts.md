@@ -1,7 +1,7 @@
 ---
 title: "Conceitos básicos"
 description: "Uma lista em dois lugares, o vocabulário do TTM — tarefas, grupos, proprietários, tags, lembretes — e as permissões que ele pede."
-fonte: 5ebc9755fba9
+fonte: 36831960a489
 ---
 
 Alguns termos aparecem em todo o app. Aprenda-os uma vez e o resto se encaixa.
@@ -18,13 +18,17 @@ Uma lista fica em um lugar de cada vez. Enquanto ela está na Activity, a mensag
 
 O que uma lista pode fazer é igual nos dois lugares: proprietários, tags, lembretes, webhooks, as configurações do seu servidor e os limites do seu plano. O que muda é como você faz.
 
-No canal você usa os menus e botões sob a mensagem. Na Activity você toca na caixa de uma tarefa, ou no texto dela. Estas páginas são divididas do mesmo jeito:
+No canal você usa os menus e botões sob a mensagem. Na Activity você toca na caixa de uma tarefa, ou no texto dela.
+
+Editar em conjunto também muda. No canal a lista nunca é bloqueada: todos continuam usando a lista enquanto você a edita, e quem salva em segundo lugar escolhe o que fica. Na Activity uma pessoa por vez muda uma tarefa, e os outros veem quem é. Veja [Quando duas pessoas editam a mesma lista](/docs/the-task-list/#when-two-people-edit-the-same-list).
+
+Estas páginas são divididas do mesmo jeito:
 
 - **Recursos** — o que cada recurso faz e as regras dele, iguais nos dois lugares.
 - **No canal** — a mensagem da lista, os menus e os botões dela.
 - **Na Activity** — a janela, as caixas e o painel de cada tarefa.
 
-Algumas ações existem só no canal: Clonar, Download, Selar, Excluir, Desbloquear e a importação de um arquivo. Veja [O que fica no canal](/docs/activity/#what-stays-in-the-channel).
+Algumas ações existem só no canal: Clonar, Download, Selar, Excluir e a importação de um arquivo. Veja [O que fica no canal](/docs/activity/#what-stays-in-the-channel).
 
 ## Tarefas, subtarefas e grupos
 

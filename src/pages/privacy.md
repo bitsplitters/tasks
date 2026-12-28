@@ -2,7 +2,7 @@
 layout: ../layouts/Legal.astro
 title: Privacy Policy
 description: What data the Team Tasks Manager Discord bot collects, why, and how it is handled.
-updated: "Last updated: 14 December 2026"
+updated: "Last updated: 28 December 2026"
 ---
 
 This Privacy Policy explains what data the **Team Tasks Manager** bot ("TTM") collects and how we handle it. It applies to the use of the bot on Discord, its Activity included (see [The Activity](#the-activity)), to our Discord community server (see [Our community server](#our-community-server)) and to our websites (see [Our websites](#our-websites)). For your rights under EU data-protection law, see also our [GDPR page](/gdpr/).
@@ -53,6 +53,8 @@ Data is kept while the bot is present and in use in your server.
 **When the bot is removed from a server** we delete its content and operational data: task lists and their tasks, tags, reminders and scheduled reminder events, webhooks and their actions, the activity history, the Activity's records of changes and the records of the roles TTM created — the roles themselves stay in the server, which manages them from then on.
 
 **What we keep** is the minimum needed to run the service and to measure its adoption: the server ID together with the settings configured for it, the dates the bot joined and left, the command-permission settings, subscription records where applicable, and non-identifying usage counters. **No task content is kept.**
+
+**Usage statistics** — the counters per server and the daily totals per server are deleted automatically after **13 months**, whether or not the bot is still there: long enough to compare a month with the same month of the year before. The daily totals per language are not tied to any server or person, so they stay.
 
 **Operational logs** — to diagnose faults, the bot writes technical logs on the server where it runs. At the logging level used in production these do **not** contain the text of your tasks or your list titles; they can contain Discord identifiers, for example the user ID involved in an error. Logs are deleted automatically after **30 days**.
 

@@ -1,7 +1,7 @@
 ---
 title: "Editar una tarea en el canal"
 description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: ca162cb41e2e
+fonte: 7acf8e8a1b98
 ---
 
 La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -109,7 +109,7 @@ Haz clic en **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt=
 | **Hora** | `HH:mm`, 24 horas | p. ej. `15:30` |
 | **Zona horaria** | un nombre de zona oficial | rellenada con *tu* zona (hasta que elijas una con `/my timezone`, la de tu idioma de Discord, o la del servidor) |
 
-Todo llega rellenado con **diez minutos a partir de ahora**. Envíalo, y la tarea muestra la hora programada. Mientras el formulario está abierto, la lista queda bloqueada para los demás. Quién recibe el recordatorio y la zona horaria: consulta [Recordatorios](/docs/reminders/#the-rules).
+Todo llega rellenado con **diez minutos a partir de ahora**. Envíalo, y la tarea muestra la hora programada. Mientras el formulario está abierto, los demás siguen usando la lista. Quién recibe el recordatorio y la zona horaria: consulta [Recordatorios](/docs/reminders/#the-rules).
 
 ### Editar o quitar
 
@@ -119,7 +119,7 @@ Todo llega rellenado con **diez minutos a partir de ahora**. Envíalo, y la tare
   - la misma fecha y recurrencia que ya tiene el recordatorio no cambian nada: TTM te lo dice, y no envía ninguna notificación.
 - **Quitar** — haz clic en **Recordatorio** hasta que se ponga **rojo** (modo eliminación) y elige la tarea. El recordatorio se quita.
 
-<div class="callout"><div class="callout-t">Cerrar un formulario no es cancelar</div>Un formulario cerrado con la ✕ deja la lista bloqueada. Usa <strong>Cancelar</strong> en la <a href="#the-summary-card">tarjeta resumen</a> cuando esté; si no, mira <a href="/docs/the-task-list/#when-the-list-is-locked">Cuando la lista está bloqueada</a>.</div>
+<div class="callout"><div class="callout-t">¿Has cambiado de idea?</div>Cierra el formulario con <strong>Cancelar</strong> o con la ✕: no se guarda nada, y la lista se queda como estaba. Para empezar de nuevo, haz clic en <strong>Recordatorio</strong> y elige la tarea.</div>
 
 ## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
@@ -195,7 +195,7 @@ Con los [recordatorios recurrentes](/docs/reminders/#repeating-reminders) activa
 | **Guardar** | Guarda el recordatorio exactamente como lo muestra la tarjeta. Cuando editas un recordatorio existente, se activa cuando cambias algo. |
 | **Editar fecha** | Vuelve a abrir **Cuándo**, rellenado con los valores actuales. |
 | **Editar recurrencia** | Abre el formulario de repetición, con sus tres menús: consulta [Los campos de la repetición](/docs/reminders/#the-repetition-fields). Para un recordatorio único se abre en 2 veces, cada 1 día. Con **1 vez** el recordatorio sigue siendo único. |
-| **Cancelar** | Descarta todo — la lista se desbloquea. |
+| **Cancelar** | Descarta todo: la tarea se queda como estaba. |
 
 <div class="callout"><div class="callout-t">No se guarda nada hasta que pulsas Guardar</div>Editar la fecha o la recurrencia solo actualiza la tarjeta. Puedes cambiarlas tantas veces como necesites, y <strong>Cancelar</strong> cancela de verdad.</div>
 

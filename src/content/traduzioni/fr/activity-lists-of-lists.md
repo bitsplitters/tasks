@@ -1,7 +1,7 @@
 ---
 title: "Liste de listes dans l'Activity"
 description: "Organise une liste de listes en faisant glisser ses lignes, ou crées-en une depuis l'accueil du salon."
-fonte: ecd56719dd1f
+fonte: 09ef9c1dbf75
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** les rassemble en un seul endroit, seules ou en groupes, avec l'avancement de chacune. Dans l'Activity, tu l'organises sans rien écrire : tu fais glisser ses lignes à leur place. Pour la lire, le message du salon suffit : voir [Liste de listes dans le salon](/docs/lists-of-lists/).
@@ -32,7 +32,7 @@ Avec [Tâches et listes terminées estompées](/docs/configuration/#completed-ta
   <img alt="La page d'Événements avec le pointeur sur Modifier. Puis l'éditeur : le champ Titre avec Événements, puis une ligne par élément, chacune avec les six points de sa poignée à gauche et × à droite. Tournois, avec son nom en gras, puis Tournoi du samedi et Ligue mensuelle en retrait dessous, puis Lots et sponsors. En bas, deux boutons gris avec une icône, un dossier avec un plus et une feuille avec un plus, puis Annuler et Enregistrer, qui est éteint." />
 </picture>
 
-**Modifier** transforme la page en éditeur. Une seule personne à la fois organise une liste de listes, dans le salon ou dans l'Activity : les autres la voient en lecture seule, toujours à jour, jusqu'à ce qu'elle soit de nouveau libre. **Enregistrer** redessine le message dans le salon ; **Annuler** le laisse tel qu'il était.
+**Modifier** transforme la page en éditeur. Dans l'Activity, une seule personne à la fois organise une liste de listes : les autres la voient en lecture seule, toujours à jour, jusqu'à ce qu'elle soit de nouveau libre. **Enregistrer** redessine le message dans le salon ; **Annuler** le laisse tel qu'il était.
 
 ## L'organiser
 
@@ -77,9 +77,11 @@ Le message du salon attend **Actualiser** : voir [Elle ne se met pas à jour to
 
 ### Qui est en train de modifier
 
-Qui ouvre une liste de listes libre depuis **Activity** sous son message, ou appuie sur **Modifier**, la prend. Les autres voient ses lignes en lecture seule, avec *En cours de modification par Marco* dessous. Pendant ce temps, le message du salon garde ses lignes et ses liens, avec seulement **Rejoindre l'Activity** dessous, et sa dernière ligne dit *En cours de modification dans l'Activity : Marco*. Une liste de listes en cours de modification dans le salon s'affiche dans l'accueil, mais ne s'ouvre pas.
+Qui ouvre une liste de listes libre depuis **Activity** sous son message, ou appuie sur **Modifier**, la prend. Les autres voient ses lignes en lecture seule, avec *En cours de modification par Marco* dessous. Pendant ce temps, le message du salon garde ses lignes et ses liens, avec seulement **Rejoindre l'Activity** dessous, et sa dernière ligne dit *En cours de modification dans l'Activity : Marco*.
 
-Quand la liste de listes est de nouveau libre, **Modifier** s'allume pour tous ceux qui la regardent : le premier qui appuie dessus la prend. Le tour se termine avec **Enregistrer** ou **Annuler**, après 30 secondes sans toucher à rien (un avertissement arrive à 20), ou quand la connexion tombe et ne revient pas dans les 30 secondes. Ce verrou n'a pas de **Déverrouiller** : il se lève tout seul. Qui a fini reste sur la liste de listes, et **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" /> ramène à l'accueil.
+Quand la liste de listes est de nouveau libre, **Modifier** s'allume pour tous ceux qui la regardent : le premier qui appuie dessus la prend. Le tour se termine avec **Enregistrer** ou **Annuler**, après 30 secondes sans toucher à rien (un avertissement arrive à 20), ou quand la connexion tombe et ne revient pas dans les 30 secondes. Qui a fini reste sur la liste de listes, et **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" /> ramène à l'accueil.
+
+Dans le salon, personne n'attend son tour : deux personnes peuvent ouvrir **Modifier** en même temps, et TTM prévient celle qui enregistre en second. Voir [Modifier et supprimer](/docs/lists-of-lists/#editing-and-deleting).
 
 ### Lignes et titres
 
