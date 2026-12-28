@@ -2,7 +2,7 @@
 title: L'Activity
 seoTitle: "Una to-do list come Activity di Discord"
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: 78aa7cb8b30b
+fonte: 523ecc4b6103
 ---
 
 L'**Activity** apre una lista in una finestra dentro Discord, su desktop e su mobile. Più persone ci lavorano insieme (una alla volta sullo stesso task) e vedono ogni modifica in tempo reale. Quando l'ultima esce, la lista torna nel suo canale con un riepilogo di ciò che è cambiato. Parla la lingua del tuo Discord se TTM la supporta, altrimenti l'inglese.
@@ -86,12 +86,14 @@ Un amministratore può comunque **Eliminare**, **Sigillare** o **Rigenerare** un
 ## Le tue impostazioni
 
 <picture class="screen-steps" data-schermata="activity-settings">
-  <img alt="La lista nell'Activity, col puntatore sull'ingranaggio, in alto a destra. Poi la finestra Impostazioni. Sotto Per te, ovunque c'è Fuso orario sul fuso di Roma, UTC+1, con Scelto da te: vale anche nel canale e in ogni server. Accanto c'è Togli il mio fuso. Sotto Su questo dispositivo ci sono Dimensione del testo e Tema su Come Discord, Righe distanziate con l'interruttore spento, poi Valgono solo per te, su questo dispositivo. In fondo c'è Chiudi." />
+  <img alt="La lista nell'Activity, col puntatore sull'ingranaggio, in alto a destra. Poi la finestra Impostazioni. Sotto Per te, ovunque c'è Fuso orario sul fuso di Roma, UTC+1, con Scelto da te: vale anche nel canale e in ogni server. Accanto c'è Togli il mio fuso. Sotto Su questo dispositivo ci sono Dimensione del testo e Tema su Come Discord, Righe distanziate e Ricordami su questo dispositivo con l'interruttore spento, il secondo col motivo per cui TTM lo chiede, poi Valgono solo per te, su questo dispositivo. In fondo c'è Chiudi." />
 </picture>
 
 L'ingranaggio in alto a destra ha due gruppi. Sotto **Per te, ovunque**, **Fuso orario** è il tuo fuso orario, lo stesso di [/my timezone](/docs/my-timezone/): TTM te lo propone nel canale e in ogni server e **Togli il mio fuso** lo dimentica.
 
 Sotto **Su questo dispositivo**, **Dimensione del testo**, **Tema** e **Righe distanziate**, più spazio per toccare su un telefono, valgono solo per te, su quel dispositivo.
+
+**Ricordami su questo dispositivo** è spento finché non lo accendi tu. A ogni apertura dell'Activity, TTM chiede a Discord chi sei e tu aspetti. Se lo accendi, il tuo dispositivo conserva l'accesso che Discord dà a TTM, al massimo per 7 giorni. La volta dopo apri più in fretta: dal telefono, circa 1 secondo invece di 5. L'Activity te lo chiede una volta, in fondo alla home o alla lista. Qui puoi cambiare idea quando vuoi.
 
 ## Limiti e casi particolari
 

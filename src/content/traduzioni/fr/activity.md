@@ -2,7 +2,7 @@
 title: "L'Activity"
 seoTitle: "Une liste de tâches en Activity Discord"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 78aa7cb8b30b
+fonte: 523ecc4b6103
 ---
 
 L'**Activity** ouvre une liste dans une fenêtre à l'intérieur de Discord, sur ordinateur et sur mobile. Plusieurs personnes travaillent dessus en même temps, une seule à la fois sur la même tâche, et voient chaque changement en direct. Quand la dernière personne part, la liste retourne dans son salon avec un récapitulatif de ce qui a changé. Elle parle la langue de ton Discord si TTM la parle, l'anglais sinon.
@@ -86,12 +86,14 @@ Un administrateur peut quand même **Supprimer**, **Sceller** ou **Régénérer*
 ## Tes réglages
 
 <picture class="screen-steps" data-schermata="activity-settings">
-  <img alt="La liste dans l'Activity, avec le pointeur sur l'engrenage, en haut à droite. Puis la fenêtre Paramètres. Sous Pour toi, partout, Fuseau horaire est sur le fuseau de Rome, UTC+1, avec Choisi par toi : il vaut aussi dans le salon et sur tous les serveurs, et Retirer mon fuseau à côté. Sous Sur cet appareil, Taille du texte et Thème sont sur Comme Discord, Lignes espacées est désactivé, puis Seulement pour toi, sur cet appareil. En bas, Fermer." />
+  <img alt="La liste dans l'Activity, avec le pointeur sur l'engrenage, en haut à droite. Puis la fenêtre Paramètres. Sous Pour toi, partout, Fuseau horaire est sur le fuseau de Rome, UTC+1, avec Choisi par toi : il vaut aussi dans le salon et sur tous les serveurs, et Retirer mon fuseau à côté. Sous Sur cet appareil, Taille du texte et Thème sont sur Comme Discord, Lignes espacées est désactivé, tout comme Se souvenir de moi sur cet appareil, avec la raison pour laquelle TTM le demande, puis Seulement pour toi, sur cet appareil. En bas, Fermer." />
 </picture>
 
 L'engrenage en haut à droite a deux groupes. Sous **Pour toi, partout**, **Fuseau horaire** est ton fuseau horaire, le même que [/my timezone](/docs/my-timezone/) : TTM le propose dans le salon et sur tous les serveurs aussi, et **Retirer mon fuseau** l'oublie.
 
 Sous **Sur cet appareil**, **Taille du texte**, **Thème** et **Lignes espacées**, plus de place pour toucher sur un téléphone, ne s'appliquent qu'à toi, sur cet appareil.
+
+**Se souvenir de moi sur cet appareil** est désactivé tant que tu ne l'actives pas. À chaque ouverture de l'Activity, TTM demande à Discord qui tu es et tu attends. Si tu l'actives, ton appareil garde l'accès que Discord donne à TTM, 7 jours au maximum, et l'ouverture suivante est plus rapide : sur un téléphone, environ 1 seconde au lieu de 5. L'Activity te le demande une fois, en bas de l'accueil ou de la liste. Tu peux changer d'avis ici à tout moment.
 
 ## Limites et cas particuliers
 

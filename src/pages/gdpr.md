@@ -2,7 +2,7 @@
 layout: ../layouts/Legal.astro
 title: "GDPR & Your Data Rights"
 description: How Team Tasks Manager complies with the EU General Data Protection Regulation.
-updated: "Last updated: 1 December 2026"
+updated: "Last updated: 28 December 2026"
 ---
 
 Because **bitsplitters** operates in the European Union, the use of **Team Tasks Manager** ("TTM") is subject to the **General Data Protection Regulation (GDPR)**. This page explains the legal basis for processing and the rights you have. It complements our [Privacy Policy](/privacy/), which lists exactly what data we handle.
@@ -14,6 +14,7 @@ Because **bitsplitters** operates in the European Union, the use of **Team Tasks
 ## Legal basis for processing (Art. 6 GDPR)
 
 - **Performance of the service (Art. 6(1)(b))** — for you, when you add the bot or use it. Most data (Discord IDs, task content, reminders, configuration, webhooks, the sign-in to the [Activity](/privacy/#the-activity) and its records) is processed because it is necessary to provide the functionality you request.
+- **Consent (Art. 6(1)(a))** — for the access Discord gives the [Activity](/privacy/#the-activity), kept on your device only if you turn on **Remember me on this device**. You withdraw it by turning it off.
 - **Legitimate interest (Art. 6(1)(f))** — for the people who appear in a list without using the bot themselves, for example an owner chosen by someone else or a member mentioned in a task. The interest is the team's: organising its work in its own server. Those people can object, and can ask the server's admins to remove them.
 - **Legitimate interest (Art. 6(1)(f))** — also for keeping the bot reliable and safe: usage statistics, technical logs, error reports and backups. The same basis covers our community server, with its moderation and support tickets (see [Our community server](/privacy/#our-community-server)), and our websites (see [Our websites](/privacy/#our-websites)). We have weighed these interests against your rights, and you can object to any of them.
 - **Legal obligation (Art. 6(1)(c))** — for answering your requests to exercise your rights and your reports of illegal content (Digital Services Act). Other emails we answer as part of the service or on our legitimate interest in replying.
@@ -32,7 +33,7 @@ Under the GDPR you have the right to:
 - **Objection** — object to processing based on legitimate interest.
 - **Withdraw consent** — where processing is based on consent, withdraw it at any time.
 
-Much of your data is also directly under your control inside Discord: editing or deleting tasks, reminders, webhooks and configuration removes them; **deleting a list** (the *Delete list* button in its *More* panel, or `/config lists`) removes that list with its tasks, reminders and history, and **sealing** it (*Seal list*, same panel) does the same while leaving its message in the channel; and **removing the bot from a server** deletes the lists, tasks, reminders, webhooks and history it holds, and the records of the roles it created for tasks owned by several people (the roles stay in the server). A few server-level records are kept — see [Retention](/privacy/#retention) in the Privacy Policy for the exact list, and for the data stored against your Discord user ID (your personal time zone, your direct-message channel with the bot, whether you have learned the second row and the news you have read), which removing the bot does not touch and which we delete on request. Your personal time zone you can also delete yourself, with **Remove my time zone** in `/my timezone` or in the gear of the Activity.
+Much of your data is also directly under your control inside Discord: editing or deleting tasks, reminders, webhooks and configuration removes them; **deleting a list** (the *Delete list* button in its *More* panel, or `/config lists`) removes that list with its tasks, reminders and history, and **sealing** it (*Seal list*, same panel) does the same while leaving its message in the channel; and **removing the bot from a server** deletes the lists, lists of lists, tasks, reminders, webhooks and history it holds, and the records of the roles it created for tasks owned by several people (the roles stay in the server). A few server-level records are kept — see [Retention](/privacy/#retention) in the Privacy Policy for the exact list, and for the data stored against your Discord user ID (your personal time zone, your direct-message channel with the bot, whether you have learned the second row and the news you have read), which removing the bot does not touch and which we delete on request. Your personal time zone you can also delete yourself, with **Remove my time zone** in `/my timezone` or in the gear of the Activity.
 
 ## How to exercise your rights
 
@@ -46,7 +47,7 @@ We keep data only as long as needed to provide the service, as described in the 
 
 ## International transfers
 
-The bot, its database and its backups are hosted by **OVHcloud** on a dedicated server in **France (Gravelines data centre)**, within the European Economic Area (EEA). Our email is hosted by OVHcloud in France too. A second copy of the backups is kept in **Italy**, on our own computer.
+The bot, its database and its backups are hosted by **OVHcloud** on a dedicated server in **France (Gravelines data centre)**, within the European Economic Area (EEA). Our email is hosted by OVHcloud in France too. For security and maintenance, two companies of the OVHcloud group, in **Canada** and in the **United Kingdom**, may also work on these services remotely: both countries are covered by an adequacy decision of the European Commission (Art. 45 GDPR). A second copy of the backups is kept in **Italy**, on our own computer.
 
 Some data leaves the EEA through services based in the **United States**:
 

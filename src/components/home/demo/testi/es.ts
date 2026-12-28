@@ -198,6 +198,8 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.settings.theme.discord': 'Igual que Discord',
   'activity.settings.spaced': 'Filas espaciadas',
   'activity.settings.spaced.description': 'Más espacio alrededor de cada tarea: en el móvil se toca más fácilmente.',
+  'activity.settings.remember': 'Recordarme en este dispositivo',
+  'activity.settings.remember.description': 'Cada vez que abres la Activity, TTM le pregunta a Discord quién eres y tú esperas. Si este dispositivo guarda el acceso que nos da Discord, la próxima vez se abre más rápido: en el móvil, en 1 segundo más o menos en lugar de 5. Se queda solo aquí, 7 días como máximo. Puedes quitarlo cuando quieras en Ajustes.',
   'activity.settings.note': '-# Solo para ti, en este dispositivo.',
   'news.voce.stato.daleggere': '● Sin leer',
   'news.voce.stato.letta': '✓ Leída',

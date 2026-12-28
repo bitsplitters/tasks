@@ -88,12 +88,14 @@ An admin can still **Delete**, **Seal** or **Regenerate** a list in the Activity
 ## Your settings
 
 <picture class="screen-steps" data-schermata="activity-settings">
-  <img alt="The list in the Activity, with the pointer on the gear, at the top right. Then the window Settings. Under For you, everywhere, Time zone is set to Rome, UTC+1, with Chosen by you: it applies in the channel and in every server too, and Remove my time zone next to it. Under On this device, Text size and Theme are on Match Discord, Spaced rows is off, then Only for you, on this device. At the bottom, Close." />
+  <img alt="The list in the Activity, with the pointer on the gear, at the top right. Then the window Settings. Under For you, everywhere, Time zone is set to Rome, UTC+1, with Chosen by you: it applies in the channel and in every server too, and Remove my time zone next to it. Under On this device, Text size and Theme are on Match Discord, Spaced rows is off, and so is Remember me on this device, with the reason why TTM asks, then Only for you, on this device. At the bottom, Close." />
 </picture>
 
 The gear at the top right has two groups. Under **For you, everywhere**, **Time zone** is your time zone, the same as [/my timezone](/docs/my-timezone/): TTM proposes it in the channel and in every server too, and **Remove my time zone** forgets it.
 
 Under **On this device**, **Text size**, **Theme** and **Spaced rows**, more room to tap on a phone, apply only to you, on that device.
+
+**Remember me on this device** is off until you turn it on. Each time you open the Activity, TTM asks Discord who you are and you wait. With it on, your device keeps the access Discord gives TTM, for 7 days at most, and the next opening is faster: on a phone, about 1 second instead of 5. The Activity asks you once, at the bottom of the home or of the list. You can change your mind here at any time.
 
 ## Limits and special cases
 

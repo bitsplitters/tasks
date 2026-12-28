@@ -79,6 +79,10 @@ function lingue() {
         for (const nome of nomi.filter((n) => solo.length === 0 || solo.some((s) => n.startsWith(s)))) {
           const box = page.locator(`[data-composto="${nome}"]`);
           const file = path.join(uscita, `${nome}.png`);
+          // Le altre nascoste: una finestra più alta della sua composizione finirebbe nella foto di quella accanto.
+          await page.evaluate((n) => document.querySelectorAll('[data-composto]').forEach((e) => {
+            e.style.visibility = e.dataset.composto === n ? '' : 'hidden';
+          }), nome);
           const png = await box.screenshot({ type: 'png', omitBackground: true });
           await sharp(png).png({ palette: true, quality: 90, effort: 10, compressionLevel: 9 }).toFile(file);
           const { width, height } = await sharp(file).metadata();

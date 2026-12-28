@@ -198,6 +198,8 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.settings.theme.discord': 'Come Discord',
   'activity.settings.spaced': 'Righe distanziate',
   'activity.settings.spaced.description': 'Più spazio attorno a ogni task, per toccarlo meglio dal telefono.',
+  'activity.settings.remember': 'Ricordami su questo dispositivo',
+  'activity.settings.remember.description': 'A ogni apertura dell\'Activity, TTM chiede a Discord chi sei e tu aspetti. Se questo dispositivo conserva l\'accesso che ci dà Discord, la volta dopo apri più in fretta: dal telefono, circa 1 secondo invece di 5. Resta solo qui, al massimo per 7 giorni. Puoi toglierlo quando vuoi dalle Impostazioni.',
   'activity.settings.note': '-# Valgono solo per te, su questo dispositivo.',
   'news.voce.stato.daleggere': '● Da leggere',
   'news.voce.stato.letta': '✓ Letta',

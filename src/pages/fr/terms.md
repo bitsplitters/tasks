@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "Conditions d'utilisation"
 description: "Les conditions qui régissent l'utilisation du bot Discord Team Tasks Manager."
-updated: "Dernière mise à jour : 24 novembre 2026"
-fonte: 8dfbc8dcd850
+updated: "Dernière mise à jour : 28 décembre 2026"
+fonte: 09dfe7b42c18
 ---
 
 Les présentes Conditions d'utilisation (« Conditions ») régissent ton utilisation du bot Discord **Team Tasks Manager** (« TTM », « le bot », « le service »), fourni par bitsplitters (« nous »). En ajoutant le bot à un serveur Discord ou en l'utilisant, tu acceptes ces Conditions. Si tu n'es pas d'accord, n'utilise pas le bot.
@@ -35,7 +35,7 @@ La fonctionnalité webhook envoie des requêtes HTTP vers les destinations que *
 
 ## 6. Disponibilité et « en l'état »
 
-Le bot est fourni **« en l'état » et « selon disponibilité »**, sans garantie d'aucune sorte. Nous ne garantissons pas une disponibilité ininterrompue, et nous pouvons modifier, suspendre ou arrêter le service (en tout ou en partie) à tout moment.
+Le bot est fourni **« en l'état » et « selon disponibilité »**, sans garantie d'aucune sorte. Nous ne garantissons pas une disponibilité ininterrompue, et nous pouvons modifier, suspendre ou arrêter le service (en tout ou en partie) à tout moment. Si tu es un consommateur, cela ne te retire pas les droits que te donnent les règles impératives de protection des consommateurs, y compris ceux relatifs aux services numériques.
 
 Arrêter le service veut dire fermer le projet, pas pousser quelqu'un à payer. L'offre Free décrite dans les pages [Bêta](/docs/beta/) et [Premium](/docs/premium/) n'est pas désactivée, réduite ou rendue inutilisable pour t'amener à passer à une offre payante. Si nous décidons un jour de fermer le service, nous l'annoncerons à l'avance sur ce site et sur notre [serveur Discord](/docs/community/), pour que tu aies le temps de récupérer tes listes : le bouton **Télécharger** exporte chaque liste dans un fichier que `/creer-liste` peut importer, y compris dans une copie de TTM que tu héberges toi-même.
 
