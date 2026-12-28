@@ -2,7 +2,7 @@
 title: "La Activity"
 seoTitle: "Una lista de tareas como Activity de Discord"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 523ecc4b6103
+fonte: 5a7944176dab
 ---
 
 La **Activity** abre una lista en una ventana dentro de Discord, en computadora y en celular. Varias personas trabajan en ella al mismo tiempo, una sola a la vez en la misma tarea, y ven cada cambio en vivo. Cuando sale la última, la lista vuelve a su canal con un resumen de lo que cambió. Habla tu idioma de Discord si TTM lo tiene, y si no, inglés.
@@ -93,7 +93,7 @@ El engranaje arriba a la derecha tiene dos grupos. En **Para ti, en todas partes
 
 En **En este dispositivo**, **Tamaño del texto**, **Tema** y **Filas espaciadas**, más espacio para tocar en un celular, se aplican solo a ti, en ese dispositivo.
 
-**Recordarme en este dispositivo** está desactivado hasta que lo actives. Cada vez que abres la Activity, TTM le pregunta a Discord quién eres y tú esperas. Si lo activas, tu dispositivo guarda el acceso que Discord le da a TTM, 7 días como máximo, y la próxima vez se abre más rápido: en el celular, en 1 segundo más o menos en lugar de 5. La Activity te lo pregunta una vez, al final de la página de inicio o de la lista. Aquí puedes cambiar de idea cuando quieras.
+**Recordarme en este dispositivo** está desactivado hasta que lo actives. Cada vez que se abre, la Activity solicita a Discord la autorización que confirma tu identidad. Si activas esta opción, la autorización se guarda en tu dispositivo durante un máximo de 7 días y la apertura es más rápida: en el celular, alrededor de 1 segundo en lugar de 5. La Activity te lo pregunta una vez, al final de la página de inicio o de la lista. Puedes desactivarla aquí en cualquier momento: la autorización guardada se elimina de inmediato.
 
 ## Límites y casos particulares
 

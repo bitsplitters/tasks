@@ -2,7 +2,7 @@
 title: "Die Activity"
 seoTitle: "Eine To-do-Liste als Discord-Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: 523ecc4b6103
+fonte: 5a7944176dab
 ---
 
 Die **Activity** öffnet eine Liste in einem Fenster innerhalb von Discord, am Desktop und auf dem Handy. Mehrere Personen arbeiten gleichzeitig daran, an derselben Aufgabe immer nur eine, und sehen jede Änderung live. Wenn die letzte Person geht, kommt die Liste mit einer Zusammenfassung der Änderungen in ihren Kanal zurück. Sie spricht deine Discord-Sprache, wenn TTM sie kann, sonst Englisch.
@@ -93,7 +93,7 @@ Das Zahnrad oben rechts hat zwei Gruppen. Unter **Für dich, überall** ist **Ze
 
 Unter **Auf diesem Gerät** gelten **Textgröße**, **Design** und **Zeilen mit Abstand**, mehr Platz zum Tippen auf dem Handy, nur für dich und auf diesem Gerät.
 
-**Auf diesem Gerät merken** ist aus, bis du es einschaltest. Jedes Mal, wenn du die Activity öffnest, fragt TTM bei Discord nach, wer du bist, und du wartest. Ist es an, behält dein Gerät den Zugang, den Discord TTM gibt, höchstens 7 Tage lang, und das nächste Öffnen geht schneller: am Handy in etwa 1 Sekunde statt 5. Die Activity fragt dich einmal, unten auf der Startseite oder unter der Liste. Hier kannst du es dir jederzeit anders überlegen.
+**Auf diesem Gerät merken** ist aus, bis du es einschaltest. Bei jedem Öffnen fordert die Activity bei Discord die Autorisierung an, die deine Identität bestätigt. Wenn du diese Option aktivierst, wird die Autorisierung höchstens 7 Tage lang auf deinem Gerät gespeichert und die Activity öffnet sich schneller: am Handy in etwa 1 Sekunde statt 5. Die Activity fragt dich einmal, unten auf der Startseite oder unter der Liste. Du kannst die Option hier jederzeit deaktivieren: Die gespeicherte Autorisierung wird dann sofort gelöscht.
 
 ## Grenzen und Sonderfälle
 

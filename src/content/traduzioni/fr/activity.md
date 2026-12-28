@@ -2,7 +2,7 @@
 title: "L'Activity"
 seoTitle: "Une liste de tâches en Activity Discord"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 523ecc4b6103
+fonte: 5a7944176dab
 ---
 
 L'**Activity** ouvre une liste dans une fenêtre à l'intérieur de Discord, sur ordinateur et sur mobile. Plusieurs personnes travaillent dessus en même temps, une seule à la fois sur la même tâche, et voient chaque changement en direct. Quand la dernière personne part, la liste retourne dans son salon avec un récapitulatif de ce qui a changé. Elle parle la langue de ton Discord si TTM la parle, l'anglais sinon.
@@ -93,7 +93,7 @@ L'engrenage en haut à droite a deux groupes. Sous **Pour toi, partout**, **Fuse
 
 Sous **Sur cet appareil**, **Taille du texte**, **Thème** et **Lignes espacées**, plus de place pour toucher sur un téléphone, ne s'appliquent qu'à toi, sur cet appareil.
 
-**Se souvenir de moi sur cet appareil** est désactivé tant que tu ne l'actives pas. À chaque ouverture de l'Activity, TTM demande à Discord qui tu es et tu attends. Si tu l'actives, ton appareil garde l'accès que Discord donne à TTM, 7 jours au maximum, et l'ouverture suivante est plus rapide : sur un téléphone, environ 1 seconde au lieu de 5. L'Activity te le demande une fois, en bas de l'accueil ou de la liste. Tu peux changer d'avis ici à tout moment.
+**Se souvenir de moi sur cet appareil** est désactivé tant que tu ne l'actives pas. À chaque ouverture, l'Activity demande à Discord l'autorisation qui confirme ton identité. Si tu actives cette option, l'autorisation est conservée sur ton appareil pendant 7 jours au maximum et l'ouverture est plus rapide : sur un téléphone, environ 1 seconde au lieu de 5. L'Activity te le demande une fois, en bas de l'accueil ou de la liste. Tu peux la désactiver ici à tout moment : l'autorisation enregistrée est supprimée immédiatement.
 
 ## Limites et cas particuliers
 

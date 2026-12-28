@@ -199,7 +199,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'activity.settings.spaced': 'Righe distanziate',
   'activity.settings.spaced.description': 'Più spazio attorno a ogni task, per toccarlo meglio dal telefono.',
   'activity.settings.remember': 'Ricordami su questo dispositivo',
-  'activity.settings.remember.description': 'A ogni apertura dell\'Activity, TTM chiede a Discord chi sei e tu aspetti. Se questo dispositivo conserva l\'accesso che ci dà Discord, la volta dopo apri più in fretta: dal telefono, circa 1 secondo invece di 5. Resta solo qui, al massimo per 7 giorni. Puoi toglierlo quando vuoi dalle Impostazioni.',
+  'activity.settings.remember.description': 'A ogni apertura, l\'Activity richiede a Discord l\'autorizzazione che conferma la tua identità. Attivando questa opzione, l\'autorizzazione viene conservata su questo dispositivo per un massimo di 7 giorni e i tempi di apertura si riducono: da telefono, circa 1 secondo invece di 5. Puoi disattivarla in qualsiasi momento dalle Impostazioni: l\'autorizzazione salvata viene eliminata subito.',
   'activity.settings.note': '-# Valgono solo per te, su questo dispositivo.',
   'news.voce.stato.daleggere': '● Da leggere',
   'news.voce.stato.letta': '✓ Letta',

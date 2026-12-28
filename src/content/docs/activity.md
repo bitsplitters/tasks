@@ -95,7 +95,7 @@ The gear at the top right has two groups. Under **For you, everywhere**, **Time 
 
 Under **On this device**, **Text size**, **Theme** and **Spaced rows**, more room to tap on a phone, apply only to you, on that device.
 
-**Remember me on this device** is off until you turn it on. Each time you open the Activity, TTM asks Discord who you are and you wait. With it on, your device keeps the access Discord gives TTM, for 7 days at most, and the next opening is faster: on a phone, about 1 second instead of 5. The Activity asks you once, at the bottom of the home or of the list. You can change your mind here at any time.
+**Remember me on this device** is off until you turn it on. Each time it opens, the Activity asks Discord for the authorization that confirms your identity. With this option on, the authorization is kept on your device for up to 7 days and opening takes less time: on a phone, about 1 second instead of 5. The Activity asks you once, at the bottom of the home or of the list. You can turn it off here at any time: the saved authorization is deleted immediately.
 
 ## Limits and special cases
 
