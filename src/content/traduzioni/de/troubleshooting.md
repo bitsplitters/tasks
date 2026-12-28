@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Häufige Fragen: schnelle Antworten auf die häufigsten Probleme, jeweils mit einem Link zur Seite, die sie ausführlich erklärt."
-fonte: 44ecb0b479b9
+fonte: 2cbc89baae36
 ---
 
 Such dir unten das Problem heraus, das du hast. Jede Antwort ist kurz und verweist auf die Seite, die sie ausführlich erklärt. Die Probleme sind nach Ort aufgeteilt: [im Kanal](#in-the-channel) und [in der Activity](#in-the-activity).
@@ -66,7 +66,7 @@ Prüfe diese Punkte, in dieser Reihenfolge:
 
 - **Der erste Button unter der Liste ist noch Liste klonen.** Die Liste wurde gepostet, bevor die Activity kam: Sie bekommt den Activity-Button, sobald sie sich das nächste Mal ändert.
 - **Der Activity-Button ist aus.** Eine frühere Version von TTM hat die Liste gesperrt gelassen: Siehe [Die Buttons unter der Liste sind aus](#the-buttons-under-the-list-are-off).
-- **Der Bot sagt, du brauchst *Aktivitäten verwenden*.** Das ist eine Discord-Berechtigung im Kanal, und ein Serveradministrator aktiviert sie dir unter *Berechtigungen* des Kanals.
+- **Der Bot sagt, du brauchst *Aktivitäten verwenden*.** Das ist eine Discord-Berechtigung im Kanal, und ein Server-Admin aktiviert sie dir unter *Berechtigungen* des Kanals.
 - **Der Bot sagt *Die Activity scheint noch nicht geöffnet zu sein*.** Deine Discord-App unterstützt die Activity vielleicht nicht. Aktualisiere sie oder probiere ein anderes Gerät.
 
 Siehe [Wenn sich die Liste nicht öffnet](/docs/activity/#when-the-list-doesnt-open).

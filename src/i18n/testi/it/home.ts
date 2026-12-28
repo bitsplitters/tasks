@@ -1,5 +1,5 @@
 // I testi della home in italiano: le stesse chiavi di src/i18n/testi/en/home.ts.
-export const fonte = '865e11d8f4e3';
+export const fonte = '67413b81b652';
 
 export const testi = {
   'title': 'Team Tasks Manager — bot Discord per to-do list con promemoria',
@@ -82,7 +82,7 @@ export const testi = {
   'confronto.2.altra': 'Ogni aggiornamento vuol dire cambiare finestra, copiare link, rispiegare a che punto si è.',
   'confronto.3.voce': 'Il quadro completo',
   'confronto.3.ttm': 'Chi fa cosa ed entro quando, in una sola lista.',
-  'confronto.3.altra': 'Sparso fra più finestre: nessuno ha il quadro completo.',
+  'confronto.3.altra': 'Sparso tra più finestre: nessuno ha il quadro completo.',
   'confronto.4.voce': 'Scadenze',
   'confronto.4.ttm': 'Il proprietario riceve il promemoria su Discord.',
   'confronto.4.altra': 'Il promemoria non è di nessuno, così le scadenze scivolano.',
@@ -96,7 +96,7 @@ export const testi = {
   'demo.hover': 'Passa sopra un pulsante per vedere cosa fa.',
   'demo.touch': 'Tieni premuto un pulsante per vedere cosa fa.',
   'demo.canale.frase':
-    '<strong>Al volo.</strong> La lista vive nella conversazione: tutti la vedono e una spunta costa due click.',
+    '<strong>Al volo.</strong> La lista si trova nella conversazione: tutti la vedono e una spunta costa due click.',
   'demo.activity.frase':
     '<strong>Insieme, con lo spazio per lavorare.</strong> Una finestra intera dentro Discord, su computer e telefono, dove il team dà forma alla lista dal vivo, per tutta la sessione.',
   'demo.reset': 'Ricomincia',

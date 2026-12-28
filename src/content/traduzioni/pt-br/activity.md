@@ -2,7 +2,7 @@
 title: "A Activity"
 seoTitle: "Uma lista de tarefas como Activity do Discord"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: 5a7944176dab
+fonte: 2262b708d6ba
 ---
 
 A **Activity** abre uma lista em uma janela dentro do Discord, no computador e no celular. Várias pessoas trabalham nela ao mesmo tempo, uma por vez na mesma tarefa, e veem cada mudança ao vivo. Quando a última pessoa sai, a lista volta para o canal dela com um resumo do que mudou. Ela fala o idioma do seu Discord se o TTM o falar, e inglês caso contrário.

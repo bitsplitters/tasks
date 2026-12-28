@@ -19,7 +19,7 @@ Discord shows each command in the language of your Discord app. In Italian, the 
 
 Check these points, in this order:
 
-- **A button in the second row is blue or red.** Click it until it's off. While a button is active, picking a task applies that button's action. See [The check selector](/docs/the-task-list/#the-check-selector).
+- **A button in the second row is blue or red.** Press it until it's off. While a button is active, picking a task applies that button's action. See [The check selector](/docs/the-task-list/#the-check-selector).
 - **The task has an owner.** Only the owner, the members of the owner role and whoever has *Manage messages* on the channel can tick it. See [Who can tick a task](/docs/core-concepts/#who-can-tick-a-task).
 - **The menu is disabled.** An earlier version of TTM left the list locked: see [The buttons under the list are off](#the-buttons-under-the-list-are-off) below.
 - **The bot says *You're not allowed to use this feature on this server*.** Your server has synced its permissions, and the list is read-only for you. Ask an admin, and see [Sync permissions](/docs/configuration/#sync-permissions).
@@ -43,13 +43,13 @@ With **Keep the state after a selection** off (the default), pick the people fir
 
 If a task became yours instead of going to the people you picked, the menu was still empty when you picked the task: with the menu empty, **Owner** gives the task to you. To fix it:
 
-1. Click **Owner** until it's red and pick the task, to remove the owner.
-2. Click **Owner** until it's blue, pick the people and confirm.
+1. Press **Owner** until it's red and pick the task, to remove the owner.
+2. Press **Owner** until it's blue, pick the people and confirm.
 3. Pick the task again.
 
 ### I want to give a task to several people
 
-Click **Owner** until it turns blue. In the menu under the buttons, labelled *Pick a task in the menu above to take it, or choose who gets it*, pick the people. Confirm your choice, then pick the task.
+Press **Owner** until it turns blue. In the menu under the buttons, labelled *Pick a task in the menu above to take it, or choose who gets it*, pick the people. Confirm your choice, then pick the task.
 
 TTM creates a role for those people and makes it the owner. In the Activity, choose them in the panel of the task: see [Owner](/docs/activity-list/#owner).
 
@@ -67,7 +67,7 @@ Check these points, in this order:
 
 - **The first button under the list is still Clone list.** The list was posted before the Activity arrived: it gets the Activity button the next time it changes.
 - **The Activity button is off.** An earlier version of TTM left the list locked: see [The buttons under the list are off](#the-buttons-under-the-list-are-off).
-- **The bot says you need *Use Activities*.** It is a Discord permission on the channel, and a server administrator enables it for you in the channel's *Permissions*.
+- **The bot says you need *Use Activities*.** It is a Discord permission on the channel, and a server admin enables it for you in the channel's *Permissions*.
 - **The bot says *I can't see the Activity yet*.** Your Discord app may not support the Activity. Update it, or try another device.
 
 See [When the list doesn't open](/docs/activity/#when-the-list-doesnt-open).
@@ -125,7 +125,7 @@ TTM has no unit for weeks, so a week is 7 days. First, an admin turns on **Recur
 
 In the channel:
 
-1. Click **Reminder** until it turns blue, pick the task and submit the **When** form.
+1. Press **Reminder** until it turns blue, pick the task and submit the **When** form.
 2. On the card that appears, press **Edit recurrence**.
 3. Choose **Every** 7 and **Unit** days, and in **How many times, in total** the number of weeks, e.g. 4 for four weeks. Then submit the form.
 4. Press **Save** on the card.

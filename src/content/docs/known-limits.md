@@ -115,7 +115,7 @@ Lists work in the chat of a voice channel too, with one difference: next to them
 
 Everything else works as in a text channel: the buttons, notifications, reminders, the [Activity](/docs/activity/), **Clone**, **Download**, **Seal** and **Delete**.
 
-When the history is on next to each list, whoever creates a list in a voice channel gets a short message about it, visible only to them; the Tutorial's practice list skips it. If you need the history, an administrator can choose a history channel. Or create the list in a text channel, or copy it there with **Clone**.
+When the history is on next to each list, whoever creates a list in a voice channel gets a short message about it, visible only to them; the Tutorial's practice list skips it. If you need the history, an admin can choose a history channel. Or create the list in a text channel, or copy it there with **Clone**.
 
 In a voice channel TTM doesn't need *Create public threads* and *Manage webhooks*, which only serve the history. It needs *Connect* instead: without it, TTM can't post in the voice channel's chat.
 

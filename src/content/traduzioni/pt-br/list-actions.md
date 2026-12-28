@@ -1,7 +1,7 @@
 ---
 title: "Ações da lista"
 description: "Limpar, Reabrir tudo, Clonar, Download, Selar e Excluir: o que cada uma faz com a lista inteira e onde encontrá-la."
-fonte: 8156d2e0c3e5
+fonte: 184399e196eb
 ---
 
 Estas ações agem sobre a **lista inteira**, nunca sobre uma única tarefa. Duas existem nos dois lugares; as outras, só no canal.
@@ -25,7 +25,7 @@ Estas ações agem sobre a **lista inteira**, nunca sobre uma única tarefa. Dua
 
 **Limpar lista** remove todas as tarefas concluídas, subtarefas incluídas, e renumera as tarefas que ficam. Um grupo não concluído fica, mesmo quando algumas das subtarefas dele saem.
 
-Primeiro, uma confirmação diz quantas tarefas vão sair e o que sai com elas. Elas saem **para sempre**, com os lembretes e as tags, se tiverem.
+Primeiro, uma confirmação diz quantas tarefas serão removidas e o que se perde com elas. Elas são removidas **para sempre**, com os lembretes e as tags, se tiverem.
 
 ## Reabrir tudo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
@@ -114,6 +114,6 @@ Uma mensagem do Discord tem limite de 2000 caracteres, então o Download nunca p
 
 ### Selar e Excluir: as permissões
 
-- No canal, em **Mais**, selar exige *Gerenciar mensagens* no canal. Em [`/config lists`](/docs/config-lists/) valem as permissões de `/config`, e um admin pode selar até uma lista que está na Activity: ela volta antes para o canal.
+- No canal, em **Mais**, selar exige *Gerenciar mensagens* no canal. Em [`/config lists`](/docs/config-lists/) valem as permissões de `/config`, e um administrador pode selar até uma lista que está na Activity: ela volta antes para o canal.
 - As permissões de Excluir são as mesmas de [Selar](#seal).
 - Em `/config lists`, excluir uma lista que está na Activity a remove também para quem está lá dentro.

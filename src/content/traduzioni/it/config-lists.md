@@ -1,7 +1,7 @@
 ---
 title: /config lists
 description: Guarda tutte le liste del server, sigilla o elimina quelle che hai finito, oppure recupera una lista il cui messaggio è stato eliminato per errore.
-fonte: 5c7d087be573
+fonte: 5e60faf56003
 ---
 
 Esegui il comando:
@@ -10,11 +10,11 @@ Esegui il comando:
 /config lists
 ```
 
-Apre un pannello privato, che solo tu puoi vedere, con **tutte le liste che questo server ha ancora**. Ogni lista ha una riga: il nome della lista e il canale in cui vive, come link cliccabile.
+Apre un pannello privato, che solo tu puoi vedere, con **tutte le liste che questo server ha ancora**. Ogni lista ha una riga: il nome della lista e il canale in cui si trova, come link cliccabile.
 
-Una lista su cui qualcuno sta lavorando nell'[Activity](/docs/activity/) è segnata **nell'Activity**. Puoi comunque rigenerarla, sigillarla o eliminarla e la conferma ti avvisa prima: vedi [Che cosa resta nel canale](/docs/activity/#what-stays-in-the-channel).
+Una lista su cui qualcuno sta lavorando nell'[Activity](/docs/activity/) è segnata **nell'Activity**. Puoi comunque rigenerarla, sigillarla o eliminarla e la conferma ti avvisa prima: vedi [Cosa resta nel canale](/docs/activity/#what-stays-in-the-channel).
 
-Le [liste di liste](/docs/lists-of-lists/) vengono prima, per titolo, segnate **📋 lista di liste**. Puoi rigenerarle o eliminarle, ma non sigillarle: il loro pulsante salta **Sigilla**.
+Le [liste di liste](/docs/lists-of-lists/) vengono prima, per titolo, segnate **📋 lista di liste**. Puoi rigenerarle o eliminarle, ma non sigillarle: il loro pulsante non propone **Sigilla**.
 
 ## Un pulsante, quattro stati
 
@@ -39,7 +39,7 @@ Alla fine ricevi un riepilogo, per nome: le liste eliminate, quelle sigillate, q
 
 Ognuna di queste ha il suo motivo, per esempio una lista che non esiste più, oppure una rigenerazione senza posto libero nel tuo piano. Il pannello poi si ridisegna con le liste come sono adesso.
 
-**Annulla** chiude il pannello e non fa niente. Le tue scelte sopravvivono al cambio di pagina: l'intestazione ti dice quante ne hai segnate su altre pagine e la conferma le include.
+**Annulla** chiude il pannello e non fa niente. Le tue scelte restano quando cambi pagina: l'intestazione ti dice quante ne hai segnate su altre pagine e la conferma le include.
 
 ## Rigenera<img class="inline-ic" src="/icons/refresh.png" alt="" />
 
@@ -53,7 +53,7 @@ Tre cose da sapere:
 
 ## Sigilla<img class="inline-ic" src="/icons/seal.png" alt="" />
 
-Per una lista che hai finito ma vuoi conservare come resoconto. La lista **resta nel canale** con gli stessi contenuti, ma senza pulsanti né menu e con una riga *Lista sigillata* in fondo. Tutto il resto se ne va:
+Per una lista che hai finito ma vuoi conservare come resoconto. La lista **resta nel canale** con gli stessi contenuti, ma senza pulsanti né menu e con una riga *Lista sigillata* in fondo. Tutto il resto viene rimosso:
 
 - la lista non si può più modificare, riaprire o scaricare;
 - i suoi promemoria si fermano;
@@ -66,9 +66,9 @@ La cronologia resta dov'è, accanto alla lista o nel [canale della cronologia](/
 
 ## Elimina<img class="inline-ic" src="/icons/delete.png" alt="" />
 
-Rimuove la lista in modo definitivo: task, proprietari, tag, promemoria e cronologia. Nel canale della lista viene pubblicata una ricevuta e l'ultima riga della cronologia registra l'eliminazione prima che il thread venga lasciato stare.
+Rimuove la lista in modo definitivo: task, proprietari, tag, promemoria e cronologia. Nel canale della lista viene pubblicata una ricevuta e l'ultima riga della cronologia registra l'eliminazione, dopodiché il thread non viene più aggiornato.
 
-È la stessa eliminazione che ottieni con **Elimina** nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista. Usa questo comando quando il messaggio della lista non c'è più e non si può cliccare.
+È la stessa eliminazione che ottieni con **Elimina** nel pannello **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> di una lista. Usa questo comando quando il messaggio della lista non c'è più.
 
 ## Limiti e casi particolari
 
@@ -84,13 +84,13 @@ Di base solo i membri con il permesso *Gestire Server* possono usare `/config li
 
 ### Le scelte tra le pagine
 
-Le scelte della pagina che hai davanti vivono nel pannello stesso, quindi non scadono mai mentre ci pensi. Quelle delle altre pagine vengono ricordate per un'ora dopo l'ultima volta che tocchi il pannello.
+Le scelte della pagina che hai davanti restano nel pannello e non scadono. Quelle delle altre pagine vengono ricordate per un'ora dopo l'ultima volta che tocchi il pannello.
 
 ### Quando si sigilla
 
 La notifica nel canale e la riga nella cronologia seguono le opzioni del tuo server: con entrambe spente, niente registra chi ha sigillato la lista.
 
-Una lista il cui messaggio non esiste più **non si può sigillare**: non è rimasto nessun resoconto da conservare. Compare nel riepilogo tra quelle non riuscite, con il motivo e il resto del blocco viene eseguito comunque. Per rimuoverla, segnala in rosso per **eliminarla**.
+Una lista il cui messaggio non esiste più **non si può sigillare**: non è rimasto nessun resoconto da conservare. Compare nel riepilogo tra quelle non riuscite, con il motivo, e il resto del blocco viene eseguito comunque. Per rimuoverla, segnala in rosso per **eliminarla**.
 
 ### Se il database non è raggiungibile
 

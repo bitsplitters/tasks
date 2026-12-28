@@ -5,7 +5,7 @@ export const testi = {
   // Cosa fanno i pulsanti, nei tooltip: la prima riga del canale
   'tooltip.activity': 'Apri la lista in una finestra dentro Discord e lavoraci insieme.',
   'tooltip.bulk': 'Modifica il titolo e tutti i task in una volta.',
-  'tooltip.clean': 'Togli i task completati.',
+  'tooltip.clean': 'Rimuovi i task completati.',
   'tooltip.reopen': 'Riporta da fare tutti i task completati.',
   'tooltip.more': 'L\'ultima news e la guida a ogni pulsante, poi clona, scarica, sigilla o elimina la lista.',
   // La seconda riga e il pannello dell'Activity

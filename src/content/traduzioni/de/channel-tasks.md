@@ -1,7 +1,7 @@
 ---
 title: "Eine Aufgabe im Kanal bearbeiten"
 description: "Die zweite Reihe von Buttons unter der Liste — Anstupser, Besitzer, Tag, Erinnerung und Webhook — mit ihren Formularen und Menüs."
-fonte: 7acf8e8a1b98
+fonte: 5a92d7f27136
 ---
 
 Die zweite Reihe unter der Liste wirkt auf **eine Aufgabe auf einmal**: einen Anstupser an ihren Besitzer, ihren Besitzer, ihre Tags, ihre Erinnerung und ihren Webhook. Diese Seite zeigt, wo du klickst. Was jede Funktion macht und welche Regeln gelten: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -40,7 +40,7 @@ Nachdem du **Anstupser**, **Besitzer**, **Tag** oder **Erinnerung** benutzt hast
 
 **Blau** erinnert den Besitzer einer Aufgabe sofort daran. Klicke **Anstupser**, bis er blau ist, und wähle dann die Aufgabe im Abhak-Menü, das nur Aufgaben mit Besitzer zeigt, die noch nicht erledigt sind. TTM postet im Kanal eine Nachricht, die den Besitzer erwähnt, mit dem Text der Aufgabe.
 
-Das ist der schnelle Weg, wenn eine Erinnerung zu spät käme und eine von Hand getippte Erwähnung nicht sagen würde, welche Aufgabe du meinst. Die Aufgabe abzuhaken und wieder freizugeben, damit es klingelt, würde die Liste und ihren Verlauf ändern: Ein Anstupser ändert nichts an der Aufgabe.
+Das ist der schnelle Weg, wenn eine Erinnerung zu spät käme und eine von Hand getippte Erwähnung nicht sagen würde, welche Aufgabe du meinst. Die Aufgabe abzuhaken und wieder freizugeben, um Aufmerksamkeit zu bekommen, würde die Liste und ihren Verlauf ändern: Ein Anstupser ändert nichts an der Aufgabe.
 
 **Wer erwähnt wird:** der Besitzer, ob Person, Rolle oder die Rolle, die TTM für mehrere Personen erstellt hat. Dein Name in der Nachricht ist einfacher Text: Er benachrichtigt niemanden.
 
@@ -64,7 +64,7 @@ Das ist der schnelle Weg, wenn eine Erinnerung zu spät käme und eine von Hand 
 4. Wähle die Aufgabe im Abhak-Menü.
 5. TTM erstellt die Rolle (TTM1, TTM2…) und gibt sie ihnen.
 
-**Wer die Aufgabe bekommt, erfährt davon.** Die Benachrichtigung im Kanal erwähnt den neuen Besitzer, sodass Discord ihn benachrichtigt: die Person oder alle in der Rolle. Wenn du eine Aufgabe selbst übernimmst, wird niemand erwähnt, weil du es schon weißt. Steht der [Benachrichtigungsmodus](/docs/configuration/#notification-mode) auf *Benachrichtigungen deaktiviert*, wird keine Benachrichtigung gepostet, wie bei jeder anderen Aktion.
+**Wer die Aufgabe bekommt, wird benachrichtigt.** Die Benachrichtigung im Kanal erwähnt den neuen Besitzer, sodass Discord ihn benachrichtigt: die Person oder alle in der Rolle. Wenn du eine Aufgabe selbst übernimmst, wird niemand erwähnt, weil du es schon weißt. Steht der [Benachrichtigungsmodus](/docs/configuration/#notification-mode) auf *Benachrichtigungen deaktiviert*, wird keine Benachrichtigung gepostet, wie bei jeder anderen Aktion.
 
 Was ein Besitzer sein kann und welche Rollen TTM erstellt: [Besitzer und Tags](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
@@ -195,7 +195,7 @@ Sind [wiederkehrende Erinnerungen](/docs/reminders/#repeating-reminders) an (ein
 | **Speichern** | Die Erinnerung genau so speichern, wie die Karte sie zeigt. Bearbeitest du eine bestehende Erinnerung, wird er aktiv, sobald du etwas änderst. |
 | **Datum ändern** | **Wann** wieder öffnen, mit den aktuellen Werten vorausgefüllt. |
 | **Wiederholung bearbeiten** | Das Wiederholungsformular mit seinen drei Menüs öffnen: Siehe [Die Wiederholungsfelder](/docs/reminders/#the-repetition-fields). Bei einer einzelnen Erinnerung öffnet es sich auf 2-mal, alle 1 Tage. Mit **1-mal** bleibt die Erinnerung einzeln. |
-| **Abbrechen** | Das Ganze verwerfen: Die Aufgabe bleibt, wie sie war. |
+| **Abbrechen** | Verwirft die Änderungen: Die Aufgabe bleibt, wie sie war. |
 
 <div class="callout"><div class="callout-t">Nichts wird gespeichert, bis du Speichern drückst</div>Das Ändern von Datum oder Wiederholung aktualisiert nur die Karte. Du kannst sie so oft ändern, wie du willst, und <strong>Abbrechen</strong> bricht wirklich ab.</div>
 

@@ -1,7 +1,7 @@
 ---
 title: "So funktioniert die Beta"
 description: "Während der Beta ist jede Funktion freigeschaltet — und auch danach verlierst du nie, was du aufgebaut hast."
-fonte: 38a29df7de9a
+fonte: 1211d803b7f5
 ---
 
 Team Tasks Manager ist in der **offenen Beta**. Jede Funktion ist freigeschaltet, für jeden Server und für die gesamte Beta: Listen, Erinnerungen, Webhooks und alles andere. Es gibt keine Testphase, keine Kreditkarte, die du angeben musst, und keinen gesperrten Button.
@@ -35,7 +35,7 @@ Eine Liste mit mehr als zwanzig Aufgaben behält alle. Im Free-Tarif kann die **
 
 Was der Free-Tarif jedem Server gibt und was Premium ändert, steht in [Was Premium freischaltet](/docs/premium/). Die Tarife im Vergleich und die Preise, ohne MwSt., findest du auf der [Premium-Seite](/premium/).
 
-Lieber TTM selbst betreiben? Du kannst es kostenlos hosten, mit jeder Premium-Funktion freigeschaltet und ohne die Activity, aber nicht als Dienst für andere anbieten. Siehe [Lieber selbst betreiben?](/premium/#self-host)
+Lieber TTM selbst betreiben? Du kannst es auf deinem eigenen Server hosten, mit jeder Premium-Funktion freigeschaltet und ohne die Activity, aber nicht als Dienst für andere anbieten. Siehe [Lieber selbst betreiben?](/premium/#self-host)
 
 ## Fragen?
 

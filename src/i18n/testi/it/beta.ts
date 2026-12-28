@@ -19,7 +19,7 @@ export const testi = {
   'sbloccato.3.t': 'Promemoria senza tetto',
   'sbloccato.3.d': 'Quanti ne servono al tuo team, tutti in attesa insieme.',
   'sbloccato.4.t': 'Promemoria ricorrenti',
-  'sbloccato.4.d': 'Fino a 50 avvisi, ogni giorno o ogni due ore. Un admin deve prima attivarli.',
+  'sbloccato.4.d': 'Fino a 50 avvisi, ogni giorno o ogni due ore. Un amministratore deve prima attivarli.',
   'sbloccato.5.t': 'Un team come proprietario',
   'sbloccato.5.d': 'Fino a 25 persone condividono un task, con un ruolo che crea TTM.',
   'sbloccato.6.t': 'Webhook',

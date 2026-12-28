@@ -83,11 +83,11 @@ A mensagem também é redesenhada quando é criada, quando alguém salva **Edita
 
 No canal **Editar** continua aceso mesmo enquanto outra pessoa está editando: veja [Editar e excluir](#editing-and-deleting). Na Activity uma pessoa por vez a organiza: veja [Quem está editando](/docs/activity-lists-of-lists/#who-is-editing).
 
-**Excluir**, em **Mais**, pede uma confirmação e depois tira a mensagem e a lista de listas. As listas reunidas ficam intactas nos seus canais.
+**Excluir**, em **Mais**, pede uma confirmação e depois remove a mensagem e a lista de listas. As listas reunidas ficam intactas nos seus canais.
 
 ## Em /config lists
 
-As listas de listas vêm primeiro em `/config lists`, por título, com **📋 lista de listas** ao lado do canal. **Regenerar** publica a mensagem de novo no fim do canal dela, desenhada a partir do TTM, e tira a antiga se ela ainda existir. **Excluir** funciona como numa lista de tarefas, sozinha ou com outras.
+As listas de listas vêm primeiro em `/config lists`, por título, com **📋 lista de listas** ao lado do canal. **Regenerar** publica a mensagem de novo no fim do canal dela, desenhada a partir do TTM, e remove a antiga se ela ainda existir. **Excluir** funciona como numa lista de tarefas, sozinha ou com outras.
 
 ## Limites e casos particulares
 

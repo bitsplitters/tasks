@@ -36,7 +36,7 @@ TTM replies with a short explanation of how to write a list and a **Create your 
   <img alt="The bottom of TTM's reply, with the pointer on Create your list. Then the Create your activities list form, filled in with the example below: the title Saturday tournament and one task per line, each starting with a dash, Collect the sign-ups and Seed the teams indented as subtasks of Prepare the brackets." />
 </picture>
 
-Click it: a form opens with two fields, the **list title** and the **list of activities**. Write one activity per line, each starting with a dash `-`. For example, with the title *Saturday tournament*:
+Press it: a form opens with two fields, the **list title** and the **list of activities**. Write one activity per line, each starting with a dash `-`. For example, with the title *Saturday tournament*:
 
 ```
 - Book the voice channels
@@ -92,7 +92,7 @@ Ticking a group ticks its subtasks too. Depending on your [settings](/docs/confi
 
 In the second row:
 
-1. Click **Reminder** <img class="inline-ic" src="/icons/alertW.png" alt="" />, the fourth button, once: it turns **blue**.
+1. Press **Reminder** <img class="inline-ic" src="/icons/alertW.png" alt="" />, the fourth button, once: it turns **blue**.
 2. Pick a task that is **not ticked yet**. A form titled *Set reminder for task …* opens, filled in with ten minutes from now.
 3. Submit it as it is. If your server has turned on recurring reminders, a summary card follows: press **Save**.
 

@@ -2,7 +2,7 @@
 title: "La Activity"
 seoTitle: "Una lista de tareas como Activity de Discord"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 5a7944176dab
+fonte: 2262b708d6ba
 ---
 
 La **Activity** abre una lista en una ventana dentro de Discord, en ordenador y en móvil. Varias personas trabajan en ella a la vez, una sola cada vez en la misma tarea, y ven cada cambio en directo. Cuando sale la última, la lista vuelve a su canal con un resumen de lo que cambió. Habla tu idioma de Discord si TTM lo tiene, y si no, inglés.
@@ -81,7 +81,7 @@ Después llega un **resumen**, una línea por cambio con quién lo hizo: en el c
 
 **Clonar**, **Descargar**, **Sellar**, **Eliminar** y la importación desde un archivo: consulta [Acciones sobre la lista](/docs/list-actions/).
 
-Un admin aún puede **Eliminar**, **Sellar** o **Regenerar** una lista en la Activity desde [`/config lists`](/docs/config-lists/). Eliminar la quita también para las personas que están dentro; Sellar la devuelve primero al canal.
+Un administrador aún puede **Eliminar**, **Sellar** o **Regenerar** una lista en la Activity desde [`/config lists`](/docs/config-lists/). Eliminar la quita también para las personas que están dentro; Sellar la devuelve primero al canal.
 
 ## Tus ajustes
 

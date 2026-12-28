@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: 80ec31cada57
+fonte: '1e6e6e016629'
 ---
 
 Lance la commande :
@@ -50,7 +50,7 @@ Contrôle combien de notifications le bot laisse dans le salon quand les listes 
 
 Quand un cochage termine toute la liste, sa notification indique **Liste terminée** sous le nom de la personne qui a coché, et le [fil de l'historique](#history-tracking) aussi.
 
-Dans l'Activity, les cochages ne publient aucune notification un par un : quand la liste revient dans le salon, le récapitulatif de la session suit ce réglage. Voir [Revenir dans le salon](/docs/activity/#back-to-the-channel).
+Dans l'Activity, les cochages ne publient aucune notification un par un : quand la liste revient dans le salon, le récapitulatif de la session suit ce réglage. Voir [Retour dans le salon](/docs/activity/#back-to-the-channel).
 
 ### Quand une liste est créée
 

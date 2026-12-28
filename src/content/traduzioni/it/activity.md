@@ -2,7 +2,7 @@
 title: L'Activity
 seoTitle: "Una to-do list come Activity di Discord"
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: 5a7944176dab
+fonte: 2262b708d6ba
 ---
 
 L'**Activity** apre una lista in una finestra dentro Discord, su desktop e su mobile. Più persone ci lavorano insieme (una alla volta sullo stesso task) e vedono ogni modifica in tempo reale. Quando l'ultima esce, la lista torna nel suo canale con un riepilogo di ciò che è cambiato. Parla la lingua del tuo Discord se TTM la supporta, altrimenti l'inglese.
@@ -14,7 +14,7 @@ Questa pagina parla di come entrare e uscire. Come lavori sulla lista una volta 
 - **Da una lista in un canale** — premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, il primo pulsante sotto la lista. Si apre quella lista. Vedi [Apri una lista nell'Activity](#open-a-list-in-the-activity).
 - **Dalla barra dei messaggi** — in un canale di testo apri l'**Avvio app** di Discord, scegli Team Tasks Manager, poi **Avvia**. Vedi [La home del canale](#the-home-of-the-channel).
 - **Da una chiamata vocale** — premi il pulsante Attività della chiamata e scegli Team Tasks Manager.
-- **Da qualcuno già dentro** — premi **Entra nell'Activity** sotto la lista, **Unisciti** di Discord sul suo profilo oppure l'invito che ti manda. Vedi [Unirti agli altri](#join-the-others).
+- **Da qualcuno già dentro** — premi **Entra nell'Activity** sotto la lista, **Unisciti** di Discord sul suo profilo oppure l'invito che ti invia. Vedi [Unirti agli altri](#join-the-others).
 
 L'Avvio app e la chiamata vocale aprono la home del canale, con tutte le sue liste: lì ne scegli una oppure ne crei una nuova.
 
@@ -34,9 +34,9 @@ Se l'Activity è già aperta in quel canale, **Activity**, o **Entra nell'Activi
   <img alt="La lista nel canale mentre è nell'Activity: l'ultima riga dice La lista è in lavorazione nell'Activity e sotto la lista c'è solo Entra nell'Activity, col puntatore sopra. Poi la finestra dell'Activity con la stessa lista." />
 </picture>
 
-Finché una lista è nell'Activity, il suo messaggio tiene un solo pulsante, **Entra nell'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> e l'ultima riga dice <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *La lista è in lavorazione nell'Activity*. Funziona anche **Unisciti** di Discord, sul profilo di chi è dentro. Nel frattempo niente cambia la lista dal canale.
+Finché una lista è nell'Activity, il suo messaggio tiene un solo pulsante, **Entra nell'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, e l'ultima riga dice <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *La lista è in lavorazione nell'Activity*. Funziona anche **Unisciti** di Discord, sul profilo di chi è dentro. Nel frattempo niente cambia la lista dal canale.
 
-Per portare dentro qualcuno, premi **Invita** <img class="inline-ic" src="/icons/invite.png" alt="" />, in alto a destra nella home e in ogni lista. Discord apre la sua finestra, dove scegli gli amici o un canale a cui mandare l'invito.
+Per portare dentro qualcuno, premi **Invita** <img class="inline-ic" src="/icons/invite.png" alt="" />, in alto a destra nella home e in ogni lista. Discord apre la sua finestra, dove scegli gli amici o un canale a cui inviare l'invito.
 
 ## Il tuo stato su Discord
 
@@ -89,7 +89,7 @@ Un amministratore può comunque **Eliminare**, **Sigillare** o **Rigenerare** un
   <img alt="La lista nell'Activity, col puntatore sull'ingranaggio, in alto a destra. Poi la finestra Impostazioni. Sotto Per te, ovunque c'è Fuso orario sul fuso di Roma, UTC+1, con Scelto da te: vale anche nel canale e in ogni server. Accanto c'è Togli il mio fuso. Sotto Su questo dispositivo ci sono Dimensione del testo e Tema su Come Discord, Righe distanziate e Ricordami su questo dispositivo con l'interruttore spento, il secondo col motivo per cui TTM lo chiede, poi Valgono solo per te, su questo dispositivo. In fondo c'è Chiudi." />
 </picture>
 
-L'ingranaggio in alto a destra ha due gruppi. Sotto **Per te, ovunque**, **Fuso orario** è il tuo fuso orario, lo stesso di [/my timezone](/docs/my-timezone/): TTM te lo propone nel canale e in ogni server e **Togli il mio fuso** lo dimentica.
+L'ingranaggio in alto a destra ha due gruppi. Sotto **Per te, ovunque**, **Fuso orario** è il tuo fuso orario, lo stesso di [/my timezone](/docs/my-timezone/): TTM te lo propone nel canale e in ogni server, e **Togli il mio fuso** lo dimentica.
 
 Sotto **Su questo dispositivo**, **Dimensione del testo**, **Tema** e **Righe distanziate**, più spazio per toccare su un telefono, valgono solo per te, su quel dispositivo.
 
@@ -103,7 +103,7 @@ Se la finestra non si connette entro 30 secondi, TTM ti avvisa e la lista resta 
 
 Il pulsante segue le regole del resto della lista, come i [permessi sincronizzati](/docs/configuration/#sync-permissions) in `/config app`. TTM rifiuta anche, con un messaggio che vedi solo tu:
 
-- senza il permesso di Discord *Usare le attività* sul canale, che un amministratore concede in *Permessi* del canale;
+- senza il permesso di Discord *Usa attività* sul canale, che un amministratore concede in *Permessi* del canale;
 - mentre il database non risponde;
 - dove Discord non offre l'Activity nella tua regione: la lista continua a funzionare nel canale;
 - quando il tuo piano non ha posti liberi: vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work).

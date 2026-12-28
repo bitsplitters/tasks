@@ -4,7 +4,7 @@ description: Disponi una lista di liste trascinando le sue righe, oppure creane 
 fonte: 09ef9c1dbf75
 ---
 
-Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** le raccoglie in un posto solo, da sole o in gruppi, con quanto è fatto in ognuna. Nell'Activity la disponi senza scrivere: trascini le righe al loro posto. Per leggerla basta il messaggio nel canale: vedi [Lista di liste nel canale](/docs/lists-of-lists/).
+Una squadra con tante liste le perde di vista: ognuna si trova nel suo canale e nessuno vede il quadro intero. Una **lista di liste** le raccoglie in un posto solo, da sole o in gruppi, con quanto è fatto in ognuna. Nell'Activity la disponi senza scrivere: trascini le righe al loro posto. Per leggerla basta il messaggio nel canale: vedi [Lista di liste nel canale](/docs/lists-of-lists/).
 
 È una funzione Premium: vedi [Premium](#premium) in fondo.
 
@@ -39,9 +39,9 @@ Con [Task e liste completati in secondo piano](/docs/configuration/#completed-ta
 - **Il titolo** è il campo in alto.
 - **Trascina** una riga dalla sua maniglia, a sinistra, col mouse o col dito. Da tastiera, porta il fuoco sulla maniglia e usa ↑ e ↓. Una linea mostra dove cade, rientrata quando la lista entra in un gruppo.
 - **Un gruppo si porta dietro le sue liste.** Una lista lasciata sotto il nome di un gruppo entra nel gruppo; in fondo a un gruppo, spostala verso sinistra per farla uscire.
-- **×** toglie una riga. Una lista torna fra quelle non usate; un gruppo lascia le sue liste fuori dai gruppi.
+- **×** rimuove una riga. Una lista torna tra quelle non usate; un gruppo lascia le sue liste fuori dai gruppi.
 
-I due pulsanti con l'icona restano in basso con **Annulla** e **Salva** mentre le righe scorrono. **Salva** resta spento se niente è cambiato o se una regola di [Quando non si salva](/docs/lists-of-lists/#when-it-doesnt-save) non torna.
+I due pulsanti con l'icona restano in basso con **Annulla** e **Salva** mentre le righe scorrono. **Salva** resta spento se niente è cambiato o se una regola di [Quando non si salva](/docs/lists-of-lists/#when-it-doesnt-save) non è rispettata.
 
 ### Aggiungere una lista
 
@@ -57,7 +57,7 @@ I due pulsanti con l'icona restano in basso con **Annulla** e **Salva** mentre l
   <img alt="L'editor di Eventi col puntatore sul pulsante con una cartella e un più. Poi lo stesso editor con una riga nuova in fondo: una casella vuota, il campo Nome del gruppo col bordo rosso, × a destra. Sotto: Un gruppo deve contenere almeno una lista: trascinane una sotto il suo nome oppure rimuovi il gruppo. Salva è spento." />
 </picture>
 
-Il pulsante con una **cartella e un più** aggiunge un gruppo in fondo e ne apre il nome. Finché non ha una lista sotto, la sua riga dice perché **Salva** resta spento: trascina una lista sotto il suo nome, oppure togli il gruppo.
+Il pulsante con una **cartella e un più** aggiunge un gruppo in fondo e ne apre il nome. Finché non ha una lista sotto, la sua riga dice perché **Salva** resta spento: trascina una lista sotto il suo nome, oppure rimuovi il gruppo.
 
 ## Crearne una dalla home
 

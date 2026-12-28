@@ -2,7 +2,7 @@
 title: "Erinnerungen"
 seoTitle: "Aufgaben-Erinnerungen auf Discord: Fristen und Wiederholungen"
 description: "Hänge einer Aufgabe einen Zeitplan an, damit TTM ihren Besitzer rechtzeitig erinnert: wer sie bekommt, Zeitzonen, Wiederholungen."
-fonte: e64011d352f2
+fonte: 28f3b96502d9
 ---
 
 Eine Erinnerung macht aus einer Aufgabe etwas, das *dich* erinnert, statt umgekehrt. Du setzt sie einmal, und TTM kümmert sich um die Pings. Du fügst eine mit **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> hinzu: im Kanal in der zweiten Reihe unter der Liste, in der Activity im Panel einer Aufgabe.

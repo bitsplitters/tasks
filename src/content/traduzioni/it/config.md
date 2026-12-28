@@ -20,4 +20,4 @@ Per impostazione predefinita solo i membri con il permesso *Gestire Server* vedo
 
 Un amministratore può aprirlo ad altri ruoli o membri, oppure chiuderlo in alcuni canali. Si fa in *Impostazioni del server → Integrazioni → Team Tasks Manager*, sul comando `/config`. Discord imposta queste regole per l'intero comando, non per ogni sottocomando: chi può aprire `/config` può usare tutti i suoi pannelli.
 
-I permessi che sincronizzi con **Carica permessi** in `/config app` valgono per le tue liste, non per `/config`. Vedi [Sincronizzare i permessi](/docs/configuration/#sync-permissions).
+I permessi che sincronizzi con **Carica permessi** in `/config app` valgono per le tue liste, non per `/config`. Vedi [Sincronizza permessi](/docs/configuration/#sync-permissions).

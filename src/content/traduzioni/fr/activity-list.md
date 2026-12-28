@@ -18,9 +18,9 @@ Ces boutons agissent sur toute la liste.
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Modifier la liste** | Le titre et toute la liste sous forme de texte : voir [Modifier la liste](#edit-the-list). |
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Nettoyer la liste** | Retire les tâches terminées : voir [Nettoyer la liste et Tout rouvrir](#clean-the-list-and-reopen-all). |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Tout rouvrir** | Remet à faire les tâches terminées ; **Nouvelle date** déplace leurs rappels. |
-| <img class="inline-ic" src="/icons/back.png" alt="" /> | **Quitter** | Ramène la liste dans le salon : voir [Revenir dans le salon](/docs/activity/#back-to-the-channel). |
+| <img class="inline-ic" src="/icons/back.png" alt="" /> | **Quitter** | Ramène la liste dans le salon : voir [Retour dans le salon](/docs/activity/#back-to-the-channel). |
 
-Au-dessus de la rangée, **Accueil** t'emmène à l'[accueil du salon](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM, et l'engrenage ouvre [tes paramètres](/docs/activity/#your-settings). Cloner, Télécharger, Sceller et Supprimer ne sont pas ici : ils [restent dans le salon](/docs/activity/#what-stays-in-the-channel).
+Au-dessus de la rangée, **Accueil** t'emmène à l'[accueil du salon](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM, et l'engrenage ouvre [tes réglages](/docs/activity/#your-settings). Cloner, Télécharger, Sceller et Supprimer ne sont pas ici : ils [restent dans le salon](/docs/activity/#what-stays-in-the-channel).
 
 ## Cocher une tâche
 
@@ -154,7 +154,7 @@ Il faut une tâche avec un propriétaire, pas encore terminée : sans cela, le 
 ### Premium
 
 - Une personne ou un rôle suffit sur toutes les offres.
-- Plusieurs personnes deviennent un rôle que TTM crée, sur Premium : voir [Les rôles que crée TTM](/docs/owners-and-tags/#the-roles-ttm-creates). Quand il manque quelque chose, **Enregistrer** reste éteint et le panneau dit pourquoi.
+- Plusieurs personnes deviennent un rôle que TTM crée, sur Premium : voir [Les rôles que TTM crée](/docs/owners-and-tags/#the-roles-ttm-creates). Quand il manque quelque chose, **Enregistrer** reste éteint et le panneau dit pourquoi.
 
 Les trois menus de répétition apparaissent sur Premium, avec l'interrupteur des [rappels répétés](/docs/reminders/#repeating-reminders-and-the-plan) activé, ou quand le rappel se répète déjà : voir [Les champs de la répétition](/docs/reminders/#the-repetition-fields).
 

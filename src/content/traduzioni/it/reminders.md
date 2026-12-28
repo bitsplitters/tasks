@@ -2,12 +2,12 @@
 title: Promemoria
 seoTitle: "Promemoria dei task su Discord: scadenze e ripetizioni"
 description: "Associa un orario a un task e TTM avvisa il proprietario in tempo: chi lo riceve, i fusi orari, le ripetizioni."
-fonte: e64011d352f2
+fonte: 28f3b96502d9
 ---
 
-Un promemoria trasforma un task in qualcosa che ricorda *a te* e non il contrario. Lo imposti una volta e TTM si occupa degli avvisi. Lo aggiungi con **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" />: nel canale, nella seconda riga sotto la lista; nell'Activity, nel pannello di un task.
+Con un promemoria non devi tenere a mente un task: è TTM ad avvisarti. Lo imposti una volta e TTM si occupa degli avvisi. Lo aggiungi con **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" />: nel canale, nella seconda riga sotto la lista; nell'Activity, nel pannello di un task.
 
-<div class="howto" id="how-to-do-it"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/channel-tasks/#reminder"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">Promemoria, nella seconda riga sotto la lista: la finestra della data e la scheda riepilogativa.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#reminder"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Promemoria, nel pannello di un task: data, ora, fuso orario e ripetizioni insieme.</span></a></div></div>
+<div class="howto" id="how-to-do-it"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/channel-tasks/#reminder"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">Promemoria, nella seconda riga sotto la lista: la finestra della data e la scheda di riepilogo.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#reminder"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Promemoria, nel pannello di un task: data, ora, fuso orario e ripetizioni insieme.</span></a></div></div>
 
 ## Le regole
 
@@ -18,7 +18,7 @@ Un promemoria trasforma un task in qualcosa che ricorda *a te* e non il contrari
 
   Da quel momento solo tu e chi ha *Gestire messaggi* sul canale potete spuntare quel task. Per darlo a qualcun altro, imposta il proprietario prima o dopo aver creato il promemoria: vedi [Proprietari e tag](/docs/owners-and-tags/).
 
-- **Togliere il proprietario toglie il promemoria**, perché non resta nessuno a riceverlo.
+- **Rimuovere il proprietario rimuove il promemoria**, perché non resta nessuno a riceverlo.
 
 **Serve subito?** Un promemoria aspetta la sua data. Per ricordare subito il task al suo proprietario usa il [Trillo](/docs/channel-tasks/#nudge): una menzione nel canale, con il testo del task.
 
@@ -27,7 +27,7 @@ Un promemoria trasforma un task in qualcosa che ricorda *a te* e non il contrari
 
 TTM vuole il nome ufficiale di un fuso orario, come `Europe/Rome`. Cerca il tuo sulla **[mappa dei fusi orari](https://timezones.bitsplitters.app)**: seleziona la tua zona sulla mappa, copia il valore e incollalo nel campo. L'Activity permette anche di cercare per città o paese.
 
-<div class="callout"><div class="callout-t">Scegli il tuo fuso orario</div>Usa <a href="/docs/my-timezone/"><strong>/my timezone</strong></a> in qualsiasi server, o l'ingranaggio nell'Activity e TTM ti propone il <strong>tuo</strong> fuso ovunque, nel canale e nell'Activity. Finché non ne scegli uno, TTM propone il fuso della lingua del tuo Discord, del tuo dispositivo o del server: la riga sotto il campo ti dice quale. Un fuso diverso in un promemoria vale solo per quella data. I promemoria che scrivi nel testo di una lista usano lo stesso fuso.</div>
+<div class="callout"><div class="callout-t">Scegli il tuo fuso orario</div>Usa <a href="/docs/my-timezone/"><strong>/my timezone</strong></a> in qualsiasi server, o l'ingranaggio nell'Activity, e TTM ti propone il <strong>tuo</strong> fuso ovunque, nel canale e nell'Activity. Finché non ne scegli uno, TTM propone il fuso della lingua del tuo Discord, del tuo dispositivo o del server: la riga sotto il campo ti dice quale. Un fuso diverso in un promemoria vale solo per quella data. I promemoria che scrivi nel testo di una lista usano lo stesso fuso.</div>
 
 ## Come arriva il promemoria
 
@@ -73,7 +73,7 @@ I menu sono tre, nel canale e nell'Activity, quindi non c'è niente da scrivere 
 
 | Menu | Significato | Scelte |
 | :--- | :--- | :--- |
-| **Quante volte, in tutto** | Quanti avvisi invia il promemoria, **il primo compreso**. **1 volta** è un promemoria singolo. Il massimo è 50 con Premium. Dove i promemoria ricorrenti non possono crescere, con il piano Free o con l'interruttore spento, il menu si ferma al numero che il promemoria ha già e il modulo ne spiega il motivo. | da 1 a 10, poi da 15 a 50 a passi di 5 |
+| **Quante volte, in tutto** | Quanti avvisi invia il promemoria, **il primo compreso**. **1 volta** è un promemoria singolo. Il massimo è 50 con Premium. Dove i promemoria ricorrenti non possono crescere, con il piano Free o con l'interruttore spento, il menu si ferma al numero che il promemoria ha già e la form ne spiega il motivo. | da 1 a 10, poi da 15 a 50 a passi di 5 |
 | **Ogni** | Il tempo tra due avvisi, nell'unità del menu successivo. Con **1 volta** non conta. | da 1 a 10, 12, 14, poi da 15 a 50 a passi di 5, 60 e 90 |
 | **Unità** | Minuti, ore o giorni. Non ci sono settimane né mesi: una settimana è 7 giorni. | minuti, ore, giorni |
 
@@ -93,7 +93,7 @@ Nel testo di una lista lo stesso promemoria è una data nel tuo fuso orario più
 
 ### Salvare un promemoria
 
-- **L'inizio deve essere almeno 5 minuti nel futuro.** Il modulo parte da dieci minuti da adesso: per un promemoria «fra poco» non devi scrivere niente.
+- **L'inizio deve essere almeno 5 minuti nel futuro.** La form parte da dieci minuti da adesso: per un promemoria «tra poco» non devi scrivere niente.
 - **Non cambia niente finché non salvi.** Quando modifichi un promemoria, Salva resta spento finché non cambi la data o la ricorrenza.
 
 ### Promemoria che non arrivano
@@ -108,7 +108,7 @@ Quali promemoria li hanno:
 
 - **Un promemoria singolo a una persona:** Fatto e Rimanda.
 - **Un promemoria ricorrente:** solo Fatto, che ferma la serie. Rimandare sposterebbe una sola occorrenza: il promemoria del task non può contenerla.
-- **Un promemoria a un ruolo:** non cambia niente. Nel canale tutti vedrebbero i comandi e il primo che clicca deciderebbe per l'intero ruolo.
+- **Un promemoria a un ruolo:** non cambia niente. Nel canale tutti vedrebbero i comandi e il primo che preme deciderebbe per l'intero ruolo.
 - **Un messaggio diretto inviato prima della 2.9.0** mantiene solo il link.
 
 A volte non cambia niente e TTM ti dice perché:
@@ -135,7 +135,7 @@ Passando da una volta a più volte, **Ogni** parte da 1 giorno. I menu offrono s
 
 ### Promemoria passati
 
-TTM non toglie mai un promemoria da solo. Un promemoria con tutti gli avvisi **nel passato** resta sul suo task, come traccia. Non invia più niente e non conta tra i promemoria in attesa. Per impostarlo di nuovo, scegli una nuova data: finché non lo fai, Salva resta spento.
+TTM non rimuove mai un promemoria da solo. Un promemoria con tutti gli avvisi **nel passato** resta sul suo task, come traccia. Non invia più niente e non conta tra i promemoria in attesa. Per impostarlo di nuovo, scegli una nuova data: finché non lo fai, Salva resta spento.
 
 ### Errori comuni
 
@@ -147,7 +147,7 @@ Molti vengono dalla finestra della data nel canale, dove scrivi la data, l'ora e
 | *Un task completato non può avere un promemoria* | Togli prima la spunta al task, se è ancora da fare; oppure scegli un task che non è spuntato. |
 | *La data non esiste* | Controlla insieme giorno, mese e anno (per esempio 31 febbraio). |
 | *Ora non valida* | Usa il formato a 24 ore `HH:mm`, per esempio `15:30`. |
-| *Oltre il piano* o *Oltre il consentito* | Qui i promemoria ricorrenti non sono disponibili: con il piano Free, o spenti in `/config app`. Un promemoria che era già ricorrente può mantenere il numero di volte in cui arriva o diminuirlo. Lo vedi se il piano o l'impostazione sono cambiati mentre il modulo era aperto: riapri le ripetizioni. |
+| *Oltre il piano* o *Oltre il consentito* | Qui i promemoria ricorrenti non sono disponibili: con il piano Free, o spenti in `/config app`. Un promemoria che era già ricorrente può mantenere il numero di volte in cui arriva o diminuirlo. Lo vedi se il piano o l'impostazione sono cambiati mentre la form era aperta: riapri le ripetizioni. |
 | *Fuso orario non valido* | Il nome non corrisponde a un fuso ufficiale: copialo dalla mappa dei fusi orari. |
 
 Un promemoria non è arrivato, o è andato storto qualcos'altro? Vedi le [FAQ](/docs/troubleshooting/#reminders).

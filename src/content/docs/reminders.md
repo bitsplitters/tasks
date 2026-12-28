@@ -110,7 +110,7 @@ Which reminders have them:
 
 - **A single reminder to a person:** Done and Snooze.
 - **A repeating reminder:** only Done, which stops the series. Snooze would move a single occurrence, and the task's reminder can't hold that.
-- **A reminder to a role:** nothing changes. In the channel everyone would see the commands, and the first to click would decide for the whole role.
+- **A reminder to a role:** nothing changes. In the channel everyone would see the commands, and the first to press one would decide for the whole role.
 - **A direct message sent before 2.9.0** keeps only the link.
 
 Sometimes nothing changes, and TTM tells you why:

@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Passe Benachrichtigungen, Verlauf, Erinnerungen, Zeitzone und Berechtigungen mit /config app an."
-fonte: 80ec31cada57
+fonte: '1e6e6e016629'
 ---
 
 Führe den Befehl aus:

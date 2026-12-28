@@ -2,11 +2,11 @@
 title: Pianifica i tuoi video con chi li realizza
 seoTitle: "Bot Discord per content creator: la pipeline dei tuoi video"
 name: Content creator
-description: "Un video a settimana con un montatore e un'artista delle miniature: un promemoria della scadenza che segue il lavoro quando qualcuno è assente, il ping ai moderatori prima della première e il nuovo video annunciato da un webhook."
+description: "Un video a settimana con un montatore e un'artista delle miniature: un promemoria della scadenza che segue il lavoro quando qualcuno è assente, l'avviso ai moderatori prima della première e il nuovo video annunciato da un webhook."
 highlights: "Task assegnati a un altro, un promemoria che segue il nuovo proprietario, una revisione di due persone, un link mailto, un webhook che annuncia il video, Clona per il prossimo video."
 result: "Un video nuovo ogni settimana, anche quando qualcuno è assente."
 intro: |
-  Mia fa un video a settimana per il suo canale. Leo monta, Sam disegna le miniature e i moderatori del server gestiscono la chat durante la première. Il video di questa settimana parla di una minuscola scrivania costruita in un weekend. La lista vive in #produzione, da lunedì 7 a domenica 13 dicembre 2026, con la première sabato alle 18.
+  Mia fa un video a settimana per il suo canale. Leo monta, Sam disegna le miniature e i moderatori del server gestiscono la chat durante la première. Il video di questa settimana parla di una minuscola scrivania costruita in un weekend. La lista si trova in #produzione, da lunedì 7 a domenica 13 dicembre 2026, con la première sabato alle 18.
 order: 6
 team:
   guild: Mia Makes
@@ -19,7 +19,7 @@ team:
     - { id: "11869044175622001", name: Moderatori, about: "Quattro moderatori del server." }
     - { id: "11869044175622002", name: TTM1, about: "Creato da TTM per la revisione finale, di proprietà di Leo e Sam.", members: ["11869044175621002", "11869044175621003"], ttm: true }
   channels:
-    - { id: "11869044175623001", name: produzione, about: "Il team e i moderatori. La lista vive qui." }
+    - { id: "11869044175623001", name: produzione, about: "Il team e i moderatori. La lista si trova qui." }
     - { id: "11869044175623002", name: annunci, about: "Dove i membri scoprono i nuovi video." }
 list:
   title: "Episodio 42: la scrivania minuscola"
@@ -64,9 +64,9 @@ settings:
     why: "Venerdì la maggior parte della lista è fatta. I task spuntati sbiadiscono e la première risalta."
 week:
   - at: 2026-12-07T10:00
-    text: "Mia lancia `/crea-lista` in #produzione e scrive i task della settimana. Poi dà a ognuno il suo proprietario con **Proprietario**: le notifiche menzionano Leo, Sam e @Moderatori, così ognuno sa cosa è suo. **Promemoria** fissa la scadenza del montaggio e l'avviso della premiere, **Webhook** collega «Pubblicare il video» a Nuovo video. Il link dello sponsor apre una nuova email, con l'oggetto già scritto."
+    text: "Mia esegue `/crea-lista` in #produzione e scrive i task della settimana. Poi dà a ognuno il suo proprietario con **Proprietario**: le notifiche menzionano Leo, Sam e @Moderatori, così ognuno sa cosa è suo. **Promemoria** fissa la scadenza del montaggio e l'avviso della première, **Webhook** collega «Pubblicare il video» a Nuovo video. Il link dello sponsor apre una nuova email, con l'oggetto già scritto."
   - at: 2026-12-07T10:30
-    text: "Mia assegna «Revisione finale» a Leo e Sam insieme: sceglie entrambi nel menu sotto **Proprietario**. TTM crea per loro il ruolo **TTM1** e lo rende proprietario. Un proprietario di più persone è una funzione [Premium](/premium/), sbloccata per tutti i server durante la Beta."
+    text: "Mia assegna «Revisione finale» a Leo e Sam insieme: sceglie entrambi nel menu sotto **Proprietario**. TTM crea per loro il ruolo **TTM1** e lo rende proprietario. Un proprietario di più persone è una funzione [Premium](/premium/), sbloccata per tutti i server durante la beta."
   - at: 2026-12-08T09:00
     text: "Leo è assente fino a giovedì sera. Mia **assegna** i suoi due task a Sam: sceglie Sam nel menu sotto **Proprietario**, conferma, poi sceglie «Primo montaggio». Lo rifà per la correzione colore. La notifica nomina Leo e menziona Sam, così Discord lo avvisa."
     card: { kind: notice, type: updated, by: "11869044175621001", from: "11869044175621002", task: "4" }
@@ -81,24 +81,24 @@ week:
     text: "Il promemoria della première menziona @Moderatori in #produzione, come risposta alla lista. Un'ora prima: il promemoria è alle 17."
     card: { kind: reminder, task: "8" }
   - at: 2026-12-12T18:00
-    text: "La première inizia. Mia spunta «Pubblicare il video» e il webhook posta il link in #annunci."
+    text: "La première inizia. Mia spunta «Pubblicare il video» e il webhook pubblica il link in #annunci."
     card: { kind: webhook, webhook: Nuovo video, task: "9", by: "11869044175621001" }
 fonte: cfa7ed148504
 ---
 
 ## La prossima volta
 
-Dopo questo video, Mia apre **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> e preme **Clona**: lo stesso canale, senza le spunte e senza i promemoria. Con **Aggiornamento in blocco** cambia il titolo, i task e i link e toglie il `{{video=…}}` del video vecchio. Poi dà le nuove date con **Promemoria**. Vedi [Clona](/docs/list-actions/#clone).
+Dopo questo video, Mia apre **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> e preme **Clona**: lo stesso canale, senza le spunte e senza i promemoria. Con **Aggiornamento in blocco** cambia il titolo, i task e i link e rimuove il `{{video=…}}` del video vecchio. Poi dà le nuove date con **Promemoria**. Vedi [Clona](/docs/list-actions/#clone).
 
 Il clone tiene TTM1 come proprietario di «Revisione finale», quindi il ruolo resta anche se Mia elimina la vecchia lista: TTM lo elimina solo quando nessuna lista lo usa più.
 
 ## Cosa TTM non fa qui
 
-TTM non carica, non programma, non monta video e non legge le statistiche del tuo canale. Non conserva file: il montaggio e le miniature vivono nel tuo cloud e la lista rimanda a loro. TTM tiene il lavoro della settimana, le scadenze e le persone.
+TTM non carica, non programma, non monta video e non legge le statistiche del tuo canale. Non conserva file: il montaggio e le miniature si trovano nel tuo cloud e la lista rimanda a loro. TTM tiene il lavoro della settimana, le scadenze e le persone.
 
 ## Domande
 
-### E se Mia avesse tolto Leo invece di assegnare i suoi task a Sam?
+### E se Mia avesse rimosso Leo invece di assegnare i suoi task a Sam?
 
 Il promemoria se ne sarebbe andato con lui: un promemoria senza proprietario non raggiunge nessuno. Se non è ancora scattato, TTM chiede prima: puoi chiudere la finestra per tenere tutto. Vedi [Proprietario](/docs/channel-tasks/#owner).
 
@@ -108,4 +108,4 @@ Una notifica menziona chi riceve un task da qualcun altro. Sam ha ricevuto i tas
 
 ### Il promemoria della première può arrivare prima, o due volte?
 
-Il promemoria arriva alla data che dai, quindi un'ora prima significa le 17. Per avvisare i moderatori due volte, un'ora prima e dieci minuti prima, rendilo ripetuto: dalle 17, ogni 50 minuti, due volte in tutto. Anche questo è [Premium](/premium/). Vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders).
+Il promemoria arriva alla data che dai, quindi un'ora prima significa le 17. Per avvisare i moderatori due volte, un'ora prima e dieci minuti prima, rendilo ricorrente: dalle 17, ogni 50 minuti, due volte in tutto. Anche questo è [Premium](/premium/). Vedi [Promemoria ricorrenti](/docs/reminders/#repeating-reminders).

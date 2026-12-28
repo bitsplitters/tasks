@@ -19,7 +19,7 @@ team:
     - { id: "11859044175622001", name: Ufficiali, about: "Ava, Leo, Kai e altri due." }
     - { id: "11859044175622002", name: Raider, about: "Il team dei raid, una trentina di giocatori." }
   channels:
-    - { id: "11859044175623001", name: raid, about: "Dove parlano i raider. La lista vive qui." }
+    - { id: "11859044175623001", name: raid, about: "Dove parlano i raider. La lista si trova qui." }
     - { id: "11859044175623002", name: ufficiali, about: "Privato per gli ufficiali." }
 list:
   title: "Ember Vanguard: la settimana"
@@ -78,7 +78,7 @@ week:
     text: "Il promemoria del raid menziona @Raider in #raid, come risposta alla lista. Arriverà ogni mercoledì alle 19:30 fino a fine marzo."
     card: { kind: reminder, task: "1" }
   - at: 2026-12-09T22:40
-    text: "La prova di Mirel è andata bene. Leo spunta il suo task e il webhook manda a Make la riga per il foglio della formazione."
+    text: "La prova di Mirel è andata bene. Leo spunta il suo task e il webhook invia a Make la riga per il foglio della formazione."
     card: { kind: webhook, webhook: Foglio roster, task: "5", by: "11859044175621002" }
   - at: 2026-12-10T21:30
     text: "Thorn gioca una seconda prova giovedì, con un gruppo più piccolo. Leo la spunta: un'altra riga sul foglio."
@@ -93,7 +93,7 @@ Nessuno spunta il raid: spuntare un task ferma il suo promemoria. Il promemoria 
 
 ## Cosa TTM non fa qui
 
-TTM non legge il gioco. Non ha iscrizioni ai raid, presenze, tracciamento del bottino o calendario con RSVP: lo fa un bot per pianificare i raid. TTM tiene il lavoro della gilda, avvisa il team dei raid in orario e manda al foglio quello che gli ufficiali decidono.
+TTM non legge il gioco. Non ha iscrizioni ai raid, presenze, tracciamento del bottino o calendario con RSVP: lo fa un bot per pianificare i raid. TTM tiene il lavoro della gilda, avvisa il team dei raid in orario e invia al foglio quello che gli ufficiali decidono.
 
 ## Domande
 
@@ -103,7 +103,7 @@ Il 14 marzo 2027 a Chicago l'orologio avanza di un'ora. Ava ha scelto **Giorni**
 
 ### Come mando al foglio il proprietario del task?
 
-`{{user}}` è chi spunta il task, che qui è Leo. Per mandare il proprietario anche quando spunta un altro ufficiale, scrivilo nel task come variabile libera (`{{owner=Leo}}`) e usa `{{owner}}` nel body. `{{task}}` porta il proprietario solo come codice Discord, `<@id>`, che un foglio non sa leggere. Vedi [Personalizzare i webhook con le variabili libere](/docs/tips/#personalize-webhooks-with-free-variables).
+`{{user}}` è chi spunta il task, che qui è Leo. Per inviare il proprietario anche quando spunta un altro ufficiale, scrivilo nel task come variabile libera (`{{owner=Leo}}`) e usa `{{owner}}` nel body. `{{task}}` porta il proprietario solo come codice Discord, `<@id>`, che un foglio non sa leggere. Vedi [Personalizza i webhook con variabili libere](/docs/tips/#personalize-webhooks-with-free-variables).
 
 ### Un raider può spuntare una prova?
 

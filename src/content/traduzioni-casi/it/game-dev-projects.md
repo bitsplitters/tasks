@@ -2,11 +2,11 @@
 title: Porta il tuo gioco al traguardo con il team con cui già parli
 seoTitle: Bot Discord per la gestione di progetti di game dev
 name: Progetti di game dev
-description: "Tre sviluppatori e i loro tester, una milestone alla volta: un passaggio di consegne quando qualcuno si ammala, la build di playtest avviata su GitHub Actions da una spunta e il ping ai tester nel giorno del playtest."
+description: "Tre sviluppatori e i loro tester, una milestone alla volta: un passaggio di consegne quando qualcuno si ammala, la build di playtest avviata su GitHub Actions da una spunta e l'avviso ai tester nel giorno del playtest."
 highlights: "Una milestone per gruppo, un task preso a un altro, un promemoria che segue il nuovo proprietario, un webhook che avvia una build su GitHub Actions, la riunione settimanale nell'Activity."
 result: "Tre sviluppatori arrivano puntuali al giorno del playtest, anche con uno di loro malato."
 intro: |
-  Ava, Leo e Sam fanno **Lantern Keep**, un piccolo roguelike, nelle loro serate. Ava scrive il codice, Leo disegna, Sam compone la musica. Cinque giocatori della loro community provano ogni build. La lista vive in #dev da quando è iniziato il progetto; questa è la settimana da lunedì 7 a domenica 13 dicembre 2026, con un playtest venerdì.
+  Ava, Leo e Sam fanno **Lantern Keep**, un piccolo roguelike, nelle loro serate. Ava scrive il codice, Leo disegna, Sam compone la musica. Cinque giocatori della loro community provano ogni build. La lista si trova in #dev da quando è iniziato il progetto; questa è la settimana da lunedì 7 a domenica 13 dicembre 2026, con un playtest venerdì.
 order: 4
 team:
   guild: Lantern Keep
@@ -18,7 +18,7 @@ team:
   roles:
     - { id: "11849044175622001", name: Tester, about: "Cinque giocatori della community." }
   channels:
-    - { id: "11849044175623001", name: dev, about: "Il canale del team; i tester possono leggerlo. La lista vive qui." }
+    - { id: "11849044175623001", name: dev, about: "Il canale del team; i tester possono leggerlo. La lista si trova qui." }
     - { id: "11849044175623002", name: devlog, about: "Dove i giocatori leggono le novità del gioco." }
     - { id: "11849044175623003", name: playtest, about: "Dove i tester segnalano i bug." }
 list:
@@ -90,7 +90,7 @@ week:
     text: "I bug sono corretti. Ava spunta «Creare la build di playtest» e il webhook avvia la build su GitHub Actions, con la versione scritta nel task."
     card: { kind: webhook, webhook: Build playtest, task: "1.4", by: "11849044175621001" }
   - at: 2026-12-11T18:00
-    text: "Il promemoria dei tester arriva in #dev, come risposta alla lista e menziona @Tester. Uno qualsiasi di loro può spuntare il playtest dopo aver giocato e segnalato."
+    text: "Il promemoria dei tester arriva in #dev, come risposta alla lista, e menziona @Tester. Uno qualsiasi di loro può spuntare il playtest dopo aver giocato e segnalato."
     card: { kind: reminder, task: "1.5" }
   - at: 2026-12-12T12:00
     text: "Il promemoria della musica del trailer raggiunge Ava in messaggio diretto, non Sam: un promemoria segue il proprietario del suo task."
@@ -114,7 +114,7 @@ Scegliere un task senza aver scelto nessuno lo prende solo se è libero. Un task
 
 ### Riaprire il task avvia un'altra build?
 
-No. Il webhook è stato creato con `evento:completamento`, quindi lo fa scattare solo il completamento. Senza un evento, scatterebbe in entrambi i casi. Vedi [Quando scatta un webhook](/docs/webhooks/#when-a-webhook-fires).
+No. Il webhook è stato creato con `evento:completamento`, quindi lo fa scattare solo il completamento. Senza un evento, scatterebbe in entrambi i casi. Vedi [Quando parte un webhook](/docs/webhooks/#when-a-webhook-fires).
 
 ### Un tester può spuntare il playtest?
 

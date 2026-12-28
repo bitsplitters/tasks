@@ -1,10 +1,10 @@
 ---
 title: "Conceptos básicos"
 description: "Una lista en dos lugares, el vocabulario de TTM (tareas, grupos, propietarios, etiquetas, recordatorios) y los permisos que pide."
-fonte: 36831960a489
+fonte: c6c46bc1f74c
 ---
 
-Unos cuantos términos aparecen por toda la app. Apréndelos una vez y todo lo demás encaja.
+Unos cuantos términos aparecen por toda la app. Conocerlos hace que todo lo demás sea más fácil de seguir.
 
 ## Una lista, dos lugares
 
@@ -87,7 +87,7 @@ Lo predeterminado es un solo aviso, y con el plan Free es el único tipo. Los re
 
 Cuando se crea una lista, o se marca o desmarca una tarea, TTM puede publicar una notificación y, si lo activas, registrar cada acción en un **hilo del historial** dedicado, junto a la lista o en un canal que elijas. La notificación de una lista nueva puede mencionar a los propietarios de sus tareas, para que se enteren.
 
-Los cambios hechos en la Activity llegan como un único resumen, cuando la lista vuelve al canal. Cuánto ruido quieres depende por completo de ti: consulta [/config app](/docs/configuration/).
+Los cambios hechos en la Activity llegan como un único resumen, cuando la lista vuelve al canal. Cuántas notificaciones recibes depende de ti: consulta [/config app](/docs/configuration/).
 
 ## Límites y casos particulares
 
@@ -95,7 +95,7 @@ Los cambios hechos en la Activity llegan como un único resumen, cuando la lista
 
 Por defecto los comandos de la app siguen las reglas de visibilidad propias de Discord (Ajustes del servidor → Integraciones). Los botones y las listas, en cambio, siguen siendo utilizables por cualquiera salvo que **sincronices los permisos**: entonces la lista pasa a ser de solo lectura para quienes no tienen permiso, en el canal y en la Activity. Esto también se configura en [/config app](/docs/configuration/#sync-permissions).
 
-`/config` tiene una regla propia: por defecto solo lo ven los miembros con *Gestionar servidor*. Un admin puede cambiarlo en *Ajustes del servidor → Integraciones*. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
+`/config` tiene una regla propia: por defecto solo lo ven los miembros con *Gestionar servidor*. Un administrador puede cambiarlo en *Ajustes del servidor → Integraciones*. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 Algunas acciones tienen una regla propia:
 

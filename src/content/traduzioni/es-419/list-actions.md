@@ -1,7 +1,7 @@
 ---
 title: "Acciones sobre la lista"
 description: "Limpiar, Reabrir todo, Clonar, Descargar, Sellar y Eliminar: qué hace cada una con la lista completa y dónde la encuentras."
-fonte: 8156d2e0c3e5
+fonte: 184399e196eb
 ---
 
 Estas acciones trabajan sobre la **lista completa**, nunca sobre una sola tarea. Dos existen en los dos lugares; las demás, solo en el canal.
@@ -25,7 +25,7 @@ Estas acciones trabajan sobre la **lista completa**, nunca sobre una sola tarea.
 
 **Limpiar lista** quita todas las tareas completadas, subtareas incluidas, y renumera las tareas que se quedan. Un grupo que no está completado se queda, aunque algunas de sus subtareas se vayan.
 
-Primero, una confirmación te dice cuántas tareas se irán y qué se va con ellas. Se van **para siempre**, con sus recordatorios y etiquetas, si los tienen.
+Primero, una confirmación te dice cuántas tareas se quitarán y qué se pierde con ellas. Se quitan **para siempre**, con sus recordatorios y etiquetas, si los tienen.
 
 ## Reabrir todo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 

@@ -1,6 +1,6 @@
 ---
 title: Riferimento dei comandi
-description: Tutti gli slash command in un posto solo, con la pagina che li spiega. Gran parte di TTM vive nei pulsanti, non nei comandi.
+description: Tutti gli slash command in un posto solo, con la pagina che li spiega. Gran parte di TTM si trova nei pulsanti, non nei comandi.
 fonte: e6a07c1866dc
 ---
 
@@ -67,7 +67,7 @@ La scheda è visibile a tutti nel canale, così puoi eseguire il comando dove po
   <img alt="Il messaggio di /news, che vedi solo tu, con la novità della 2.8.0: l'immagine della versione, il titolo 2.8.0 — Ricorda un task con un trillo, la data sotto, 1 dicembre 2026, poi il testo in brevi sezioni. Sotto il testo i pulsanti Server Discord e Note di rilascio, con la freccia dei link che portano fuori da Discord. Sotto il messaggio, Precedente e Successiva." />
 </picture>
 
-Le ultime novità su Team Tasks Manager, nella tua lingua: che cosa c'è di nuovo nel bot e come usarlo. Le novità si aprono in un messaggio che vedi solo tu, con la data sotto il titolo. Puoi aprirla anche da **Altro → News**, sotto una lista, e dal fondo della Home di `/help`.
+Le ultime novità su Team Tasks Manager, nella tua lingua: che cosa c'è di nuovo nel bot e come usarlo. Le novità si aprono in un messaggio che vedi solo tu, con la data sotto il titolo. Puoi aprirle anche da **Altro → News**, sotto una lista, e dal fondo della Home di `/help`.
 
 Sotto il testo, **Server Discord** apre il nostro server di supporto e **Note di rilascio** apre quella versione nella pagina [Note di rilascio](/docs/release-notes/). Quando ci sono novità più vecchie o più recenti, i pulsanti **Precedente** e **Successiva** ti ci portano.
 
@@ -75,7 +75,7 @@ Tornando indietro trovi ogni versione dalla prima, la 1.0.0, ciascuna con il gio
 
 ## Da un messaggio
 
-Due comandi non si scrivono: stanno nel menu di un messaggio. Fai click destro su un messaggio, o tienilo premuto sul telefono, poi apri **App**:
+Due comandi non si scrivono: stanno nel menu di un messaggio. Clicca con il tasto destro su un messaggio, o tienilo premuto sul telefono, poi apri **App**:
 
 - **Aggiungi a una lista** — il messaggio diventa un task in fondo a una lista del canale, con un link per tornare al messaggio.
 - **Crea nuova lista da messaggio** — il messaggio riempie la form di creazione di `/crea-lista`, un task per riga.
@@ -114,7 +114,7 @@ Anche i due comandi nel menu di un messaggio sono tradotti:
 
 ### File che TTM rifiuta
 
-TTM rifiuta subito un file che non sia un `.txt` o che pesi più di **64 KB**. Negli altri casi TTM legge il file. Se qualcosa non torna, TTM non crea niente ed elenca tutti i problemi in un solo messaggio, ognuno con la sua riga o il suo task:
+TTM rifiuta subito un file che non sia un `.txt` o che pesi più di **64 KB**. Negli altri casi TTM legge il file. Se trova un errore, TTM non crea niente ed elenca tutti i problemi in un solo messaggio, ognuno con la sua riga o il suo task:
 
 - **Il formato** — il file non è testo UTF-8 o non inizia con `#!ttm/1`. Il titolo manca.
 

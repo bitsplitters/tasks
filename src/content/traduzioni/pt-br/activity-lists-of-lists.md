@@ -39,7 +39,7 @@ Com [Tarefas e listas concluídas atenuadas](/docs/configuration/#completed-task
 - **O título** é o campo no alto.
 - **Arraste** uma linha pela alça, à esquerda, com o mouse ou com o dedo. No teclado, coloque o foco na alça e use ↑ e ↓. Uma linha mostra onde ela cai, recuada quando a lista entra em um grupo.
 - **Um grupo leva as listas dele junto.** Uma lista solta embaixo do nome de um grupo entra no grupo; no fim de um grupo, mova ela para a esquerda para tirá-la.
-- **×** tira uma linha. Uma lista volta para as não usadas; um grupo deixa as listas dele fora dos grupos.
+- **×** remove uma linha. Uma lista volta para as não usadas; um grupo deixa as listas dele fora dos grupos.
 
 Os dois botões com um ícone ficam embaixo com **Cancelar** e **Salvar** enquanto as linhas rolam. **Salvar** fica apagado enquanto nada mudar, e enquanto alguma regra de [Quando não salva](/docs/lists-of-lists/#when-it-doesnt-save) não for cumprida.
 

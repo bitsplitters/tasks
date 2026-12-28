@@ -44,7 +44,7 @@ Enquanto o painel está aberto, a tarefa fica bloqueada para os outros: veja [Qu
 
 ## Chamar a atenção<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
-**Toque nele** para lembrar na hora o proprietário da tarefa: o TTM manda no canal da lista uma mensagem que o menciona, com a tarefa. Não há uma segunda cor nem nada para salvar: o painel diz *Chamada de atenção enviada*, e a tarefa fica como estava. Diferente das outras alterações, cujas menções chegam com o resumo no fim da sessão, a chamada de atenção sai na hora.
+**Toque nele** para lembrar na hora o proprietário da tarefa: o TTM envia no canal da lista uma mensagem que o menciona, com a tarefa. Não há uma segunda cor nem nada para salvar: o painel diz *Chamada de atenção enviada*, e a tarefa fica como estava. Diferente das outras alterações, cujas menções chegam com o resumo no fim da sessão, a chamada de atenção sai na hora.
 
 ## Conteúdo<img class="inline-ic" src="/icons/task.png" alt="" />
 

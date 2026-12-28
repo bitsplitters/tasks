@@ -2,7 +2,7 @@
 title: "La liste dans le salon"
 seoTitle: "Bot Discord de checklist : la liste de tâches partagée"
 description: "Le message de la liste dans un salon Discord : le menu de cochage, la première rangée de boutons, Autre, et ce qui se passe quand deux personnes la modifient en même temps."
-fonte: b09222909135
+fonte: 8d34ca8e8ae3
 ---
 
 Dès qu'une liste existe, TTM affiche en dessous un **menu de cochage** et **deux rangées de boutons**. Presque rien ici ne demande une commande : tu cliques, c'est tout. La première rangée agit sur toute la liste, et elle est expliquée ici. La deuxième rangée agit sur une seule tâche : voir [Modifier une tâche dans le salon](/docs/channel-tasks/).
@@ -63,7 +63,7 @@ Si le texte ne peut pas être enregistré, TTM te le montre de nouveau avec chaq
 
 ### Nettoyer la liste<img class="inline-ic" src="/icons/clean.png" alt="" />
 
-Une fenêtre de confirmation te dit combien de tâches vont partir, et ce qui part avec elles. Envoie-la pour confirmer, ou ferme la fenêtre pour annuler. Ce que Nettoyer retire et ce qu'il garde : [Nettoyer](/docs/list-actions/#clean).
+Une fenêtre de confirmation te dit combien de tâches vont être supprimées et ce qui est perdu avec elles. Envoie-la pour confirmer, ou ferme la fenêtre pour annuler. Ce que Nettoyer retire et ce qu'il garde : [Nettoyer](/docs/list-actions/#clean).
 
 ### Tout rouvrir<img class="inline-ic" src="/icons/reopen.png" alt="" />
 

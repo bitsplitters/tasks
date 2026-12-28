@@ -105,14 +105,14 @@ If the window doesn't connect within 30 seconds, TTM warns you and the list stay
 
 The button follows the rules of the rest of the list, such as the [permissions synced](/docs/configuration/#sync-permissions) in `/config app`. TTM also refuses, in a message only you can see:
 
-- without Discord's *Use Activities* permission on the channel, which an administrator grants in the channel's *Permissions*;
+- without Discord's *Use Activities* permission on the channel, which an admin grants in the channel's *Permissions*;
 - while the database isn't responding;
 - where Discord doesn't offer the Activity in your region: the list keeps working in the channel;
 - when your plan has no free place: see [How the three places work](/docs/premium/#how-the-three-places-work).
 
 ### Inviting others
 
-It needs Discord's *Create Invite* permission on the channel: without it, TTM tells you so on the button, and how an administrator grants it.
+It needs Discord's *Create Invite* permission on the channel: without it, TTM tells you so on the button, and how an admin grants it.
 
 ### Which lists the home shows
 

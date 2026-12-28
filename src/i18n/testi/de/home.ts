@@ -1,6 +1,6 @@
 // Die Texte der Startseite auf Deutsch: die Schlüssel von src/i18n/testi/en/home.ts. Ein `\n` in den Zeilen des
 // Vergleichs bricht nach dem Satz um (Compare.astro). Ein Text mit Markup wird mit set:html gerendert.
-export const fonte = '865e11d8f4e3';
+export const fonte = '67413b81b652';
 
 export const testi = {
   'title': 'Team Tasks Manager — Discord-Bot für Aufgabenlisten mit Erinnerungen',
@@ -61,7 +61,7 @@ export const testi = {
   'funzioni.owner.t': 'Besitzer und Tags',
   'funzioni.owner.d': 'Jede Aufgabe trägt einen Namen. Tagge, wer Bescheid wissen muss, und er erfährt, wenn sie erledigt ist.',
   'funzioni.promemoria.t': 'Erinnerungen',
-  'funzioni.promemoria.d': 'Fristen rutschen nicht mehr durch: Der Besitzer bekommt auf Discord einen Stups, genau zu dem Zeitpunkt, den du geplant hast.',
+  'funzioni.promemoria.d': 'Fristen rutschen nicht mehr durch: Der Besitzer bekommt auf Discord eine Erinnerung, genau zu dem Zeitpunkt, den du geplant hast.',
   'funzioni.gruppi.t': 'Gruppen und Unteraufgaben',
   'funzioni.gruppi.d': 'Teile große Aufgaben in Schritte. Hake den letzten ab, und die ganze Gruppe ist erledigt.',
   'funzioni.cronologia.t': 'Verlauf',

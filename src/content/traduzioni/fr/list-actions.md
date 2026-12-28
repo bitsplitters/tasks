@@ -1,7 +1,7 @@
 ---
 title: "Actions sur la liste"
 description: "Nettoyer, Tout rouvrir, Cloner, Télécharger, Sceller et Supprimer : ce que chacune fait à la liste entière, et où la trouver."
-fonte: 8156d2e0c3e5
+fonte: 184399e196eb
 ---
 
 Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deux existent aux deux endroits ; les autres seulement dans le salon.
@@ -25,7 +25,7 @@ Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deu
 
 **Nettoyer la liste** enlève toutes les tâches terminées, sous-tâches comprises, et renumérote les tâches qui restent. Un groupe non terminé reste, même quand certaines de ses sous-tâches partent.
 
-D'abord, une confirmation te dit combien de tâches vont partir, et ce qui part avec elles. Elles partent **pour de bon**, avec leurs rappels et leurs tags, si elles en ont.
+D'abord, une confirmation te dit combien de tâches vont être supprimées et ce qui est perdu avec elles. Elles sont supprimées **définitivement**, avec leurs rappels et leurs tags, si elles en ont.
 
 ## Tout rouvrir<img class="inline-ic" src="/icons/reopen.png" alt="" />
 

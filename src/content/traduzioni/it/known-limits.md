@@ -1,7 +1,7 @@
 ---
 title: Limiti noti
-description: "I tetti su liste, task, promemoria e altro: la maggior parte viene da Discord stesso e come lavorarci dentro."
-fonte: ae59603ab909
+description: "I tetti su liste, task, promemoria e altro: da dove vengono (quasi sempre da Discord) e come gestirli."
+fonte: a486d6d0fb06
 ---
 
 Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte dei limiti qui sotto non è una scelta di TTM. Vengono da Discord stesso. Per esempio: quanto può essere lungo un messaggio, quanti menu stanno in un messaggio. Dove un limite è di Discord, lo diciamo.
@@ -28,10 +28,10 @@ Ti invia un file `.txt`, solo a te, in un messaggio che solo tu puoi vedere. È 
 
 | Limite | Valore | Perché |
 | :--- | :--- | :--- |
-| Liste in una lista di liste | **40** | Un messaggio di Discord tiene 6000 caratteri. Ogni riga ne spende circa 120 prima del titolo: l'icona e il link al messaggio della lista. |
+| Liste in una lista di liste | **40** | Un messaggio di Discord tiene 6000 caratteri. Ogni riga ne occupa circa 120 prima del titolo: l'icona e il link al messaggio della lista. |
 | Titoli in una lista di liste | Accorciati con «…» quando serve | Perché 40 liste stiano sempre nel messaggio. |
 
-**I titoli lunghi si accorciano, quelli corti restano interi.** TTM trova la lunghezza più grande che ci sta e accorcia solo i titoli più lunghi di lei, chiudendoli con «…». La lista stessa tiene il suo titolo intero.
+**I titoli lunghi si accorciano, quelli corti restano interi.** TTM trova la lunghezza più grande che ci sta e accorcia solo i titoli che la superano, chiudendoli con «…». La lista stessa tiene il suo titolo intero.
 
 TTM rifiuta una lista di liste solo se non ci starebbe nemmeno con ogni titolo ridotto a 6 caratteri: servono molti nomi di gruppo lunghi. Il messaggio dice di quanti caratteri sfora.
 
@@ -97,7 +97,7 @@ Discord permette **15 webhook per canale**, quindi TTM crea **un webhook per can
 
 Se un canale ha già raggiunto i 15 di Discord (a causa di altri bot o integrazioni), la cronologia di una nuova lista non può partire. Liberane uno in **Impostazioni del canale → Integrazioni → Webhook**. Il canale della cronologia TTM lo controlla quando lo scegli.
 
-Quando la cronologia passa in un canale, i webhook che TTM aveva creato nei canali delle liste restano lì, inutilizzati: TTM li riusa se torni ad **Accanto a ogni lista**. Per toglierli, elimina *TTM timeline* da **Impostazioni del canale → Integrazioni → Webhook** di ogni canale.
+Quando la cronologia passa in un canale, i webhook che TTM aveva creato nei canali delle liste restano lì, inutilizzati: TTM li riusa se torni ad **Accanto a ogni lista**. Per rimuoverli, elimina *TTM timeline* da **Impostazioni del canale → Integrazioni → Webhook** di ogni canale.
 
 ## L'Activity
 
@@ -118,7 +118,7 @@ Quando la cronologia è accesa accanto a ogni lista, chi crea una lista in un ca
 
 In un canale vocale TTM non ha bisogno di *Crea thread pubblici* e *Gestire i webhook*, che servono solo alla cronologia. Gli serve invece *Collegarsi alla chat vocale*: senza, TTM non può scrivere nella chat del canale vocale.
 
-Discord dà *Collegarsi alla chat vocale* a tutti di default; se il tuo server lo toglie su un canale vocale, concedilo a TTM lì, altrimenti `/crea-lista` ti dice che manca.
+Discord dà *Collegarsi alla chat vocale* a tutti di default; se il tuo server lo rimuove su un canale vocale, concedilo a TTM lì, altrimenti `/crea-lista` ti dice che manca.
 
 ---
 

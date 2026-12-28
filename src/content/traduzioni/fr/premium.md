@@ -1,7 +1,7 @@
 ---
 title: "Ce que Premium débloque"
 description: "Ce que l'offre payante ajoute au Free, et ce que chaque limite change au quotidien."
-fonte: d8ddad536f84
+fonte: 136d1b706dc7
 ---
 
 TTM est **entièrement débloqué pendant la bêta**, donc rien de cette page ne s'applique encore. Elle décrit l'offre Free, et ce que Premium lèvera quand la bêta se terminera. Ce qui arrive à ton serveur à la fin de la bêta est dans [Comment fonctionne la bêta](/docs/beta/).
@@ -10,7 +10,7 @@ TTM est **entièrement débloqué pendant la bêta**, donc rien de cette page ne
 
 ## Ce que chacune change, en pratique
 
-Au-delà d'une limite du Free, tu ne peux plus rien ajouter, mais rien de ce qui existe déjà n'est supprimé ni masqué : voir [Comment fonctionne la bêta](/docs/beta/#when-the-beta-ends).
+Au-delà d'une limite du Free, tu ne peux plus rien ajouter, mais rien de ce qui existe déjà n'est supprimé ni masqué : voir [Quand la bêta se termine](/docs/beta/#when-the-beta-ends).
 
 \* **Une limite fixée par Discord, pas par nous.** Elle est la même sur toutes les offres : Premium te permet de l'*atteindre*, jamais de la dépasser. Voir [Limites connues](/docs/known-limits/).
 

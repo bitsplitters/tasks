@@ -2,7 +2,7 @@
 title: La lista nel canale
 seoTitle: "Bot Discord per checklist: la lista condivisa"
 description: "Il messaggio della lista in un canale Discord: il menu di spunta, la prima riga di pulsanti, Altro e che cosa succede quando due persone modificano la stessa lista."
-fonte: b09222909135
+fonte: 8d34ca8e8ae3
 ---
 
 Quando una lista esiste, TTM mostra un **menu di spunta** e **due righe di pulsanti** sotto di essa. Quasi niente qui richiede un comando: basta un click. La prima riga agisce sull'intera lista ed è spiegata qui. La seconda agisce su un singolo task: vedi [Modificare un task nel canale](/docs/channel-tasks/).
@@ -46,30 +46,30 @@ Questi pulsanti non toccano mai un singolo task: agiscono sull'**intera lista**.
 |  | Pulsante | Che cosa fa |
 | :---: | :--- | :--- |
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Apre la lista nell'Activity, una finestra dentro Discord dove ci lavorate insieme. Vedi [L'Activity](/docs/activity/). |
-| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Aggiornamento<br>in blocco** | Modifica il titolo e l'intera lista come testo, in un unico modulo. Per il proprietario, i tag, il promemoria o il webhook di un solo task usa la [seconda riga](#row-2--acts-on-a-single-task).
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Aggiornamento<br>in blocco** | Modifica il titolo e l'intera lista come testo, in un'unica form. Per il proprietario, i tag, il promemoria o il webhook di un solo task usa la [seconda riga](#row-2--acts-on-a-single-task).
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Pulisci lista** | Rimuove ogni task completato, dopo una conferma. |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Riapri tutti** | Riporta da fare ogni task completato. Puoi anche spostare i loro promemoria a una nuova data. |
 | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Altro** | Apre un pannello con le azioni che ti servono meno spesso, in tre sezioni: **News**, la **Guida** dentro Discord e **Azioni** (clonare, scaricare, sigillare o eliminare la lista). Finché il server ha una novità non aperta, **Altro** è animato. |
 
 ### Aggiornamento in blocco<img class="inline-ic" src="/icons/edit.png" alt="" />
 
-**Aggiornamento in blocco** apre un modulo con il titolo e l'intera lista come testo: una riga per task, nel formato spiegato in [Modificare una lista a mano](/docs/writing-a-list/). Cambia ciò che ti serve e invia.
+**Aggiornamento in blocco** apre una form con il titolo e l'intera lista come testo: una riga per task, nel formato spiegato in [Modificare una lista a mano](/docs/writing-a-list/). Cambia ciò che ti serve e invia.
 
 - Persone, ruoli e canali compaiono per nome e le date dei promemoria nel tuo fuso orario.
 - Una riga sotto il testo spiega come aggiungere qualcuno di nuovo: vedi [Persone, ruoli e canali per nome](/docs/writing-a-list/#people-roles-and-channels-by-name).
-- Mentre il modulo è aperto, tutti gli altri continuano a usare la lista: vedi [Quando due persone modificano la stessa lista](#when-two-people-edit-the-same-list).
+- Mentre la form è aperta, tutti gli altri continuano a usare la lista: vedi [Quando due persone modificano la stessa lista](#when-two-people-edit-the-same-list).
 
 Se il testo non si può salvare, TTM te lo mostra di nuovo con tutti i problemi: vedi [Quando il testo non si può salvare](/docs/writing-a-list/#when-the-text-cant-be-saved).
 
 ### Pulisci lista<img class="inline-ic" src="/icons/clean.png" alt="" />
 
-Una finestra di conferma ti dice quanti task se ne vanno e che cosa se ne va con loro. Inviala per confermare, oppure chiudi la finestra per annullare. Che cosa rimuove Pulisci e che cosa conserva: [Pulisci](/docs/list-actions/#clean).
+Una finestra di conferma ti dice quanti task saranno rimossi e che cosa si perde con loro. La rimozione è **definitiva**. Inviala per confermare, oppure chiudi la finestra per annullare. Che cosa rimuove Pulisci e che cosa conserva: [Pulisci](/docs/list-actions/#clean).
 
 ### Riapri tutti<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 Il bot ti chiede in un messaggio che solo tu puoi vedere: **Riapri**, **Nuova data** oppure **Annulla**. **Nuova data** apre la finestra della data, la stessa di un [promemoria](/docs/channel-tasks/#reminder): scegli la data a cui si sposta il primo promemoria. Che cosa cambia Riapri tutti: [Riapri tutti](/docs/list-actions/#reopen-all).
 
-### Che cosa c'è in Altro<img class="inline-ic" src="/icons/other.png" alt="" />
+### Cosa c'è in Altro<img class="inline-ic" src="/icons/other.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-more">
   <img alt="Il puntatore su Altro, l'ultimo pulsante della prima riga. Poi il pannello che vedi solo tu, in tre sezioni: News, con l'ultima news già letta; Guida; Azioni sulla lista Torneo del sabato, con Clona, Download, Sigilla ed Elimina. Ogni voce dice che cosa fa e ha il suo pulsante." />
@@ -111,7 +111,7 @@ Che cosa conserva una copia e i limiti del tuo piano: [Clona](/docs/list-actions
 
 ## Riga 2: agisce su un singolo task
 
-La seconda riga ha cinque pulsanti (Trillo, Proprietario, Tag, Promemoria e Webhook). Proprietario, Tag, Promemoria e Webhook sono interruttori a tre stati: spento, modifica o elimina; il Trillo ha solo spento e acceso. Accendine uno e poi scegli il task. Per cambiare o eliminare il testo di un task usa **Aggiornamento in blocco** (prima riga). Ogni pulsante, i suoi moduli e i suoi menu: [Modificare un task nel canale](/docs/channel-tasks/).
+La seconda riga ha cinque pulsanti (Trillo, Proprietario, Tag, Promemoria e Webhook). Proprietario, Tag, Promemoria e Webhook sono interruttori a tre stati: spento, modifica o elimina; il Trillo ha solo spento e acceso. Accendine uno e poi scegli il task. Per cambiare o eliminare il testo di un task usa **Aggiornamento in blocco** (prima riga). Ogni pulsante, le sue form e i suoi menu: [Modificare un task nel canale](/docs/channel-tasks/).
 
 ## Quando due persone modificano la stessa lista
 
@@ -129,7 +129,7 @@ Il motivo sta in come funziona Discord. Non dice al bot quando qualcuno chiude u
 
 Mentre scrivi in **Aggiornamento in blocco**, o scegli la data di un promemoria, gli altri continuano a lavorare sulla lista. Quando salvi **Aggiornamento in blocco**, TTM mette insieme le due cose: il tuo testo e le spunte, i proprietari, i tag, i promemoria e i webhook cambiati nel frattempo.
 
-Ti chiede che cosa fare solo quando non può tenere tutte e due le cose, perché qualcuno ha cambiato un task che hai cambiato anche tu, oppure ha aggiunto, tolto o riscritto dei task. In quel caso non viene salvato ancora niente: un messaggio che solo tu puoi vedere dice chi ha aggiornato la lista, mostra il testo che hai scritto e offre tre scelte:
+Ti chiede che cosa fare solo quando non può tenere tutte e due le cose, perché qualcuno ha cambiato un task che hai cambiato anche tu, oppure ha aggiunto, rimosso o riscritto dei task. In quel caso non viene salvato ancora niente: un messaggio che solo tu puoi vedere dice chi ha aggiornato la lista, mostra il testo che hai scritto e offre tre scelte:
 
 - **Sovrascrivi**: salva il tuo testo. Gli aggiornamenti fatti nel frattempo si perdono.
 - **Ricarica**: riapre **Aggiornamento in blocco** con la lista aggiornata. Il tuo testo resta nel messaggio, per copiarlo.
@@ -153,10 +153,10 @@ Dalla tua prima modifica un task resta tuo finché non salvi o annulli. Gli altr
 
 ### Quando la lista cambia mentre la modifichi
 
-- TTM tiene gli aggiornamenti degli altri senza chiedere solo quando hanno lasciato com'erano il titolo e il testo dei task. Se qualcuno ha aggiunto, tolto, spostato o riscritto un task, per esempio con **Pulisci lista** o da un messaggio, te lo chiede.
+- TTM tiene gli aggiornamenti degli altri senza chiedere solo quando hanno lasciato com'erano il titolo e il testo dei task. Se qualcuno ha aggiunto, rimosso, spostato o riscritto un task, per esempio con **Pulisci lista** o da un messaggio, te lo chiede.
 - Il messaggio dice il nome di chi ha aggiornato la lista per ultimo. Quando TTM non lo sa, per esempio perché nel frattempo si è riavviato, dice solo che la lista è stata aggiornata.
 - Se la lista viene sigillata, eliminata o portata nell'Activity mentre scrivi, non viene salvato niente. Il bot te lo dice e ti restituisce il testo che avevi scritto.
-- Un promemoria segue il suo task: se mentre scegli la data altri task vengono aggiunti o tolti, va comunque a quello che avevi scelto. Se quel task è stato completato o tolto, oppure il suo promemoria è cambiato, il tuo non viene salvato e TTM ti dice perché.
+- Un promemoria segue il suo task: se mentre scegli la data altri task vengono aggiunti o rimossi, va comunque a quello che avevi scelto. Se quel task è stato completato o rimosso, oppure il suo promemoria è cambiato, il tuo non viene salvato e TTM ti dice perché.
 - Se la lista viene sigillata prima che tu confermi **Pulisci lista** o **Riapri tutti**, non cambia niente e TTM te lo dice.
 
 ## Dove andare dopo

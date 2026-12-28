@@ -79,5 +79,5 @@ O TTM diz por quê, em uma mensagem que só você vê:
 
 ## Para onde ir depois
 
-- [Editar uma lista à mão](/docs/writing-a-list/) — o que o texto de uma lista pode conter.
-- [Editar uma tarefa no canal](/docs/channel-tasks/) — proprietário, tags e lembrete para a tarefa nova.
+- [Editando uma lista à mão](/docs/writing-a-list/) — o que o texto de uma lista pode conter.
+- [Editando uma tarefa no canal](/docs/channel-tasks/) — proprietário, tags e lembrete para a tarefa nova.

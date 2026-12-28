@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Perguntas frequentes: respostas rápidas para os problemas mais comuns, cada uma com um link para a página que a explica por completo."
-fonte: 44ecb0b479b9
+fonte: 2cbc89baae36
 ---
 
 Encontre abaixo o problema que você está tendo. Cada resposta é curta e leva à página que a explica por completo. Os problemas da lista estão separados por lugar: [no canal](#in-the-channel) e [na Activity](#in-the-activity).
@@ -36,7 +36,7 @@ Como funciona agora: [Quando duas pessoas editam a mesma lista](/docs/the-task-l
 
 ### Minhas tags ou meu proprietário não foram salvos
 
-Os menus **Tag** e **Proprietário** esperam você confirmar a escolha. No celular, toque em **Salvar** embaixo do menu aberto. No computador não há botão Salvar: clique em qualquer lugar fora do menu, e fechá-lo aplica a escolha. Veja [Confirmar uma seleção](/docs/channel-tasks/#confirming-a-selection--desktop-vs-mobile).
+Os menus **Tag** e **Proprietário** esperam você confirmar a escolha. No celular, toque em **Salvar** embaixo do menu aberto. No computador não há botão Salvar: clique em qualquer lugar fora do menu, e fechá-lo aplica a escolha. Veja [Confirmando uma seleção](/docs/channel-tasks/#confirming-a-selection--desktop-vs-mobile).
 
 Com **Manter o estado após a seleção** desativado (o padrão), escolha primeiro as pessoas e depois a tarefa. Veja [Tag](/docs/channel-tasks/#tag).
 

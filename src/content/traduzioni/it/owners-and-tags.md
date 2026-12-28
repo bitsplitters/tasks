@@ -2,7 +2,7 @@
 title: Proprietari e tag
 seoTitle: "Assegnare i task su Discord: proprietari e tag"
 description: A chi appartiene un task, chi menziona e i ruoli che crea TTM quando un task ha più proprietari.
-fonte: f94e2e5f9d6c
+fonte: a8b24f7549fb
 ---
 
 Un task può avere un **proprietario** e più **tag**. Il proprietario è la persona a cui il task appartiene: chi può spuntarlo e chi riceve il suo promemoria. I tag sono gli utenti e i ruoli menzionati sul task, per esempio le persone da avvisare quando viene completato.
@@ -25,13 +25,13 @@ Il proprietario può essere:
 
 **Un task di più persone** funziona come un task che ha per proprietario un ruolo. Il ruolo si chiama TTM1, TTM2 e così via e ce l'hanno solo le persone che hai scelto. Per crearlo TTM ha bisogno del permesso *Gestire i ruoli*: vedi [I ruoli che crea TTM](#the-roles-ttm-creates).
 
-**Per prendere un task per te**, nel canale: clicca **Proprietario** finché diventa blu, poi scegli il task senza scegliere nessuno. Funziona su un task senza proprietario. Un task che ne ha già uno cambia solo se scegli te stesso nel menu: vedi [Proprietario](/docs/channel-tasks/#owner).
+**Per prendere un task per te**, nel canale: premi **Proprietario** finché diventa blu, poi scegli il task senza scegliere nessuno. Funziona su un task senza proprietario. Un task che ne ha già uno cambia solo se scegli te stesso nel menu: vedi [Proprietario](/docs/channel-tasks/#owner).
 
 **Chi riceve un task da qualcun altro viene menzionato** nella notifica nel canale, così Discord lo avvisa: una persona o tutti quelli del ruolo. Nell'Activity la menzione arriva con il riepilogo alla fine della sessione.
 
 **Per ricordare a un proprietario il suo task**, premi **Trillo** <img class="inline-ic" src="/icons/nudge.png" alt="" /> e scegli il task: TTM menziona il proprietario nel canale, senza spuntare niente. Vedi [Trillo](/docs/channel-tasks/#nudge).
 
-**Togliere il proprietario toglie anche il suo promemoria**, perché non resta nessuno a riceverlo. Se il promemoria non è ancora scattato, TTM ti chiede prima di confermare.
+**Rimuovere il proprietario rimuove anche il suo promemoria**, perché non resta nessuno a riceverlo. Se il promemoria non è ancora scattato, TTM ti chiede prima di confermare.
 
 Come il promemoria raggiunge una persona o un ruolo: vedi [Come arriva il promemoria](/docs/reminders/#how-the-reminder-arrives). Chi può spuntare un task con un proprietario: vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
 
@@ -43,13 +43,13 @@ Come il promemoria raggiunge una persona o un ruolo: vedi [Come arriva il promem
 
 Un tag è un utente o un ruolo menzionato sul task. I tag non cambiano chi può spuntare il task: dicono chi dovrebbe saperlo.
 
-Una nuova scelta di tag **sostituisce** la vecchia: il task viene taggato esattamente con le persone e i ruoli che hai scelto. Per aggiungere qualcuno, mantieni gli altri nella tua scelta. Togliere i tag li toglie tutti insieme.
+Una nuova scelta di tag **sostituisce** la vecchia: il task viene taggato esattamente con le persone e i ruoli che hai scelto. Per aggiungere qualcuno, mantieni gli altri nella tua scelta. Rimuovere i tag li rimuove tutti insieme.
 
-Come li scegli cambia un po' fra i due posti. Nel canale un'impostazione del server decide se sovrascrivi i tag o li modifichi dal vivo: vedi [Tag](/docs/channel-tasks/#tag). Nell'Activity parti sempre dai tag che il task ha adesso: vedi [Tag](/docs/activity-list/#tag).
+Come li scegli cambia un po' tra i due posti. Nel canale un'impostazione del server decide se sovrascrivi i tag o li modifichi dal vivo: vedi [Tag](/docs/channel-tasks/#tag). Nell'Activity parti sempre dai tag che il task ha adesso: vedi [Tag](/docs/activity-list/#tag).
 
-**Taggarti** è un click in tutti e due i posti: gli altri tag restano come sono. Nel canale, **Tag** blu e il task, col menu vuoto: una seconda volta sullo stesso task toglie il tuo tag. Nell'Activity, **Tag** e **Salva**: il tuo nome è già aggiunto.
+**Taggarti** è un click in tutti e due i posti: gli altri tag restano come sono. Nel canale, **Tag** blu e il task, col menu vuoto: una seconda volta sullo stesso task rimuove il tuo tag. Nell'Activity, **Tag** e **Salva**: il tuo nome è già aggiunto.
 
-Nel testo di una lista un tag è `@` e il nome, come `@Ava` e il proprietario è lo stesso nome seguito da due punti, `@Ava:`: vedi [Modificare una lista a mano](/docs/writing-a-list/#owners-the-mention-with-a-colon).
+Nel testo di una lista un tag è `@` e il nome, come `@Ava`, e il proprietario è lo stesso nome seguito da due punti, `@Ava:`: vedi [Modificare una lista a mano](/docs/writing-a-list/#owners-the-mention-with-a-colon).
 
 ## Limiti e casi particolari
 
@@ -68,7 +68,7 @@ Quando dai un task a più persone, TTM:
 - assegna il ruolo alle persone che hai scelto, una alla volta;
 - rende il ruolo il proprietario del task.
 
-#### Che cosa gli serve
+#### Cosa gli serve
 
 Al bot serve il permesso *Gestire i ruoli* e il link d'invito lo include. Senza, TTM non crea né elimina ruoli. In un server che ha aggiunto il bot prima, un amministratore potrebbe dover concederlo al ruolo del bot. Fallo in *Impostazioni del server → Ruoli*, non su un canale.
 
@@ -94,7 +94,7 @@ TTM ricorda i ruoli che crea e le persone a cui li ha assegnati. Un ruolo resta 
 - nessun permesso, né sul server né su un canale;
 - lo stesso numero di membri.
 
-Se lo rinomini, gli dai un permesso, lo aggiungi ai permessi di un canale o aggiungi o togli un membro, diventa uno dei ruoli del tuo server.
+Se lo rinomini, gli dai un permesso, lo aggiungi ai permessi di un canale o aggiungi o rimuovi un membro, diventa uno dei ruoli del tuo server.
 
 TTM lo controlla prima di eliminare un ruolo e quando mostra il proprietario di un task da cambiare. Un ruolo che non è più di TTM non viene mai eliminato e la scelta del proprietario mostra il ruolo al posto delle persone.
 
@@ -106,7 +106,7 @@ TTM vede *quanti* membri ha un ruolo, ma non *chi* sono. Quindi se scambi un mem
 
 TTM elimina un ruolo che ha creato, anche dal server, quando sono vere entrambe queste condizioni:
 
-- **nessuna lista lo usa più**, come proprietario o come tag e nessun permesso di comando lo usa;
+- **nessuna lista lo usa più**, come proprietario o come tag, e nessun permesso di comando lo usa;
 - ha ancora l'aspetto di un ruolo di TTM.
 
 TTM controlla ogni dieci minuti e non tocca mai un ruolo creato da meno di dieci minuti. Alcuni ruoli restano sempre:

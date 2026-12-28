@@ -4,7 +4,7 @@ description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser
 fonte: f057708c0470
 ---
 
-In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
+In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Listenaktionen](/docs/list-actions/).
 
 Unter der Liste hilft eine Zeile allen, die neu sind: *Du weißt nicht, wo du anfangen sollst? Tippe auf das Kästchen einer Aufgabe, um sie abzuhaken, oder auf ihren Text, um sie zu bearbeiten.* Sie folgt den [Tipps](/docs/configuration/#tips) des Servers, wie im Kanal.
 
@@ -139,7 +139,7 @@ Eine Zeile unter dem Text sagt, wie man jemand Neuen hinzufügt, und verlinkt au
   <img alt="Alle Aufgaben der Liste sind abgehakt und der grüne Balken ist voll; Das Finale streamen hat außerdem eine Erinnerung. Der Zeiger steht auf Alle wieder öffnen, dem vierten Button der ersten Reihe. Dann das Fenster Alle wieder öffnen: Die 6 erledigten Aufgaben von Samstagsturnier wieder öffnen? Alle Aufgaben sind wieder offen und die verknüpften Webhooks werden aufgerufen. Ein Hinweis erklärt Neues Datum, das auch die Erinnerungen verschiebt. Unten Abbrechen, Neues Datum und Wieder öffnen." />
 </picture>
 
-**Alle wieder öffnen** bittet dich jedes Mal um Bestätigung. **Neues Datum** im selben Fenster verschiebt die Erinnerungen der Aufgaben, die du wieder öffnest. Das Wiedereröffnen löst die Webhooks zur Wiedereröffnung der Aufgaben aus, die du wieder öffnest. Was beide Aktionen ändern: [Aktionen auf der Liste](/docs/list-actions/).
+**Alle wieder öffnen** bittet dich jedes Mal um Bestätigung. **Neues Datum** im selben Fenster verschiebt die Erinnerungen der Aufgaben, die du wieder öffnest. Das Wiedereröffnen löst die Webhooks zur Wiedereröffnung der Aufgaben aus, die du wieder öffnest. Was beide Aktionen ändern: [Listenaktionen](/docs/list-actions/).
 
 ## Grenzen und Sonderfälle
 

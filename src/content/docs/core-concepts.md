@@ -5,7 +5,7 @@ group: Getting started
 order: 2
 ---
 
-A few terms come up throughout the app. Learn them once and everything else clicks into place.
+A few terms come up throughout the app. Knowing them makes everything else easier to follow.
 
 ## One list, two places
 
@@ -88,7 +88,7 @@ One ping is the default, and on the Free plan it is the only kind. Repeating rem
 
 When a list is created, or a task is ticked or unticked, TTM can post a notification and — if you enable it — record every action in a dedicated **history thread**, next to the list or in a channel you choose. A new list's notification can mention the owners of its tasks, so they hear about it.
 
-Changes made in the Activity arrive as one summary, when the list goes back to the channel. How much noise you want is entirely up to you: see [/config app](/docs/configuration/).
+Changes made in the Activity arrive as one summary, when the list goes back to the channel. How many notifications you get is up to you: see [/config app](/docs/configuration/).
 
 ## Limits and special cases
 

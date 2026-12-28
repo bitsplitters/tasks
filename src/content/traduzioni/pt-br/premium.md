@@ -1,7 +1,7 @@
 ---
 title: "O que o Premium desbloqueia"
 description: "O que o plano pago acrescenta ao Free e o que cada limite muda no dia a dia."
-fonte: d8ddad536f84
+fonte: 136d1b706dc7
 ---
 
 O TTM está **totalmente desbloqueado durante a beta**, então nada desta página vale ainda. Ela descreve o plano Free e o que o Premium vai liberar quando a beta terminar. O que acontece com o seu servidor quando a beta termina está em [Como a beta funciona](/docs/beta/).
@@ -10,7 +10,7 @@ O TTM está **totalmente desbloqueado durante a beta**, então nada desta págin
 
 ## O que cada um muda, na prática
 
-Acima de um limite do Free você não pode adicionar mais, mas nada do que já existe é excluído ou escondido: veja [Como a beta funciona](/docs/beta/#when-the-beta-ends).
+Acima de um limite do Free você não pode adicionar mais, mas nada do que já existe é excluído ou escondido: veja [Quando a beta terminar](/docs/beta/#when-the-beta-ends).
 
 \* **Um limite imposto pelo Discord, não por nós.** É o mesmo em todos os planos: o Premium deixa você *chegar* nele, nunca passar dele. Veja [Limites conhecidos](/docs/known-limits/).
 
@@ -20,7 +20,7 @@ Acima de um limite do Free você não pode adicionar mais, mas nada do que já e
 
 **Lembretes ativos — 10 → ilimitados.** O limite conta os lembretes *aguardando ao mesmo tempo*, não os lembretes por dia. Um lembrete deixa de contar depois do último aviso ou quando você o remove, e um recorrente conta uma vez só.
 
-**Repetições por lembrete — só único → até 50.** No plano Free todo lembrete dispara uma vez. No Premium um lembrete pode chegar até 50 vezes no total, a primeira incluída, se um admin ativar **Lembretes recorrentes** em [/config app](/docs/configuration/#recurring-reminders). Os lembretes recorrentes que você já tem continuam disparando no plano Free: veja [Lembretes](/docs/reminders/#repeating-reminders-and-the-plan).
+**Repetições por lembrete — só único → até 50.** No plano Free todo lembrete dispara uma vez. No Premium um lembrete pode chegar até 50 vezes no total, a primeira incluída, se um administrador ativar **Lembretes recorrentes** em [/config app](/docs/configuration/#recurring-reminders). Os lembretes recorrentes que você já tem continuam disparando no plano Free: veja [Lembretes](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Pessoas por proprietário — 1 → até 25 \*.** No plano Free o proprietário de uma tarefa é uma pessoa ou um cargo. No Premium podem ser até 25 pessoas, que compartilham um cargo criado pelo TTM: veja [Os cargos que o TTM cria](/docs/owners-and-tags/#the-roles-ttm-creates).
 

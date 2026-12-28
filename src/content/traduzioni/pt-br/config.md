@@ -18,6 +18,6 @@ As tarefas em si nunca são tratadas aqui: tudo sobre uma única lista fica nos 
 
 Por padrão, só membros com a permissão *Gerenciar servidor* veem `/config`. Isso vale para `/config app`, `/config lists` e `/config webhook`.
 
-Um admin pode abri-lo para outros cargos ou membros, ou fechá-lo em alguns canais. Faça isso em *Configurações do servidor → Integrações → Team Tasks Manager*, no comando `/config`. O Discord define essas regras para o comando inteiro, não para cada subcomando: quem pode abrir `/config` pode usar todos os painéis dele.
+Um administrador pode abri-lo para outros cargos ou membros, ou fechá-lo em alguns canais. Faça isso em *Configurações do servidor → Integrações → Team Tasks Manager*, no comando `/config`. O Discord define essas regras para o comando inteiro, não para cada subcomando: quem pode abrir `/config` pode usar todos os painéis dele.
 
 As permissões que você sincroniza com **Carregar permissões** em `/config app` valem para as suas listas, não para `/config`. Veja [Sincronizar permissões](/docs/configuration/#sync-permissions).
