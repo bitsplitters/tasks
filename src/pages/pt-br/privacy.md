@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "Política de Privacidade"
 description: "Quais dados o bot do Discord Team Tasks Manager coleta, por quê e como são tratados."
 updated: "Última atualização: 28 de dezembro de 2026"
-fonte: 39fbeb88a8cd
+fonte: 9dfd54535bb6
 ---
 
 Esta Política de Privacidade explica quais dados o bot **Team Tasks Manager** (“TTM”) coleta e como os tratamos. Ela vale para o uso do bot no Discord, Activity incluída (veja [A Activity](#a-activity)), para o nosso servidor da comunidade no Discord (veja [Nosso servidor da comunidade](#nosso-servidor-da-comunidade)) e para os nossos sites (veja [Nossos sites](#nossos-sites)). Para saber dos seus direitos segundo a lei de proteção de dados da UE, veja também a nossa [página do GDPR](/pt-br/gdpr/).
@@ -32,7 +32,7 @@ O TTM guarda apenas o que é necessário para manter listas de tarefas dentro do
 
 ## O que NÃO coletamos
 
-- **Não** lemos nem guardamos as suas mensagens gerais ou mensagens diretas do Discord. O bot não usa nenhum dos acessos privilegiados do Discord: nem o conteúdo das mensagens, nem a lista de membros, nem a presença. A única exceção é uma mensagem que alguém escolhe de propósito, com **Adicionar a uma lista** ou **Criar lista da mensagem** no menu *Apps* dela: o Discord então entrega essa mensagem ao bot, seja quem for o autor, e o TTM guarda o texto dela como tarefa, com um link para a mensagem.
+- **Não** lemos nem guardamos as suas mensagens gerais ou mensagens diretas do Discord. O bot não usa nenhum dos acessos privilegiados do Discord: nem o conteúdo das mensagens, nem a lista de membros, nem a presença. A única exceção é uma mensagem que alguém escolhe de propósito, com **Adicionar a uma lista** ou **Criar lista da mensagem** no menu *Apps* dela: o Discord então entrega essa mensagem ao bot, seja quem for o autor, e o TTM guarda o texto dela em uma lista, com um link para a mensagem.
 - **Não** coletamos endereços de e-mail, senhas nem dados de pagamento por meio do bot. Se você nos escreve por e-mail, usamos o seu endereço apenas para responder.
 
 ## Por que usamos

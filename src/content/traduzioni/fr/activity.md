@@ -93,7 +93,7 @@ L'engrenage en haut à droite a deux groupes. Sous **Pour toi, partout**, **Fuse
 
 Sous **Sur cet appareil**, **Taille du texte**, **Thème** et **Lignes espacées**, plus de place pour toucher sur un téléphone, ne s'appliquent qu'à toi, sur cet appareil.
 
-**Se souvenir de moi sur cet appareil** est désactivé tant que tu ne l'actives pas. À chaque ouverture de l'Activity, TTM demande à Discord qui tu es et tu attends. Si tu l'actives, ton appareil garde l'accès que Discord donne à TTM, 7 jours au maximum, et l'ouverture suivante est plus rapide : sur un téléphone, environ 1 seconde au lieu de 5. L'Activity te le demande une fois, en bas de l'accueil ou de la liste. Tu peux changer d'avis ici à tout moment.
+**Se souvenir de moi sur cet appareil** est désactivé tant que tu ne l'actives pas. À chaque ouverture de l'Activity, TTM demande à Discord qui tu es et tu attends. Si tu l'actives, ton appareil garde l'accès que Discord donne à TTM, 7 jours au maximum, et l'ouverture suivante est plus rapide : sur un téléphone, environ 1 seconde au lieu de 5. L'Activity te le demande une fois, en bas de l'accueil ou de la liste. Tu peux changer d'avis ici à tout moment.
 
 ## Limites et cas particuliers
 

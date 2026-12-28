@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "RGPD et tes droits sur tes données"
 description: "Comment Team Tasks Manager respecte le Règlement général européen sur la protection des données."
 updated: "Dernière mise à jour : 28 décembre 2026"
-fonte: a441ac6ec0c3
+fonte: d0f02cef482c
 ---
 
 Comme **bitsplitters** opère dans l'Union européenne, l'utilisation de **Team Tasks Manager** (« TTM ») est soumise au **Règlement général sur la protection des données (RGPD)**. Cette page explique la base juridique du traitement et les droits dont tu disposes. Elle complète notre [Politique de confidentialité](/fr/privacy/), qui liste exactement les données que nous traitons.
@@ -48,7 +48,7 @@ Nous ne conservons les données que le temps nécessaire pour fournir le service
 
 ## Transferts internationaux
 
-Le bot, sa base de données et ses sauvegardes sont hébergés par **OVHcloud** sur un serveur dédié en **France (centre de données de Gravelines)**, dans l'Espace économique européen (EEE). Notre messagerie est elle aussi hébergée par OVHcloud en France. Pour la sécurité et la maintenance, deux sociétés du groupe OVHcloud, au **Canada** et au **Royaume-Uni**, peuvent aussi intervenir à distance sur ces services : les deux pays bénéficient d'une décision d'adéquation de la Commission européenne (art. 45 du RGPD). Une seconde copie des sauvegardes est conservée en **Italie**, sur notre propre ordinateur.
+Le bot, sa base de données et ses sauvegardes sont hébergés par **OVHcloud** sur un serveur dédié en **France (centre de données de Gravelines)**, dans l'Espace économique européen (EEE). Notre messagerie est elle aussi hébergée par OVHcloud en France. Pour la sécurité et la maintenance, deux sociétés du groupe OVHcloud, au **Canada** et au **Royaume-Uni**, peuvent aussi intervenir à distance sur ces services : les deux pays bénéficient d'une décision d'adéquation de la Commission européenne (art. 45 du RGPD). Une seconde copie des sauvegardes est conservée en **Italie**, sur notre propre ordinateur.
 
 Certaines données quittent l'EEE via des services établis aux **États-Unis** :
 

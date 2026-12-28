@@ -10,7 +10,7 @@ Tous les changements que tu vois dans Discord sont listés ici, du plus récent 
 
 Released 2026-12-28
 
-- **[Se souvenir de moi sur cet appareil](/docs/activity/#your-settings)** — l'accès que Discord donne à TTM ne reste sur ton appareil que si tu l'actives. L'Activity s'ouvre alors plus vite : sur un téléphone, en 1 seconde environ au lieu de 5. L'Activity te le demande une fois, et tu peux changer d'avis dans ses paramètres. Avant, l'accès était gardé 7 jours sans te le demander.
+- **[Se souvenir de moi sur cet appareil](/docs/activity/#your-settings)** — l'accès que Discord donne à TTM ne reste sur ton appareil que si tu l'actives. L'Activity s'ouvre alors plus vite : sur un téléphone, en 1 seconde environ au lieu de 5. L'Activity te le demande une fois, et tu peux changer d'avis dans ses paramètres. Avant, l'accès était gardé 7 jours sans te le demander.
 
 ## 2.13.0 — Dans le salon, la liste n'est plus verrouillée
 

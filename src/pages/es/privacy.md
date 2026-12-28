@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "Política de privacidad"
 description: "Qué datos recoge el bot de Discord Team Tasks Manager, por qué y cómo se tratan."
 updated: "Última actualización: 28 de diciembre de 2026"
-fonte: 39fbeb88a8cd
+fonte: 9dfd54535bb6
 ---
 
 Esta Política de privacidad explica qué datos recoge el bot **Team Tasks Manager** («TTM») y cómo los tratamos. Se aplica al uso del bot en Discord, Activity incluida (consulta [La Activity](#la-activity)), a nuestro servidor de la comunidad en Discord (consulta [Nuestro servidor de la comunidad](#nuestro-servidor-de-la-comunidad)) y a nuestros sitios web (consulta [Nuestros sitios web](#nuestros-sitios-web)). Para tus derechos según la normativa de protección de datos de la UE, consulta también nuestra [página del RGPD](/es/gdpr/).
@@ -32,7 +32,7 @@ TTM solo almacena lo necesario para gestionar listas de tareas dentro de tu serv
 
 ## Qué NO recogemos
 
-- **No** leemos ni almacenamos tus mensajes generales de Discord ni tus mensajes directos. El bot no usa ningún acceso privilegiado de Discord: ni el contenido de los mensajes, ni la lista de miembros, ni la presencia. La única excepción es un mensaje que alguien elige a propósito, con **Añadir a una lista** o **Crear lista desde mensaje** en su menú *Aplicaciones*: Discord entrega entonces ese mensaje al bot, lo haya escrito quien lo haya escrito, y TTM almacena su texto como tarea, con un enlace al mensaje.
+- **No** leemos ni almacenamos tus mensajes generales de Discord ni tus mensajes directos. El bot no usa ningún acceso privilegiado de Discord: ni el contenido de los mensajes, ni la lista de miembros, ni la presencia. La única excepción es un mensaje que alguien elige a propósito, con **Añadir a una lista** o **Crear lista desde mensaje** en su menú *Aplicaciones*: Discord entrega entonces ese mensaje al bot, lo haya escrito quien lo haya escrito, y TTM almacena su texto en una lista, con un enlace al mensaje.
 - **No** recogemos direcciones de correo, contraseñas ni datos de pago a través del bot. Si nos escribes por correo electrónico, usamos tu dirección solo para responderte.
 
 ## Por qué los usamos

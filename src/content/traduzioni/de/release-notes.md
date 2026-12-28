@@ -6,7 +6,7 @@ fonte: 0648215d9e50
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
 
-## 2.13.1 — Die Activity fragt, bevor sie sich dich merkt
+## 2.13.1 — Die Activity fragt, bevor sie sich an dich erinnert
 
 Released 2026-12-28
 

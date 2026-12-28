@@ -3,7 +3,7 @@ layout: ../../layouts/Legal.astro
 title: "Informativa sulla privacy"
 description: "Quali dati raccoglie il bot Discord Team Tasks Manager, perché e come vengono trattati."
 updated: "Ultimo aggiornamento: 28 dicembre 2026"
-fonte: 39fbeb88a8cd
+fonte: 9dfd54535bb6
 ---
 
 Questa Informativa sulla privacy spiega quali dati raccoglie il bot **Team Tasks Manager** («TTM») e come li trattiamo. Si applica all'uso del bot su Discord, Activity compresa (vedi [L'Activity](#lactivity)), al nostro server community su Discord (vedi [Il nostro server community](#il-nostro-server-community)) e ai nostri siti web (vedi [I nostri siti web](#i-nostri-siti-web)). Per i tuoi diritti ai sensi della normativa UE sulla protezione dei dati, consulta anche la nostra [pagina GDPR](/it/gdpr/).
@@ -17,7 +17,7 @@ Il titolare del trattamento è **bitsplitters** — Alessandro Vurro, Via di Dra
 TTM conserva solo ciò che serve per far funzionare le liste di task nel tuo server:
 
 - **Identificativi Discord** — ID di server (guild), canali e messaggi; ID di utenti e ruoli quando assegni un proprietario, aggiungi un tag o configuri i permessi.
-- **Contenuto dei task che crei** — titoli delle liste e testo dei task, titoli ed etichette dei gruppi delle tue liste di liste, compreso tutto ciò che vi scrivi (menzioni, link, note).
+- **Contenuto dei task che crei** — titoli delle liste e testo dei task, titoli delle tue liste di liste ed etichette dei loro gruppi, compreso tutto ciò che vi scrivi (menzioni, link, note).
 - **Promemoria** — date, intervalli, ripetizioni e il fuso orario impostato per il server.
 - **Il tuo fuso orario personale** — il fuso orario che scegli con `/my timezone` o con l'ingranaggio dell'[Activity](#lactivity). È associato al tuo ID utente Discord e viene riutilizzato da un server all'altro. Un fuso diverso scelto per una data non viene salvato; **Togli il mio fuso** lo cancella.
 - **Il tuo canale di messaggi diretti** — quando sei il proprietario di un task, i suoi promemoria ti arrivano per messaggio diretto, quindi il bot conserva l'ID del suo canale di messaggi diretti con te, per recapitarli con una sola richiesta a Discord. Se non accetti messaggi diretti, conserva anche il momento fino al quale non riprovare (sei ore dopo il tentativo non riuscito). Entrambi sono associati al tuo ID utente Discord, come il fuso orario; i messaggi in sé non vengono conservati.
@@ -32,7 +32,7 @@ TTM conserva solo ciò che serve per far funzionare le liste di task nel tuo ser
 
 ## Cosa NON raccogliamo
 
-- **Non** leggiamo né conserviamo i tuoi normali messaggi Discord, né i tuoi messaggi diretti. Il bot non usa nessuno degli accessi privilegiati di Discord: né il contenuto dei messaggi, né l'elenco dei membri, né la presenza. L'unica eccezione è un messaggio che qualcuno sceglie apposta, con **Aggiungi a una lista** o **Crea nuova lista da messaggio** nel suo menu *App*: Discord allora consegna quel messaggio al bot, chiunque l'abbia scritto, e TTM ne conserva il testo come task, con un link al messaggio.
+- **Non** leggiamo né conserviamo i tuoi normali messaggi Discord, né i tuoi messaggi diretti. Il bot non usa nessuno degli accessi privilegiati di Discord: né il contenuto dei messaggi, né l'elenco dei membri, né la presenza. L'unica eccezione è un messaggio che qualcuno sceglie apposta, con **Aggiungi a una lista** o **Crea nuova lista da messaggio** nel suo menu *App*: Discord allora consegna quel messaggio al bot, chiunque l'abbia scritto, e TTM ne conserva il testo in una lista, con un link al messaggio.
 - **Non** raccogliamo indirizzi email, password o dati di pagamento tramite il bot. Se ci scrivi per email, usiamo il tuo indirizzo solo per risponderti.
 
 ## Perché li usiamo
