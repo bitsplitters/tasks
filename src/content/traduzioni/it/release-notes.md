@@ -1,7 +1,7 @@
 ---
 title: Note di rilascio
 description: Le novità di Team Tasks Manager, dalla più recente.
-fonte: 0648215d9e50
+fonte: af5cd79302c5
 ---
 
 Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voce rimanda alla pagina che lo spiega.
@@ -11,6 +11,7 @@ Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voc
 Released 2026-12-28
 
 - **[Ricordami su questo dispositivo](/docs/activity/#your-settings)** — l'accesso che Discord dà a TTM resta sul tuo dispositivo solo se lo accendi. Serve ad aprire l'Activity più in fretta: dal telefono, in circa 1 secondo invece di 5. L'Activity te lo chiede una volta e puoi cambiare idea nelle sue impostazioni. Prima l'accesso restava per 7 giorni senza chiederti niente.
+- **[Una lista nascosta torna con un pulsante](/docs/troubleshooting/#the-list-is-gone-and-only-its-buttons-are-left)** — la **×** che Discord mostra sul messaggio nasconde a tutti il contenuto della lista: restano solo i pulsanti. Adesso, qualunque pulsante premi, TTM ti dice che cosa è successo. Se hai *Gestire messaggi* sul canale, trovi anche **Rigenera**, che pubblica di nuovo la lista in fondo al canale. Prima niente ti diceva come riportarla. Lo stesso vale per le liste di liste.
 
 ## 2.13.0 — Nel canale la lista non si blocca più
 
