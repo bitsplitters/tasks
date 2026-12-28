@@ -20,7 +20,7 @@ Estas acciones trabajan sobre la **lista entera**, nunca sobre una sola tarea. D
 ## Limpiar<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clean">
-  <img alt="La lista con dos tareas marcadas, 1 Reservar los canales de voz y 2.1 Recoger las inscripciones. El puntero está sobre Limpiar lista, el tercer botón bajo la lista. Luego la ventana de confirmación, Limpiar la lista: ¿Quito las 2 tareas completadas de Torneo del sábado?" />
+  <img alt="La lista con dos tareas marcadas, 1 Reservar los canales de voz y 2.1 Recoger las inscripciones. El puntero está sobre Limpiar lista, el tercer botón bajo la lista. Luego la ventana de confirmación, Limpiar la lista: ¿Quitar las 2 tareas completadas de Torneo del sábado?" />
 </picture>
 
 **Limpiar lista** quita todas las tareas completadas, subtareas incluidas, y renumera las tareas que se quedan. Un grupo que no está completado se queda, aunque algunas de sus subtareas se vayan.
@@ -30,7 +30,7 @@ Primero, una confirmación te dice cuántas tareas se irán y qué se va con ell
 ## Reabrir todo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-reopen">
-  <img alt="Todas las tareas de la lista están marcadas y la barra verde está llena; Retransmitir la final tiene además un recordatorio. El puntero está sobre Reabrir todo, el cuarto botón bajo la lista. Luego la pregunta que solo ves tú: ¿Reabro las 6 tareas completadas de Torneo del sábado? Debajo, tres botones: Reabrir; Nueva fecha, que también mueve los recordatorios; Cancelar." />
+  <img alt="Todas las tareas de la lista están marcadas y la barra verde está llena; Retransmitir la final tiene además un recordatorio. El puntero está sobre Reabrir todo, el cuarto botón bajo la lista. Luego la pregunta que solo ves tú: ¿Reabrir las 6 tareas completadas de Torneo del sábado? Debajo, tres botones: Reabrir; Nueva fecha, que también mueve los recordatorios; Cancelar." />
 </picture>
 
 **Reabrir todo** devuelve a pendiente cada tarea completada. El texto, los propietarios, las etiquetas y los recordatorios se quedan como están.

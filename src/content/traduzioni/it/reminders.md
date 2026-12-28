@@ -148,6 +148,6 @@ Molti vengono dalla finestra della data nel canale, dove scrivi la data, l'ora e
 | *La data non esiste* | Controlla insieme giorno, mese e anno (per esempio 31 febbraio). |
 | *Ora non valida* | Usa il formato a 24 ore `HH:mm`, per esempio `15:30`. |
 | *Oltre il piano* o *Oltre il consentito* | Qui i promemoria ricorrenti non sono disponibili: con il piano Free, o spenti in `/config app`. Un promemoria che era già ricorrente può mantenere il numero di volte in cui arriva o diminuirlo. Lo vedi se il piano o l'impostazione sono cambiati mentre il modulo era aperto: riapri le ripetizioni. |
-| *Fuso orario errato* | Il nome non corrisponde a un fuso ufficiale: copialo dalla mappa dei fusi orari. |
+| *Fuso orario non valido* | Il nome non corrisponde a un fuso ufficiale: copialo dalla mappa dei fusi orari. |
 
 Un promemoria non è arrivato, o è andato storto qualcos'altro? Vedi le [FAQ](/docs/troubleshooting/#reminders).

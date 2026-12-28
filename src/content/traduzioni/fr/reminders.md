@@ -148,6 +148,6 @@ Plusieurs viennent du formulaire **Quand** du salon, où tu saisis la date, l'he
 | *La date n'existe pas* | Vérifie ensemble le jour, le mois et l'année (par ex. 31 février). |
 | *Heure invalide* | Utilise le format 24 h `HH:mm`, par ex. `15:30`. |
 | *Au-delà de l'offre* ou *Au-delà de ce qui est permis* | Les rappels récurrents ne sont pas disponibles ici : sur l'offre Free, ou désactivés dans `/config app`. Un rappel qui était déjà récurrent peut garder le nombre de fois où il arrive, ou le baisser. Tu le vois si l'offre ou le réglage a changé pendant que le formulaire était ouvert : rouvre les répétitions. |
-| *Fuseau horaire incorrect* | Le nom ne correspond à aucun fuseau officiel : copie-le depuis la carte des fuseaux horaires. |
+| *Fuseau horaire non valide* | Le nom ne correspond à aucun fuseau officiel : copie-le depuis la carte des fuseaux horaires. |
 
 Un rappel n'est pas arrivé, ou autre chose s'est mal passé ? Voir la [FAQ](/docs/troubleshooting/#reminders).

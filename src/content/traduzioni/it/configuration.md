@@ -26,7 +26,7 @@ I suggerimenti aiutano chi è nuovo in TTM, in quattro posti:
 
 - quando qualcuno esegue `/crea-lista`, una breve spiegazione su come scrivere una lista e un invito a provare la modalità Activity, con i pulsanti **Crea la tua lista** e **Tutorial**: la lista nuova prende il posto della spiegazione;
 - sotto ogni lista nel canale, una piccola riga che rimanda alla guida in Discord: *Non sai cosa fanno i pulsanti? Altro → Guida*, con un link a [La lista nel canale](/docs/the-task-list/);
-- sotto la lista nell'Activity, una riga che dice dove toccare: *Non sai da dove partire? Tocca una casella per spuntare un task, il suo testo per il resto.* Vedi [Lavorare su una lista nell'Activity](/docs/activity-list/);
+- sotto la lista nell'Activity, una riga che dice dove toccare: *Non sai da dove partire? Tocca la casella di un task per spuntarlo o il suo testo per modificarlo.* Vedi [Lavorare su una lista nell'Activity](/docs/activity-list/);
 - in una lista nuova, la prima notifica nel canale finisce con una breve spiegazione: perché TTM pubblica le notifiche, dove sta la cronologia e dove si impostano. Compare una volta per lista.
 
 Attivi di default: comodi mentre il team impara i pulsanti, facili da spegnere quando tutti li conoscono. Con i suggerimenti nascosti:

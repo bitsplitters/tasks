@@ -20,7 +20,7 @@ Ces actions agissent sur la **liste entière**, jamais sur une seule tâche. Deu
 ## Nettoyer<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clean">
-  <img alt="La liste avec deux tâches cochées, 1 Réserver les salons vocaux et 2.1 Recueillir les inscriptions. Le pointeur est sur Nettoyer la liste, le troisième bouton sous la liste. Puis la fenêtre de confirmation, Nettoyer la liste : Enlever les 2 tâches terminées de Tournoi du samedi ?" />
+  <img alt="La liste avec deux tâches cochées, 1 Réserver les salons vocaux et 2.1 Recueillir les inscriptions. Le pointeur est sur Nettoyer la liste, le troisième bouton sous la liste. Puis la fenêtre de confirmation, Nettoyer la liste : Retirer les 2 tâches terminées de Tournoi du samedi ?" />
 </picture>
 
 **Nettoyer la liste** enlève toutes les tâches terminées, sous-tâches comprises, et renumérote les tâches qui restent. Un groupe non terminé reste, même quand certaines de ses sous-tâches partent.

@@ -54,7 +54,7 @@ Die beiden Buttons mit einem Symbol bleiben unten mit **Abbrechen** und **Speich
 ### Eine Gruppe hinzufügen
 
 <picture class="screen-steps" data-schermata="activity-lol-group">
-  <img alt="Der Editor von Events mit dem Zeiger auf dem Button mit einem Ordner und einem Plus. Dann derselbe Editor mit einer neuen Zeile unten: ein leeres Kästchen, das Feld Name der Gruppe mit rotem Rand und × rechts. Darunter: Eine Gruppe braucht mindestens eine Liste: Zieh eine unter ihren Namen oder entferne die Gruppe. Speichern ist aus." />
+  <img alt="Der Editor von Events mit dem Zeiger auf dem Button mit einem Ordner und einem Plus. Dann derselbe Editor mit einer neuen Zeile unten: ein leeres Kästchen, das Feld Name der Gruppe mit rotem Rand und × rechts. Darunter: Eine Gruppe muss mindestens eine Liste enthalten: Zieh eine unter ihren Namen oder entferne die Gruppe. Speichern ist aus." />
 </picture>
 
 Der Button mit einem **Ordner und einem Plus** fügt unten eine Gruppe hinzu und öffnet ihren Namen. Solange keine Liste darunter steht, sagt ihre Zeile, warum **Speichern** aus bleibt: Zieh eine Liste unter ihren Namen oder entferne die Gruppe.

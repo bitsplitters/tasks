@@ -20,7 +20,7 @@ Ogni pulsante della seconda riga è un **interruttore**: il **Trillo** ha due st
 
 Il procedimento è sempre lo stesso: **fai diventare un pulsante blu o rosso, poi scegli il task** nel [menu di spunta](/docs/the-task-list/#the-check-selector). TTM applica l'azione a quel task.
 
-Finché un pulsante è blu o rosso, il menu dice cosa succederà, per esempio *Modifica proprietario*, *Elimina promemoria* o *Manda un trillo al proprietario*; con tutti i pulsanti spenti dice *Spunta task*: scegli un task lì per spuntarlo o toglierne la spunta.
+Finché un pulsante è blu o rosso, il menu dice cosa succederà, per esempio *Modifica proprietario*, *Elimina promemoria* o *Invia un trillo al proprietario*; con tutti i pulsanti spenti dice *Spunta task*: scegli un task lì per spuntarlo o toglierne la spunta.
 
 |  | Pulsante | <span class="c-blue">Blu (modifica)</span> | <span class="c-red">Rosso (eliminazione)</span> |
 | :---: | :--- | :--- | :--- |
@@ -35,7 +35,7 @@ Dopo che usi **Trillo**, **Proprietario**, **Tag** o **Promemoria**, il pulsante
 ## Trillo<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
 <picture class="screen-steps" data-schermata="channel-nudge">
-  <img alt="Trillo, il primo pulsante della seconda riga, è blu. Il menu di spunta aperto sopra dice Manda un trillo al proprietario e offre solo i due task che hanno un proprietario: il 3 di Leo e il 4 di Mia. Il puntatore è su 3 Pubblicare il regolamento. Poi il messaggio di TTM nel canale, che menziona @Leo e mostra il task." />
+  <img alt="Trillo, il primo pulsante della seconda riga, è blu. Il menu di spunta aperto sopra dice Invia un trillo al proprietario e offre solo i due task che hanno un proprietario: il 3 di Leo e il 4 di Mia. Il puntatore è su 3 Pubblicare il regolamento. Poi il messaggio di TTM nel canale, che menziona @Leo e mostra il task." />
 </picture>
 
 Il **blu** ricorda subito al proprietario di un task che il task lo aspetta. Clicca **Trillo** finché diventa blu, poi scegli il task nel menu di spunta, che elenca solo i task con un proprietario e non ancora completati. TTM manda nel canale un messaggio che menziona il proprietario, con il testo del task.

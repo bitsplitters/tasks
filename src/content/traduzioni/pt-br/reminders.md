@@ -148,6 +148,6 @@ Vários destes vêm do formulário **Quando** do canal, onde você digita a data
 | *A data não existe* | Confira dia, mês e ano juntos (por ex. 31 de fevereiro). |
 | *Hora inválida* | Use o formato de 24 horas `HH:mm`, por ex. `15:30`. |
 | *Acima do plano* ou *Acima do permitido* | Aqui os lembretes recorrentes não estão disponíveis: no plano Free, ou desativados em `/config app`. Um lembrete que já era recorrente pode manter o número de vezes que chega ou diminuí-lo. Você vê isso se o plano ou a configuração mudou enquanto o formulário estava aberto: abra as repetições de novo. |
-| *Fuso horário incorreto* | O nome não corresponde a um fuso oficial: copie-o do mapa de fusos horários. |
+| *Fuso horário inválido* | O nome não corresponde a um fuso oficial: copie-o do mapa de fusos horários. |
 
 Um lembrete não chegou, ou deu algum outro problema? Veja a [FAQ](/docs/troubleshooting/#reminders).

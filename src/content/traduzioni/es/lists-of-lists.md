@@ -1,7 +1,7 @@
 ---
 title: "Lista de listas en el canal"
 description: "Un mensaje que reúne listas de tareas del servidor, también de otros canales, con cuánto está hecho en cada una."
-fonte: 8100489f91a7
+fonte: e65f7639f2e0
 ---
 
 Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** es un mensaje que las reúne, sueltas o en grupos, con cuánto está hecho en cada una. Cada línea te lleva a su lista con un clic. En la [Activity](/docs/activity-lists-of-lists/) la ordenas arrastrando las líneas.
@@ -11,7 +11,7 @@ Es una función Premium: consulta [Premium](#premium) al final.
 ## Crear una
 
 <picture class="screen-steps" data-schermata="lists-create">
-  <img alt="El campo de mensaje de Discord con /crear-lista y la opción tipo por rellenar. Encima, la descripción de la opción, Qué crear: una lista de tareas, la de siempre, o una lista de listas, y luego sus dos valores, Lista de tareas y Lista de listas. El puntero está sobre Lista de listas. Luego, con el comando enviado, el formulario Nueva lista de listas tal como se abre: Título, vacío, con la indicación Por ejemplo: Proyecto Alfa; las reglas de las líneas; La lista de listas, vacío; Listas sin usar, que no se guarda, con las listas del servidor. Primero las tres del canal, Torneo del sábado, Liga mensual y Premios y patrocinadores, luego Lista de prueba y Borrador, con · #staff después del título. Cada línea es una lista con su número después de 📋, como - [Liga mensual](📋2)." />
+  <img alt="El campo de mensaje de Discord con /crear-lista y la opción tipo por rellenar. Encima, la descripción de la opción, Qué crear: una lista de tareas o una lista de listas, y luego sus dos valores, Lista de tareas y Lista de listas. El puntero está sobre Lista de listas. Luego, con el comando enviado, el formulario Nueva lista de listas tal como se abre: Título, vacío, con la indicación Por ejemplo: Proyecto Alfa; las reglas de las líneas; La lista de listas, vacío; Listas sin usar, que no se guarda, con las listas del servidor. Primero las tres del canal, Torneo del sábado, Liga mensual y Premios y patrocinadores, luego Lista de prueba y Borrador, con · #staff después del título. Cada línea es una lista con su número después de 📋, como - [Liga mensual](📋2)." />
 </picture>
 
 Usa `/crear-lista` y pon su opción **`tipo`** en **Lista de listas**. El formulario se abre enseguida, con tres campos:

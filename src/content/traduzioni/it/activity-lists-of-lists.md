@@ -54,7 +54,7 @@ I due pulsanti con l'icona restano in basso con **Annulla** e **Salva** mentre l
 ### Aggiungere un gruppo
 
 <picture class="screen-steps" data-schermata="activity-lol-group">
-  <img alt="L'editor di Eventi col puntatore sul pulsante con una cartella e un più. Poi lo stesso editor con una riga nuova in fondo: una casella vuota, il campo Nome del gruppo col bordo rosso, × a destra. Sotto: Un gruppo vuole almeno una lista: trascinane una sotto il suo nome, oppure togli il gruppo. Salva è spento." />
+  <img alt="L'editor di Eventi col puntatore sul pulsante con una cartella e un più. Poi lo stesso editor con una riga nuova in fondo: una casella vuota, il campo Nome del gruppo col bordo rosso, × a destra. Sotto: Un gruppo deve contenere almeno una lista: trascinane una sotto il suo nome oppure rimuovi il gruppo. Salva è spento." />
 </picture>
 
 Il pulsante con una **cartella e un più** aggiunge un gruppo in fondo e ne apre il nome. Finché non ha una lista sotto, la sua riga dice perché **Salva** resta spento: trascina una lista sotto il suo nome, oppure togli il gruppo.

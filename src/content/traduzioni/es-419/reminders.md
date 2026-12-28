@@ -148,6 +148,6 @@ Varios de estos vienen del formulario **Cuándo** del canal, donde escribes la f
 | *La fecha no existe* | Comprueba juntos día, mes y año (por ejemplo, 31 de febrero). |
 | *Hora no válida* | Usa el formato de 24 horas `HH:mm`, por ejemplo `15:30`. |
 | *Por encima del plan* o *Por encima de lo permitido* | Aquí no están disponibles los recordatorios recurrentes: en el plan Free, o desactivados en `/config app`. Un recordatorio que ya era recurrente puede conservar el número de veces que llega o bajarlo. Lo ves si el plan o la opción cambiaron mientras el formulario estaba abierto: abre las repeticiones de nuevo. |
-| *Zona horaria incorrecta* | El nombre no coincide con una zona oficial: cópialo del mapa de zonas horarias. |
+| *Zona horaria no válida* | El nombre no coincide con una zona oficial: cópialo del mapa de zonas horarias. |
 
 ¿No llegó un recordatorio, o falló otra cosa? Consulta las [FAQ](/docs/troubleshooting/#reminders).

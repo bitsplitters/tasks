@@ -26,7 +26,7 @@ As dicas ajudam quem é novo no TTM, em quatro lugares:
 
 - quando alguém executa `/criar-lista`, uma explicação curta de como escrever uma lista e um convite para experimentar o modo Activity, com os botões **Crie sua lista** e **Tutorial**: a lista nova ocupa o lugar da explicação;
 - embaixo de cada lista no canal, uma linha pequena que aponta para o guia no Discord: *Não sabe o que os botões fazem? Mais → Guia*, com um link para [A lista no canal](/docs/the-task-list/);
-- embaixo da lista na Activity, uma linha que diz onde tocar: *Não sabe por onde começar? Toque em uma caixa para marcar uma tarefa e no texto dela para o resto.* Veja [Trabalhando em uma lista na Activity](/docs/activity-list/);
+- embaixo da lista na Activity, uma linha que diz onde tocar: *Não sabe por onde começar? Toque na caixa de uma tarefa para marcá-la ou no texto dela para editá-la.* Veja [Trabalhando em uma lista na Activity](/docs/activity-list/);
 - em uma lista nova, a primeira notificação no canal termina com uma explicação curta: por que o TTM publica notificações, onde fica o histórico e onde configurá-los. Ela aparece uma vez por lista.
 
 Ativadas por padrão: úteis enquanto a equipe aprende os botões, fáceis de desativar quando todos já os conhecem. Com as dicas ocultas:

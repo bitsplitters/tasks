@@ -1,7 +1,7 @@
 ---
 title: "Lista di liste nel canale"
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: 8100489f91a7
+fonte: e65f7639f2e0
 ---
 
 Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](/docs/activity-lists-of-lists/) la disponi trascinando le righe.
@@ -11,7 +11,7 @@ Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e ness
 ## Creane una
 
 <picture class="screen-steps" data-schermata="lists-create">
-  <img alt="Il campo del messaggio di Discord con /crea-lista e l'opzione tipo da riempire. Sopra, la descrizione dell'opzione, Cosa creare: una lista di task, quella di sempre, o una lista di liste, poi i suoi due valori, Lista di task e Lista di liste. Il puntatore è su Lista di liste. Poi, col comando inviato, la form Nuova lista di liste com'è appena aperta: Titolo vuoto, col suggerimento Per esempio: Progetto Alfa; le regole delle righe; il campo La lista di liste, vuoto; Liste non usate, che non si salva, con le liste del server. Prima le tre del canale, Torneo del sabato, Lega mensile e Premi e sponsor, poi Lista di prova e Bozza, con · #staff dopo il titolo. Ogni riga è una lista col suo numero dopo 📋, come - [Lega mensile](📋2)." />
+  <img alt="Il campo del messaggio di Discord con /crea-lista e l'opzione tipo da riempire. Sopra, la descrizione dell'opzione, Che cosa creare: una lista di task o una lista di liste, poi i suoi due valori, Lista di task e Lista di liste. Il puntatore è su Lista di liste. Poi, col comando inviato, la form Nuova lista di liste com'è appena aperta: Titolo vuoto, col suggerimento Per esempio: Progetto Alfa; le regole delle righe; il campo La lista di liste, vuoto; Liste non usate, che non si salva, con le liste del server. Prima le tre del canale, Torneo del sabato, Lega mensile e Premi e sponsor, poi Lista di prova e Bozza, con · #staff dopo il titolo. Ogni riga è una lista col suo numero dopo 📋, come - [Lega mensile](📋2)." />
 </picture>
 
 Lancia `/crea-lista` e imposta la sua opzione **`tipo`** su **Lista di liste**. La form si apre subito, con tre campi:
@@ -120,7 +120,7 @@ TTM non salva niente ed elenca ogni problema con la sua riga. Il messaggio ti re
 
 ### Se il database non è raggiungibile
 
-TTM rifiuta di creare, modificare o aggiornare una lista di liste e dice perché: la lista di liste e l'avanzamento delle sue liste stanno nel database. Riprova fra qualche minuto. Il messaggio resta nel canale com'era.
+TTM rifiuta di creare, modificare o aggiornare una lista di liste e dice perché: la lista di liste e l'avanzamento delle sue liste stanno nel database. Riprova tra qualche minuto. Il messaggio resta nel canale com'era.
 
 ### Premium
 

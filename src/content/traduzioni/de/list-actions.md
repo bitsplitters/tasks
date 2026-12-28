@@ -20,7 +20,7 @@ Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zw
 ## Bereinigen<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clean">
-  <img alt="Die Liste mit zwei abgehakten Aufgaben, 1 Die Sprachkanäle buchen und 2.1 Die Anmeldungen sammeln. Der Zeiger steht auf Liste bereinigen, dem dritten Button unter der Liste. Dann das Fenster zur Bestätigung, Liste bereinigen: Soll ich die 2 erledigten Aufgaben aus Samstagsturnier entfernen?" />
+  <img alt="Die Liste mit zwei abgehakten Aufgaben, 1 Die Sprachkanäle buchen und 2.1 Die Anmeldungen sammeln. Der Zeiger steht auf Liste bereinigen, dem dritten Button unter der Liste. Dann das Fenster zur Bestätigung, Liste bereinigen: Die 2 erledigten Aufgaben aus Samstagsturnier entfernen?" />
 </picture>
 
 **Liste bereinigen** entfernt jede erledigte Aufgabe, Unteraufgaben eingeschlossen, und nummeriert die verbleibenden Aufgaben neu. Eine Gruppe, die nicht erledigt ist, bleibt bestehen, auch wenn einige ihrer Unteraufgaben verschwinden.

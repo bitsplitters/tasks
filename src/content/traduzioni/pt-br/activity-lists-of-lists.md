@@ -54,7 +54,7 @@ Os dois botões com um ícone ficam embaixo com **Cancelar** e **Salvar** enquan
 ### Adicionar um grupo
 
 <picture class="screen-steps" data-schermata="activity-lol-group">
-  <img alt="O editor de Eventos com o ponteiro no botão com uma pasta e um mais. Depois o mesmo editor com uma linha nova no fim: uma caixa vazia, o campo Nome do grupo com a borda vermelha e × à direita. Embaixo: Um grupo precisa de pelo menos uma lista: arraste uma para baixo do nome dele ou remova o grupo. Salvar está apagado." />
+  <img alt="O editor de Eventos com o ponteiro no botão com uma pasta e um mais. Depois o mesmo editor com uma linha nova no fim: uma caixa vazia, o campo Nome do grupo com a borda vermelha e × à direita. Embaixo: Um grupo deve conter pelo menos uma lista: arraste uma para baixo do nome dele ou remova o grupo. Salvar está apagado." />
 </picture>
 
 O botão com uma **pasta e um mais** adiciona um grupo no fim e abre o nome dele. Enquanto não houver uma lista embaixo dele, a linha dele diz por que **Salvar** fica apagado: arraste uma lista para baixo do nome dele, ou remova o grupo.

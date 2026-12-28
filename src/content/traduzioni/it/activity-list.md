@@ -6,7 +6,7 @@ fonte: f057708c0470
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
 
-Sotto la lista una riga aiuta chi è nuovo: *Non sai da dove partire? Tocca una casella per spuntare un task, il suo testo per il resto.* Segue i [Suggerimenti](/docs/configuration/#tips) del server, come nel canale.
+Sotto la lista una riga aiuta chi è nuovo: *Non sai da dove partire? Tocca la casella di un task per spuntarlo o il suo testo per modificarlo.* Segue i [Suggerimenti](/docs/configuration/#tips) del server, come nel canale.
 
 ## La prima riga
 
@@ -44,7 +44,7 @@ Mentre il pannello è aperto, il task è bloccato per gli altri: vedi [Chi sta m
 
 ## Trillo<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
-**Toccalo** per ricordare subito al proprietario che quel task è ancora da fare: TTM manda nel canale della lista un messaggio che lo menziona, con il task. Non c'è un secondo colore e non c'è niente da salvare: il pannello dice *Trillo mandato* e il task resta com'era. A differenza delle altre modifiche, le cui menzioni arrivano con il riepilogo a fine sessione, un trillo parte subito.
+**Toccalo** per ricordare subito al proprietario che quel task è ancora da fare: TTM manda nel canale della lista un messaggio che lo menziona, con il task. Non c'è un secondo colore e non c'è niente da salvare: il pannello dice *Trillo inviato* e il task resta com'era. A differenza delle altre modifiche, le cui menzioni arrivano con il riepilogo a fine sessione, un trillo parte subito.
 
 ## Contenuto<img class="inline-ic" src="/icons/task.png" alt="" />
 
@@ -130,13 +130,13 @@ Una riga sotto il testo spiega come aggiungere qualcuno di nuovo e rimanda a [Mo
 ## Pulisci la lista<img class="inline-ic" src="/icons/clean.png" alt="" /> e Riapri tutti<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
-  <img alt="La lista con due task spuntati, 1 Prenotare i canali vocali e 2.1 Raccogliere le iscrizioni. Il puntatore è su Pulisci la lista, il terzo pulsante della prima riga. Poi la finestra Pulisci la lista: Tolgo i 2 task completati di Torneo del sabato? Sotto: Nel riepilogo di fine sessione resta quanti task hai tolto. In fondo ci sono Annulla e Pulisci, in rosso." />
+  <img alt="La lista con due task spuntati, 1 Prenotare i canali vocali e 2.1 Raccogliere le iscrizioni. Il puntatore è su Pulisci la lista, il terzo pulsante della prima riga. Poi la finestra Pulisci la lista: Rimuovere i 2 task completati di Torneo del sabato? Sotto: Il riepilogo di fine sessione riporterà il numero di task rimossi. In fondo ci sono Annulla e Pulisci, in rosso." />
 </picture>
 
 **Pulisci la lista** ti chiede prima di confermare. Il riepilogo di fine sessione registra quanti task hai tolto. Se nessun task è completato, o se lo sono tutti, lo dice e non cambia niente.
 
 <picture class="screen-steps" data-schermata="activity-reopen">
-  <img alt="Tutti i task della lista sono spuntati e la barra verde è piena; Trasmettere la finale ha anche un promemoria. Il puntatore è su Riapri tutti, il quarto pulsante della prima riga. Poi la finestra Riapri tutti: Riapro i 6 task completati di Torneo del sabato? Tutti i task tornano da fare: quelli con un webhook lo chiamano. Una nota spiega Nuova data, che sposta anche i promemoria. In fondo ci sono Annulla, Nuova data e Riapri." />
+  <img alt="Tutti i task della lista sono spuntati e la barra verde è piena; Trasmettere la finale ha anche un promemoria. Il puntatore è su Riapri tutti, il quarto pulsante della prima riga. Poi la finestra Riapri tutti: Riaprire i 6 task completati di Torneo del sabato? Tutti i task tornano da fare e i webhook collegati verranno chiamati. Una nota spiega Nuova data, che sposta anche i promemoria. In fondo ci sono Annulla, Nuova data e Riapri." />
 </picture>
 
 **Riapri tutti** ti chiede conferma ogni volta. **Nuova data**, nella stessa finestra, sposta i promemoria dei task che riapri. Riaprire fa scattare i webhook di riapertura dei task che riapri. Che cosa cambiano entrambe le azioni: [Azioni sulla lista](/docs/list-actions/).
@@ -184,7 +184,7 @@ Due persone non cambiano mai la stessa cosa nello stesso momento:
 - Mentre qualcuno cambia un task, **Modifica la lista**, **Pulisci la lista** e **Riapri tutti** aspettano e dicono chi stanno aspettando.
 - **Modifica la lista** blocca l'intera lista: le caselle tornano quando ha finito.
 
-Una modifica lasciata ferma per 20 secondi chiede *Sei ancora lì? Fra 10 secondi la modifica si chiude*; a 30 si chiude e ciò che non è stato salvato va perso. La lettura non ha limiti di tempo.
+Una modifica lasciata ferma per 20 secondi chiede *Nessuna attività rilevata: la modifica si chiuderà tra 10 secondi*; a 30 si chiude e ciò che non è stato salvato va perso. La lettura non ha limiti di tempo.
 
 Se qualcuno cambia la stessa cosa subito prima che tu salvi, scegli tu: **Sovrascrivi**, che salva la tua modifica e perde la sua; **Ricarica**, con il tuo testo conservato sotto per copiarlo; oppure **Annulla**.
 

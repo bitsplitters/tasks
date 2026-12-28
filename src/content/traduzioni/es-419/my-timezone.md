@@ -11,7 +11,7 @@ Así cada persona del equipo piensa en su propia hora local. El comando funciona
 ## El panel
 
 <picture class="screen-steps" data-schermata="my-timezone">
-  <img alt="El panel de /my timezone, que solo ves tú: Tu zona horaria, Actual: Europe/Rome · 18:04 y Es la zona horaria del servidor. Elige la tuya: TTM te la propondrá siempre, en todos los servidores y en la Activity. Debajo, Búscala en el Time Zone Picker, luego presiona Elegir y pégala, y el botón Elegir, con el puntero encima. Luego el formulario Tu zona horaria: el campo Zona horaria: timezones.bitsplitters.app ya tiene Europe/Rome, con Cancelar y Enviar." />
+  <img alt="El panel de /my timezone, que solo ves tú: Tu zona horaria, Actual: Europe/Rome · 18:04 y Es la zona horaria del servidor. Si eliges una, TTM te propondrá siempre esa, en todos los servidores y en la Activity. Debajo, Búscala en el Time Zone Picker, luego presiona Elegir y pégala, y el botón Elegir, con el puntero encima. Luego el formulario Tu zona horaria: el campo Zona horaria: timezones.bitsplitters.app ya tiene Europe/Rome, con Cancelar y Enviar." />
 </picture>
 
 `/my timezone` muestra tu zona actual y de dónde viene:

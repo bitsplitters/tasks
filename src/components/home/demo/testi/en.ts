@@ -450,7 +450,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'webhook.modal.body': 'Body (JSON)',
   // /help e /news (le immagini del sito): il testo della Home, con le icone blu delle altre schermate al posto dei
   // segnaposto, e i pulsanti del pannello della news
-  'help.btn.home.description': '## TEAM TASKS MANAGER\n\n> _**Give your team a boost!** Bring process control to 100% and give yourself some peace of mind thanks to the reminder function! These and many other features await you!_\n\n### {0} Get started\nRead the detailed guide and take advantage of all the features.\n\n### {1} Configuration\nCustomize your experience by configuring the bot as you prefer.\n\n### {2} Premium\nWhat the paid plan will look like after the beta. Today everything is unlocked.\n\n### {3} About us\nDiscover [Bitsplitters](https://bitsplitters.app), an independent software house.',
+  'help.btn.home.description': '## TEAM TASKS MANAGER\n\n> _**Give your team a boost!** Assign tasks, set reminders and follow the progress of the work without leaving Discord._\n\n### {0} Get started\nRead the detailed guide and take advantage of all the features.\n\n### {1} Configuration\nCustomize your experience by configuring the bot as you prefer.\n\n### {2} Premium\nWhat the paid plan will look like after the beta. Today everything is unlocked.\n\n### {3} About us\nDiscover [Bitsplitters](https://bitsplitters.app), an independent software house.',
   'news.btn.discord': 'Discord server',
   'news.btn.notes': 'Release notes',
   'news.btn.prev': 'Previous',
@@ -461,7 +461,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   // La lista di liste (le immagini del sito): l'opzione type di /create-list con le sue scelte, la modale della
   // creazione e la riga in fondo al messaggio
   'tasklist.opt.type.name': 'type',
-  'tasklist.opt.type.description': 'What to create: a task list, the usual one, or a list of lists',
+  'tasklist.opt.type.description': 'What to create: a task list or a list of lists',
   'tasklist.opt.type.tasks': 'Task list',
   'tasklist.opt.type.lists': 'List of lists',
   'listoflists.modal.create.title': 'New list of lists',

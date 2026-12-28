@@ -20,7 +20,7 @@ Queste azioni lavorano sull'**intera lista**, mai su un singolo task. Due esisto
 ## Pulisci<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clean">
-  <img alt="La lista con due task spuntati, 1 Prenotare i canali vocali e 2.1 Raccogliere le iscrizioni. Il puntatore è su Pulisci lista, il terzo pulsante sotto la lista. Poi la finestra di conferma, Pulisci la lista: Tolgo i 2 task completati di Torneo del sabato?" />
+  <img alt="La lista con due task spuntati, 1 Prenotare i canali vocali e 2.1 Raccogliere le iscrizioni. Il puntatore è su Pulisci lista, il terzo pulsante sotto la lista. Poi la finestra di conferma, Pulisci la lista: Rimuovere i 2 task completati di Torneo del sabato?" />
 </picture>
 
 **Pulisci lista** toglie ogni task completato, subtask compresi e rinumera i task che restano. Un gruppo non completato resta, anche quando alcuni dei suoi subtask se ne vanno.
@@ -30,7 +30,7 @@ Prima, una conferma ti dice quanti task se ne andranno e cosa se ne va con loro.
 ## Riapri tutti<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-reopen">
-  <img alt="Tutti i task della lista sono spuntati e la barra verde è piena; Trasmettere la finale ha anche un promemoria. Il puntatore è su Riapri tutti, il quarto pulsante sotto la lista. Poi la domanda che vedi solo tu: Riapro i 6 task completati di Torneo del sabato? Sotto ci sono tre pulsanti: Riapri; Nuova data, che sposta anche i promemoria; Annulla." />
+  <img alt="Tutti i task della lista sono spuntati e la barra verde è piena; Trasmettere la finale ha anche un promemoria. Il puntatore è su Riapri tutti, il quarto pulsante sotto la lista. Poi la domanda che vedi solo tu: Riaprire i 6 task completati di Torneo del sabato? Sotto ci sono tre pulsanti: Riapri; Nuova data, che sposta anche i promemoria; Annulla." />
 </picture>
 
 **Riapri tutti** riporta da fare ogni task completato. Testo, proprietari, tag e promemoria restano come sono.

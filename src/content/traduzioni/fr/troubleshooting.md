@@ -67,7 +67,7 @@ Vérifie ces points, dans cet ordre :
 - **Le premier bouton sous la liste est encore Cloner la liste.** La liste a été publiée avant l'arrivée de l'Activity : elle aura le bouton de l'Activity à sa prochaine modification.
 - **Le bouton de l'Activity est éteint.** Une version précédente de TTM a laissé la liste verrouillée : voir [Les boutons sous la liste sont éteints](#the-buttons-under-the-list-are-off).
 - **Le bot dit qu'il te faut *Utiliser les Activités*.** C'est une permission Discord sur le salon, qu'un administrateur du serveur active pour toi dans les *Permissions* du salon.
-- **Le bot dit *Je ne vois pas encore l'Activity*.** Ton app Discord ne prend peut-être pas en charge l'Activity. Mets-la à jour ou essaie un autre appareil.
+- **Le bot dit *L'Activity ne semble pas encore ouverte*.** Ton app Discord ne prend peut-être pas en charge l'Activity. Mets-la à jour ou essaie un autre appareil.
 
 Voir [Quand la liste ne s'ouvre pas](/docs/activity/#when-the-list-doesnt-open).
 
