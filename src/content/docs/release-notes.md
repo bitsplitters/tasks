@@ -11,7 +11,7 @@ Every change you can see in Discord is listed here, newest first. Each entry lin
 
 ## 2.13.1 — The Activity asks before remembering you
 
-Released 2026-12-28
+Released 2026-12-29
 
 - **[Remember me on this device](/docs/activity/#your-settings)** — the access Discord gives TTM stays on your device only if you turn this on. It makes the Activity open faster: on a phone, in about 1 second instead of 5. The Activity asks you once, and you can change your mind in its settings. Before, the access was kept for 7 days without asking.
 - **[A hidden list comes back with one button](/docs/troubleshooting/#the-list-is-gone-and-only-its-buttons-are-left)** — the **×** that Discord shows on the message hides the content of the list for everyone, and only its buttons are left. Now, whichever button you press, TTM tells you what happened. If you have *Manage messages* on the channel, you also get **Regenerate**, which posts the list again at the bottom of the channel. Before, nothing told you how to get the list back. The same goes for lists of lists.

@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "Conditions d'utilisation"
 description: "Les conditions qui régissent l'utilisation du bot Discord Team Tasks Manager."
-updated: "Dernière mise à jour : 28 décembre 2026"
-fonte: 09dfe7b42c18
+updated: "Dernière mise à jour : 29 décembre 2026"
+fonte: b72775d4018a
 ---
 
 Les présentes Conditions d'utilisation (« Conditions ») régissent ton utilisation du bot Discord **Team Tasks Manager** (« TTM », « le bot », « le service »), fourni par bitsplitters (« nous »). En ajoutant le bot à un serveur Discord ou en l'utilisant, tu acceptes ces Conditions. Si tu n'es pas d'accord, n'utilise pas le bot.

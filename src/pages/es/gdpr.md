@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "RGPD y tus derechos sobre los datos"
 description: "Cómo cumple Team Tasks Manager el Reglamento General de Protección de Datos de la Unión Europea."
-updated: "Última actualización: 28 de diciembre de 2026"
-fonte: d0f02cef482c
+updated: "Última actualización: 29 de diciembre de 2026"
+fonte: a779bf139b90
 ---
 
 Como **bitsplitters** opera en la Unión Europea, el uso de **Team Tasks Manager** («TTM») está sujeto al **Reglamento General de Protección de Datos (RGPD)**. Esta página explica la base jurídica del tratamiento y los derechos que tienes. Complementa nuestra [Política de privacidad](/es/privacy/), que enumera exactamente qué datos tratamos.

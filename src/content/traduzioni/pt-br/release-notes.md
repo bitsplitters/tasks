@@ -1,14 +1,14 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: af5cd79302c5
+fonte: 6cf7ade96dba
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
 
 ## 2.13.1 — A Activity pergunta antes de lembrar de você
 
-Released 2026-12-28
+Released 2026-12-29
 
 - **[Lembrar de mim neste dispositivo](/docs/activity/#your-settings)** — o acesso que o Discord dá ao TTM só fica no seu dispositivo se você ativar esta opção. Assim a Activity abre mais rápido: no celular, em cerca de 1 segundo em vez de 5. A Activity pergunta uma vez, e você pode mudar de ideia nas configurações dela. Antes, o acesso era guardado por 7 dias sem perguntar.
 - **[Uma lista oculta volta com um botão](/docs/troubleshooting/#the-list-is-gone-and-only-its-buttons-are-left)** — o **×** que o Discord mostra na mensagem oculta o conteúdo da lista para todos, e só restam os botões. Agora, qualquer que seja o botão que você pressionar, o TTM diz o que aconteceu. Se você tem *Gerenciar mensagens* no canal, também aparece **Regenerar**, que publica a lista de novo no fim do canal. Antes, nada dizia como recuperá-la. O mesmo vale para as listas de listas.

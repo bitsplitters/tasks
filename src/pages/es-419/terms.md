@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "Términos del servicio"
 description: "Los términos que regulan el uso del bot de Discord Team Tasks Manager."
-updated: "Última actualización: 28 de diciembre de 2026"
-fonte: 09dfe7b42c18
+updated: "Última actualización: 29 de diciembre de 2026"
+fonte: b72775d4018a
 ---
 
 Estos Términos del servicio («Términos») regulan el uso que haces del bot de Discord **Team Tasks Manager** («TTM», «el bot», «el servicio»), proporcionado por bitsplitters («nosotros»). Al agregar el bot a un servidor de Discord o al usarlo, aceptas estos Términos. Si no los aceptas, no uses el bot.
