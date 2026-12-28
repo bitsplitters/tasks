@@ -1,10 +1,16 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: 706c8aa7a51b
+fonte: 0648215d9e50
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
+
+## 2.13.1 — A Activity pergunta antes de lembrar de você
+
+Released 2026-12-28
+
+- **[Lembrar de mim neste dispositivo](/docs/activity/#your-settings)** — o acesso que o Discord dá ao TTM só fica no seu dispositivo se você ativar esta opção. Assim a Activity abre mais rápido: no celular, em cerca de 1 segundo em vez de 5. A Activity pergunta uma vez, e você pode mudar de ideia nas configurações dela. Antes, o acesso era guardado por 7 dias sem perguntar.
 
 ## 2.13.0 — No canal a lista não é mais bloqueada
 

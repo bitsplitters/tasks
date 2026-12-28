@@ -9,6 +9,12 @@ releases: true
 
 Every change you can see in Discord is listed here, newest first. Each entry links to the page that explains it.
 
+## 2.13.1 — The Activity asks before remembering you
+
+Released 2026-12-28
+
+- **[Remember me on this device](/docs/activity/#your-settings)** — the access Discord gives TTM stays on your device only if you turn this on. It makes the Activity open faster: on a phone, in about 1 second instead of 5. The Activity asks you once, and you can change your mind in its settings. Before, the access was kept for 7 days without asking.
+
 ## 2.13.0 — No more locked lists in the channel
 
 Released 2026-12-28
