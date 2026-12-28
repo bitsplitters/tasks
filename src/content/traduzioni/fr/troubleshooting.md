@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Questions fréquentes : des réponses rapides aux problèmes les plus courants, chacune avec un lien vers la page qui l'explique en entier."
-fonte: 2cbc89baae36
+fonte: 54b9acd35a02
 ---
 
 Trouve ci-dessous le problème que tu rencontres. Chaque réponse est courte et renvoie à la page qui l'explique en entier. Les problèmes de la liste sont répartis par endroit : [dans le salon](#in-the-channel) et [dans l'Activity](#in-the-activity).
@@ -57,6 +57,14 @@ C'est une fonctionnalité [Premium](/docs/premium/). Le bot a besoin de la permi
 ### J'ai supprimé le message de la liste par erreur
 
 Les données de la liste sont toujours dans TTM et ses rappels continuent d'arriver. Lance `/config lists` et appuie sur le bouton de cette liste jusqu'à ce qu'il soit bleu (**régénérer**). Appuie ensuite sur **Appliquer** et confirme. TTM publie à nouveau la liste dans son salon, avec le même contenu et le même historique. Voir [Régénérer](/docs/config-lists/#regenerate).
+
+### La liste a disparu et il ne reste que ses boutons
+
+Quelqu'un a masqué le contenu de la liste avec le **×** que Discord affiche sur le message. Rien n'est perdu : les données de la liste sont toujours dans TTM et ses rappels continuent d'arriver.
+
+Appuie sur n'importe quel bouton sous le message. Si tu as *Gérer les messages* sur le salon, TTM répond avec le bouton **Régénérer**. Appuie dessus : TTM publie à nouveau la liste en bas du salon et supprime le message vide.
+
+Si tu n'as pas cette permission, demande à un membre qui l'a. Un administrateur peut aussi le faire depuis `/config lists` : voir [Régénérer](/docs/config-lists/#regenerate).
 
 ## Dans l'Activity
 

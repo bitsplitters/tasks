@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Perguntas frequentes: respostas rápidas para os problemas mais comuns, cada uma com um link para a página que a explica por completo."
-fonte: 2cbc89baae36
+fonte: 54b9acd35a02
 ---
 
 Encontre abaixo o problema que você está tendo. Cada resposta é curta e leva à página que a explica por completo. Os problemas da lista estão separados por lugar: [no canal](#in-the-channel) e [na Activity](#in-the-activity).
@@ -57,6 +57,14 @@ O TTM cria um cargo para essas pessoas e o define como proprietário. Na Activit
 ### Excluí a mensagem da lista por engano
 
 Os dados da lista ainda estão no TTM, e os lembretes dela continuam chegando. Execute `/config lists` e pressione o botão dessa lista até ficar azul (**regenerar**). Depois pressione **Aplicar** e confirme. O TTM publica a lista de novo no canal dela, com o mesmo conteúdo e o mesmo histórico. Veja [Regenerar](/docs/config-lists/#regenerate).
+
+### A lista sumiu e só restaram os botões
+
+Alguém ocultou o conteúdo da lista com o **×** que o Discord mostra na mensagem. Nada se perdeu: os dados da lista ainda estão no TTM, e os lembretes dela continuam chegando.
+
+Pressione qualquer botão embaixo da mensagem. Se você tem *Gerenciar mensagens* no canal, o TTM responde com o botão **Regenerar**. Pressione-o: o TTM publica a lista de novo no fim do canal e exclui a mensagem vazia.
+
+Se você não tem essa permissão, peça a um membro que a tenha. Um administrador também pode fazer isso em `/config lists`: veja [Regenerar](/docs/config-lists/#regenerate).
 
 ## Na Activity
 

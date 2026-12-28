@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Preguntas frecuentes: respuestas rápidas a los problemas más comunes, cada una con un enlace a la página que lo explica por completo."
-fonte: 2cbc89baae36
+fonte: 54b9acd35a02
 ---
 
 Busca abajo el problema que tienes. Cada respuesta es breve y te lleva a la página que lo explica por completo. Los problemas de la lista están divididos por lugar: [en el canal](#in-the-channel) y [en la Activity](#in-the-activity).
@@ -57,6 +57,14 @@ Es una función [Premium](/docs/premium/). El bot necesita el permiso *Gestionar
 ### Eliminé por error el mensaje de la lista
 
 Los datos de la lista siguen en TTM y sus recordatorios siguen llegando. Ejecuta `/config lists` y presiona el botón de esa lista hasta que se ponga azul (**regenerar**). Después presiona **Aplicar** y confirma. TTM vuelve a publicar la lista en su canal, con el mismo contenido y el mismo historial. Consulta [Regenerar](/docs/config-lists/#regenerate).
+
+### La lista desapareció y solo quedan sus botones
+
+Alguien ocultó el contenido de la lista con la **×** que Discord muestra en el mensaje. No se perdió nada: los datos de la lista siguen en TTM y sus recordatorios siguen llegando.
+
+Presiona cualquier botón debajo del mensaje. Si tienes *Gestionar mensajes* en el canal, TTM responde con el botón **Regenerar**. Presiónalo: TTM vuelve a publicar la lista al final del canal y borra el mensaje vacío.
+
+Si no tienes ese permiso, pídeselo a un miembro que lo tenga. Un administrador también puede hacerlo desde `/config lists`: consulta [Regenerar](/docs/config-lists/#regenerate).
 
 ## En la Activity
 

@@ -59,6 +59,14 @@ This is a [Premium](/docs/premium/) feature. The bot needs the *Manage Roles* pe
 
 The data of the list is still in TTM, and its reminders keep arriving. Run `/config lists` and press the button of that list until it turns blue (**regenerate**). Then press **Apply** and confirm. TTM publishes the list again in its channel, with the same contents and the same history. See [Regenerate](/docs/config-lists/#regenerate).
 
+### The list is gone and only its buttons are left
+
+Someone hid the list's content with the **×** that Discord shows on the message. Nothing is lost: the data of the list is still in TTM, and its reminders keep arriving.
+
+Press any button under the message. If you have *Manage messages* on the channel, TTM answers with the **Regenerate** button. Press it: TTM posts the list again at the bottom of the channel and deletes the empty message.
+
+If you don't have that permission, ask a member who does. An admin can also do it from `/config lists`: see [Regenerate](/docs/config-lists/#regenerate).
+
 ## In the Activity
 
 ### The Activity doesn't open

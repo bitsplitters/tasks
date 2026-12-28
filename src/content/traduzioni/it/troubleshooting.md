@@ -1,7 +1,7 @@
 ---
 title: FAQ
 description: Domande frequenti — risposte rapide ai problemi più comuni, ognuna con il link alla pagina che la spiega per intero.
-fonte: 2cbc89baae36
+fonte: 54b9acd35a02
 ---
 
 Trova qui sotto il problema che hai. Ogni risposta è breve e rimanda alla pagina che la spiega per intero. I problemi della lista sono divisi per luogo: [nel canale](#in-the-channel) e [nell'Activity](#in-the-activity).
@@ -57,6 +57,14 @@ TTM crea un ruolo per quelle persone e lo imposta come proprietario. Nell'Activi
 ### Ho eliminato per sbaglio il messaggio della lista
 
 I dati della lista sono ancora in TTM e i suoi promemoria continuano ad arrivare. Esegui `/config lists` e premi il pulsante di quella lista finché diventa blu (**rigenera**). Poi premi **Applica** e conferma. TTM pubblica di nuovo la lista nel suo canale, con lo stesso contenuto e la stessa cronologia. Vedi [Rigenera](/docs/config-lists/#regenerate).
+
+### La lista è sparita e restano solo i pulsanti
+
+Qualcuno ha nascosto il contenuto della lista con la **×** che Discord mostra sul messaggio. Non si è perso niente: i dati della lista sono ancora in TTM e i suoi promemoria continuano ad arrivare.
+
+Premi un pulsante qualunque sotto il messaggio. Se hai *Gestire messaggi* sul canale, TTM risponde con il pulsante **Rigenera**. Premilo: TTM pubblica di nuovo la lista in fondo al canale e cancella il messaggio vuoto.
+
+Se non hai quel permesso, chiedi a un membro che ce l'ha. Un amministratore può farlo anche da `/config lists`: vedi [Rigenera](/docs/config-lists/#regenerate).
 
 ## Nell'Activity
 
