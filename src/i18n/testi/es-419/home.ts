@@ -1,6 +1,6 @@
 // Los textos de la home en español de América Latina: las claves de src/i18n/testi/en/home.ts. Un `\n` en las filas de
 // la comparación va a una línea nueva después de la frase. Un texto con marcado se renderiza con set:html.
-export const fonte = '865e11d8f4e3';
+export const fonte = '67413b81b652';
 
 export const testi = {
   'title': 'Team Tasks Manager — Bot de listas de tareas para Discord con recordatorios',
@@ -61,7 +61,7 @@ export const testi = {
   'funzioni.owner.t': 'Propietarios y etiquetas',
   'funzioni.owner.d': 'Cada tarea lleva un nombre. Etiqueta a quien necesite enterarse, y se enterará cuando esté hecha.',
   'funzioni.promemoria.t': 'Recordatorios',
-  'funzioni.promemoria.d': 'Los plazos dejan de retrasarse: el propietario recibe un aviso en Discord justo cuando lo programaste.',
+  'funzioni.promemoria.d': 'Los plazos dejan de retrasarse: el propietario recibe un recordatorio en Discord justo cuando lo programaste.',
   'funzioni.gruppi.t': 'Grupos y subtareas',
   'funzioni.gruppi.d': 'Divide los trabajos grandes en pasos. Marca el último y todo el grupo queda hecho.',
   'funzioni.cronologia.t': 'Historial',

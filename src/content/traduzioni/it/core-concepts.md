@@ -1,10 +1,10 @@
 ---
 title: Concetti di base
 description: Una lista in due posti, il vocabolario di TTM (task, gruppi, proprietari, tag, promemoria) e i permessi che chiede.
-fonte: 36831960a489
+fonte: c6c46bc1f74c
 ---
 
-Alcuni termini ricorrono in tutta l'app. Imparali una volta e il resto va a posto da solo.
+Alcuni termini ricorrono in tutta l'app. Conoscerli rende più semplice tutto il resto.
 
 ## Una lista, due posti
 
@@ -12,7 +12,7 @@ Alcuni termini ricorrono in tutta l'app. Imparali una volta e il resto va a post
   <img alt="La stessa lista nei due posti. Prima Torneo del sabato nel suo messaggio nel canale, col menu Spunta task e due righe di pulsanti sotto. Poi la finestra dell'Activity con la stessa lista e gli stessi task: una casella da toccare per ognuno, sotto la lista i suoi pulsanti." />
 </picture>
 
-Una lista vive in un messaggio in un canale di Discord, dove tutti la trovano. L'**Activity** apre la stessa lista in una finestra dentro Discord, dove più persone ci lavorano insieme e vedono ogni modifica in tempo reale. È la stessa lista, non una copia.
+Una lista si trova in un messaggio in un canale di Discord, dove tutti la trovano. L'**Activity** apre la stessa lista in una finestra dentro Discord, dove più persone ci lavorano insieme e vedono ogni modifica in tempo reale. È la stessa lista, non una copia.
 
 Una lista sta in un posto alla volta. Finché è nell'Activity, il suo messaggio nel canale tiene solo **Entra nell'Activity**. Quando tutti escono, la lista torna nel canale con un riepilogo di ciò che è cambiato.
 
@@ -81,13 +81,13 @@ Le regole di entrambi: [Proprietari e tag](/docs/owners-and-tags/).
 
 Un **promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" /> collega a un task una pianificazione: una data, un'ora e un fuso orario. Quando scade, TTM ricorda il **proprietario** del task, così nessuno deve controllare di continuo. Una persona riceve un messaggio diretto e un ruolo riceve una menzione nel canale della lista.
 
-Di default il promemoria suona una volta sola e nel piano Free è l'unico tipo. I promemoria ricorrenti aggiungono un intervallo e un numero di ripetizioni. Sono una funzione Premium che un server attiva in [/config app](/docs/configuration/#recurring-reminders). Tutti i dettagli in [Promemoria](/docs/reminders/).
+Di default il promemoria arriva una volta sola e nel piano Free è l'unico tipo. I promemoria ricorrenti aggiungono un intervallo e un numero di ripetizioni. Sono una funzione Premium che un server attiva in [/config app](/docs/configuration/#recurring-reminders). Tutti i dettagli in [Promemoria](/docs/reminders/).
 
 ## Notifiche e cronologia
 
 Quando una lista viene creata, o un task viene spuntato o despuntato, TTM può pubblicare una notifica e, se lo attivi, registrare ogni azione in un **thread della cronologia** dedicato, accanto alla lista o in un canale a tua scelta. La notifica di una lista nuova può menzionare i proprietari dei suoi task, così lo vengono a sapere.
 
-Le modifiche fatte nell'Activity arrivano in un unico riepilogo, quando la lista torna nel canale. Quanto rumore vuoi è del tutto una tua scelta: vedi [/config app](/docs/configuration/).
+Le modifiche fatte nell'Activity arrivano in un unico riepilogo, quando la lista torna nel canale. Quante notifiche ricevere lo decidi tu: vedi [/config app](/docs/configuration/).
 
 ## Limiti e casi particolari
 
@@ -101,7 +101,7 @@ Alcune azioni hanno una regola propria:
 
 - un task con un proprietario può spuntarlo solo il proprietario, o chi ha *Gestire messaggi*: vedi [Chi può spuntare un task](#who-can-tick-a-task);
 - sigillare o eliminare una lista dal suo pannello *Altro*, nel canale, richiede *Gestire messaggi* sul canale. Da `/config lists` valgono i permessi di `/config`;
-- aprire una lista nell'Activity richiede il permesso di Discord *Usare le attività* sul canale: vedi [Quando la lista non si apre](/docs/activity/#when-the-list-doesnt-open).
+- aprire una lista nell'Activity richiede il permesso di Discord *Usa attività* sul canale: vedi [Quando la lista non si apre](/docs/activity/#when-the-list-doesnt-open).
 
 ### I permessi che chiede TTM
 
@@ -109,7 +109,7 @@ Quando inviti il bot, Discord mostra i permessi che chiede. Ecco a che cosa serv
 
 | Permesso | Perché serve |
 | :--- | :--- |
-| Visualizzare il canale | Vedere il canale dove vive la lista |
+| Visualizzare il canale | Vedere il canale dove si trova la lista |
 | Inviare i messaggi | Pubblicare e aggiornare la lista |
 | Incorporare i link | Mostrare la lista come embed |
 | Gestire messaggi | Cancellare le vecchie notifiche del bot, così il canale resta leggibile |
@@ -124,6 +124,6 @@ Quando inviti il bot, Discord mostra i permessi che chiede. Ecco a che cosa serv
 
 **Con un canale della cronologia**, o con la cronologia spenta, i canali delle liste non hanno bisogno di *Crea thread pubblici* e *Gestire i webhook*: vedi [Tracciamento cronologia](/docs/configuration/#history-tracking).
 
-**In un canale vocale** una lista vive nella chat del canale, che non ha thread. Per scriverci TTM ha bisogno di *Collegarsi alla chat vocale*: vedi [Canali vocali](/docs/known-limits/#voice-channels).
+**In un canale vocale** una lista si trova nella chat del canale, che non ha thread. Per scriverci TTM ha bisogno di *Collegarsi alla chat vocale*: vedi [Canali vocali](/docs/known-limits/#voice-channels).
 
 <div class="callout"><div class="callout-t">Da sapere</div>Puoi concederli anche dopo da <em>Impostazioni del server → Ruoli → Team Tasks Manager</em>, oppure per singolo canale dalle impostazioni dei permessi del canale. <em>Gestire i ruoli</em> fa eccezione: vale solo sul ruolo del bot, non per canale.</div>

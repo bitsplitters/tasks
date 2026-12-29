@@ -1,7 +1,7 @@
 ---
 title: Come funziona la beta
 description: Durante la beta ogni funzione è sbloccata e anche dopo non perdi mai quello che hai costruito.
-fonte: 38a29df7de9a
+fonte: 1211d803b7f5
 ---
 
 Team Tasks Manager è in **beta aperta**. Ogni funzione è sbloccata, per ogni server e per tutta la beta: liste, promemoria, webhook e tutto il resto. Non c'è nessun periodo di prova, nessuna carta di credito da inserire e nessun pulsante bloccato.
@@ -35,7 +35,7 @@ Una lista con più di venti task li mantiene tutti. Nel piano Free, **Aggiorname
 
 Cosa dà il piano Free a ogni server e cosa cambia con Premium: vedi [Cosa sblocca Premium](/docs/premium/). I piani a confronto e i prezzi, IVA esclusa, sono nella [pagina Premium](/premium/).
 
-Preferisci far girare TTM da solo? Puoi ospitarlo gratis, con ogni funzione Premium sbloccata e senza l'Activity, ma non offrirlo come servizio ad altri. Vedi [Preferisci ospitarlo da solo?](/premium/#self-host)
+Preferisci far girare TTM da solo? Puoi ospitarlo sul tuo server, con ogni funzione Premium sbloccata e senza l'Activity, ma non offrirlo come servizio ad altri. Vedi [Preferisci ospitarlo da solo?](/premium/#self-host)
 
 ## Domande?
 

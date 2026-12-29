@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Passe Benachrichtigungen, Verlauf, Erinnerungen, Zeitzone und Berechtigungen mit /config app an."
-fonte: 80ec31cada57
+fonte: '1e6e6e016629'
 ---
 
 Führe den Befehl aus:
@@ -26,7 +26,7 @@ Tipps sind Hilfe für alle, die neu bei TTM sind, an vier Stellen:
 
 - Wenn jemand `/liste-erstellen` ausführt, eine kurze Erklärung, wie man eine Liste schreibt, und eine Einladung, den Activity-Modus auszuprobieren, mit den Buttons **Erstelle deine Liste** und **Tutorial**: Die neue Liste tritt an die Stelle der Erklärung;
 - unter jeder Liste im Kanal eine kleine Zeile, die auf die Anleitung in Discord verweist: *Du weißt nicht, was die Buttons machen? Mehr → Anleitung*, mit einem Link zu [Die Liste im Kanal](/docs/the-task-list/);
-- unter der Liste in der Activity eine Zeile, die sagt, wo man tippt: *Du weißt nicht, wo du anfangen sollst? Tippe auf ein Kästchen, um eine Aufgabe abzuhaken, und auf ihren Text für alles andere.* Siehe [An einer Liste in der Activity arbeiten](/docs/activity-list/);
+- unter der Liste in der Activity eine Zeile, die sagt, wo man tippt: *Du weißt nicht, wo du anfangen sollst? Tippe auf das Kästchen einer Aufgabe, um sie abzuhaken, oder auf ihren Text, um sie zu bearbeiten.* Siehe [An einer Liste in der Activity arbeiten](/docs/activity-list/);
 - in einer neuen Liste endet die erste Benachrichtigung im Kanal mit einer kurzen Erklärung: warum TTM Benachrichtigungen postet, wo der Verlauf liegt und wo man sie einrichtet. Sie erscheint einmal pro Liste.
 
 Standardmäßig an: praktisch, solange das Team die Buttons lernt, leicht auszuschalten, wenn alle sie kennen. Bei ausgeblendeten Tipps:

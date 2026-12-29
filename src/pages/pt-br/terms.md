@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "Termos de Serviço"
 description: "Os termos que regem o uso do bot do Discord Team Tasks Manager."
-updated: "Última atualização: 24 de novembro de 2026"
-fonte: 8dfbc8dcd850
+updated: "Última atualização: 29 de dezembro de 2026"
+fonte: b72775d4018a
 ---
 
 Estes Termos de Serviço (“Termos”) regem o seu uso do bot do Discord **Team Tasks Manager** (“TTM”, “o bot”, “o serviço”), fornecido pela bitsplitters (“nós”). Ao adicionar o bot a um servidor do Discord ou usá-lo, você concorda com estes Termos. Se não concordar, não use o bot.
@@ -35,7 +35,7 @@ O recurso de webhook envia requisições HTTP para endpoints que **você** confi
 
 ## 6. Disponibilidade e “no estado em que se encontra”
 
-O bot é fornecido **“no estado em que se encontra” e “conforme disponível”**, sem garantias de nenhum tipo. Não garantimos disponibilidade ininterrupta, e podemos modificar, suspender ou encerrar o serviço (no todo ou em parte) a qualquer momento.
+O bot é fornecido **“no estado em que se encontra” e “conforme disponível”**, sem garantias de nenhum tipo. Não garantimos disponibilidade ininterrupta, e podemos modificar, suspender ou encerrar o serviço (no todo ou em parte) a qualquer momento. Se você é consumidor, isso não tira os direitos que as normas obrigatórias de defesa do consumidor garantem a você, inclusive os relativos a serviços digitais.
 
 Encerrar o serviço significa fechar o projeto, não empurrar ninguém para o pagamento. O plano Free descrito nas páginas [Beta](/docs/beta/) e [Premium](/docs/premium/) não é desligado, reduzido nem tornado inutilizável para fazer você migrar para um plano pago. Se um dia decidirmos fechar o serviço, avisaremos com antecedência neste site e no nosso [servidor do Discord](/docs/community/), para que você tenha tempo de levar suas listas: o botão **Download** exporta cada lista como um arquivo que o `/criar-lista` pode importar, inclusive para uma cópia do TTM que você mesmo hospede.
 

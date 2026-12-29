@@ -310,13 +310,17 @@ function htmlDellaHome(listeDiListe: readonly RigaDellaHome[] = []): string {
 /**
  * Le impostazioni della rotella (SettingsDialog.tsx): Per te, ovunque, col fuso scelto da chi guarda (ZoneSetting: il
  * campo, da dove viene, Remove my time zone); Su questo dispositivo coi valori di partenza, la dimensione e il tema di
- * Discord e le righe non distanziate; la nota. I menu sono quelli del dispositivo: chiusi, un campo con la freccia.
+ * Discord, le righe non distanziate e l'accesso non ricordato; la nota. I menu sono quelli del dispositivo: chiusi, un campo con la freccia.
  */
 function corpoDelleImpostazioni(): string {
   const z = zona(ZONA, ADESSO);
   const campo = (etichetta: string, controllo: string) =>
     `<div class="sc-field"><span class="sc-flabel">${escape(testo(etichetta))}</span>${controllo}</div>`;
   const menu = (scelta: string) => `<div class="sf-menu"><span class="sc-pin">${escape(testo(scelta))}</span></div>`;
+  const interruttore = (etichetta: string) =>
+    `<div class="sf-interruttore"><span class="sf-intesto"><span class="sc-flabel">${escape(testo(etichetta))}` +
+    `</span><span class="sc-fdesc">${escape(testo(`${etichetta}.description`))}</span></span>` +
+    '<span class="sf-switch" aria-hidden="true"></span></div>';
   const paese = z.paese ? `<span class="sc-zcountry">${escape(z.paese)}</span>` : '';
   return `<p class="sf-gruppo">${escape(testo('activity.settings.group.everywhere'))}</p><div class="sf-fuso">` +
     campo('activity.settings.zone', '<button type="button" class="sc-pin sc-zfield"><img src="/icons/timeZone.png" ' +
@@ -327,9 +331,7 @@ function corpoDelleImpostazioni(): string {
     `</div><p class="sf-gruppo">${escape(testo('activity.settings.group.device'))}</p>` +
     campo('activity.settings.size', menu('activity.settings.size.discord')) +
     campo('activity.settings.theme', menu('activity.settings.theme.discord')) +
-    `<div class="sf-interruttore"><span class="sf-intesto"><span class="sc-flabel">${escape(testo('activity.settings.spaced'))}` +
-    `</span><span class="sc-fdesc">${escape(testo('activity.settings.spaced.description'))}</span></span>` +
-    '<span class="sf-switch" aria-hidden="true"></span></div>' +
+    interruttore('activity.settings.spaced') + interruttore('activity.settings.remember') +
     `<div class="ui-dlgtesto">${markdown(testo('activity.settings.note'), contestoDellActivity(statoIniziale(lista)))}</div>`;
 }
 

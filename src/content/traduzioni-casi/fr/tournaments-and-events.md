@@ -125,4 +125,4 @@ Il envoie trois pings en tout, à 13 h 30, 13 h 45 et 14 h, puis s'arrête. Le b
 
 ### Les commentateurs reçoivent-ils le rappel du stream par message privé ?
 
-Non. TTM1 est un rôle, et un rappel pour un rôle est un message dans le salon de la liste qui le mentionne, donc Discord prévient tous les membres du rôle. Donne la tâche à un seul commentateur pour l'envoyer par message privé. Voir [Comment le rappel arrive](/docs/reminders/#how-the-reminder-arrives).
+Non. TTM1 est un rôle, et un rappel pour un rôle est un message dans le salon de la liste qui le mentionne, donc Discord prévient tous les membres du rôle. Donne la tâche à un seul commentateur pour l'envoyer par message privé. Voir [Comment arrive le rappel](/docs/reminders/#how-the-reminder-arrives).

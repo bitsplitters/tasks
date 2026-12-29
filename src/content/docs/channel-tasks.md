@@ -7,7 +7,7 @@ place: channel
 order: 2
 ---
 
-The second row under the list acts on **one task at a time**: a nudge to its owner, its owner, its tags, its reminder and its webhook. This page shows where to click. What each feature does, and its rules: [Owners and tags](/docs/owners-and-tags/), [Reminders](/docs/reminders/), [Webhooks](/docs/webhooks/).
+The second row under the list acts on **one task at a time**: a nudge to its owner, its owner, its tags, its reminder and its webhook. This page shows where to press. What each feature does, and its rules: [Owners and tags](/docs/owners-and-tags/), [Reminders](/docs/reminders/), [Webhooks](/docs/webhooks/).
 
 ## The second row
 
@@ -15,7 +15,7 @@ The second row under the list acts on **one task at a time**: a nudge to its own
   <img alt="The check selector and the two rows of buttons under the list, three times. With every button grey, the selector says Tick a task. With Reminder, the fourth button of the second row, blue, it says Edit reminder. With Reminder red, it says Remove reminder." />
 </picture>
 
-Each button in the second row is a **switch**: **Nudge** has two states, the others three. Click it to cycle through the same colors Discord uses for its buttons:
+Each button in the second row is a **switch**: **Nudge** has two states, the others three. Press it to cycle through the same colors Discord uses for its buttons:
 
 - <span class="c-grey">Grey</span> — off.
 - <span class="c-blue">Blue</span> — active in <span class="c-blue">edit</span> mode.
@@ -41,9 +41,9 @@ After you use **Nudge**, **Owner**, **Tag** or **Reminder**, the button goes bac
   <img alt="Nudge, the first button of the second row, is blue. The check selector open above it says Nudge the owner and lists only the two tasks that have an owner: 3, owned by Leo, and 4, owned by Mia. The pointer is on 3 Post the rules. Then TTM's message in the channel, which mentions @Leo and shows the task." />
 </picture>
 
-**Blue** reminds the owner of a task right now. You click **Nudge** until it turns blue, then pick the task in the check selector, which lists only the tasks that have an owner and aren't done yet. TTM posts a message in the channel that mentions the owner, with the task's text.
+**Blue** reminds the owner of a task right now. You press **Nudge** until it turns blue, then pick the task in the check selector, which lists only the tasks that have an owner and aren't done yet. TTM posts a message in the channel that mentions the owner, with the task's text.
 
-It is the quick way when a reminder would come too late and a mention typed by hand wouldn't say which task you mean. Ticking and unticking the task to make it ring would change the list and its history: a nudge changes nothing in the task.
+It is the quick way when a reminder would come too late and a mention typed by hand wouldn't say which task you mean. Ticking and unticking the task to get attention would change the list and its history: a nudge changes nothing in the task.
 
 **Who is mentioned:** the owner, whether a person, a role or the role TTM created for several people. Your name in the message is plain text: it alerts nobody.
 
@@ -57,17 +57,17 @@ It is the quick way when a reminder would come too late and a mention typed by h
 
 **Blue** shows a menu under the buttons, labelled *Pick a task in the menu above to take it, or choose who gets it*.
 
-**To take a task**, click **Owner** until it turns blue, then pick the task in the check selector without choosing anyone: it becomes yours, and the channel shows who took it.
+**To take a task**, press **Owner** until it turns blue, then pick the task in the check selector without choosing anyone: it becomes yours, and the channel shows who took it.
 
 **To give a task to someone**, pick the owner in the menu, confirm the selection, then pick the task. To give a task to several people, a [Premium](/docs/premium/) feature:
 
-1. Click **Owner** until it turns blue.
+1. Press **Owner** until it turns blue.
 2. Pick the people.
 3. Confirm the selection: tap **Save** on mobile, or click outside the menu on desktop (see [Confirming a selection](#confirming-a-selection--desktop-vs-mobile)).
 4. Pick the task in the check selector.
 5. TTM creates the role (TTM1, TTM2…) and gives it to them.
 
-**Whoever gets the task hears about it.** The notification in the channel mentions the new owner, so Discord notifies them: the person, or everyone in the role. When you take a task yourself, nobody is mentioned, because you already know. With [Notification mode](/docs/configuration/#notification-mode) set to *Notifications disabled*, no notification is posted, as for every other action.
+**Whoever gets the task is notified.** The notification in the channel mentions the new owner, so Discord notifies them: the person, or everyone in the role. When you take a task yourself, nobody is mentioned, because you already know. With [Notification mode](/docs/configuration/#notification-mode) set to *Notifications disabled*, no notification is posted, as for every other action.
 
 What an owner can be, and the roles TTM creates: [Owners and tags](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
@@ -81,7 +81,7 @@ What an owner can be, and the roles TTM creates: [Owners and tags](/docs/owners-
 
 **Blue** shows a menu under the buttons, labelled *Pick a task in the menu above to tag yourself, or choose the tags*.
 
-**To tag yourself**, click **Tag** until it turns blue, then pick the task in the check selector without choosing anyone: you join its tags, after the ones it already has. Pick a task where you are already tagged and you leave it: only you, the others stay. The channel shows what you did without mentioning you, because you already know.
+**To tag yourself**, press **Tag** until it turns blue, then pick the task in the check selector without choosing anyone: you join its tags, after the ones it already has. Pick a task where you are already tagged and you leave it: only you, the others stay. The channel shows what you did without mentioning you, because you already know.
 
 **To tag others**, choose up to 25 users or roles in the menu, confirm the selection (see [Confirming a selection](#confirming-a-selection--desktop-vs-mobile)), then pick the task. Choose *Anna* and *@Devs*, and the task is tagged Anna and @Devs, nothing else: your choice **replaces** the task's tags.
 
@@ -102,7 +102,7 @@ This matters most in live editing of tags or owner: on desktop, each click outsi
   <img alt="Reminder, the fourth button of the second row, is blue, and the check selector open above it says Edit reminder: the pointer is on 4 Stream the final. Then the Set reminder for task 4 form, filled in with ten minutes from now: day, month, year, time and the time zone Europe/Rome." />
 </picture>
 
-Click **Reminder** <img class="inline-ic" src="/icons/alertW.png" alt="" /> until it turns **blue**. Then pick the task from the check selector: one that isn't ticked yet. TTM opens the **When** form, titled *Set reminder for task …*:
+Press **Reminder** <img class="inline-ic" src="/icons/alertW.png" alt="" /> until it turns **blue**. Then pick the task from the check selector: one that isn't ticked yet. TTM opens the **When** form, titled *Set reminder for task …*:
 
 | Field | Format | Notes |
 | :--- | :--- | :--- |
@@ -116,13 +116,13 @@ Everything arrives pre-filled with **ten minutes from now**. Submit it, and the 
 
 ### Editing or removing
 
-- **Edit** — click **Reminder** to blue and pick the task:
+- **Edit** — press **Reminder** to blue and pick the task:
   - if the task already has a *repeating* reminder, or recurring reminders are on, you land on the summary card, with the current date and badge: change only what you need;
   - otherwise **When** opens, pre-filled with the current date;
   - the same date and recurrence the reminder already has change nothing: TTM tells you, and sends no notification.
-- **Remove** — click **Reminder** until it turns **red** (delete mode), then pick the task. The reminder is removed.
+- **Remove** — press **Reminder** until it turns **red** (delete mode), then pick the task. The reminder is removed.
 
-<div class="callout"><div class="callout-t">Changed your mind?</div>Close the form with <strong>Cancel</strong> or the ✕: nothing is saved, and the list stays as it was. To start again, click <strong>Reminder</strong> and pick the task.</div>
+<div class="callout"><div class="callout-t">Changed your mind?</div>Close the form with <strong>Cancel</strong> or the ✕: nothing is saved, and the list stays as it was. To start again, press <strong>Reminder</strong> and pick the task.</div>
 
 ## Webhook<img class="inline-ic" src="/icons/api.png" alt="" />
 
@@ -132,7 +132,7 @@ Everything arrives pre-filled with **ten minutes from now**. Submit it, and the 
 
 Webhooks are a [Premium](/docs/premium/) feature.
 
-Click **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> until it turns **blue**, pick the webhook from the selector that appears, then pick the task. From then on, completing or reopening that task fires the call. Click **Webhook** until it turns **red** and pick the task to remove the link.
+Press **Webhook** <img class="inline-ic" src="/icons/api.png" alt="" /> until it turns **blue**, pick the webhook from the selector that appears, then pick the task. From then on, completing or reopening that task fires the call. Press **Webhook** until it turns **red** and pick the task to remove the link.
 
 The webhooks themselves are created with [/config webhook](/docs/config-webhook/), by whoever manages the server. In **Bulk update** the webhook of a task shows as a token: see [Webhooks in the text](/docs/writing-a-list/#webhooks-in-the-text).
 
@@ -163,7 +163,7 @@ With **Keep the state after a selection** on, **Owner** stays blue after you tak
 - Every change you confirm applies to that task at once.
 - If you empty the menu, the owner is removed, and its reminder too, as in red mode.
 
-To go back to taking tasks, click **Owner** until it's blue again.
+To go back to taking tasks, press **Owner** until it's blue again.
 
 ### Tag rules
 
@@ -198,7 +198,7 @@ With [recurring reminders](/docs/reminders/#repeating-reminders) on (a Premium f
 | **Save** | Store the reminder exactly as the card shows it. When you edit an existing reminder, it turns on once you change something. |
 | **Edit date** | Reopen **When**, pre-filled with the current values. |
 | **Edit recurrence** | Open the repetition form, with its three menus: see [The repetition fields](/docs/reminders/#the-repetition-fields). For a single reminder it opens on 2 times, every 1 day. With **1 time** the reminder stays single. |
-| **Cancel** | Drop the whole thing: the task stays as it was. |
+| **Cancel** | Discard the changes: the task stays as it was. |
 
 <div class="callout"><div class="callout-t">Nothing is saved until you press Save</div>Editing the date or the recurrence only updates the card. You can change them as often as you need, and <strong>Cancel</strong> really cancels.</div>
 

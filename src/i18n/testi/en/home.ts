@@ -62,7 +62,7 @@ export const testi = {
   'funzioni.owner.t': 'Owners & tags',
   'funzioni.owner.d': "Every task has a name on it. Tag whoever needs to know, and they hear about it when it's done.",
   'funzioni.promemoria.t': 'Reminders',
-  'funzioni.promemoria.d': 'Deadlines stop slipping: the owner gets a nudge on Discord, right when you planned it.',
+  'funzioni.promemoria.d': 'Deadlines stop slipping: the owner gets a reminder on Discord, right when you planned it.',
   'funzioni.gruppi.t': 'Groups & subtasks',
   'funzioni.gruppi.d': 'Break big jobs into steps. Tick the last one, and the whole group is done.',
   'funzioni.cronologia.t': 'History',

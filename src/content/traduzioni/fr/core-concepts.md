@@ -1,10 +1,10 @@
 ---
 title: "Concepts de base"
 description: "Une liste à deux endroits, le vocabulaire de TTM (tâches, groupes, propriétaires, tags, rappels) et les permissions qu'il demande."
-fonte: 36831960a489
+fonte: c6c46bc1f74c
 ---
 
-Quelques termes reviennent dans toute l'app. Apprends-les une fois et le reste devient clair.
+Quelques termes reviennent dans toute l'app. Les connaître rend tout le reste plus facile à suivre.
 
 ## Une liste, deux endroits
 
@@ -87,7 +87,7 @@ Par défaut, un rappel ne sonne qu'une fois, et avec l'offre Free c'est le seul 
 
 Quand une liste est créée, ou qu'une tâche est cochée ou décochée, TTM peut publier une notification et, si tu l'actives, enregistrer chaque action dans un **fil d'historique** dédié, à côté de la liste ou dans un salon de ton choix. La notification d'une nouvelle liste peut mentionner les propriétaires de ses tâches, pour qu'ils l'apprennent.
 
-Les changements faits dans l'Activity arrivent sous forme d'un seul récapitulatif, quand la liste retourne dans le salon. Le niveau de bruit que tu veux dépend entièrement de toi : voir [/config app](/docs/configuration/).
+Les changements faits dans l'Activity arrivent sous forme d'un seul récapitulatif, quand la liste retourne dans le salon. Le nombre de notifications que tu reçois dépend de toi : voir [/config app](/docs/configuration/).
 
 ## Limites et cas particuliers
 

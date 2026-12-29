@@ -2,7 +2,7 @@
 title: "La lista en el canal"
 seoTitle: "Bot de checklist para Discord: la lista de tareas compartida"
 description: "El mensaje de la lista en un canal de Discord: el selector de marcado, la primera fila de botones, Más y qué pasa cuando dos personas la editan a la vez."
-fonte: b09222909135
+fonte: 8d34ca8e8ae3
 ---
 
 Cuando una lista existe, TTM muestra un **selector de marcado** y **dos filas de botones** debajo. Casi nada aquí necesita un comando: basta con hacer clic. La primera fila actúa sobre toda la lista y se explica aquí. La segunda actúa sobre una sola tarea: consulta [Editar una tarea en el canal](/docs/channel-tasks/).
@@ -63,7 +63,7 @@ Si el texto no se puede guardar, TTM te lo muestra de nuevo con todos los proble
 
 ### Limpiar lista<img class="inline-ic" src="/icons/clean.png" alt="" />
 
-Una ventana de confirmación te dice cuántas tareas se van y qué se va con ellas. Envíala para confirmar, o cierra la ventana para cancelar. Qué quita Limpiar y qué conserva: [Limpiar](/docs/list-actions/#clean).
+Una ventana de confirmación te dice cuántas tareas se quitarán y qué se pierde con ellas. Envíala para confirmar, o cierra la ventana para cancelar. Qué quita Limpiar y qué conserva: [Limpiar](/docs/list-actions/#clean).
 
 ### Reabrir todo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 

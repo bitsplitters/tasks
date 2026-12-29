@@ -2,7 +2,7 @@
 title: Per iniziare
 seoTitle: "Aggiungi un bot per to-do list al tuo server Discord"
 description: Invita Team Tasks Manager nel tuo server Discord, crea una to-do list con /crea-lista, poi spunta un task e imposta un promemoria, nel canale o nell'Activity.
-fonte: 6701242278b1
+fonte: 9b30992a09b4
 ---
 
 Team Tasks Manager (TTM) permette al tuo team di condividere e gestire i task **senza uscire da Discord**. Questa pagina ti porta da zero a una lista funzionante: la crei, spunti un task, imposti un promemoria. Preferisci un video? [Il tutorial](/videos/to-do-list-in-discord/) mostra gli stessi passi in 84 secondi.
@@ -35,7 +35,7 @@ TTM risponde con una breve spiegazione di come si scrive una lista e un pulsante
   <img alt="La parte bassa della risposta di TTM, col puntatore su Crea la tua lista. Poi la form Crea la tua lista attività, compilata con l'esempio qui sotto: il titolo Torneo del sabato e un task per riga, ognuno con un trattino davanti. Raccogliere le iscrizioni e Distribuire le squadre sono rientrati: sono i subtask di Preparare i tabelloni." />
 </picture>
 
-Cliccalo: si apre una form con due campi, il **titolo della lista** e la **lista delle attività**. Scrivi un'attività per riga, ognuna che inizia con un trattino `-`. Per esempio, con il titolo *Torneo del sabato*:
+Premilo: si apre una form con due campi, il **titolo della lista** e la **lista delle attività**. Scrivi un'attività per riga, ognuna che inizia con un trattino `-`. Per esempio, con il titolo *Torneo del sabato*:
 
 ```
 - Prenotare i canali vocali
@@ -52,7 +52,7 @@ Le regole:
 - **Gli spazi prima del trattino la rendono un subtask** del task sopra. Un task con dei subtask diventa un **gruppo**.
 - Il titolo può avere fino a **90 caratteri**, la lista circa **4000 caratteri** e **50 task**, subtask compresi: vedi [Limiti noti](/docs/known-limits/).
 
-Hai già la lista in un messaggio? Fai click destro su di esso, apri **App** e scegli **Crea nuova lista da messaggio**: la form si apre già compilata. Vedi [Dal messaggio al task](/docs/from-a-message/).
+Hai già la lista in un messaggio? Cliccaci sopra con il tasto destro, apri **App** e scegli **Crea nuova lista da messaggio**: la form si apre già compilata. Vedi [Dal messaggio al task](/docs/from-a-message/).
 
 Invia la form e la lista compare nel canale. Ecco la stessa lista dopo alcuni passaggi. Il primo task è spuntato, *Preparare i tabelloni* ha un proprietario e *Trasmettere la finale* ha un promemoria.
 
@@ -61,7 +61,7 @@ Invia la form e la lista compare nel canale. Ecco la stessa lista dopo alcuni pa
   <img src="/screens/it/list-desktop.png" width="460" height="418" loading="lazy" alt="La lista Torneo del sabato in Discord: sei task numerati con le caselle. Il primo è spuntato e in grigio; Preparare i tabelloni ha due subtask e un proprietario; Trasmettere la finale ha un proprietario e la data di un promemoria. Sotto i task, una piccola riga rimanda ad Altro, alla Guida e alla documentazione completa e una barra verde mostra quanto è stato fatto. Sotto la lista ci sono il menu a tendina, Spunta task e due righe di pulsanti." />
 </picture>
 
-Preferisci imparare facendo? Accanto a **Crea la tua lista** c'è un pulsante **Tutorial**: trasforma la spiegazione in una lista di prova con sette lezioni nella tua lingua e ti manda la Guida in un messaggio che vedi solo tu.
+Preferisci imparare facendo? Accanto a **Crea la tua lista** c'è un pulsante **Tutorial**: trasforma la spiegazione in una lista di prova con sette lezioni nella tua lingua e ti invia la Guida in un messaggio che vedi solo tu.
 
 Fai le lezioni in ordine: ognuna nomina un pulsante con la sua icona e ti chiede di provarlo sulla lezione stessa, dalla spunta all'Activity.
 
@@ -91,7 +91,7 @@ Spuntare un gruppo spunta anche i suoi subtask. In base alle tue [impostazioni](
 
 Nella seconda riga:
 
-1. Clicca una volta **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" />, il quarto pulsante: diventa **blu**.
+1. Premi una volta **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" />, il quarto pulsante: diventa **blu**.
 2. Scegli un task **non ancora spuntato**. Si apre una form intitolata *Imposta il promemoria per il task …*, già compilata con dieci minuti da adesso.
 3. Inviala così com'è. Se il tuo server ha attivato i promemoria ricorrenti, dopo la form arriva una scheda di riepilogo: premi **Salva**.
 

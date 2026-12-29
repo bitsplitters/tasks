@@ -6,7 +6,7 @@ fonte: f057708c0470
 
 Dans l'Activity, la liste est une page à part : une case devant chaque tâche, une rangée de boutons en haut et un panneau pour chaque tâche. Les règles sont celles du salon : propriétaires, réglages du serveur, limites de l'offre. Ce que fait chaque fonctionnalité : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/), [Actions sur la liste](/docs/list-actions/).
 
-Sous la liste, une ligne aide ceux qui débutent : *Tu ne sais pas par où commencer ? Touche une case pour cocher une tâche, son texte pour le reste.* Elle suit les [Astuces](/docs/configuration/#tips) du serveur, comme dans le salon.
+Sous la liste, une ligne aide ceux qui débutent : *Tu ne sais pas par où commencer ? Touche la case d'une tâche pour la cocher ou son texte pour la modifier.* Elle suit les [Astuces](/docs/configuration/#tips) du serveur, comme dans le salon.
 
 ## La première rangée
 
@@ -18,9 +18,9 @@ Ces boutons agissent sur toute la liste.
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Modifier la liste** | Le titre et toute la liste sous forme de texte : voir [Modifier la liste](#edit-the-list). |
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Nettoyer la liste** | Retire les tâches terminées : voir [Nettoyer la liste et Tout rouvrir](#clean-the-list-and-reopen-all). |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Tout rouvrir** | Remet à faire les tâches terminées ; **Nouvelle date** déplace leurs rappels. |
-| <img class="inline-ic" src="/icons/back.png" alt="" /> | **Quitter** | Ramène la liste dans le salon : voir [Revenir dans le salon](/docs/activity/#back-to-the-channel). |
+| <img class="inline-ic" src="/icons/back.png" alt="" /> | **Quitter** | Ramène la liste dans le salon : voir [Retour dans le salon](/docs/activity/#back-to-the-channel). |
 
-Au-dessus de la rangée, **Accueil** t'emmène à l'[accueil du salon](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM, et l'engrenage ouvre [tes paramètres](/docs/activity/#your-settings). Cloner, Télécharger, Sceller et Supprimer ne sont pas ici : ils [restent dans le salon](/docs/activity/#what-stays-in-the-channel).
+Au-dessus de la rangée, **Accueil** t'emmène à l'[accueil du salon](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM, et l'engrenage ouvre [tes réglages](/docs/activity/#your-settings). Cloner, Télécharger, Sceller et Supprimer ne sont pas ici : ils [restent dans le salon](/docs/activity/#what-stays-in-the-channel).
 
 ## Cocher une tâche
 
@@ -130,13 +130,13 @@ Une ligne sous le texte explique comment ajouter quelqu'un de nouveau, et renvoi
 ## Nettoyer la liste<img class="inline-ic" src="/icons/clean.png" alt="" /> et Tout rouvrir<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
-  <img alt="La liste avec deux tâches cochées, 1 Réserver les salons vocaux et 2.1 Recueillir les inscriptions. Le pointeur est sur Nettoyer la liste, le troisième bouton de la première rangée. Puis la fenêtre Nettoyer la liste : Enlever les 2 tâches terminées de Tournoi du samedi ? Dessous : Le récapitulatif de fin de session indique combien de tâches tu as retirées. En bas, Annuler et Nettoyer, en rouge." />
+  <img alt="La liste avec deux tâches cochées, 1 Réserver les salons vocaux et 2.1 Recueillir les inscriptions. Le pointeur est sur Nettoyer la liste, le troisième bouton de la première rangée. Puis la fenêtre Nettoyer la liste : Retirer les 2 tâches terminées de Tournoi du samedi ? Dessous : Le récapitulatif de fin de session indiquera le nombre de tâches retirées. En bas, Annuler et Nettoyer, en rouge." />
 </picture>
 
 **Nettoyer la liste** te demande d'abord de confirmer. Le récapitulatif de fin de session note combien de tâches tu as retirées. Quand aucune tâche n'est terminée, ou quand toutes le sont, il le dit et ne change rien.
 
 <picture class="screen-steps" data-schermata="activity-reopen">
-  <img alt="Toutes les tâches de la liste sont cochées et la barre verte est pleine ; Diffuser la finale a aussi un rappel. Le pointeur est sur Tout rouvrir, le quatrième bouton de la première rangée. Puis la fenêtre Tout rouvrir : Rouvrir les 6 tâches terminées de Tournoi du samedi ? Toutes les tâches redeviennent à faire : celles qui ont un webhook l'appellent. Une note explique Nouvelle date, qui déplace aussi les rappels. En bas, Annuler, Nouvelle date et Rouvrir." />
+  <img alt="Toutes les tâches de la liste sont cochées et la barre verte est pleine ; Diffuser la finale a aussi un rappel. Le pointeur est sur Tout rouvrir, le quatrième bouton de la première rangée. Puis la fenêtre Tout rouvrir : Rouvrir les 6 tâches terminées de Tournoi du samedi ? Toutes les tâches redeviennent à faire et les webhooks associés seront appelés. Une note explique Nouvelle date, qui déplace aussi les rappels. En bas, Annuler, Nouvelle date et Rouvrir." />
 </picture>
 
 **Tout rouvrir** te demande de confirmer à chaque fois. **Nouvelle date**, dans la même fenêtre, déplace les rappels des tâches que tu rouvres. Rouvrir déclenche les webhooks de réouverture des tâches que tu rouvres. Ce que changent les deux actions : [Actions sur la liste](/docs/list-actions/).
@@ -154,7 +154,7 @@ Il faut une tâche avec un propriétaire, pas encore terminée : sans cela, le 
 ### Premium
 
 - Une personne ou un rôle suffit sur toutes les offres.
-- Plusieurs personnes deviennent un rôle que TTM crée, sur Premium : voir [Les rôles que crée TTM](/docs/owners-and-tags/#the-roles-ttm-creates). Quand il manque quelque chose, **Enregistrer** reste éteint et le panneau dit pourquoi.
+- Plusieurs personnes deviennent un rôle que TTM crée, sur Premium : voir [Les rôles que TTM crée](/docs/owners-and-tags/#the-roles-ttm-creates). Quand il manque quelque chose, **Enregistrer** reste éteint et le panneau dit pourquoi.
 
 Les trois menus de répétition apparaissent sur Premium, avec l'interrupteur des [rappels répétés](/docs/reminders/#repeating-reminders-and-the-plan) activé, ou quand le rappel se répète déjà : voir [Les champs de la répétition](/docs/reminders/#the-repetition-fields).
 
@@ -184,7 +184,7 @@ Deux personnes ne changent jamais la même chose en même temps :
 - Tant que quelqu'un modifie une tâche, **Modifier la liste**, **Nettoyer la liste** et **Tout rouvrir** attendent, et disent qui ils attendent.
 - **Modifier la liste** verrouille toute la liste : les cases reviennent quand c'est fini.
 
-Une modification laissée seule pendant 20 secondes demande *Tu es toujours là ? La modification se ferme dans 10 secondes* ; à 30, elle se ferme, et ce qui n'a pas été enregistré est perdu. La lecture n'a pas de limite de temps.
+Une modification laissée seule pendant 20 secondes demande *Aucune activité détectée : la modification se fermera dans 10 secondes* ; à 30, elle se ferme, et ce qui n'a pas été enregistré est perdu. La lecture n'a pas de limite de temps.
 
 Si quelqu'un change la même chose juste avant que tu enregistres, tu choisis : **Écraser**, qui enregistre ta modification et perd la sienne ; **Recharger**, avec ton texte conservé en dessous pour le copier ; ou **Annuler**.
 

@@ -36,7 +36,7 @@ A list with more than twenty tasks keeps all of them. On the Free plan, **Bulk u
 
 What the Free plan gives every server, and what Premium changes, is in [What Premium unlocks](/docs/premium/). The plans side by side and the prices, before VAT, are on the [Premium page](/premium/).
 
-Rather run TTM yourself? You can host it for free, with every Premium feature unlocked and without the Activity, but not offer it as a service to others. See [Rather run it yourself?](/premium/#self-host)
+Rather run TTM yourself? You can host it on your own server, with every Premium feature unlocked and without the Activity, but not offer it as a service to others. See [Rather run it yourself?](/premium/#self-host)
 
 ## Questions?
 

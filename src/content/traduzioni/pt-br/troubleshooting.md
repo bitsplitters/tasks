@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Perguntas frequentes: respostas rápidas para os problemas mais comuns, cada uma com um link para a página que a explica por completo."
-fonte: 44ecb0b479b9
+fonte: 54b9acd35a02
 ---
 
 Encontre abaixo o problema que você está tendo. Cada resposta é curta e leva à página que a explica por completo. Os problemas da lista estão separados por lugar: [no canal](#in-the-channel) e [na Activity](#in-the-activity).
@@ -36,7 +36,7 @@ Como funciona agora: [Quando duas pessoas editam a mesma lista](/docs/the-task-l
 
 ### Minhas tags ou meu proprietário não foram salvos
 
-Os menus **Tag** e **Proprietário** esperam você confirmar a escolha. No celular, toque em **Salvar** embaixo do menu aberto. No computador não há botão Salvar: clique em qualquer lugar fora do menu, e fechá-lo aplica a escolha. Veja [Confirmar uma seleção](/docs/channel-tasks/#confirming-a-selection--desktop-vs-mobile).
+Os menus **Tag** e **Proprietário** esperam você confirmar a escolha. No celular, toque em **Salvar** embaixo do menu aberto. No computador não há botão Salvar: clique em qualquer lugar fora do menu, e fechá-lo aplica a escolha. Veja [Confirmando uma seleção](/docs/channel-tasks/#confirming-a-selection--desktop-vs-mobile).
 
 Com **Manter o estado após a seleção** desativado (o padrão), escolha primeiro as pessoas e depois a tarefa. Veja [Tag](/docs/channel-tasks/#tag).
 
@@ -58,6 +58,14 @@ O TTM cria um cargo para essas pessoas e o define como proprietário. Na Activit
 
 Os dados da lista ainda estão no TTM, e os lembretes dela continuam chegando. Execute `/config lists` e pressione o botão dessa lista até ficar azul (**regenerar**). Depois pressione **Aplicar** e confirme. O TTM publica a lista de novo no canal dela, com o mesmo conteúdo e o mesmo histórico. Veja [Regenerar](/docs/config-lists/#regenerate).
 
+### A lista sumiu e só restaram os botões
+
+Alguém ocultou o conteúdo da lista com o **×** que o Discord mostra na mensagem. Nada se perdeu: os dados da lista ainda estão no TTM, e os lembretes dela continuam chegando.
+
+Pressione qualquer botão embaixo da mensagem. Se você tem *Gerenciar mensagens* no canal, o TTM responde com o botão **Regenerar**. Pressione-o: o TTM publica a lista de novo no fim do canal e exclui a mensagem vazia.
+
+Se você não tem essa permissão, peça a um membro que a tenha. Um administrador também pode fazer isso em `/config lists`: veja [Regenerar](/docs/config-lists/#regenerate).
+
 ## Na Activity
 
 ### A Activity não abre
@@ -67,7 +75,7 @@ Confira estes pontos, nesta ordem:
 - **O primeiro botão embaixo da lista ainda é Clonar lista.** A lista foi publicada antes de a Activity chegar: ela ganha o botão da Activity na próxima vez que mudar.
 - **O botão da Activity está desligado.** Uma versão anterior do TTM deixou a lista bloqueada: veja [Os botões embaixo da lista estão desligados](#the-buttons-under-the-list-are-off).
 - **O bot diz que você precisa de *Usar atividades*.** É uma permissão do Discord no canal, e um administrador do servidor a ativa para você em *Permissões* do canal.
-- **O bot diz *Ainda não vejo a Activity*.** Seu app do Discord pode não ter suporte à Activity. Atualize-o ou tente outro dispositivo.
+- **O bot diz *Parece que a Activity ainda não está aberta*.** Seu app do Discord pode não ter suporte à Activity. Atualize-o ou tente outro dispositivo.
 
 Veja [Quando a lista não abre](/docs/activity/#when-the-list-doesnt-open).
 

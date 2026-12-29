@@ -1,7 +1,7 @@
 ---
 title: "Editando uma tarefa no canal"
 description: "A segunda linha de botões sob a lista — Chamar a atenção, Proprietário, Tag, Lembrete e Webhook — com seus formulários e menus."
-fonte: 7acf8e8a1b98
+fonte: 5a92d7f27136
 ---
 
 A segunda linha sob a lista age sobre **uma tarefa por vez**: uma chamada de atenção ao proprietário, o proprietário, as tags, o lembrete e o webhook. Esta página mostra onde clicar. O que cada recurso faz e as regras dele: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -38,9 +38,9 @@ Depois que você usa **Chamar a atenção**, **Proprietário**, **Tag** ou **Lem
   <img alt="Chamar a atenção, o primeiro botão da segunda linha, está azul. O seletor de marcação aberto acima dele diz Chamar a atenção do proprietário e oferece só as duas tarefas que têm proprietário: a 3 de Leo e a 4 de Mia. O ponteiro está em 3 Publicar as regras. Depois a mensagem do TTM no canal, que menciona @Leo e mostra a tarefa." />
 </picture>
 
-O **azul** lembra na hora o proprietário de uma tarefa. Clique em **Chamar a atenção** até ficar azul e escolha a tarefa no seletor de marcação, que lista só as tarefas com proprietário que ainda não foram concluídas. O TTM manda no canal uma mensagem que menciona o proprietário, com o texto da tarefa.
+O **azul** lembra na hora o proprietário de uma tarefa. Clique em **Chamar a atenção** até ficar azul e escolha a tarefa no seletor de marcação, que lista só as tarefas com proprietário que ainda não foram concluídas. O TTM envia no canal uma mensagem que menciona o proprietário, com o texto da tarefa.
 
-É o caminho rápido quando um lembrete chegaria tarde e uma menção digitada à mão não diria de qual tarefa você fala. Marcar e desmarcar a tarefa para ela tocar mudaria a lista e o histórico dela: uma chamada de atenção não muda nada na tarefa.
+É o caminho rápido quando um lembrete chegaria tarde e uma menção digitada à mão não diria de qual tarefa você fala. Marcar e desmarcar a tarefa para chamar a atenção mudaria a lista e o histórico dela: uma chamada de atenção não muda nada na tarefa.
 
 **Quem é mencionado:** o proprietário, seja uma pessoa, um cargo ou o cargo que o TTM criou para várias pessoas. Seu nome na mensagem é texto simples: não avisa ninguém.
 
@@ -64,7 +64,7 @@ O **azul** mostra um menu sob os botões, com o rótulo *Escolha uma tarefa no m
 4. Escolha a tarefa no seletor de marcação.
 5. O TTM cria o cargo (TTM1, TTM2…) e o dá a elas.
 
-**Quem recebe a tarefa fica sabendo.** A notificação no canal menciona o novo proprietário, então o Discord o avisa: a pessoa, ou todos do cargo. Quando você pega uma tarefa, ninguém é mencionado, porque você já sabe. Com o [Modo de notificação](/docs/configuration/#notification-mode) em *Notificações desativadas*, nenhuma notificação é postada, como em qualquer outra ação.
+**Quem recebe a tarefa é avisado.** A notificação no canal menciona o novo proprietário, então o Discord o avisa: a pessoa, ou todos do cargo. Quando você pega uma tarefa, ninguém é mencionado, porque você já sabe. Com o [Modo de notificação](/docs/configuration/#notification-mode) em *Notificações desativadas*, nenhuma notificação é postada, como em qualquer outra ação.
 
 O que um proprietário pode ser, e os cargos que o TTM cria: [Proprietários e tags](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
@@ -143,7 +143,7 @@ Os webhooks em si são criados com o [/config webhook](/docs/config-webhook/), p
 
 ### Regras da chamada de atenção
 
-- **Uma chamada de atenção a cada 30 minutos** para a mesma pessoa na mesma lista, não importa quem a mande. Se for cedo demais, o TTM diz quando você poderá mandar outra. A espera protege quem recebe, mesmo quando você chama a atenção da mesma pessoa por várias tarefas seguidas.
+- **Uma chamada de atenção a cada 30 minutos** para a mesma pessoa na mesma lista, não importa quem a envie. Se for cedo demais, o TTM diz quando você poderá enviar outra. A espera protege quem recebe, mesmo quando você chama a atenção da mesma pessoa por várias tarefas seguidas.
 - **Uma tarefa sua** não recebe chamada de atenção: o TTM avisa. Ela serve para lembrar algo a outra pessoa. Se o proprietário é um cargo do qual você faz parte, a chamada sai.
 - **Nenhuma tarefa para chamar a atenção:** o botão fica cinza e você recebe uma nota. A chamada de atenção precisa de uma tarefa com proprietário que ainda não esteja concluída.
 - **Um cargo que ninguém pode mencionar** nesse canal não avisa ninguém, e o TTM diz como resolver. Essa chamada não inicia a espera de 30 minutos: assim que o cargo puder ser mencionado, você pode chamar de novo na hora.
@@ -195,7 +195,7 @@ Com os [lembretes recorrentes](/docs/reminders/#repeating-reminders) ligados (um
 | **Salvar** | Guarda o lembrete exatamente como o cartão mostra. Ao editar um lembrete existente, ele só liga depois que você muda alguma coisa. |
 | **Editar data** | Reabre o **Quando**, já preenchido com os valores atuais. |
 | **Editar recorrência** | Abre o formulário de repetição, com os três menus: veja [Os campos da repetição](/docs/reminders/#the-repetition-fields). Para um lembrete único, ele abre em 2 vezes, a cada 1 dia. Com **1 vez**, o lembrete continua único. |
-| **Cancelar** | Descarta tudo: a tarefa fica como estava. |
+| **Cancelar** | Descarta as mudanças: a tarefa fica como estava. |
 
 <div class="callout"><div class="callout-t">Nada é salvo até você apertar Salvar</div>Editar a data ou a recorrência só atualiza o cartão. Você pode mudá-las quantas vezes precisar, e <strong>Cancelar</strong> cancela de verdade.</div>
 

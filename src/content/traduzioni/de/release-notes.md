@@ -1,10 +1,17 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: 706c8aa7a51b
+fonte: 6cf7ade96dba
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
+
+## 2.13.1 — Die Activity fragt, bevor sie sich an dich erinnert
+
+Released 2026-12-29
+
+- **[Auf diesem Gerät merken](/docs/activity/#your-settings)** — der Zugang, den Discord TTM gibt, bleibt nur auf deinem Gerät, wenn du das einschaltest. Damit öffnet sich die Activity schneller: am Handy in etwa 1 Sekunde statt 5. Die Activity fragt dich einmal, und in ihren Einstellungen kannst du es dir anders überlegen. Vorher blieb der Zugang 7 Tage lang, ohne zu fragen.
+- **[Eine ausgeblendete Liste kommt mit einem Button zurück](/docs/troubleshooting/#the-list-is-gone-and-only-its-buttons-are-left)** — das **×**, das Discord an der Nachricht anzeigt, blendet den Inhalt der Liste für alle aus, und nur ihre Buttons bleiben. Jetzt sagt dir TTM bei jedem Button, den du drückst, was passiert ist. Wenn du *Nachrichten verwalten* im Kanal hast, bekommst du auch **Regenerieren**: Damit veröffentlicht TTM die Liste wieder am Ende des Kanals. Vorher sagte dir nichts, wie du die Liste zurückbekommst. Dasselbe gilt für Listen von Listen.
 
 ## 2.13.0 — Im Kanal wird die Liste nicht mehr gesperrt
 

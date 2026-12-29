@@ -88,12 +88,14 @@ An admin can still **Delete**, **Seal** or **Regenerate** a list in the Activity
 ## Your settings
 
 <picture class="screen-steps" data-schermata="activity-settings">
-  <img alt="The list in the Activity, with the pointer on the gear, at the top right. Then the window Settings. Under For you, everywhere, Time zone is set to Rome, UTC+1, with Chosen by you: it applies in the channel and in every server too, and Remove my time zone next to it. Under On this device, Text size and Theme are on Match Discord, Spaced rows is off, then Only for you, on this device. At the bottom, Close." />
+  <img alt="The list in the Activity, with the pointer on the gear, at the top right. Then the window Settings. Under For you, everywhere, Time zone is set to Rome, UTC+1, with Chosen by you: it applies in the channel and in every server too, and Remove my time zone next to it. Under On this device, Text size and Theme are on Match Discord, Spaced rows is off, and so is Remember me on this device, with the reason why TTM asks, then Only for you, on this device. At the bottom, Close." />
 </picture>
 
 The gear at the top right has two groups. Under **For you, everywhere**, **Time zone** is your time zone, the same as [/my timezone](/docs/my-timezone/): TTM proposes it in the channel and in every server too, and **Remove my time zone** forgets it.
 
 Under **On this device**, **Text size**, **Theme** and **Spaced rows**, more room to tap on a phone, apply only to you, on that device.
+
+**Remember me on this device** is off until you turn it on. Each time it opens, the Activity asks Discord for the authorization that confirms your identity. With this option on, the authorization is kept on your device for up to 7 days and opening takes less time: on a phone, about 1 second instead of 5. The Activity asks you once, at the bottom of the home or of the list. You can turn it off here at any time: the saved authorization is deleted immediately.
 
 ## Limits and special cases
 
@@ -103,14 +105,14 @@ If the window doesn't connect within 30 seconds, TTM warns you and the list stay
 
 The button follows the rules of the rest of the list, such as the [permissions synced](/docs/configuration/#sync-permissions) in `/config app`. TTM also refuses, in a message only you can see:
 
-- without Discord's *Use Activities* permission on the channel, which an administrator grants in the channel's *Permissions*;
+- without Discord's *Use Activities* permission on the channel, which an admin grants in the channel's *Permissions*;
 - while the database isn't responding;
 - where Discord doesn't offer the Activity in your region: the list keeps working in the channel;
 - when your plan has no free place: see [How the three places work](/docs/premium/#how-the-three-places-work).
 
 ### Inviting others
 
-It needs Discord's *Create Invite* permission on the channel: without it, TTM tells you so on the button, and how an administrator grants it.
+It needs Discord's *Create Invite* permission on the channel: without it, TTM tells you so on the button, and how an admin grants it.
 
 ### Which lists the home shows
 

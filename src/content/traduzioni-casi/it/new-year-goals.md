@@ -6,7 +6,7 @@ description: "Quattro amici scrivono i loro obiettivi 2027 in una sola lista sul
 highlights: "Una lista importata da un file, obiettivi presi e assegnati, un tag per unirsi a un obiettivo, un obiettivo aggiunto da un messaggio, promemoria ogni giorno e ogni domenica, un webhook per i traguardi."
 result: "Quattro amici fanno il punto sui loro obiettivi ogni domenica dell'anno."
 intro: |
-  Mia, Noah, Priya e Theo sono amici dai tempi della scuola e **Night Owls** è il loro server: ci giocano quasi ogni sera. Ogni gennaio giurano che questo è l'anno giusto, poi a febbraio nessuno ricorda cosa ha giurato. Stavolta Mia mette gli obiettivi dove già parlano, con un ping ogni domenica sera. Parte dalla lista di questa pagina, che puoi <a href="/templates/i-nostri-obiettivi-2027.txt" download>scaricare</a> e importare anche tu. È la settimana da lunedì 28 dicembre 2026 a domenica 3 gennaio 2027.
+  Mia, Noah, Priya e Theo sono amici dai tempi della scuola e **Night Owls** è il loro server: ci giocano quasi ogni sera. Ogni gennaio giurano che questo è l'anno giusto, poi a febbraio nessuno ricorda cosa ha giurato. Stavolta Mia mette gli obiettivi dove già parlano, con un avviso ogni domenica sera. Parte dalla lista di questa pagina, che puoi <a href="/templates/i-nostri-obiettivi-2027.txt" download>scaricare</a> e importare anche tu. È la settimana da lunedì 28 dicembre 2026 a domenica 3 gennaio 2027.
 order: 7
 weekOf: 2026-12-28
 team:
@@ -20,7 +20,7 @@ team:
   roles:
     - { id: "11879044175622001", name: Owls, about: "Tutti e quattro.", members: ["11879044175621001", "11879044175621002", "11879044175621003", "11879044175621004"] }
   channels:
-    - { id: "11879044175623001", name: obiettivi, about: "Dove vive la lista e dove ne parlano." }
+    - { id: "11879044175623001", name: obiettivi, about: "Dove si trova la lista e dove ne parlano." }
     - { id: "11879044175623002", name: traguardi, about: "Dove un obiettivo raggiunto si pubblica da solo." }
 list:
   title: I nostri obiettivi 2027
@@ -76,7 +76,7 @@ settings:
     why: "Il thread della lista tiene una riga per ogni obiettivo preso, cambiato o raggiunto, con chi l'ha fatto e quando. A dicembre è il diario del loro anno."
 week:
   - at: 2026-12-28T21:00
-    text: "Mia scarica la lista di questa pagina e lancia `/crea-lista` in #obiettivi, con il file nell'opzione **file**. TTM crea «I nostri obiettivi 2027»: quattro aree con i loro obiettivi e un punto della domenica, ancora senza proprietari. Poi crea il webhook **Traguardi** con `/config webhook` per #traguardi. Infine scrive sotto la lista: «Prendetevi i vostri e aggiungete quelli che mancano.»"
+    text: "Mia scarica la lista di questa pagina ed esegue `/crea-lista` in #obiettivi, con il file nell'opzione **file**. TTM crea «I nostri obiettivi 2027»: quattro aree con i loro obiettivi e un punto della domenica, ancora senza proprietari. Poi crea il webhook **Traguardi** con `/config webhook` per #traguardi. Infine scrive sotto la lista: «Prendetevi i vostri e aggiungete quelli che mancano.»"
   - at: 2026-12-28T21:20
     text: "Priya **prende** «Muoversi 30 minuti, tre volte a settimana»: preme **Proprietario** finché diventa blu, poi sceglie l'obiettivo senza scegliere nessuno. Il canale dice che l'ha preso lei e non menziona nessuno: lo sa già."
     card: { kind: notice, type: claimed, by: "11879044175621003", task: "1.1" }
@@ -107,7 +107,7 @@ fonte: 16bc27b770c6
 
 Il 31 dicembre 2027 i quattro si ritrovano nell'Activity e ripercorrono l'anno. Poi Mia preme **Download** <img class="inline-ic" src="/icons/download.png" alt="" /> in **Altro** <img class="inline-ic" src="/icons/other.png" alt="" />: il file conserva gli obiettivi, i proprietari, le spunte e i promemoria. Con **Sigilla** <img class="inline-ic" src="/icons/seal.png" alt="" /> la lista resta in #obiettivi come ricordo del 2027, senza pulsanti: i suoi promemoria si fermano e il suo posto si libera. Una lista sigillata non si può scaricare, quindi prima viene il file. Vedi [Sigilla](/docs/list-actions/#seal).
 
-Per il 2028 Mia importa il file con `/crea-lista`. Una spunta resta una spunta e un promemoria con la data passata torna senza scattare: nel file cambia `[X]` in `[]` e dà una nuova data al punto della domenica con **Promemoria**. Vedi [Riusare una lista ovunque](/docs/tips/#reuse-a-list-anywhere).
+Per il 2028 Mia importa il file con `/crea-lista`. Una spunta resta una spunta e un promemoria con la data passata torna senza scattare: nel file cambia `[X]` in `[]` e dà una nuova data al punto della domenica con **Promemoria**. Vedi [Riusa una lista ovunque](/docs/tips/#reuse-a-list-anywhere).
 
 ## Cosa TTM non fa qui
 
@@ -117,15 +117,15 @@ TTM non conta le serie di giorni di fila e non disegna grafici. Il promemoria de
 
 ### Possiamo partire dalla lista di Mia?
 
-Sì: <a href="/templates/i-nostri-obiettivi-2027.txt" download>scaricala</a>, poi lancia `/crea-lista` nel canale dove la vuoi, con il file nell'opzione **file**. Contiene solo gli obiettivi: niente proprietari, promemoria o webhook, che appartengono alle persone e ai webhook di Night Owls. È un file di testo: cambia gli obiettivi prima di importarlo, oppure dopo con **Aggiornamento in blocco** <img class="inline-ic" src="/icons/edit.png" alt="" />. Vedi [Riusare una lista ovunque](/docs/tips/#reuse-a-list-anywhere).
+Sì: <a href="/templates/i-nostri-obiettivi-2027.txt" download>scaricala</a>, poi esegui `/crea-lista` nel canale dove la vuoi, con il file nell'opzione **file**. Contiene solo gli obiettivi: niente proprietari, promemoria o webhook, che appartengono alle persone e ai webhook di Night Owls. È un file di testo: cambia gli obiettivi prima di importarlo, oppure dopo con **Aggiornamento in blocco** <img class="inline-ic" src="/icons/edit.png" alt="" />. Vedi [Riusa una lista ovunque](/docs/tips/#reuse-a-list-anywhere).
 
 ### Perché Noah non preme Fatto dopo aver suonato?
 
-Su un promemoria ripetuto il messaggio diretto ha solo **Fatto** e Fatto completa il task: la serie si ferma. La chitarra è un obiettivo per tutto gennaio, quindi dopo aver suonato Noah lascia il messaggio com'è e il promemoria torna la sera dopo. Premerà Fatto il 30 gennaio. Vedi [Fatto e Rimanda: le eccezioni](/docs/reminders/#done-and-snooze-the-exceptions).
+Su un promemoria ricorrente il messaggio diretto ha solo **Fatto** e Fatto completa il task: la serie si ferma. La chitarra è un obiettivo per tutto gennaio, quindi dopo aver suonato Noah lascia il messaggio com'è e il promemoria torna la sera dopo. Premerà Fatto il 30 gennaio. Vedi [Fatto e Rimanda: le eccezioni](/docs/reminders/#done-and-snooze-the-exceptions).
 
 ### Perché il punto della domenica avvisa tutti e la chitarra solo Noah?
 
-Un promemoria va al proprietario del suo task. Il punto della domenica è di @Owls, quindi è un messaggio in #obiettivi che menziona il ruolo e avvisa chiunque ne faccia parte. La chitarra è di Noah, quindi gli arriva in messaggio diretto. I promemoria ripetuti sono una funzione [Premium](/premium/), sbloccata per tutti i server durante la Beta. Vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders).
+Un promemoria va al proprietario del suo task. Il punto della domenica è di @Owls, quindi è un messaggio in #obiettivi che menziona il ruolo e avvisa chiunque ne faccia parte. La chitarra è di Noah, quindi gli arriva in messaggio diretto. I promemoria ricorrenti sono una funzione [Premium](/premium/), sbloccata per tutti i server durante la beta. Vedi [Promemoria ricorrenti](/docs/reminders/#repeating-reminders).
 
 ### Priya può spuntare «Leggere un libro al mese»?
 

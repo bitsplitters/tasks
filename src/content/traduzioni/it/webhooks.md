@@ -41,13 +41,13 @@ Se la chiamata non raggiunge la destinazione, TTM scrive un avviso nel canale de
 
 ## Il webhook nel testo
 
-Il collegamento sta nel task stesso, come token riservato `{{wb=…}}`. Lo vedi in **Aggiornamento in blocco** e in **Modifica la lista**: vedi [I webhook nel testo](/docs/writing-a-list/#webhooks-in-the-text).
+Il collegamento sta nel task stesso, come token riservato `{{wb=…}}`. Lo vedi in **Aggiornamento in blocco** e in **Modifica la lista**: vedi [Webhook nel testo](/docs/writing-a-list/#webhooks-in-the-text).
 
 Il testo di un task può portare anche delle **variabili libere**: scrivi `{{chiave=valore}}` in un punto qualsiasi e il webhook può usare `{{chiave}}`. Così un solo webhook può inviare valori diversi per ogni task. Vedi [Token](/docs/config-webhook/#tokens).
 
 ## Limiti e casi particolari
 
-### Che cosa parte e che cosa no
+### Cosa parte e cosa no
 
 - Le chiamate escono **una dopo l'altra**, nell'ordine della lista. L'intera spunta conta come **un solo click**, qualunque sia il numero di task che cambia.
 - **Aggiornamento in blocco** e **Modifica la lista** cambiano molti task insieme e **non** fanno partire nessun webhook.
@@ -56,7 +56,7 @@ Il testo di un task può portare anche delle **variabili libere**: scrivi `{{chi
 
 - **La lista deve essere in uso**, cioè occupare uno dei posti del tuo piano: vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work).
 
-Una lista creata durante la beta fa eccezione: i suoi task si possono comunque spuntare senza contare nel limite delle tre liste. Finché la lista non diventa una delle tre in uso, i loro webhook restano muti: TTM te lo dice in privato.
+Una lista creata durante la beta fa eccezione: i suoi task si possono comunque spuntare senza contare nel limite delle tre liste. Finché la lista non diventa una delle tre in uso, i loro webhook non partono: TTM te lo dice in privato.
 
 ### Gli avvisi
 

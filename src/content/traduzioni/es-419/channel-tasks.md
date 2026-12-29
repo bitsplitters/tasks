@@ -1,7 +1,7 @@
 ---
 title: "Editar una tarea en el canal"
 description: "La segunda fila de botones bajo la lista — Zumbido, Propietario, Etiqueta, Recordatorio y Webhook — con sus formularios y menús."
-fonte: 7acf8e8a1b98
+fonte: 5a92d7f27136
 ---
 
 La segunda fila bajo la lista actúa sobre **una tarea a la vez**: un zumbido a su propietario, su propietario, sus etiquetas, su recordatorio y su webhook. Esta página muestra dónde hacer clic. Qué hace cada función y sus reglas: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -40,7 +40,7 @@ Después de usar **Zumbido**, **Propietario**, **Etiqueta** o **Recordatorio**, 
 
 El **azul** le recuerda al instante su tarea al propietario. Haz clic en **Zumbido** hasta que se ponga azul y elige después la tarea en el selector de marcado, que lista solo las tareas con propietario que aún no están terminadas. TTM envía al canal un mensaje que menciona al propietario, con el texto de la tarea.
 
-Es el camino rápido cuando un recordatorio llegaría tarde y una mención escrita a mano no diría de qué tarea hablas. Marcar y desmarcar la tarea para que suene cambiaría la lista y su historial: un zumbido no cambia nada en la tarea.
+Es el camino rápido cuando un recordatorio llegaría tarde y una mención escrita a mano no diría de qué tarea hablas. Marcar y desmarcar la tarea para llamar la atención cambiaría la lista y su historial: un zumbido no cambia nada en la tarea.
 
 **A quién se menciona:** al propietario, sea una persona, un rol o el rol que TTM creó para varias personas. Tu nombre en el mensaje es texto sin más: no avisa a nadie.
 
@@ -64,7 +64,7 @@ Es el camino rápido cuando un recordatorio llegaría tarde y una mención escri
 4. Elige la tarea en el selector de marcado.
 5. TTM crea el rol (TTM1, TTM2…) y se lo da.
 
-**Quien recibe la tarea se entera.** La notificación del canal menciona al nuevo propietario, así que Discord le avisa: a la persona, o a todos los del rol. Cuando tomas tú una tarea, no se menciona a nadie, porque ya lo sabes. Con el [Modo de notificación](/docs/configuration/#notification-mode) en *Notificaciones desactivadas*, no se publica ninguna notificación, como con cualquier otra acción.
+**Quien recibe la tarea recibe un aviso.** La notificación del canal menciona al nuevo propietario, así que Discord le avisa: a la persona, o a todos los del rol. Cuando tomas tú una tarea, no se menciona a nadie, porque ya lo sabes. Con el [Modo de notificación](/docs/configuration/#notification-mode) en *Notificaciones desactivadas*, no se publica ninguna notificación, como con cualquier otra acción.
 
 Qué puede ser un propietario, y los roles que crea TTM: [Propietarios y etiquetas](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
@@ -195,7 +195,7 @@ Con los [recordatorios recurrentes](/docs/reminders/#repeating-reminders) activa
 | **Guardar** | Guarda el recordatorio exactamente como lo muestra la tarjeta. Cuando editas un recordatorio existente, se activa cuando cambias algo. |
 | **Editar fecha** | Vuelve a abrir **Cuándo**, rellenado con los valores actuales. |
 | **Editar recurrencia** | Abre el formulario de repetición, con sus tres menús: consulta [Los campos de repetición](/docs/reminders/#the-repetition-fields). Para un recordatorio único se abre en 2 veces, cada 1 día. Con **1 vez** el recordatorio sigue siendo único. |
-| **Cancelar** | Descarta todo: la tarea se queda como estaba. |
+| **Cancelar** | Descarta los cambios: la tarea se queda como estaba. |
 
 <div class="callout"><div class="callout-t">No se guarda nada hasta que presionas Guardar</div>Editar la fecha o la recurrencia solo actualiza la tarjeta. Puedes cambiarlas tantas veces como necesites, y <strong>Cancelar</strong> cancela de verdad.</div>
 

@@ -46,7 +46,7 @@ Su un promemoria ricorrente scegli **Giorni** nel menu **Unità** per la stessa 
 
 ## Un promemoria in due click
 
-Il promemoria parte da dieci minuti da adesso, quindi per «ricordamelo fra poco» salvalo così com'è, con la finestra della data nel canale o **Salva** nell'Activity.
+Il promemoria parte da dieci minuti da adesso, quindi per «ricordamelo tra poco» salvalo così com'è, con la finestra della data nel canale o **Salva** nell'Activity.
 
 ## Personalizza i webhook con variabili libere
 

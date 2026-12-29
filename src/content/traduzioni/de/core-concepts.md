@@ -1,10 +1,10 @@
 ---
 title: "Grundbegriffe"
 description: "Eine Liste an zwei Orten, das Vokabular von TTM (Aufgaben, Gruppen, Besitzer, Tags, Erinnerungen) und die Berechtigungen, die es anfragt."
-fonte: 36831960a489
+fonte: c6c46bc1f74c
 ---
 
-Ein paar Begriffe tauchen in der ganzen App auf. Lerne sie einmal, und alles andere fügt sich zusammen.
+Ein paar Begriffe tauchen in der ganzen App auf. Wer sie kennt, versteht alles andere leichter.
 
 ## Eine Liste, zwei Orte
 
@@ -87,7 +87,7 @@ Ein einzelner Ping ist der Standard, und im Free-Tarif ist er die einzige Art. W
 
 Wenn eine Liste erstellt oder eine Aufgabe abgehakt oder wieder geöffnet wird, kann TTM eine Benachrichtigung posten und, wenn du es einschaltest, jede Aktion in einem eigenen **Verlaufs-Thread** festhalten, neben der Liste oder in einem Kanal deiner Wahl. Die Benachrichtigung zu einer neuen Liste kann die Besitzer ihrer Aufgaben erwähnen, damit sie davon erfahren.
 
-Änderungen in der Activity kommen als eine einzige Zusammenfassung, wenn die Liste in den Kanal zurückkehrt. Wie viele Benachrichtigungen du willst, entscheidest allein du: siehe [/config app](/docs/configuration/).
+Änderungen in der Activity kommen als eine einzige Zusammenfassung, wenn die Liste in den Kanal zurückkehrt. Wie viele Benachrichtigungen du bekommst, entscheidest du: siehe [/config app](/docs/configuration/).
 
 ## Grenzen und Sonderfälle
 

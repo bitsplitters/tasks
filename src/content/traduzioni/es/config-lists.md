@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Consulta todas las listas del servidor, sella o elimina las que ya has terminado, o recupera una cuyo mensaje se borró por error."
-fonte: 5c7d087be573
+fonte: 5e60faf56003
 ---
 
 Ejecuta el comando:

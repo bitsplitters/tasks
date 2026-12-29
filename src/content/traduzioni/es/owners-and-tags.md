@@ -2,7 +2,7 @@
 title: "Propietarios y etiquetas"
 seoTitle: "Asignar tareas en Discord: propietarios y etiquetas"
 description: "A quién pertenece una tarea, a quién menciona y los roles que crea TTM cuando varias personas son propietarias de una tarea."
-fonte: f94e2e5f9d6c
+fonte: a8b24f7549fb
 ---
 
 Una tarea puede tener un **propietario** y varias **etiquetas**. El propietario es a quien pertenece la tarea: quien puede marcarla y quien recibe su recordatorio. Las etiquetas son los usuarios y roles mencionados en la tarea, por ejemplo las personas a las que avisar cuando se completa.
@@ -70,7 +70,7 @@ Cuando das una tarea a varias personas, TTM:
 
 #### Qué necesita
 
-El bot necesita el permiso *Gestionar roles*, y el enlace de invitación lo incluye. Sin él, TTM no crea ni elimina roles. En un servidor que añadió el bot antes, puede que un admin tenga que concedérselo al rol del bot. Hazlo en *Ajustes del servidor → Roles*, no en un canal.
+El bot necesita el permiso *Gestionar roles*, y el enlace de invitación lo incluye. Sin él, TTM no crea ni elimina roles. En un servidor que añadió el bot antes, puede que un administrador tenga que concedérselo al rol del bot. Hazlo en *Ajustes del servidor → Roles*, no en un canal.
 
 En un canal, Discord muestra el mismo permiso como *Gestionar permisos*. Allí hace otra cosa: permite que un rol cambie los permisos de ese canal.
 

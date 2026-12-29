@@ -2,7 +2,7 @@
 title: "Lembretes"
 seoTitle: "Lembretes de tarefas no Discord: prazos e repetições"
 description: "Associe um horário a uma tarefa para o TTM avisar o proprietário na hora certa: quem recebe, fusos horários, repetições."
-fonte: e64011d352f2
+fonte: 28f3b96502d9
 ---
 
 Um lembrete faz da tarefa algo que lembra *você*, em vez do contrário. Você o define uma vez, e o TTM cuida dos avisos. Você adiciona um com **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" />: no canal, na segunda linha embaixo da lista; na Activity, no painel de uma tarefa.
@@ -148,6 +148,6 @@ Vários destes vêm do formulário **Quando** do canal, onde você digita a data
 | *A data não existe* | Confira dia, mês e ano juntos (por ex. 31 de fevereiro). |
 | *Hora inválida* | Use o formato de 24 horas `HH:mm`, por ex. `15:30`. |
 | *Acima do plano* ou *Acima do permitido* | Aqui os lembretes recorrentes não estão disponíveis: no plano Free, ou desativados em `/config app`. Um lembrete que já era recorrente pode manter o número de vezes que chega ou diminuí-lo. Você vê isso se o plano ou a configuração mudou enquanto o formulário estava aberto: abra as repetições de novo. |
-| *Fuso horário incorreto* | O nome não corresponde a um fuso oficial: copie-o do mapa de fusos horários. |
+| *Fuso horário inválido* | O nome não corresponde a um fuso oficial: copie-o do mapa de fusos horários. |
 
 Um lembrete não chegou, ou deu algum outro problema? Veja a [FAQ](/docs/troubleshooting/#reminders).

@@ -54,7 +54,7 @@ Les deux boutons avec une icône restent visibles en bas avec **Annuler** et **E
 ### Ajouter un groupe
 
 <picture class="screen-steps" data-schermata="activity-lol-group">
-  <img alt="L'éditeur d'Événements avec le pointeur sur le bouton avec un dossier et un plus. Puis le même éditeur avec une nouvelle ligne en bas : une case vide, le champ Nom du groupe avec un contour rouge, et × à droite. Dessous : Un groupe demande au moins une liste : fais-en glisser une sous son nom, ou retire le groupe. Enregistrer est éteint." />
+  <img alt="L'éditeur d'Événements avec le pointeur sur le bouton avec un dossier et un plus. Puis le même éditeur avec une nouvelle ligne en bas : une case vide, le champ Nom du groupe avec un contour rouge, et × à droite. Dessous : Un groupe doit contenir au moins une liste : fais-en glisser une sous son nom ou retire le groupe. Enregistrer est éteint." />
 </picture>
 
 Le bouton avec un **dossier et un plus** ajoute un groupe à la fin et ouvre son nom. Tant qu'aucune liste n'est dessous, sa ligne dit pourquoi **Enregistrer** reste éteint : fais glisser une liste sous son nom, ou retire le groupe.

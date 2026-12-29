@@ -1,7 +1,7 @@
 ---
 title: "Ações da lista"
 description: "Limpar, Reabrir tudo, Clonar, Download, Selar e Excluir: o que cada uma faz com a lista inteira e onde encontrá-la."
-fonte: 8156d2e0c3e5
+fonte: 184399e196eb
 ---
 
 Estas ações agem sobre a **lista inteira**, nunca sobre uma única tarefa. Duas existem nos dois lugares; as outras, só no canal.
@@ -20,17 +20,17 @@ Estas ações agem sobre a **lista inteira**, nunca sobre uma única tarefa. Dua
 ## Limpar<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clean">
-  <img alt="A lista com duas tarefas marcadas, 1 Reservar os canais de voz e 2.1 Coletar as inscrições. O ponteiro está em Limpar lista, o terceiro botão sob a lista. Depois a janela de confirmação, Limpar a lista: Removo as 2 tarefas concluídas de Torneio de sábado?" />
+  <img alt="A lista com duas tarefas marcadas, 1 Reservar os canais de voz e 2.1 Coletar as inscrições. O ponteiro está em Limpar lista, o terceiro botão sob a lista. Depois a janela de confirmação, Limpar a lista: Remover as 2 tarefas concluídas de Torneio de sábado?" />
 </picture>
 
 **Limpar lista** remove todas as tarefas concluídas, subtarefas incluídas, e renumera as tarefas que ficam. Um grupo não concluído fica, mesmo quando algumas das subtarefas dele saem.
 
-Primeiro, uma confirmação diz quantas tarefas vão sair e o que sai com elas. Elas saem **para sempre**, com os lembretes e as tags, se tiverem.
+Primeiro, uma confirmação diz quantas tarefas serão removidas e o que se perde com elas. Elas são removidas **para sempre**, com os lembretes e as tags, se tiverem.
 
 ## Reabrir tudo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-reopen">
-  <img alt="Todas as tarefas da lista estão marcadas e a barra verde está cheia; Transmitir a final também tem um lembrete. O ponteiro está em Reabrir tudo, o quarto botão sob a lista. Depois a pergunta que só você vê: Reabro as 6 tarefas concluídas de Torneio de sábado? Embaixo, três botões: Reabrir; Nova data, que também move os lembretes; Cancelar." />
+  <img alt="Todas as tarefas da lista estão marcadas e a barra verde está cheia; Transmitir a final também tem um lembrete. O ponteiro está em Reabrir tudo, o quarto botão sob a lista. Depois a pergunta que só você vê: Reabrir as 6 tarefas concluídas de Torneio de sábado? Embaixo, três botões: Reabrir; Nova data, que também move os lembretes; Cancelar." />
 </picture>
 
 **Reabrir tudo** devolve para pendente toda tarefa concluída. Texto, proprietários, tags e lembretes continuam como estão.
@@ -114,6 +114,6 @@ Uma mensagem do Discord tem limite de 2000 caracteres, então o Download nunca p
 
 ### Selar e Excluir: as permissões
 
-- No canal, em **Mais**, selar exige *Gerenciar mensagens* no canal. Em [`/config lists`](/docs/config-lists/) valem as permissões de `/config`, e um admin pode selar até uma lista que está na Activity: ela volta antes para o canal.
+- No canal, em **Mais**, selar exige *Gerenciar mensagens* no canal. Em [`/config lists`](/docs/config-lists/) valem as permissões de `/config`, e um administrador pode selar até uma lista que está na Activity: ela volta antes para o canal.
 - As permissões de Excluir são as mesmas de [Selar](#seal).
 - Em `/config lists`, excluir uma lista que está na Activity a remove também para quem está lá dentro.

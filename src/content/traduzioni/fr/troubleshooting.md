@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Questions fréquentes : des réponses rapides aux problèmes les plus courants, chacune avec un lien vers la page qui l'explique en entier."
-fonte: 44ecb0b479b9
+fonte: 54b9acd35a02
 ---
 
 Trouve ci-dessous le problème que tu rencontres. Chaque réponse est courte et renvoie à la page qui l'explique en entier. Les problèmes de la liste sont répartis par endroit : [dans le salon](#in-the-channel) et [dans l'Activity](#in-the-activity).
@@ -58,6 +58,14 @@ C'est une fonctionnalité [Premium](/docs/premium/). Le bot a besoin de la permi
 
 Les données de la liste sont toujours dans TTM et ses rappels continuent d'arriver. Lance `/config lists` et appuie sur le bouton de cette liste jusqu'à ce qu'il soit bleu (**régénérer**). Appuie ensuite sur **Appliquer** et confirme. TTM publie à nouveau la liste dans son salon, avec le même contenu et le même historique. Voir [Régénérer](/docs/config-lists/#regenerate).
 
+### La liste a disparu et il ne reste que ses boutons
+
+Quelqu'un a masqué le contenu de la liste avec le **×** que Discord affiche sur le message. Rien n'est perdu : les données de la liste sont toujours dans TTM et ses rappels continuent d'arriver.
+
+Appuie sur n'importe quel bouton sous le message. Si tu as *Gérer les messages* sur le salon, TTM répond avec le bouton **Régénérer**. Appuie dessus : TTM publie à nouveau la liste en bas du salon et supprime le message vide.
+
+Si tu n'as pas cette permission, demande à un membre qui l'a. Un administrateur peut aussi le faire depuis `/config lists` : voir [Régénérer](/docs/config-lists/#regenerate).
+
 ## Dans l'Activity
 
 ### L'Activity ne s'ouvre pas
@@ -67,7 +75,7 @@ Vérifie ces points, dans cet ordre :
 - **Le premier bouton sous la liste est encore Cloner la liste.** La liste a été publiée avant l'arrivée de l'Activity : elle aura le bouton de l'Activity à sa prochaine modification.
 - **Le bouton de l'Activity est éteint.** Une version précédente de TTM a laissé la liste verrouillée : voir [Les boutons sous la liste sont éteints](#the-buttons-under-the-list-are-off).
 - **Le bot dit qu'il te faut *Utiliser les Activités*.** C'est une permission Discord sur le salon, qu'un administrateur du serveur active pour toi dans les *Permissions* du salon.
-- **Le bot dit *Je ne vois pas encore l'Activity*.** Ton app Discord ne prend peut-être pas en charge l'Activity. Mets-la à jour ou essaie un autre appareil.
+- **Le bot dit *L'Activity ne semble pas encore ouverte*.** Ton app Discord ne prend peut-être pas en charge l'Activity. Mets-la à jour ou essaie un autre appareil.
 
 Voir [Quand la liste ne s'ouvre pas](/docs/activity/#when-the-list-doesnt-open).
 
@@ -94,7 +102,7 @@ L'Activity a été fermée sans appuyer sur **Quitter**. Pour TTM, une fenêtre 
 
 Avec un téléphone laissé en arrière-plan ou verrouillé, cela peut prendre jusqu'à une minute, parce que le bot doit d'abord remarquer que la page a cessé de répondre.
 
-**Quitter** dit tout de suite au bot que tu as fini : si tu es le dernier dans la liste, elle revient aussitôt dans le salon. Voir [Revenir dans le salon](/docs/activity/#back-to-the-channel).
+**Quitter** dit tout de suite au bot que tu as fini : si tu es le dernier dans la liste, elle revient aussitôt dans le salon. Voir [Retour dans le salon](/docs/activity/#back-to-the-channel).
 
 ### L'Activity se recharge quand je change le thème de Discord
 
@@ -112,7 +120,7 @@ Après un rechargement, **Quitter** te fait toujours sortir de la liste, mais à
 - **Le propriétaire doit autoriser les messages privés des membres du serveur**, dans les *Paramètres de confidentialité* du serveur. Voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
 - **Le propriétaire est un rôle qui ne peut pas être mentionné.** Le rappel apparaît dans le salon, mais personne ne reçoit de notification.
 - **Le rôle propriétaire a été supprimé.** Le rappel n'est envoyé à personne. Choisis un autre propriétaire pour la tâche. Voir [Rappels à un rôle](/docs/known-limits/#reminders-to-a-role).
-- **TTM ne peut pas écrire dans le salon de la liste.** Voir [Les permissions que demande TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
+- **TTM ne peut pas écrire dans le salon de la liste.** Voir [Les permissions que TTM demande](/docs/core-concepts/#the-permissions-ttm-asks-for).
   - Un rôle que TTM a créé pour plusieurs personnes : chacune reçoit le rappel par message privé, avec la raison.
   - Tout autre rôle : le rappel n'est pas remis tant qu'un administrateur n'accorde pas la permission.
 - **Le propriétaire a été retiré, ou la liste a été scellée.** Dans ces cas, le rappel disparaît. Avant de retirer un propriétaire dont le rappel n'a pas encore été envoyé, TTM te demande de confirmer. Voir [Propriétaires et tags](/docs/owners-and-tags/) et [Sceller](/docs/config-lists/#seal).
@@ -151,7 +159,7 @@ Par défaut, seuls les membres qui ont la permission *Gérer le serveur* voient 
 
 Il y a deux cas différents :
 
-- **Il manque une permission au bot.** Son message nomme la permission et les étapes pour l'accorder. Quand le bot ne peut pas écrire dans le salon de la liste, le message n'arrive qu'à toi, et au plus une fois par heure. À quoi sert chaque permission : [Les permissions que demande TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
+- **Il manque une permission au bot.** Son message nomme la permission et les étapes pour l'accorder. Quand le bot ne peut pas écrire dans le salon de la liste, le message n'arrive qu'à toi, et au plus une fois par heure. À quoi sert chaque permission : [Les permissions que TTM demande](/docs/core-concepts/#the-permissions-ttm-asks-for).
 - **Tu n'es pas autorisé à utiliser une fonction.** Cette règle est définie par les administrateurs du serveur, pas par le bot. Voir [Synchroniser les permissions](/docs/configuration/#sync-permissions).
 
 ---

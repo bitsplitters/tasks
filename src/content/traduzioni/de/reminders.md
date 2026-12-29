@@ -2,7 +2,7 @@
 title: "Erinnerungen"
 seoTitle: "Aufgaben-Erinnerungen auf Discord: Fristen und Wiederholungen"
 description: "Hänge einer Aufgabe einen Zeitplan an, damit TTM ihren Besitzer rechtzeitig erinnert: wer sie bekommt, Zeitzonen, Wiederholungen."
-fonte: e64011d352f2
+fonte: 28f3b96502d9
 ---
 
 Eine Erinnerung macht aus einer Aufgabe etwas, das *dich* erinnert, statt umgekehrt. Du setzt sie einmal, und TTM kümmert sich um die Pings. Du fügst eine mit **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> hinzu: im Kanal in der zweiten Reihe unter der Liste, in der Activity im Panel einer Aufgabe.
@@ -148,6 +148,6 @@ Mehrere davon kommen vom Formular **Wann** im Kanal, wo du Datum, Uhrzeit und Zo
 | *Das Datum existiert nicht* | Prüfe Tag, Monat und Jahr zusammen (z. B. 31. Februar). |
 | *Ungültige Uhrzeit* | Nutze das 24-Stunden-Format `HH:mm`, z. B. `15:30`. |
 | *Über dem Tarif* oder *Über dem Erlaubten* | Wiederkehrende Erinnerungen sind hier nicht verfügbar: im Free-Tarif oder in `/config app` ausgeschaltet. Eine Erinnerung, die schon wiederkehrend war, kann die Zahl behalten, wie oft sie ankommt, oder sie senken. Das siehst du, wenn sich Tarif oder Einstellung geändert haben, während das Formular offen war: Öffne die Wiederholungen noch einmal. |
-| *Falsche Zeitzone* | Der Name passt zu keiner offiziellen Zone: Kopiere ihn von der Zeitzonenkarte. |
+| *Ungültige Zeitzone* | Der Name passt zu keiner offiziellen Zone: Kopiere ihn von der Zeitzonenkarte. |
 
 Eine Erinnerung ist nicht angekommen oder etwas anderes ist schiefgegangen? Siehe die [FAQ](/docs/troubleshooting/#reminders).

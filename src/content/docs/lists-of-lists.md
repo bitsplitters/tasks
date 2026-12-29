@@ -15,7 +15,7 @@ It is a Premium feature: see [Premium](#premium) at the bottom.
 ## Create one
 
 <picture class="screen-steps" data-schermata="lists-create">
-  <img alt="Discord's message field with /create-list and the type option to fill in. Above it, the option's description, What to create: a task list, the usual one, or a list of lists, then its two values, Task list and List of lists. The pointer is on List of lists. Then, with the command sent, the New list of lists form as it opens: Title, empty, with the hint For example: Project Alpha; the rules for the lines; The list of lists, empty; Unused lists, which isn't saved, with the server's lists. First the three of the channel, Saturday tournament, Monthly league and Prizes and sponsors, then Test list and Draft, with · #staff after the title. Each line is a list with its number after 📋, like - [Monthly league](📋2)." />
+  <img alt="Discord's message field with /create-list and the type option to fill in. Above it, the option's description, What to create: a task list or a list of lists, then its two values, Task list and List of lists. The pointer is on List of lists. Then, with the command sent, the New list of lists form as it opens: Title, empty, with the hint For example: Project Alpha; the rules for the lines; The list of lists, empty; Unused lists, which isn't saved, with the server's lists. First the three of the channel, Saturday tournament, Monthly league and Prizes and sponsors, then Test list and Draft, with · #staff after the title. Each line is a list with its number after 📋, like - [Monthly league](📋2)." />
 </picture>
 
 Run `/create-list` and set its **`type`** option to **List of lists**. The form opens straight away, with three fields:

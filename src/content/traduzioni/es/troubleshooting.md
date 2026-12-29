@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Preguntas frecuentes: respuestas rápidas a los problemas más comunes, cada una con un enlace a la página que lo explica por completo."
-fonte: 44ecb0b479b9
+fonte: 54b9acd35a02
 ---
 
 Busca abajo el problema que tienes. Cada respuesta es breve y te lleva a la página que lo explica por completo. Los problemas de la lista están divididos por lugar: [en el canal](#in-the-channel) y [en la Activity](#in-the-activity).
@@ -58,6 +58,14 @@ Es una función [Premium](/docs/premium/). El bot necesita el permiso *Gestionar
 
 Los datos de la lista siguen en TTM y sus recordatorios siguen llegando. Ejecuta `/config lists` y pulsa el botón de esa lista hasta que se ponga azul (**regenerar**). Después pulsa **Aplicar** y confirma. TTM vuelve a publicar la lista en su canal, con el mismo contenido y el mismo historial. Consulta [Regenerar](/docs/config-lists/#regenerate).
 
+### La lista ha desaparecido y solo quedan sus botones
+
+Alguien ha ocultado el contenido de la lista con la **×** que Discord muestra en el mensaje. No se ha perdido nada: los datos de la lista siguen en TTM y sus recordatorios siguen llegando.
+
+Pulsa cualquier botón bajo el mensaje. Si tienes *Gestionar mensajes* en el canal, TTM responde con el botón **Regenerar**. Púlsalo: TTM vuelve a publicar la lista al final del canal y borra el mensaje vacío.
+
+Si no tienes ese permiso, pídeselo a un miembro que lo tenga. Un administrador también puede hacerlo desde `/config lists`: consulta [Regenerar](/docs/config-lists/#regenerate).
+
 ## En la Activity
 
 ### La Activity no se abre
@@ -67,7 +75,7 @@ Revisa estos puntos, por orden:
 - **El primer botón bajo la lista sigue siendo Clonar lista.** La lista se publicó antes de que llegara la Activity: tendrá el botón de la Activity la próxima vez que cambie.
 - **El botón de la Activity está apagado.** Una versión anterior de TTM dejó la lista bloqueada: consulta [Los botones bajo la lista están apagados](#the-buttons-under-the-list-are-off).
 - **El bot dice que necesitas *Usar actividades*.** Es un permiso de Discord en el canal, y un administrador del servidor te lo activa en los *Permisos* del canal.
-- **El bot dice *Todavía no veo la Activity*.** Puede que tu app de Discord no admita la Activity. Actualízala o prueba con otro dispositivo.
+- **El bot dice *Parece que la Activity aún no está abierta*.** Puede que tu app de Discord no admita la Activity. Actualízala o prueba con otro dispositivo.
 
 Consulta [Cuando la lista no se abre](/docs/activity/#when-the-list-doesnt-open).
 

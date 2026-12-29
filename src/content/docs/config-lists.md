@@ -70,7 +70,7 @@ It is the same sealing you get from **Seal** in the **More** <img class="inline-
 
 Removes the list permanently: tasks, owners, tags, reminders and the history. A receipt is posted in the list's channel, and the last line of the history records the deletion before the thread is left alone.
 
-It is the same deletion you get from **Delete** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list. Use this command when the list's message is no longer there to click.
+It is the same deletion you get from **Delete** in the **More** <img class="inline-ic" src="/icons/other.png" alt="" /> panel of a list. Use this command when the list's message is no longer there.
 
 ## Limits and special cases
 

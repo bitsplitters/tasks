@@ -11,7 +11,7 @@ Così ognuno nel team ragiona nel proprio orario locale. Il comando funziona sol
 ## Il pannello
 
 <picture class="screen-steps" data-schermata="my-timezone">
-  <img alt="Il pannello di /my timezone, visibile solo a te: Il tuo fuso orario, Attuale: Europe/Rome · ore 18:04 e Dalla tua lingua di Discord. Sceglilo tu: TTM te lo propone sempre, in ogni server e nell'Activity. Sotto c'è Cercalo sul Time Zone Picker, poi premi Scegli e incollalo, poi il pulsante Scegli, col puntatore sopra. Poi la form Il tuo fuso orario, col campo Fuso orario: timezones.bitsplitters.app che contiene già Europe/Rome, con Annulla e Invia." />
+  <img alt="Il pannello di /my timezone, visibile solo a te: Il tuo fuso orario, Attuale: Europe/Rome · ore 18:04 e Rilevato dalla tua lingua di Discord. Se ne scegli uno, TTM ti proporrà sempre quello, in ogni server e nell'Activity. Sotto c'è Cercalo sul Time Zone Picker, poi premi Scegli e incollalo, poi il pulsante Scegli, col puntatore sopra. Poi la form Il tuo fuso orario, col campo Fuso orario: timezones.bitsplitters.app che contiene già Europe/Rome, con Annulla e Invia." />
 </picture>
 
 `/my timezone` mostra il tuo fuso attuale e da dove viene:

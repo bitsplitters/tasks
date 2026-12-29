@@ -2,7 +2,7 @@
 title: Organizza un torneo della community senza un foglio di calcolo
 seoTitle: Bot Discord per tornei ed eventi della community
 name: Tornei ed eventi
-description: "Una coppa del sabato con otto squadre: gli arbitri come proprietari, un promemoria che continua a chiamare le squadre mancanti, il ping ai commentatori prima della diretta e il vincitore annunciato da un webhook."
+description: "Una coppa del sabato con otto squadre: gli arbitri come proprietari, un promemoria che continua a chiamare le squadre mancanti, l'avviso ai commentatori prima della diretta e il vincitore annunciato da un webhook."
 highlights: "Proprietari in un gruppo, il ruolo TTM dei commentatori, un promemoria ogni 15 minuti, spunte in diretta nell'Activity, il vincitore in una variabile libera, Clona lista per la settimana dopo."
 result: "Otto squadre giocano una coppa in un sabato e ogni arbitro sa qual è la sua partita."
 intro: |
@@ -22,7 +22,7 @@ team:
     - { id: "11839044175622001", name: Arbitri, about: "Noa, Kai, Zoe e un altro." }
     - { id: "11839044175622002", name: TTM1, about: "Creato da TTM per la diretta, di proprietà di entrambi i commentatori.", members: ["11839044175621002", "11839044175621003"], ttm: true }
   channels:
-    - { id: "11839044175623001", name: staff-torneo, about: "Il canale dello staff. La lista vive qui." }
+    - { id: "11839044175623001", name: staff-torneo, about: "Il canale dello staff. La lista si trova qui." }
     - { id: "11839044175623002", name: annunci, about: "Dove i giocatori leggono i risultati." }
     - { id: "11839044175623003", name: Palco principale, about: "Il canale vocale della diretta.", voice: true }
 list:
@@ -30,7 +30,7 @@ list:
   channel: "11839044175623001"
   at: 2026-12-12T19:10
   look: |
-    Sabato sera, dopo la finale. «Turno 1» non ha un proprietario: ogni partita appartiene al suo arbitro, quindi il gruppo si è spuntato da solo, con l'ultima partita. «Chiamare le squadre mancanti» mostra `↻15m ×3`: tre ping, a quindici minuti l'uno dall'altro. La variabile libera `{{winner=Team Nova}}` resta nel testo, dove l'ha letta il webhook.
+    Sabato sera, dopo la finale. «Turno 1» non ha un proprietario: ogni partita appartiene al suo arbitro, quindi il gruppo si è spuntato da solo, con l'ultima partita. «Chiamare le squadre mancanti» mostra `↻15m ×3`: tre avvisi, a quindici minuti l'uno dall'altro. La variabile libera `{{winner=Team Nova}}` resta nel testo, dove l'ha letta il webhook.
   text: |
     - [X] <@11839044175621001>: Aprire le iscrizioni, con il [tabellone su Challonge](https://challonge.com/saturday_cup_12)
     - [X] <@&11839044175622001>: Controllare le formazioni delle otto squadre
@@ -77,17 +77,17 @@ settings:
     why: "«Chiamare le squadre mancanti» avvisa ogni 15 minuti, fino a tre volte."
 week:
   - at: 2026-12-07T19:00
-    text: "Mia lancia `/crea-lista` in #staff-torneo e scrive i task di sabato, con @Arbitri come proprietario dei lavori che può fare qualsiasi arbitro, scritto come `@Arbitri:` ([Modificare una lista a mano](/docs/writing-a-list/#owners-the-mention-with-a-colon) spiega come). Incolla il link del tabellone di Challonge. La prima notifica menziona @Arbitri, così ogni arbitro viene avvisato."
+    text: "Mia esegue `/crea-lista` in #staff-torneo e scrive i task di sabato, con @Arbitri come proprietario dei lavori che può fare qualsiasi arbitro, scritto come `@Arbitri:` ([Modificare una lista a mano](/docs/writing-a-list/#owners-the-mention-with-a-colon) spiega come). Incolla il link del tabellone di Challonge. La prima notifica menziona @Arbitri, così ogni arbitro viene avvisato."
   - at: 2026-12-08T20:30
-    text: "Mia assegna «Andare in diretta» a Leo e Sam insieme: sceglie entrambi nel menu sotto **Proprietario**. TTM crea il ruolo **TTM1** per i due e lo rende proprietario. Un proprietario di più persone è una funzione [Premium](/premium/), sbloccata per tutti i server durante la Beta."
+    text: "Mia assegna «Andare in diretta» a Leo e Sam insieme: sceglie entrambi nel menu sotto **Proprietario**. TTM crea il ruolo **TTM1** per i due e lo rende proprietario. Un proprietario di più persone è una funzione [Premium](/premium/), sbloccata per tutti i server durante la beta."
   - at: 2026-12-09T21:00
     text: "Mia aggiunge i promemoria con **Promemoria**: il check-in alle 13 per @Arbitri, «Chiamare le squadre mancanti» alle 13:30 ogni 15 minuti (3 volte in tutto) e la diretta alle 14:30 per TTM1."
   - at: 2026-12-12T13:00
     text: "Il promemoria del check-in menziona @Arbitri in #staff-torneo. Kai apre il check-in e spunta il task."
   - at: 2026-12-12T13:30
-    text: "«Chiamare le squadre mancanti» avvisa @Arbitri. Mancano due squadre: Noa scrive ai loro capitani. Alle 13:45 il ping torna."
+    text: "«Chiamare le squadre mancanti» avvisa @Arbitri. Mancano due squadre: Noa scrive ai loro capitani. Alle 13:45 l'avviso torna."
   - at: 2026-12-12T13:52
-    text: "L'ultima squadra fa il check-in e Noa spunta «Chiamare le squadre mancanti». Spuntare un task ferma il suo promemoria: il ping delle 14:00 non arriva mai."
+    text: "L'ultima squadra fa il check-in e Noa spunta «Chiamare le squadre mancanti». Spuntare un task ferma il suo promemoria: l'avviso delle 14:00 non arriva mai."
   - at: 2026-12-12T14:30
     text: "Il promemoria della diretta menziona TTM1, così Leo e Sam lo ricevono entrambi."
     card: { kind: reminder, task: "5" }
@@ -96,7 +96,7 @@ week:
   - at: 2026-12-12T15:35
     text: "Noa finisce la Partita A e tocca la casella dell'intero «Turno 1». Un fumetto dice di no: spuntare il gruppo spunterebbe anche le partite di Kai e Zoe. Mia potrebbe, con *Gestire messaggi* sul canale. Aspetta invece: quando Kai spunta la Partita D, l'ultima, il gruppo si spunta da solo."
   - at: 2026-12-12T18:45
-    text: "Il Team Nova vince la finale. Mia scrive `{{winner=Team Nova}}` in «Pubblicare i risultati» con **Contenuto**, poi spunta il task. Il webhook posta il vincitore in #annunci."
+    text: "Il Team Nova vince la finale. Mia scrive `{{winner=Team Nova}}` in «Pubblicare i risultati» con **Contenuto**, poi spunta il task. Il webhook pubblica il vincitore in #annunci."
     card: { kind: webhook, webhook: Risultati, task: "8", by: "11839044175621001" }
   - at: 2026-12-12T19:05
     text: "L'ultimo arbitro esce dall'Activity. La lista torna in #staff-torneo con un riepilogo, una riga per ogni modifica con chi l'ha fatta. Il riepilogo menziona Zoe, che ha ricevuto la Partita C dentro l'Activity: le menzioni di una sessione arrivano con essa."
@@ -105,9 +105,9 @@ fonte: ca785e932865
 
 ## La prossima volta
 
-Domenica, Mia apre **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> e preme **Clona**: stesso canale, senza le spunte e senza i promemoria. Con **Aggiornamento in blocco** cambia il titolo in Saturday Cup #13, il link del tabellone e le partite, poi toglie `{{winner=Team Nova}}`. Poi dà le date del prossimo sabato con **Promemoria**. Il clone menziona @Arbitri e TTM1 nella sua prima notifica. Vedi [Clona lista](/docs/list-actions/#clone).
+Domenica, Mia apre **Altro** <img class="inline-ic" src="/icons/other.png" alt="" /> e preme **Clona**: stesso canale, senza le spunte e senza i promemoria. Con **Aggiornamento in blocco** cambia il titolo in Saturday Cup #13, il link del tabellone e le partite, poi rimuove `{{winner=Team Nova}}`. Poi dà le date del prossimo sabato con **Promemoria**. Il clone menziona @Arbitri e TTM1 nella sua prima notifica. Vedi [Clona](/docs/list-actions/#clone).
 
-La coppa della settimana scorsa resta come resoconto. Per liberarne il posto, Mia può **Sigilla**, sempre in **Altro**: il messaggio resta, senza pulsanti.
+La coppa della settimana scorsa resta come resoconto. Per liberarne il posto, Mia può usare **Sigilla**, sempre in **Altro**: il messaggio resta, senza pulsanti.
 
 ## Cosa TTM non fa qui
 
@@ -121,8 +121,8 @@ Un gruppo si porta dietro i suoi subtask. Spuntarlo avrebbe spuntato le partite 
 
 ### E se nessuno spunta «Chiamare le squadre mancanti»?
 
-Avvisa tre volte in tutto, alle 13:30, alle 13:45 e alle 14:00, poi si ferma. Lo dice il badge `↻15m ×3`. Vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders).
+Avvisa tre volte in tutto, alle 13:30, alle 13:45 e alle 14:00, poi si ferma. Lo dice il badge `↻15m ×3`. Vedi [Promemoria ricorrenti](/docs/reminders/#repeating-reminders).
 
 ### I commentatori ricevono il promemoria della diretta in messaggio diretto?
 
-No. TTM1 è un ruolo e un promemoria per un ruolo è un messaggio nel canale della lista che lo menziona, così Discord avvisa tutti quelli del ruolo. Assegna il task a un solo commentatore per mandarlo in messaggio diretto. Vedi [Come arriva il promemoria](/docs/reminders/#how-the-reminder-arrives).
+No. TTM1 è un ruolo e un promemoria per un ruolo è un messaggio nel canale della lista che lo menziona, così Discord avvisa tutti quelli del ruolo. Assegna il task a un solo commentatore per inviarlo in messaggio diretto. Vedi [Come arriva il promemoria](/docs/reminders/#how-the-reminder-arrives).

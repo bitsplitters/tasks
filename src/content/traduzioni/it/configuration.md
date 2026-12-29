@@ -1,7 +1,7 @@
 ---
 title: /config app
 description: Personalizza notifiche, cronologia, promemoria, fuso orario e permessi con /config app.
-fonte: 80ec31cada57
+fonte: '1e6e6e016629'
 ---
 
 Esegui il comando:
@@ -10,7 +10,7 @@ Esegui il comando:
 /config app
 ```
 
-TTM apre un pannello privato con un riepilogo delle tue impostazioni attuali: prima il pulsante **Suggerimenti**, poi cinque menu a tendina e altri due pulsanti. Niente qui è definitivo — cambialo ogni volta che le esigenze del tuo team cambiano.
+TTM apre un pannello privato con un riepilogo delle tue impostazioni attuali: prima il pulsante **Suggerimenti**, poi cinque menu a tendina e altri due pulsanti. Puoi cambiare queste impostazioni ogni volta che le esigenze del tuo team cambiano.
 
 <picture class="screen-steps" data-schermata="config-app">
   <img alt="Il pannello privato di /config app, come su un server che ha appena aggiunto TTM: Configurazione, poi Suggerimenti con Attivi in verde. Sotto, Modalità notifica su Elimina tutte le notifiche tranne l'ultima, Tracciamento cronologia su Accanto a ogni lista, Comportamento con Notifiche push leggibili, Menziona i proprietari nelle liste nuove e Notifica news, Aspetto delle liste con Task e liste completati in secondo piano, Promemoria ricorrenti, con l'emoji Premium, su Ricorrenti disattivati. In fondo Fuso orario, Attuale: Europe/Rome +01:00, col pulsante Fuso orario; poi Sincronizza permessi con Carica permessi." />
@@ -20,18 +20,18 @@ Le impostazioni valgono per le liste nel canale e nell'[Activity](/docs/activity
 
 ## Suggerimenti
 
-Il primo gruppo del pannello è un pulsante che mostra se i suggerimenti sono attivi: verde con **Attivi** quando lo sono, grigio con **Disattivati** quando non lo sono. Cliccalo per cambiare. I suggerimenti valgono nel canale e nell'Activity.
+Il primo gruppo del pannello è un pulsante che mostra se i suggerimenti sono attivi: verde con **Attivi** quando lo sono, grigio con **Disattivati** quando non lo sono. Premilo per cambiare. I suggerimenti valgono nel canale e nell'Activity.
 
 I suggerimenti aiutano chi è nuovo in TTM, in quattro posti:
 
 - quando qualcuno esegue `/crea-lista`, una breve spiegazione su come scrivere una lista e un invito a provare la modalità Activity, con i pulsanti **Crea la tua lista** e **Tutorial**: la lista nuova prende il posto della spiegazione;
 - sotto ogni lista nel canale, una piccola riga che rimanda alla guida in Discord: *Non sai cosa fanno i pulsanti? Altro → Guida*, con un link a [La lista nel canale](/docs/the-task-list/);
-- sotto la lista nell'Activity, una riga che dice dove toccare: *Non sai da dove partire? Tocca una casella per spuntare un task, il suo testo per il resto.* Vedi [Lavorare su una lista nell'Activity](/docs/activity-list/);
+- sotto la lista nell'Activity, una riga che dice dove toccare: *Non sai da dove partire? Tocca la casella di un task per spuntarlo o il suo testo per modificarlo.* Vedi [Lavorare su una lista nell'Activity](/docs/activity-list/);
 - in una lista nuova, la prima notifica nel canale finisce con una breve spiegazione: perché TTM pubblica le notifiche, dove sta la cronologia e dove si impostano. Compare una volta per lista.
 
 Attivi di default: comodi mentre il team impara i pulsanti, facili da spegnere quando tutti li conoscono. Con i suggerimenti nascosti:
 
-- `/crea-lista` apre subito la finestra di creazione, senza il pulsante **Tutorial**: vedi [Per cominciare](/docs/getting-started/#2-create-your-first-list);
+- `/crea-lista` apre subito la finestra di creazione, senza il pulsante **Tutorial**: vedi [Per iniziare](/docs/getting-started/#2-create-your-first-list);
 - le liste finiscono senza la riga di aiuto;
 - le liste nuove pubblicano la prima notifica senza la spiegazione.
 
@@ -48,7 +48,7 @@ Controlla quante notifiche lascia il bot nel canale quando si usano le liste (sp
 | Nessuna notifica eliminata | Restano tutte. |
 | Notifiche disabilitate | Nel canale non ne arriva nessuna. |
 
-Quando una spunta completa l'intera lista, la sua notifica dice **Lista completata** sotto chi ha spuntato e così fa anche il [thread della cronologia](#history-tracking).
+Quando una spunta completa l'intera lista, la sua notifica dice **Lista completata** sotto chi ha spuntato, e così fa anche il [thread della cronologia](#history-tracking).
 
 Nell'Activity le spunte non pubblicano una notifica una per una: quando la lista torna nel canale, il riepilogo della sessione segue questa impostazione. Vedi [Tornare nel canale](/docs/activity/#back-to-the-channel).
 
@@ -62,7 +62,7 @@ Con [Menziona i proprietari nelle liste nuove](#mention-owners-in-new-lists) att
 
 Con i [Suggerimenti](#tips) attivi, la prima notifica di una lista nuova finisce con una spiegazione: perché TTM pubblica le notifiche e, con il tracciamento della cronologia attivo, dove sta la cronologia.
 
-Compare una volta per lista e solo se suggerimenti e notifiche erano entrambi attivi quando la lista è stata creata: un team che ne ha spento uno sa già come muoversi. Le liste create prima che arrivasse questa spiegazione non la mostrano.
+Compare una volta per lista e solo se suggerimenti e notifiche erano entrambi attivi quando la lista è stata creata: un team che ne ha disattivato uno conosce già TTM. Le liste create prima che arrivasse questa spiegazione non la mostrano.
 
 ## Tracciamento cronologia
 
@@ -134,7 +134,7 @@ Mostra ogni task completato nel testo più piccolo e grigio di Discord, così qu
 
 Mette una riga vuota sopra e sotto ogni task che ha dei subtask, così ogni gruppo si stacca dal resto della lista.
 
-Spenta di default, per una lista più compatta: i server che hanno aggiunto TTM prima della versione 2.0.0 la hanno accesa finché un admin non la spegne.
+Spenta di default, per una lista più compatta: i server che hanno aggiunto TTM prima della versione 2.0.0 la hanno accesa finché un amministratore non la spegne.
 
 Cambia solo la lista: le notifiche restano come sono. Discord non ha una riga vuota più sottile per una lista, quindi la scelta è tra una riga intera e nessuna.
 
@@ -142,7 +142,7 @@ Cambia solo la lista: le notifiche restano come sono. Discord non ha una riga vu
 
 Spenti di default. Quando sono spenti, ogni promemoria è un **evento singolo**: crearne o modificarne uno è un **flusso in un solo passaggio** — scegli data e ora, nient'altro. Più semplice e veloce per i team che hanno bisogno solo di un avviso una tantum.
 
-**Attivali** per sbloccare **ripetizioni e intervalli**. Nel canale, la creazione di un promemoria usa allora il flusso in due passaggi: una [scheda riepilogo](/docs/channel-tasks/#the-summary-card) più una finestra di ripetizione. Nell'Activity, i menu della ripetizione si aggiungono alla data nel [pannello del promemoria](/docs/activity-list/#reminder). Vedi [I campi della ripetizione](/docs/reminders/#the-repetition-fields).
+**Attivali** per sbloccare **ripetizioni e intervalli**. Nel canale, la creazione di un promemoria usa allora il flusso in due passaggi: una [scheda di riepilogo](/docs/channel-tasks/#the-summary-card) più una finestra di ripetizione. Nell'Activity, i menu della ripetizione si aggiungono alla data nel [pannello del promemoria](/docs/activity-list/#reminder). Vedi [I campi della ripetizione](/docs/reminders/#the-repetition-fields).
 
 I promemoria ricorrenti sono una funzione [Premium](#premium): vedi Premium in fondo.
 
@@ -150,13 +150,13 @@ I promemoria ricorrenti sono una funzione [Premium](#premium): vedi Premium in f
 
 Imposta il fuso orario in cui lavora il tuo team. I membri possono comunque usare il proprio per i promemoria: finché non ne scelgono uno, TTM propone il fuso della loro lingua di Discord e questo solo quando la loro lingua è parlata in più fusi, come l'inglese (US). Vedi [Il tuo fuso orario](/docs/reminders/#your-time-zone).
 
-Clicca il pulsante, poi incolla il nome ufficiale di un fuso — cercalo sulla **[mappa dei fusi orari](https://timezones.bitsplitters.app)**.
+Premi il pulsante, poi incolla il nome ufficiale di un fuso — cercalo sulla **[mappa dei fusi orari](https://timezones.bitsplitters.app)**.
 
 ## Sincronizza permessi
 
-Di default, i permessi di integrazione di Discord nascondono solo i *comandi* — i pulsanti e le liste generati restano utilizzabili da tutti. Clicca **Carica permessi** per estendere le tue regole sui permessi anche a quei componenti. Dopo la sincronizzazione, **gli utenti non abilitati vedono la lista in sola lettura**.
+Di default, i permessi di integrazione di Discord nascondono solo i *comandi* — i pulsanti e le liste generati restano utilizzabili da tutti. Premi **Carica permessi** per estendere le tue regole sui permessi anche a quei componenti. Dopo la sincronizzazione, **gli utenti non abilitati vedono la lista in sola lettura**.
 
-Definisci le regole in *Impostazioni del server → Integrazioni → Team Tasks Manager*, poi sincronizza. Vengono rispettate anche le restrizioni dei canali: se un canale è vietato a un utente, le liste che ci vivono sono in sola lettura per lui. Il pulsante **Activity** sotto la lista segue le stesse regole: vedi [Quando la lista non si apre](/docs/activity/#when-the-list-doesnt-open).
+Definisci le regole in *Impostazioni del server → Integrazioni → Team Tasks Manager*, poi sincronizza. Vengono rispettate anche le restrizioni dei canali: se un canale è vietato a un utente, le liste che ci si trovano sono in sola lettura per lui. Il pulsante **Activity** sotto la lista segue le stesse regole: vedi [Quando la lista non si apre](/docs/activity/#when-the-list-doesnt-open).
 
 <div class="callout"><div class="callout-t">I webhook hanno un comando tutto loro</div>I webhook non si configurano da questo pannello: usa <a href="/docs/config-webhook/"><code>/config webhook</code></a>. Che cosa fanno: vedi <a href="/docs/webhooks/">Webhook</a>.</div>
 
@@ -190,4 +190,4 @@ I promemoria ricorrenti sono una funzione [Premium](/docs/premium/). Sul piano F
 
 L'emoji Premium nel titolo del gruppo compare su ogni server, Premium compreso: segnala una funzione Premium, non una funzione assente.
 
-Un promemoria che è *già* ricorrente continua a scattare anche con l'interruttore spento, o sul piano Free. Cosa puoi ancora cambiare: vedi [Promemoria ripetuti](/docs/reminders/#repeating-reminders-and-the-plan).
+Un promemoria che è *già* ricorrente continua a scattare anche con l'interruttore spento, o sul piano Free. Cosa puoi ancora cambiare: vedi [Promemoria ricorrenti](/docs/reminders/#repeating-reminders-and-the-plan).

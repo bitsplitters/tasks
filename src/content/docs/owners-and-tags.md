@@ -27,7 +27,7 @@ The owner can be:
 
 **A task for several people** works like a task owned by a role. The role is called TTM1, TTM2 and so on, and only the people you picked have it. TTM needs the *Manage Roles* permission to create it: see [The roles TTM creates](#the-roles-ttm-creates).
 
-**To take a task yourself**, in the channel: click **Owner** until it turns blue, then pick the task without choosing anyone. It works on a task with no owner. A task that already has one changes only if you choose yourself in the menu: see [Owner](/docs/channel-tasks/#owner).
+**To take a task yourself**, in the channel: press **Owner** until it turns blue, then pick the task without choosing anyone. It works on a task with no owner. A task that already has one changes only if you choose yourself in the menu: see [Owner](/docs/channel-tasks/#owner).
 
 **Whoever gets a task from someone else is mentioned** in the notification in the channel, so Discord notifies them: a person, or everyone in the role. In the Activity, the mention arrives with the summary at the end of the session.
 

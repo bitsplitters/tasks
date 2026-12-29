@@ -2,7 +2,7 @@
 title: "Propriétaires et tags"
 seoTitle: "Assigner des tâches sur Discord : propriétaires et tags"
 description: "À qui appartient une tâche, qui elle mentionne, et les rôles que TTM crée quand plusieurs personnes possèdent une tâche."
-fonte: f94e2e5f9d6c
+fonte: a8b24f7549fb
 ---
 
 Une tâche peut avoir un **propriétaire** et plusieurs **tags**. Le propriétaire est celui ou celle à qui la tâche appartient : la personne qui peut la cocher et qui reçoit son rappel. Les tags sont les utilisateurs et les rôles mentionnés sur la tâche, par exemple les personnes à prévenir quand elle est terminée.
@@ -33,7 +33,7 @@ Le propriétaire peut être :
 
 **Retirer le propriétaire retire aussi son rappel**, car plus personne ne peut le recevoir. Si le rappel ne s'est pas encore déclenché, TTM te demande d'abord de confirmer.
 
-Comment le rappel atteint une personne ou un rôle : voir [Comment le rappel arrive](/docs/reminders/#how-the-reminder-arrives). Qui peut cocher une tâche qui a un propriétaire : voir [Qui peut cocher une tâche](/docs/core-concepts/#who-can-tick-a-task).
+Comment le rappel atteint une personne ou un rôle : voir [Comment arrive le rappel](/docs/reminders/#how-the-reminder-arrives). Qui peut cocher une tâche qui a un propriétaire : voir [Qui peut cocher une tâche](/docs/core-concepts/#who-can-tick-a-task).
 
 ## Tags
 
