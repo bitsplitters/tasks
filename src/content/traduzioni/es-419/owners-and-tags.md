@@ -70,7 +70,7 @@ Cuando asignas una tarea a varias personas, TTM:
 
 #### Qué necesita
 
-El bot necesita el permiso *Gestionar roles*, y el enlace de invitación lo incluye. Sin él, TTM no crea ni elimina roles. En un servidor que agregó el bot antes, puede que un administrador tenga que concedérselo al rol del bot. Hazlo en *Configuración del servidor → Roles*, no en un canal.
+El bot necesita el permiso *Gestionar roles*, y el enlace de invitación lo incluye. Sin él, TTM no crea ni elimina roles. En un servidor que agregó el bot antes, puede que un administrador tenga que concedérselo al rol del bot. Hazlo en *Ajustes del servidor → Roles*, no en un canal.
 
 En un canal, Discord muestra el mismo permiso como *Gestionar permisos*. Allí hace otra cosa: permite que un rol cambie los permisos de ese canal.
 

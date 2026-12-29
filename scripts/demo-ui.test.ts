@@ -63,14 +63,14 @@ test('i controlli della modale prima di mandare: obbligo, poi lunghezza minima (
   assert.equal(controllaCampo({ obbligatorio: true, min: 4 }, ''), 'This field is required.');
   assert.equal(controllaCampo({}, ''), null);
   assert.equal(controllaCampo({ min: 4 }, ''), null);
-  assert.equal(controllaCampo({ min: 5, max: 5 }, '6:14'), 'Must be at least 5 characters long.');
+  assert.equal(controllaCampo({ min: 5, max: 5 }, '6:14'), 'Must be 5 characters or more in length.');
   assert.equal(controllaCampo({ min: 4 }, '2026'), null);
   // Gli spazi passano: un testo che resta vuoto lo rifiuta il bot (tasklist.modal.task.blank.error).
   assert.equal(controllaCampo({ obbligatorio: true }, '  '), null);
 });
 
 test('i testi di Discord e l\'avviso della sola lettura stanno in scene-data (§1.2.14)', () => {
-  assert.equal(discord().almeno(4), 'Must be at least 4 characters long.');
+  assert.equal(discord().almeno(4), 'Must be 4 characters or more in length.');
   assert.equal(discord().annulla, 'Cancel');
   assert.equal(discord().invia, 'Submit');
   assert.equal(discord().soloTu, 'Only you can see this');

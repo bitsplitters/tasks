@@ -230,8 +230,8 @@ test('in italiano le schede hanno le frasi del bundle, le date di un client ital
   assert.match(notifica.html, /Ava: ho assegnato il proprietario a un task… <span class="sc-mention">@Moderators/);
   assert.match(notifica.html, /Notifica push/);
   assert.equal(webhook.dove, 'In #staff, pubblicato dal webhook');
-  assert.equal(dataDelTeam(1765206000, 'f', ZONA, 'it'), '8 dicembre 2025 15:00');
-  assert.equal(dataDelTeam(1765206000, 'F', ZONA, 'it'), 'lunedì 8 dicembre 2025 15:00');
+  assert.equal(dataDelTeam(1765206000, 'f', ZONA, 'it'), '8 dicembre 2025 alle ore 15:00');
+  assert.equal(dataDelTeam(1765206000, 'F', ZONA, 'it'), 'lunedì 8 dicembre 2025 alle ore 15:00');
   assert.equal(dataDelTeam(1765206000, 't', ZONA, 'it'), '15:00');
   assert.equal(dataDelTeam(1765206000, 'R', ZONA, 'it'), '5 minuti fa');
   assert.equal(giornoEOra('2026-12-08T18:00', ZONA, 'it'), 'martedì, 18:00');

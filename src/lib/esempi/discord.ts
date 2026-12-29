@@ -39,7 +39,8 @@ const CINQUE_MINUTI_FA: Partial<Record<Lingua, string>> = {
 
 /**
  * Una data come la scrive un client Discord nel fuso del team (dataDiDiscord, come dataDelCanale della demo). In
- * inglese americano `<t:N>` «December 8, 2026 6:00 PM», in italiano «8 dicembre 2026 18:00». `:R` è «5 minutes ago».
+ * inglese americano `<t:N>` «December 8, 2026 at 6:00 PM», in italiano «8 dicembre 2026 alle ore 18:00». `:R` è
+ * «5 minutes ago».
  */
 export function dataDelTeam(at: number, stile: string, zona: string, lingua: Lingua = 'en'): string {
   if (stile === 'R') return CINQUE_MINUTI_FA[lingua] ?? CINQUE_MINUTI_FA.en!;

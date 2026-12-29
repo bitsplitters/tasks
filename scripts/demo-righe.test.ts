@@ -89,7 +89,7 @@ test('righeDelCanale: le sei righe della lista della demo, il promemoria sopra i
   assert.deepEqual(r.map((x) => x.numero), ['1 ', '2 ', '2 .1 ', '3 ', '  ', '4 ']);
   assert.deepEqual(r.map((x) => x.fatta), [true, false, false, false, false, false]);
   assert.deepEqual(r[3].icone, ['alert']);
-  assert.equal(r[3].testo, '<span class="sc-ts">November 15, 2026 6:14 PM</span>');
+  assert.equal(r[3].testo, '<span class="sc-ts">November 15, 2026 at 6:14 PM</span>');
   assert.deepEqual(r[4].icone, ['checkbox_empty', 'checkbox_marked']);
   assert.equal(r[4].testo, '<span class="sc-mention">@Mia</span>: VOD review: mid rotations, game 3');
   assert.equal(r[1].testo, 'Lock the scrim block vs. Nova Collective');
@@ -224,7 +224,7 @@ test('contestoDelCanale: i nomi dello stato coi TTM<n>, il canale della demo, le
   assert.equal(c.ruolo(idRuoloTtm(1)), 'TTM1');
   assert.equal(c.canale(CANALE), 'scrims');
   assert.equal(c.canale('1'), undefined);
-  assert.equal(c.data(PROPOSTO, 'F'), 'Sunday, November 15, 2026 6:14 PM');
+  assert.equal(c.data(PROPOSTO, 'F'), 'Sunday, November 15, 2026 at 6:14 PM');
   assert.equal(c.data(PROPOSTO, 't'), '6:14 PM');
 });
 

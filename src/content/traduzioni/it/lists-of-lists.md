@@ -27,7 +27,7 @@ Puoi crearne una anche nell'Activity, senza scrivere: vedi [Crearne una dalla ho
 ## Come si scrivono le righe
 
 - **Una lista** si legge `- [Backend](📋4)`. Il numero dopo 📋 è il numero della lista nel server. Il testo tra parentesi quadre serve solo a te per leggere: al salvataggio TTM scrive il titolo vero.
-- **Una lista dal suo link.** Incolla il link del messaggio di una lista: tasto destro sul messaggio, poi *Copia link del messaggio*. Funziona da solo o dentro un link markdown, con o senza `- ` davanti.
+- **Una lista dal suo link.** Incolla il link del messaggio di una lista: tasto destro sul messaggio, poi *Copia il link del messaggio*. Funziona da solo o dentro un link markdown, con o senza `- ` davanti.
 - **Un gruppo** è una riga senza link, con o senza `- ` davanti, fino a 90 caratteri. Le liste rientrate sotto di lui ne fanno parte.
 - **Il rientro** è uno spazio o una tabulazione a inizio riga, come per i [subtask](/docs/writing-a-list/#tasks-and-subtasks).
 - **Le righe vuote** si saltano.

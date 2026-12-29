@@ -16,8 +16,8 @@ Las tareas en sí nunca se administran desde aquí: todo lo que tiene que ver co
 
 ## Quién puede abrir /config
 
-Por defecto, solo los miembros con el permiso *Administrar servidor* ven `/config`. Esto se aplica por igual a `/config app`, `/config lists` y `/config webhook`.
+Por defecto, solo los miembros con el permiso *Gestionar servidor* ven `/config`. Esto se aplica por igual a `/config app`, `/config lists` y `/config webhook`.
 
-Un administrador puede abrirlo a otros roles o miembros, o cerrarlo en algunos canales. Se hace en *Configuración del servidor → Integraciones → Team Tasks Manager*, en el comando `/config`. Discord fija estas reglas para todo el comando, no para cada subcomando: quien puede abrir `/config` puede usar todos sus paneles.
+Un administrador puede abrirlo a otros roles o miembros, o cerrarlo en algunos canales. Se hace en *Ajustes del servidor → Integraciones → Team Tasks Manager*, en el comando `/config`. Discord fija estas reglas para todo el comando, no para cada subcomando: quien puede abrir `/config` puede usar todos sus paneles.
 
 Los permisos que sincronizas con **Cargar permisos** en `/config app` se aplican a tus listas, no para `/config`. Consulta [Sincronizar permisos](/docs/configuration/#sync-permissions).

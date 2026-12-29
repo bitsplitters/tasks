@@ -1,6 +1,6 @@
 // Les textes de la démo de la home et des vidéos en français : les mêmes clés que src/i18n/testi/en/demo.ts. Ceux du
 // bot sont dans src/components/home/demo/testi/.
-export const fonte = 'e198539659df';
+export const fonte = '4ee1e36a4cad';
 
 export const testi = {
   // Ce que font les boutons, dans les infobulles : la première ligne du salon
@@ -30,12 +30,13 @@ export const testi = {
   'discord.annulla': 'Annuler',
   'discord.invia': 'Envoyer',
   'discord.chiudi': 'Fermer',
-  'discord.obbligatorio': 'Ce champ est obligatoire.',
+  'discord.obbligatorio': 'Ce champ est obligatoire',
   'discord.almeno': 'Doit contenir au moins {n} caractères.',
   'discord.togli': 'Retirer {nome}',
-  'discord.nessuno': 'Aucun résultat trouvé',
-  'discord.soloTu': 'Toi seul peux voir ça',
-  'discord.dismiss': 'Ignorer le message',
+  'discord.nessuno': 'Aucun résultat',
+  'discord.soloTu': 'Toi seul(e) peux voir celui-ci',
+  'discord.separa': '—',
+  'discord.dismiss': 'Rejeter le message',
   'discord.scrivi': 'Envoyer un message dans #{nome}',
   'discord.app': 'Applications',
   // From a message: il messaggio di Mia che diventa un task

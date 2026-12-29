@@ -74,7 +74,7 @@ Revisa estos puntos, por orden:
 
 - **El primer botón bajo la lista sigue siendo Clonar lista.** La lista se publicó antes de que llegara la Activity: tendrá el botón de la Activity la próxima vez que cambie.
 - **El botón de la Activity está apagado.** Una versión anterior de TTM dejó la lista bloqueada: consulta [Los botones bajo la lista están apagados](#the-buttons-under-the-list-are-off).
-- **El bot dice que necesitas *Usar actividades*.** Es un permiso de Discord en el canal, y un administrador del servidor te lo activa en los *Permisos* del canal.
+- **El bot dice que necesitas *Usar Actividades*.** Es un permiso de Discord en el canal, y un administrador del servidor te lo activa en los *Permisos* del canal.
 - **El bot dice *Parece que la Activity aún no está abierta*.** Puede que tu app de Discord no admita la Activity. Actualízala o prueba con otro dispositivo.
 
 Consulta [Cuando la lista no se abre](/docs/activity/#when-the-list-doesnt-open).

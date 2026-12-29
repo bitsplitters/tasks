@@ -46,7 +46,7 @@ test('i testi del bot e i nomi dei pulsanti in italiano, dal bundle', () => {
 test('Discord, l\'avviso e la lista della demo in italiano', () => {
   nella('it', () => {
     assert.equal(discord().annulla, 'Annulla');
-    assert.equal(discord().almeno(4), 'Deve contenere almeno 4 caratteri.');
+    assert.equal(discord().almeno(4), 'La lunghezza minima richiesta è di 4 caratteri.');
     assert.equal(discord().scrivi('scrims'), 'Invia un messaggio in #scrims');
     assert.match(avvisoIllustrativo(), /^Solo a scopo illustrativo/);
     const lista = listaDellaDemo();
@@ -58,18 +58,18 @@ test('Discord, l\'avviso e la lista della demo in italiano', () => {
 });
 
 test('le date: il client Discord e la pagina dell\'Activity nella lingua', () => {
-  assert.equal(dataDelCanale(ADESSO), 'November 15, 2026 6:04 PM');
+  assert.equal(dataDelCanale(ADESSO), 'November 15, 2026 at 6:04 PM');
   assert.equal(dataDelCanale(ADESSO, 't'), '6:04 PM');
   assert.equal(dataDellActivity(ADESSO), '15 November 2026 18:04');
   nella('it', () => {
-    assert.equal(dataDelCanale(ADESSO), '15 novembre 2026 18:04');
-    assert.equal(dataDelCanale(ADESSO, 'F'), 'domenica 15 novembre 2026 18:04');
+    assert.equal(dataDelCanale(ADESSO), '15 novembre 2026 alle ore 18:04');
+    assert.equal(dataDelCanale(ADESSO, 'F'), 'domenica 15 novembre 2026 alle ore 18:04');
     assert.equal(dataDelCanale(ADESSO, 't'), '18:04');
     assert.equal(dataDellActivity(ADESSO), '15 novembre 2026 18:04');
     assert.match(sulDispositivo(ADESSO), /^dom 15 nov, 18:04$/);
   });
   // I casi d'uso passano la lingua da sé: la demo non li tocca.
-  assert.equal(dataDelTeam(ADESSO, '', 'Europe/Rome', 'it'), '15 novembre 2026 18:04');
+  assert.equal(dataDelTeam(ADESSO, '', 'Europe/Rome', 'it'), '15 novembre 2026 alle ore 18:04');
 });
 
 test('i fusi: i paesi nella lingua della demo, una tabella per lingua', () => {

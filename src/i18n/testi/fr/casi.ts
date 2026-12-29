@@ -70,7 +70,7 @@ export const testi = {
   'legenda.tag.codice': '@Nom',
   'legenda.tag.spiega': 'Un tag, donné avec le bouton <strong>Tag</strong>. Dans le texte : <code>@</code> et le nom d’une personne ou d’un rôle, sans les deux-points.',
   'legenda.channel.codice': '#salon',
-  'legenda.channel.spiega': 'Un salon : <code>#</code> et son nom. Le lien de <em>Copier le lien du salon</em> marche aussi.',
+  'legenda.channel.spiega': 'Un salon : <code>#</code> et son nom. Le lien de <em>Copier le lien</em> sur le salon marche aussi.',
   'legenda.link.codice': '[texte](https://…)',
   'legenda.link.spiega': 'Un lien. <code>mailto:</code>, <code>tel:</code> et <code>sms:</code> marchent aussi.',
   'legenda.message.codice': '[texte](https://discord.com/channels/…)',

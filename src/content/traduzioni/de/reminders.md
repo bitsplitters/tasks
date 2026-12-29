@@ -58,7 +58,7 @@ Nur eine einzelne Erinnerung an eine Person hat sie: siehe [Erledigt und Verschi
 Du entscheidest das in den Einstellungen von Discord:
 
 - **Behalten, ohne Ping-Ton.** Klicke mit der rechten Maustaste auf deine Unterhaltung mit TTM und wähle *Stummschalten*. Die Erinnerungen kommen trotzdem an, lautlos.
-- **Stoppen.** Klicke auf den Servernamen, dann auf *Datenschutzeinstellungen* und schalte *Direktnachrichten* aus. Das stoppt die Direktnachrichten von allen Mitgliedern dieses Servers, nicht nur von TTM.
+- **Stoppen.** Klicke auf den Servernamen, dann auf *Privatsphäreeinstellungen* und schalte *Direktnachrichten* aus. Das stoppt die Direktnachrichten von allen Mitgliedern dieses Servers, nicht nur von TTM.
 - **Die Aufgabe abgeben.** Bitte jemanden, der die Liste verwaltet, die Aufgabe mit **Besitzer** <img class="inline-ic" src="/icons/owner.png" alt="" /> jemand anderem zu geben.
 
 Den Server stummzuschalten reicht nicht: Das schaltet die Kanäle des Servers stumm, nicht deine Direktnachrichten.

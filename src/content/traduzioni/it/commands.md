@@ -1,10 +1,10 @@
 ---
 title: Riferimento dei comandi
 description: Tutti gli slash command in un posto solo, con la pagina che li spiega. Gran parte di TTM si trova nei pulsanti, non nei comandi.
-fonte: e6a07c1866dc
+fonte: 044fbb6f566a
 ---
 
-TTM tiene i comandi al minimo: una volta creata una lista, fai tutto con pulsanti e menu. Per eseguire un comando, scrivi `/` nella casella dei messaggi e sceglilo. Puoi anche aprire l'**Avvio app** nella barra dei messaggi e scegliere **Team Tasks Manager** sotto *App su questo server*.
+TTM tiene i comandi al minimo: una volta creata una lista, fai tutto con pulsanti e menu. Per eseguire un comando, scrivi `/` nella casella dei messaggi e sceglilo. Puoi anche aprire il **Launcher delle app** nella barra dei messaggi e scegliere **Team Tasks Manager** sotto *App in questo server*.
 
 Se il tuo Discord è in un'altra lingua, alcuni nomi sono tradotti: vedi [Nomi dei comandi nella tua lingua](#command-names-in-your-language) in fondo.
 

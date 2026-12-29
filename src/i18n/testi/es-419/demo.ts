@@ -1,5 +1,5 @@
 // Los textos de la demo en español de América Latina: las claves de src/i18n/testi/en/demo.ts. `{n}` y `{nome}` son marcadores.
-export const fonte = 'e198539659df';
+export const fonte = '4ee1e36a4cad';
 
 export const testi = {
   // Qué hacen los botones, en los tooltips: la primera fila del canal
@@ -30,13 +30,14 @@ export const testi = {
   'discord.invia': 'Enviar',
   'discord.chiudi': 'Cerrar',
   'discord.obbligatorio': 'Este campo es obligatorio.',
-  'discord.almeno': 'Debe tener {n} o más caracteres.',
+  'discord.almeno': 'Debe tener {n} caracteres o más.',
   'discord.togli': 'Quitar {nome}',
   'discord.nessuno': 'No se encontraron resultados',
   'discord.soloTu': 'Solo tú puedes ver esto',
+  'discord.separa': '•',
   'discord.dismiss': 'Descartar mensaje',
-  'discord.scrivi': 'Enviar mensaje a #{nome}',
-  'discord.app': 'Aplicaciones',
+  'discord.scrivi': 'Mensaje #{nome}',
+  'discord.app': 'Apps',
   // From a message: il messaggio di Mia che diventa un task
   'messaggio.aggiungi': 'No se olviden de pedir pizza para la final',
 

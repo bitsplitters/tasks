@@ -58,7 +58,7 @@ Solo los tienen los recordatorios únicos a una persona: consulta [Hecho y Pospo
 Lo decides tú, desde la propia configuración de Discord:
 
 - **Conservarlos, sin aviso.** Haz clic derecho en tu conversación con TTM y elige *Silenciar*. Los recordatorios siguen llegando, en silencio.
-- **Detenerlos.** Haz clic en el nombre del servidor, después en *Configuración de privacidad*, y desactiva *Mensajes directos*. Esto detiene los mensajes directos de todos los miembros de ese servidor, no solo de TTM.
+- **Detenerlos.** Haz clic en el nombre del servidor, después en *Ajustes de privacidad*, y desactiva *Mensajes directos*. Esto detiene los mensajes directos de todos los miembros de ese servidor, no solo de TTM.
 - **Pasar la tarea a otra persona.** Pide a quien gestiona la lista que dé la tarea a otra persona, con **Propietario** <img class="inline-ic" src="/icons/owner.png" alt="" />.
 
 Silenciar el servidor no basta: silencia los canales del servidor, no tus mensajes directos.

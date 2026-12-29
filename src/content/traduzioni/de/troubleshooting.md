@@ -74,7 +74,7 @@ Prüfe diese Punkte, in dieser Reihenfolge:
 
 - **Der erste Button unter der Liste ist noch Liste klonen.** Die Liste wurde gepostet, bevor die Activity kam: Sie bekommt den Activity-Button, sobald sie sich das nächste Mal ändert.
 - **Der Activity-Button ist aus.** Eine frühere Version von TTM hat die Liste gesperrt gelassen: Siehe [Die Buttons unter der Liste sind aus](#the-buttons-under-the-list-are-off).
-- **Der Bot sagt, du brauchst *Aktivitäten verwenden*.** Das ist eine Discord-Berechtigung im Kanal, und ein Server-Admin aktiviert sie dir unter *Berechtigungen* des Kanals.
+- **Der Bot sagt, du brauchst *Aktivitäten nutzen*.** Das ist eine Discord-Berechtigung im Kanal, und ein Server-Admin aktiviert sie dir unter *Berechtigungen* des Kanals.
 - **Der Bot sagt *Die Activity scheint noch nicht geöffnet zu sein*.** Deine Discord-App unterstützt die Activity vielleicht nicht. Aktualisiere sie oder probiere ein anderes Gerät.
 
 Siehe [Wenn sich die Liste nicht öffnet](/docs/activity/#when-the-list-doesnt-open).
@@ -117,7 +117,7 @@ Nach einem Neuladen bringt dich **Verlassen** weiter aus der Liste, kann das Fen
 ### Meine Erinnerung ist nicht angekommen
 
 - **Die Erinnerung geht an den Besitzer der Aufgabe.** Das bist nur du, wenn die Aufgabe keinen Besitzer hatte, als du sie gesetzt hast. Eine Person bekommt eine Direktnachricht, eine Rolle bekommt eine Erwähnung im Kanal der Liste. Siehe [Die Regeln](/docs/reminders/#the-rules).
-- **Der Besitzer muss Direktnachrichten von Servermitgliedern erlauben**, in den *Datenschutzeinstellungen* des Servers. Siehe [Erinnerungen per Direktnachricht](/docs/known-limits/#reminders-by-direct-message).
+- **Der Besitzer muss Direktnachrichten von Servermitgliedern erlauben**, in den *Privatsphäreeinstellungen* des Servers. Siehe [Erinnerungen per Direktnachricht](/docs/known-limits/#reminders-by-direct-message).
 - **Der Besitzer ist eine Rolle, die nicht erwähnt werden kann.** Die Erinnerung erscheint im Kanal, aber niemand bekommt eine Benachrichtigung.
 - **Die Besitzerrolle wurde gelöscht.** Die Erinnerung wird an niemanden geschickt. Wähle einen anderen Besitzer für die Aufgabe. Siehe [Erinnerungen an eine Rolle](/docs/known-limits/#reminders-to-a-role).
 - **TTM kann im Kanal der Liste nicht schreiben.** Siehe [Die Berechtigungen, die TTM verlangt](/docs/core-concepts/#the-permissions-ttm-asks-for).

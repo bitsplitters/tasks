@@ -1,7 +1,7 @@
 ---
 title: "Editando uma lista à mão"
 description: "Edite uma lista escrevendo o texto dela, para mudar muitas coisas de uma vez ou colar uma lista de outro lugar. Para todo o resto, use os botões, que são mais simples e evitam erros."
-fonte: c7d0f2a47a53
+fonte: ab67acae6835
 ---
 
 Use primeiro os botões: eles escrevem os códigos para você. Escreva o texto à mão para mudar muitas coisas de uma vez ou para colar uma lista de outro lugar.
@@ -94,7 +94,7 @@ Os botões **Proprietário** e **Tag** escolhem no menu do próprio Discord, ent
 No texto, escreva o código da pessoa onde iria o nome: `<@`, o ID dela e `>`, como `<@123456789012345678>`. Sozinho, é uma tag; seguido de dois-pontos, é o proprietário. Duas formas de obtê-lo:
 
 - em qualquer chat do Discord, digite `\@` e o começo do nome da pessoa, escolha-a no menu e envie: a mensagem mostra o código dela, pronto para copiar;
-- com o **Modo desenvolvedor** ligado (Configurações de usuário → Avançado), clique com o botão direito na pessoa → **Copiar ID do usuário** e escreva o ID entre `<@` e `>`.
+- com o **Modo desenvolvedor** ligado (Configurações de usuário → Desenvolvedor), clique com o botão direito na pessoa → **Copiar ID do usuário** e escreva o ID entre `<@` e `>`.
 
 Salve, e na próxima vez que o formulário abrir a pessoa aparece pelo nome.
 

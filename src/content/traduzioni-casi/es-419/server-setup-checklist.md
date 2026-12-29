@@ -29,7 +29,7 @@ list:
   look: |
     Las tareas marcadas son más pequeñas y grises, así que destaca lo que queda. Cada tarea tiene un propietario: Leo para los trabajos que tomó o que le dieron, Ava para los suyos, @Admins para los que puede hacer cualquiera de los dos. «Anunciar la apertura» tiene su recordatorio, y «Abrir las puertas» muestra su webhook, que solo ve TTM.
   text: |
-    - [X] <@11819044175621001>: Activar Comunidad en Configuración del servidor, con la [guía de Discord](https://support.discord.com/hc/en-us/articles/360047132851)
+    - [X] <@11819044175621001>: Activar Comunidad en Ajustes del servidor, con la [guía de Discord](https://support.discord.com/hc/en-us/articles/360047132851)
     - [X] <@&11819044175622001>: Escribir las reglas en <#11819044175623002>
     - [X] <@11819044175621002>: Configurar AutoMod: spam, enlaces y filtro de palabras
     - [] <@11819044175621002>: Escribir el mensaje de bienvenida para <#11819044175623003>
@@ -61,7 +61,7 @@ settings:
     why: "Leo es nuevo en TTM: el Tutorial y la línea de ayuda debajo de la lista le muestran dónde presionar. Ava los desactiva el sábado por la noche, con el servidor abierto y Leo ya conociendo los botones."
   - setting: Sincronizar permisos
     choice: Cargados
-    why: "En *Configuración del servidor → Integraciones*, solo @Admins puede usar TTM. Después de la sincronización, un moderador agregado más tarde ve la lista en solo lectura hasta que Ava le da el rol."
+    why: "En *Ajustes del servidor → Integraciones*, solo @Admins puede usar TTM. Después de la sincronización, un moderador agregado más tarde ve la lista en solo lectura hasta que Ava le da el rol."
 week:
   - at: 2026-12-07T10:00
     text: "Ava ejecuta `/crear-lista` en #setup y escribe solo las tareas. Luego da los propietarios con **Propietario**: @Admins para los trabajos que puede hacer cualquiera de los dos, Leo para la guía, ella misma para Comunidad y «Abrir las puertas». Con **Webhook** vincula «Abrir las puertas» a Publicación de apertura."
@@ -98,7 +98,7 @@ Los roles y canales de Pixel Harbor no existen allí. TTM comprueba cada menció
 
 ## Lo que TTM no hace aquí
 
-TTM sigue el trabajo; la configuración la haces tú. No crea tus canales, no cambia permisos ni configura AutoMod: eso vive en *Configuración del servidor*. Tampoco copia un servidor. Para un servidor con los mismos canales y roles, Discord tiene sus propias plantillas de servidor, en *Configuración del servidor*.
+TTM sigue el trabajo; la configuración la haces tú. No crea tus canales, no cambia permisos ni configura AutoMod: eso vive en *Ajustes del servidor*. Tampoco copia un servidor. Para un servidor con los mismos canales y roles, Discord tiene sus propias plantillas de servidor, en *Ajustes del servidor*.
 
 ## Preguntas
 

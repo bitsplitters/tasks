@@ -80,7 +80,7 @@ Durante la beta no hay límite, así que ninguna lista se marca. Cómo ocupa un 
 
 ### Quién puede abrirlo
 
-Por defecto, solo los miembros con el permiso *Administrar servidor* pueden usar `/config lists`, como el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
+Por defecto, solo los miembros con el permiso *Gestionar servidor* pueden usar `/config lists`, como el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 ### Las elecciones entre páginas
 

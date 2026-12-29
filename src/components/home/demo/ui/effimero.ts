@@ -21,7 +21,7 @@ function delBot(html: string, ora = ADESSO): string {
  */
 export function htmlDellEffimero(html: string, ora = ADESSO): string {
   return `<div class="sc-msg ui-eff">${delBot(html, ora)}` +
-    `<p class="ui-effpiede">${OCCHIO}<span>${discord().soloTu}</span><span aria-hidden="true">•</span>` +
+    `<p class="ui-effpiede">${OCCHIO}<span>${discord().soloTu}</span><span aria-hidden="true">${discord().separa}</span>` +
     `<button type="button" class="ui-effvia" data-k="eph-dismiss">${discord().dismiss}</button></p></div>`;
 }
 

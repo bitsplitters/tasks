@@ -69,7 +69,7 @@ week:
     text: "Leo **prend** « Configurer AutoMod » : il appuie sur **Propriétaire** jusqu'à ce qu'il devienne bleu, puis choisit la tâche sans choisir personne. La tâche devient la sienne, et le salon dit qui l'a prise."
     card: { kind: notice, type: claimed, by: "11819044175621002", task: "3" }
   - at: 2026-12-07T19:40
-    text: "Ava active Communauté et écrit les règles avec Leo. Elle colle le lien de #règles, copié avec *Copier le lien du salon* : TTM le transforme en tag de salon."
+    text: "Ava active Communauté et écrit les règles avec Leo. Elle colle le lien de #règles, copié avec *Copier le lien* sur le salon : TTM le transforme en tag de salon."
   - at: 2026-12-08T09:00
     text: "Ava **donne** « Écrire le message de bienvenue » à Leo : elle le choisit dans le menu sous **Propriétaire**, puis choisit la tâche. La notification le mentionne, donc Discord le prévient."
     card: { kind: notice, type: assigned, by: "11819044175621001", task: "4" }
