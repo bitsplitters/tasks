@@ -1,14 +1,14 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: 5dbe3b04ccf3
+fonte: f76f3783438b
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
 
 ## 2.13.2 — Une liste de listes s'ouvre en lecture
 
-Released 2026-12-29
+Released 2026-12-30
 
 - **[Ouvrir une liste de listes dans l'Activity ne la réserve pas](/docs/activity-lists-of-lists/#who-is-editing)** — **Activity**, sous une liste de listes dans le salon, l'ouvre maintenant en lecture seule, avec **Modifier** en dessous. Avant, on arrivait directement dans l'éditeur : pendant que tu la lisais seulement, personne d'autre ne pouvait la modifier.
 - **[TTM nomme le salon qu'il ne voit pas](/docs/troubleshooting/#the-bot-says-a-permission-is-missing)** — quand il lui manque *Voir le salon*, par exemple dans le salon où tu veux cloner une liste, son message nomme maintenant ce salon. Avant, il l'appelait *#hidden*.

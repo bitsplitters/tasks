@@ -1,14 +1,14 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: 5dbe3b04ccf3
+fonte: f76f3783438b
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
 
 ## 2.13.2 — Eine Liste von Listen öffnet sich zum Lesen
 
-Released 2026-12-29
+Released 2026-12-30
 
 - **[Eine Liste von Listen in der Activity zu öffnen belegt sie nicht](/docs/activity-lists-of-lists/#who-is-editing)** — **Activity**, unter einer Liste von Listen im Kanal, öffnet sie jetzt schreibgeschützt, mit **Bearbeiten** darunter. Vorher ging es direkt in den Editor: Während du nur gelesen hast, konnte niemand sonst sie bearbeiten.
 - **[TTM nennt den Kanal, den es nicht sieht](/docs/troubleshooting/#the-bot-says-a-permission-is-missing)** — fehlt ihm *Kanal ansehen*, zum Beispiel in dem Kanal, in den du eine Liste klonen willst, nennt seine Nachricht jetzt diesen Kanal. Vorher hieß er dort *#hidden*.
