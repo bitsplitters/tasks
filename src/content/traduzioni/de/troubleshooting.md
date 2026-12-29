@@ -1,7 +1,7 @@
 ---
 title: "FAQ"
 description: "Häufige Fragen: schnelle Antworten auf die häufigsten Probleme, jeweils mit einem Link zur Seite, die sie ausführlich erklärt."
-fonte: 44ecb0b479b9
+fonte: 54b9acd35a02
 ---
 
 Such dir unten das Problem heraus, das du hast. Jede Antwort ist kurz und verweist auf die Seite, die sie ausführlich erklärt. Die Probleme sind nach Ort aufgeteilt: [im Kanal](#in-the-channel) und [in der Activity](#in-the-activity).
@@ -58,6 +58,14 @@ Das ist eine [Premium](/docs/premium/)-Funktion. Der Bot braucht die Berechtigun
 
 Die Daten der Liste sind noch in TTM und ihre Erinnerungen kommen weiter an. Führe `/config lists` aus und drücke den Button dieser Liste, bis er blau wird (**regenerieren**). Drücke dann **Anwenden** und bestätige. TTM veröffentlicht die Liste wieder in ihrem Kanal, mit demselben Inhalt und demselben Verlauf. Siehe [Regenerieren](/docs/config-lists/#regenerate).
 
+### Die Liste ist weg und nur ihre Buttons sind noch da
+
+Jemand hat den Inhalt der Liste mit dem **×** ausgeblendet, das Discord an der Nachricht anzeigt. Es ist nichts verloren: Die Daten der Liste sind noch in TTM und ihre Erinnerungen kommen weiter an.
+
+Drücke einen beliebigen Button unter der Nachricht. Wenn du *Nachrichten verwalten* im Kanal hast, antwortet TTM mit dem Button **Regenerieren**. Drücke ihn: TTM veröffentlicht die Liste wieder am Ende des Kanals und löscht die leere Nachricht.
+
+Wenn du diese Berechtigung nicht hast, frag ein Mitglied, das sie hat. Ein Admin kann das auch über `/config lists` machen: Siehe [Regenerieren](/docs/config-lists/#regenerate).
+
 ## In der Activity
 
 ### Die Activity öffnet sich nicht
@@ -66,8 +74,8 @@ Prüfe diese Punkte, in dieser Reihenfolge:
 
 - **Der erste Button unter der Liste ist noch Liste klonen.** Die Liste wurde gepostet, bevor die Activity kam: Sie bekommt den Activity-Button, sobald sie sich das nächste Mal ändert.
 - **Der Activity-Button ist aus.** Eine frühere Version von TTM hat die Liste gesperrt gelassen: Siehe [Die Buttons unter der Liste sind aus](#the-buttons-under-the-list-are-off).
-- **Der Bot sagt, du brauchst *Aktivitäten verwenden*.** Das ist eine Discord-Berechtigung im Kanal, und ein Serveradministrator aktiviert sie dir unter *Berechtigungen* des Kanals.
-- **Der Bot sagt *Ich sehe die Activity noch nicht*.** Deine Discord-App unterstützt die Activity vielleicht nicht. Aktualisiere sie oder probiere ein anderes Gerät.
+- **Der Bot sagt, du brauchst *Aktivitäten verwenden*.** Das ist eine Discord-Berechtigung im Kanal, und ein Server-Admin aktiviert sie dir unter *Berechtigungen* des Kanals.
+- **Der Bot sagt *Die Activity scheint noch nicht geöffnet zu sein*.** Deine Discord-App unterstützt die Activity vielleicht nicht. Aktualisiere sie oder probiere ein anderes Gerät.
 
 Siehe [Wenn sich die Liste nicht öffnet](/docs/activity/#when-the-list-doesnt-open).
 

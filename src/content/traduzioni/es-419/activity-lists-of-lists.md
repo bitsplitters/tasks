@@ -54,7 +54,7 @@ Los dos botones con un icono siguen a la vista abajo con **Cancelar** y **Guarda
 ### Agregar un grupo
 
 <picture class="screen-steps" data-schermata="activity-lol-group">
-  <img alt="El editor de Eventos con el puntero sobre el botón con una carpeta y un más. Luego el mismo editor con una línea nueva al final: una casilla vacía, el campo Nombre del grupo con el borde rojo y × a la derecha. Debajo: Un grupo necesita al menos una lista: arrastra una debajo de su nombre o quita el grupo. Guardar está apagado." />
+  <img alt="El editor de Eventos con el puntero sobre el botón con una carpeta y un más. Luego el mismo editor con una línea nueva al final: una casilla vacía, el campo Nombre del grupo con el borde rojo y × a la derecha. Debajo: Un grupo debe contener al menos una lista: arrastra una debajo de su nombre o quita el grupo. Guardar está apagado." />
 </picture>
 
 El botón con una **carpeta y un más** agrega un grupo al final y abre su nombre. Mientras no haya una lista debajo, su línea dice por qué **Guardar** sigue apagado: arrastra una lista debajo de su nombre, o quita el grupo.

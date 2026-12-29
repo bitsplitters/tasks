@@ -1,7 +1,7 @@
 ---
 title: "Liste de listes dans le salon"
 description: "Un message qui rassemble des listes de tâches du serveur, même d'autres salons, avec l'avancement de chacune."
-fonte: 8100489f91a7
+fonte: e65f7639f2e0
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** est un message qui les rassemble, seules ou en groupes, avec l'avancement de chacune. Chaque ligne t'amène à sa liste en un clic. Dans l'[Activity](/docs/activity-lists-of-lists/), tu l'organises en faisant glisser les lignes.
@@ -11,7 +11,7 @@ C'est une fonction Premium : voir [Premium](#premium) en bas de page.
 ## En créer une
 
 <picture class="screen-steps" data-schermata="lists-create">
-  <img alt="Le champ de message de Discord avec /creer-liste et l'option type à remplir. Au-dessus, la description de l'option, Quoi créer : une liste de tâches, celle de toujours, ou une liste de listes, puis ses deux valeurs, Liste de tâches et Liste de listes. Le pointeur est sur Liste de listes. Puis, avec la commande envoyée, le formulaire Nouvelle liste de listes tel qu'il s'ouvre : Titre, vide, avec l'indication Par exemple : Projet Alpha ; les règles des lignes ; La liste de listes, vide ; Listes inutilisées, qui n'est pas enregistré, avec les listes du serveur. D'abord les trois du salon, Tournoi du samedi, Ligue mensuelle et Lots et sponsors, puis Liste de test et Brouillon, avec · #staff après le titre. Chaque ligne est une liste avec son numéro après 📋, comme - [Ligue mensuelle](📋2)." />
+  <img alt="Le champ de message de Discord avec /creer-liste et l'option type à remplir. Au-dessus, la description de l'option, Quoi créer : une liste de tâches ou une liste de listes, puis ses deux valeurs, Liste de tâches et Liste de listes. Le pointeur est sur Liste de listes. Puis, avec la commande envoyée, le formulaire Nouvelle liste de listes tel qu'il s'ouvre : Titre, vide, avec l'indication Par exemple : Projet Alpha ; les règles des lignes ; La liste de listes, vide ; Listes inutilisées, qui n'est pas enregistré, avec les listes du serveur. D'abord les trois du salon, Tournoi du samedi, Ligue mensuelle et Lots et sponsors, puis Liste de test et Brouillon, avec · #staff après le titre. Chaque ligne est une liste avec son numéro après 📋, comme - [Ligue mensuelle](📋2)." />
 </picture>
 
 Lance `/creer-liste` et mets son option **`type`** sur **Liste de listes**. Le formulaire s'ouvre tout de suite, avec trois champs :

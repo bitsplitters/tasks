@@ -1,10 +1,17 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: 706c8aa7a51b
+fonte: 6cf7ade96dba
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
+
+## 2.13.1 — L'Activity demande avant de se souvenir de toi
+
+Released 2026-12-29
+
+- **[Se souvenir de moi sur cet appareil](/docs/activity/#your-settings)** — l'accès que Discord donne à TTM ne reste sur ton appareil que si tu l'actives. L'Activity s'ouvre alors plus vite : sur un téléphone, en 1 seconde environ au lieu de 5. L'Activity te le demande une fois, et tu peux changer d'avis dans ses paramètres. Avant, l'accès était gardé 7 jours sans te le demander.
+- **[Une liste masquée revient avec un bouton](/docs/troubleshooting/#the-list-is-gone-and-only-its-buttons-are-left)** — le **×** que Discord affiche sur le message masque le contenu de la liste pour tout le monde, et il ne reste que ses boutons. Maintenant, quel que soit le bouton sur lequel tu appuies, TTM te dit ce qui s'est passé. Si tu as *Gérer les messages* sur le salon, tu trouves aussi **Régénérer**, qui publie à nouveau la liste en bas du salon. Avant, rien ne te disait comment la récupérer. Pareil pour les listes de listes.
 
 ## 2.13.0 — Dans le salon, la liste n'est plus verrouillée
 

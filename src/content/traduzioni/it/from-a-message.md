@@ -4,7 +4,7 @@ description: "Trasforma un messaggio in un task di una lista, o in una lista nuo
 fonte: 554c9375cc00
 ---
 
-I piani spesso nascono nella chat: qualcuno scrive cosa c'è da fare e il messaggio scorre via. TTM trasforma quel messaggio in un task, o in un'intera lista, senza ricopiarlo a mano. Fai click destro sul messaggio, o tienilo premuto sul telefono, poi apri **App**: lì trovi **Aggiungi a una lista** e **Crea nuova lista da messaggio**.
+I piani spesso nascono nella chat: qualcuno scrive cosa c'è da fare e il messaggio scorre via. TTM trasforma quel messaggio in un task, o in un'intera lista, senza ricopiarlo a mano. Clicca con il tasto destro sul messaggio, o tienilo premuto sul telefono, poi apri **App**: lì trovi **Aggiungi a una lista** e **Crea nuova lista da messaggio**.
 
 Funzionano con qualsiasi messaggio di testo, tuo o di altri. Il messaggio resta com'è: TTM non reagisce e non risponde.
 
@@ -16,7 +16,7 @@ Funzionano con qualsiasi messaggio di testo, tuo o di altri. Il messaggio resta 
 
 Il messaggio diventa un task in fondo a una lista del canale, con un link per tornare al messaggio.
 
-Con **una sola lista** nel canale, il task ci va direttamente. Con **più liste**, TTM chiede quale: il menu le mostra dalla più recente modificata, ciascuna con quanti task sono fatti. Lo dice la notifica nel canale, come per le altre azioni su una lista.
+Con **una sola lista** nel canale, il task ci va direttamente. Con **più liste**, TTM chiede quale: il menu le mostra a partire da quella modificata più di recente, ciascuna con quanti task sono fatti. Lo dice la notifica nel canale, come per le altre azioni su una lista.
 
 **Solo le liste di questo canale.** Le liste degli altri canali non compaiono. Il task resta vicino alla conversazione da cui nasce: chi legge la lista ritrova il messaggio nello stesso canale. Un altro canale può avere anche permessi suoi, con liste che non puoi vedere o usare.
 
@@ -61,7 +61,7 @@ Come viene compilata la form:
 TTM ti dice perché, in un messaggio che vedi solo tu:
 
 - **Nel canale non c'è nessuna lista.** Creane una con `/crea-lista`, oppure usa **Crea nuova lista da messaggio**.
-- **Il messaggio è in un thread.** Le liste vivono nei canali di testo e nella chat dei canali vocali: aggiungi il task dalla lista, nel suo canale.
+- **Il messaggio è in un thread.** Le liste si trovano nei canali di testo e nella chat dei canali vocali: aggiungi il task dalla lista, nel suo canale.
 - **Il messaggio non ha testo**, solo un'immagine, un embed o uno sticker.
 - **Il messaggio è una lista di TTM.** Una lista non può diventare un task.
 - **La lista è piena**: non c'è spazio per un altro task.
@@ -74,7 +74,7 @@ TTM ti dice perché, in un messaggio che vedi solo tu:
 
 - **Il messaggio non ha testo.**
 - **Il messaggio è una lista di TTM.** Per copiarla usa **Clona** in **Altro**.
-- **Il messaggio è in un thread.** Le liste vivono nei canali di testo e nella chat dei canali vocali.
+- **Il messaggio è in un thread.** Le liste si trovano nei canali di testo e nella chat dei canali vocali.
 - **Non puoi usare `/crea-lista` in questo canale**, per i [permessi](/docs/configuration/#sync-permissions) del server. Chi gestisce il server può anche limitare i due comandi in *Impostazioni server → Integrazioni*.
 
 ## Dove andare dopo

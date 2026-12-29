@@ -1,10 +1,10 @@
 ---
 title: "Conceitos básicos"
 description: "Uma lista em dois lugares, o vocabulário do TTM — tarefas, grupos, proprietários, tags, lembretes — e as permissões que ele pede."
-fonte: 36831960a489
+fonte: c6c46bc1f74c
 ---
 
-Alguns termos aparecem em todo o app. Aprenda-os uma vez e o resto se encaixa.
+Alguns termos aparecem em todo o app. Conhecê-los deixa todo o resto mais fácil de acompanhar.
 
 ## Uma lista, dois lugares
 
@@ -87,7 +87,7 @@ Um único aviso é o padrão, e no plano Free é o único tipo. Os lembretes rec
 
 Quando uma lista é criada, ou uma tarefa é marcada ou desmarcada, o TTM pode publicar uma notificação e — se você ativar — registrar cada ação em um **tópico de histórico** dedicado, ao lado da lista ou em um canal à sua escolha. A notificação de uma lista nova pode mencionar os proprietários das tarefas, para que eles saibam dela.
 
-As mudanças feitas na Activity chegam como um único resumo, quando a lista volta para o canal. Quanto barulho você quer é inteiramente escolha sua: veja [/config app](/docs/configuration/).
+As mudanças feitas na Activity chegam como um único resumo, quando a lista volta para o canal. Quantas notificações você recebe é escolha sua: veja [/config app](/docs/configuration/).
 
 ## Limites e casos particulares
 

@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "DSGVO und deine Datenrechte"
 description: "Wie Team Tasks Manager die Datenschutz-Grundverordnung der EU einhält."
-updated: "Zuletzt aktualisiert: 1. Dezember 2026"
-fonte: a9b8db6b9246
+updated: "Zuletzt aktualisiert: 29. Dezember 2026"
+fonte: a779bf139b90
 ---
 
 Weil **bitsplitters** in der Europäischen Union tätig ist, unterliegt die Nutzung von **Team Tasks Manager** („TTM“) der **Datenschutz-Grundverordnung (DSGVO)**. Diese Seite erklärt die Rechtsgrundlage der Verarbeitung und die Rechte, die du hast. Sie ergänzt unsere [Datenschutzerklärung](/de/privacy/), die genau auflistet, welche Daten wir verarbeiten.
@@ -15,6 +15,7 @@ Weil **bitsplitters** in der Europäischen Union tätig ist, unterliegt die Nutz
 ## Rechtsgrundlage der Verarbeitung (Art. 6 DSGVO)
 
 - **Erfüllung des Dienstes (Art. 6 Abs. 1 lit. b)** — für dich, wenn du den Bot hinzufügst oder nutzt. Die meisten Daten (Discord-Kennungen, Inhalte der Aufgaben, Erinnerungen, Konfiguration, Webhooks, die Anmeldung bei der [Activity](/de/privacy/#die-activity) und ihre Aufzeichnungen) werden verarbeitet, weil das nötig ist, um die Funktion bereitzustellen, die du verlangst.
+- **Einwilligung (Art. 6 Abs. 1 lit. a)** — für den Zugriff, den Discord der [Activity](/de/privacy/#die-activity) gibt und der nur dann auf deinem Gerät bleibt, wenn du **Auf diesem Gerät merken** einschaltest. Du widerrufst sie, indem du es ausschaltest.
 - **Berechtigtes Interesse (Art. 6 Abs. 1 lit. f)** — für die Personen, die in einer Liste vorkommen, ohne den Bot selbst zu nutzen, zum Beispiel ein von jemand anderem gewählter Besitzer oder ein in einer Aufgabe erwähntes Mitglied. Das Interesse ist das des Teams: seine Arbeit auf seinem eigenen Server zu organisieren. Diese Personen können widersprechen und die Admins des Servers bitten, sie zu entfernen.
 - **Berechtigtes Interesse (Art. 6 Abs. 1 lit. f)** — auch dafür, den Bot zuverlässig und sicher zu halten: Nutzungsstatistiken, technische Logs, Fehlerberichte und Backups. Dieselbe Grundlage deckt unseren Community-Server mit seiner Moderation und seinen Support-Tickets (siehe [Unser Community-Server](/de/privacy/#unser-community-server)) und unsere Websites (siehe [Unsere Websites](/de/privacy/#unsere-websites)). Wir haben diese Interessen gegen deine Rechte abgewogen, und du kannst jedem davon widersprechen.
 - **Rechtliche Verpflichtung (Art. 6 Abs. 1 lit. c)** — um deine Anträge auf Ausübung deiner Rechte und deine Meldungen rechtswidriger Inhalte (Digital Services Act) zu beantworten. Andere E-Mails beantworten wir als Teil des Dienstes oder auf Grundlage unseres berechtigten Interesses, zu antworten.
@@ -33,7 +34,7 @@ Nach der DSGVO hast du das Recht auf:
 - **Widerspruch** — einer Verarbeitung zu widersprechen, die auf berechtigtem Interesse beruht.
 - **Widerruf der Einwilligung** — wo die Verarbeitung auf einer Einwilligung beruht, sie jederzeit zu widerrufen.
 
-Ein großer Teil deiner Daten liegt auch direkt in deiner Hand, innerhalb von Discord: Aufgaben, Erinnerungen, Webhooks und Konfiguration zu bearbeiten oder zu löschen, entfernt sie; das **Löschen einer Liste** (der Button *Liste löschen* in ihrem Panel *Mehr* oder `/config lists`) entfernt diese Liste mit ihren Aufgaben, Erinnerungen und ihrem Verlauf, und das **Versiegeln** (*Liste versiegeln*, dasselbe Panel) tut dasselbe, lässt aber ihre Nachricht im Kanal; und das **Entfernen des Bots von einem Server** löscht die Listen, Aufgaben, Erinnerungen, Webhooks und den Verlauf, die er hält, und die Aufzeichnungen der Rollen, die er für Aufgaben mit mehreren Besitzern erstellt hat (die Rollen bleiben im Server). Einige Aufzeichnungen auf Serverebene bleiben erhalten: Die genaue Liste steht unter [Speicherdauer](/de/privacy/#speicherdauer) in der Datenschutzerklärung, ebenso die Daten, die zu deiner Discord-Benutzer-ID gespeichert sind (deine persönliche Zeitzone, dein Kanal für Direktnachrichten mit dem Bot, ob du die zweite Reihe gelernt hast und welche Neuigkeiten du gelesen hast), die das Entfernen des Bots nicht berührt und die wir auf Anfrage löschen. Deine persönliche Zeitzone kannst du auch selbst löschen, mit **Meine Zeitzone entfernen** in `/my timezone` oder im Zahnrad der Activity.
+Ein großer Teil deiner Daten liegt auch direkt in deiner Hand, innerhalb von Discord: Aufgaben, Erinnerungen, Webhooks und Konfiguration zu bearbeiten oder zu löschen, entfernt sie; das **Löschen einer Liste** (der Button *Liste löschen* in ihrem Panel *Mehr* oder `/config lists`) entfernt diese Liste mit ihren Aufgaben, Erinnerungen und ihrem Verlauf, und das **Versiegeln** (*Liste versiegeln*, dasselbe Panel) tut dasselbe, lässt aber ihre Nachricht im Kanal; und das **Entfernen des Bots von einem Server** löscht die Listen, Listen von Listen, Aufgaben, Erinnerungen, Webhooks und den Verlauf, die er hält, und die Aufzeichnungen der Rollen, die er für Aufgaben mit mehreren Besitzern erstellt hat (die Rollen bleiben im Server). Einige Aufzeichnungen auf Serverebene bleiben erhalten: Die genaue Liste steht unter [Speicherdauer](/de/privacy/#speicherdauer) in der Datenschutzerklärung, ebenso die Daten, die zu deiner Discord-Benutzer-ID gespeichert sind (deine persönliche Zeitzone, dein Kanal für Direktnachrichten mit dem Bot, ob du die zweite Reihe gelernt hast und welche Neuigkeiten du gelesen hast), die das Entfernen des Bots nicht berührt und die wir auf Anfrage löschen. Deine persönliche Zeitzone kannst du auch selbst löschen, mit **Meine Zeitzone entfernen** in `/my timezone` oder im Zahnrad der Activity.
 
 ## So übst du deine Rechte aus
 
@@ -47,7 +48,7 @@ Wir speichern Daten nur so lange, wie es nötig ist, um den Dienst bereitzustell
 
 ## Internationale Datentransfers
 
-Der Bot, seine Datenbank und seine Backups werden von **OVHcloud** auf einem dedizierten Server in **Frankreich (Rechenzentrum Gravelines)** gehostet, innerhalb des Europäischen Wirtschaftsraums (EWR). Auch unsere E-Mails hostet OVHcloud in Frankreich. Eine zweite Kopie der Backups liegt in **Italien**, auf unserem eigenen Computer.
+Der Bot, seine Datenbank und seine Backups werden von **OVHcloud** auf einem dedizierten Server in **Frankreich (Rechenzentrum Gravelines)** gehostet, innerhalb des Europäischen Wirtschaftsraums (EWR). Auch unsere E-Mails hostet OVHcloud in Frankreich. Für Sicherheit und Wartung können auch zwei Unternehmen der OVHcloud-Gruppe, in **Kanada** und im **Vereinigten Königreich**, aus der Ferne an diesen Diensten arbeiten: Für beide Länder gilt ein Angemessenheitsbeschluss der Europäischen Kommission (Art. 45 DSGVO). Eine zweite Kopie der Backups liegt in **Italien**, auf unserem eigenen Computer.
 
 Einige Daten verlassen den EWR über Dienste mit Sitz in den **Vereinigten Staaten**:
 

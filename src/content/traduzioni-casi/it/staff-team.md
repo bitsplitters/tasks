@@ -23,7 +23,7 @@ team:
     - { id: "11829044175622003", name: Admin, about: "I proprietari del server." }
     - { id: "11829044175622004", name: TTM1, about: "Creato da TTM per un task di proprietà di due persone.", members: ["11829044175621004", "11829044175621005"], ttm: true }
   channels:
-    - { id: "11829044175623001", name: staff, about: "Privato per lo staff. La lista vive qui." }
+    - { id: "11829044175623001", name: staff, about: "Privato per lo staff. La lista si trova qui." }
     - { id: "11829044175623002", name: regole, about: "Le regole del server." }
     - { id: "11829044175623003", name: annunci, about: "Dove ogni membro legge le novità." }
 list:
@@ -82,13 +82,13 @@ week:
   - at: 2026-12-07T09:10
     text: "Ava sceglie @Moderatori nel menu sotto **Proprietario**, poi i task uno dopo l'altro. Con *Mantieni lo stato dopo la selezione*, **Proprietario** resta blu tra l'uno e l'altro, quindi ogni task prende il ruolo con un click. Ogni notifica menziona @Moderatori; con *Elimina tutte le notifiche tranne l'ultima*, resta solo l'ultima."
   - at: 2026-12-07T10:30
-    text: "Ava assegna «Affiancare un moderatore per un giorno» a Kai e Zoe insieme: sceglie entrambi nel menu. TTM crea il ruolo **TTM1**, lo dà a tutti e due e lo rende proprietario. La notifica menziona il ruolo, così vengono avvisati entrambi. Un proprietario di più persone è una funzione [Premium](/premium/), sbloccata per tutti i server durante la Beta."
+    text: "Ava assegna «Affiancare un moderatore per un giorno» a Kai e Zoe insieme: sceglie entrambi nel menu. TTM crea il ruolo **TTM1**, lo dà a tutti e due e lo rende proprietario. La notifica menziona il ruolo, così vengono avvisati entrambi. Un proprietario di più persone è una funzione [Premium](/premium/), sbloccata per tutti i server durante la beta."
     card: { kind: notice, type: assigned, by: "11829044175621001", task: "6" }
   - at: 2026-12-07T19:00
     text: "Arriva il promemoria della riunione. Il proprietario è un ruolo, quindi il promemoria è un messaggio in #staff che menziona @Moderatori, come risposta alla lista."
     card: { kind: reminder, task: "4" }
   - at: 2026-12-08T11:00
-    text: "Leo aggiorna le regole e spunta il task. Il webhook posta la modifica in #annunci, con il testo della variabile libera."
+    text: "Leo aggiorna le regole e spunta il task. Il webhook pubblica la modifica in #annunci, con il testo della variabile libera."
     card: { kind: webhook, webhook: Regole cambiate, task: "5", by: "11829044175621002" }
   - at: 2026-12-08T15:20
     text: "Noa, un'helper, prova a spuntare «Esaminare le segnalazioni aperte». Il task appartiene a @Moderatori, quindi riceve un rifiuto che vede solo lei: *Questo task può spuntarlo o riaprirlo solo @Moderatori, oppure chi gestisce i messaggi di questo canale.* La lista non cambia."
@@ -123,4 +123,4 @@ Sì: rendi proprietario quel moderatore invece del ruolo. Un promemoria raggiung
 
 ### Cosa succede a TTM1 se nessuno lo rinomina?
 
-TTM elimina un ruolo che ha creato quando nessuna lista lo usa più, controllando ogni dieci minuti. Rinominarlo, dargli un permesso o cambiarne i membri lo rende uno dei ruoli del tuo server e TTM lo lascia stare. Vedi [I ruoli che TTM crea](/docs/owners-and-tags/#the-roles-ttm-creates).
+TTM elimina un ruolo che ha creato quando nessuna lista lo usa più, controllando ogni dieci minuti. Rinominarlo, dargli un permesso o cambiarne i membri lo rende uno dei ruoli del tuo server e TTM lo lascia stare. Vedi [I ruoli che crea TTM](/docs/owners-and-tags/#the-roles-ttm-creates).

@@ -6,7 +6,7 @@ fonte: f057708c0470
 
 Dentro de la Activity la lista es una página propia: una casilla delante de cada tarea, una fila de botones arriba y un panel para cada tarea. Las reglas son las del canal: propietarios, ajustes del servidor, límites del plan. Qué hace cada función: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/), [Acciones sobre la lista](/docs/list-actions/).
 
-Bajo la lista, una línea ayuda a quien empieza: *¿No sabes por dónde empezar? Toca una casilla para marcar una tarea, su texto para lo demás.* Sigue los [Consejos](/docs/configuration/#tips) del servidor, como en el canal.
+Bajo la lista, una línea ayuda a quien empieza: *¿No sabes por dónde empezar? Toca la casilla de una tarea para marcarla o su texto para editarla.* Sigue los [Consejos](/docs/configuration/#tips) del servidor, como en el canal.
 
 ## La primera fila
 
@@ -130,13 +130,13 @@ Una línea bajo el texto explica cómo añadir a alguien nuevo y enlaza a [Edita
 ## Limpiar la lista<img class="inline-ic" src="/icons/clean.png" alt="" /> y Reabrir todo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
-  <img alt="La lista con dos tareas marcadas, 1 Reservar los canales de voz y 2.1 Recoger las inscripciones. El puntero está sobre Limpiar la lista, el tercer botón de la primera fila. Luego la ventana Limpiar la lista: ¿Quito las 2 tareas completadas de Torneo del sábado? Debajo: El resumen al final de la sesión dice cuántas tareas has quitado. Abajo, Cancelar y Limpiar, en rojo." />
+  <img alt="La lista con dos tareas marcadas, 1 Reservar los canales de voz y 2.1 Recoger las inscripciones. El puntero está sobre Limpiar la lista, el tercer botón de la primera fila. Luego la ventana Limpiar la lista: ¿Quitar las 2 tareas completadas de Torneo del sábado? Debajo: El resumen del final de la sesión indicará el número de tareas quitadas. Abajo, Cancelar y Limpiar, en rojo." />
 </picture>
 
 **Limpiar la lista** te pide confirmación antes. El resumen del final de la sesión registra cuántas tareas has quitado. Si no hay ninguna tarea completada, o si lo están todas, lo dice y no cambia nada.
 
 <picture class="screen-steps" data-schermata="activity-reopen">
-  <img alt="Todas las tareas de la lista están marcadas y la barra verde está llena; Retransmitir la final además tiene un recordatorio. El puntero está sobre Reabrir todo, el cuarto botón de la primera fila. Luego la ventana Reabrir todo: ¿Reabro las 6 tareas completadas de Torneo del sábado? Todas las tareas vuelven a estar pendientes: las que tienen un webhook lo llaman. Una nota explica Nueva fecha, que también mueve los recordatorios. Abajo, Cancelar, Nueva fecha y Reabrir." />
+  <img alt="Todas las tareas de la lista están marcadas y la barra verde está llena; Retransmitir la final además tiene un recordatorio. El puntero está sobre Reabrir todo, el cuarto botón de la primera fila. Luego la ventana Reabrir todo: ¿Reabrir las 6 tareas completadas de Torneo del sábado? Todas las tareas vuelven a estar pendientes y se llamará a los webhooks asociados. Una nota explica Nueva fecha, que también mueve los recordatorios. Abajo, Cancelar, Nueva fecha y Reabrir." />
 </picture>
 
 **Reabrir todo** te pide confirmación cada vez. **Nueva fecha**, en la misma ventana, mueve los recordatorios de las tareas que reabres. Reabrir dispara los webhooks de reapertura de las tareas que reabres. Qué cambian las dos acciones: [Acciones sobre la lista](/docs/list-actions/).
@@ -184,7 +184,7 @@ Dos personas nunca cambian lo mismo a la vez:
 - Mientras alguien cambia una tarea, **Editar la lista**, **Limpiar la lista** y **Reabrir todo** esperan y dicen a quién esperan.
 - **Editar la lista** bloquea toda la lista: las casillas vuelven cuando termina.
 
-Una edición que se queda quieta 20 segundos pregunta *¿Sigues ahí? La edición se cierra en 10 segundos*; a los 30 se cierra y lo que no se había guardado se pierde. La lectura no tiene límite de tiempo.
+Una edición que se queda quieta 20 segundos pregunta *No se detecta actividad: la edición se cerrará en 10 segundos*; a los 30 se cierra y lo que no se había guardado se pierde. La lectura no tiene límite de tiempo.
 
 Si alguien cambia lo mismo justo antes de que guardes, eliges tú: **Sobrescribir**, que guarda tu cambio y pierde el suyo; **Recargar**, con tu texto conservado debajo para copiarlo; o **Cancelar**.
 

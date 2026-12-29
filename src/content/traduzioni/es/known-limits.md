@@ -1,7 +1,7 @@
 ---
 title: "Límites conocidos"
 description: "Los techos de listas, tareas, recordatorios y más: la mayoría vienen de Discord, y cómo trabajar dentro de ellos."
-fonte: ae59603ab909
+fonte: a486d6d0fb06
 ---
 
 Team Tasks Manager funciona por completo dentro de Discord, así que la mayoría de los límites de abajo no son una decisión de TTM. Vienen de Discord. Por ejemplo: cuánto puede durar un mensaje, cuántos menús caben en un mensaje. Cuando un límite es de Discord, lo decimos.

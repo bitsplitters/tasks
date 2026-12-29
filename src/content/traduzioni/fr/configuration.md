@@ -1,7 +1,7 @@
 ---
 title: "/config app"
 description: "Adapte les notifications, l'historique, les rappels, le fuseau horaire et les permissions avec /config app."
-fonte: 80ec31cada57
+fonte: '1e6e6e016629'
 ---
 
 Lance la commande :
@@ -26,7 +26,7 @@ Les astuces sont une aide pour qui découvre TTM, à quatre endroits :
 
 - quand quelqu'un lance `/creer-liste`, une courte explication sur la façon d'écrire une liste et une invitation à essayer le mode Activity, avec les boutons **Crée ta liste** et **Tutoriel** : la nouvelle liste prend la place de l'explication ;
 - sous chaque liste du salon, une petite ligne qui renvoie au guide dans Discord : *Tu ne sais pas à quoi servent les boutons ? Autre → Guide*, avec un lien vers [La liste dans le salon](/docs/the-task-list/) ;
-- sous la liste dans l'Activity, une ligne qui dit où toucher : *Tu ne sais pas par où commencer ? Touche une case pour cocher une tâche, son texte pour le reste.* Voir [Travailler sur une liste dans l'Activity](/docs/activity-list/) ;
+- sous la liste dans l'Activity, une ligne qui dit où toucher : *Tu ne sais pas par où commencer ? Touche la case d'une tâche pour la cocher ou son texte pour la modifier.* Voir [Travailler sur une liste dans l'Activity](/docs/activity-list/) ;
 - dans une nouvelle liste, la première notification dans le salon se termine par une courte explication : pourquoi TTM publie des notifications, où se trouve l'historique et où les configurer. Elle apparaît une seule fois par liste.
 
 Activées par défaut : pratiques tant que l'équipe apprend les boutons, faciles à désactiver quand tout le monde les connaît. Avec les astuces masquées :
@@ -50,7 +50,7 @@ Contrôle combien de notifications le bot laisse dans le salon quand les listes 
 
 Quand un cochage termine toute la liste, sa notification indique **Liste terminée** sous le nom de la personne qui a coché, et le [fil de l'historique](#history-tracking) aussi.
 
-Dans l'Activity, les cochages ne publient aucune notification un par un : quand la liste revient dans le salon, le récapitulatif de la session suit ce réglage. Voir [Revenir dans le salon](/docs/activity/#back-to-the-channel).
+Dans l'Activity, les cochages ne publient aucune notification un par un : quand la liste revient dans le salon, le récapitulatif de la session suit ce réglage. Voir [Retour dans le salon](/docs/activity/#back-to-the-channel).
 
 ### Quand une liste est créée
 

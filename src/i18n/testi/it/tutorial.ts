@@ -45,7 +45,7 @@ export const testi = {
   'cue.10.t': 'Passo 9: tocca un task. Scegli il proprietario.',
   'cue.10.d': "Tutte le azioni di un task in un solo pannello. Chi è nell'Activity compare per primo.",
   'cue.11.t': 'Passo 10: data, ora, fuso orario. Tutto in un posto.',
-  'cue.11.d': 'Il promemoria parte fra dieci minuti, nel tuo fuso orario. Cambia quello che serve e salva.',
+  'cue.11.d': 'Il promemoria parte tra dieci minuti, nel tuo fuso orario. Cambia quello che serve e salva.',
   'cue.12.t': 'Passo 11: finito? Si torna al canale.',
   'cue.12.d': 'Esci riporta la lista nel canale per tutti, con ogni modifica.',
   'cue.13.t': 'Team Tasks Manager. Digita /crea-lista per cominciare.',

@@ -1,7 +1,7 @@
 ---
 title: "/config lists"
 description: "Veja todas as listas do servidor, sele ou exclua as que você já terminou, ou traga de volta uma cuja mensagem foi excluída por engano."
-fonte: 5c7d087be573
+fonte: 5e60faf56003
 ---
 
 Execute o comando:

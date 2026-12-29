@@ -6,7 +6,7 @@ fonte: f057708c0470
 
 Dentro da Activity, a lista é uma página própria: uma caixa na frente de cada tarefa, uma linha de botões no alto e um painel para cada tarefa. As regras são as do canal: proprietários, configurações do servidor, limites do plano. O que cada recurso faz: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/), [Ações da lista](/docs/list-actions/).
 
-Embaixo da lista, uma linha ajuda quem é novo: *Não sabe por onde começar? Toque em uma caixa para marcar uma tarefa e no texto dela para o resto.* Ela segue as [Dicas](/docs/configuration/#tips) do servidor, como no canal.
+Embaixo da lista, uma linha ajuda quem é novo: *Não sabe por onde começar? Toque na caixa de uma tarefa para marcá-la ou no texto dela para editá-la.* Ela segue as [Dicas](/docs/configuration/#tips) do servidor, como no canal.
 
 ## A primeira linha
 
@@ -44,7 +44,7 @@ Enquanto o painel está aberto, a tarefa fica bloqueada para os outros: veja [Qu
 
 ## Chamar a atenção<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
-**Toque nele** para lembrar na hora o proprietário da tarefa: o TTM manda no canal da lista uma mensagem que o menciona, com a tarefa. Não há uma segunda cor nem nada para salvar: o painel diz *Chamada de atenção enviada*, e a tarefa fica como estava. Diferente das outras alterações, cujas menções chegam com o resumo no fim da sessão, a chamada de atenção sai na hora.
+**Toque nele** para lembrar na hora o proprietário da tarefa: o TTM envia no canal da lista uma mensagem que o menciona, com a tarefa. Não há uma segunda cor nem nada para salvar: o painel diz *Chamada de atenção enviada*, e a tarefa fica como estava. Diferente das outras alterações, cujas menções chegam com o resumo no fim da sessão, a chamada de atenção sai na hora.
 
 ## Conteúdo<img class="inline-ic" src="/icons/task.png" alt="" />
 
@@ -130,13 +130,13 @@ Uma linha embaixo do texto diz como adicionar alguém novo e leva a [Editando um
 ## Limpar a lista<img class="inline-ic" src="/icons/clean.png" alt="" /> e Reabrir tudo<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
-  <img alt="A lista com duas tarefas marcadas, 1 Reservar os canais de voz e 2.1 Coletar as inscrições. O ponteiro está em Limpar a lista, o terceiro botão da primeira linha. Depois a janela Limpar a lista: Removo as 2 tarefas concluídas de Torneio de sábado? Embaixo: O resumo do fim da sessão mostra quantas tarefas você removeu. No fim, Cancelar e Limpar, em vermelho." />
+  <img alt="A lista com duas tarefas marcadas, 1 Reservar os canais de voz e 2.1 Coletar as inscrições. O ponteiro está em Limpar a lista, o terceiro botão da primeira linha. Depois a janela Limpar a lista: Remover as 2 tarefas concluídas de Torneio de sábado? Embaixo: O resumo do fim da sessão vai mostrar o número de tarefas removidas. No fim, Cancelar e Limpar, em vermelho." />
 </picture>
 
 **Limpar a lista** pede que você confirme antes. O resumo no fim da sessão registra quantas tarefas você removeu. Sem nenhuma tarefa concluída, ou com todas concluídas, ela avisa e não muda nada.
 
 <picture class="screen-steps" data-schermata="activity-reopen">
-  <img alt="Todas as tarefas da lista estão marcadas e a barra verde está cheia; Transmitir a final também tem um lembrete. O ponteiro está em Reabrir tudo, o quarto botão da primeira linha. Depois a janela Reabrir tudo: Reabro as 6 tarefas concluídas de Torneio de sábado? Todas as tarefas voltam a ficar pendentes: as que têm um webhook o chamam. Uma nota explica Nova data, que também move os lembretes. No fim, Cancelar, Nova data e Reabrir." />
+  <img alt="Todas as tarefas da lista estão marcadas e a barra verde está cheia; Transmitir a final também tem um lembrete. O ponteiro está em Reabrir tudo, o quarto botão da primeira linha. Depois a janela Reabrir tudo: Reabrir as 6 tarefas concluídas de Torneio de sábado? Todas as tarefas voltam a ficar pendentes e os webhooks associados serão chamados. Uma nota explica Nova data, que também move os lembretes. No fim, Cancelar, Nova data e Reabrir." />
 </picture>
 
 **Reabrir tudo** pede confirmação toda vez. **Nova data**, na mesma janela, move os lembretes das tarefas que você reabre. Reabrir dispara os webhooks de reabertura das tarefas que você reabre. O que as duas ações alteram: [Ações da lista](/docs/list-actions/).
@@ -184,7 +184,7 @@ Duas pessoas nunca alteram a mesma coisa ao mesmo tempo:
 - Enquanto alguém altera uma tarefa, **Editar a lista**, **Limpar a lista** e **Reabrir tudo** esperam e dizem por quem esperam.
 - **Editar a lista** bloqueia a lista inteira: as caixas voltam quando terminar.
 
-Uma edição deixada parada por 20 segundos pergunta *Ainda está aí? A edição fecha em 10 segundos*; aos 30 ela fecha, e o que não foi salvo se perde. A leitura não tem limite de tempo.
+Uma edição deixada parada por 20 segundos pergunta *Nenhuma atividade detectada: a edição será fechada em 10 segundos*; aos 30 ela fecha, e o que não foi salvo se perde. A leitura não tem limite de tempo.
 
 Se alguém altera a mesma coisa logo antes de você salvar, você escolhe: **Sobrescrever**, que salva a sua alteração e perde a da outra pessoa; **Recarregar**, com o seu texto mantido abaixo para você copiar; ou **Cancelar**.
 

@@ -1,7 +1,7 @@
 ---
 title: "Qué desbloquea Premium"
 description: "Qué agrega el plan de pago al Free y qué cambia cada límite en el día a día."
-fonte: d8ddad536f84
+fonte: 136d1b706dc7
 ---
 
 TTM está **totalmente desbloqueado durante la beta**, así que por ahora nada de esta página se aplica. Describe el plan Free y lo que Premium quitará cuando termine la beta. Lo que le pasa a tu servidor cuando termina la beta está en [Cómo funciona la beta](/docs/beta/).
@@ -10,7 +10,7 @@ TTM está **totalmente desbloqueado durante la beta**, así que por ahora nada d
 
 ## Qué cambia cada uno, en la práctica
 
-Por encima de un límite de Free no puedes agregar más, pero nada de lo que ya existe se elimina ni se oculta: consulta [Cómo funciona la beta](/docs/beta/#when-the-beta-ends).
+Por encima de un límite de Free no puedes agregar más, pero nada de lo que ya existe se elimina ni se oculta: consulta [Cuando termine la beta](/docs/beta/#when-the-beta-ends).
 
 \* **Un límite impuesto por Discord, no por nosotros.** Es el mismo en todos los planes: Premium te permite *llegar* a él, nunca superarlo. Consulta [Límites conocidos](/docs/known-limits/).
 

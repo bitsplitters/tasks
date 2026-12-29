@@ -1,7 +1,7 @@
 ---
 title: "Liste von Listen im Kanal"
 description: "Eine Nachricht, die Aufgabenlisten des Servers sammelt, auch aus anderen Kanälen, mit dem Fortschritt jeder Liste."
-fonte: 8100489f91a7
+fonte: e65f7639f2e0
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** ist eine Nachricht, die sie sammelt, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. Jede Zeile bringt dich mit einem Klick zu ihrer Liste. In der [Activity](/docs/activity-lists-of-lists/) ordnest du sie an, indem du die Zeilen ziehst.
@@ -11,7 +11,7 @@ Sie ist eine Premium-Funktion: siehe [Premium](#premium) ganz unten.
 ## Eine erstellen
 
 <picture class="screen-steps" data-schermata="lists-create">
-  <img alt="Das Nachrichtenfeld von Discord mit /liste-erstellen und der Option typ, die noch auszufüllen ist. Darüber die Beschreibung der Option, Was erstellt wird: eine Aufgabenliste wie bisher oder eine Liste von Listen, dann ihre zwei Werte, Aufgabenliste und Liste von Listen. Der Zeiger ist auf Liste von Listen. Dann, mit dem gesendeten Befehl, das Formular Neue Liste von Listen, so wie es sich öffnet: Titel, leer, mit dem Hinweis Zum Beispiel: Projekt Alpha; die Regeln für die Zeilen; Die Liste von Listen, leer; Nicht verwendete Listen, das nicht gespeichert wird, mit den Listen des Servers. Zuerst die drei des Kanals, Samstagsturnier, Monatsliga und Preise und Sponsoren, dann Testliste und Entwurf, mit · #staff nach dem Titel. Jede Zeile ist eine Liste mit ihrer Nummer nach 📋, etwa - [Monatsliga](📋2)." />
+  <img alt="Das Nachrichtenfeld von Discord mit /liste-erstellen und der Option typ, die noch auszufüllen ist. Darüber die Beschreibung der Option, Was erstellt wird: eine Aufgabenliste oder eine Liste von Listen, dann ihre zwei Werte, Aufgabenliste und Liste von Listen. Der Zeiger ist auf Liste von Listen. Dann, mit dem gesendeten Befehl, das Formular Neue Liste von Listen, so wie es sich öffnet: Titel, leer, mit dem Hinweis Zum Beispiel: Projekt Alpha; die Regeln für die Zeilen; Die Liste von Listen, leer; Nicht verwendete Listen, das nicht gespeichert wird, mit den Listen des Servers. Zuerst die drei des Kanals, Samstagsturnier, Monatsliga und Preise und Sponsoren, dann Testliste und Entwurf, mit · #staff nach dem Titel. Jede Zeile ist eine Liste mit ihrer Nummer nach 📋, etwa - [Monatsliga](📋2)." />
 </picture>
 
 Führe `/liste-erstellen` aus und setze die Option **`typ`** auf **Liste von Listen**. Das Formular öffnet sich sofort, mit drei Feldern:

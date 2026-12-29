@@ -1,7 +1,7 @@
 ---
 title: FAQ
 description: Domande frequenti — risposte rapide ai problemi più comuni, ognuna con il link alla pagina che la spiega per intero.
-fonte: 44ecb0b479b9
+fonte: 54b9acd35a02
 ---
 
 Trova qui sotto il problema che hai. Ogni risposta è breve e rimanda alla pagina che la spiega per intero. I problemi della lista sono divisi per luogo: [nel canale](#in-the-channel) e [nell'Activity](#in-the-activity).
@@ -18,13 +18,13 @@ Discord mostra ogni comando nella lingua della tua app Discord. In italiano il c
 
 Controlla questi punti, in quest'ordine:
 
-- **Un pulsante della seconda riga è blu o rosso.** Cliccalo finché è spento. Finché un pulsante è attivo, scegliere un task applica l'azione di quel pulsante. Vedi [Il menu di spunta](/docs/the-task-list/#the-check-selector).
+- **Un pulsante della seconda riga è blu o rosso.** Premilo finché è spento. Finché un pulsante è attivo, scegliere un task applica l'azione di quel pulsante. Vedi [Il menu di spunta](/docs/the-task-list/#the-check-selector).
 - **Il task ha un proprietario.** Possono spuntarlo solo il proprietario, i membri del ruolo proprietario e chi ha *Gestire messaggi* sul canale. Vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
 - **Il menu è disattivato.** Una versione precedente di TTM ha lasciato la lista bloccata: vedi [I pulsanti sotto la lista sono spenti](#the-buttons-under-the-list-are-off) più sotto.
-- **Il bot dice *Non sei abilitato a usare questa funzione su questo server*.** Il tuo server ha sincronizzato i permessi e per te la lista è in sola lettura. Chiedi a un admin e vedi [Sincronizza permessi](/docs/configuration/#sync-permissions).
+- **Il bot dice *Non sei abilitato a usare questa funzione su questo server*.** Il tuo server ha sincronizzato i permessi e per te la lista è in sola lettura. Chiedi a un amministratore e vedi [Sincronizza permessi](/docs/configuration/#sync-permissions).
 - **La beta è finita e il tuo server è sul piano Free.** Quando tutti i posti del tuo piano sono occupati, una lista fuori da quei posti rifiuta la spunta.
 
-  Una lista creata durante la beta fa eccezione: i suoi task si possono ancora spuntare. Vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work) e [Cosa conserva una lista della beta](/docs/beta/#what-a-beta-list-keeps).
+  Una lista creata durante la beta fa eccezione: i suoi task si possono ancora spuntare. Vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work) e [Cosa mantiene una lista della beta](/docs/beta/#what-a-beta-list-keeps).
 
 ### I pulsanti sotto la lista sono spenti
 
@@ -42,21 +42,29 @@ Con **Mantieni lo stato dopo la selezione** spento (come di default), scegli pri
 
 Se un task è diventato tuo invece di andare alle persone che avevi scelto, il menu era ancora vuoto quando hai scelto il task: con il menu vuoto, **Proprietario** dà il task a te. Per rimediare:
 
-1. Clicca **Proprietario** finché è rosso e scegli il task, per togliere il proprietario.
-2. Clicca **Proprietario** finché è blu, scegli le persone e conferma.
+1. Premi **Proprietario** finché è rosso e scegli il task, per rimuovere il proprietario.
+2. Premi **Proprietario** finché è blu, scegli le persone e conferma.
 3. Scegli di nuovo il task.
 
 ### Voglio dare un task a più persone
 
-Clicca **Proprietario** finché diventa blu. Nel menu sotto i pulsanti, con la scritta *Scegli un task nel menu in alto per prenderlo, o scegli a chi darlo*, scegli le persone. Conferma la scelta, poi scegli il task.
+Premi **Proprietario** finché diventa blu. Nel menu sotto i pulsanti, con la scritta *Scegli un task nel menu in alto per prenderlo, o scegli a chi darlo*, scegli le persone. Conferma la scelta, poi scegli il task.
 
 TTM crea un ruolo per quelle persone e lo imposta come proprietario. Nell'Activity, scegli le persone nel pannello del task: vedi [Proprietario](/docs/activity-list/#owner).
 
-È una funzione [Premium](/docs/premium/). Al bot serve il permesso *Gestire i ruoli*: un admin lo concede al ruolo del bot in *Impostazioni del server → Ruoli*, non su un canale. Vedi [Proprietario: una persona, un ruolo o più persone](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
+È una funzione [Premium](/docs/premium/). Al bot serve il permesso *Gestire i ruoli*: un amministratore lo concede al ruolo del bot in *Impostazioni del server → Ruoli*, non su un canale. Vedi [Proprietario: una persona, un ruolo o più persone](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
 ### Ho eliminato per sbaglio il messaggio della lista
 
-I dati della lista sono ancora in TTM e i suoi promemoria continuano ad arrivare. Esegui `/config lists` e premi il pulsante di quella lista finché diventa blu (**rigenera**). Poi premi **Applica** e conferma. TTM pubblica di nuovo la lista nel suo canale, con lo stesso contenuto e la stessa cronologia. Vedi [Rigenerare](/docs/config-lists/#regenerate).
+I dati della lista sono ancora in TTM e i suoi promemoria continuano ad arrivare. Esegui `/config lists` e premi il pulsante di quella lista finché diventa blu (**rigenera**). Poi premi **Applica** e conferma. TTM pubblica di nuovo la lista nel suo canale, con lo stesso contenuto e la stessa cronologia. Vedi [Rigenera](/docs/config-lists/#regenerate).
+
+### La lista è sparita e restano solo i pulsanti
+
+Qualcuno ha nascosto il contenuto della lista con la **×** che Discord mostra sul messaggio. Non si è perso niente: i dati della lista sono ancora in TTM e i suoi promemoria continuano ad arrivare.
+
+Premi un pulsante qualunque sotto il messaggio. Se hai *Gestire messaggi* sul canale, TTM risponde con il pulsante **Rigenera**. Premilo: TTM pubblica di nuovo la lista in fondo al canale e cancella il messaggio vuoto.
+
+Se non hai quel permesso, chiedi a un membro che ce l'ha. Un amministratore può farlo anche da `/config lists`: vedi [Rigenera](/docs/config-lists/#regenerate).
 
 ## Nell'Activity
 
@@ -67,7 +75,7 @@ Controlla questi punti, in quest'ordine:
 - **Il primo pulsante sotto la lista è ancora Clona lista.** La lista è stata pubblicata prima che arrivasse l'Activity: avrà il pulsante dell'Activity alla sua prossima modifica.
 - **Il pulsante dell'Activity è spento.** Una versione precedente di TTM ha lasciato la lista bloccata: vedi [I pulsanti sotto la lista sono spenti](#the-buttons-under-the-list-are-off).
 - **Il bot dice che ti serve *Usa attività*.** È un permesso di Discord sul canale e un amministratore del server te lo abilita in *Permessi* del canale.
-- **Il bot dice *Non vedo ancora l'Activity*.** La tua app Discord potrebbe non supportare l'Activity. Aggiornala oppure prova un altro dispositivo.
+- **Il bot dice *L'Activity non risulta ancora aperta*.** La tua app Discord potrebbe non supportare l'Activity. Aggiornala oppure prova un altro dispositivo.
 
 Vedi [Quando la lista non si apre](/docs/activity/#when-the-list-doesnt-open).
 
@@ -77,7 +85,7 @@ La home dell'Activity mostra solo le liste del canale da cui l'hai aperta. Per l
 
 ### La lista mostra solo Entra nell'Activity
 
-La lista è nell'[Activity](/docs/activity/) e finché è lì non si può modificare nel canale. Premi **Entra nell'Activity** per lavorarci insieme agli altri. Quando escono tutti, la lista torna nel canale con tutti i suoi pulsanti. Vedi [Unirsi agli altri](/docs/activity/#join-the-others).
+La lista è nell'[Activity](/docs/activity/) e finché è lì non si può modificare nel canale. Premi **Entra nell'Activity** per lavorarci insieme agli altri. Quando escono tutti, la lista torna nel canale con tutti i suoi pulsanti. Vedi [Unirti agli altri](/docs/activity/#join-the-others).
 
 ### Non riesco a spuntare un task nell'Activity
 
@@ -85,7 +93,7 @@ TTM ti dice perché. Di solito:
 
 - **Il task ha un proprietario.** Lo dice un fumetto sulla casella. La regola è la stessa del canale: vedi [Chi può spuntare un task](/docs/core-concepts/#who-can-tick-a-task).
 - **Qualcuno sta modificando quel task.** Toccando la sua casella vedi chi. Gli altri task restano liberi.
-- **Qualcuno sta modificando l'intera lista** con **Modifica la lista**. La riga sotto la lista dice chi e le caselle tornano quando ha finito. Vedi [Chi sta modificando cosa](/docs/activity-list/#who-is-editing-what).
+- **Qualcuno sta modificando l'intera lista** con **Modifica la lista**. La riga sotto la lista dice chi e le caselle tornano quando ha finito. Vedi [Chi sta modificando che cosa](/docs/activity-list/#who-is-editing-what).
 - **Il database non risponde.** Lo dice una striscia e la lista è in sola lettura finché non torna: vedi [Quando il database non risponde](/docs/activity/#when-the-database-isnt-responding).
 
 ### La lista impiega un po' a tornare dall'Activity
@@ -114,17 +122,17 @@ Dopo un ricaricamento, **Esci** ti porta ancora fuori dalla lista, ma per un bug
 - **Il ruolo proprietario è stato eliminato.** Il promemoria non viene inviato a nessuno. Scegli un altro proprietario per il task. Vedi [Promemoria a un ruolo](/docs/known-limits/#reminders-to-a-role).
 - **TTM non può scrivere nel canale della lista.** Vedi [I permessi che chiede TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
   - Un ruolo che TTM ha creato per più persone: ognuna riceve il promemoria con un messaggio diretto, con il motivo.
-  - Qualsiasi altro ruolo: il promemoria non viene consegnato finché un admin non concede il permesso.
-- **Il proprietario è stato tolto, o la lista è stata sigillata.** In questi casi il promemoria sparisce. Prima di togliere un proprietario il cui promemoria non è ancora scattato, TTM ti chiede di confermare. Vedi [Proprietari e tag](/docs/owners-and-tags/) e [Sigillare](/docs/config-lists/#seal).
+  - Qualsiasi altro ruolo: il promemoria non viene consegnato finché un amministratore non concede il permesso.
+- **Il proprietario è stato rimosso, o la lista è stata sigillata.** In questi casi il promemoria sparisce. Prima di rimuovere un proprietario il cui promemoria non è ancora scattato, TTM ti chiede di confermare. Vedi [Proprietari e tag](/docs/owners-and-tags/) e [Sigilla](/docs/config-lists/#seal).
 - **Il task è spuntato.** Completare un task ferma il suo promemoria e un task spuntato non ne può ricevere uno nuovo.
 
 ### Voglio un promemoria settimanale
 
-TTM non ha un'unità per le settimane, quindi una settimana è 7 giorni. Per prima cosa un admin attiva **Promemoria ricorrenti** in [`/config app`](/docs/configuration/#recurring-reminders) (una funzione [Premium](/docs/premium/)).
+TTM non ha un'unità per le settimane, quindi una settimana è 7 giorni. Per prima cosa un amministratore attiva **Promemoria ricorrenti** in [`/config app`](/docs/configuration/#recurring-reminders) (una funzione [Premium](/docs/premium/)).
 
 Nel canale:
 
-1. Clicca **Promemoria** finché diventa blu, scegli il task e invia la finestra **Quando**.
+1. Premi **Promemoria** finché diventa blu, scegli il task e invia la finestra **Quando**.
 2. Sulla scheda che compare, premi **Modifica ricorrenza**.
 3. Scegli **Ogni** 7 e **Unità** giorni e in **Quante volte, in tutto** il numero di settimane, per es. 4 per quattro settimane. Poi invia la finestra.
 4. Premi **Salva** sulla scheda.
@@ -141,18 +149,18 @@ Durante la beta non c'è nessun limite alle liste. Dopo, il piano Free ti lascia
 
 ### Chi può sigillare o eliminare una lista?
 
-Nel pannello **Altro** di una lista, **Sigilla** ed **Elimina** li vedono solo i membri con *Gestire messaggi* sul canale. In `/config lists` vale la regola di `/config`: di default, i membri con *Gestire Server*. Vedi [Cosa c'è dentro Altro](/docs/the-task-list/#whats-inside-more) e [Chi può aprire /config](/docs/config/#who-can-open-config).
+Nel pannello **Altro** di una lista, **Sigilla** ed **Elimina** li vedono solo i membri con *Gestire messaggi* sul canale. In `/config lists` vale la regola di `/config`: di default, i membri con *Gestire Server*. Vedi [Cosa c'è in Altro](/docs/the-task-list/#whats-inside-more) e [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 ### Non trovo il comando `/config`
 
-Di default, solo i membri con il permesso *Gestire Server* vedono `/config`. Un admin può aprirlo al tuo ruolo in *Impostazioni del server → Integrazioni → Team Tasks Manager*. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
+Di default, solo i membri con il permesso *Gestire Server* vedono `/config`. Un amministratore può aprirlo al tuo ruolo in *Impostazioni del server → Integrazioni → Team Tasks Manager*. Vedi [Chi può aprire /config](/docs/config/#who-can-open-config).
 
 ### Il bot dice che manca un permesso
 
 Ci sono due casi diversi:
 
 - **Al bot manca un permesso.** Il suo messaggio nomina il permesso e i passaggi per concederlo. Quando il bot non può scrivere nel canale della lista, il messaggio arriva solo a te e al massimo una volta all'ora. A cosa serve ogni permesso: [I permessi che chiede TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
-- **Tu non sei abilitato a usare una funzione.** Questa regola la imposta l'admin del server, non il bot. Vedi [Sincronizza permessi](/docs/configuration/#sync-permissions).
+- **Tu non sei abilitato a usare una funzione.** Questa regola la imposta l'amministratore del server, non il bot. Vedi [Sincronizza permessi](/docs/configuration/#sync-permissions).
 
 ---
 

@@ -2,7 +2,7 @@
 title: "Die Liste im Kanal"
 seoTitle: "Discord-Bot für Checklisten: die geteilte Aufgabenliste"
 description: "Die Nachricht der Liste in einem Discord-Kanal: das Abhak-Menü, die erste Button-Reihe, Mehr und was passiert, wenn zwei Personen sie gleichzeitig bearbeiten."
-fonte: b09222909135
+fonte: 8d34ca8e8ae3
 ---
 
 Sobald eine Liste existiert, zeigt TTM darunter ein **Abhak-Menü** und **zwei Reihen Buttons**. Fast nichts hier braucht einen Befehl: Du klickst einfach. Die erste Reihe wirkt auf die ganze Liste und wird hier erklärt. Die zweite wirkt auf eine einzelne Aufgabe: Siehe [Eine Aufgabe im Kanal bearbeiten](/docs/channel-tasks/).
@@ -41,12 +41,12 @@ Eine Gruppe abzuhaken oder den Haken wegzunehmen, macht dasselbe mit ihren Unter
 
 ## Reihe 1: wirkt auf die ganze Liste
 
-Diese Buttons berühren nie eine einzelne Aufgabe: Sie wirken auf die **ganze Liste**. Was jede Aktion tut, an beiden Orten: [Aktionen auf der Liste](/docs/list-actions/).
+Diese Buttons berühren nie eine einzelne Aufgabe: Sie wirken auf die **ganze Liste**. Was jede Aktion tut, an beiden Orten: [Listenaktionen](/docs/list-actions/).
 
 |  | Button | Was er tut |
 | :---: | :--- | :--- |
 | <img class="inline-ic" src="/icons/activity.png" alt="" /> | **Activity** | Öffnet die Liste in der Activity, einem Fenster in Discord, in dem du gemeinsam mit anderen daran arbeitest. Siehe [Die Activity](/docs/activity/). |
-| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Sammelbearbeitung** | Bearbeitet den Titel und die ganze Liste als Text, in einem Formular. Für den Besitzer, die Tags, die Erinnerung oder den Webhook einer einzelnen Aufgabe nutze die [zweite Reihe](#row-2--acts-on-a-single-task).
+| <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Sammelbearbeitung** | Bearbeitet den Titel und die ganze Liste als Text, in einem Formular. Für den Besitzer, die Tags, die Erinnerung oder den Webhook einer einzelnen Aufgabe nutze [Reihe 2](#row-2--acts-on-a-single-task).
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Liste bereinigen** | Entfernt nach einer Bestätigung jede erledigte Aufgabe. |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Alle wieder öffnen** | Setzt jede erledigte Aufgabe wieder auf offen. Du kannst auch ihre Erinnerungen auf ein neues Datum verschieben. |
 | <img class="inline-ic" src="/icons/other.png" alt="" /> | **Mehr** | Öffnet ein Panel mit den Aktionen, die du seltener brauchst, in drei Bereichen: **News**, die **Anleitung** in Discord und **Aktionen** (die Liste klonen, herunterladen, versiegeln oder löschen). Solange der Server eine ungeöffnete Neuigkeit hat, ist **Mehr** animiert. |
@@ -63,7 +63,7 @@ Lässt sich der Text nicht speichern, zeigt TTM ihn dir mit allen Problemen wied
 
 ### Liste bereinigen<img class="inline-ic" src="/icons/clean.png" alt="" />
 
-Ein Bestätigungsfenster sagt dir, wie viele Aufgaben gehen und was mit ihnen geht. Sende es ab, um zu bestätigen, oder schließe das Fenster, um abzubrechen. Was Bereinigen entfernt und was es behält: [Bereinigen](/docs/list-actions/#clean).
+Ein Bestätigungsfenster sagt dir, wie viele Aufgaben entfernt werden und was mit ihnen verloren geht. Sende es ab, um zu bestätigen, oder schließe das Fenster, um abzubrechen. Was Bereinigen entfernt und was es behält: [Bereinigen](/docs/list-actions/#clean).
 
 ### Alle wieder öffnen<img class="inline-ic" src="/icons/reopen.png" alt="" />
 

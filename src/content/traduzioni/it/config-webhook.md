@@ -38,7 +38,7 @@ Un webhook è in realtà una **coppia di azioni**, una per il completamento e un
 | Azione | Senza evento |
 | :--- | :--- |
 | **crea** | Imposta completamento e riapertura con la stessa configurazione. I token `{{state}}` e `{{when}}` distinguono i due eventi. |
-| **visualizza** | Le stampa entrambe. |
+| **visualizza** | Le mostra entrambe. |
 | **modifica** | Precompila dall'azione di completamento e le sovrascrive entrambe. |
 | **elimina** | Rimuove del tutto il webhook, con tutte le sue azioni. |
 
@@ -48,7 +48,7 @@ Un webhook nuovo non è ancora collegato a nessun task: vedi [Associare un webho
 
 Dentro l'URL, gli header e il body puoi inserire dei token `{{ }}`, che TTM sostituisce al momento dell'invio.
 
-Nel body un token va dentro una stringa JSON, fra virgolette. TTM esegue l'escape del valore, quindi un task con virgolette o un a capo invia comunque un JSON valido.
+Nel body un token va dentro una stringa JSON, tra virgolette. TTM esegue l'escape del valore, quindi un task con virgolette o un a capo invia comunque un JSON valido.
 
 Nell'URL ogni valore è codificato in percentuale: uno spazio diventa `%20`.
 
@@ -89,7 +89,7 @@ Di default solo i membri con il permesso *Gestire Server* possono usare `/config
 
 ### Premium
 
-I webhook sono **Premium**, sbloccati per ogni server durante la beta. Dopo la beta, nel piano Free i webhook che hai già restano e puoi ancora modificarli o eliminarli, ma non puoi crearne di nuovi: vedi [Cosa conserva una lista della beta](/docs/beta/#what-a-beta-list-keeps).
+I webhook sono **Premium**, sbloccati per ogni server durante la beta. Dopo la beta, nel piano Free i webhook che hai già restano e puoi ancora modificarli o eliminarli, ma non puoi crearne di nuovi: vedi [Cosa mantiene una lista della beta](/docs/beta/#what-a-beta-list-keeps).
 
 ### Numero di webhook
 

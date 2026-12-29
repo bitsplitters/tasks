@@ -1,7 +1,7 @@
 ---
 title: "Lista de listas no canal"
 description: "Uma mensagem que reúne listas de tarefas do servidor, até de outros canais, com quanto está feito em cada uma."
-fonte: 8100489f91a7
+fonte: e65f7639f2e0
 ---
 
 Uma equipe com muitas listas acaba perdendo elas de vista: cada uma vive no seu canal, e ninguém vê o quadro inteiro. Uma **lista de listas** é uma mensagem que reúne elas, sozinhas ou em grupos, com quanto está feito em cada uma. Cada linha leva você à lista dela com um clique. Na [Activity](/docs/activity-lists-of-lists/) você organiza ela arrastando as linhas.
@@ -11,7 +11,7 @@ Uma equipe com muitas listas acaba perdendo elas de vista: cada uma vive no seu 
 ## Criar uma
 
 <picture class="screen-steps" data-schermata="lists-create">
-  <img alt="O campo de mensagem do Discord com /criar-lista e a opção tipo a preencher. Acima, a descrição da opção, O que criar: uma lista de tarefas, a de sempre, ou uma lista de listas, e depois os dois valores dela, Lista de tarefas e Lista de listas. O ponteiro está em Lista de listas. Depois, com o comando enviado, o formulário Nova lista de listas como ele abre: Título, vazio, com a dica Por exemplo: Projeto Alfa; as regras das linhas; A lista de listas, vazio; Listas não usadas, que não é salvo, com as listas do servidor. Primeiro as três do canal, Torneio de sábado, Liga mensal e Prêmios e patrocinadores, depois Lista de teste e Rascunho, com · #staff depois do título. Cada linha é uma lista com o número dela depois de 📋, como - [Liga mensal](📋2)." />
+  <img alt="O campo de mensagem do Discord com /criar-lista e a opção tipo a preencher. Acima, a descrição da opção, O que criar: uma lista de tarefas ou uma lista de listas, e depois os dois valores dela, Lista de tarefas e Lista de listas. O ponteiro está em Lista de listas. Depois, com o comando enviado, o formulário Nova lista de listas como ele abre: Título, vazio, com a dica Por exemplo: Projeto Alfa; as regras das linhas; A lista de listas, vazio; Listas não usadas, que não é salvo, com as listas do servidor. Primeiro as três do canal, Torneio de sábado, Liga mensal e Prêmios e patrocinadores, depois Lista de teste e Rascunho, com · #staff depois do título. Cada linha é uma lista com o número dela depois de 📋, como - [Liga mensal](📋2)." />
 </picture>
 
 Use `/criar-lista` e coloque a opção **`tipo`** em **Lista de listas**. O formulário abre na hora, com três campos:
@@ -83,11 +83,11 @@ A mensagem também é redesenhada quando é criada, quando alguém salva **Edita
 
 No canal **Editar** continua aceso mesmo enquanto outra pessoa está editando: veja [Editar e excluir](#editing-and-deleting). Na Activity uma pessoa por vez a organiza: veja [Quem está editando](/docs/activity-lists-of-lists/#who-is-editing).
 
-**Excluir**, em **Mais**, pede uma confirmação e depois tira a mensagem e a lista de listas. As listas reunidas ficam intactas nos seus canais.
+**Excluir**, em **Mais**, pede uma confirmação e depois remove a mensagem e a lista de listas. As listas reunidas ficam intactas nos seus canais.
 
 ## Em /config lists
 
-As listas de listas vêm primeiro em `/config lists`, por título, com **📋 lista de listas** ao lado do canal. **Regenerar** publica a mensagem de novo no fim do canal dela, desenhada a partir do TTM, e tira a antiga se ela ainda existir. **Excluir** funciona como numa lista de tarefas, sozinha ou com outras.
+As listas de listas vêm primeiro em `/config lists`, por título, com **📋 lista de listas** ao lado do canal. **Regenerar** publica a mensagem de novo no fim do canal dela, desenhada a partir do TTM, e remove a antiga se ela ainda existir. **Excluir** funciona como numa lista de tarefas, sozinha ou com outras.
 
 ## Limites e casos particulares
 

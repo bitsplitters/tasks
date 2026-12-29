@@ -33,7 +33,7 @@ Avec **`fichier`**, joins le fichier `.txt` que te donne **Télécharger** sur u
 
 La liste revient avec ses tâches et leur état, ses propriétaires, ses tags, ses rappels et ses webhooks. Comme toute nouvelle liste, elle demande une place libre dans ton offre (voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work)).
 
-→ Voir [Réutiliser une liste n'importe où](/docs/tips/#reuse-a-list-anywhere).
+→ Voir [Réutiliser une liste partout](/docs/tips/#reuse-a-list-anywhere).
 
 ## `/help`
 

@@ -6,7 +6,7 @@ fonte: f057708c0470
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
 
-Sotto la lista una riga aiuta chi è nuovo: *Non sai da dove partire? Tocca una casella per spuntare un task, il suo testo per il resto.* Segue i [Suggerimenti](/docs/configuration/#tips) del server, come nel canale.
+Sotto la lista una riga aiuta chi è nuovo: *Non sai da dove partire? Tocca la casella di un task per spuntarlo o il suo testo per modificarlo.* Segue i [Suggerimenti](/docs/configuration/#tips) del server, come nel canale.
 
 ## La prima riga
 
@@ -18,7 +18,7 @@ Questi pulsanti agiscono sull'intera lista.
 | <img class="inline-ic" src="/icons/edit.png" alt="" /> | **Modifica la lista** | Il titolo e l'intera lista come testo: vedi [Modifica la lista](#edit-the-list). |
 | <img class="inline-ic" src="/icons/clean.png" alt="" /> | **Pulisci la lista** | Rimuove i task completati: vedi [Pulisci la lista e Riapri tutti](#clean-the-list-and-reopen-all). |
 | <img class="inline-ic" src="/icons/reopen.png" alt="" /> | **Riapri tutti** | Riporta da fare i task completati; **Nuova data** sposta i loro promemoria. |
-| <img class="inline-ic" src="/icons/back.png" alt="" /> | **Esci** | Riporta la lista nel canale: vedi [Tornare al canale](/docs/activity/#back-to-the-channel). |
+| <img class="inline-ic" src="/icons/back.png" alt="" /> | **Esci** | Riporta la lista nel canale: vedi [Tornare nel canale](/docs/activity/#back-to-the-channel). |
 
 Sopra la riga, **Home** ti porta alla [home del canale](/docs/activity/#the-home-of-the-channel), **News** <img class="inline-ic" src="/icons/news.png" alt="" /> apre l'ultima news di TTM e l'ingranaggio apre [le tue impostazioni](/docs/activity/#your-settings). Clona, Download, Sigilla ed Elimina non sono qui: [restano nel canale](/docs/activity/#what-stays-in-the-channel).
 
@@ -32,11 +32,11 @@ Sopra la riga, **Home** ti porta alla [home del canale](/docs/activity/#the-home
   <img alt="La lista nell'Activity, col puntatore sul testo del task 4, Trasmettere la finale. Poi il pannello di quel task con Promemoria blu: un avviso dice che salvando diventerai il proprietario, perché il task non ne ha uno. Sotto ci sono la data e l'ora a dieci minuti da adesso, il fuso orario di Roma e Salva." />
 </picture>
 
-**Tocca il testo di un task** per aprire il suo pannello, intitolato *Scegli che cosa cambiare nel task …*. Ha i pulsanti della seconda riga del canale, **Trillo**, **Proprietario**, **Tag**, **Promemoria** e **Webhook**, più **Contenuto**, che c'è solo qui: nel canale il testo di un task si cambia o si toglie da **Aggiornamento in blocco**. Il **Trillo** è un tocco, spiegato sotto; ognuno degli altri passa per tre colori:
+**Tocca il testo di un task** per aprire il suo pannello, intitolato *Scegli che cosa cambiare nel task …*. Ha i pulsanti della seconda riga del canale, **Trillo**, **Proprietario**, **Tag**, **Promemoria** e **Webhook**, più **Contenuto**, che c'è solo qui: nel canale il testo di un task si cambia o si rimuove da **Aggiornamento in blocco**. Il **Trillo** è un tocco, spiegato sotto; ognuno degli altri passa per tre colori:
 
 - <span class="c-grey">Grigio</span>: spento.
 - <span class="c-blue">Blu</span>: modifica e il pannello mostra i campi e **Salva**.
-- <span class="c-red">Rosso</span>: elimina e il pannello mostra **Elimina**. Su un task che non ha niente da eliminare, la frase in alto lo dice, per esempio *Questo task non ha un proprietario* e **Elimina** resta spento.
+- <span class="c-red">Rosso</span>: elimina e il pannello mostra **Elimina**. Su un task che non ha niente da eliminare, la frase in alto lo dice, per esempio *Questo task non ha un proprietario*, e **Elimina** resta spento.
 
 Un terzo tocco rende di nuovo grigio il pulsante. Non succede niente finché non tocchi **Salva** o **Elimina**. Dopo un'azione il pannello resta sullo stesso task, con i pulsanti grigi, pronto per la modifica successiva. Si chiude con **Chiudi**, con un tocco fuori dal pannello o da solo dopo 30 secondi senza attività.
 
@@ -44,7 +44,7 @@ Mentre il pannello è aperto, il task è bloccato per gli altri: vedi [Chi sta m
 
 ## Trillo<img class="inline-ic" src="/icons/nudge.png" alt="" />
 
-**Toccalo** per ricordare subito al proprietario che quel task è ancora da fare: TTM manda nel canale della lista un messaggio che lo menziona, con il task. Non c'è un secondo colore e non c'è niente da salvare: il pannello dice *Trillo mandato* e il task resta com'era. A differenza delle altre modifiche, le cui menzioni arrivano con il riepilogo a fine sessione, un trillo parte subito.
+**Toccalo** per ricordare subito al proprietario che quel task è ancora da fare: TTM invia nel canale della lista un messaggio che lo menziona, con il task. Non c'è un secondo colore e non c'è niente da salvare: il pannello dice *Trillo inviato* e il task resta com'era. A differenza delle altre modifiche, le cui menzioni arrivano con il riepilogo a fine sessione, un trillo parte subito.
 
 ## Contenuto<img class="inline-ic" src="/icons/task.png" alt="" />
 
@@ -59,10 +59,10 @@ Mentre il pannello è aperto, il task è bloccato per gli altri: vedi [Chi sta m
 ## Proprietario<img class="inline-ic" src="/icons/owner.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-owner">
-  <img alt="Il pannello del task 4, Trasmettere la finale, col puntatore su Proprietario, il terzo pulsante. Poi Proprietario è blu: il task non ha un proprietario, quindi Sam (tu) è già scelto. Sotto ci sono la ricerca fra persone e ruoli, poi Mia da aggiungere, in Ora nell'Activity. Salva è già acceso." />
+  <img alt="Il pannello del task 4, Trasmettere la finale, col puntatore su Proprietario, il terzo pulsante. Poi Proprietario è blu: il task non ha un proprietario, quindi Sam (tu) è già scelto. Sotto ci sono la ricerca tra persone e ruoli, poi Mia da aggiungere, in Ora nell'Activity. Salva è già acceso." />
 </picture>
 
-**Blu** mostra una ricerca tra le persone e i ruoli del server, con chi è nell'Activity per primo. Tocca un nome per aggiungerlo, toccalo di nuovo per toglierlo, poi **Salva**. Togli ogni nome e **Salva** rimuove il proprietario, come fa **Rosso**.
+**Blu** mostra una ricerca tra le persone e i ruoli del server, con chi è nell'Activity per primo. Tocca un nome per aggiungerlo, toccalo di nuovo per rimuoverlo, poi **Salva**. Se rimuovi ogni nome, **Salva** rimuove il proprietario, come fa **Rosso**.
 
 **Per prendere un task** senza proprietario, premi **Proprietario** finché diventa blu: il tuo nome è già scelto, quindi **Salva** rende tuo il task.
 
@@ -78,7 +78,7 @@ Più persone su un task richiedono Premium: vedi [Premium](#premium).
   <img alt="Il task 4, Trasmettere la finale, ha i tag @Coach e @Mia; il puntatore è su Tag, il quarto pulsante del suo pannello. Poi Tag è blu: @Coach e Mia sono già scelti, Sam (tu) è aggiunto dopo di loro. Così Salva, già acceso, ti tagga." />
 </picture>
 
-**Blu** mostra i tag che il task ha adesso, già scelti. Aggiungi e togli persone o ruoli dalla ricerca, fino a 25, poi **Salva**: il task riceve esattamente l'insieme che vedi. Non c'è una modalità di sovrascrittura né la modifica in tempo reale: parti sempre dai tag attuali.
+**Blu** mostra i tag che il task ha adesso, già scelti. Aggiungi e rimuovi persone o ruoli dalla ricerca, fino a 25, poi **Salva**: il task riceve esattamente l'insieme che vedi. Non c'è una modalità di sovrascrittura né la modifica in tempo reale: parti sempre dai tag attuali.
 
 **Per taggarti**, premi **Tag** finché diventa blu: se il tuo tag non c'è, il tuo nome è già aggiunto dopo gli altri, quindi **Salva** ti tagga. Per taggare invece qualcun altro, tocca il suo nome: prende il posto del tuo. Se intanto qualcuno cambia i tag, **Salva** aggiunge il tuo ai tag nuovi.
 
@@ -115,7 +115,7 @@ I webhook sono una funzione [Premium](/docs/premium/).
 
 **Blu** elenca i webhook del server per nome, ciascuno con il momento in cui scatta: *al completamento*, *alla riapertura* o *sempre*. L'indirizzo non compare mai. Scegline uno, poi **Salva**.
 
-**Rosso** toglie il webhook dal task.
+**Rosso** rimuove il webhook dal task.
 
 ## Modifica la lista<img class="inline-ic" src="/icons/edit.png" alt="" />
 
@@ -130,13 +130,13 @@ Una riga sotto il testo spiega come aggiungere qualcuno di nuovo e rimanda a [Mo
 ## Pulisci la lista<img class="inline-ic" src="/icons/clean.png" alt="" /> e Riapri tutti<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
-  <img alt="La lista con due task spuntati, 1 Prenotare i canali vocali e 2.1 Raccogliere le iscrizioni. Il puntatore è su Pulisci la lista, il terzo pulsante della prima riga. Poi la finestra Pulisci la lista: Tolgo i 2 task completati di Torneo del sabato? Sotto: Nel riepilogo di fine sessione resta quanti task hai tolto. In fondo ci sono Annulla e Pulisci, in rosso." />
+  <img alt="La lista con due task spuntati, 1 Prenotare i canali vocali e 2.1 Raccogliere le iscrizioni. Il puntatore è su Pulisci la lista, il terzo pulsante della prima riga. Poi la finestra Pulisci la lista: Rimuovere i 2 task completati di Torneo del sabato? Sotto: Il riepilogo di fine sessione riporterà il numero di task rimossi. In fondo ci sono Annulla e Pulisci, in rosso." />
 </picture>
 
-**Pulisci la lista** ti chiede prima di confermare. Il riepilogo di fine sessione registra quanti task hai tolto. Se nessun task è completato, o se lo sono tutti, lo dice e non cambia niente.
+**Pulisci la lista** ti chiede prima di confermare. Il riepilogo di fine sessione registra quanti task hai rimosso. Se nessun task è completato, o se lo sono tutti, lo dice e non cambia niente.
 
 <picture class="screen-steps" data-schermata="activity-reopen">
-  <img alt="Tutti i task della lista sono spuntati e la barra verde è piena; Trasmettere la finale ha anche un promemoria. Il puntatore è su Riapri tutti, il quarto pulsante della prima riga. Poi la finestra Riapri tutti: Riapro i 6 task completati di Torneo del sabato? Tutti i task tornano da fare: quelli con un webhook lo chiamano. Una nota spiega Nuova data, che sposta anche i promemoria. In fondo ci sono Annulla, Nuova data e Riapri." />
+  <img alt="Tutti i task della lista sono spuntati e la barra verde è piena; Trasmettere la finale ha anche un promemoria. Il puntatore è su Riapri tutti, il quarto pulsante della prima riga. Poi la finestra Riapri tutti: Riaprire i 6 task completati di Torneo del sabato? Tutti i task tornano da fare e i webhook collegati verranno chiamati. Una nota spiega Nuova data, che sposta anche i promemoria. In fondo ci sono Annulla, Nuova data e Riapri." />
 </picture>
 
 **Riapri tutti** ti chiede conferma ogni volta. **Nuova data**, nella stessa finestra, sposta i promemoria dei task che riapri. Riaprire fa scattare i webhook di riapertura dei task che riapri. Che cosa cambiano entrambe le azioni: [Azioni sulla lista](/docs/list-actions/).
@@ -149,7 +149,7 @@ Quando una spunta viene rifiutata, un fumetto sulla casella ti dice perché: un 
 
 ### Chi può ricevere un Trillo
 
-Serve un task con un proprietario, non ancora completato: senza, il pannello lo dice e non manda niente. Un task tuo non riceve un trillo, perché serve a ricordare qualcosa a qualcun altro: lì il pulsante è grigio, anche quando sei fra le persone di un ruolo creato da TTM. La stessa persona può riceverne uno ogni 30 minuti in una lista, come nel canale: vedi [Trillo](/docs/channel-tasks/#nudge).
+Serve un task con un proprietario, non ancora completato: senza, il pannello lo dice e non invia niente. Un task tuo non riceve un trillo, perché serve a ricordare qualcosa a qualcun altro: lì il pulsante è grigio, anche quando sei tra le persone di un ruolo creato da TTM. La stessa persona può riceverne uno ogni 30 minuti in una lista, come nel canale: vedi [Trillo](/docs/channel-tasks/#nudge).
 
 ### Premium
 
@@ -184,7 +184,7 @@ Due persone non cambiano mai la stessa cosa nello stesso momento:
 - Mentre qualcuno cambia un task, **Modifica la lista**, **Pulisci la lista** e **Riapri tutti** aspettano e dicono chi stanno aspettando.
 - **Modifica la lista** blocca l'intera lista: le caselle tornano quando ha finito.
 
-Una modifica lasciata ferma per 20 secondi chiede *Sei ancora lì? Fra 10 secondi la modifica si chiude*; a 30 si chiude e ciò che non è stato salvato va perso. La lettura non ha limiti di tempo.
+Una modifica lasciata ferma per 20 secondi chiede *Nessuna attività rilevata: la modifica si chiuderà tra 10 secondi*; a 30 si chiude e ciò che non è stato salvato va perso. La lettura non ha limiti di tempo.
 
 Se qualcuno cambia la stessa cosa subito prima che tu salvi, scegli tu: **Sovrascrivi**, che salva la tua modifica e perde la sua; **Ricarica**, con il tuo testo conservato sotto per copiarlo; oppure **Annulla**.
 

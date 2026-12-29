@@ -2,7 +2,7 @@
 title: "Die Activity"
 seoTitle: "Eine To-do-Liste als Discord-Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: 78aa7cb8b30b
+fonte: 2262b708d6ba
 ---
 
 Die **Activity** öffnet eine Liste in einem Fenster innerhalb von Discord, am Desktop und auf dem Handy. Mehrere Personen arbeiten gleichzeitig daran, an derselben Aufgabe immer nur eine, und sehen jede Änderung live. Wenn die letzte Person geht, kommt die Liste mit einer Zusammenfassung der Änderungen in ihren Kanal zurück. Sie spricht deine Discord-Sprache, wenn TTM sie kann, sonst Englisch.
@@ -86,12 +86,14 @@ Ein Admin kann eine Liste in der Activity trotzdem über [`/config lists`](/docs
 ## Deine Einstellungen
 
 <picture class="screen-steps" data-schermata="activity-settings">
-  <img alt="Die Liste in der Activity, mit dem Zeiger auf dem Zahnrad, oben rechts. Dann das Fenster Einstellungen. Unter Für dich, überall steht Zeitzone auf der Zeitzone von Rom, UTC+1, mit Von dir gewählt: Sie gilt auch im Kanal und auf jedem Server, daneben Meine Zeitzone entfernen. Unter Auf diesem Gerät stehen Textgröße und Design auf Wie Discord, Zeilen mit Abstand ist aus, dann Nur für dich, auf diesem Gerät. Unten Schließen." />
+  <img alt="Die Liste in der Activity, mit dem Zeiger auf dem Zahnrad, oben rechts. Dann das Fenster Einstellungen. Unter Für dich, überall steht Zeitzone auf der Zeitzone von Rom, UTC+1, mit Von dir gewählt: Sie gilt auch im Kanal und auf jedem Server, daneben Meine Zeitzone entfernen. Unter Auf diesem Gerät stehen Textgröße und Design auf Wie Discord, Zeilen mit Abstand ist aus, ebenso Auf diesem Gerät merken, mit dem Grund, warum TTM danach fragt, dann Nur für dich, auf diesem Gerät. Unten Schließen." />
 </picture>
 
 Das Zahnrad oben rechts hat zwei Gruppen. Unter **Für dich, überall** ist **Zeitzone** deine Zeitzone, dieselbe wie bei [/my timezone](/docs/my-timezone/): TTM schlägt sie dir im Kanal und auch auf jedem Server vor, und **Meine Zeitzone entfernen** vergisst sie.
 
 Unter **Auf diesem Gerät** gelten **Textgröße**, **Design** und **Zeilen mit Abstand**, mehr Platz zum Tippen auf dem Handy, nur für dich und auf diesem Gerät.
+
+**Auf diesem Gerät merken** ist aus, bis du es einschaltest. Bei jedem Öffnen fordert die Activity bei Discord die Autorisierung an, die deine Identität bestätigt. Wenn du diese Option aktivierst, wird die Autorisierung höchstens 7 Tage lang auf deinem Gerät gespeichert und die Activity öffnet sich schneller: am Handy in etwa 1 Sekunde statt 5. Die Activity fragt dich einmal, unten auf der Startseite oder unter der Liste. Du kannst die Option hier jederzeit deaktivieren: Die gespeicherte Autorisierung wird dann sofort gelöscht.
 
 ## Grenzen und Sonderfälle
 
@@ -101,14 +103,14 @@ Verbindet sich das Fenster nicht innerhalb von 30 Sekunden, warnt dich TTM, und 
 
 Der Button folgt den Regeln der restlichen Liste, etwa den [synchronisierten Berechtigungen](/docs/configuration/#sync-permissions) in `/config app`. TTM lehnt auch ab, in einer Nachricht, die nur du siehst:
 
-- ohne die Discord-Berechtigung *Aktivitäten verwenden* im Kanal, die ein Administrator in den *Berechtigungen* des Kanals gewährt;
+- ohne die Discord-Berechtigung *Aktivitäten verwenden* im Kanal, die ein Admin in den *Berechtigungen* des Kanals gewährt;
 - solange die Datenbank nicht antwortet;
 - wo Discord die Activity in deiner Region nicht anbietet: Die Liste funktioniert weiter im Kanal;
 - wenn dein Tarif keinen freien Platz hat: siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work).
 
 ### Andere einladen
 
-Dafür braucht es die Discord-Berechtigung *Einladung erstellen* im Kanal: Fehlt sie, sagt dir TTM das am Button und wie ein Administrator sie gewährt.
+Dafür braucht es die Discord-Berechtigung *Einladung erstellen* im Kanal: Fehlt sie, sagt dir TTM das am Button und wie ein Admin sie gewährt.
 
 ### Welche Listen die Startseite zeigt
 

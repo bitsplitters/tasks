@@ -21,7 +21,7 @@ The settings apply to the lists in the channel and in the [Activity](/docs/activ
 
 ## Tips
 
-The first group of the panel is a button that shows whether tips are on: green with **On** when they are, grey with **Off** when they aren't. Click it to switch them. Tips count in the channel and in the Activity.
+The first group of the panel is a button that shows whether tips are on: green with **On** when they are, grey with **Off** when they aren't. Press it to switch them. Tips count in the channel and in the Activity.
 
 Tips are help for whoever is new to TTM, in four places:
 
@@ -151,11 +151,11 @@ Recurring reminders are a [Premium](#premium) feature: see Premium at the bottom
 
 Sets the time zone your team works in. Members can still use their own for reminders: until they choose one, TTM proposes the zone of their Discord language, and this one only when their language is spoken across several zones, such as English (US). See [Your time zone](/docs/reminders/#your-time-zone).
 
-Click the button, then paste an official zone name — look it up on the **[time zone map](https://timezones.bitsplitters.app)**.
+Press the button, then paste an official zone name — look it up on the **[time zone map](https://timezones.bitsplitters.app)**.
 
 ## Sync permissions
 
-By default, Discord's integration permissions only hide *commands* — the generated buttons and lists stay usable by everyone. Click **Load permissions** to extend your permission rules to those components too. After syncing, **users who aren't allowed see the list as read-only**.
+By default, Discord's integration permissions only hide *commands* — the generated buttons and lists stay usable by everyone. Press **Load permissions** to extend your permission rules to those components too. After syncing, **users who aren't allowed see the list as read-only**.
 
 Define the rules in *Server Settings → Integrations → Team Tasks Manager*, then sync. Channel restrictions are honoured as well: if a channel is off-limits for a user, the lists living there are read-only for them. The **Activity** button under the list follows the same rules: see [When the list doesn't open](/docs/activity/#when-the-list-doesnt-open).
 
@@ -177,7 +177,7 @@ With **Next to each list**, lists in voice channels have no history thread, beca
 
 When you choose it, TTM checks its permissions there: *View channel*, *Create public threads* and *Manage webhooks*. It also needs one of the channel's webhooks, and Discord allows 15 per channel. The lists' channels no longer need the two permissions of the threads: see [The permissions TTM asks for](/docs/core-concepts/#the-permissions-ttm-asks-for).
 
-If the channel is deleted later, or TTM loses a permission there, the actions on the lists keep working, but they aren't recorded. The history doesn't go back next to the lists by itself: an administrator chooses another channel, or fixes the permission. Until then, the history group of the panel says what's missing. TTM also posts a warning in the history channel, at most once an hour; when it can't post there, it tells whoever acts on a list, in a message only they can see. The actions missed meanwhile aren't recovered.
+If the channel is deleted later, or TTM loses a permission there, the actions on the lists keep working, but they aren't recorded. The history doesn't go back next to the lists by itself: an admin chooses another channel, or fixes the permission. Until then, the history group of the panel says what's missing. TTM also posts a warning in the history channel, at most once an hour; when it can't post there, it tells whoever acts on a list, in a message only they can see. The actions missed meanwhile aren't recovered.
 
 **Seal** and **Delete** write their last line in the list's thread, wherever it is: they don't move it.
 

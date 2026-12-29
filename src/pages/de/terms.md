@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "Nutzungsbedingungen"
 description: "Die Bedingungen, die die Nutzung des Discord-Bots Team Tasks Manager regeln."
-updated: "Zuletzt aktualisiert: 24. November 2026"
-fonte: 8dfbc8dcd850
+updated: "Zuletzt aktualisiert: 29. Dezember 2026"
+fonte: b72775d4018a
 ---
 
 Diese Nutzungsbedingungen („Bedingungen“) regeln deine Nutzung des Discord-Bots **Team Tasks Manager** („TTM“, „der Bot“, „der Dienst“), bereitgestellt von bitsplitters („wir“, „uns“). Wenn du den Bot zu einem Discord-Server hinzufügst oder nutzt, akzeptierst du diese Bedingungen. Wenn du sie nicht akzeptierst, nutze den Bot nicht.
@@ -35,7 +35,7 @@ Die Webhook-Funktion sendet HTTP-Anfragen an Endpunkte, die **du** konfigurierst
 
 ## 6. Verfügbarkeit und „wie besehen“
 
-Der Bot wird **„wie besehen“ und „wie verfügbar“** bereitgestellt, ohne Gewährleistung jeglicher Art. Wir garantieren keine unterbrechungsfreie Verfügbarkeit, und wir dürfen den Dienst jederzeit ändern, aussetzen oder (ganz oder teilweise) einstellen.
+Der Bot wird **„wie besehen“ und „wie verfügbar“** bereitgestellt, ohne Gewährleistung jeglicher Art. Wir garantieren keine unterbrechungsfreie Verfügbarkeit, und wir dürfen den Dienst jederzeit ändern, aussetzen oder (ganz oder teilweise) einstellen. Wenn du Verbraucher bist, nimmt dir das nicht die Rechte, die dir das zwingende Verbraucherrecht gibt, einschließlich der Rechte bei digitalen Dienstleistungen.
 
 Den Dienst einzustellen heißt, das Projekt zu schließen, nicht, jemanden zum Bezahlen zu drängen. Der Free-Tarif, der auf den Seiten [Beta](/docs/beta/) und [Premium](/docs/premium/) beschrieben ist, wird nicht abgeschaltet, eingeschränkt oder unbrauchbar gemacht, um dich zu einem kostenpflichtigen Tarif zu bewegen. Wenn wir je beschließen, den Dienst zu schließen, kündigen wir das vorher auf dieser Website und auf unserem [Discord-Server](/docs/community/) an, damit du Zeit hast, deine Listen mitzunehmen: Der Button **Herunterladen** exportiert jede Liste als Datei, die `/liste-erstellen` importieren kann, auch in eine Kopie von TTM, die du selbst betreibst.
 

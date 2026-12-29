@@ -27,7 +27,7 @@ These actions work on the **whole list**, never on a single task. Two of them ex
 
 **Clean** removes every completed task, subtasks included, and renumbers the tasks that stay. A group that isn't completed stays, even when some of its subtasks go.
 
-First, a confirmation tells you how many tasks will go, and what goes with them. They go **for good**, with their reminders and tags, if they have any.
+First, a confirmation tells you how many tasks will be removed, and what is lost with them. They are removed **for good**, with their reminders and tags, if they have any.
 
 ## Reopen all<img class="inline-ic" src="/icons/reopen.png" alt="" />
 

@@ -1,7 +1,7 @@
 ---
 title: "Listenaktionen"
 description: "Bereinigen, Alle wieder öffnen, Klonen, Herunterladen, Versiegeln und Löschen — was jede Aktion mit der ganzen Liste macht und wo du sie findest."
-fonte: 8156d2e0c3e5
+fonte: 184399e196eb
 ---
 
 Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zwei gibt es an beiden Orten, die anderen nur im Kanal.
@@ -20,12 +20,12 @@ Diese Aktionen wirken auf die **ganze Liste**, nie auf eine einzelne Aufgabe. Zw
 ## Bereinigen<img class="inline-ic" src="/icons/clean.png" alt="" />
 
 <picture class="screen-steps" data-schermata="action-clean">
-  <img alt="Die Liste mit zwei abgehakten Aufgaben, 1 Die Sprachkanäle buchen und 2.1 Die Anmeldungen sammeln. Der Zeiger steht auf Liste bereinigen, dem dritten Button unter der Liste. Dann das Fenster zur Bestätigung, Liste bereinigen: Soll ich die 2 erledigten Aufgaben aus Samstagsturnier entfernen?" />
+  <img alt="Die Liste mit zwei abgehakten Aufgaben, 1 Die Sprachkanäle buchen und 2.1 Die Anmeldungen sammeln. Der Zeiger steht auf Liste bereinigen, dem dritten Button unter der Liste. Dann das Fenster zur Bestätigung, Liste bereinigen: Die 2 erledigten Aufgaben aus Samstagsturnier entfernen?" />
 </picture>
 
 **Liste bereinigen** entfernt jede erledigte Aufgabe, Unteraufgaben eingeschlossen, und nummeriert die verbleibenden Aufgaben neu. Eine Gruppe, die nicht erledigt ist, bleibt bestehen, auch wenn einige ihrer Unteraufgaben verschwinden.
 
-Zuerst sagt dir eine Bestätigung, wie viele Aufgaben verschwinden und was mit ihnen geht. Sie verschwinden **endgültig**, samt ihren Erinnerungen und Tags, falls sie welche haben.
+Zuerst sagt dir eine Bestätigung, wie viele Aufgaben entfernt werden und was mit ihnen verloren geht. Sie werden **endgültig** entfernt, samt ihren Erinnerungen und Tags, falls sie welche haben.
 
 ## Alle wieder öffnen<img class="inline-ic" src="/icons/reopen.png" alt="" />
 

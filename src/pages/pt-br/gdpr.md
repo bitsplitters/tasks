@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "GDPR e seus direitos sobre os dados"
 description: "Como o Team Tasks Manager cumpre o Regulamento Geral sobre a Proteção de Dados da União Europeia."
-updated: "Última atualização: 1º de dezembro de 2026"
-fonte: a9b8db6b9246
+updated: "Última atualização: 29 de dezembro de 2026"
+fonte: a779bf139b90
 ---
 
 Como a **bitsplitters** opera na União Europeia, o uso do **Team Tasks Manager** (“TTM”) está sujeito ao **Regulamento Geral sobre a Proteção de Dados (GDPR)**. Esta página explica a base legal do tratamento e os direitos que você tem. Ela complementa a nossa [Política de Privacidade](/pt-br/privacy/), que lista exatamente quais dados tratamos.
@@ -15,6 +15,7 @@ Como a **bitsplitters** opera na União Europeia, o uso do **Team Tasks Manager*
 ## Base legal do tratamento (art. 6 do GDPR)
 
 - **Execução do serviço (art. 6(1)(b))** — para você, quando adiciona o bot ou o usa. A maior parte dos dados (IDs do Discord, conteúdo das tarefas, lembretes, configuração, webhooks, o login na [Activity](/pt-br/privacy/#a-activity) e seus registros) é tratada porque é necessária para fornecer as funcionalidades que você pede.
+- **Consentimento (art. 6(1)(a))** — para o acesso que o Discord dá à [Activity](/pt-br/privacy/#a-activity), guardado no seu dispositivo só se você ativar **Lembrar de mim neste dispositivo**. Você o retira ao desativá-lo.
 - **Interesse legítimo (art. 6(1)(f))** — para as pessoas que aparecem em uma lista sem usar o bot, por exemplo um proprietário escolhido por outra pessoa ou um membro mencionado em uma tarefa. O interesse é o da equipe: organizar o próprio trabalho no próprio servidor. Essas pessoas podem se opor e podem pedir aos administradores do servidor que as removam.
 - **Interesse legítimo (art. 6(1)(f))** — também para manter o bot confiável e seguro: estatísticas de uso, logs técnicos, relatórios de erro e backups. A mesma base cobre o nosso servidor da comunidade, com a moderação e os tickets de suporte (veja [Nosso servidor da comunidade](/pt-br/privacy/#nosso-servidor-da-comunidade)), e os nossos sites (veja [Nossos sites](/pt-br/privacy/#nossos-sites)). Ponderamos esses interesses em relação aos seus direitos, e você pode se opor a qualquer um deles.
 - **Obrigação legal (art. 6(1)(c))** — para responder às suas solicitações de exercício de direitos e às suas denúncias de conteúdo ilegal (Lei de Serviços Digitais da UE). Os demais e-mails respondemos como parte do serviço ou com base no nosso legítimo interesse em responder.
@@ -33,7 +34,7 @@ Pelo GDPR, você tem o direito de:
 - **Oposição** — opor-se ao tratamento baseado em interesse legítimo.
 - **Retirar o consentimento** — quando o tratamento se baseia em consentimento, retirá-lo a qualquer momento.
 
-Boa parte dos seus dados também está diretamente sob o seu controle dentro do Discord: editar ou excluir tarefas, lembretes, webhooks e configuração os remove; **excluir uma lista** (o botão *Excluir lista* no painel *Mais* dela, ou `/config lists`) remove essa lista com suas tarefas, lembretes e histórico; **selá-la** (*Selar lista*, no mesmo painel) faz o mesmo, mas deixa a mensagem dela no canal; e **remover o bot de um servidor** exclui as listas, tarefas, lembretes, webhooks e histórico que ele guarda, e os registros dos cargos que criou para tarefas com vários proprietários (os cargos ficam no servidor). Alguns registros no nível do servidor são mantidos: veja [Retenção](/pt-br/privacy/#retenção) na Política de Privacidade para a lista exata e para os dados armazenados junto ao seu ID de usuário do Discord (seu fuso horário pessoal, seu canal de mensagens diretas com o bot, se você aprendeu a segunda linha e as novidades que você leu), que a remoção do bot não toca e que excluímos a pedido. O fuso horário pessoal você também pode excluir sozinho, com **Remover meu fuso** em `/my timezone` ou na engrenagem da Activity.
+Boa parte dos seus dados também está diretamente sob o seu controle dentro do Discord: editar ou excluir tarefas, lembretes, webhooks e configuração os remove; **excluir uma lista** (o botão *Excluir lista* no painel *Mais* dela, ou `/config lists`) remove essa lista com suas tarefas, lembretes e histórico; **selá-la** (*Selar lista*, no mesmo painel) faz o mesmo, mas deixa a mensagem dela no canal; e **remover o bot de um servidor** exclui as listas, listas de listas, tarefas, lembretes, webhooks e histórico que ele guarda, e os registros dos cargos que criou para tarefas com vários proprietários (os cargos ficam no servidor). Alguns registros no nível do servidor são mantidos: veja [Retenção](/pt-br/privacy/#retenção) na Política de Privacidade para a lista exata e para os dados armazenados junto ao seu ID de usuário do Discord (seu fuso horário pessoal, seu canal de mensagens diretas com o bot, se você aprendeu a segunda linha e as novidades que você leu), que a remoção do bot não toca e que excluímos a pedido. O fuso horário pessoal você também pode excluir sozinho, com **Remover meu fuso** em `/my timezone` ou na engrenagem da Activity.
 
 ## Como exercer seus direitos
 
@@ -47,7 +48,7 @@ Mantemos os dados apenas pelo tempo necessário para fornecer o serviço, como d
 
 ## Transferências internacionais
 
-O bot, o banco de dados e os backups são hospedados pela **OVHcloud** em um servidor dedicado na **França (data center de Gravelines)**, dentro do Espaço Econômico Europeu (EEE). O nosso e-mail também é hospedado pela OVHcloud na França. Uma segunda cópia dos backups fica na **Itália**, no nosso próprio computador.
+O bot, o banco de dados e os backups são hospedados pela **OVHcloud** em um servidor dedicado na **França (data center de Gravelines)**, dentro do Espaço Econômico Europeu (EEE). O nosso e-mail também é hospedado pela OVHcloud na França. Por segurança e manutenção, duas empresas do grupo OVHcloud, no **Canadá** e no **Reino Unido**, também podem atuar remotamente nesses serviços: os dois países têm uma decisão de adequação da Comissão Europeia (art. 45 do GDPR). Uma segunda cópia dos backups fica na **Itália**, no nosso próprio computador.
 
 Alguns dados saem do EEE por meio de serviços com sede nos **Estados Unidos**:
 

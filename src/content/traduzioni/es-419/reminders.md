@@ -2,7 +2,7 @@
 title: "Recordatorios"
 seoTitle: "Recordatorios de tareas en Discord: plazos y repeticiones"
 description: "Asocia un horario a una tarea para que TTM avise a su propietario a tiempo: quién lo recibe, zonas horarias, repeticiones."
-fonte: e64011d352f2
+fonte: 28f3b96502d9
 ---
 
 Un recordatorio convierte una tarea en algo que te recuerda *a ti*, en lugar de al revés. Lo configuras una vez; TTM se encarga de los avisos. Se agrega con **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" />: en el canal, en la segunda fila bajo la lista; en la Activity, en el panel de una tarea.
@@ -148,6 +148,6 @@ Varios de estos vienen del formulario **Cuándo** del canal, donde escribes la f
 | *La fecha no existe* | Comprueba juntos día, mes y año (por ejemplo, 31 de febrero). |
 | *Hora no válida* | Usa el formato de 24 horas `HH:mm`, por ejemplo `15:30`. |
 | *Por encima del plan* o *Por encima de lo permitido* | Aquí no están disponibles los recordatorios recurrentes: en el plan Free, o desactivados en `/config app`. Un recordatorio que ya era recurrente puede conservar el número de veces que llega o bajarlo. Lo ves si el plan o la opción cambiaron mientras el formulario estaba abierto: abre las repeticiones de nuevo. |
-| *Zona horaria incorrecta* | El nombre no coincide con una zona oficial: cópialo del mapa de zonas horarias. |
+| *Zona horaria no válida* | El nombre no coincide con una zona oficial: cópialo del mapa de zonas horarias. |
 
 ¿No llegó un recordatorio, o falló otra cosa? Consulta las [FAQ](/docs/troubleshooting/#reminders).

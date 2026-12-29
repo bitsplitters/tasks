@@ -2,8 +2,8 @@
 layout: ../../layouts/Legal.astro
 title: "RGPD et tes droits sur tes données"
 description: "Comment Team Tasks Manager respecte le Règlement général européen sur la protection des données."
-updated: "Dernière mise à jour : 1er décembre 2026"
-fonte: a9b8db6b9246
+updated: "Dernière mise à jour : 29 décembre 2026"
+fonte: a779bf139b90
 ---
 
 Comme **bitsplitters** opère dans l'Union européenne, l'utilisation de **Team Tasks Manager** (« TTM ») est soumise au **Règlement général sur la protection des données (RGPD)**. Cette page explique la base juridique du traitement et les droits dont tu disposes. Elle complète notre [Politique de confidentialité](/fr/privacy/), qui liste exactement les données que nous traitons.
@@ -15,6 +15,7 @@ Comme **bitsplitters** opère dans l'Union européenne, l'utilisation de **Team 
 ## Base juridique du traitement (art. 6 du RGPD)
 
 - **Exécution du service (art. 6, par. 1, point b)** — pour toi, quand tu ajoutes le bot ou l'utilises. La plupart des données (ID Discord, contenu des tâches, rappels, configuration, webhooks, la connexion à l'[Activity](/fr/privacy/#lactivity) et ses enregistrements) sont traitées parce qu'elles sont nécessaires pour fournir la fonctionnalité que tu demandes.
+- **Consentement (art. 6, par. 1, point a)** — pour l'accès que Discord donne à l'[Activity](/fr/privacy/#lactivity), gardé sur ton appareil seulement si tu actives **Se souvenir de moi sur cet appareil**. Tu le retires en le désactivant.
 - **Intérêt légitime (art. 6, par. 1, point f)** — pour les personnes qui apparaissent dans une liste sans utiliser elles-mêmes le bot, par exemple un propriétaire choisi par quelqu'un d'autre ou un membre mentionné dans une tâche. L'intérêt est celui de l'équipe : organiser son travail dans son propre serveur. Ces personnes peuvent s'y opposer, et peuvent demander aux administrateurs du serveur de les retirer.
 - **Intérêt légitime (art. 6, par. 1, point f)** — aussi pour garder le bot fiable et sûr : statistiques d'utilisation, journaux techniques, rapports d'erreur et sauvegardes. La même base couvre notre serveur communautaire, avec sa modération et ses tickets d'assistance (voir [Notre serveur communautaire](/fr/privacy/#notre-serveur-communautaire)), et nos sites web (voir [Nos sites web](/fr/privacy/#nos-sites-web)). Nous avons mis ces intérêts en balance avec tes droits, et tu peux t'opposer à chacun d'eux.
 - **Obligation légale (art. 6, par. 1, point c)** — pour répondre à tes demandes d'exercice de tes droits et à tes signalements de contenus illicites (règlement sur les services numériques). Aux autres e-mails, nous répondons dans le cadre du service ou sur la base de notre intérêt légitime à répondre.
@@ -33,7 +34,7 @@ Au titre du RGPD, tu as le droit de :
 - **Opposition** — t'opposer à un traitement fondé sur l'intérêt légitime.
 - **Retrait du consentement** — lorsque le traitement repose sur le consentement, le retirer à tout moment.
 
-Une grande partie de tes données est aussi directement sous ton contrôle dans Discord : modifier ou supprimer des tâches, des rappels, des webhooks et la configuration les retire ; **supprimer une liste** (le bouton *Supprimer la liste* dans son panneau *Autre*, ou `/config lists`) retire cette liste avec ses tâches, ses rappels et son historique, et la **sceller** (*Sceller la liste*, même panneau) fait de même en laissant son message dans le salon ; et **retirer le bot d'un serveur** supprime les listes, les tâches, les rappels, les webhooks et l'historique qu'il conserve, ainsi que les enregistrements des rôles qu'il a créés pour les tâches ayant plusieurs propriétaires (les rôles restent dans le serveur). Quelques enregistrements au niveau du serveur sont conservés — voir [Conservation](/fr/privacy/#conservation) dans la Politique de confidentialité pour la liste exacte, et pour les données enregistrées avec ton ID utilisateur Discord (ton fuseau horaire personnel, ton canal de messages privés avec le bot, le fait que tu aies appris la deuxième rangée et les nouveautés que tu as lues), que le retrait du bot ne touche pas et que nous supprimons sur demande. Ton fuseau horaire personnel, tu peux aussi le supprimer toi-même, avec **Retirer mon fuseau** dans `/my timezone` ou dans l'engrenage de l'Activity.
+Une grande partie de tes données est aussi directement sous ton contrôle dans Discord : modifier ou supprimer des tâches, des rappels, des webhooks et la configuration les retire ; **supprimer une liste** (le bouton *Supprimer la liste* dans son panneau *Autre*, ou `/config lists`) retire cette liste avec ses tâches, ses rappels et son historique, et la **sceller** (*Sceller la liste*, même panneau) fait de même en laissant son message dans le salon ; et **retirer le bot d'un serveur** supprime les listes, les listes de listes, les tâches, les rappels, les webhooks et l'historique qu'il conserve, ainsi que les enregistrements des rôles qu'il a créés pour les tâches ayant plusieurs propriétaires (les rôles restent dans le serveur). Quelques enregistrements au niveau du serveur sont conservés — voir [Conservation](/fr/privacy/#conservation) dans la Politique de confidentialité pour la liste exacte, et pour les données enregistrées avec ton ID utilisateur Discord (ton fuseau horaire personnel, ton canal de messages privés avec le bot, le fait que tu aies appris la deuxième rangée et les nouveautés que tu as lues), que le retrait du bot ne touche pas et que nous supprimons sur demande. Ton fuseau horaire personnel, tu peux aussi le supprimer toi-même, avec **Retirer mon fuseau** dans `/my timezone` ou dans l'engrenage de l'Activity.
 
 ## Comment exercer tes droits
 
@@ -47,7 +48,7 @@ Nous ne conservons les données que le temps nécessaire pour fournir le service
 
 ## Transferts internationaux
 
-Le bot, sa base de données et ses sauvegardes sont hébergés par **OVHcloud** sur un serveur dédié en **France (centre de données de Gravelines)**, dans l'Espace économique européen (EEE). Notre messagerie est elle aussi hébergée par OVHcloud en France. Une seconde copie des sauvegardes est conservée en **Italie**, sur notre propre ordinateur.
+Le bot, sa base de données et ses sauvegardes sont hébergés par **OVHcloud** sur un serveur dédié en **France (centre de données de Gravelines)**, dans l'Espace économique européen (EEE). Notre messagerie est elle aussi hébergée par OVHcloud en France. Pour la sécurité et la maintenance, deux sociétés du groupe OVHcloud, au **Canada** et au **Royaume-Uni**, peuvent aussi intervenir à distance sur ces services : les deux pays bénéficient d'une décision d'adéquation de la Commission européenne (art. 45 du RGPD). Une seconde copie des sauvegardes est conservée en **Italie**, sur notre propre ordinateur.
 
 Certaines données quittent l'EEE via des services établis aux **États-Unis** :
 

@@ -1,5 +1,5 @@
 // Les textes de la home en français : les mêmes clés que src/i18n/testi/en/home.ts.
-export const fonte = '865e11d8f4e3';
+export const fonte = '67413b81b652';
 
 export const testi = {
   'title': 'Team Tasks Manager — bot Discord de listes de tâches avec rappels',
@@ -60,7 +60,7 @@ export const testi = {
   'funzioni.owner.t': 'Propriétaires et tags',
   'funzioni.owner.d': 'Chaque tâche a un nom dessus. Tague qui doit être au courant, et la personne l’apprend quand c’est terminé.',
   'funzioni.promemoria.t': 'Rappels',
-  'funzioni.promemoria.d': 'Les échéances ne glissent plus : le propriétaire reçoit un petit coup de coude sur Discord, juste au moment que tu as prévu.',
+  'funzioni.promemoria.d': 'Les échéances ne glissent plus : le propriétaire reçoit un rappel sur Discord, juste au moment que tu as prévu.',
   'funzioni.gruppi.t': 'Groupes et sous-tâches',
   'funzioni.gruppi.d': 'Découpe les gros travaux en étapes. Coche la dernière, et tout le groupe est terminé.',
   'funzioni.cronologia.t': 'Historique',

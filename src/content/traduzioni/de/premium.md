@@ -1,7 +1,7 @@
 ---
 title: "Was Premium freischaltet"
 description: "Was der kostenpflichtige Tarif zu Free hinzufügt und was jede Grenze im Alltag ändert."
-fonte: d8ddad536f84
+fonte: 136d1b706dc7
 ---
 
 TTM ist **während der Beta komplett freigeschaltet**, deshalb gilt von dieser Seite noch nichts. Sie beschreibt den Free-Tarif und was Premium aufhebt, sobald die Beta endet. Was mit deinem Server passiert, wenn die Beta endet, steht in [So funktioniert die Beta](/docs/beta/).
@@ -10,7 +10,7 @@ TTM ist **während der Beta komplett freigeschaltet**, deshalb gilt von dieser S
 
 ## Was jeder Punkt ändert, ganz praktisch
 
-Über einer Free-Grenze kannst du nichts mehr hinzufügen, aber nichts, was schon da ist, wird gelöscht oder versteckt: siehe [So funktioniert die Beta](/docs/beta/#when-the-beta-ends).
+Über einer Free-Grenze kannst du nichts mehr hinzufügen, aber nichts, was schon da ist, wird gelöscht oder versteckt: siehe [Wenn die Beta endet](/docs/beta/#when-the-beta-ends).
 
 \* **Eine Grenze von Discord, nicht von uns.** Sie ist in jedem Tarif gleich: Mit Premium *erreichst* du sie, überschreiten kannst du sie nie. Siehe [Bekannte Grenzen](/docs/known-limits/).
 

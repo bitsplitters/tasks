@@ -1,7 +1,7 @@
 ---
 title: "Como a beta funciona"
 description: "Todos os recursos estão desbloqueados durante a beta, e mesmo depois você nunca perde o que construiu."
-fonte: 38a29df7de9a
+fonte: 1211d803b7f5
 ---
 
 O Team Tasks Manager está em **beta aberta**. Todos os recursos estão desbloqueados, para todos os servidores, durante toda a beta: listas, lembretes, webhooks e tudo o mais. Não há período de teste, nem cartão de crédito para informar, nem botão bloqueado.
@@ -35,7 +35,7 @@ Uma lista com mais de vinte tarefas mantém todas elas. No plano Free, a **Atual
 
 O que o plano Free dá a cada servidor, e o que o Premium muda, está em [O que o Premium desbloqueia](/docs/premium/). Os planos lado a lado e os preços, sem impostos (VAT), estão na [página Premium](/premium/).
 
-Prefere hospedar o TTM você mesmo? Pode hospedá-lo de graça, com todos os recursos Premium desbloqueados e sem a Activity, mas não pode oferecê-lo como serviço a outras pessoas. Veja [Prefere hospedar você mesmo?](/premium/#self-host)
+Prefere hospedar o TTM você mesmo? Pode hospedá-lo no seu próprio servidor, com todos os recursos Premium desbloqueados e sem a Activity, mas não pode oferecê-lo como serviço a outras pessoas. Veja [Prefere hospedar você mesmo?](/premium/#self-host)
 
 ## Dúvidas?
 

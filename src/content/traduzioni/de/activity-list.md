@@ -4,9 +4,9 @@ description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser
 fonte: f057708c0470
 ---
 
-In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Aktionen auf der Liste](/docs/list-actions/).
+In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Listenaktionen](/docs/list-actions/).
 
-Unter der Liste hilft eine Zeile allen, die neu sind: *Du weißt nicht, wo du anfangen sollst? Tippe auf ein Kästchen, um eine Aufgabe abzuhaken, und auf ihren Text für alles andere.* Sie folgt den [Tipps](/docs/configuration/#tips) des Servers, wie im Kanal.
+Unter der Liste hilft eine Zeile allen, die neu sind: *Du weißt nicht, wo du anfangen sollst? Tippe auf das Kästchen einer Aufgabe, um sie abzuhaken, oder auf ihren Text, um sie zu bearbeiten.* Sie folgt den [Tipps](/docs/configuration/#tips) des Servers, wie im Kanal.
 
 ## Die erste Reihe
 
@@ -130,16 +130,16 @@ Eine Zeile unter dem Text sagt, wie man jemand Neuen hinzufügt, und verlinkt au
 ## Liste bereinigen<img class="inline-ic" src="/icons/clean.png" alt="" /> und Alle wieder öffnen<img class="inline-ic" src="/icons/reopen.png" alt="" />
 
 <picture class="screen-steps" data-schermata="activity-clean">
-  <img alt="Die Liste mit zwei abgehakten Aufgaben, 1 Die Sprachkanäle buchen und 2.1 Die Anmeldungen sammeln. Der Zeiger steht auf Liste bereinigen, dem dritten Button der ersten Reihe. Dann das Fenster Liste bereinigen: Soll ich die 2 erledigten Aufgaben aus Samstagsturnier entfernen? Darunter: In der Zusammenfassung am Ende der Sitzung steht, wie viele Aufgaben du entfernt hast. Unten Abbrechen und Bereinigen, in Rot." />
+  <img alt="Die Liste mit zwei abgehakten Aufgaben, 1 Die Sprachkanäle buchen und 2.1 Die Anmeldungen sammeln. Der Zeiger steht auf Liste bereinigen, dem dritten Button der ersten Reihe. Dann das Fenster Liste bereinigen: Die 2 erledigten Aufgaben aus Samstagsturnier entfernen? Darunter: Die Zusammenfassung am Ende der Sitzung nennt die Anzahl der entfernten Aufgaben. Unten Abbrechen und Bereinigen, in Rot." />
 </picture>
 
 **Liste bereinigen** bittet dich vorher um Bestätigung. Die Zusammenfassung am Ende der Sitzung hält fest, wie viele Aufgaben du entfernt hast. Ist keine Aufgabe erledigt oder sind es alle, sagt sie es und ändert nichts.
 
 <picture class="screen-steps" data-schermata="activity-reopen">
-  <img alt="Alle Aufgaben der Liste sind abgehakt und der grüne Balken ist voll; Das Finale streamen hat außerdem eine Erinnerung. Der Zeiger steht auf Alle wieder öffnen, dem vierten Button der ersten Reihe. Dann das Fenster Alle wieder öffnen: Die 6 erledigten Aufgaben von Samstagsturnier wieder öffnen? Alle Aufgaben sind wieder offen: Die mit einem Webhook rufen ihn auf. Ein Hinweis erklärt Neues Datum, das auch die Erinnerungen verschiebt. Unten Abbrechen, Neues Datum und Wieder öffnen." />
+  <img alt="Alle Aufgaben der Liste sind abgehakt und der grüne Balken ist voll; Das Finale streamen hat außerdem eine Erinnerung. Der Zeiger steht auf Alle wieder öffnen, dem vierten Button der ersten Reihe. Dann das Fenster Alle wieder öffnen: Die 6 erledigten Aufgaben von Samstagsturnier wieder öffnen? Alle Aufgaben sind wieder offen und die verknüpften Webhooks werden aufgerufen. Ein Hinweis erklärt Neues Datum, das auch die Erinnerungen verschiebt. Unten Abbrechen, Neues Datum und Wieder öffnen." />
 </picture>
 
-**Alle wieder öffnen** bittet dich jedes Mal um Bestätigung. **Neues Datum** im selben Fenster verschiebt die Erinnerungen der Aufgaben, die du wieder öffnest. Das Wiedereröffnen löst die Webhooks zur Wiedereröffnung der Aufgaben aus, die du wieder öffnest. Was beide Aktionen ändern: [Aktionen auf der Liste](/docs/list-actions/).
+**Alle wieder öffnen** bittet dich jedes Mal um Bestätigung. **Neues Datum** im selben Fenster verschiebt die Erinnerungen der Aufgaben, die du wieder öffnest. Das Wiedereröffnen löst die Webhooks zur Wiedereröffnung der Aufgaben aus, die du wieder öffnest. Was beide Aktionen ändern: [Listenaktionen](/docs/list-actions/).
 
 ## Grenzen und Sonderfälle
 
@@ -184,7 +184,7 @@ Zwei Personen ändern nie dasselbe gleichzeitig:
 - Solange jemand eine Aufgabe ändert, warten **Liste bearbeiten**, **Liste bereinigen** und **Alle wieder öffnen** und sagen, auf wen sie warten.
 - **Liste bearbeiten** sperrt die ganze Liste: Die Kästchen kommen zurück, wenn die Person fertig ist.
 
-Eine Bearbeitung, die 20 Sekunden liegen bleibt, fragt *Noch da? In 10 Sekunden wird die Bearbeitung geschlossen*; bei 30 schließt sie und was nicht gespeichert wurde, geht verloren. Lesen hat keine Zeitgrenze.
+Eine Bearbeitung, die 20 Sekunden liegen bleibt, fragt *Keine Aktivität erkannt: Die Bearbeitung wird in 10 Sekunden geschlossen*; bei 30 schließt sie und was nicht gespeichert wurde, geht verloren. Lesen hat keine Zeitgrenze.
 
 Ändert jemand dasselbe kurz bevor du speicherst, entscheidest du: **Überschreiben**, was deine Änderung speichert und die der anderen Person verliert; **Neu laden**, mit deinem Text unten zum Kopieren; oder **Abbrechen**.
 

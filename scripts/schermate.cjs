@@ -75,10 +75,17 @@ function lingue() {
         if (titolo.startsWith('ERRORE')) throw new Error(`${p} ${l.codice}: ${titolo}`);
         // Le immagini (l'avatar, le emoji, le icone) decodificate prima della foto, non solo scaricate.
         await page.evaluate(() => Promise.all([...document.images].map((i) => i.decode().catch(() => undefined))));
+        // La scena stretta usa la maschera SVG di quella larga (stesso id): resta visibile anche quando la larga è nascosta,
+        // altrimenti le icone col più perdono il disegno.
+        await page.addStyleTag({ content: 'mask, mask * { visibility: visible !important; }' });
         const nomi = await page.locator('[data-composto]').evaluateAll((els) => els.map((e) => e.dataset.composto));
         for (const nome of nomi.filter((n) => solo.length === 0 || solo.some((s) => n.startsWith(s)))) {
           const box = page.locator(`[data-composto="${nome}"]`);
           const file = path.join(uscita, `${nome}.png`);
+          // Le altre nascoste: una finestra più alta della sua composizione finirebbe nella foto di quella accanto.
+          await page.evaluate((n) => document.querySelectorAll('[data-composto]').forEach((e) => {
+            e.style.visibility = e.dataset.composto === n ? '' : 'hidden';
+          }), nome);
           const png = await box.screenshot({ type: 'png', omitBackground: true });
           await sharp(png).png({ palette: true, quality: 90, effort: 10, compressionLevel: 9 }).toFile(file);
           const { width, height } = await sharp(file).metadata();

@@ -1,24 +1,24 @@
 ---
 title: "Lista di liste nel canale"
 description: "Un messaggio che raccoglie liste di task del server, anche di altri canali, con quanto è fatto in ognuna."
-fonte: 8100489f91a7
+fonte: e65f7639f2e0
 ---
 
-Una squadra con tante liste le perde di vista: ognuna vive nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](/docs/activity-lists-of-lists/) la disponi trascinando le righe.
+Una squadra con tante liste le perde di vista: ognuna si trova nel suo canale e nessuno vede il quadro intero. Una **lista di liste** è un messaggio che le raccoglie, da sole o in gruppi, con quanto è fatto in ognuna. Ogni riga ti porta alla sua lista con un click. Nell'[Activity](/docs/activity-lists-of-lists/) la disponi trascinando le righe.
 
 È una funzione Premium: vedi [Premium](#premium) in fondo.
 
 ## Creane una
 
 <picture class="screen-steps" data-schermata="lists-create">
-  <img alt="Il campo del messaggio di Discord con /crea-lista e l'opzione tipo da riempire. Sopra, la descrizione dell'opzione, Cosa creare: una lista di task, quella di sempre, o una lista di liste, poi i suoi due valori, Lista di task e Lista di liste. Il puntatore è su Lista di liste. Poi, col comando inviato, la form Nuova lista di liste com'è appena aperta: Titolo vuoto, col suggerimento Per esempio: Progetto Alfa; le regole delle righe; il campo La lista di liste, vuoto; Liste non usate, che non si salva, con le liste del server. Prima le tre del canale, Torneo del sabato, Lega mensile e Premi e sponsor, poi Lista di prova e Bozza, con · #staff dopo il titolo. Ogni riga è una lista col suo numero dopo 📋, come - [Lega mensile](📋2)." />
+  <img alt="Il campo del messaggio di Discord con /crea-lista e l'opzione tipo da riempire. Sopra, la descrizione dell'opzione, Che cosa creare: una lista di task o una lista di liste, poi i suoi due valori, Lista di task e Lista di liste. Il puntatore è su Lista di liste. Poi, col comando inviato, la form Nuova lista di liste com'è appena aperta: Titolo vuoto, col suggerimento Per esempio: Progetto Alfa; le regole delle righe; il campo La lista di liste, vuoto; Liste non usate, che non si salva, con le liste del server. Prima le tre del canale, Torneo del sabato, Lega mensile e Premi e sponsor, poi Lista di prova e Bozza, con · #staff dopo il titolo. Ogni riga è una lista col suo numero dopo 📋, come - [Lega mensile](📋2)." />
 </picture>
 
-Lancia `/crea-lista` e imposta la sua opzione **`tipo`** su **Lista di liste**. La form si apre subito, con tre campi:
+Esegui `/crea-lista` e imposta la sua opzione **`tipo`** su **Lista di liste**. La form si apre subito, con tre campi:
 
 - **Titolo** — fino a 90 caratteri, come per una lista di task.
 - **La lista di liste** — le liste che mostra, in ordine. All'inizio è vuoto.
-- **Liste non usate** — le liste di task del server che non ci sono ancora. Prima quelle del canale, poi le altre, dalla modificata più di recente. Una lista di un altro canale ha il nome del canale dopo il titolo.
+- **Liste non usate** — le liste di task del server che non ci sono ancora. Prima quelle del canale, poi le altre, a partire da quella modificata più di recente. Una lista di un altro canale ha il nome del canale dopo il titolo.
 
 Sposta le righe che vuoi da **Liste non usate** a **La lista di liste**, poi invia: la lista di liste compare nel canale. **Liste non usate** non si salva mai: serve solo a prendere le righe.
 
@@ -26,7 +26,7 @@ Puoi crearne una anche nell'Activity, senza scrivere: vedi [Crearne una dalla ho
 
 ## Come si scrivono le righe
 
-- **Una lista** si legge `- [Backend](📋4)`. Il numero dopo 📋 è il numero della lista nel server. Il testo fra parentesi quadre serve solo a te per leggere: al salvataggio TTM scrive il titolo vero.
+- **Una lista** si legge `- [Backend](📋4)`. Il numero dopo 📋 è il numero della lista nel server. Il testo tra parentesi quadre serve solo a te per leggere: al salvataggio TTM scrive il titolo vero.
 - **Una lista dal suo link.** Incolla il link del messaggio di una lista: tasto destro sul messaggio, poi *Copia link del messaggio*. Funziona da solo o dentro un link markdown, con o senza `- ` davanti.
 - **Un gruppo** è una riga senza link, con o senza `- ` davanti, fino a 90 caratteri. Le liste rientrate sotto di lui ne fanno parte.
 - **Il rientro** è uno spazio o una tabulazione a inizio riga, come per i [subtask](/docs/writing-a-list/#tasks-and-subtasks).
@@ -83,11 +83,11 @@ Il messaggio si ridisegna anche quando nasce, quando qualcuno salva **Modifica**
 
 Nel canale **Modifica** resta acceso anche mentre qualcun altro sta modificando: vedi [Modificare ed eliminare](#editing-and-deleting). Nell'Activity la dispone una persona alla volta: vedi [Chi la sta modificando](/docs/activity-lists-of-lists/#who-is-editing).
 
-**Elimina**, in **Altro**, chiede una conferma, poi toglie il messaggio e la lista di liste. Le liste raccolte restano intatte nei loro canali.
+**Elimina**, in **Altro**, chiede una conferma, poi rimuove il messaggio e la lista di liste. Le liste raccolte restano intatte nei loro canali.
 
 ## In /config lists
 
-Le liste di liste vengono prima in `/config lists`, per titolo, con **📋 lista di liste** accanto al canale. **Rigenera** ripubblica il messaggio in fondo al suo canale, disegnato da TTM, poi toglie quello vecchio se c'è ancora. **Elimina** funziona come per una lista di task, da sola o con altre.
+Le liste di liste vengono prima in `/config lists`, per titolo, con **📋 lista di liste** accanto al canale. **Rigenera** ripubblica il messaggio in fondo al suo canale, disegnato da TTM, poi rimuove quello vecchio se c'è ancora. **Elimina** funziona come per una lista di task, da sola o con altre.
 
 ## Limiti e casi particolari
 
@@ -120,7 +120,7 @@ TTM non salva niente ed elenca ogni problema con la sua riga. Il messaggio ti re
 
 ### Se il database non è raggiungibile
 
-TTM rifiuta di creare, modificare o aggiornare una lista di liste e dice perché: la lista di liste e l'avanzamento delle sue liste stanno nel database. Riprova fra qualche minuto. Il messaggio resta nel canale com'era.
+TTM rifiuta di creare, modificare o aggiornare una lista di liste e dice perché: la lista di liste e l'avanzamento delle sue liste stanno nel database. Riprova tra qualche minuto. Il messaggio resta nel canale com'era.
 
 ### Premium
 

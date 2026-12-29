@@ -119,7 +119,7 @@ Tout membre du rôle, et toute personne qui a *Gérer les messages* sur le salon
 
 ### Un modérateur peut-il recevoir le rappel par message privé ?
 
-Oui : fais de ce modérateur le propriétaire à la place du rôle. Un rappel arrive à une personne par message privé, et à un rôle par une mention dans le salon. Voir [Comment le rappel arrive](/docs/reminders/#how-the-reminder-arrives).
+Oui : fais de ce modérateur le propriétaire à la place du rôle. Un rappel arrive à une personne par message privé, et à un rôle par une mention dans le salon. Voir [Comment arrive le rappel](/docs/reminders/#how-the-reminder-arrives).
 
 ### Que devient TTM1 si personne ne le renomme ?
 

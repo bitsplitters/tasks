@@ -6,7 +6,7 @@ export const testi = {
   // O que os botões fazem, nos tooltips: a primeira linha do canal
   'tooltip.activity': 'Abre a lista em uma janela dentro do Discord para vocês trabalharem nela juntos.',
   'tooltip.bulk': 'Edita o título e todas as tarefas de uma vez.',
-  'tooltip.clean': 'Tira da lista as tarefas concluídas.',
+  'tooltip.clean': 'Remove da lista as tarefas concluídas.',
   'tooltip.reopen': 'Devolve todas as tarefas concluídas para pendentes.',
   'tooltip.more': 'A última novidade e o guia de todos os botões; depois clonar, baixar, selar ou excluir a lista.',
   // A segunda linha e o painel da Activity

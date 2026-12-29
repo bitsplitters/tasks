@@ -11,7 +11,7 @@ Ainsi, chacun dans l'équipe raisonne dans son heure locale. La commande fonctio
 ## Le panneau
 
 <picture class="screen-steps" data-schermata="my-timezone">
-  <img alt="Le panneau de /my timezone, visible seulement par toi : Ton fuseau horaire, Actuel : Europe/Paris · 18:04 et D'après ta langue Discord. Choisis-le toi-même : TTM te le proposera toujours, sur tous les serveurs et dans l'Activity. Dessous, Cherche-le sur le Time Zone Picker, puis appuie sur Choisir et colle-le, puis le bouton Choisir, avec le pointeur dessus. Puis le formulaire Ton fuseau horaire : le champ Fuseau horaire : timezones.bitsplitters.app contient déjà Europe/Paris, avec Annuler et Envoyer." />
+  <img alt="Le panneau de /my timezone, visible seulement par toi : Ton fuseau horaire, Actuel : Europe/Paris · 18:04 et Détecté d'après ta langue Discord. Si tu en choisis un, TTM te proposera toujours celui-là, sur tous les serveurs et dans l'Activity. Dessous, Cherche-le sur le Time Zone Picker, puis appuie sur Choisir et colle-le, puis le bouton Choisir, avec le pointeur dessus. Puis le formulaire Ton fuseau horaire : le champ Fuseau horaire : timezones.bitsplitters.app contient déjà Europe/Paris, avec Annuler et Envoyer." />
 </picture>
 
 `/my timezone` affiche ton fuseau actuel et d'où il vient :

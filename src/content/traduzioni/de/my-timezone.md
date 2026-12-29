@@ -11,7 +11,7 @@ So denkt jede Person im Team in ihrer eigenen Ortszeit. Der Befehl funktioniert 
 ## Das Panel
 
 <picture class="screen-steps" data-schermata="my-timezone">
-  <img alt="Das Panel von /my timezone, nur für dich sichtbar: Deine Zeitzone, Aktuell: Europe/Berlin · 18:04 Uhr und Aus deiner Discord-Sprache. Wähle sie selbst: Dann schlägt TTM sie dir immer vor, auf jedem Server und in der Activity. Darunter Such sie im Time Zone Picker, drück dann Wählen und füge sie ein, dann der Button Wählen, mit dem Zeiger darauf. Dann das Formular Deine Zeitzone: Im Feld Zeitzone: timezones.bitsplitters.app steht schon Europe/Berlin, darunter Abbrechen und Senden." />
+  <img alt="Das Panel von /my timezone, nur für dich sichtbar: Deine Zeitzone, Aktuell: Europe/Berlin · 18:04 Uhr und Aus deiner Discord-Sprache erkannt. Wenn du eine auswählst, schlägt TTM dir immer diese vor, auf jedem Server und in der Activity. Darunter Such sie im Time Zone Picker, drück dann Wählen und füge sie ein, dann der Button Wählen, mit dem Zeiger darauf. Dann das Formular Deine Zeitzone: Im Feld Zeitzone: timezones.bitsplitters.app steht schon Europe/Berlin, darunter Abbrechen und Senden." />
 </picture>
 
 `/my timezone` zeigt deine aktuelle Zone und woher sie kommt:

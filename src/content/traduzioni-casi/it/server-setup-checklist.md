@@ -17,7 +17,7 @@ team:
   roles:
     - { id: "11819044175622001", name: Admin, about: "Ava e Leo: i lavori che può fare uno qualsiasi dei due.", members: ["11819044175621001", "11819044175621002"] }
   channels:
-    - { id: "11819044175623001", name: setup, about: "Privato: lo vedono solo Ava e Leo. La lista vive qui." }
+    - { id: "11819044175623001", name: setup, about: "Privato: lo vedono solo Ava e Leo. La lista si trova qui." }
     - { id: "11819044175623002", name: regole, about: "Le regole del server." }
     - { id: "11819044175623003", name: benvenuto, about: "Dove arrivano i nuovi membri." }
     - { id: "11819044175623004", name: annunci, about: "Dove viene annunciata l'apertura." }
@@ -38,7 +38,7 @@ list:
      - [X] Colori e ordine nell'elenco dei ruoli
     - [] <@&11819044175622001>: Impostare i permessi di ogni categoria
     - [] <@&11819044175622001>: Provare il server con un account che ha solo Membro
-    - [] <@11819044175621002>: Fissare una guida per i futuri moderatori: :owner: poi un task da prendere, :reminder: per un ping nel giorno giusto
+    - [] <@11819044175621002>: Fissare una guida per i futuri moderatori: :owner: poi un task da prendere, :reminder: per un avviso nel giorno giusto
     - [] <t:1797008400> [0m,0m,0] <@11819044175621001>: Annunciare l'apertura sui nostri social e sui server partner
     - [] {{wb=Post di apertura}} <@11819044175621001>: Aprire le porte
 webhooks:
@@ -64,7 +64,7 @@ settings:
     why: "In *Impostazioni del server → Integrazioni*, solo @Admin può usare TTM. Dopo la sincronizzazione, un moderatore aggiunto più tardi vede la lista in sola lettura finché Ava non gli dà il ruolo."
 week:
   - at: 2026-12-07T10:00
-    text: "Ava lancia `/crea-lista` in #setup e scrive solo i task. Poi dà i proprietari con **Proprietario**: @Admin per i lavori che può fare uno dei due, Leo per la guida, sé stessa per la Community e «Aprire le porte». Con **Webhook** collega «Aprire le porte» a Post di apertura."
+    text: "Ava esegue `/crea-lista` in #setup e scrive solo i task. Poi dà i proprietari con **Proprietario**: @Admin per i lavori che può fare uno dei due, Leo per la guida, sé stessa per la Community e «Aprire le porte». Con **Webhook** collega «Aprire le porte» a Post di apertura."
   - at: 2026-12-07T10:20
     text: "Leo **prende** «Configurare AutoMod»: preme **Proprietario** finché diventa blu, poi sceglie il task senza scegliere nessuno. Il task diventa suo e il canale dice chi l'ha preso."
     card: { kind: notice, type: claimed, by: "11819044175621002", task: "3" }
@@ -92,9 +92,9 @@ fonte: 791f30268228
 
 ## La prossima volta
 
-Ava tiene la lista per il prossimo server che aprirà: in **Altro** <img class="inline-ic" src="/icons/other.png" alt="" />, **Download** <img class="inline-ic" src="/icons/download.png" alt="" /> le dà la lista come file `.txt`, scritta come il testo qui sopra. Sul nuovo server lancia `/crea-lista` e allega il file.
+Ava tiene la lista per il prossimo server che aprirà: in **Altro** <img class="inline-ic" src="/icons/other.png" alt="" />, **Download** <img class="inline-ic" src="/icons/download.png" alt="" /> le dà la lista come file `.txt`, scritta come il testo qui sopra. Sul nuovo server esegui `/crea-lista` e allega il file.
 
-I ruoli e i canali di Pixel Harbor lì non esistono. TTM controlla ogni menzione prima di creare qualsiasi cosa ed elenca tutte quelle che il nuovo server non ha: Ava le sostituisce nel file con quelle nuove e importa di nuovo. Il file conserva anche le spunte e un promemoria con la data passata torna senza scattare. Quindi cambia `[X]` in `[]` e dà al promemoria una nuova data con **Promemoria**. Vedi [Riusare una lista ovunque](/docs/tips/#reuse-a-list-anywhere).
+I ruoli e i canali di Pixel Harbor lì non esistono. TTM controlla ogni menzione prima di creare qualsiasi cosa ed elenca tutte quelle che il nuovo server non ha: Ava le sostituisce nel file con quelle nuove e importa di nuovo. Il file conserva anche le spunte e un promemoria con la data passata torna senza scattare. Quindi cambia `[X]` in `[]` e dà al promemoria una nuova data con **Promemoria**. Vedi [Riusa una lista ovunque](/docs/tips/#reuse-a-list-anywhere).
 
 ## Cosa TTM non fa qui
 

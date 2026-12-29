@@ -10,7 +10,7 @@ Il trattino e gli spazi che fanno task e subtask sono in [Crea la tua prima list
 
 Hai già il testo in un messaggio? Trasformalo in una lista dal menu **App** del messaggio, con **Crea nuova lista da messaggio**: vedi [Dal messaggio al task](/docs/from-a-message/#new-list-from-message).
 
-Nella form **Contenuto** del pannello del task nell'Activity, proprietario, tag, promemoria e webhook hanno i loro pulsanti: la form toglie un proprietario, un promemoria o un webhook che scrivi e te lo dice.
+Nella form **Contenuto** del pannello del task nell'Activity, proprietario, tag, promemoria e webhook hanno i loro pulsanti: la form rimuove un proprietario, un promemoria o un webhook che scrivi e te lo dice.
 
 <div class="howto"><div class="howto-t">Come si fa</div><div class="howto-grid"><a class="howto-go is-channel" href="/docs/the-task-list/#bulk-update"><span class="howto-k"><img class="place-ic" src="/icons/posto-canale.svg" alt="" />Nel canale</span><span class="howto-d">Aggiornamento in blocco, nella prima riga sotto la lista.</span></a><a class="howto-go is-activity" href="/docs/activity-list/#edit-the-list"><span class="howto-k"><img class="place-ic" src="/icons/activity.png" alt="" />Nell'Activity</span><span class="howto-d">Modifica la lista, in alto nella lista.</span></a></div></div>
 
@@ -18,9 +18,9 @@ Nella form **Contenuto** del pannello del task nell'Activity, proprietario, tag,
 
 | Vuoi | Scrivi |
 | :--- | :--- |
-| [Un task](#tasks-and-subtasks) | `- Rilascialo` |
+| [Un task](#tasks-and-subtasks) | `- Pubblicare il regolamento` |
 | [Un subtask](#tasks-and-subtasks) | `  - Scrivere le note`, sotto il suo task |
-| [Un task completato](#tasks-and-subtasks) | `- [X] Rilascialo` |
+| [Un task completato](#tasks-and-subtasks) | `- [X] Pubblicare il regolamento` |
 | [Menzionare una persona](#mentioning-people-and-roles) | il pulsante **Tag**, oppure `@Nome` |
 | [Una di due persone con lo stesso nome](#mentioning-people-and-roles) | `@Nome (nomeutente)` |
 | [Menzionare qualcuno di nuovo](#writing-someone-new) | il pulsante **Tag**, oppure `<@ID>` |
@@ -150,7 +150,7 @@ La destinazione non deve per forza essere una pagina web. I link `mailto:`, `tel
 [il telefono di reperibilità](tel:+12025550100)
 ```
 
-Il primo trasforma un task in un «scrivi a questa persona» con un click. Il secondo compone il numero direttamente da un telefono.
+Il primo trasforma un task in un link per scrivere a quella persona con un click. Il secondo compone il numero direttamente da un telefono.
 
 Un link può anche puntare a **un'altra lista**: clicca con il tasto destro sul suo messaggio → **Copia link del messaggio** e incollalo tra le parentesi. I link ai messaggi restano come sono: solo i link semplici a un canale diventano un tag `#canale`.
 
@@ -220,7 +220,7 @@ Una data di Discord nel testo, come `<t:1765213200:F>`, non è un promemoria: di
 
 `1d` e `24h` non sono la stessa cosa quando cambia l'ora legale: `1d` mantiene la stessa ora del giorno, `24h` è esatto e può slittare di un'ora. Vedi [I campi della ripetizione](/docs/reminders/#the-repetition-fields).
 
-Valgono le regole della form del promemoria, compreso quanti promemoria possono essere in attesa insieme: vedi [Limiti noti](/docs/known-limits/). Dove non si possono creare nuovi promemoria ricorrenti, una tripletta con ripetizioni sopra `0` è accettata solo per un promemoria che la lista aveva già, nei limiti di [Promemoria ripetuti](/docs/reminders/#repeating-reminders-and-the-plan).
+Valgono le regole della form del promemoria, compreso quanti promemoria possono essere in attesa insieme: vedi [Limiti noti](/docs/known-limits/). Dove non si possono creare nuovi promemoria ricorrenti, una tripletta con ripetizioni sopra `0` è accettata solo per un promemoria che la lista aveva già, nei limiti di [Promemoria ricorrenti](/docs/reminders/#repeating-reminders-and-the-plan).
 
 **Questi promemoria non si possono salvare** e il messaggio indica il task da correggere:
 

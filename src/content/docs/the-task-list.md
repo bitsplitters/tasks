@@ -65,7 +65,7 @@ If the text can't be saved, TTM shows it back with every problem: see [When the 
 
 ### Clean list<img class="inline-ic" src="/icons/clean.png" alt="" />
 
-A confirmation window tells you how many tasks will go, and what goes with them. Submit it to confirm, or close the window to cancel. What Clean removes and what it keeps: [Clean](/docs/list-actions/#clean).
+A confirmation window tells you how many tasks will be removed, and what is lost with them. Submit it to confirm, or close the window to cancel. What Clean removes and what it keeps: [Clean](/docs/list-actions/#clean).
 
 ### Reopen all<img class="inline-ic" src="/icons/reopen.png" alt="" />
 

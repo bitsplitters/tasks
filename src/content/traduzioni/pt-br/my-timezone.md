@@ -11,7 +11,7 @@ Assim, cada pessoa da equipe pensa no próprio horário local. O comando funcion
 ## O painel
 
 <picture class="screen-steps" data-schermata="my-timezone">
-  <img alt="O painel de /my timezone, que só você vê: Seu fuso horário, Atual: America/Sao_Paulo · 14:04 e Pelo seu idioma do Discord. Escolha você mesmo: o TTM vai propô-lo sempre, em todos os servidores e na Activity. Embaixo, Procure-o no Time Zone Picker, depois clique em Escolher e cole-o, e o botão Escolher, com o ponteiro em cima. Depois o formulário Seu fuso horário: o campo Fuso horário: timezones.bitsplitters.app já tem America/Sao_Paulo, com Cancelar e Enviar." />
+  <img alt="O painel de /my timezone, que só você vê: Seu fuso horário, Atual: America/Sao_Paulo · 14:04 e Detectado pelo seu idioma do Discord. Se você escolher um, o TTM vai sempre propor esse, em todos os servidores e na Activity. Embaixo, Procure-o no Time Zone Picker, depois clique em Escolher e cole-o, e o botão Escolher, com o ponteiro em cima. Depois o formulário Seu fuso horário: o campo Fuso horário: timezones.bitsplitters.app já tem America/Sao_Paulo, com Cancelar e Enviar." />
 </picture>
 
 `/my timezone` mostra o seu fuso atual e de onde ele vem:

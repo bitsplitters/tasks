@@ -11,7 +11,7 @@ TTM is **fully unlocked during the beta**, so nothing on this page applies yet. 
 
 ## What each one changes, in practice
 
-Above a Free limit you can't add more, but nothing already there is deleted or hidden: see [How the beta works](/docs/beta/#when-the-beta-ends).
+Above a Free limit you can't add more, but nothing already there is deleted or hidden: see [When the beta ends](/docs/beta/#when-the-beta-ends).
 
 \* **A limit set by Discord, not by us.** It is the same on every plan: Premium lets you *reach* it, never go past it. See [Known limits](/docs/known-limits/).
 

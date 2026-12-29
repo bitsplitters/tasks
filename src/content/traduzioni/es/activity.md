@@ -2,7 +2,7 @@
 title: "La Activity"
 seoTitle: "Una lista de tareas como Activity de Discord"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 78aa7cb8b30b
+fonte: 2262b708d6ba
 ---
 
 La **Activity** abre una lista en una ventana dentro de Discord, en ordenador y en móvil. Varias personas trabajan en ella a la vez, una sola cada vez en la misma tarea, y ven cada cambio en directo. Cuando sale la última, la lista vuelve a su canal con un resumen de lo que cambió. Habla tu idioma de Discord si TTM lo tiene, y si no, inglés.
@@ -81,17 +81,19 @@ Después llega un **resumen**, una línea por cambio con quién lo hizo: en el c
 
 **Clonar**, **Descargar**, **Sellar**, **Eliminar** y la importación desde un archivo: consulta [Acciones sobre la lista](/docs/list-actions/).
 
-Un admin aún puede **Eliminar**, **Sellar** o **Regenerar** una lista en la Activity desde [`/config lists`](/docs/config-lists/). Eliminar la quita también para las personas que están dentro; Sellar la devuelve primero al canal.
+Un administrador aún puede **Eliminar**, **Sellar** o **Regenerar** una lista en la Activity desde [`/config lists`](/docs/config-lists/). Eliminar la quita también para las personas que están dentro; Sellar la devuelve primero al canal.
 
 ## Tus ajustes
 
 <picture class="screen-steps" data-schermata="activity-settings">
-  <img alt="La lista en la Activity, con el puntero sobre la rueda dentada, arriba a la derecha. Luego la ventana Ajustes. En Para ti, en todas partes, Zona horaria está en la zona de Roma, UTC+1, con Elegida por ti: vale también en el canal y en todos los servidores, y al lado Quitar mi zona horaria. En En este dispositivo, Tamaño del texto y Tema están en Igual que Discord, Filas espaciadas está desactivado, y luego Solo para ti, en este dispositivo. Abajo, Cerrar." />
+  <img alt="La lista en la Activity, con el puntero sobre la rueda dentada, arriba a la derecha. Luego la ventana Ajustes. En Para ti, en todas partes, Zona horaria está en la zona de Roma, UTC+1, con Elegida por ti: vale también en el canal y en todos los servidores, y al lado Quitar mi zona horaria. En En este dispositivo, Tamaño del texto y Tema están en Igual que Discord, Filas espaciadas está desactivado, igual que Recordarme en este dispositivo, con el motivo por el que TTM lo pide, y luego Solo para ti, en este dispositivo. Abajo, Cerrar." />
 </picture>
 
 La rueda dentada arriba a la derecha tiene dos grupos. En **Para ti, en todas partes**, **Zona horaria** es tu zona horaria, la misma que en [/my timezone](/docs/my-timezone/): TTM la propone en el canal y también en todos los servidores, y **Quitar mi zona horaria** la olvida.
 
 En **En este dispositivo**, **Tamaño del texto**, **Tema** y **Filas espaciadas**, más espacio para tocar en un móvil, se aplican solo a ti, en ese dispositivo.
+
+**Recordarme en este dispositivo** está desactivado hasta que lo actives. Cada vez que se abre, la Activity solicita a Discord la autorización que confirma tu identidad. Si activas esta opción, la autorización se guarda en tu dispositivo durante un máximo de 7 días y la apertura es más rápida: en el móvil, alrededor de 1 segundo en lugar de 5. La Activity te lo pregunta una vez, al final de la página de inicio o de la lista. Puedes desactivarla aquí en cualquier momento: la autorización guardada se elimina de inmediato.
 
 ## Límites y casos particulares
 

@@ -10,12 +10,12 @@ O Team Tasks Manager tem um **servidor oficial da comunidade no Discord**, publi
 
 ## O que você pode fazer lá
 
-- **Obter ajuda e suporte** — travou em uma configuração, uma permissão ou um webhook? Pergunte nos canais de suporte e receba a resposta de alguém da nossa equipe ou de outro admin que já passou por isso.
+- **Obter ajuda e suporte** — travou em uma configuração, uma permissão ou um webhook? Pergunte nos canais de suporte e receba a resposta de alguém da nossa equipe ou de outro administrador que já passou por isso.
 - **Reportar um bug** — encontrou algo estranho? Abra um relato de bug para que a gente possa reproduzir e corrigir. Passos claros e uma captura de tela ajudam muito.
 - **Dar feedback e pedir recursos** — diga o que deixaria o TTM melhor para a sua equipe. Boa parte do roadmap nasce dessas conversas.
 - **Acompanhar anúncios e roadmap** — veja as versões novas e o que está planejado, tudo em um só lugar. Quer os anúncios no seu próprio servidor? Pressione **Seguir** em #announcements e escolha um dos seus canais: as publicações novas chegam lá sozinhas. Você precisa da permissão *Gerenciar webhooks* no seu servidor.
 - **Testar recursos antes do lançamento** — pegue o cargo 🔬 Insider no servidor para testar recursos novos em prévia, antes de todo mundo, e conte o que achou.
-- **Conhecer outras equipes** — troque dicas com outros admins de servidor que usam checklists compartilhadas do mesmo jeito que você.
+- **Conhecer outras equipes** — troque dicas com outros administradores de servidor que usam checklists compartilhadas do mesmo jeito que você.
 
 ## Prefere e-mail?
 

@@ -1,7 +1,7 @@
 ---
 title: "Modifier une tâche dans le salon"
 description: "La deuxième rangée de boutons sous la liste — Wizz, Propriétaire, Tag, Rappel et Webhook — avec leurs formulaires et leurs menus."
-fonte: 7acf8e8a1b98
+fonte: 5a92d7f27136
 ---
 
 La deuxième rangée sous la liste agit sur **une seule tâche à la fois** : un Wizz à son propriétaire, son propriétaire, ses tags, son rappel et son webhook. Cette page montre où cliquer. Ce que fait chaque fonctionnalité, et ses règles : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/).
@@ -40,7 +40,7 @@ Après avoir utilisé **Wizz**, **Propriétaire**, **Tag** ou **Rappel**, le bou
 
 Le **bleu** rappelle tout de suite sa tâche à son propriétaire. Clique sur **Wizz** jusqu'à ce qu'il devienne bleu, puis choisis la tâche dans le menu de cochage, qui ne liste que les tâches avec un propriétaire et pas encore terminées. TTM envoie dans le salon un message qui mentionne le propriétaire, avec le texte de la tâche.
 
-C'est la voie rapide quand un rappel arriverait trop tard et qu'une mention écrite à la main ne dirait pas de quelle tâche tu parles. Cocher puis décocher la tâche pour la faire sonner modifierait la liste et son historique : un Wizz ne change rien dans la tâche.
+C'est la voie rapide quand un rappel arriverait trop tard et qu'une mention écrite à la main ne dirait pas de quelle tâche tu parles. Cocher puis décocher la tâche pour attirer l'attention modifierait la liste et son historique : un Wizz ne change rien dans la tâche.
 
 **Qui est mentionné :** le propriétaire, qu'il s'agisse d'une personne, d'un rôle ou du rôle créé par TTM pour plusieurs personnes. Ton nom dans le message est du texte simple : il n'avertit personne.
 
@@ -195,7 +195,7 @@ Avec les [rappels récurrents](/docs/reminders/#repeating-reminders) activés (u
 | **Enregistrer** | Stocke le rappel exactement comme la carte l'affiche. Quand tu modifies un rappel existant, il s'active dès que tu changes quelque chose. |
 | **Modifier la date** | Rouvre **Quand**, prérempli avec les valeurs actuelles. |
 | **Modifier la récurrence** | Ouvre le formulaire de répétition, avec ses trois menus : voir [Les champs de la répétition](/docs/reminders/#the-repetition-fields). Pour un rappel unique, il s'ouvre sur 2 fois, tous les 1 jour. Avec **1 fois**, le rappel reste unique. |
-| **Annuler** | Abandonne tout : la tâche reste telle qu'elle était. |
+| **Annuler** | Annule les modifications : la tâche reste telle qu'elle était. |
 
 <div class="callout"><div class="callout-t">Rien n'est enregistré tant que tu n'appuies pas sur Enregistrer</div>Modifier la date ou la récurrence ne met à jour que la carte. Tu peux les changer autant de fois que nécessaire, et <strong>Annuler</strong> annule vraiment.</div>
 
