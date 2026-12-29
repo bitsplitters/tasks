@@ -1,6 +1,6 @@
 // Os textos da demo da home em português do Brasil: as chaves de src/i18n/testi/en/demo.ts. `fonte` é a impressão
 // digital do inglês traduzido (npm run traduzioni -- --firma).
-export const fonte = 'e198539659df';
+export const fonte = '4ee1e36a4cad';
 
 export const testi = {
   // O que os botões fazem, nos tooltips: a primeira linha do canal
@@ -31,11 +31,12 @@ export const testi = {
   'discord.invia': 'Enviar',
   'discord.chiudi': 'Fechar',
   'discord.obbligatorio': 'Este campo é obrigatório.',
-  'discord.almeno': 'Precisa ter pelo menos {n} caracteres.',
+  'discord.almeno': 'Deve conter {n} caracteres de comprimento ou mais.',
   'discord.togli': 'Remover {nome}',
   'discord.nessuno': 'Nenhum resultado encontrado',
-  'discord.soloTu': 'Somente você pode ver isso',
-  'discord.dismiss': 'Dispensar mensagem',
+  'discord.soloTu': 'Só você pode ver esta mensagem',
+  'discord.separa': '•',
+  'discord.dismiss': 'Ignorar mensagem',
   'discord.scrivi': 'Conversar em #{nome}',
   'discord.app': 'Apps',
   // From a message: il messaggio di Mia che diventa un task

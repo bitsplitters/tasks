@@ -81,7 +81,7 @@ week:
     text: "Priya **toma** «Moverse 30 minutos, tres veces por semana»: presiona **Propietario** hasta que se pone azul, luego elige la meta sin elegir a nadie. El canal dice que la tomó y no menciona a nadie: ella ya lo sabe."
     card: { kind: notice, type: claimed, by: "11879044175621003", task: "1.1" }
   - at: 2026-12-29T22:30
-    text: "Theo escribe su propia meta en #metas: «Terminar el librero que empecé en marzo. Esta vez, sin excusas.» Abre **Aplicaciones** en su mensaje y elige **Añadir a una lista** <img class=\"inline-ic\" src=\"/icons/task.png\" alt=\"\" />: el mensaje pasa a ser la última tarea de la lista, con un enlace de vuelta a él. La toma con **Propietario** y la vincula a Logros con **Webhook** <img class=\"inline-ic\" src=\"/icons/api.png\" alt=\"\" />."
+    text: "Theo escribe su propia meta en #metas: «Terminar el librero que empecé en marzo. Esta vez, sin excusas.» Abre **Apps** en su mensaje y elige **Añadir a una lista** <img class=\"inline-ic\" src=\"/icons/task.png\" alt=\"\" />: el mensaje pasa a ser la última tarea de la lista, con un enlace de vuelta a él. La toma con **Propietario** y la vincula a Logros con **Webhook** <img class=\"inline-ic\" src=\"/icons/api.png\" alt=\"\" />."
   - at: 2026-12-29T22:45
     text: "Mia toma «Leer un libro al mes»: ella elegirá los libros. Theo y Priya quieren sumarse y **se etiquetan**: **Etiqueta** en azul, luego la meta, sin elegir a nadie. Cada clic agrega solo a quien lo hace. La meta sigue siendo de Mia: las etiquetas dicen quién participa, no quién la marca."
   - at: 2026-12-30T20:00

@@ -262,8 +262,8 @@ export function daiCampi(giorno: number, mese: number, anno: number, ora: string
 
 /**
  * Una data come la scrive un client Discord nella lingua della demo, a Roma (dataDiDiscord): `<t:N>` «November 15, 2026
- * 6:14 PM», `<t:N:F>` col giorno della settimana, `<t:N:t>` «6:14 PM» (l'ora accanto al nome nel messaggio); in
- * italiano «15 novembre 2026 18:14».
+ * at 6:14 PM», `<t:N:F>` col giorno della settimana, `<t:N:t>` «6:14 PM» (l'ora accanto al nome nel messaggio); in
+ * italiano «15 novembre 2026 alle ore 18:14».
  */
 export function dataDelCanale(at: number, stile = ''): string {
   if (stile === 'R') return trascorso(at);

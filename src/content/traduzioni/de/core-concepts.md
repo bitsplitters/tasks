@@ -101,7 +101,7 @@ Ein paar Aktionen haben eine eigene Regel:
 
 - Eine Aufgabe mit Besitzer kann nur ihr Besitzer abhaken oder wer *Nachrichten verwalten* hat: siehe [Wer eine Aufgabe abhaken darf](#who-can-tick-a-task);
 - eine Liste aus ihrem Panel *Mehr* im Kanal zu versiegeln oder zu löschen, braucht *Nachrichten verwalten* im Kanal. Aus `/config lists` gelten die Berechtigungen von `/config`;
-- eine Liste in der Activity zu öffnen, braucht die Discord-Berechtigung *Aktivitäten verwenden* im Kanal: siehe [Wenn sich die Liste nicht öffnet](/docs/activity/#when-the-list-doesnt-open).
+- eine Liste in der Activity zu öffnen, braucht die Discord-Berechtigung *Aktivitäten nutzen* im Kanal: siehe [Wenn sich die Liste nicht öffnet](/docs/activity/#when-the-list-doesnt-open).
 
 ### Die Berechtigungen, die TTM verlangt
 

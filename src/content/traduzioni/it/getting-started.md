@@ -105,7 +105,7 @@ Ogni pulsante sotto la lista: [La lista nel canale](/docs/the-task-list/) e [Mod
   <img alt="La lista nel canale, col puntatore su Activity, il primo pulsante sotto la lista. Poi la finestra dell'Activity con la stessa lista: una casella da toccare per ogni task. Sotto la lista ci sono i suoi pulsanti e l'avviso di uscire con Esci." />
 </picture>
 
-Nell'Activity lavori sulla lista in una finestra dentro Discord, con caselle e pannelli al posto dei menu. Premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, il primo pulsante sotto la lista. Gli altri nel canale possono unirsi a te. Puoi partire anche dall'Avvio app di Discord o da una chiamata vocale: vedi [Quattro modi per entrare](/docs/activity/#four-ways-in).
+Nell'Activity lavori sulla lista in una finestra dentro Discord, con caselle e pannelli al posto dei menu. Premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, il primo pulsante sotto la lista. Gli altri nel canale possono unirsi a te. Puoi partire anche dal Launcher delle app di Discord o da una chiamata vocale: vedi [Quattro modi per entrare](/docs/activity/#four-ways-in).
 
 ### Spunta un task
 

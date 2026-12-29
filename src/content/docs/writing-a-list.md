@@ -95,7 +95,7 @@ The **Owner** and **Tag** buttons pick from Discord's own menu, so they reach an
 In the text, write the person's code where the name would go: `<@`, their ID and `>`, such as `<@123456789012345678>`. On its own it is a tag; followed by a colon, it is the owner. Two ways to get it:
 
 - in any Discord chat, type `\@` and the start of their name, pick them from the menu and send: the message shows their code, ready to copy;
-- with **Developer Mode** on (User Settings → Advanced), right-click the person → **Copy User ID**, and write the ID between `<@` and `>`.
+- with **Developer Mode** on (User Settings → Developer), right-click the person → **Copy User ID**, and write the ID between `<@` and `>`.
 
 Save, and the next time the form opens the person shows by name.
 

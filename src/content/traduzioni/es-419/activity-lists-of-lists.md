@@ -1,7 +1,7 @@
 ---
 title: "Lista de listas en la Activity"
 description: "Ordena una lista de listas arrastrando sus líneas, o crea una desde el inicio del canal."
-fonte: 09ef9c1dbf75
+fonte: 0ca4bd4ae654
 ---
 
 Un equipo con muchas listas las pierde de vista: cada una vive en su canal y nadie ve el conjunto. Una **lista de listas** las reúne en un solo lugar, sueltas o en grupos, con cuánto está hecho en cada una. En la Activity la ordenas sin escribir: arrastras sus líneas a su lugar. Para leerla basta con el mensaje del canal: consulta [Lista de listas en el canal](/docs/lists-of-lists/).
@@ -14,7 +14,7 @@ Es una función Premium: consulta [Premium](#premium) al final.
   <img alt="El inicio de #scrims en la Activity: Nueva lista, luego Ahora en la Activity con Torneo del sábado, 0/6. Debajo, Listas de listas, con Eventos, 8/19, y el puntero sobre ella. Luego Listas de tareas, con Liga mensual, 3/8, y Premios y patrocinadores, 5/5. Después la página de Eventos: Inicio arriba a la izquierda, News, Invitar y Configuración a la derecha. Bajo el título, el grupo Torneos en negrita, con sus dos listas con sangría debajo, Torneo del sábado y Liga mensual, y luego Premios y patrocinadores sola, pequeña y gris porque está completa. Cada lista termina con una pequeña ↗. Más abajo, la barra y el botón azul Editar." />
 </picture>
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo la lista de listas del canal — la Activity se abre directamente en ella, en el editor si nadie la está editando.
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo la lista de listas del canal — la Activity se abre directamente en ella, en solo lectura, con **Editar** debajo.
 - **El inicio del canal** — las listas de listas tienen su propia parte, **Listas de listas**, encima de las listas de tareas. Cada una muestra su título, su icono y las tareas hechas de todas sus listas. Toca una para verla, con **Editar** debajo.
 - **Entrar a la Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, bajo una lista de listas que alguien está ordenando — entras y la sigues en solo lectura hasta que termine.
 
@@ -77,7 +77,7 @@ El mensaje del canal espera a **Actualizar**: consulta [No se actualiza sola](/d
 
 ### Quién la está editando
 
-Quien abre una lista de listas libre desde **Activity** bajo su mensaje, o presiona **Editar**, se la queda. Los demás ven sus líneas en solo lectura, con *Marco la está editando* debajo. Mientras tanto, el mensaje del canal mantiene sus líneas y enlaces, con solo **Entrar a la Activity** debajo, y su última línea dice *En edición en la Activity: Marco*.
+Abrir una lista de listas no la ocupa: se la queda quien presiona **Editar**. Los demás ven sus líneas en solo lectura, con *Marco la está editando* debajo. Mientras tanto, el mensaje del canal mantiene sus líneas y enlaces, con solo **Entrar a la Activity** debajo, y su última línea dice *En edición en la Activity: Marco*.
 
 Cuando la lista de listas vuelve a estar libre, **Editar** se enciende para todos los que la miran: el primero que lo presiona se la queda. El turno termina con **Guardar** o **Cancelar**, tras 30 segundos sin tocar nada (a los 20 llega un aviso), o cuando la conexión se cae y no vuelve en 30 segundos. Quien termina se queda en la lista de listas, e **Inicio** <img class="inline-ic" src="/icons/home.png" alt="" /> vuelve al inicio.
 

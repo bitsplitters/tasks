@@ -1,7 +1,7 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: c7d0f2a47a53
+fonte: ab67acae6835
 ---
 
 Utilise d'abord les boutons : ils écrivent les codes pour toi. Écris le texte à la main pour changer beaucoup de choses d'un coup, ou pour coller une liste venue d'ailleurs.
@@ -94,7 +94,7 @@ Les boutons **Propriétaire** et **Tag** choisissent dans le menu propre à Disc
 Dans le texte, écris le code de la personne là où irait le nom : `<@`, son ID et `>`, comme `<@123456789012345678>`. Seul, c'est un tag ; suivi de deux-points, c'est le propriétaire. Deux façons de l'obtenir :
 
 - dans n'importe quel chat Discord, tape `\@` et le début de son nom, choisis la personne dans le menu et envoie : le message affiche son code, prêt à copier ;
-- avec le **Mode développeur** activé (Paramètres utilisateur → Avancé), fais un clic droit sur la personne → **Copier l'identifiant de l'utilisateur**, et écris l'ID entre `<@` et `>`.
+- avec le **Mode développeur** activé (Paramètres utilisateur → Développeur), fais un clic droit sur la personne → **Copier l'identifiant de l'utilisateur**, et écris l'ID entre `<@` et `>`.
 
 Enregistre, et à la prochaine ouverture du formulaire la personne s'affiche par son nom.
 
@@ -131,7 +131,7 @@ Le bouton **Propriétaire** définit le propriétaire d'une tâche pour toi : v
 
 Tous les salons que tu peux mentionner fonctionnent : salons textuels, d'annonces, vocaux, Stage, forums et salons média, et fils actifs. Les catégories, non.
 
-<div class="callout"><div class="callout-t">Un lien de salon fonctionne aussi</div>Fais un clic droit sur le salon dans la barre latérale → <strong>Copier le lien du salon</strong> et colle-le dans la tâche : TTM reconnaît le lien et <strong>le raccourcit en tag de salon</strong>, que le formulaire affiche ensuite sous la forme <code>#nom</code>. Les liens qui pointent vers un <em>message</em> précis sont laissés tels quels : ils restent des liens cliquables.</div>
+<div class="callout"><div class="callout-t">Un lien de salon fonctionne aussi</div>Fais un clic droit sur le salon dans la barre latérale → <strong>Copier le lien</strong> et colle-le dans la tâche : TTM reconnaît le lien et <strong>le raccourcit en tag de salon</strong>, que le formulaire affiche ensuite sous la forme <code>#nom</code>. Les liens qui pointent vers un <em>message</em> précis sont laissés tels quels : ils restent des liens cliquables.</div>
 
 ## Ajouter un lien
 

@@ -323,7 +323,7 @@ export const TESTI: Readonly<Record<string, string>> = Object.freeze({
   'listoflists.modal.create.title': 'Nuova lista di liste',
   'listoflists.modal.title.label': 'Titolo',
   'listoflists.modal.title.placeholder': 'Per esempio: Progetto Alfa',
-  'listoflists.modal.rules': 'Sposta le righe per ordinare le liste. Una riga senza link è un gruppo: le liste rientrate sotto di lei ne fanno parte.\nPer aggiungere una lista prendi la sua riga da **Liste non usate**, oppure incolla il link del suo messaggio (tasto destro sul messaggio → *Copia link del messaggio*).',
+  'listoflists.modal.rules': 'Sposta le righe per ordinare le liste. Una riga senza link è un gruppo: le liste rientrate sotto di lei ne fanno parte.\nPer aggiungere una lista prendi la sua riga da **Liste non usate**, oppure incolla il link del suo messaggio (tasto destro sul messaggio → *Copia il link del messaggio*).',
   'listoflists.modal.lists.label': 'La lista di liste',
   'listoflists.modal.lists.placeholder': 'Sposta qui le righe delle liste, dal campo sotto',
   'listoflists.modal.unused.label': 'Liste non usate (questo campo non si salva)',

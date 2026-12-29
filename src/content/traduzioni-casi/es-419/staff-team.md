@@ -75,7 +75,7 @@ settings:
     why: "La reunión del staff es cada lunes: un recordatorio que se repite, en lugar de uno nuevo cada semana."
   - setting: Sincronizar permisos
     choice: Cargados
-    why: "En *Configuración del servidor → Integraciones*, solo los roles del staff pueden usar TTM. Un miembro que llega a #staff por error ve la lista en solo lectura."
+    why: "En *Ajustes del servidor → Integraciones*, solo los roles del staff pueden usar TTM. Un miembro que llega a #staff por error ve la lista en solo lectura."
 week:
   - at: 2026-12-07T09:00
     text: "Ava escribe la lista de la semana en #staff con `/crear-lista`, sin propietarios."
@@ -99,7 +99,7 @@ week:
   - at: 2026-12-11T17:00
     text: "Ava abre el hilo de la lista. Tiene una línea por cada propietario, marca y cambio de la semana, con quién lo hizo."
   - at: 2026-12-11T17:15
-    text: "Ava quiere conservar TTM1 para las próximas pruebas. En *Configuración del servidor → Roles* lo renombra «Helpers a prueba»: a partir de ese momento es uno de los roles del servidor y TTM nunca lo elimina. Sin el nombre nuevo, TTM eliminaría el rol cuando ninguna lista lo usara ya."
+    text: "Ava quiere conservar TTM1 para las próximas pruebas. En *Ajustes del servidor → Roles* lo renombra «Helpers a prueba»: a partir de ese momento es uno de los roles del servidor y TTM nunca lo elimina. Sin el nombre nuevo, TTM eliminaría el rol cuando ninguna lista lo usara ya."
 fonte: a614de34f1f3
 ---
 

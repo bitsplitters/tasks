@@ -1,7 +1,7 @@
 ---
 title: Modificare una lista a mano
 description: Modifica una lista scrivendo il suo testo, per cambiare molte cose insieme o incollare una lista da un'altra parte. Per tutto il resto usa i pulsanti, che sono più semplici e non fanno sbagliare.
-fonte: c7d0f2a47a53
+fonte: ab67acae6835
 ---
 
 Usa prima i pulsanti: scrivono i codici per te. Scrivi il testo a mano per cambiare molte cose insieme o per incollare una lista che hai altrove.
@@ -94,7 +94,7 @@ I pulsanti **Proprietario** e **Tag** scelgono dal menu di Discord, quindi raggi
 Nel testo scrivi il codice della persona dove andrebbe il nome: `<@`, il suo ID e `>`, come `<@123456789012345678>`. Da solo è un tag; seguito da due punti è il proprietario. Due modi per ottenerlo:
 
 - in una qualsiasi chat di Discord scrivi `\@` e l'inizio del suo nome, scegli la persona dal menu e invia: il messaggio mostra il suo codice, pronto da copiare;
-- con la **Modalità sviluppatore** attiva (Impostazioni utente → Avanzate), clicca con il tasto destro sulla persona → **Copia ID**, poi scrivi l'ID tra `<@` e `>`.
+- con la **Modalità per sviluppatori** attiva (Impostazioni utente → Sviluppatore), clicca con il tasto destro sulla persona → **Copia ID utente**, poi scrivi l'ID tra `<@` e `>`.
 
 Salva: la prossima volta che la form si apre la persona compare per nome.
 
@@ -131,7 +131,7 @@ Scrivi `#` e il nome del canale, come lo mostra la barra laterale:
 
 Funziona ogni canale che puoi menzionare: canali di testo, annunci, vocali, stage, forum, media e thread attivi. Le categorie no.
 
-<div class="callout"><div class="callout-t">Funziona anche il link di un canale</div>Clicca con il tasto destro sul canale nella barra laterale → <strong>Copia link</strong> e incollalo nel task: TTM riconosce il link e lo <strong>abbrevia in un tag di canale</strong>, che la form poi mostra come <code>#nome</code>. I link che puntano a uno specifico <em>messaggio</em> restano come sono: rimangono link cliccabili.</div>
+<div class="callout"><div class="callout-t">Funziona anche il link di un canale</div>Clicca con il tasto destro sul canale nella barra laterale → <strong>Copia il link</strong> e incollalo nel task: TTM riconosce il link e lo <strong>abbrevia in un tag di canale</strong>, che la form poi mostra come <code>#nome</code>. I link che puntano a uno specifico <em>messaggio</em> restano come sono: rimangono link cliccabili.</div>
 
 ## Aggiungere un link
 
@@ -152,7 +152,7 @@ La destinazione non deve per forza essere una pagina web. I link `mailto:`, `tel
 
 Il primo trasforma un task in un link per scrivere a quella persona con un click. Il secondo compone il numero direttamente da un telefono.
 
-Un link può anche puntare a **un'altra lista**: clicca con il tasto destro sul suo messaggio → **Copia link del messaggio** e incollalo tra le parentesi. I link ai messaggi restano come sono: solo i link semplici a un canale diventano un tag `#canale`.
+Un link può anche puntare a **un'altra lista**: clicca con il tasto destro sul suo messaggio → **Copia il link del messaggio** e incollalo tra le parentesi. I link ai messaggi restano come sono: solo i link semplici a un canale diventano un tag `#canale`.
 
 ## Emoji dei pulsanti
 

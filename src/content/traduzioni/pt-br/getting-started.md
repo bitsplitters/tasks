@@ -105,7 +105,7 @@ Todos os botões sob a lista: [A lista no canal](/docs/the-task-list/) e [Editan
   <img alt="A lista no canal, com o ponteiro em Activity, o primeiro botão abaixo dela. Depois a janela da Activity com a mesma lista: uma caixa para tocar em cada tarefa e, abaixo da lista, os botões dela e o aviso para sair com Sair." />
 </picture>
 
-Na Activity você trabalha na lista em uma janela dentro do Discord, com caixas e painéis no lugar de menus. Aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, o primeiro botão sob a lista. Os outros no canal podem entrar com você. Você também pode começar pelo Iniciador de apps do Discord ou por uma chamada de voz: veja [Quatro jeitos de entrar](/docs/activity/#four-ways-in).
+Na Activity você trabalha na lista em uma janela dentro do Discord, com caixas e painéis no lugar de menus. Aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, o primeiro botão sob a lista. Os outros no canal podem entrar com você. Você também pode começar pelo Executor de App do Discord ou por uma chamada de voz: veja [Quatro jeitos de entrar](/docs/activity/#four-ways-in).
 
 ### Marque uma tarefa
 

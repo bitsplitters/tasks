@@ -52,7 +52,7 @@ Haz clic en **Propietario** hasta que se ponga azul. En el menú bajo los botone
 
 TTM crea un rol para esas personas y lo pone como propietario. En la Activity, elígelas en el panel de la tarea: consulta [Propietario](/docs/activity-list/#owner).
 
-Es una función [Premium](/docs/premium/). El bot necesita el permiso *Gestionar roles*: un administrador se lo concede al rol del bot en *Configuración del servidor → Roles*, no en un canal. Consulta [Propietario: una persona, un rol o varias personas](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
+Es una función [Premium](/docs/premium/). El bot necesita el permiso *Gestionar roles*: un administrador se lo concede al rol del bot en *Ajustes del servidor → Roles*, no en un canal. Consulta [Propietario: una persona, un rol o varias personas](/docs/owners-and-tags/#owner-a-person-a-role-or-several-people).
 
 ### Eliminé por error el mensaje de la lista
 
@@ -117,7 +117,7 @@ Tras una recarga, **Salir** te saca igualmente de la lista, pero por un error de
 ### Mi recordatorio no llegó
 
 - **El recordatorio va al propietario de la tarea.** Eres tú solo si la tarea no tenía propietario cuando lo configuraste. Una persona recibe un mensaje directo, y un rol recibe una mención en el canal de la lista. Consulta [Las reglas](/docs/reminders/#the-rules).
-- **El propietario debe permitir los mensajes directos de los miembros del servidor**, en la *Configuración de privacidad* del servidor. Consulta [Recordatorios por mensaje directo](/docs/known-limits/#reminders-by-direct-message).
+- **El propietario debe permitir los mensajes directos de los miembros del servidor**, en los *Ajustes de privacidad* del servidor. Consulta [Recordatorios por mensaje directo](/docs/known-limits/#reminders-by-direct-message).
 - **El propietario es un rol que no se puede mencionar.** El recordatorio aparece en el canal, pero nadie recibe una notificación.
 - **El rol propietario se eliminó.** El recordatorio no se envía a nadie. Elige otro propietario para la tarea. Consulta [Recordatorios a un rol](/docs/known-limits/#reminders-to-a-role).
 - **TTM no puede escribir en el canal de la lista.** Consulta [Los permisos que pide TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
@@ -149,11 +149,11 @@ Durante la beta no hay ningún límite de listas. Después, el plan Free te perm
 
 ### ¿Quién puede sellar o eliminar una lista?
 
-En el panel **Más** de una lista, **Sellar** y **Eliminar** solo los ven los miembros con *Gestionar mensajes* en el canal. En `/config lists` se aplica la regla de `/config`: por defecto, los miembros con *Administrar servidor*. Consulta [Qué hay dentro de Más](/docs/the-task-list/#whats-inside-more) y [Quién puede abrir /config](/docs/config/#who-can-open-config).
+En el panel **Más** de una lista, **Sellar** y **Eliminar** solo los ven los miembros con *Gestionar mensajes* en el canal. En `/config lists` se aplica la regla de `/config`: por defecto, los miembros con *Gestionar servidor*. Consulta [Qué hay dentro de Más](/docs/the-task-list/#whats-inside-more) y [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 ### No encuentro el comando `/config`
 
-Por defecto, solo los miembros con el permiso *Administrar servidor* ven `/config`. Un administrador puede abrirlo a tu rol en *Configuración del servidor → Integraciones → Team Tasks Manager*. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
+Por defecto, solo los miembros con el permiso *Gestionar servidor* ven `/config`. Un administrador puede abrirlo a tu rol en *Ajustes del servidor → Integraciones → Team Tasks Manager*. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 ### El bot dice que falta un permiso
 

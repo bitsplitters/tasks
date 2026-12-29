@@ -1,5 +1,5 @@
 // I testi della demo in italiano: le stesse chiavi di src/i18n/testi/en/demo.ts.
-export const fonte = 'e198539659df';
+export const fonte = '4ee1e36a4cad';
 
 export const testi = {
   // Cosa fanno i pulsanti, nei tooltip: la prima riga del canale
@@ -30,11 +30,12 @@ export const testi = {
   'discord.invia': 'Invia',
   'discord.chiudi': 'Chiudi',
   'discord.obbligatorio': 'Questo campo è obbligatorio.',
-  'discord.almeno': 'Deve contenere almeno {n} caratteri.',
+  'discord.almeno': 'La lunghezza minima richiesta è di {n} caratteri.',
   'discord.togli': 'Rimuovi {nome}',
-  'discord.nessuno': 'Nessun risultato trovato',
-  'discord.soloTu': 'Solo tu puoi vedere questo messaggio',
-  'discord.dismiss': 'Ignora messaggio',
+  'discord.nessuno': 'Nessun risultato',
+  'discord.soloTu': 'Solo tu puoi vederlo',
+  'discord.separa': '•',
+  'discord.dismiss': 'Chiudi messaggio',
   'discord.scrivi': 'Invia un messaggio in #{nome}',
   'discord.app': 'App',
   // From a message: il messaggio di Mia che diventa un task

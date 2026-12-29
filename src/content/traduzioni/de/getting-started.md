@@ -105,7 +105,7 @@ Jeder Button unter der Liste: [Die Liste im Kanal](/docs/the-task-list/) und [Ei
   <img alt="Die Liste im Kanal, mit dem Zeiger auf Activity, dem ersten Button darunter. Dann das Fenster der Activity mit derselben Liste: ein Kästchen zum Antippen für jede Aufgabe und unter der Liste ihre Buttons und der Hinweis, die Activity mit Verlassen zu beenden." />
 </picture>
 
-In der Activity arbeitest du an der Liste in einem Fenster innerhalb von Discord, mit Kästchen und Panels statt Menüs. Drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, den ersten Button unter der Liste. Die anderen im Kanal können dir dort beitreten. Du kannst auch über den App-Launcher von Discord oder aus einem Sprachanruf starten: siehe [Vier Wege hinein](/docs/activity/#four-ways-in).
+In der Activity arbeitest du an der Liste in einem Fenster innerhalb von Discord, mit Kästchen und Panels statt Menüs. Drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, den ersten Button unter der Liste. Die anderen im Kanal können dir dort beitreten. Du kannst auch über den App Launcher von Discord oder aus einem Sprachanruf starten: siehe [Vier Wege hinein](/docs/activity/#four-ways-in).
 
 ### Eine Aufgabe abhaken
 

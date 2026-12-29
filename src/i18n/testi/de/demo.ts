@@ -1,5 +1,5 @@
 // Die Texte der Demo auf Deutsch: die gleichen Schlüssel wie src/i18n/testi/en/demo.ts.
-export const fonte = 'e198539659df';
+export const fonte = '4ee1e36a4cad';
 
 export const testi = {
   // Was die Buttons tun, in den Tooltips: die erste Zeile des Kanals
@@ -27,14 +27,15 @@ export const testi = {
 
   // Der Discord-Client in dieser Sprache
   'discord.annulla': 'Abbrechen',
-  'discord.invia': 'Senden',
+  'discord.invia': 'Absenden',
   'discord.chiudi': 'Schließen',
-  'discord.obbligatorio': 'Dieses Feld ist erforderlich.',
-  'discord.almeno': 'Muss mindestens {n} Zeichen lang sein.',
+  'discord.obbligatorio': 'Dieses Feld ist ein Pflichtfeld.',
+  'discord.almeno': 'Muss {n} Zeichen oder länger sein.',
   'discord.togli': '{nome} entfernen',
   'discord.nessuno': 'Keine Ergebnisse gefunden',
-  'discord.soloTu': 'Nur du kannst das sehen',
-  'discord.dismiss': 'Nachricht ausblenden',
+  'discord.soloTu': 'Diese Nachricht kannst nur du sehen',
+  'discord.separa': '•',
+  'discord.dismiss': 'Nachricht verwerfen',
   'discord.scrivi': 'Nachricht an #{nome}',
   'discord.app': 'Apps',
   // From a message: il messaggio di Mia che diventa un task

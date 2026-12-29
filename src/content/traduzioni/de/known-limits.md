@@ -52,7 +52,7 @@ Wiederholungen gibt es nur in einem Tarif, der wiederkehrende Erinnerungen enth�
 
 Die Erinnerung an eine Person kommt per Direktnachricht an und hängt deshalb von den DM-Einstellungen des Besitzers ab. Nimmt der Besitzer keine Direktnachrichten von Servermitgliedern an, lehnt Discord die Nachricht ab, und diese Erinnerung kommt nicht an. Dasselbe passiert, wenn der Besitzer keinen Server mehr mit dem Bot teilt.
 
-Um Direktnachrichten von den Mitgliedern eines Servers anzunehmen, klicke auf den Servernamen und dann auf *Datenschutzeinstellungen*.
+Um Direktnachrichten von den Mitgliedern eines Servers anzunehmen, klicke auf den Servernamen und dann auf *Privatsphäreeinstellungen*.
 
 Nach einer abgelehnten Nachricht merkt sich TTM das und versucht es **6 Stunden** lang nicht erneut bei dieser Person. Danach versucht es TTM wieder, und die erste Direktnachricht, die durchkommt, hebt die Pause auf.
 

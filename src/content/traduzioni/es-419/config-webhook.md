@@ -85,7 +85,7 @@ Body:
 
 ### Quién puede abrirlo
 
-Por defecto, solo los miembros con el permiso *Administrar servidor* pueden usar `/config webhook`, como el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
+Por defecto, solo los miembros con el permiso *Gestionar servidor* pueden usar `/config webhook`, como el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 ### Premium
 

@@ -5,7 +5,7 @@ group: Reference
 order: 9.4
 ---
 
-TTM keeps commands to a minimum: once a list exists, you do everything with buttons and menus. To run a command, type `/` in the message box and pick it. You can also open the **App Launcher** in the message bar and choose **Team Tasks Manager** under *Apps on this Server*.
+TTM keeps commands to a minimum: once a list exists, you do everything with buttons and menus. To run a command, type `/` in the message box and pick it. You can also open the **App Launcher** in the message bar and choose **Team Tasks Manager** under *Apps in this Server*.
 
 If your Discord is in another language, some names are translated: see [Command names in your language](#command-names-in-your-language) at the bottom.
 

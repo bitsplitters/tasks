@@ -172,6 +172,7 @@ export const discord = () => ({
   togli: (nome: string) => delSito('discord.togli', { nome }),
   nessuno: delSito('discord.nessuno'),
   soloTu: delSito('discord.soloTu'),
+  separa: delSito('discord.separa'),
   dismiss: delSito('discord.dismiss'),
   scrivi: (nome: string) => delSito('discord.scrivi', { nome }),
 });

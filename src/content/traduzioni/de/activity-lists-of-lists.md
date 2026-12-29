@@ -1,7 +1,7 @@
 ---
 title: "Liste von Listen in der Activity"
 description: "Ordne eine Liste von Listen an, indem du ihre Zeilen ziehst, oder erstelle eine auf der Startseite des Kanals."
-fonte: 09ef9c1dbf75
+fonte: 0ca4bd4ae654
 ---
 
 Ein Team mit vielen Listen verliert sie aus den Augen: Jede lebt in ihrem eigenen Kanal, und niemand sieht das ganze Bild. Eine **Liste von Listen** sammelt sie an einem Ort, einzeln oder in Gruppen, mit dem Fortschritt jeder Liste. In der Activity ordnest du sie an, ohne zu schreiben: Du ziehst ihre Zeilen an ihren Platz. Zum Lesen reicht die Nachricht im Kanal: siehe [Liste von Listen im Kanal](/docs/lists-of-lists/).
@@ -14,7 +14,7 @@ Sie ist eine Premium-Funktion: siehe [Premium](#premium) ganz unten.
   <img alt="Die Startseite von #scrims in der Activity: Neue Liste, dann Jetzt in der Activity mit Samstagsturnier, 0/6. Darunter Listen von Listen, mit Events, 8/19, und dem Zeiger darauf. Dann Aufgabenlisten, mit Monatsliga, 3/8, und Preise und Sponsoren, 5/5. Danach die Seite von Events: Startseite oben links, News, Einladen und Einstellungen rechts. Unter dem Titel die Gruppe Turniere in Fett, mit ihren zwei Listen darunter eingerückt, Samstagsturnier und Monatsliga, dann Preise und Sponsoren allein, klein und grau, weil sie fertig ist. Jede Liste endet mit einem kleinen ↗. Darunter der Balken und der blaue Button Bearbeiten." />
 </picture>
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, unter der Liste von Listen im Kanal — die Activity öffnet sich direkt darauf, im Editor, wenn niemand sie bearbeitet.
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, unter der Liste von Listen im Kanal — die Activity öffnet sich direkt darauf, schreibgeschützt, mit **Bearbeiten** darunter.
 - **Die Startseite des Kanals** — die Listen von Listen haben einen eigenen Teil, **Listen von Listen**, über den Aufgabenlisten. Jede zeigt ihren Titel, ihr Symbol und die erledigten Aufgaben all ihrer Listen. Tippe auf eine, um sie anzusehen, mit **Bearbeiten** darunter.
 - **Activity beitreten** <img class="inline-ic" src="/icons/activity.png" alt="" />, unter einer Liste von Listen, die jemand gerade anordnet — du kommst hinein und verfolgst sie schreibgeschützt, bis die Person fertig ist.
 
@@ -77,7 +77,7 @@ Die Nachricht im Kanal wartet auf **Aktualisieren**: siehe [Sie aktualisiert sic
 
 ### Wer gerade bearbeitet
 
-Wer eine freie Liste von Listen über **Activity** unter ihrer Nachricht öffnet oder **Bearbeiten** drückt, übernimmt sie. Die anderen sehen ihre Zeilen schreibgeschützt, darunter *Marco bearbeitet sie gerade*. Währenddessen behält die Nachricht im Kanal ihre Zeilen und Links, darunter nur **Activity beitreten**, und ihre letzte Zeile sagt *In der Activity in Bearbeitung: Marco*.
+Wer eine Liste von Listen nur öffnet, belegt sie nicht: Erst wer **Bearbeiten** drückt, übernimmt sie. Die anderen sehen ihre Zeilen schreibgeschützt, darunter *Marco bearbeitet sie gerade*. Währenddessen behält die Nachricht im Kanal ihre Zeilen und Links, darunter nur **Activity beitreten**, und ihre letzte Zeile sagt *In der Activity in Bearbeitung: Marco*.
 
 Wird die Liste von Listen wieder frei, geht **Bearbeiten** bei allen an, die sie ansehen: Wer zuerst drückt, übernimmt sie. Die Bearbeitung endet mit **Speichern** oder **Abbrechen**, nach 30 Sekunden ohne Berührung (bei 20 kommt eine Warnung) oder wenn die Verbindung abreißt und nicht innerhalb von 30 Sekunden zurückkommt. Wer fertig ist, bleibt auf der Liste von Listen, und **Startseite** <img class="inline-ic" src="/icons/home.png" alt="" /> führt zurück zur Startseite.
 

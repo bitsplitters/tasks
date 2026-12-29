@@ -93,9 +93,9 @@ Los cambios hechos en la Activity llegan como un único resumen, cuando la lista
 
 ### Quién puede usar listas y comandos
 
-Por defecto los comandos de la app siguen las reglas de visibilidad propias de Discord (Configuración del servidor → Integraciones). Los botones y las listas, en cambio, siguen siendo utilizables por cualquiera, salvo que **sincronices los permisos**: entonces la lista pasa a ser de solo lectura para quienes no tienen permiso, en el canal y en la Activity. Esto también se configura en [/config app](/docs/configuration/#sync-permissions).
+Por defecto los comandos de la app siguen las reglas de visibilidad propias de Discord (Ajustes del servidor → Integraciones). Los botones y las listas, en cambio, siguen siendo utilizables por cualquiera, salvo que **sincronices los permisos**: entonces la lista pasa a ser de solo lectura para quienes no tienen permiso, en el canal y en la Activity. Esto también se configura en [/config app](/docs/configuration/#sync-permissions).
 
-`/config` tiene una regla propia: por defecto solo lo ven los miembros con *Administrar servidor*. Un administrador puede cambiarlo en *Configuración del servidor → Integraciones*. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
+`/config` tiene una regla propia: por defecto solo lo ven los miembros con *Gestionar servidor*. Un administrador puede cambiarlo en *Ajustes del servidor → Integraciones*. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 Algunas acciones tienen una regla propia:
 
@@ -126,4 +126,4 @@ Cuando invitas al bot, Discord muestra los permisos que pide. Esto es para lo qu
 
 **En un canal de voz** una lista vive en el chat del canal, que no tiene hilos, y TTM necesita *Conectar* para publicar allí: consulta [Canales de voz](/docs/known-limits/#voice-channels).
 
-<div class="callout"><div class="callout-t">Conviene saber</div>Puedes concederlos más tarde desde <em>Configuración del servidor → Roles → Team Tasks Manager</em>, o por canal desde la configuración de permisos del canal. <em>Gestionar roles</em> es la excepción: solo funciona en el rol del bot, no por canal.</div>
+<div class="callout"><div class="callout-t">Conviene saber</div>Puedes concederlos más tarde desde <em>Ajustes del servidor → Roles → Team Tasks Manager</em>, o por canal desde la configuración de permisos del canal. <em>Gestionar roles</em> es la excepción: solo funciona en el rol del bot, no por canal.</div>
