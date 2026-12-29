@@ -58,6 +58,8 @@ function sali(el: HTMLElement, contenitore: HTMLElement, poi: () => void): void 
       }, prima ? ATTESA_MS : 0);
     }
     prima = false;
-  }, { threshold: [0, 0.25, 0.5, 0.75, 1] });
+    // Una soglia ogni centesimo: con cinque, la griglia di una colonna passava il mezzo schermo fra una e l'altra, e la
+    // mascotte saliva quando il bordo era già fuori dalla vista (390×664 e 360×740, 2026-12-29).
+  }, { threshold: Array.from({ length: 101 }, (_, i) => i / 100) });
   io.observe(contenitore);
 }
