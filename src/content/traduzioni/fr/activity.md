@@ -2,7 +2,7 @@
 title: "L'Activity"
 seoTitle: "Une liste de tâches en Activity Discord"
 description: "Ouvre une liste dans une fenêtre à l'intérieur de Discord, où ton équipe travaille dessus ensemble et voit chaque changement en direct."
-fonte: 2262b708d6ba
+fonte: 16ac8fee910d
 ---
 
 L'**Activity** ouvre une liste dans une fenêtre à l'intérieur de Discord, sur ordinateur et sur mobile. Plusieurs personnes travaillent dessus en même temps, une seule à la fois sur la même tâche, et voient chaque changement en direct. Quand la dernière personne part, la liste retourne dans son salon avec un récapitulatif de ce qui a changé. Elle parle la langue de ton Discord si TTM la parle, l'anglais sinon.
@@ -12,7 +12,7 @@ Cette page parle de l'entrée et de la sortie. Comment tu travailles sur la list
 ## Quatre façons d'entrer
 
 - **Depuis une liste dans un salon** : appuie sur **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, le premier bouton sous la liste. Cette liste s'ouvre. Voir [Ouvrir une liste dans l'Activity](#open-a-list-in-the-activity).
-- **Depuis la barre de messages** : dans un salon textuel, ouvre le **Lanceur d'applications** de Discord, choisis Team Tasks Manager, puis **Launch**. Voir [L'accueil du salon](#the-home-of-the-channel).
+- **Depuis la barre de messages** : dans un salon textuel, ouvre le **Lanceur d'applications** de Discord, choisis Team Tasks Manager, puis **Lancer**. Voir [L'accueil du salon](#the-home-of-the-channel).
 - **Depuis un appel vocal** : appuie sur le bouton Activités de l'appel et choisis Team Tasks Manager.
 - **Depuis quelqu'un qui est déjà dedans** : appuie sur **Rejoindre l'Activity** sous la liste, sur **Rejoindre** de Discord dans son profil, ou sur l'invitation que cette personne t'envoie. Voir [Rejoindre les autres](#join-the-others).
 
@@ -107,6 +107,10 @@ Le bouton suit les règles du reste de la liste, comme les [permissions synchron
 - tant que la base de données ne répond pas ;
 - là où Discord ne propose pas l'Activity dans ta région : la liste continue de marcher dans le salon ;
 - quand ton offre n'a plus de place libre : voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work).
+
+### Dans un salon vocal
+
+Dans le chat d'un salon vocal, **Activity** te connecte aussi à l'appel, car c'est là que Discord ouvre l'Activity. Quand tu quittes l'Activity, tu restes dans l'appel jusqu'à ce que tu te déconnectes.
 
 ### Inviter d'autres personnes
 

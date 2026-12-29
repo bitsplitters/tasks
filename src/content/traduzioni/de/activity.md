@@ -2,7 +2,7 @@
 title: "Die Activity"
 seoTitle: "Eine To-do-Liste als Discord-Activity"
 description: "Öffne eine Liste in einem Fenster innerhalb von Discord, in dem dein Team gemeinsam daran arbeitet und jede Änderung sofort sieht."
-fonte: 2262b708d6ba
+fonte: 16ac8fee910d
 ---
 
 Die **Activity** öffnet eine Liste in einem Fenster innerhalb von Discord, am Desktop und auf dem Handy. Mehrere Personen arbeiten gleichzeitig daran, an derselben Aufgabe immer nur eine, und sehen jede Änderung live. Wenn die letzte Person geht, kommt die Liste mit einer Zusammenfassung der Änderungen in ihren Kanal zurück. Sie spricht deine Discord-Sprache, wenn TTM sie kann, sonst Englisch.
@@ -12,11 +12,11 @@ Diese Seite handelt vom Hinein- und Hinausgehen. Wie du in der Liste arbeitest, 
 ## Vier Wege hinein
 
 - **Aus einer Liste in einem Kanal**: Drücke **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, den ersten Button unter der Liste. Diese Liste öffnet sich. Siehe [Eine Liste in der Activity öffnen](#open-a-list-in-the-activity).
-- **Aus der Nachrichtenleiste**: Öffne in einem Textkanal den **App-Launcher** von Discord, wähle Team Tasks Manager und dann **Launch**. Siehe [Die Startseite des Kanals](#the-home-of-the-channel).
+- **Aus der Nachrichtenleiste**: Öffne in einem Textkanal den **App Launcher** von Discord, wähle Team Tasks Manager und dann **Start**. Siehe [Die Startseite des Kanals](#the-home-of-the-channel).
 - **Aus einem Sprachanruf**: Drücke den Aktivitäten-Button des Anrufs und wähle Team Tasks Manager.
 - **Von jemandem, der schon drin ist**: Drücke **Activity beitreten** unter der Liste, das **Beitreten** von Discord im Profil der Person oder die Einladung, die sie dir schickt. Siehe [Den anderen beitreten](#join-the-others).
 
-Der App-Launcher und der Sprachanruf öffnen die Startseite des Kanals mit allen seinen Listen: Dort wählst du eine aus oder erstellst eine neue.
+Der App Launcher und der Sprachanruf öffnen die Startseite des Kanals mit allen seinen Listen: Dort wählst du eine aus oder erstellst eine neue.
 
 ## Eine Liste in der Activity öffnen
 
@@ -50,7 +50,7 @@ Discord fragt dich vorher, in dem Fenster, in dem du TTM mitteilst, wer du bist.
   <img alt="Die Liste in der Activity, mit dem Zeiger auf Startseite, oben links. Dann die Startseite des Kanals mit dem Titel #scrims, oben rechts News, Einladen und das Zahnrad, unter dem Titel Neue Liste. Unter Jetzt in der Activity steht Samstagsturnier mit 0/6, unter Im Kanal Monatsliga mit 3/8 und Preise und Sponsoren mit abgehaktem Kästchen und 5/5." />
 </picture>
 
-Wenn du vom **App-Launcher** oder aus einem **Sprachanruf** startest (siehe [Vier Wege hinein](#four-ways-in)), öffnet TTM die Startseite des Kanals mit dem Namen des Kanals als Titel. Threads, Forenbeiträge, Ankündigungskanäle und Stages bleiben außen vor. Die Startseite hat drei Teile:
+Wenn du vom **App Launcher** oder aus einem **Sprachanruf** startest (siehe [Vier Wege hinein](#four-ways-in)), öffnet TTM die Startseite des Kanals mit dem Namen des Kanals als Titel. Threads, Forenbeiträge, Ankündigungskanäle und Stages bleiben außen vor. Die Startseite hat drei Teile:
 
 - **Neue Liste**, unter dem Titel: eine Aufgabenliste oder eine [Liste von Listen](/docs/activity-lists-of-lists/#create-one-from-the-home). Eine Aufgabenliste ist ein Titel und die Aufgaben, so geschrieben wie in [Erstelle deine erste Liste](/docs/getting-started/#2-create-your-first-list), hier erstellt und gleich in der Activity.
 
@@ -103,10 +103,14 @@ Verbindet sich das Fenster nicht innerhalb von 30 Sekunden, warnt dich TTM, und 
 
 Der Button folgt den Regeln der restlichen Liste, etwa den [synchronisierten Berechtigungen](/docs/configuration/#sync-permissions) in `/config app`. TTM lehnt auch ab, in einer Nachricht, die nur du siehst:
 
-- ohne die Discord-Berechtigung *Aktivitäten verwenden* im Kanal, die ein Admin in den *Berechtigungen* des Kanals gewährt;
+- ohne die Discord-Berechtigung *Aktivitäten nutzen* im Kanal, die ein Admin in den *Berechtigungen* des Kanals gewährt;
 - solange die Datenbank nicht antwortet;
 - wo Discord die Activity in deiner Region nicht anbietet: Die Liste funktioniert weiter im Kanal;
 - wenn dein Tarif keinen freien Platz hat: siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work).
+
+### In einem Sprachkanal
+
+Im Chat eines Sprachkanals verbindet dich **Activity** auch mit dem Anruf, denn dort öffnet Discord die Activity. Wenn du die Activity verlässt, bleibst du im Anruf, bis du die Verbindung trennst.
 
 ### Andere einladen
 

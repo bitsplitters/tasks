@@ -1,10 +1,17 @@
 ---
 title: "Notas de la versión"
 description: "Las novedades de Team Tasks Manager, de la más reciente a la más antigua."
-fonte: 6cf7ade96dba
+fonte: 5dbe3b04ccf3
 ---
 
 Aquí está cada cambio que ves en Discord, del más reciente al más antiguo. Cada entrada enlaza a la página que lo explica.
+
+## 2.13.2 — Una lista de listas se abre para leerla
+
+Released 2026-12-29
+
+- **[Abrir una lista de listas en la Activity no la ocupa](/docs/activity-lists-of-lists/#who-is-editing)** — **Activity**, bajo una lista de listas del canal, ahora la abre en solo lectura, con **Editar** debajo. Antes iba directamente al editor: mientras tú solo la leías, nadie más podía editarla.
+- **[TTM dice cuál es el canal que no ve](/docs/troubleshooting/#the-bot-says-a-permission-is-missing)** — cuando le falta *Ver canal*, por ejemplo en el canal donde quieres clonar una lista, su mensaje ahora nombra ese canal. Antes lo llamaba *#hidden*.
 
 ## 2.13.1 — La Activity pregunta antes de recordarte
 
@@ -73,7 +80,7 @@ Released 2026-12-14
 
 Released 2026-12-09
 
-- **[Añadir a una lista](/docs/from-a-message/#add-to-a-list)** — haz clic con el botón derecho en un mensaje, o mantenlo pulsado en el celular, abre **Aplicaciones** y elige **Añadir a una lista**: el mensaje se convierte en una tarea al final de una lista del canal, con un enlace de vuelta. Si hay varias listas en el canal, TTM pregunta cuál.
+- **[Añadir a una lista](/docs/from-a-message/#add-to-a-list)** — haz clic con el botón derecho en un mensaje, o mantenlo pulsado en el celular, abre **Apps** y elige **Añadir a una lista**: el mensaje se convierte en una tarea al final de una lista del canal, con un enlace de vuelta. Si hay varias listas en el canal, TTM pregunta cuál.
 - **[Crear lista desde mensaje](/docs/from-a-message/#new-list-from-message)** — desde el mismo menú se abre el formulario de creación de `/crear-lista`, relleno con el mensaje: la primera línea es el título, las demás son tareas y los elementos con sangría, subtareas. Corrige lo que haga falta y guarda.
 - **[Hecho y Posponer en el recordatorio](/docs/reminders/#done-and-snooze-in-the-direct-message)** — el mensaje directo de un recordatorio tiene **Hecho**, que completa la tarea como cuando la marcas en el canal, y **Posponer…**, que mueve el recordatorio 15 minutos, 1 hora, 3 horas o 1 día. Un recordatorio repetido solo tiene **Hecho**, que detiene la serie; un recordatorio a un rol no cambia.
 - **[La Activity se abre más rápido](/docs/activity/#open-a-list-in-the-activity)** — desde la segunda vez en el mismo dispositivo, la Activity reutiliza durante 7 días tu acceso a Discord de la vez anterior. La lista aparece enseguida, sin esperar al mensaje del canal: en el celular, cerca de un segundo en lugar de cinco. Los nombres que TTM no recuerda llegan un momento después.
@@ -188,7 +195,7 @@ Released 2026-11-15
 - **[Un primer botón nuevo](/docs/activity/#open-a-list-in-the-activity)** — **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> lleva la lista a la Activity, en canales de texto y en el chat de los canales de voz. Necesita el permiso de Discord *Usar actividades* en el canal. Una lista que ya esté en tus canales lo recibe la próxima vez que cambie.
 - **[Clonar lista está en Más](/docs/the-task-list/#whats-inside-more)** — encima de **Descargar**, y ahí también con la lista bloqueada. La Guía también lo dice.
 - **[Mientras una lista está en la Activity](/docs/activity/#join-the-others)** — su mensaje en el canal solo tiene **Entrar a la Activity**, y la lista no se puede cambiar ahí.
-- **[Launch](/docs/activity/#the-home-of-the-channel)** — el **Lanzador de aplicaciones** de Discord, o el botón de actividades de una llamada de voz, abre las listas del canal. Únete a una, lleva otra a la Activity o crea una nueva.
+- **[Iniciar](/docs/activity/#the-home-of-the-channel)** — el **Lanzador de aplicaciones** de Discord, o el botón de actividades de una llamada de voz, abre las listas del canal. Únete a una, lleva otra a la Activity o crea una nueva.
 - **[`/config lists`](/docs/activity/#what-stays-in-the-channel)** — una lista en la Activity se marca como *en la Activity*. **Eliminar** la quita para todos, y **Sellar** primero la devuelve al canal.
 - **[La oferta Founder](/premium/#founder)** — durante un tiempo limitado antes de que termine la beta, cada servidor puede desbloquear la insignia Founder; los primeros 5000 Founder que compren (1000 desde el 22 de noviembre de 2026) obtienen el plan anual a 20 € en vez de 36 €, sin IVA.
 - **Recordatorios de rol por mensaje directo** — cuando el bot no puede escribir en el canal de la lista, el aviso que acompaña al recordatorio está en el idioma de quien eligió a las personas del rol.
@@ -242,7 +249,7 @@ Released 2026-10-26
 
 - **`/invite`** — una tarjeta pública con el logotipo, qué hace el bot y cómo empezar (la misma presentación que su página del App Directory) y tres botones: agregarlo a otro servidor (la página de autorización de Discord, directamente desde el bot), la guía y el servidor de soporte. El mismo nombre en todos los idiomas: consulta [Referencia de comandos](/docs/commands/).
 - **Una tarjeta de bienvenida al entrar por primera vez** — una vez en la vida de un servidor, en su canal del sistema: qué hace el bot, tres pasos para empezar con `/crear-lista` y `/config app`, qué permisos pide y por qué: consulta [Conceptos básicos](/docs/core-concepts/#the-permissions-ttm-asks-for). Nunca por mensaje directo. No se envía nada cuando el servidor no tiene canal del sistema, oculta ahí los avisos de entrada o el bot no puede escribir en él.
-- **`/help` dice quién ve los comandos de configuración** — la página de Configuración ahora dice que Discord muestra los tres subcomandos de `/config` solo a quien tiene *Administrar servidor*, y dónde puede cambiarlo un administrador.
+- **`/help` dice quién ve los comandos de configuración** — la página de Configuración ahora dice que Discord muestra los tres subcomandos de `/config` solo a quien tiene *Gestionar servidor*, y dónde puede cambiarlo un administrador.
 - **`/config app` te avisa cuando la zona horaria sigue siendo la predeterminada** — una línea bajo la zona actual, hasta que elijas la de tu equipo.
 - **Consejos en el estado del bot** — la línea bajo el nombre del bot cambia cada diez minutos.
 - **El panel Más** termina con el pie de página, como todas las demás páginas.

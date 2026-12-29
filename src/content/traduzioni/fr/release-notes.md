@@ -1,10 +1,17 @@
 ---
 title: "Notes de version"
 description: "Les nouveautés de Team Tasks Manager, de la plus récente à la plus ancienne."
-fonte: 6cf7ade96dba
+fonte: 5dbe3b04ccf3
 ---
 
 Tous les changements que tu vois dans Discord sont listés ici, du plus récent au plus ancien. Chaque entrée renvoie vers la page qui l'explique.
+
+## 2.13.2 — Une liste de listes s'ouvre en lecture
+
+Released 2026-12-29
+
+- **[Ouvrir une liste de listes dans l'Activity ne la réserve pas](/docs/activity-lists-of-lists/#who-is-editing)** — **Activity**, sous une liste de listes dans le salon, l'ouvre maintenant en lecture seule, avec **Modifier** en dessous. Avant, on arrivait directement dans l'éditeur : pendant que tu la lisais seulement, personne d'autre ne pouvait la modifier.
+- **[TTM nomme le salon qu'il ne voit pas](/docs/troubleshooting/#the-bot-says-a-permission-is-missing)** — quand il lui manque *Voir le salon*, par exemple dans le salon où tu veux cloner une liste, son message nomme maintenant ce salon. Avant, il l'appelait *#hidden*.
 
 ## 2.13.1 — L'Activity demande avant de se souvenir de toi
 
@@ -188,7 +195,7 @@ Released 2026-11-15
 - **[Un nouveau premier bouton](/docs/activity/#open-a-list-in-the-activity)** — **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> emmène la liste dans l'Activity, dans les salons textuels et dans le chat des salons vocaux. Il faut la permission Discord *Utiliser les Activités* sur le salon. Une liste déjà présente dans tes salons l'obtient à son prochain changement.
 - **[Cloner la liste est dans Autre](/docs/the-task-list/#whats-inside-more)** — au-dessus de **Télécharger**, et là même quand la liste est verrouillée. Le Guide le dit aussi.
 - **[Quand une liste est dans l'Activity](/docs/activity/#join-the-others)** — son message dans le salon n'a que **Rejoindre l'Activity**, et la liste ne peut pas y être modifiée.
-- **[Launch](/docs/activity/#the-home-of-the-channel)** — le **Lanceur d'applications** de Discord, ou le bouton des Activités d'un appel vocal, ouvre les listes du salon. Rejoins-en une, emmène-en une autre dans l'Activity, ou crée-en une nouvelle.
+- **[Lancer](/docs/activity/#the-home-of-the-channel)** — le **Lanceur d'applications** de Discord, ou le bouton des Activités d'un appel vocal, ouvre les listes du salon. Rejoins-en une, emmène-en une autre dans l'Activity, ou crée-en une nouvelle.
 - **[`/config lists`](/docs/activity/#what-stays-in-the-channel)** — une liste dans l'Activity est marquée *dans l'Activity*. **Supprimer** la retire pour tout le monde, et **Sceller** la ramène d'abord dans le salon.
 - **[L'offre Founder](/premium/#founder)** — pour une durée limitée avant la fin de la bêta, chaque serveur peut débloquer le badge Founder ; les 5 000 premiers Founders à acheter (1 000 depuis le 22 novembre 2026) obtiennent l'offre annuelle à 20 € au lieu de 36 €, hors TVA.
 - **Rappels de rôle par message privé** — quand le bot ne peut pas écrire dans le salon de la liste, l'avis qui accompagne le rappel est dans la langue de la personne qui a choisi les membres du rôle.

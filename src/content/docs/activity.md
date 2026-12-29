@@ -110,6 +110,10 @@ The button follows the rules of the rest of the list, such as the [permissions s
 - where Discord doesn't offer the Activity in your region: the list keeps working in the channel;
 - when your plan has no free place: see [How the three places work](/docs/premium/#how-the-three-places-work).
 
+### In a voice channel
+
+In the chat of a voice channel, pressing **Activity** also connects you to the call, because that's where Discord opens the Activity. When you leave the Activity, you stay in the call until you disconnect.
+
 ### Inviting others
 
 It needs Discord's *Create Invite* permission on the channel: without it, TTM tells you so on the button, and how an admin grants it.

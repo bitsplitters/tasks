@@ -1,7 +1,7 @@
 ---
 title: "Liste de listes dans l'Activity"
 description: "Organise une liste de listes en faisant glisser ses lignes, ou crées-en une depuis l'accueil du salon."
-fonte: 09ef9c1dbf75
+fonte: 0ca4bd4ae654
 ---
 
 Une équipe qui a beaucoup de listes finit par les perdre de vue : chacune vit dans son salon, et personne ne voit l'ensemble. Une **liste de listes** les rassemble en un seul endroit, seules ou en groupes, avec l'avancement de chacune. Dans l'Activity, tu l'organises sans rien écrire : tu fais glisser ses lignes à leur place. Pour la lire, le message du salon suffit : voir [Liste de listes dans le salon](/docs/lists-of-lists/).
@@ -14,7 +14,7 @@ C'est une fonction Premium : voir [Premium](#premium) en bas de page.
   <img alt="L'accueil de #scrims dans l'Activity : Nouvelle liste, puis En ce moment dans l'Activity avec Tournoi du samedi, 0/6. Dessous Listes de listes, avec Événements, 8/19, et le pointeur dessus. Puis Listes de tâches, avec Ligue mensuelle, 3/8, et Lots et sponsors, 5/5. Ensuite la page d'Événements : Accueil en haut à gauche, News, Inviter et Paramètres à droite. Sous le titre, le groupe Tournois en gras, avec ses deux listes en retrait en dessous, Tournoi du samedi et Ligue mensuelle, puis Lots et sponsors seule, petite et grise parce qu'elle est terminée. Chaque liste finit par une petite ↗. En dessous, la barre et le bouton bleu Modifier." />
 </picture>
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sous la liste de listes dans le salon — l'Activity s'ouvre directement dessus, dans l'éditeur si personne ne la modifie.
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sous la liste de listes dans le salon — l'Activity s'ouvre directement dessus, en lecture seule, avec **Modifier** en dessous.
 - **L'accueil du salon** — les listes de listes ont leur propre partie, **Listes de listes**, au-dessus des listes de tâches. Chacune montre son titre, son icône et les tâches faites de toutes ses listes. Touches-en une pour la voir, avec **Modifier** dessous.
 - **Rejoindre l'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sous une liste de listes que quelqu'un est en train d'organiser — tu entres et tu la suis, en lecture seule, jusqu'à ce que cette personne ait fini.
 
@@ -77,7 +77,7 @@ Le message du salon attend **Actualiser** : voir [Elle ne se met pas à jour to
 
 ### Qui est en train de modifier
 
-Qui ouvre une liste de listes libre depuis **Activity** sous son message, ou appuie sur **Modifier**, la prend. Les autres voient ses lignes en lecture seule, avec *En cours de modification par Marco* dessous. Pendant ce temps, le message du salon garde ses lignes et ses liens, avec seulement **Rejoindre l'Activity** dessous, et sa dernière ligne dit *En cours de modification dans l'Activity : Marco*.
+Ouvrir une liste de listes ne la réserve pas : c'est la personne qui appuie sur **Modifier** qui la prend. Les autres voient ses lignes en lecture seule, avec *En cours de modification par Marco* dessous. Pendant ce temps, le message du salon garde ses lignes et ses liens, avec seulement **Rejoindre l'Activity** dessous, et sa dernière ligne dit *En cours de modification dans l'Activity : Marco*.
 
 Quand la liste de listes est de nouveau libre, **Modifier** s'allume pour tous ceux qui la regardent : le premier qui appuie dessus la prend. Le tour se termine avec **Enregistrer** ou **Annuler**, après 30 secondes sans toucher à rien (un avertissement arrive à 20), ou quand la connexion tombe et ne revient pas dans les 30 secondes. Qui a fini reste sur la liste de listes, et **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" /> ramène à l'accueil.
 

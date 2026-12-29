@@ -1,7 +1,7 @@
 ---
 title: Lista di liste nell'Activity
 description: Disponi una lista di liste trascinando le sue righe, oppure creane una dalla home del canale.
-fonte: 09ef9c1dbf75
+fonte: 0ca4bd4ae654
 ---
 
 Una squadra con tante liste le perde di vista: ognuna si trova nel suo canale e nessuno vede il quadro intero. Una **lista di liste** le raccoglie in un posto solo, da sole o in gruppi, con quanto è fatto in ognuna. Nell'Activity la disponi senza scrivere: trascini le righe al loro posto. Per leggerla basta il messaggio nel canale: vedi [Lista di liste nel canale](/docs/lists-of-lists/).
@@ -14,7 +14,7 @@ Una squadra con tante liste le perde di vista: ognuna si trova nel suo canale e 
   <img alt="La home di #scrims nell'Activity: Nuova lista, poi Ora nell'Activity con Torneo del sabato a 0/6. Sotto, Liste di liste con Eventi a 8/19, sotto il puntatore. Poi Liste di task con Lega mensile a 3/8 e Premi e sponsor a 5/5. Poi la pagina di Eventi: Home in alto a sinistra, News, Invita e Impostazioni a destra. Sotto il titolo, il gruppo Tornei in grassetto con le sue due liste rientrate, Torneo del sabato e Lega mensile; poi Premi e sponsor da sola, piccola e grigia perché è completa. Ogni lista finisce con una piccola ↗. Sotto, la barra e il pulsante blu Modifica." />
 </picture>
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sotto la lista di liste nel canale — l'Activity si apre direttamente su di lei, nell'editor se nessuno la sta modificando.
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sotto la lista di liste nel canale — l'Activity si apre direttamente su di lei, in sola lettura, con **Modifica** sotto.
 - **La home del canale** — le liste di liste hanno una parte loro, **Liste di liste**, sopra le liste di task. Ognuna mostra il titolo, la sua icona e i task fatti di tutte le sue liste. Toccane una per vederla, con sotto **Modifica**.
 - **Entra nell'Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, sotto una lista di liste che qualcuno sta disponendo — entri e la segui in sola lettura finché non ha finito.
 
@@ -77,7 +77,7 @@ Il messaggio nel canale aspetta **Aggiorna**: vedi [Non si aggiorna da sola](/do
 
 ### Chi la sta modificando
 
-Chi apre una lista di liste libera da **Activity** sotto il suo messaggio, o preme **Modifica**, la prende. Gli altri vedono le sue righe in sola lettura, con *In modifica: Marco* sotto. Intanto il messaggio nel canale tiene le sue righe e i link, con sotto solo **Entra nell'Activity**; l'ultima riga dice *In modifica nell'Activity: Marco*.
+Aprire una lista di liste non la occupa: la prende chi preme **Modifica**. Gli altri vedono le sue righe in sola lettura, con *In modifica: Marco* sotto. Intanto il messaggio nel canale tiene le sue righe e i link, con sotto solo **Entra nell'Activity**; l'ultima riga dice *In modifica nell'Activity: Marco*.
 
 Quando la lista di liste torna libera, **Modifica** si accende per tutti quelli che la guardano: il primo che lo preme la prende. Il turno finisce con **Salva** o **Annulla**, dopo 30 secondi senza tocchi (un avviso arriva a 20), oppure quando la connessione cade e non torna entro 30 secondi. Chi ha finito resta sulla lista di liste; **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> riporta alla home.
 
