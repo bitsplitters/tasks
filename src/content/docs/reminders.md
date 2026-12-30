@@ -116,6 +116,7 @@ Which reminders have them:
 Sometimes nothing changes, and TTM tells you why:
 
 - **The task isn't there any more.** It was deleted, or the whole list was rewritten, for example with **Bulk update**, which gives every task a new identity. Open the list from the link and tick the task there.
+- **The list's message was deleted.** The task and its reminder stay as they are. An admin can bring the list back to the channel from `/config lists`, and then the buttons work again: see [Regenerate](/docs/config-lists/#regenerate).
 - **The task isn't yours any more.** Someone gave it to someone else.
 - **The list is open in the Activity.** Try again when it's closed, or do it there: the commands stay.
 - **The reminder changed after the message.** Snooze doesn't overwrite the date someone else chose.

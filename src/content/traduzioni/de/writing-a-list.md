@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: ab67acae6835
+fonte: 66c9a9c96e7f
 ---
 
 Nutze zuerst die Buttons: Sie schreiben die Codes für dich. Schreib den Text von Hand, um vieles auf einmal zu ändern oder eine Liste von anderswo einzufügen.
@@ -288,6 +288,7 @@ Eine einzelne Aufgabe kann all das verbinden:
 ### Titel und Länge der Liste
 
 - **Der Titel** darf bis zu 90 Zeichen lang sein.
+- **Eine Aufgabe** darf bis zu 1000 Zeichen haben, Tags eingeschlossen.
 - **Die Liste** darf bis zu etwa 4000 Zeichen und 50 Aufgaben haben, Unteraufgaben eingeschlossen. Nach der Beta erlaubt der Free-Tarif 20 Aufgaben: Siehe [Was Premium freischaltet](/docs/premium/).
 
 ### Wenn der Text sich nicht speichern lässt

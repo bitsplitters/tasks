@@ -289,6 +289,7 @@ A single task can combine all of these:
 ### Title and list size
 
 - **The title** can be up to 90 characters.
+- **A task** can be up to 1000 characters, tags included.
 - **The list** can be up to about 4000 characters and 50 tasks, subtasks included. After the beta, the Free plan allows 20 tasks: see [What Premium unlocks](/docs/premium/).
 
 ### When the text can't be saved

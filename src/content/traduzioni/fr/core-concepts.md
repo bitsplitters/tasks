@@ -117,7 +117,7 @@ Quand tu invites le bot, Discord affiche les permissions qu'il demande. Voici à
 | Gérer les webhooks | Écrire dans le fil d'historique, dans le même salon |
 | Se connecter | Publier la liste dans le chat d'un salon vocal |
 | Joindre des fichiers | Fournir le téléchargement de la liste |
-| Lire l'historique des messages | Garder la liste synchronisée |
+| Voir les anciens messages | Garder la liste synchronisée |
 | Mentionner @everyone, @here et tous les rôles | Notifier les personnes que tu tagues sur une tâche, et le rôle propriétaire d'une tâche quand son rappel arrive à échéance |
 | Gérer les rôles | Créer le rôle qui fait de plusieurs personnes le propriétaire d'une tâche (Premium) |
 | Utiliser des émojis externes | Afficher les icônes du bot sur les boutons et les listes |

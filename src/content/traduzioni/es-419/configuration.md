@@ -174,7 +174,7 @@ Con **Junto a cada lista**, las listas de los canales de voz no tienen hilo de h
 
 ### El canal del historial
 
-Cuando lo eliges, TTM comprueba allí sus permisos: *Ver canal*, *Crear hilos públicos* y *Gestionar webhooks*. También necesita uno de los webhooks del canal: Discord permite 15 por canal. Los canales de las listas ya no necesitan los dos permisos de los hilos: consulta [Los permisos que pide TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
+Cuando lo eliges, TTM comprueba allí sus permisos: *Ver el canal*, *Crear hilos públicos* y *Gestionar webhooks*. También necesita uno de los webhooks del canal: Discord permite 15 por canal. Los canales de las listas ya no necesitan los dos permisos de los hilos: consulta [Los permisos que pide TTM](/docs/core-concepts/#the-permissions-ttm-asks-for).
 
 Si más adelante se borra el canal, o TTM pierde allí un permiso, las acciones sobre las listas siguen funcionando, pero no se registran. El historial no vuelve solo junto a las listas: un administrador elige otro canal, o arregla el permiso. Mientras tanto, el grupo del historial del panel dice qué falta. TTM también publica un aviso en el canal del historial, como mucho una vez por hora; cuando no puede escribir allí, se lo dice a quien actúa sobre una lista, en un mensaje visible solo para esa persona. Las acciones perdidas en ese tiempo no se recuperan.
 

@@ -2,7 +2,7 @@
 title: L'Activity
 seoTitle: "Una to-do list come Activity di Discord"
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: 16ac8fee910d
+fonte: af5d28447545
 ---
 
 L'**Activity** apre una lista in una finestra dentro Discord, su desktop e su mobile. Più persone ci lavorano insieme (una alla volta sullo stesso task) e vedono ogni modifica in tempo reale. Quando l'ultima esce, la lista torna nel suo canale con un riepilogo di ciò che è cambiato. Parla la lingua del tuo Discord se TTM la supporta, altrimenti l'inglese.
@@ -104,6 +104,7 @@ Se la finestra non si connette entro 30 secondi, TTM ti avvisa e la lista resta 
 Il pulsante segue le regole del resto della lista, come i [permessi sincronizzati](/docs/configuration/#sync-permissions) in `/config app`. TTM rifiuta anche, con un messaggio che vedi solo tu:
 
 - senza il permesso di Discord *Usa attività* sul canale, che un amministratore concede in *Permessi* del canale;
+- dove a TTM manca il permesso *Visualizzare il canale* o *Leggere la cronologia dei messaggi*: il suo messaggio dice quale e come aggiungerlo;
 - mentre il database non risponde;
 - dove Discord non offre l'Activity nella tua regione: la lista continua a funzionare nel canale;
 - quando il tuo piano non ha posti liberi: vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work).

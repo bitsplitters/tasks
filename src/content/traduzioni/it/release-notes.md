@@ -1,10 +1,19 @@
 ---
 title: Note di rilascio
 description: Le novità di Team Tasks Manager, dalla più recente.
-fonte: f76f3783438b
+fonte: c8c6899b5035
 ---
 
 Ogni cambiamento che vedi in Discord è elencato qui, dal più recente. Ogni voce rimanda alla pagina che lo spiega.
+
+## 2.13.3 — I messaggi dicono che cosa non va
+
+Released 2026-12-31
+
+- **[Un task troppo lungo ha il suo messaggio](/docs/writing-a-list/#title-and-list-size)** — un task può avere fino a 1000 caratteri, tag compresi. Quando uno è più lungo, adesso TTM ti dice quale, quanto è lungo e come comincia. Prima diceva che era troppo lunga l'intera lista.
+- **[Fatto e Rimanda, quando la lista non è più nel canale](/docs/reminders/#done-and-snooze-the-exceptions)** — se qualcuno ha cancellato il messaggio della lista, il promemoria nei tuoi messaggi diretti adesso te lo dice e ti spiega come riportarla. Prima vedevi solo un errore interno.
+- **[L'Activity, dove TTM non può leggere il canale](/docs/activity/#when-the-list-doesnt-open)** — quando a TTM manca *Visualizzare il canale* o *Leggere la cronologia dei messaggi*, **Activity** adesso ti dice quale permesso aggiungere e come. Prima l'Activity si apriva e si fermava a un errore interno.
+- **[I permessi hanno il nome che leggi in Discord](/docs/core-concepts/#the-permissions-ttm-asks-for)** — in tedesco, francese, spagnolo e portoghese alcuni permessi avevano un altro nome nei messaggi di TTM: nelle impostazioni di Discord erano difficili da trovare.
 
 ## 2.13.2 — Una lista di liste si apre in lettura
 

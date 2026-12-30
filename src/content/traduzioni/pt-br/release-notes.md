@@ -1,10 +1,19 @@
 ---
 title: "Notas de versão"
 description: "As novidades do Team Tasks Manager, da mais recente para a mais antiga."
-fonte: f76f3783438b
+fonte: c8c6899b5035
 ---
 
 Toda mudança que você vê no Discord está listada aqui, da mais recente para a mais antiga. Cada item leva à página que o explica.
+
+## 2.13.3 — Mensagens que dizem o que está errado
+
+Released 2026-12-31
+
+- **[Uma tarefa longa demais tem a própria mensagem](/docs/writing-a-list/#title-and-list-size)** — uma tarefa pode ter até 1000 caracteres, tags incluídas. Quando uma é mais longa, o TTM agora diz qual é, o tamanho dela e como começa. Antes ele dizia que a lista inteira era longa demais.
+- **[Feito e Adiar, quando a lista não está mais no canal](/docs/reminders/#done-and-snooze-the-exceptions)** — se alguém excluiu a mensagem da lista, o lembrete nas suas mensagens diretas agora avisa e explica como trazê-la de volta. Antes você só via um erro interno.
+- **[A Activity, onde o TTM não pode ler o canal](/docs/activity/#when-the-list-doesnt-open)** — quando falta ao TTM *Ver canal* ou *Ver histórico de mensagens*, **Activity** agora diz qual permissão adicionar e como. Antes a Activity abria e parava em um erro interno.
+- **[As permissões têm o nome que você lê no Discord](/docs/core-concepts/#the-permissions-ttm-asks-for)** — em alemão, francês, espanhol e português, algumas permissões tinham outro nome nas mensagens do TTM: eram difíceis de achar nas configurações do Discord.
 
 ## 2.13.2 — Uma lista de listas abre para leitura
 

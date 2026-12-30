@@ -2,7 +2,7 @@
 title: "Lembretes"
 seoTitle: "Lembretes de tarefas no Discord: prazos e repetições"
 description: "Associe um horário a uma tarefa para o TTM avisar o proprietário na hora certa: quem recebe, fusos horários, repetições."
-fonte: 28f3b96502d9
+fonte: 62e840f910f7
 ---
 
 Um lembrete faz da tarefa algo que lembra *você*, em vez do contrário. Você o define uma vez, e o TTM cuida dos avisos. Você adiciona um com **Lembrete** <img class="inline-ic" src="/icons/alertW.png" alt="" />: no canal, na segunda linha embaixo da lista; na Activity, no painel de uma tarefa.
@@ -114,6 +114,7 @@ Quais lembretes os têm:
 Às vezes nada muda, e o TTM diz por quê:
 
 - **A tarefa não existe mais.** Foi excluída, ou a lista inteira foi reescrita, por exemplo com **Atualização em bloco**, que dá a cada tarefa uma identidade nova. Abra a lista pelo link e marque a tarefa lá.
+- **A mensagem da lista foi excluída.** A tarefa e o lembrete dela ficam como estão. Um administrador pode trazer a lista de volta ao canal em `/config lists`, e aí os botões voltam a funcionar: veja [Regenerar](/docs/config-lists/#regenerate).
 - **A tarefa não é mais sua.** Alguém a passou para outra pessoa.
 - **A lista está aberta na Activity.** Tente de novo quando for fechada, ou faça lá: os comandos continuam.
 - **O lembrete mudou depois da mensagem.** Adiar não sobrescreve a data que outra pessoa escolheu.

@@ -2,7 +2,7 @@
 title: Promemoria
 seoTitle: "Promemoria dei task su Discord: scadenze e ripetizioni"
 description: "Associa un orario a un task e TTM avvisa il proprietario in tempo: chi lo riceve, i fusi orari, le ripetizioni."
-fonte: 28f3b96502d9
+fonte: 62e840f910f7
 ---
 
 Con un promemoria non devi tenere a mente un task: è TTM ad avvisarti. Lo imposti una volta e TTM si occupa degli avvisi. Lo aggiungi con **Promemoria** <img class="inline-ic" src="/icons/alertW.png" alt="" />: nel canale, nella seconda riga sotto la lista; nell'Activity, nel pannello di un task.
@@ -114,6 +114,7 @@ Quali promemoria li hanno:
 A volte non cambia niente e TTM ti dice perché:
 
 - **Il task non c'è più.** È stato eliminato, o l'intera lista è stata riscritta, per esempio con **Aggiornamento in blocco**, che dà a ogni task una nuova identità. Apri la lista dal link e spunta il task da lì.
+- **Il messaggio della lista è stato cancellato.** Il task e il suo promemoria restano come sono. Un amministratore può riportare la lista nel canale da `/config lists` e poi i pulsanti funzionano di nuovo: vedi [Rigenera](/docs/config-lists/#regenerate).
 - **Il task non è più tuo.** Qualcuno lo ha dato a un altro.
 - **La lista è aperta nell'Activity.** Riprova quando viene chiusa, oppure fallo lì: i comandi restano.
 - **Il promemoria è cambiato dopo il messaggio.** Rimanda non sovrascrive la data scelta da qualcun altro.
