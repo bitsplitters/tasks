@@ -1,7 +1,7 @@
 ---
 title: Lavorare su una lista nell'Activity
 description: Le caselle, la prima riga, il pannello di un task (Trillo, Contenuto, Proprietario, Tag, Promemoria e Webhook) e chi sta modificando che cosa.
-fonte: f057708c0470
+fonte: 88f79faa58c7
 ---
 
 Dentro l'Activity la lista è una pagina a sé: una casella davanti a ogni task, una riga di pulsanti in alto e un pannello per ogni task. Le regole sono quelle del canale: proprietari, impostazioni del server, limiti del piano. Che cosa fa ogni funzione: [Proprietari e tag](/docs/owners-and-tags/), [Promemoria](/docs/reminders/), [Webhook](/docs/webhooks/), [Azioni sulla lista](/docs/list-actions/).
@@ -183,6 +183,8 @@ Due persone non cambiano mai la stessa cosa nello stesso momento:
 - La tua prima modifica a un task lo blocca per gli altri. Un tocco sulla sua casella dice loro chi lo sta modificando; gli altri task restano liberi.
 - Mentre qualcuno cambia un task, **Modifica la lista**, **Pulisci la lista** e **Riapri tutti** aspettano e dicono chi stanno aspettando.
 - **Modifica la lista** blocca l'intera lista: le caselle tornano quando ha finito.
+
+Quando qualcun altro cambia un task, la sua riga si illumina di verde per un attimo, così vedi che cosa è cambiato.
 
 Una modifica lasciata ferma per 20 secondi chiede *Nessuna attività rilevata: la modifica si chiuderà tra 10 secondi*; a 30 si chiude e ciò che non è stato salvato va perso. La lettura non ha limiti di tempo.
 
