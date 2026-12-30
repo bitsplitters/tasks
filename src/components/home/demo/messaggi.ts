@@ -181,7 +181,7 @@ export function htmlDellaListaDiListe(
   const tasti: Tasto[] = ['activity', 'edit', 'refresh', 'other']
     .map((icona) => ({ id: `lol-${icona}`, stile: 'primario', nome: icona, icona }));
   return `<div class="sc-msg">${TESTA_DI_TTM}<div class="sc-embed ui-emb"><p class="sc-title">${escape(titolo)}</p>` +
-    `${td(md, stato)}<div class="sc-bar"${pct === 0 ? ' data-empty' : ''} style="--pct: ${pct}%">` +
+    `${td(md, stato)}<div class="sc-bar" style="--pct: ${pct}%">` +
     '<div class="sc-bar-fill"></div></div></div>' +
     `<div class="ui-tasti">${tasti.map(htmlDelTasto).join('')}</div></div>`;
 }

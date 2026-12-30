@@ -105,7 +105,7 @@ const notaDiUscita = escape(testo('activity.exit.hint', '\u0000'))
         <p class="sc-title">{lista.titolo}</p>
         <div class="sc-arows" set:html={righeDellActivity(lista, nomiDi(statoIniziale(lista)))}></div>
         {conTips && <div class="sc-tips" set:html={tips}></div>}
-        <div class="sc-bar" data-bar data-empty={si(pct === 0)} style={`--pct: ${pct}%`}>
+        <div class="sc-bar" data-bar style={`--pct: ${pct}%`}>
           <div class="sc-bar-fill"></div>
         </div>
       </div>

@@ -182,13 +182,17 @@
 .sc-actline img { display: inline-block; width: 1.375em; height: 1.375em; vertical-align: -.35em; }
 [data-inact] .sc-actline { display: block; }
 /* La barra: nel bot è un'immagine (public/bar/NN.png), qui lo stesso disegno in CSS, come nell'Activity
-   (Embed.css): il binario grigio, il verde del bot, gli estremi tondi, mai più stretta di quanto è alta. */
+   (Embed.css): il binario grigio, il verde del bot, gli estremi tondi. Il verde è lungo quanto il binario, spostato a
+   sinistra di quanto manca: con 0 è tutto fuori, e nella demo un valore nuovo lo fa scorrere. */
 .sc-bar {
   width: 100%; max-width: calc(400 * var(--u)); aspect-ratio: 50 / 1; margin-top: calc(16 * var(--u));
   border-radius: 999px; background: rgba(128, 132, 142, .39); overflow: hidden;
 }
-.sc-bar-fill { height: 100%; width: var(--pct, 0%); min-width: 2%; border-radius: 999px; background: var(--dc-embed-bot); }
-.sc-bar[data-empty] .sc-bar-fill { display: none; }
+.sc-bar-fill { height: 100%; translate: calc(var(--pct, 0%) - 100%); border-radius: 999px; background: var(--dc-embed-bot); }
+@media (prefers-reduced-motion: no-preference) {
+  /* Solo nella pagina dell'Activity: nel canale la barra è un'immagine, e cambia di colpo. */
+  .sc-live .sc-win .sc-bar-fill { transition: translate .45s ease-out; }
+}
 
 /* sotto la lista: il selettore e le due righe */
 .sc-comps { display: flex; flex-direction: column; gap: calc(8 * var(--u)); margin-top: calc(8 * var(--u)); }
@@ -718,6 +722,13 @@ textarea.ui-minput {
 .sc-aicon { display: inline-flex; width: 1.375em; height: 1.375em; align-items: center; }
 .sc-acb { width: 1.375em; height: 1.375em; border-radius: calc(4 * var(--u)); }
 .sc-acb:is(:hover, .is-hover) { filter: brightness(1.25); }
+/* La spunta appena messa si disegna da sinistra, come la fa una mano, sopra la casella vuota, che ha il bordo nello
+   stesso posto (Checkbox.css, data-drawing). L'attributo lo mette la demo (demo/activity.ts, segna). */
+@media (prefers-reduced-motion: no-preference) {
+  .sc-acb[data-segna] .sc-off { display: block; }
+  .sc-acb[data-segna] .sc-on { animation: sc-segna .28s ease-out; }
+}
+@keyframes sc-segna { from { clip-path: inset(0 70% 0 0); } to { clip-path: inset(0 12% 0 0); } }
 .sc-atext {
   display: block; width: 100%; padding-left: .2em; border-radius: calc(4 * var(--u)); overflow-wrap: anywhere;
 }
