@@ -2,7 +2,8 @@
 import Base from '../layouts/Base.astro';
 import VetrinaFont from '../components/VetrinaFont.astro';
 import Detto from '../components/InOgniLingua.astro';
-import Gesto from '../components/mascotte/Gesto.astro';
+import Foglio from '../components/mascotte/Foglio.astro';
+import RigaFoglio from '../components/mascotte/RigaFoglio.astro';
 import '../styles/docs.css';
 import { CANALI } from '../lib/canali-invito';
 import { CSS_LINGUE, scriptLingua, titoliDi } from '../i18n/lingua-in-pagina.ts';
@@ -11,6 +12,9 @@ import { CSS_LINGUE, scriptLingua, titoliDi } from '../i18n/lingua-in-pagina.ts'
 // l'app di test il 2026-12-23), che lo manda qui: niente è cambiato nel suo server, e può provare la demo. Il canale
 // arriva nel frammento, così se ci ripensa l'invito resta quello da cui era partito. I testi sono nella lingua del
 // browser, a un indirizzo solo, come in /added/.
+//
+// Chi arriva ha appena letto l'elenco dei permessi: il foglio dice in cinque righe che cosa permettono e che cosa no, e
+// la tabella che li spiega uno per uno resta a un clic.
 const TITOLI = titoliDi('arrivo.no.titolo');
 ---
 <Base title={TITOLI.en} description="Nothing changed in your server. Try the demo without installing anything." soloInglese linguaInPagina>
@@ -18,18 +22,28 @@ const TITOLI = titoliDi('arrivo.no.titolo');
   <script is:inline slot="head" set:html={scriptLingua(TITOLI)} />
   <style is:inline slot="head" set:html={CSS_LINGUE} />
   <VetrinaFont slot="head" />
-  <main class="docs-main">
+  <main class="docs-main fg-scena">
     <div class="legal-page">
       <article class="prose">
         <h1><Detto chiave="arrivo.no.titolo" /></h1>
         <p class="subtitle"><Detto chiave="arrivo.no.sotto" /></p>
-        <p><Detto chiave="arrivo.no.demo" /></p>
-        <p><Detto chiave="arrivo.no.permessi" />{' '}<a href="/docs/core-concepts/#the-permissions-ttm-asks-for"><Detto chiave="arrivo.no.permessiLink" /></a></p>
-        <div class="cta-row mx-invito">
-          <div class="mx-appoggio">
-            <Gesto gesto="bussa" class="mx-pulsante" />
-            <a class="btn" href="/#two-ways"><Detto chiave="comune.cta.demo" /></a>
-          </div>
+        <div class="permessi">
+          <Foglio>
+            <h2><Detto chiave="arrivo.no.foglio" /></h2>
+            <ul class="fg-righe" role="list">
+              {['liste', 'avvisi'].map((riga) => (
+                <RigaFoglio si><Detto slot="segno" chiave="arrivo.no.puo" /><Detto chiave={`arrivo.no.${riga}`} /></RigaFoglio>
+              ))}
+              {['messaggi', 'membri', 'server'].map((riga) => (
+                <RigaFoglio><Detto slot="segno" chiave="arrivo.no.nonPuo" /><Detto chiave={`arrivo.no.${riga}`} /></RigaFoglio>
+              ))}
+            </ul>
+          </Foglio>
+          <p><Detto chiave="arrivo.no.permessi" />{' '}<a href="/docs/core-concepts/#the-permissions-ttm-asks-for"><Detto chiave="arrivo.no.permessiLink" /></a></p>
+        </div>
+        <p class="demo"><Detto chiave="arrivo.no.demo" /></p>
+        <div class="cta-row">
+          <a class="btn" href="/#two-ways"><Detto chiave="comune.cta.demo" /></a>
           <a class="btn-ghost" id="riprova" href="/invite/"><Detto chiave="comune.cta.aggiungi" /></a>
         </div>
       </article>
@@ -41,3 +55,33 @@ const TITOLI = titoliDi('arrivo.no.titolo');
     if (CANALI.includes(canale)) document.getElementById('riprova').href = `/invite/${canale}/`;
   </script>
 </Base>
+
+<style>
+  /* Una cosa sola al centro della finestra, il foglio, coi testi intorno. */
+  main { flex: 1; display: grid; align-content: center; }
+  .legal-page { max-width: 50rem; padding-top: 2.25rem; padding-bottom: 2.5rem; }
+  .prose { display: grid; justify-items: center; max-width: none; text-align: center; }
+  h1 { max-width: 44rem; margin-bottom: .5rem; font-size: clamp(2rem, 3.6vw, 2.75rem); }
+  .subtitle { margin-bottom: .35rem; }
+  .permessi { display: grid; justify-items: center; max-width: 100%; }
+  .permessi > p { margin: 1.5rem 0 0; font-size: .97rem; }
+  .demo { margin: 1.35rem 0 0; text-wrap: balance; }
+  .cta-row { justify-content: center; margin-top: 1.15rem; }
+
+  /* Un telefono: il foglio pende un po' meno, così gli angoli restano staccati dai bordi. */
+  @media (max-width: 30rem) {
+    .permessi { --fg-pende: -1.8deg; padding: 0 .35rem; }
+  }
+
+  /* Un portatile, una finestra larga e bassa: il foglio va di fianco ai testi, e i pulsanti si vedono senza scorrere. */
+  @media (min-width: 60rem) and (max-height: 53rem) {
+    .legal-page { max-width: 70rem; }
+    .prose { grid-template: 1fr repeat(4, auto) 1fr / minmax(0, 30.5rem) auto; justify-content: center; column-gap: 4rem; }
+    .prose > * { grid-column: 1; }
+    h1 { grid-row: 2; }
+    .subtitle { grid-row: 3; }
+    .demo { grid-row: 4; }
+    .cta-row { grid-row: 5; }
+    .prose > .permessi { grid-row: 1 / -1; grid-column: 2; align-self: center; }
+  }
+</style>

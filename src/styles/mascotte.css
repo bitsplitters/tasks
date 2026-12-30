@@ -66,11 +66,9 @@
 .mx-gesto .mx-mani { transition: opacity 100ms ease-out; }
 .mx-gesto .mx-pupille { transition: transform 220ms ease-in-out; }
 .mx-gesto .mx-b { visibility: hidden; }
-.mx-gesto[data-posa="su"] .mx-b-su, .mx-gesto[data-posa="visiera"] .mx-b-visiera, .mx-gesto[data-posa="spalle"] .mx-b-spalle,
-.mx-gesto[data-posa="dito"] .mx-b-dito, .mx-gesto[data-posa="pollice"] .mx-b-pollice { visibility: visible; }
+.mx-gesto[data-posa="su"] .mx-b-su, .mx-gesto[data-posa="visiera"] .mx-b-visiera, .mx-gesto[data-posa="spalle"] .mx-b-spalle { visibility: visible; }
 .mx-gesto:is([data-posa="su"], [data-posa="spalle"]) .mx-mani,
-.mx-gesto:is([data-posa="visiera"], [data-posa="tira"]) .mx-m-sx,
-.mx-gesto:is([data-posa="dito"], [data-posa="pollice"]) .mx-m-dx { opacity: 0; }
+.mx-gesto:is([data-posa="visiera"], [data-posa="tira"]) .mx-m-sx { opacity: 0; }
 .mx-gesto .mx-braccio { transform-box: fill-box; }
 .mx-gesto .mx-dx { transform-origin: 0 100%; }
 .mx-gesto .mx-sx { transform-origin: 100% 100%; }
@@ -80,14 +78,10 @@
   .mx-gesto[data-gesto="tuffo"][data-posa="su"]:not(.mx-attesa) .mx-corpo { transform: translateY(-46px); }
   .mx-gesto[data-posa="su"] .mx-dx { animation: mx-agita-dx 900ms ease-in-out; }
   .mx-gesto[data-posa="su"] .mx-sx { animation: mx-agita-sx 900ms ease-in-out; }
-  .mx-gesto[data-posa="pollice"] .mx-dx { animation: mx-spunta 260ms cubic-bezier(.2, .8, .3, 1.3); }
   .mx-gesto.mx-alza .mx-dx { animation: mx-alza 900ms ease-in-out; --mg-giro: -14deg; }
   .mx-gesto.mx-alza .mx-sx { animation: mx-alza 900ms ease-in-out; --mg-giro: 14deg; }
-  .mx-gesto.mx-bussa .mx-dx { animation: mx-bussa 800ms ease-in-out; }
 }
-@keyframes mx-spunta { from { transform: rotate(40deg) scale(.6); } }
 @keyframes mx-alza { 30%, 70% { transform: rotate(var(--mg-giro)); } }
-@keyframes mx-bussa { 0%, 30%, 75%, 100% { transform: none; } 14%, 53% { transform: translateY(-30px); } }
 
 /*
  * La mascotte in festa (Festeggia.astro; spec §2.4 e §3.4): sbuca dall'angolo in alto a destra della griglia della

@@ -1,0 +1,23 @@
+---
+/*
+ * Il foglio di una lista tenuto dalla mascotte, che ci sbuca da dietro (spec 2026-11-21-mascotte-nel-sito-design.md,
+ * §10, nel repo team-tasks-manager): lo stesso della schermata dell'Activity che chiede l'autorizzazione
+ * (components/Board.tsx e app/Consent.tsx, nel repo activity). Qui dice che cosa l'app può fare in un server e che cosa
+ * no, a chi ha annullato l'installazione.
+ *
+ * Sale una volta, all'apertura; poi le righe (RigaFoglio.astro) si segnano una dopo l'altra mentre la mascotte le legge,
+ * e alla fine lei guarda chi visita. È tutto CSS (foglio.css): sta in cima alla pagina, e i testi ci sono da subito. Sui
+ * pulsanti della scena (`fg-scena`) sorride e raddrizza il foglio.
+ *
+ * Lo SVG è sbircia.svg di docs/brand/mascotte (gen_mascotte.py), copiato in src/assets/mascotte: non si ritocca qui, si
+ * rigenera là e si ricopia.
+ */
+import svg from '../../assets/mascotte/sbircia.svg?raw';
+import '../../styles/foglio.css';
+---
+<div class="fg">
+  <div class="fg-piega">
+    <div class="fg-mascotte" aria-hidden="true" set:html={svg} />
+    <div class="fg-carta"><slot /></div>
+  </div>
+</div>

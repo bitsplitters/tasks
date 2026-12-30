@@ -1,5 +1,5 @@
 // Die Texte der Ankunftsseiten nach der Einladung auf Deutsch: dieselben Schlüssel wie in src/i18n/testi/en/arrivo.ts.
-export const fonte = '72f417392a6b';
+export const fonte = '76eda90e3f69';
 
 export const testi = {
   'added.titolo': 'Team Tasks Manager ist auf deinem Server',
@@ -14,6 +14,14 @@ export const testi = {
   'added.apriServer': 'Deinen Server öffnen',
   'no.titolo': 'Team Tasks Manager wurde nicht hinzugefügt',
   'no.sotto': 'Auf deinem Server hat sich nichts geändert.',
+  'no.foglio': 'Was TTM auf deinem Server kann',
+  'no.liste': 'Listen posten und aktuell halten',
+  'no.avvisi': 'Personen über ihre Aufgaben benachrichtigen',
+  'no.messaggi': 'Unterhaltungen lesen',
+  'no.membri': 'Mitglieder kicken oder bannen',
+  'no.server': 'Den Server verwalten',
+  'no.puo': 'Kann:',
+  'no.nonPuo': 'Kann nicht:',
   'no.demo': 'Willst du es dir erst ansehen? Probier es auf unserer Website aus, ohne etwas zu installieren: Hake Aufgaben ab, öffne die Panels und sieh dir an, wie eine Liste funktioniert.',
   'no.permessi': 'Fragen zu den Berechtigungen?',
   'no.permessiLink': 'Wofür jede einzelne da ist',

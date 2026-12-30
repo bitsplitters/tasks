@@ -1,0 +1,139 @@
+/*
+ * Il foglio tenuto dalla mascotte (Foglio.astro), con le misure e i colori della schermata dell'Activity che chiede
+ * l'autorizzazione (components/Board.css e app/Consent.css, nel repo activity): tutto in em, quindi cresce col testo di
+ * chi lo mostra. I colori sono quelli del marchio, l'indaco del foglio e il verde della spunta, non i token del sito.
+ */
+.fg {
+  --fg-mascotte: 8.4em;
+  --fg-fondo: linear-gradient(158deg, #2a3263, #1e2537 52%, #1a2031);
+  --fg-bordo: #5060f0;
+  --fg-titolo: #f2f3f5;
+  --fg-testo: #b3bbcb;
+  --fg-barrata: #8791a6;
+  --fg-ombra: rgb(6 8 24 / .55);
+  --fg-luce: 80 98 237;
+  --fg-luce-quanta: .42;
+  --fg-verde: 30 199 133;
+  --fg-verde-quanto: .09;
+  /* Sopra il foglio, il posto della parte di mascotte che sporge: 206/349 della sua larghezza. */
+  position: relative; max-width: 100%; margin-top: calc(var(--fg-mascotte) * 206 / 349);
+}
+:root[data-theme="light"] .fg {
+  --fg-fondo: linear-gradient(158deg, #eef0ff, #fff 46%);
+  --fg-titolo: var(--text);
+  --fg-testo: var(--text-body);
+  --fg-barrata: #7d8798;
+  --fg-ombra: rgb(80 98 237 / .24);
+  --fg-luce-quanta: .2;
+  --fg-verde-quanto: .07;
+}
+
+/* La luce dietro: l'indaco intorno alla mascotte, un po' del verde della lista in basso a destra. Tanti passaggi, così
+   sfuma senza un bordo. Chi mostra il foglio la ritaglia (.fg-scena). */
+.fg::before, .fg::after { content: ''; position: absolute; z-index: -1; transform: translate(-50%, -50%); pointer-events: none; }
+.fg::before {
+  top: 34%; left: 50%; width: 78em; height: 56em;
+  background: radial-gradient(
+    closest-side,
+    rgb(var(--fg-luce) / var(--fg-luce-quanta)),
+    rgb(var(--fg-luce) / calc(var(--fg-luce-quanta) * .74)) 14%,
+    rgb(var(--fg-luce) / calc(var(--fg-luce-quanta) * .45)) 30%,
+    rgb(var(--fg-luce) / calc(var(--fg-luce-quanta) * .21)) 48%,
+    rgb(var(--fg-luce) / calc(var(--fg-luce-quanta) * .07)) 68%,
+    rgb(var(--fg-luce) / calc(var(--fg-luce-quanta) * .015)) 86%,
+    rgb(var(--fg-luce) / 0)
+  );
+}
+.fg::after {
+  top: 88%; left: 112%; width: 58em; height: 44em;
+  background: radial-gradient(
+    closest-side,
+    rgb(var(--fg-verde) / var(--fg-verde-quanto)),
+    rgb(var(--fg-verde) / calc(var(--fg-verde-quanto) * .62)) 26%,
+    rgb(var(--fg-verde) / calc(var(--fg-verde-quanto) * .24)) 54%,
+    rgb(var(--fg-verde) / calc(var(--fg-verde-quanto) * .05)) 80%,
+    rgb(var(--fg-verde) / 0)
+  );
+}
+.fg-scena { position: relative; isolation: isolate; overflow: hidden; overflow: clip; }
+
+/* Il foglio e chi lo tiene pendono insieme. */
+.fg-piega { position: relative; transform: rotate(var(--fg-pende, -2.4deg)); transition: transform 450ms cubic-bezier(.16, 1, .3, 1); }
+.fg-carta {
+  min-width: min(20.5em, 100%); padding: 1.2em 1.75em 1.25em 1.45em; border-radius: 1em; text-align: left;
+  background: var(--fg-fondo); box-shadow: 0 0 0 .16em var(--fg-bordo), 0 1.9em 3.6em -.4em var(--fg-ombra);
+}
+/* Sul bordo alto del foglio: i 24/349 sotto il bordo che tiene vanno sopra il foglio, meno mezza linea. */
+.fg-mascotte {
+  position: absolute; bottom: 100%; left: 50%; width: var(--fg-mascotte);
+  transform: translate(-50%, calc(var(--fg-mascotte) * 24 / 349 - .08em)); pointer-events: none;
+}
+.fg-mascotte svg { display: block; width: 100%; height: auto; }
+.fg-mascotte .mx-corpo { transform: translateY(var(--fg-sale, 0px)); transition: transform 450ms cubic-bezier(.16, 1, .3, 1); }
+/* Alla fine guarda chi visita. */
+.fg-mascotte .mx-pupille { transform: translate(-1px, 1px); }
+
+/* Titolo e righe: `.fg` davanti, perché il foglio sta dentro un articolo (`.prose`), che ha gli stili suoi. */
+.fg .fg-carta h2 { margin: 0 0 .6em; color: var(--fg-titolo); font-size: 1.15em; font-weight: 750; line-height: 1.25; text-wrap: balance; }
+.fg .fg-righe { display: grid; gap: .5em; margin: 0; padding: 0; list-style: none; }
+.fg .fg-riga { display: grid; grid-template-columns: 1.4em 1fr; gap: .7em; margin: 0; line-height: 1.4; }
+.fg .fg-si { color: var(--fg-titolo); font-weight: 600; }
+.fg .fg-no { color: var(--fg-testo); }
+.fg .fg-si + .fg-no { margin-top: .25em; }
+.fg-casella {
+  display: block; width: 1.4em; height: 1.4em; overflow: visible;
+  fill: none; stroke: #5d6aff; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round;
+}
+.fg-no .fg-casella { stroke: var(--fg-barrata); }
+/* La spunta del marchio: il verde sul foglio scuro, anche nel tema chiaro. */
+.fg-si .fg-casella rect { fill: #1e2537; }
+.fg-si .fg-casella path { stroke: #30f000; stroke-width: 3.3; }
+
+/* Sui pulsanti della scena la mascotte si alza, sorride e raddrizza il foglio. Il puntatore solo dove c'è un mouse: sul
+   telefono resterebbe dopo il tocco. */
+.fg-scena:has(.cta-row > a:focus-visible) { --fg-pende: 0deg; --fg-sale: -14px; }
+.fg-scena:has(.cta-row > a:focus-visible) .mx-normali { visibility: hidden; }
+.fg-scena:has(.cta-row > a:focus-visible) .mx-contenti { visibility: visible; }
+@media (hover: hover) {
+  .fg-scena:has(.cta-row > a:hover) { --fg-pende: 0deg; --fg-sale: -14px; }
+  .fg-scena:has(.cta-row > a:hover) .mx-normali { visibility: hidden; }
+  .fg-scena:has(.cta-row > a:hover) .mx-contenti { visibility: visible; }
+}
+
+/*
+ * L'arrivo, una volta: il foglio sale, la mascotte spunta da dietro e lo afferra, poi le righe si segnano una dopo
+ * l'altra mentre lei le legge, e alla fine guarda chi visita e sbatte le palpebre. Con meno animazioni è tutto fermo,
+ * com'è alla fine. Le pupille restano nell'ellisse dei limiti (LIMITE in sguardo.ts).
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .fg-piega { animation: fg-arriva 700ms cubic-bezier(.16, 1, .3, 1) backwards; }
+  .fg-mascotte .mx-corpo { animation: fg-spunta 700ms cubic-bezier(.16, 1, .3, 1) 300ms backwards; }
+  .fg-mascotte .mx-mani { animation: fg-appare 180ms ease-out 660ms backwards; }
+  .fg-mascotte .mx-pupille { animation: fg-legge 3.6s cubic-bezier(.3, 0, .2, 1) backwards; }
+  .fg-mascotte .mx-normali { transform-box: fill-box; transform-origin: 50% 60%; animation: fg-palpebre 160ms ease-in-out 3.05s 2 alternate; }
+  .fg-casella path { stroke-dasharray: 23; animation: fg-segna 240ms ease-out var(--fg-quando) backwards; }
+  .fg-no > span { animation: fg-spegne 240ms ease-out var(--fg-quando) backwards; }
+}
+.fg-riga { --fg-quando: 1.05s; }
+.fg-riga:nth-child(2) { --fg-quando: 1.3s; }
+.fg-riga:nth-child(3) { --fg-quando: 1.65s; }
+.fg-riga:nth-child(4) { --fg-quando: 1.85s; }
+.fg-riga:nth-child(5) { --fg-quando: 2.05s; }
+@keyframes fg-arriva { from { transform: translateY(1.6em) rotate(1.8deg); opacity: 0; } }
+@keyframes fg-spunta { from { transform: translateY(230px); } }
+@keyframes fg-appare { from { opacity: 0; } }
+@keyframes fg-legge {
+  0%, 27% { transform: translate(1px, 15px); }
+  38%, 46% { transform: translate(-3px, 20px); }
+  62%, 70% { transform: translate(1px, 22px); }
+  80% { transform: translate(-1px, 1px); }
+}
+@keyframes fg-palpebre { to { transform: scaleY(.08); } }
+@keyframes fg-segna { from { stroke-dashoffset: 23; } }
+@keyframes fg-spegne { from { color: var(--fg-titolo); } }
+
+/* Coi colori forzati di Windows le ombre spariscono: il foglio prende un bordo, le caselle barrate il colore del testo. */
+@media (forced-colors: active) {
+  .fg-carta { outline: 1px solid transparent; }
+  .fg-no .fg-casella { stroke: CanvasText; }
+}
