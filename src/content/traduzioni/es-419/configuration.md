@@ -156,7 +156,7 @@ Haz clic en el botón y pega el nombre oficial de una zona: búscalo en el **[ma
 
 Por defecto, los permisos de integración de Discord solo ocultan los *comandos*: los botones y las listas generados siguen siendo utilizables por todos. Haz clic en **Cargar permisos** para extender tus reglas de permisos también a esos componentes. Tras la sincronización, **los usuarios sin permiso ven la lista como de solo lectura**.
 
-Define las reglas en *Configuración del servidor → Integraciones → Team Tasks Manager* y después sincroniza. También se respetan las restricciones de los canales: si un canal está vetado para un usuario, las listas que viven en él son de solo lectura para esa persona. El botón **Activity** bajo la lista sigue las mismas reglas: consulta [Cuando la lista no se abre](/docs/activity/#when-the-list-doesnt-open).
+Define las reglas en *Ajustes del servidor → Integraciones → Team Tasks Manager* y después sincroniza. También se respetan las restricciones de los canales: si un canal está vetado para un usuario, las listas que viven en él son de solo lectura para esa persona. El botón **Activity** bajo la lista sigue las mismas reglas: consulta [Cuando la lista no se abre](/docs/activity/#when-the-list-doesnt-open).
 
 <div class="callout"><div class="callout-t">Los webhooks tienen su propio comando</div>Los webhooks no se configuran desde este panel: usa <a href="/docs/config-webhook/"><code>/config webhook</code></a>. Qué hacen: consulta <a href="/docs/webhooks/">Webhooks</a>.</div>
 
@@ -166,7 +166,7 @@ Define las reglas en *Configuración del servidor → Integraciones → Team Tas
 
 ### Quién puede abrirlo
 
-Por defecto, solo los miembros con el permiso *Administrar servidor* pueden usar `/config app`, igual que el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
+Por defecto, solo los miembros con el permiso *Gestionar servidor* pueden usar `/config app`, igual que el resto de `/config`. Consulta [Quién puede abrir /config](/docs/config/#who-can-open-config).
 
 ### Historial y canales de voz
 

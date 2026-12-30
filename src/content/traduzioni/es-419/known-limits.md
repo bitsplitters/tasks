@@ -52,7 +52,7 @@ Las repeticiones solo se ofrecen con un plan que incluye recordatorios recurrent
 
 El recordatorio de una persona llega por mensaje directo, así que depende de la configuración de mensajes directos del propietario. Si el propietario no acepta mensajes directos de los miembros del servidor, Discord rechaza el mensaje y ese recordatorio no llega. Pasa lo mismo si el propietario ya no comparte ningún servidor con el bot.
 
-Para aceptar mensajes directos de los miembros de un servidor, haz clic en el nombre del servidor y luego en *Configuración de privacidad*.
+Para aceptar mensajes directos de los miembros de un servidor, haz clic en el nombre del servidor y luego en *Ajustes de privacidad*.
 
 Después de un mensaje rechazado, TTM lo recuerda y no vuelve a intentarlo con esa persona durante **6 horas**. Pasado ese tiempo lo intenta de nuevo, y el primer mensaje directo que llega borra la pausa.
 
@@ -60,7 +60,7 @@ Después de un mensaje rechazado, TTM lo recuerda y no vuelve a intentarlo con e
 
 Cuando el propietario de una tarea es un rol, el recordatorio es un mensaje en el canal de la lista que menciona al rol. Discord convierte la mención en una notificación solo en uno de estos casos:
 
-- el rol permite que cualquiera lo mencione: en *Configuración del servidor → Roles*, el rol puede ser mencionado con @ por cualquiera;
+- el rol permite que cualquiera lo mencione: en *Ajustes del servidor → Roles*, el rol puede ser mencionado con @ por cualquiera;
 - el bot tiene el permiso *Mencionar @everyone, @here y todos los roles* en el canal de la lista. El enlace de invitación lo concede.
 
 Si no, el mensaje aparece en el canal y nadie recibe una notificación. TTM te avisa cuando configuras un recordatorio así. También te avisa cuando conviertes un rol así en propietario de una tarea con un recordatorio.
@@ -95,9 +95,9 @@ Cuando el historial está activado, TTM publica cada acción en el hilo de la li
 
 Discord permite **15 webhooks por canal**, así que TTM crea **un webhook por canal** y lo reutiliza para todas las listas de ese canal. Con un canal del historial, un solo webhook allí sirve a todas las listas del servidor. El nombre y la imagen que ves en cada mensaje se establecen por mensaje, así que visualmente no cambia nada.
 
-Si un canal ya llegó a los 15 de Discord (por otros bots o integraciones), el historial de una lista nueva no puede empezar. Libera uno en **Configuración del canal → Integraciones → Webhooks**. TTM comprueba el canal del historial cuando lo eliges.
+Si un canal ya llegó a los 15 de Discord (por otros bots o integraciones), el historial de una lista nueva no puede empezar. Libera uno en **Ajustes del canal → Integraciones → Webhooks**. TTM comprueba el canal del historial cuando lo eliges.
 
-Cuando el historial pasa a un canal, los webhooks que TTM había creado en los canales de las listas se quedan allí, sin usar: TTM los reutiliza si vuelves a **Junto a cada lista**. Para quitarlos, borra *TTM timeline* en **Configuración del canal → Integraciones → Webhooks** de cada canal.
+Cuando el historial pasa a un canal, los webhooks que TTM había creado en los canales de las listas se quedan allí, sin usar: TTM los reutiliza si vuelves a **Junto a cada lista**. Para quitarlos, borra *TTM timeline* en **Ajustes del canal → Integraciones → Webhooks** de cada canal.
 
 ## La Activity
 

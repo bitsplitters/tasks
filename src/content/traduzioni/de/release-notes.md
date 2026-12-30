@@ -1,10 +1,17 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: 6cf7ade96dba
+fonte: f76f3783438b
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
+
+## 2.13.2 — Eine Liste von Listen öffnet sich zum Lesen
+
+Released 2026-12-30
+
+- **[Eine Liste von Listen in der Activity zu öffnen belegt sie nicht](/docs/activity-lists-of-lists/#who-is-editing)** — **Activity**, unter einer Liste von Listen im Kanal, öffnet sie jetzt schreibgeschützt, mit **Bearbeiten** darunter. Vorher ging es direkt in den Editor: Während du nur gelesen hast, konnte niemand sonst sie bearbeiten.
+- **[TTM nennt den Kanal, den es nicht sieht](/docs/troubleshooting/#the-bot-says-a-permission-is-missing)** — fehlt ihm *Kanal ansehen*, zum Beispiel in dem Kanal, in den du eine Liste klonen willst, nennt seine Nachricht jetzt diesen Kanal. Vorher hieß er dort *#hidden*.
 
 ## 2.13.1 — Die Activity fragt, bevor sie sich an dich erinnert
 
@@ -185,10 +192,10 @@ Released 2026-11-16
 Released 2026-11-15
 
 - **[Die Activity](/docs/activity/)** — eine Liste öffnet sich in einem Fenster innerhalb von Discord, auf dem Desktop und auf dem Handy. Mehrere Personen arbeiten gleichzeitig daran, und alle sehen jede Änderung, wie sie passiert. Wenn die letzte Person geht, kehrt die Liste in ihren Kanal zurück, mit einer Zusammenfassung der Änderungen.
-- **[Ein neuer erster Button](/docs/activity/#open-a-list-in-the-activity)** — **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> bringt die Liste in die Activity, in Textkanälen und im Chat von Sprachkanälen. Dafür braucht es die Discord-Berechtigung *Aktivitäten verwenden* im Kanal. Eine Liste, die schon in deinen Kanälen steht, bekommt ihn bei ihrer nächsten Änderung.
+- **[Ein neuer erster Button](/docs/activity/#open-a-list-in-the-activity)** — **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> bringt die Liste in die Activity, in Textkanälen und im Chat von Sprachkanälen. Dafür braucht es die Discord-Berechtigung *Aktivitäten nutzen* im Kanal. Eine Liste, die schon in deinen Kanälen steht, bekommt ihn bei ihrer nächsten Änderung.
 - **[Liste klonen ist in Mehr](/docs/the-task-list/#whats-inside-more)** — oberhalb von **Herunterladen**, und dort auch bei gesperrter Liste. Die Anleitung sagt es auch.
 - **[Solange eine Liste in der Activity ist](/docs/activity/#join-the-others)** — hat ihre Nachricht im Kanal nur **Activity beitreten**, und die Liste lässt sich dort nicht ändern.
-- **[Launch](/docs/activity/#the-home-of-the-channel)** — der **App Launcher** von Discord oder der Activities-Button eines Sprachanrufs öffnet die Listen des Kanals. Tritt einer bei, bringe eine andere in die Activity oder erstelle eine neue.
+- **[Start](/docs/activity/#the-home-of-the-channel)** — der **App Launcher** von Discord oder der Activities-Button eines Sprachanrufs öffnet die Listen des Kanals. Tritt einer bei, bringe eine andere in die Activity oder erstelle eine neue.
 - **[`/config lists`](/docs/activity/#what-stays-in-the-channel)** — eine Liste in der Activity ist mit *in der Activity* markiert. **Löschen** entfernt sie für alle, und **Versiegeln** bringt sie vorher in den Kanal zurück.
 - **[Das Founder-Angebot](/premium/#founder)** — für begrenzte Zeit vor dem Ende der Beta kann jeder Server das Founder-Abzeichen freischalten; die ersten 5.000 Founder, die kaufen (seit dem 22. November 2026 sind es 1.000), bekommen den Jahrestarif für 20 € statt 36 €, vor MwSt.
 - **Erinnerungen an Rollen per DM** — kann der Bot im Kanal der Liste nicht schreiben, steht die Benachrichtigung, die zur Erinnerung gehört, in der Sprache der Person, die die Leute der Rolle gewählt hat.

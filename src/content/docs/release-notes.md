@@ -9,6 +9,13 @@ releases: true
 
 Every change you can see in Discord is listed here, newest first. Each entry links to the page that explains it.
 
+## 2.13.2 — A list of lists opens to be read
+
+Released 2026-12-30
+
+- **[Opening a list of lists in the Activity doesn't take it](/docs/activity-lists-of-lists/#who-is-editing)** — **Activity**, under a list of lists in the channel, now opens it read-only, with **Edit** under it. Before, it went straight to the editor: while you were only reading, nobody else could edit it.
+- **[TTM names the channel it can't see](/docs/troubleshooting/#the-bot-says-a-permission-is-missing)** — when it's missing *View channel*, for example in the channel you want to clone a list to, its message now names that channel. Before, it called it *#hidden*.
+
 ## 2.13.1 — The Activity asks before remembering you
 
 Released 2026-12-29

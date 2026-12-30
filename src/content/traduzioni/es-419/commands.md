@@ -1,7 +1,7 @@
 ---
 title: "Referencia de comandos"
 description: "Todos los comandos de barra en un solo lugar, con la página que los explica. La mayor parte de TTM vive en botones, no en comandos."
-fonte: e6a07c1866dc
+fonte: 044fbb6f566a
 ---
 
 TTM mantiene los comandos al mínimo: una vez creada una lista, lo haces todo con botones y menús. Para ejecutar un comando, escribe `/` en el cuadro de mensajes y elígelo. También puedes abrir el **Lanzador de aplicaciones** en la barra de mensajes y elegir **Team Tasks Manager** en *Aplicaciones en este servidor*.
@@ -75,7 +75,7 @@ Si retrocedes, encuentras todas las versiones desde la primera, la 1.0.0, cada u
 
 ## Desde un mensaje
 
-Dos comandos no se escriben: están en el menú de un mensaje. Haz clic con el botón derecho en un mensaje, o mantenlo pulsado en el celular, y abre **Aplicaciones**:
+Dos comandos no se escriben: están en el menú de un mensaje. Haz clic con el botón derecho en un mensaje, o mantenlo pulsado en el celular, y abre **Apps**:
 
 - **Añadir a una lista** — el mensaje se convierte en una tarea al final de una lista del canal, con un enlace de vuelta al mensaje.
 - **Crear lista desde mensaje** — el mensaje rellena el formulario de creación de `/crear-lista`, una tarea por línea.

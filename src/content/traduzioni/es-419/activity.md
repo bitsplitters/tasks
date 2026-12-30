@@ -2,7 +2,7 @@
 title: "La Activity"
 seoTitle: "Una lista de tareas como Activity de Discord"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 2262b708d6ba
+fonte: 16ac8fee910d
 ---
 
 La **Activity** abre una lista en una ventana dentro de Discord, en computadora y en celular. Varias personas trabajan en ella al mismo tiempo, una sola a la vez en la misma tarea, y ven cada cambio en vivo. Cuando sale la última, la lista vuelve a su canal con un resumen de lo que cambió. Habla tu idioma de Discord si TTM lo tiene, y si no, inglés.
@@ -12,7 +12,7 @@ Esta página trata de cómo entrar y salir. Cómo trabajas en la lista una vez d
 ## Cuatro formas de entrar
 
 - **Desde una lista en un canal**: presiona **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, el primer botón debajo de la lista. Se abre esa lista. Consulta [Abrir una lista en la Activity](#open-a-list-in-the-activity).
-- **Desde la barra de mensajes**: en un canal de texto, abre el **Lanzador de aplicaciones** de Discord, elige Team Tasks Manager y luego **Launch**. Consulta [El inicio del canal](#the-home-of-the-channel).
+- **Desde la barra de mensajes**: en un canal de texto, abre el **Lanzador de aplicaciones** de Discord, elige Team Tasks Manager y luego **Iniciar**. Consulta [El inicio del canal](#the-home-of-the-channel).
 - **Desde una llamada de voz**: presiona el botón de Actividades de la llamada y elige Team Tasks Manager.
 - **Desde alguien que ya está dentro**: presiona **Entrar a la Activity** debajo de la lista, el **Unirse** de Discord en su perfil, o la invitación que te envíe. Consulta [Únete a los demás](#join-the-others).
 
@@ -107,6 +107,10 @@ El botón sigue las reglas del resto de la lista, como los [permisos sincronizad
 - mientras la base de datos no responde;
 - donde Discord no ofrece la Activity en tu región: la lista sigue funcionando en el canal;
 - cuando tu plan no tiene ningún lugar libre: consulta [Cómo funcionan los tres lugares](/docs/premium/#how-the-three-places-work).
+
+### En un canal de voz
+
+En el chat de un canal de voz, **Activity** también te conecta a la llamada, porque ahí es donde Discord abre la Activity. Cuando sales de la Activity, sigues en la llamada hasta que te desconectas.
 
 ### Invitar a otras personas
 

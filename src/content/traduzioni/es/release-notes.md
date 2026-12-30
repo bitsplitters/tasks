@@ -1,10 +1,17 @@
 ---
 title: "Notas de la versión"
 description: "Las novedades de Team Tasks Manager, de la más reciente a la más antigua."
-fonte: 6cf7ade96dba
+fonte: f76f3783438b
 ---
 
 Aquí está cada cambio que ves en Discord, del más reciente al más antiguo. Cada entrada enlaza a la página que lo explica.
+
+## 2.13.2 — Una lista de listas se abre para leerla
+
+Released 2026-12-30
+
+- **[Abrir una lista de listas en la Activity no la ocupa](/docs/activity-lists-of-lists/#who-is-editing)** — **Activity**, bajo una lista de listas en el canal, ahora la abre en solo lectura, con **Editar** debajo. Antes iba directamente al editor: mientras tú solo la leías, nadie más podía editarla.
+- **[TTM dice cuál es el canal que no ve](/docs/troubleshooting/#the-bot-says-a-permission-is-missing)** — cuando le falta *Ver canal*, por ejemplo en el canal en el que quieres clonar una lista, su mensaje ahora nombra ese canal. Antes lo llamaba *#hidden*.
 
 ## 2.13.1 — La Activity pregunta antes de recordarte
 
@@ -185,10 +192,10 @@ Released 2026-11-16
 Released 2026-11-15
 
 - **[La Activity](/docs/activity/)** — una lista se abre en una ventana dentro de Discord, en el ordenador y en el móvil. Varias personas trabajan en ella a la vez, y todas ven cada cambio en el momento. Cuando sale la última persona, la lista vuelve a su canal, con un resumen de los cambios.
-- **[Un primer botón nuevo](/docs/activity/#open-a-list-in-the-activity)** — **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> lleva la lista a la Activity, en canales de texto y en el chat de los canales de voz. Necesita el permiso de Discord *Usar actividades* en el canal. Una lista que ya esté en tus canales lo recibe la próxima vez que cambie.
+- **[Un primer botón nuevo](/docs/activity/#open-a-list-in-the-activity)** — **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" /> lleva la lista a la Activity, en canales de texto y en el chat de los canales de voz. Necesita el permiso de Discord *Usar Actividades* en el canal. Una lista que ya esté en tus canales lo recibe la próxima vez que cambie.
 - **[Clonar lista está en Más](/docs/the-task-list/#whats-inside-more)** — encima de **Descargar**, y ahí también con la lista bloqueada. La Guía también lo dice.
 - **[Mientras una lista está en la Activity](/docs/activity/#join-the-others)** — su mensaje en el canal solo tiene **Entrar en la Activity**, y la lista no se puede cambiar ahí.
-- **[Launch](/docs/activity/#the-home-of-the-channel)** — el **Lanzador de aplicaciones** de Discord, o el botón de actividades de una llamada de voz, abre las listas del canal. Entra en una, lleva otra a la Activity o crea una nueva.
+- **[Ejecutar](/docs/activity/#the-home-of-the-channel)** — el **Lanzador de aplicaciones** de Discord, o el botón de actividades de una llamada de voz, abre las listas del canal. Entra en una, lleva otra a la Activity o crea una nueva.
 - **[`/config lists`](/docs/activity/#what-stays-in-the-channel)** — una lista en la Activity se marca como *en la Activity*. **Eliminar** la quita para todos, y **Sellar** primero la devuelve al canal.
 - **[La oferta Founder](/premium/#founder)** — durante un tiempo limitado antes de que termine la beta, cada servidor puede desbloquear la insignia Founder; los primeros 5000 Founders que compren (1000 desde el 22 de noviembre de 2026) obtienen el plan anual a 20 € en vez de 36 €, sin IVA.
 - **Recordatorios de rol por mensaje directo** — cuando el bot no puede escribir en el canal de la lista, el aviso que acompaña al recordatorio está en el idioma de quien eligió a las personas del rol.

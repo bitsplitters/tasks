@@ -18,7 +18,7 @@ It is a Premium feature: see [Premium](#premium) at the bottom.
   <img alt="The home of #scrims in the Activity: New list, then Now in the Activity with Saturday tournament, 0/6. Under it Lists of lists, with Events, 8/19, and the pointer on it. Then Task lists, with Monthly league, 3/8, and Prizes and sponsors, 5/5. Then the page of Events: Home at the top left, News, Invite and Settings at the right. Under the title, the group Tournaments in bold, with its two lists indented under it, Saturday tournament and Monthly league, then Prizes and sponsors on its own, small and grey because it's complete. Each list ends with a small ↗. Below, the bar and the blue Edit button." />
 </picture>
 
-- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, under the list of lists in the channel — the Activity opens straight on it, in the editor if nobody is editing it.
+- **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, under the list of lists in the channel — the Activity opens straight on it, read-only, with **Edit** under it.
 - **The home of the channel** — the lists of lists have their own part, **Lists of lists**, above the task lists. Each one shows its title, its icon and the tasks done of all its lists. Tap one to see it, with **Edit** under it.
 - **Join the Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, under a list of lists someone is arranging — you get in and follow it, read-only, until they are done.
 
@@ -81,7 +81,7 @@ The message in the channel waits for **Refresh**: see [It doesn't update by itse
 
 ### Who is editing
 
-Whoever opens a free list of lists from **Activity** under its message, or presses **Edit**, takes it. The others see its lines read-only, with *Editing: Marco* under them. Meanwhile the message in the channel keeps its lines and links, with only **Join the Activity** under them, and its last line says *Being edited in the Activity: Marco*.
+Opening a list of lists doesn't take it: whoever presses **Edit** does. The others see its lines read-only, with *Editing: Marco* under them. Meanwhile the message in the channel keeps its lines and links, with only **Join the Activity** under them, and its last line says *Being edited in the Activity: Marco*.
 
 When the list of lists is free again, **Edit** lights up for everyone looking at it: the first who presses it takes it. The turn ends with **Save** or **Cancel**, after 30 seconds without a touch (a warning comes at 20), or when the connection drops and doesn't come back within 30 seconds. Whoever is done stays on the list of lists, and **Home** <img class="inline-ic" src="/icons/home.png" alt="" /> goes back to the home.
 

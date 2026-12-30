@@ -2,7 +2,7 @@
 title: "A Activity"
 seoTitle: "Uma lista de tarefas como Activity do Discord"
 description: "Abra uma lista em uma janela dentro do Discord, onde sua equipe trabalha nela junta e vê cada mudança enquanto acontece."
-fonte: 2262b708d6ba
+fonte: 16ac8fee910d
 ---
 
 A **Activity** abre uma lista em uma janela dentro do Discord, no computador e no celular. Várias pessoas trabalham nela ao mesmo tempo, uma por vez na mesma tarefa, e veem cada mudança ao vivo. Quando a última pessoa sai, a lista volta para o canal dela com um resumo do que mudou. Ela fala o idioma do seu Discord se o TTM o falar, e inglês caso contrário.
@@ -12,11 +12,11 @@ Esta página trata de entrar e sair. Como você trabalha na lista lá dentro: [T
 ## Quatro jeitos de entrar
 
 - **De uma lista em um canal** — aperte **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, o primeiro botão sob a lista. Essa lista abre. Veja [Abrir uma lista na Activity](#open-a-list-in-the-activity).
-- **Da barra de mensagens** — em um canal de texto, abra o **Iniciador de apps** do Discord, escolha o Team Tasks Manager e depois **Launch**. Veja [O início do canal](#the-home-of-the-channel).
+- **Da barra de mensagens** — em um canal de texto, abra o **Executor de App** do Discord, escolha o Team Tasks Manager e depois **Executar**. Veja [O início do canal](#the-home-of-the-channel).
 - **De uma chamada de voz** — aperte o botão de Atividades da chamada e escolha o Team Tasks Manager.
-- **De alguém que já está dentro** — aperte **Entrar na Activity** sob a lista, o **Participar** do Discord no perfil da pessoa, ou o convite que ela enviar para você. Veja [Entrar com os outros](#join-the-others).
+- **De alguém que já está dentro** — aperte **Entrar na Activity** sob a lista, o **Juntar-se** do Discord no perfil da pessoa, ou o convite que ela enviar para você. Veja [Entrar com os outros](#join-the-others).
 
-O Iniciador de apps e a chamada de voz abrem o início do canal, com todas as listas dele: você escolhe uma ali, ou cria uma nova.
+O Executor de App e a chamada de voz abrem o início do canal, com todas as listas dele: você escolhe uma ali, ou cria uma nova.
 
 ## Abrir uma lista na Activity
 
@@ -34,7 +34,7 @@ Se a Activity já está aberta nesse canal, **Activity**, ou **Entrar na Activit
   <img alt="A lista no canal enquanto está na Activity: a última linha diz Estão trabalhando nesta lista na Activity, e abaixo da lista só resta Entrar na Activity, com o ponteiro em cima. Depois a janela da Activity com a mesma lista." />
 </picture>
 
-Enquanto uma lista está na Activity, a mensagem dela mantém um único botão, **Entrar na Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, e a última linha diz <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Estão trabalhando nesta lista na Activity*. O **Participar** do Discord, no perfil de quem está dentro, também funciona. Enquanto isso, nada muda a lista a partir do canal.
+Enquanto uma lista está na Activity, a mensagem dela mantém um único botão, **Entrar na Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, e a última linha diz <img class="inline-ic" src="/icons/activity_blue.png" alt="" /> *Estão trabalhando nesta lista na Activity*. O **Juntar-se** do Discord, no perfil de quem está dentro, também funciona. Enquanto isso, nada muda a lista a partir do canal.
 
 Para trazer alguém, aperte **Convidar** <img class="inline-ic" src="/icons/invite.png" alt="" />, no canto superior direito do início e de cada lista. O Discord abre a própria janela, onde você escolhe amigos ou um canal para enviar o convite.
 
@@ -50,7 +50,7 @@ O Discord pergunta antes, na janela em que você deixa o TTM saber quem você é
   <img alt="A lista na Activity, com o ponteiro em Início, no canto superior esquerdo. Depois o início do canal, com #scrims como título, News, Convidar e a engrenagem no canto superior direito, e Nova lista sob o título. Em Agora na Activity está Torneio de sábado com 0/6; em No canal, Liga mensal com 3/8 e Prêmios e patrocinadores com a caixa marcada e 5/5." />
 </picture>
 
-Quando você começa pelo **Iniciador de apps** ou por uma **chamada de voz** (veja [Quatro jeitos de entrar](#four-ways-in)), o TTM abre o início do canal, com o nome do canal como título. Tópicos, posts de fórum, canais de avisos e palcos ficam de fora. O início tem três partes:
+Quando você começa pelo **Executor de App** ou por uma **chamada de voz** (veja [Quatro jeitos de entrar](#four-ways-in)), o TTM abre o início do canal, com o nome do canal como título. Tópicos, posts de fórum, canais de avisos e palcos ficam de fora. O início tem três partes:
 
 - **Nova lista**, sob o título — uma lista de tarefas ou uma [lista de listas](/docs/activity-lists-of-lists/#create-one-from-the-home). Uma lista de tarefas é um título e as tarefas, escritos como em [Crie sua primeira lista](/docs/getting-started/#2-create-your-first-list), criada aqui e já na Activity.
 
@@ -107,6 +107,10 @@ O botão segue as regras do resto da lista, como as [permissões sincronizadas](
 - enquanto o banco de dados não responde;
 - onde o Discord não oferece a Activity na sua região: a lista continua funcionando no canal;
 - quando o seu plano não tem uma vaga livre: veja [Como funcionam as três vagas](/docs/premium/#how-the-three-places-work).
+
+### Em um canal de voz
+
+No chat de um canal de voz, **Activity** também conecta você à chamada, porque é nela que o Discord abre a Activity. Quando você sai da Activity, continua na chamada até se desconectar.
 
 ### Convidar outras pessoas
 

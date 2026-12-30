@@ -101,7 +101,7 @@ Algunas acciones tienen una regla propia:
 
 - una tarea con propietario solo puede marcarla su propietario, o quien tenga *Gestionar mensajes*: consulta [Quién puede marcar una tarea](#who-can-tick-a-task);
 - sellar o eliminar una lista desde su panel *Más*, en el canal, requiere *Gestionar mensajes* en el canal. Desde `/config lists`, se aplican los permisos de `/config`;
-- abrir una lista en la Activity requiere el permiso *Usar actividades* de Discord en el canal: consulta [Cuando la lista no se abre](/docs/activity/#when-the-list-doesnt-open).
+- abrir una lista en la Activity requiere el permiso *Usar Actividades* de Discord en el canal: consulta [Cuando la lista no se abre](/docs/activity/#when-the-list-doesnt-open).
 
 ### Los permisos que pide TTM
 

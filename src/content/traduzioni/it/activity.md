@@ -2,7 +2,7 @@
 title: L'Activity
 seoTitle: "Una to-do list come Activity di Discord"
 description: Apri una lista in una finestra dentro Discord, dove il tuo team ci lavora insieme e vede ogni modifica mentre accade.
-fonte: 2262b708d6ba
+fonte: 16ac8fee910d
 ---
 
 L'**Activity** apre una lista in una finestra dentro Discord, su desktop e su mobile. Più persone ci lavorano insieme (una alla volta sullo stesso task) e vedono ogni modifica in tempo reale. Quando l'ultima esce, la lista torna nel suo canale con un riepilogo di ciò che è cambiato. Parla la lingua del tuo Discord se TTM la supporta, altrimenti l'inglese.
@@ -12,11 +12,11 @@ Questa pagina parla di come entrare e uscire. Come lavori sulla lista una volta 
 ## Quattro modi per entrare
 
 - **Da una lista in un canale** — premi **Activity** <img class="inline-ic" src="/icons/activity.png" alt="" />, il primo pulsante sotto la lista. Si apre quella lista. Vedi [Apri una lista nell'Activity](#open-a-list-in-the-activity).
-- **Dalla barra dei messaggi** — in un canale di testo apri l'**Avvio app** di Discord, scegli Team Tasks Manager, poi **Avvia**. Vedi [La home del canale](#the-home-of-the-channel).
+- **Dalla barra dei messaggi** — in un canale di testo apri il **Launcher delle app** di Discord, scegli Team Tasks Manager, poi **Avvia**. Vedi [La home del canale](#the-home-of-the-channel).
 - **Da una chiamata vocale** — premi il pulsante Attività della chiamata e scegli Team Tasks Manager.
 - **Da qualcuno già dentro** — premi **Entra nell'Activity** sotto la lista, **Unisciti** di Discord sul suo profilo oppure l'invito che ti invia. Vedi [Unirti agli altri](#join-the-others).
 
-L'Avvio app e la chiamata vocale aprono la home del canale, con tutte le sue liste: lì ne scegli una oppure ne crei una nuova.
+Il Launcher delle app e la chiamata vocale aprono la home del canale, con tutte le sue liste: lì ne scegli una oppure ne crei una nuova.
 
 ## Apri una lista nell'Activity
 
@@ -50,7 +50,7 @@ Discord te lo chiede prima, nella finestra in cui fai sapere a TTM chi sei. Se r
   <img alt="La lista nell'Activity, col puntatore su Home, in alto a sinistra. Poi la home del canale, col titolo #scrims: in alto a destra News, Invita e l'ingranaggio, sotto il titolo Nuova lista. In Ora nell'Activity c'è Torneo del sabato con 0/6; in Nel canale ci sono Lega mensile con 3/8 e Premi e sponsor con la casella spuntata e 5/5." />
 </picture>
 
-Quando parti dall'**Avvio app** o da una **chiamata vocale** (vedi [Quattro modi per entrare](#four-ways-in)), TTM apre la home del canale, con il nome del canale come titolo. Thread, post dei forum, canali annunci e stage restano fuori. La home ha tre parti:
+Quando parti dal **Launcher delle app** o da una **chiamata vocale** (vedi [Quattro modi per entrare](#four-ways-in)), TTM apre la home del canale, con il nome del canale come titolo. Thread, post dei forum, canali annunci e stage restano fuori. La home ha tre parti:
 
 - **Nuova lista**, sotto il titolo — una lista di task oppure una [lista di liste](/docs/activity-lists-of-lists/#create-one-from-the-home). Una lista di task è un titolo e i task, scritti come in [Crea la tua prima lista](/docs/getting-started/#2-create-your-first-list), creati qui e già nell'Activity.
 
@@ -107,6 +107,10 @@ Il pulsante segue le regole del resto della lista, come i [permessi sincronizzat
 - mentre il database non risponde;
 - dove Discord non offre l'Activity nella tua regione: la lista continua a funzionare nel canale;
 - quando il tuo piano non ha posti liberi: vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work).
+
+### In un canale vocale
+
+Nella chat di un canale vocale, **Activity** ti collega anche alla chiamata, perché è lì che Discord apre l'Activity. Quando esci dall'Activity resti nella chiamata finché non ti disconnetti.
 
 ### Invitare altre persone
 

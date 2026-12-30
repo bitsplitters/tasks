@@ -1,5 +1,5 @@
 // Los textos de la demo en español de España: las claves de src/i18n/testi/en/demo.ts. `{n}` y `{nome}` son marcadores.
-export const fonte = 'e198539659df';
+export const fonte = '4ee1e36a4cad';
 
 export const testi = {
   // Qué hacen los botones, en los tooltips: la primera fila del canal
@@ -32,9 +32,10 @@ export const testi = {
   'discord.obbligatorio': 'Este campo es obligatorio.',
   'discord.almeno': 'Debe tener {n} o más caracteres.',
   'discord.togli': 'Quitar {nome}',
-  'discord.nessuno': 'No se han encontrado resultados',
-  'discord.soloTu': 'Solo tú puedes ver esto',
-  'discord.dismiss': 'Descartar mensaje',
+  'discord.nessuno': 'No se ha encontrado ningún resultado',
+  'discord.soloTu': 'Solo tú puedes verlo',
+  'discord.separa': '•',
+  'discord.dismiss': 'Eliminar este mensaje',
   'discord.scrivi': 'Enviar mensaje a #{nome}',
   'discord.app': 'Aplicaciones',
   // From a message: il messaggio di Mia che diventa un task

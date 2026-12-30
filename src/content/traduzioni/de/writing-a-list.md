@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: c7d0f2a47a53
+fonte: ab67acae6835
 ---
 
 Nutze zuerst die Buttons: Sie schreiben die Codes für dich. Schreib den Text von Hand, um vieles auf einmal zu ändern oder eine Liste von anderswo einzufügen.
@@ -94,7 +94,7 @@ Die Buttons **Besitzer** und **Tag** wählen aus dem eigenen Menü von Discord, 
 Im Text schreibst du den Code der Person dorthin, wo der Name stünde: `<@`, ihre ID und `>`, etwa `<@123456789012345678>`. Allein ist er ein Tag; mit einem Doppelpunkt dahinter ist er der Besitzer. Zwei Wege, ihn zu bekommen:
 
 - tippe in einem beliebigen Discord-Chat `\@` und den Anfang ihres Namens, wähle sie im Menü und sende: Die Nachricht zeigt ihren Code, bereit zum Kopieren;
-- bei eingeschaltetem **Entwicklermodus** (Benutzereinstellungen → Erweitert) klickst du mit rechts auf die Person → **Benutzer-ID kopieren** und schreibst die ID zwischen `<@` und `>`.
+- bei eingeschaltetem **Entwicklermodus** (Benutzereinstellungen → Entwickler) klickst du mit rechts auf die Person → **Nutzer-ID kopieren** und schreibst die ID zwischen `<@` und `>`.
 
 Speichere, und beim nächsten Öffnen des Formulars erscheint die Person mit ihrem Namen.
 

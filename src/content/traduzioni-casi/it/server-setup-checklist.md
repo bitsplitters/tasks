@@ -69,7 +69,7 @@ week:
     text: "Leo **prende** «Configurare AutoMod»: preme **Proprietario** finché diventa blu, poi sceglie il task senza scegliere nessuno. Il task diventa suo e il canale dice chi l'ha preso."
     card: { kind: notice, type: claimed, by: "11819044175621002", task: "3" }
   - at: 2026-12-07T19:40
-    text: "Ava attiva Community e scrive le regole con Leo. Incolla il link di #regole, copiato con *Copia link* sul canale: TTM lo trasforma in un tag del canale."
+    text: "Ava attiva Community e scrive le regole con Leo. Incolla il link di #regole, copiato con *Copia il link* sul canale: TTM lo trasforma in un tag del canale."
   - at: 2026-12-08T09:00
     text: "Ava **assegna** «Scrivere il messaggio di benvenuto» a Leo: lo sceglie nel menu sotto **Proprietario**, poi sceglie il task. La notifica lo menziona, così Discord lo avvisa."
     card: { kind: notice, type: assigned, by: "11819044175621001", task: "4" }
