@@ -16,6 +16,7 @@ Released 2026-12-31
 - **[A task that's too long has its own message](/docs/writing-a-list/#title-and-list-size)** — a task holds up to 1000 characters, tags included. When one is longer, TTM now says which one it is, how long it is and how it starts. Before, it said that the whole list was too long.
 - **[Done and Snooze, when the list isn't in the channel any more](/docs/reminders/#done-and-snooze-the-exceptions)** — if someone deleted the list's message, the reminder in your direct messages now says so, and how to bring the list back. Before, you only saw an internal error.
 - **[The Activity, where TTM can't read the channel](/docs/activity/#when-the-list-doesnt-open)** — when TTM is missing *View channel* or *Read message history*, **Activity** now tells you which permission to add, and how. Before, the Activity opened and stopped at an internal error.
+- **[The Activity explains why it needs your authorization](/docs/activity/#your-status-on-discord)** — if you say no to Discord's request, a screen now tells you what the authorization is for and what you share with TTM. From there you can accept a second request, which only confirms who you are. Before, Discord asked again at once, and a second no ended on a generic error.
 - **[Permissions have the names you read in Discord](/docs/core-concepts/#the-permissions-ttm-asks-for)** — in German, French, Spanish and Portuguese, some permissions had another name in TTM's messages: they were hard to find in Discord's settings.
 
 ## 2.13.2 — A list of lists opens to be read

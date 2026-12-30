@@ -44,7 +44,7 @@ To bring someone in, press **Invite** <img class="inline-ic" src="/icons/invite.
 
 While you're in the Activity, your Discord profile shows Team Tasks Manager with *Planning tasks with the team*, in your language. It says nothing about the list, the server or the channel.
 
-Discord asks you first, in the window where you let TTM know who you are. If you say no, the Activity opens all the same, without that line.
+Discord asks you first, in the window where you let TTM know who you are. If you say no, the Activity offers you a second request, which only confirms who you are: if you accept it, the Activity opens without that line.
 
 ## The home of the channel
 

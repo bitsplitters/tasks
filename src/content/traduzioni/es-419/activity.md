@@ -2,7 +2,7 @@
 title: "La Activity"
 seoTitle: "Una lista de tareas como Activity de Discord"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: af5d28447545
+fonte: c9b52f59c44a
 ---
 
 La **Activity** abre una lista en una ventana dentro de Discord, en computadora y en celular. Varias personas trabajan en ella al mismo tiempo, una sola a la vez en la misma tarea, y ven cada cambio en vivo. Cuando sale la última, la lista vuelve a su canal con un resumen de lo que cambió. Habla tu idioma de Discord si TTM lo tiene, y si no, inglés.
@@ -42,7 +42,7 @@ Para traer a alguien, presiona **Invitar** <img class="inline-ic" src="/icons/in
 
 Mientras estás en la Activity, tu perfil de Discord muestra Team Tasks Manager con *Planificando tareas con el equipo*, en tu idioma. No dice nada de la lista, el servidor ni el canal.
 
-Discord te lo pregunta antes, en la ventana donde dejas que TTM sepa quién eres. Si dices que no, la Activity se abre igualmente, sin esa línea.
+Discord te lo pregunta antes, en la ventana donde dejas que TTM sepa quién eres. Si dices que no, la Activity te propone una segunda solicitud, limitada a confirmar tu identidad: si la aceptas, se abre sin esa línea.
 
 ## El inicio del canal
 

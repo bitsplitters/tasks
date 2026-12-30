@@ -1,7 +1,7 @@
 ---
 title: "Versionshinweise"
 description: "Was es Neues in Team Tasks Manager gibt, das Neueste zuerst."
-fonte: c8c6899b5035
+fonte: 4b355d7998bb
 ---
 
 Jede Änderung, die du in Discord siehst, steht hier, das Neueste zuerst. Jeder Eintrag verlinkt auf die Seite, die ihn erklärt.
@@ -13,6 +13,7 @@ Released 2026-12-31
 - **[Eine zu lange Aufgabe hat ihre eigene Nachricht](/docs/writing-a-list/#title-and-list-size)** — eine Aufgabe darf bis zu 1000 Zeichen haben, Tags eingeschlossen. Ist eine länger, sagt dir TTM jetzt, welche es ist, wie lang sie ist und wie sie beginnt. Vorher hieß es, die ganze Liste sei zu lang.
 - **[Erledigt und Verschieben, wenn die Liste nicht mehr im Kanal ist](/docs/reminders/#done-and-snooze-the-exceptions)** — hat jemand die Nachricht der Liste gelöscht, sagt es dir jetzt die Erinnerung in deinen Direktnachrichten und erklärt, wie die Liste zurückkommt. Vorher sahst du nur einen internen Fehler.
 - **[Die Activity, wo TTM den Kanal nicht lesen kann](/docs/activity/#when-the-list-doesnt-open)** — fehlt TTM *Kanal anzeigen* oder *Nachrichtenverlauf anzeigen*, sagt dir **Activity** jetzt, welche Berechtigung du hinzufügen musst und wie. Vorher öffnete sich die Activity und blieb bei einem internen Fehler stehen.
+- **[Die Activity erklärt, warum sie deine Autorisierung benötigt](/docs/activity/#your-status-on-discord)** — lehnst du die Anfrage von Discord ab, sagt dir jetzt eine eigene Seite, wozu die Autorisierung dient und was du mit TTM teilst. Von dort aus kannst du eine zweite Anfrage annehmen, die nur deine Identität bestätigt. Vorher fragte Discord sofort noch einmal, und ein zweites Nein endete in einem allgemeinen Fehler.
 - **[Berechtigungen heißen so, wie du sie in Discord liest](/docs/core-concepts/#the-permissions-ttm-asks-for)** — auf Deutsch, Französisch, Spanisch und Portugiesisch hatten einige Berechtigungen in den Nachrichten von TTM einen anderen Namen: In den Einstellungen von Discord waren sie schwer zu finden.
 
 ## 2.13.2 — Eine Liste von Listen öffnet sich zum Lesen
