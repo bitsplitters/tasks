@@ -1,0 +1,42 @@
+---
+/*
+ * Il piè di pagina in una lingua, dentro il <footer> di Base.astro: le pagine del sito, il marchio col badge, le pagine
+ * legali; nello slot la riga delle lingue, dove la pagina esiste in più lingue. Le pagine a un indirizzo solo
+ * (src/i18n/lingua-in-pagina.ts) lo portano in tutte le lingue e ne mostrano una.
+ */
+import type { Lingua } from '../i18n/lingue.ts';
+import { percorso } from '../i18n/percorsi.ts';
+import { traduttore } from '../i18n/t.ts';
+import { PERCORSO as VIDEO_TUTORIAL } from '../lib/tutorial.ts';
+
+interface Props { lingua: Lingua; }
+const { lingua } = Astro.props;
+const tt = traduttore(lingua, 'comune');
+// Le pagine del sito: anche quelle che la navigazione in alto non ha (la guida, il video, la community). La pagina per
+// chi lascia Microsoft To Do esiste solo in inglese.
+const sito = [
+  ['/docs/', tt('piede.docs')], ['/use-cases/', tt('nav.casi')], ['/guides/to-do-list-in-discord/', tt('piede.guida')],
+  ...(lingua === 'en' ? [['/guides/microsoft-to-do-alternative-for-discord/', 'Moving from Microsoft To Do']] : []),
+  [VIDEO_TUTORIAL, tt('piede.video')], ['/docs/community/', tt('piede.community')],
+].map(([v, testo]) => [percorso(lingua, v), testo]);
+const legali = [
+  ['/terms/', tt('piede.terms')], ['/privacy/', tt('piede.privacy')], ['/gdpr/', tt('piede.gdpr')],
+  ['/license/', tt('piede.license')],
+].map(([inglese, testo]) => [percorso(lingua, inglese), testo]);
+---
+<div class="wrap foot-inner">
+  <nav class="foot-links foot-site" aria-label={tt('piede.sito')}>
+    {sito.map(([href, testo]) => <a href={href}>{testo}</a>)}
+  </nav>
+  {/* Il badge e' il prezzo della scheda gratuita su Fazier, che lo cerca nel sito: si tiene. L'immagine
+      e' una copia locale (lo consente la loro guida), cosi' la pagina non chiama fazier.com. */}
+  <div class="foot-left">
+    <span>&copy; 2026 <a href="https://bitsplitters.app">bitsplitters</a> &middot; Team Tasks Manager</span>
+    <a class="foot-badge" href="https://fazier.com/launches/tasks.bitsplitters.app"><img src="/badges/fazier.svg" alt={tt('piede.fazier')} width="120" height="51" /></a>
+  </div>
+  <nav class="foot-links" aria-label={tt('piede.legali')}>
+    {legali.map(([href, testo]) => <a href={href}>{testo}</a>)}
+    <a href="mailto:info@bitsplitters.app">info@bitsplitters.app</a>
+  </nav>
+  <slot />
+</div>
