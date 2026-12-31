@@ -93,7 +93,7 @@ Supprimer ne s'annule pas, et le bot te demande d'abord de confirmer.
 
 ## Limites et cas particuliers
 
-### Nettoyer et Tout rouvrir : cas particuliers
+### Nettoyer et Tout rouvrir : cas particuliers
 
 - Dans le salon, si la configuration de ton serveur le permet, la notification dans le salon de la liste ou dans son fil montre les tâches enlevées : voir [Mode de notification](/docs/configuration/#notification-mode). Dans l'Activity, elles finissent dans le résumé à la fin de la session.
 - **Aucune tâche terminée** : il n'y a rien à enlever, et le bot te le dit tout de suite.
@@ -101,18 +101,18 @@ Supprimer ne s'annule pas, et le bot te demande d'abord de confirmer.
 - Si aucune tâche n'est terminée, le bot dit qu'il n'y a rien à rouvrir.
 - Rouvrir déclenche les **webhooks de réouverture** des tâches qu'il rouvre, et ignore les propriétaires : toute personne qui peut modifier la liste peut la rouvrir.
 
-### Cloner : cas particuliers
+### Cloner : cas particuliers
 
 - Un clone dans un salon vocal n'a un historique que si ton serveur a choisi un salon de l'historique : voir [Salons vocaux](/docs/known-limits/#voice-channels).
 - Un clone reçoit de nouveaux rappels, donc un rappel récurrent peut être refusé : voir [Rappels répétés](/docs/reminders/#repeating-reminders-and-the-plan).
 - Le clone publie sa propre notification dans le nouveau salon, et peut mentionner les propriétaires de ses tâches : voir [Quand une liste est créée](/docs/configuration/#when-a-list-is-created). Le salon de la liste d'origine reçoit la notification habituelle du clone, sans mentions.
 - Un clone est une nouvelle liste : il lui faut une place libre, et il ne peut pas avoir plus de tâches que ton offre ne le permet. Voir [Ce que Premium débloque](/docs/premium/).
 
-### Télécharger : la taille
+### Télécharger : la taille
 
 Un message Discord est limité à 2000 caractères, donc Télécharger ne publie jamais la liste en texte : c'est toujours un fichier.
 
-### Sceller et Supprimer : les permissions
+### Sceller et Supprimer : les permissions
 
 - Dans le salon, depuis **Autre**, sceller demande *Gérer les messages* sur le salon. Depuis [`/config lists`](/docs/config-lists/), ce sont les permissions de `/config` qui comptent, et un administrateur peut sceller même une liste dans l'Activity : elle revient d'abord dans le salon.
 - Les permissions de Supprimer sont les mêmes que pour [Sceller](#seal).

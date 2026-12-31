@@ -102,7 +102,7 @@ Quand l'historique passe dans un salon, les webhooks que TTM avait créés dans 
 
 ## L'Activity
 
-L'Activity s'ouvre toujours depuis un salon, et son accueil ne montre que les listes de ce salon. Deux règles, toutes deux de Discord, laissent dehors les listes des autres salons :
+L'Activity s'ouvre toujours depuis un salon, et son accueil ne montre que les listes de ce salon. Deux règles, toutes deux de Discord, laissent dehors les listes des autres salons :
 
 - **Chaque salon a sa propre Activity.** Discord lance une Activity distincte dans chaque salon et ne peut pas te faire passer de l'une à l'autre. **Rejoindre l'Activity** sous une liste ouvre toujours l'Activity du salon de cette liste.
 - **Les permissions se règlent salon par salon.** Quelqu'un dans l'Activity d'un salon peut ne pas avoir le droit de voir un autre salon. Les permissions de TTM et les [permissions synchronisées](/docs/configuration/#sync-permissions) dans `/config app` changent elles aussi d'un salon à l'autre.

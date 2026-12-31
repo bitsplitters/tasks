@@ -78,9 +78,9 @@ Ce qu'un propriétaire peut être, et les rôles que TTM crée : [Propriétaire
 
 **Bleu** affiche un menu sous les boutons, intitulé *Choisis une tâche dans le menu au-dessus pour t'ajouter à ses tags, ou choisis les tags*.
 
-**Pour t'ajouter aux tags**, clique sur **Tag** jusqu'à ce qu'il soit bleu, puis choisis la tâche dans le menu de cochage sans désigner personne : tu rejoins ses tags, après ceux qu'elle a déjà. Choisis une tâche où tu es déjà et tu en sors : seulement toi, les autres restent. Le salon montre ce que tu as fait sans te mentionner, puisque tu le sais déjà.
+**Pour t'ajouter aux tags**, clique sur **Tag** jusqu'à ce qu'il soit bleu, puis choisis la tâche dans le menu de cochage sans désigner personne : tu rejoins ses tags, après ceux qu'elle a déjà. Choisis une tâche où tu es déjà et tu en sors : seulement toi, les autres restent. Le salon montre ce que tu as fait sans te mentionner, puisque tu le sais déjà.
 
-**Pour taguer d'autres personnes**, choisis dans le menu jusqu'à 25 membres ou rôles, confirme la sélection (voir [Confirmer une sélection : ordinateur et mobile](#confirming-a-selection--desktop-vs-mobile)), puis choisis la tâche. Choisis *Anna* et *@Devs*, et la tâche est taguée Anna et @Devs, rien d'autre : ton choix **remplace** les tags de la tâche.
+**Pour taguer d'autres personnes**, choisis dans le menu jusqu'à 25 membres ou rôles, confirme la sélection (voir [Confirmer une sélection : ordinateur et mobile](#confirming-a-selection--desktop-vs-mobile)), puis choisis la tâche. Choisis *Anna* et *@Devs*, et la tâche est taguée Anna et @Devs, rien d'autre : ton choix **remplace** les tags de la tâche.
 
 **Rouge** retire tous les tags de la tâche.
 
@@ -147,7 +147,7 @@ Les webhooks eux-mêmes se créent avec [/config webhook](/docs/config-webhook/)
 - **Une tâche à toi** ne reçoit pas de Wizz : TTM te le dit. Un Wizz sert à rappeler quelque chose à quelqu'un d'autre. Si le propriétaire est un rôle dont tu fais partie, le Wizz part.
 - **Aucune tâche à rappeler :** le bouton reste gris et tu reçois une note. Un Wizz demande une tâche avec un propriétaire, pas encore terminée.
 - **Un rôle que personne ne peut mentionner** dans ce salon n'avertit personne, et TTM te dit comment y remédier. Ce Wizz ne lance pas l'attente de 30 minutes : dès que le rôle peut être mentionné, tu peux en renvoyer un tout de suite.
-- **Le message suit le Mode de notification.** Comme les autres notifications, il est nettoyé selon le [Mode de notification](/docs/configuration/#notification-mode), mais pas tant que sa tâche est ouverte : il part quand la tâche est cochée ou supprimée, ou quand la liste est réécrite, par exemple avec Mise à jour groupée. Il part même avec *Notifications désactivées*, car le Wizz est l'action elle-même. Avec l'historique activé, une ligne dans le fil de la liste dit qui a envoyé un Wizz à qui.
+- **Le message suit le Mode de notification.** Comme les autres notifications, il est nettoyé selon le [Mode de notification](/docs/configuration/#notification-mode), mais pas tant que sa tâche est ouverte : il part quand la tâche est cochée ou supprimée, ou quand la liste est réécrite, par exemple avec Mise à jour groupée. Il part même avec *Notifications désactivées*, car le Wizz est l'action elle-même. Avec l'historique activé, une ligne dans le fil de la liste dit qui a envoyé un Wizz à qui.
 - **Qui peut l'utiliser :** celui qui peut utiliser la deuxième rangée, avec les mêmes permissions.
 
 ### Règles du propriétaire
@@ -164,7 +164,7 @@ Pour revenir à la prise de tâches, clique sur **Propriétaire** jusqu'à ce qu
 
 ### Règles des tags
 
-- Une tâche porte jusqu'à 25 tags : sur une tâche pleine, TTM te dit qu'il faut d'abord en retirer un.
+- Une tâche porte jusqu'à 25 tags : sur une tâche pleine, TTM te dit qu'il faut d'abord en retirer un.
 
 ### Avec l'état conservé — deux modes
 
@@ -173,7 +173,7 @@ Avec **Conserver l'état après la sélection** activé, dans le menu **Comporte
 - **Les personnes d'abord**, c'est **attribuer**.
 - **La tâche d'abord**, avec le menu encore vide, c'est **l'édition en direct**.
 
-Avec l'état conservé, une tâche choisie avec le menu vide ne t'ajoute donc pas : elle ouvre l'édition en direct. Pour t'y ajouter, choisis la tâche, coche ton nom et ferme le menu.
+Avec l'état conservé, une tâche choisie avec le menu vide ne t'ajoute donc pas : elle ouvre l'édition en direct. Pour t'y ajouter, choisis la tâche, coche ton nom et ferme le menu.
 
 **Attribuer — choisis les personnes, puis la tâche.** Les tags de la tâche deviennent exactement ton choix, comme ci-dessus. Tes choix restent dans le menu : tu peux donc appliquer le même ensemble à la tâche suivante, et à la suivante, sans rechoisir.
 

@@ -147,12 +147,12 @@ const TESTI_DEL_BOT: Partial<Record<Lingua, TestiDelBot>> = {
     push: 'Push-Benachrichtigung',
   },
   fr: {
-    tips: '-# Tu ne sais pas à quoi servent les boutons ? <:other_blue:0> Autre → <:doc_blue:0> Guide · [Documentation](https://tasks.bitsplitters.app/docs/the-task-list/)',
+    tips: '-# Tu ne sais pas à quoi servent les boutons ? <:other_blue:0> Autre → <:doc_blue:0> Guide · [Documentation](https://tasks.bitsplitters.app/docs/the-task-list/)',
     frasi: {
       claimed: { frase: 'j\'ai pris la tâche suivante', push: 'j\'ai pris une tâche…', emoji: true },
       assigned: { frase: 'j\'ai attribué le propriétaire à la tâche suivante', push: 'j\'ai attribué le propriétaire à une tâche…', emoji: true },
-      updated: { frase: 'j\'ai mis à jour le propriétaire de la tâche suivante : avant, c\'était {2}', push: 'j\'ai mis à jour le propriétaire d\'une tâche…', emoji: true },
-      completed: { frase: 'j\'ai terminé la tâche suivante :', push: 'j\'ai terminé la tâche suivante…', emoji: false },
+      updated: { frase: 'j\'ai mis à jour le propriétaire de la tâche suivante : avant, c\'était {2}', push: 'j\'ai mis à jour le propriétaire d\'une tâche…', emoji: true },
+      completed: { frase: 'j\'ai terminé la tâche suivante :', push: 'j\'ai terminé la tâche suivante…', emoji: false },
     },
     push: 'Notification push',
   },

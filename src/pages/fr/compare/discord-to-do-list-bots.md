@@ -2,7 +2,7 @@
 layout: ../../../layouts/Confronto.astro
 title: "Le bot de to-do list qui s'utilise en quelques clics"
 seoTitle: "Meilleurs bots Discord de to-do list comparés (2026)"
-description: "Team Tasks Manager, Todo Bot, To-Do List Bot et Task Manager comparés : avec TTM, tu apprends une seule commande, le reste se fait en quelques clics et ton équipe travaille ensemble dans une fenêtre dans Discord."
+description: "Team Tasks Manager, Todo Bot, To-Do List Bot et Task Manager comparés : avec TTM, tu apprends une seule commande, le reste se fait en quelques clics et ton équipe travaille ensemble dans une fenêtre dans Discord."
 scopo: "Cette page compare Team Tasks Manager (TTM) aux principaux bots de to-do list sur Discord. Nous en avons choisi trois\u00A0: **Todo Bot** parce que c'est celui qui progresse le plus, **To-Do List Bot** et **Task Manager** parce qu'ils sont parmi les plus installés."
 lede: "Avec TTM, tu apprends une seule commande, `/creer-liste`. Ton équipe fait le reste en quelques clics. Aucun autre bot de to-do list n'offre tout cela."
 prova: "Essaie-le ci-dessous"

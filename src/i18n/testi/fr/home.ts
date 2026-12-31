@@ -33,7 +33,7 @@ export const testi = {
     'Qui réserve la scrim ? C’était réglé dans le salon il y a une heure, et maintenant c’est quarante messages plus haut. Alors quelqu’un ouvre une autre app, et la moitié de l’équipe ne l’ouvre jamais.',
   'problema.perche':
     'Nous avons créé TTM parce que nous l’avons vécu. Pas de tableau de bord à visiter, pas de compte à créer : tout se passe dans Discord.',
-  'problema.guida': 'Comment faire une to-do list dans Discord : quatre méthodes',
+  'problema.guida': 'Comment faire une to-do list dans Discord : quatre méthodes',
   'problema.chat.1': 'qui réserve la scrim ?',
   'problema.chat.2': 'moi, jeudi à 21 h',
   'problema.chat.3': 'ce dernier round quand même',

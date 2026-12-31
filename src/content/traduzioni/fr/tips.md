@@ -34,7 +34,7 @@ Coche **Conserver l'état après la sélection** dans le menu **Comportement** d
 
 ## Demander qui est dispo
 
-Écris la question comme une tâche, par exemple *Qui est dispo pour un 1v1 ce soir ?*, et ajoute-toi à ses tags : dans le salon, [**Tag**](/docs/channel-tasks/#tag) en bleu et la tâche, avec le menu vide ; dans l'Activity, [**Tag**](/docs/activity-list/#tag) et **Enregistrer**. La personne dispo coche la tâche, et la notification te mentionne. Ça marche pour un scrim, une place dans le raid, une place dans la voiture. La tâche se ferme à la première réponse : qui répond en second la rouvre, et la réouverture te mentionne aussi.
+Écris la question comme une tâche, par exemple *Qui est dispo pour un 1v1 ce soir ?*, et ajoute-toi à ses tags : dans le salon, [**Tag**](/docs/channel-tasks/#tag) en bleu et la tâche, avec le menu vide ; dans l'Activity, [**Tag**](/docs/activity-list/#tag) et **Enregistrer**. La personne dispo coche la tâche, et la notification te mentionne. Ça marche pour un scrim, une place dans le raid, une place dans la voiture. La tâche se ferme à la première réponse : qui répond en second la rouvre, et la réouverture te mentionne aussi.
 
 ## Garder le salon calme
 
