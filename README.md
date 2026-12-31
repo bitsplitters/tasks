@@ -127,6 +127,9 @@ SHA-256 of the English file with LF line endings. It sits in the frontmatter of 
   translation, a `fonte` that is not today's English, different keys or placeholders in a text module, or headings that
   differ in number, level or order stop the build. The headings must match because the anchors of a translated page are
   the English ones: `/it/docs/reminders/#how-it-works`.
+- **In French the space before `:`, `;`, `?`, `!` and inside «» is a no-break space (U+00A0)**, or the mark can end up
+  alone at the start of a line. The same check stops the build on a normal one; code is left out, because it is what the
+  reader copies (`spaziDaFissare` in `src/lib/traduzioni.mjs`).
 - **`npm run traduzioni`** lists what is missing or behind and, for each translation behind, the diff of the English
   since the version it was translated from.
 - **A new page** is the English file plus one translation per published language.

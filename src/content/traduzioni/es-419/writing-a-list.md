@@ -1,7 +1,7 @@
 ---
 title: "Editar una lista a mano"
 description: "Edita una lista escribiendo su texto, para cambiar muchas cosas a la vez o pegar una lista de otro lugar. Para todo lo demás usa los botones, que son más sencillos y evitan errores."
-fonte: 66c9a9c96e7f
+fonte: 15d849c4ec53
 ---
 
 Usa primero los botones: escriben los códigos por ti. Escribe el texto a mano para cambiar muchas cosas a la vez o para pegar una lista de otro lugar.
@@ -269,6 +269,7 @@ Cuando alguien cambia su nombre en Discord, el formulario muestra el nuevo. Nada
 Un código se queda en el texto en unos pocos casos:
 
 - dos roles con el mismo nombre, o dos canales con el mismo nombre: los códigos los distinguen;
+- un canal que no ves: deja su código, y quien ve el canal lee su nombre en la lista;
 - una persona cuyo nombre Discord no envió a tiempo cuando se abrió el formulario. Deja el código como está: la mención se mantiene.
 
 ## Todo junto

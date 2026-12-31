@@ -1,14 +1,14 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: 66c9a9c96e7f
+fonte: 15d849c4ec53
 ---
 
 Utilise d'abord les boutons : ils écrivent les codes pour toi. Écris le texte à la main pour changer beaucoup de choses d'un coup, ou pour coller une liste venue d'ailleurs.
 
 Le tiret et les espaces qui font les tâches et les sous-tâches sont dans [Crée ta première liste](/docs/getting-started/#2-create-your-first-list). Le même texte se trouve dans `/creer-liste`, dans **Nouvelle liste** dans l'Activity et dans le fichier que te donne **Télécharger**.
 
-Tu as déjà le texte dans un message ? Transforme-le en liste depuis le menu **Applications** du message, avec **Créer une liste du message** : voir [Du message à la tâche](/docs/from-a-message/#new-list-from-message).
+Tu as déjà le texte dans un message ? Transforme-le en liste depuis le menu **Applications** du message, avec **Créer une liste du message** : voir [Du message à la tâche](/docs/from-a-message/#new-list-from-message).
 
 Dans le formulaire **Contenu** du panneau d'une tâche dans l'Activity, le propriétaire, les tags, le rappel et le webhook ont leurs propres boutons : le formulaire retire un propriétaire, un rappel ou un webhook que tu écris, et te le dit.
 
@@ -60,7 +60,7 @@ Quand tu enregistres, TTM transforme chaque nom en mention, donc la liste prévi
 
 La ligne sous le texte, dans le salon et dans l'Activity, renvoie ici pour ajouter une nouvelle personne.
 
-Les liens et les emoji du serveur ont aussi une forme courte : voir [Liens et emoji par leur nom](#links-and-emoji-by-name).
+Les liens et les emoji du serveur ont aussi une forme courte : voir [Liens et emoji par leur nom](#links-and-emoji-by-name).
 
 ## Mentionner des personnes et des rôles
 
@@ -116,7 +116,7 @@ Le bouton **Propriétaire** définit le propriétaire d'une tâche pour toi : v
 
 - **Un rôle** fonctionne de la même façon : `@Modérateurs:`. Un code aussi : `<@123456789012345678>:`.
 - **Sans les deux-points**, la même mention n'est qu'un tag, pas un propriétaire.
-- **Dans le reste de la tâche**, un nom suivi des deux-points reste du texte simple : dans `demander à @Ava: les clés`, personne n'est mentionné. Pour mentionner Ava à cet endroit, laisse une espace avant les deux-points : `@Ava :`.
+- **Dans le reste de la tâche**, un nom suivi des deux-points reste du texte simple : dans `demander à @Ava: les clés`, personne n'est mentionné. Pour mentionner Ava à cet endroit, laisse une espace avant les deux-points : `@Ava :`.
 - **Le nom du propriétaire** va du `@` aux deux-points, donc `@Ava Rossi:` est une erreur même quand TTM connaît Ava.
 - **Un nom que TTM ne connaît pas** est une erreur à la place du propriétaire. TTM n'enregistre rien, et le message dit de choisir le propriétaire avec le bouton **Propriétaire** ou d'écrire son code.
 - **Pour commencer une tâche par `@mot:` en texte simple**, voir [Écrire @ sans mention](#writing--without-a-mention). Le formulaire **Contenu** du panneau d'une tâche dans l'Activity n'a pas de propriétaire, donc là `@mot:` reste du texte simple.
@@ -170,26 +170,26 @@ Laisse un nom où il est et l'emoji reste. Écris-en un toi-même, en minuscules
 
 ## Liens et emoji par leur nom
 
-Dans le formulaire, un lien et un emoji du serveur sont aussi courts que les noms autour. Un lien affiche un numéro à la place de son adresse, et un emoji du serveur affiche son nom :
+Dans le formulaire, un lien et un emoji du serveur sont aussi courts que les noms autour. Un lien affiche un numéro à la place de son adresse, et un emoji du serveur affiche son nom :
 
 | Dans la liste | Dans le formulaire |
 | :--- | :--- |
 | `[le brief](https://discord.com/channels/…/…/…)` | `[le brief](🔗1)` |
 | `<:rocket_ttm:1312345678901234999>` | `:rocket_ttm:` |
 
-Le texte du lien reste, parce que c'est ce qu'affiche la liste. La même adresse écrite deux fois a le même numéro. Quand tu enregistres, TTM remet les adresses et les emoji : déplacer `[le brief](🔗1)` sur une autre tâche, ou le copier, donne la même adresse.
+Le texte du lien reste, parce que c'est ce qu'affiche la liste. La même adresse écrite deux fois a le même numéro. Quand tu enregistres, TTM remet les adresses et les emoji : déplacer `[le brief](🔗1)` sur une autre tâche, ou le copier, donne la même adresse.
 
-Quelques éléments restent tels quels :
+Quelques éléments restent tels quels :
 
-- une adresse seule, `https://…`, parce que c'est ce qu'affiche la liste ;
-- un lien dans du `code`, et les liens vers un salon, qui deviennent `#salon` ;
-- deux emoji de même nom, et un emoji qui porte le nom de l'emoji d'un bouton (`:more:`) : ils gardent leur code.
+- une adresse seule, `https://…`, parce que c'est ce qu'affiche la liste ;
+- un lien dans du `code`, et les liens vers un salon, qui deviennent `#salon` ;
+- deux emoji de même nom, et un emoji qui porte le nom de l'emoji d'un bouton (`:more:`) : ils gardent leur code.
 
-Pour ajouter un emoji qui n'est pas dans le formulaire, écris son code. Dans un chat Discord, tape `\:name:` et envoie : le message affiche le code.
+Pour ajouter un emoji qui n'est pas dans le formulaire, écris son code. Dans un chat Discord, tape `\:name:` et envoie : le message affiche le code.
 
-Si tu écris un numéro que le formulaire n'a pas, comme `[le brief](🔗9)`, TTM n'enregistre pas et te dit quelle ligne : écris plutôt l'adresse, ou rouvre le formulaire depuis la liste.
+Si tu écris un numéro que le formulaire n'a pas, comme `[le brief](🔗9)`, TTM n'enregistre pas et te dit quelle ligne : écris plutôt l'adresse, ou rouvre le formulaire depuis la liste.
 
-Une date Discord dans le texte, comme `<t:1765213200:F>` issue de `@time` ou d'un message, s'enregistre comme texte écrit, `2025-12-08 18:00 Europe/Rome`, avec ton fuseau horaire. Avant le triplet d'un rappel, elle reste un rappel : voir [Les rappels dans le texte](#reminders-in-the-text).
+Une date Discord dans le texte, comme `<t:1765213200:F>` issue de `@time` ou d'un message, s'enregistre comme texte écrit, `2025-12-08 18:00 Europe/Rome`, avec ton fuseau horaire. Avant le triplet d'un rappel, elle reste un rappel : voir [Les rappels dans le texte](#reminders-in-the-text).
 
 ## Les rappels dans le texte
 
@@ -209,7 +209,7 @@ Le bouton **Rappel** définit un rappel pour toi, et le vérifie au fur et à me
 - **À la fin de l'heure d'été**, les horloges passent deux fois par la même heure. Une date dans cette heure porte son décalage, comme `2026-10-25 02:30 +02:00`, pour distinguer les deux 02:30. Sans décalage, TTM prend la première des deux.
 - **Au début de l'heure d'été**, les horloges sautent une heure. Une date dans cette heure n'existe pas, et la ligne reçoit une flèche.
 
-Une date Discord dans le texte, comme `<t:1765213200:F>`, n'est pas un rappel : elle devient la date écrite, avec le fuseau de la personne qui enregistre, pour ne pas disparaître. Avec les styles `d` et `D`, c'est seulement la date. Voir [Liens et emoji par leur nom](#links-and-emoji-by-name).
+Une date Discord dans le texte, comme `<t:1765213200:F>`, n'est pas un rappel : elle devient la date écrite, avec le fuseau de la personne qui enregistre, pour ne pas disparaître. Avec les styles `d` et `D`, c'est seulement la date. Voir [Liens et emoji par leur nom](#links-and-emoji-by-name).
 
 **Le triplet** est `[distance,intervalle,répétitions]` :
 
@@ -269,6 +269,7 @@ Quand quelqu'un change de nom sur Discord, le formulaire affiche le nouveau. Rie
 Un code reste dans le texte dans quelques cas :
 
 - deux rôles qui ont le même nom, ou deux salons qui ont le même nom : les codes les distinguent ;
+- un salon que tu ne vois pas : laisse son code, et ceux qui voient le salon lisent son nom dans la liste ;
 - une personne dont Discord n'a pas envoyé le nom à temps à l'ouverture du formulaire. Laisse le code tel quel : la mention reste.
 
 ## Tout assembler

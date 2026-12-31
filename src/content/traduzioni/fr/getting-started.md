@@ -52,7 +52,7 @@ Les règles :
 - **Des espaces avant le tiret en font une sous-tâche** de la tâche au-dessus. Une tâche avec des sous-tâches devient un **groupe**.
 - Le titre peut faire jusqu'à **90 caractères**, la liste environ **4000 caractères** et **50 tâches**, sous-tâches comprises : voir [Limites connues](/docs/known-limits/).
 
-Tu as déjà la liste dans un message ? Fais un clic droit dessus, ouvre **Applications** et choisis **Créer une liste du message** : le formulaire s'ouvre déjà rempli. Voir [Du message à la tâche](/docs/from-a-message/).
+Tu as déjà la liste dans un message ? Fais un clic droit dessus, ouvre **Applications** et choisis **Créer une liste du message** : le formulaire s'ouvre déjà rempli. Voir [Du message à la tâche](/docs/from-a-message/).
 
 Envoie le formulaire, et la liste apparaît dans le salon. Voici la même liste après quelques étapes. La première tâche est cochée, *Préparer les tableaux* a un propriétaire et *Diffuser la finale* a un rappel.
 
@@ -127,7 +127,7 @@ Tout ce qu'il y a dans la fenêtre : [L'Activity](/docs/activity/) et [Travaill
 
 - **Le rappel va au propriétaire de la tâche**, par message privé si le propriétaire est une personne.
 - **Si la tâche n'a pas encore de propriétaire, tu le deviens**, donc le rappel t'arrive : voir [Les règles](/docs/reminders/#the-rules).
-- **Rien n'est arrivé ?** Autorise les messages privés des membres du serveur : voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
+- **Rien n'est arrivé ?** Autorise les messages privés des membres du serveur : voir [Rappels par message privé](/docs/known-limits/#reminders-by-direct-message).
 
 ## Prochaines étapes
 

@@ -59,7 +59,7 @@ Dans le salon, tu coches ou décoches une tâche dans le [menu de cochage](/docs
 
 ### Qui peut cocher une tâche
 
-**Une tâche qui a un propriétaire ne peut être cochée ou décochée que par :**
+**Une tâche qui a un propriétaire ne peut être cochée ou décochée que par :**
 
 - le propriétaire, ou les membres du rôle propriétaire ;
 - toute personne qui a *Gérer les messages* sur le salon.

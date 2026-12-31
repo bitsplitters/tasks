@@ -1,7 +1,7 @@
 ---
 title: "Eine Liste von Hand bearbeiten"
 description: "Bearbeite eine Liste, indem du ihren Text schreibst, um viele Dinge auf einmal zu ändern oder eine Liste von anderswo einzufügen. Für alles andere nimm die Buttons: Sie sind einfacher und bewahren dich vor Fehlern."
-fonte: 66c9a9c96e7f
+fonte: 15d849c4ec53
 ---
 
 Nutze zuerst die Buttons: Sie schreiben die Codes für dich. Schreib den Text von Hand, um vieles auf einmal zu ändern oder eine Liste von anderswo einzufügen.
@@ -269,6 +269,7 @@ Du kannst die Codes weiterhin schreiben oder einfügen: TTM speichert sie, wie s
 In einigen Fällen bleibt ein Code im Text:
 
 - zwei Rollen mit demselben Namen oder zwei Kanäle mit demselben Namen: Die Codes unterscheiden sie;
+- ein Kanal, den du nicht siehst: Lass seinen Code stehen, und wer den Kanal sieht, liest in der Liste den Namen;
 - eine Person, deren Namen Discord beim Öffnen des Formulars nicht rechtzeitig geschickt hat. Lass den Code, wie er ist: Die Erwähnung bleibt.
 
 ## Alles zusammen

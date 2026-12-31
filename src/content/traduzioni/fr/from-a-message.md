@@ -4,9 +4,9 @@ description: "Transforme un message en tâche d'une liste, ou en nouvelle liste,
 fonte: 554c9375cc00
 ---
 
-Les plans naissent souvent dans le chat : quelqu'un écrit ce qu'il y a à faire et le message disparaît vers le haut. TTM transforme ce message en tâche, ou en liste entière, sans le recopier à la main. Fais un clic droit sur le message, ou appuie longuement dessus sur ton téléphone, puis ouvre **Applications** : tu y trouves **Ajouter à une liste** et **Créer une liste du message**.
+Les plans naissent souvent dans le chat : quelqu'un écrit ce qu'il y a à faire et le message disparaît vers le haut. TTM transforme ce message en tâche, ou en liste entière, sans le recopier à la main. Fais un clic droit sur le message, ou appuie longuement dessus sur ton téléphone, puis ouvre **Applications** : tu y trouves **Ajouter à une liste** et **Créer une liste du message**.
 
-Les deux fonctionnent avec n'importe quel message contenant du texte, le tien ou celui d'un autre. Le message reste tel quel : TTM n'y réagit pas et n'y répond pas.
+Les deux fonctionnent avec n'importe quel message contenant du texte, le tien ou celui d'un autre. Le message reste tel quel : TTM n'y réagit pas et n'y répond pas.
 
 ## Ajouter à une liste<img class="inline-ic" src="/icons/task.png" alt="" />
 
@@ -16,18 +16,18 @@ Les deux fonctionnent avec n'importe quel message contenant du texte, le tien ou
 
 Le message devient une tâche au bas d'une liste du salon, avec un lien de retour vers le message.
 
-Avec **une seule liste** dans le salon, la tâche y va directement. Avec **plusieurs listes**, TTM demande laquelle : le menu les montre de la plus récemment modifiée à la plus ancienne, chacune avec le nombre de tâches terminées. La notification dans le salon le dit, comme pour les autres actions sur une liste.
+Avec **une seule liste** dans le salon, la tâche y va directement. Avec **plusieurs listes**, TTM demande laquelle : le menu les montre de la plus récemment modifiée à la plus ancienne, chacune avec le nombre de tâches terminées. La notification dans le salon le dit, comme pour les autres actions sur une liste.
 
-**Seulement les listes de ce salon.** Les listes des autres salons n'apparaissent pas. La tâche reste à côté de la conversation d'où elle vient : qui lit la liste retrouve le message dans le même salon. Un autre salon peut aussi avoir ses propres permissions, avec des listes que tu ne peux pas voir ou utiliser.
+**Seulement les listes de ce salon.** Les listes des autres salons n'apparaissent pas. La tâche reste à côté de la conversation d'où elle vient : qui lit la liste retrouve le message dans le même salon. Un autre salon peut aussi avoir ses propres permissions, avec des listes que tu ne peux pas voir ou utiliser.
 
-La tâche est le texte du message :
+La tâche est le texte du message :
 
 - **Sur une seule ligne.** Les sauts de ligne deviennent des espaces. Les titres, les citations et le petit texte perdent leur signe.
-- **Avec un lien de retour.** La tâche se termine par *(link)* : clique dessus pour ouvrir le message. Dans **Mise à jour groupée**, on lit `[link](🔗1)`, comme tout autre [lien](/docs/writing-a-list/#links-and-emoji-by-name).
-- **Comme elle a été écrite.** Un `@nom` tapé à la main, un `#` ou une date restent du texte : la tâche n'a ni propriétaire ni rappel. Les vraies mentions de personnes et de rôles deviennent des [tags](/docs/owners-and-tags/#tags) et personne n'est prévenu.
+- **Avec un lien de retour.** La tâche se termine par *(link)* : clique dessus pour ouvrir le message. Dans **Mise à jour groupée**, on lit `[link](🔗1)`, comme tout autre [lien](/docs/writing-a-list/#links-and-emoji-by-name).
+- **Comme elle a été écrite.** Un `@nom` tapé à la main, un `#` ou une date restent du texte : la tâche n'a ni propriétaire ni rappel. Les vraies mentions de personnes et de rôles deviennent des [tags](/docs/owners-and-tags/#tags) et personne n'est prévenu.
 - **Les dates Discord écrites en clair.** Une date Discord dans le message, comme `<t:1765213200:F>`, devient une date écrite dans ton fuseau horaire, pour ne pas disparaître.
 
-La tâche n'a ni propriétaire ni rappel : ajoute-les avec la [deuxième rangée](/docs/channel-tasks/#the-second-row) sous la liste. La [notification](/docs/configuration/#notification-mode) part comme pour toute modification de la liste. Avec l'historique activé, une ligne dans le fil de la liste dit qui a ajouté une tâche depuis un message.
+La tâche n'a ni propriétaire ni rappel : ajoute-les avec la [deuxième rangée](/docs/channel-tasks/#the-second-row) sous la liste. La [notification](/docs/configuration/#notification-mode) part comme pour toute modification de la liste. Avec l'historique activé, une ligne dans le fil de la liste dit qui a ajouté une tâche depuis un message.
 
 ## Créer une liste du message<img class="inline-ic" src="/icons/task_list.png" alt="" />
 
@@ -37,15 +37,15 @@ La tâche n'a ni propriétaire ni rappel : ajoute-les avec la [deuxième rangée
 
 Le message devient une nouvelle liste, une tâche par ligne.
 
-Le formulaire de création de `/creer-liste` s'ouvre, rempli avec le message. Corrige ce qu'il faut et envoie : la liste apparaît dans le salon, comme avec `/creer-liste`. Le formulaire s'ouvre tout de suite, même si ton serveur montre d'abord l'explication : le texte y est déjà.
+Le formulaire de création de `/creer-liste` s'ouvre, rempli avec le message. Corrige ce qu'il faut et envoie : la liste apparaît dans le salon, comme avec `/creer-liste`. Le formulaire s'ouvre tout de suite, même si ton serveur montre d'abord l'explication : le texte y est déjà.
 
-Comment le formulaire est rempli :
+Comment le formulaire est rempli :
 
-- **Le titre.** Si le message a plusieurs lignes et que la première n'est pas un élément de liste, la première ligne devient le titre, sans les deux-points à la fin. Sinon le titre est vide : écris-en un, le formulaire l'exige.
-- **Les tâches.** Chaque autre ligne non vide devient une tâche. Les puces `*` et `•` et les numéros `1.` et `1)` deviennent un tiret `-` ; une ligne qui n'en a pas en reçoit un.
+- **Le titre.** Si le message a plusieurs lignes et que la première n'est pas un élément de liste, la première ligne devient le titre, sans les deux-points à la fin. Sinon le titre est vide : écris-en un, le formulaire l'exige.
+- **Les tâches.** Chaque autre ligne non vide devient une tâche. Les puces `*` et `•` et les numéros `1.` et `1)` deviennent un tiret `-` ; une ligne qui n'en a pas en reçoit un.
 - **Les sous-tâches.** Un élément en retrait devient une sous-tâche de celui du dessus, comme dans [Tâches et sous-tâches](/docs/writing-a-list/#tasks-and-subtasks). La première tâche ne peut pas être une sous-tâche.
 - **Les titres, les citations et le petit texte** perdent leur signe. Les lignes vides disparaissent.
-- **Les mentions** de personnes et de rôles deviennent des tags. Une mention suivie de deux-points en début de ligne, comme `@Ava : réserver la salle`, fait de cette personne le [propriétaire](/docs/writing-a-list/#owners-the-mention-with-a-colon) : vérifie-le dans le formulaire avant d'enregistrer.
+- **Les mentions** de personnes et de rôles deviennent des tags. Une mention suivie de deux-points en début de ligne, comme `@Ava : réserver la salle`, fait de cette personne le [propriétaire](/docs/writing-a-list/#owners-the-mention-with-a-colon) : vérifie-le dans le formulaire avant d'enregistrer.
 - **Le lien de retour** vers le message termine la première tâche.
 
 ## Limites et cas particuliers
@@ -58,16 +58,16 @@ Comment le formulaire est rempli :
 
 ### Quand rien n'est ajouté
 
-TTM te dit pourquoi, dans un message que toi seul vois :
+TTM te dit pourquoi, dans un message que toi seul vois :
 
 - **Il n'y a aucune liste dans le salon.** Crée-en une avec `/creer-liste`, ou utilise **Créer une liste du message**.
 - **Le message est dans un fil.** Les listes vivent dans les salons textuels et dans le chat des salons vocaux : ajoute la tâche depuis la liste, dans son salon.
 - **Le message n'a pas de texte**, seulement une image, un embed ou un sticker.
 - **Le message est une liste TTM.** Une liste ne peut pas devenir une tâche.
-- **La liste est pleine** : il n'y a plus de place pour une autre tâche.
+- **La liste est pleine** : il n'y a plus de place pour une autre tâche.
 - **La liste est ouverte dans l'Activity.** Ajoute la tâche là-bas, ou réessaie plus tard.
-- **La liste n'existe plus** : elle a été supprimée ou scellée après que le menu l'a montrée.
-- **Le menu a expiré.** Il dure 15 minutes : utilise de nouveau **Ajouter à une liste** sur le message.
+- **La liste n'existe plus** : elle a été supprimée ou scellée après que le menu l'a montrée.
+- **Le menu a expiré.** Il dure 15 minutes : utilise de nouveau **Ajouter à une liste** sur le message.
 - **Tu ne peux pas utiliser TTM dans ce salon**, à cause des [permissions](/docs/configuration/#sync-permissions) du serveur.
 
 ### Quand le formulaire ne s'ouvre pas

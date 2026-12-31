@@ -77,7 +77,7 @@ Le message du salon attend **Actualiser** : voir [Elle ne se met pas à jour to
 
 ### Qui est en train de modifier
 
-Ouvrir une liste de listes ne la réserve pas : c'est la personne qui appuie sur **Modifier** qui la prend. Les autres voient ses lignes en lecture seule, avec *En cours de modification par Marco* dessous. Pendant ce temps, le message du salon garde ses lignes et ses liens, avec seulement **Rejoindre l'Activity** dessous, et sa dernière ligne dit *En cours de modification dans l'Activity : Marco*.
+Ouvrir une liste de listes ne la réserve pas : c'est la personne qui appuie sur **Modifier** qui la prend. Les autres voient ses lignes en lecture seule, avec *En cours de modification par Marco* dessous. Pendant ce temps, le message du salon garde ses lignes et ses liens, avec seulement **Rejoindre l'Activity** dessous, et sa dernière ligne dit *En cours de modification dans l'Activity : Marco*.
 
 Quand la liste de listes est de nouveau libre, **Modifier** s'allume pour tous ceux qui la regardent : le premier qui appuie dessus la prend. Le tour se termine avec **Enregistrer** ou **Annuler**, après 30 secondes sans toucher à rien (un avertissement arrive à 20), ou quand la connexion tombe et ne revient pas dans les 30 secondes. Qui a fini reste sur la liste de listes, et **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" /> ramène à l'accueil.
 

@@ -80,7 +80,7 @@ Plusieurs personnes sur une tâche demandent Premium : voir [Premium](#premium)
 
 **Bleu** affiche les tags que la tâche a en ce moment, déjà choisis. Ajoute et retire des personnes ou des rôles depuis la recherche, jusqu'à 25, puis **Enregistrer** : la tâche reçoit exactement l'ensemble que tu vois. Il n'y a ni mode d'écrasement ni modification en direct : tu pars toujours des tags actuels.
 
-**Pour t'ajouter aux tags**, appuie sur **Tag** jusqu'à ce qu'il soit bleu : si tu n'es pas parmi les tags, ton nom est déjà ajouté après eux, donc **Enregistrer** t'ajoute. Pour taguer quelqu'un d'autre à la place, touche son nom : il prend la place du tien. Si quelqu'un change les tags pendant que tu regardes, **Enregistrer** t'ajoute quand même aux nouveaux.
+**Pour t'ajouter aux tags**, appuie sur **Tag** jusqu'à ce qu'il soit bleu : si tu n'es pas parmi les tags, ton nom est déjà ajouté après eux, donc **Enregistrer** t'ajoute. Pour taguer quelqu'un d'autre à la place, touche son nom : il prend la place du tien. Si quelqu'un change les tags pendant que tu regardes, **Enregistrer** t'ajoute quand même aux nouveaux.
 
 Retire-les tous et **Enregistrer** retire tous les tags, comme le fait **Rouge**.
 

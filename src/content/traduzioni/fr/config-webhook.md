@@ -6,7 +6,7 @@ fonte: 8b7b5eabf11c
 
 `/config webhook` crée les webhooks de ton serveur : l'appel HTTP qu'une tâche envoie quand elle est terminée ou rouverte. Ce que fait un webhook et comment l'associer à une tâche : voir [Webhooks](/docs/webhooks/).
 
-Les webhooks sont une fonctionnalité [Premium](#premium) : voir Premium en bas de page.
+Les webhooks sont une fonctionnalité [Premium](#premium) : voir Premium en bas de page.
 
 ## Créer un webhook
 

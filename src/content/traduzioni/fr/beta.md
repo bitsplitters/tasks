@@ -35,7 +35,7 @@ Une liste de plus de vingt tâches les garde toutes. Avec l'offre Free, **Mise �
 
 Ce que l'offre Free donne à chaque serveur, et ce que Premium change, est dans [Ce que Premium débloque](/docs/premium/). Les offres côte à côte et les prix, hors TVA, sont sur la [page Premium](/premium/).
 
-Tu préfères héberger TTM toi-même ? Tu peux l'héberger sur ton propre serveur, avec toutes les fonctionnalités Premium débloquées et sans l'Activity, mais sans l'offrir comme service à d'autres. Voir [Tu préfères l'héberger toi-même ?](/premium/#self-host)
+Tu préfères héberger TTM toi-même ? Tu peux l'héberger sur ton propre serveur, avec toutes les fonctionnalités Premium débloquées et sans l'Activity, mais sans l'offrir comme service à d'autres. Voir [Tu préfères l'héberger toi-même ?](/premium/#self-host)
 
 ## Des questions ?
 
