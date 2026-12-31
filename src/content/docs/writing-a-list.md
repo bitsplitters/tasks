@@ -270,6 +270,7 @@ When someone changes their name on Discord, the form shows the new one. Nothing 
 A code stays in the text in a few cases:
 
 - two roles with the same name, or two channels with the same name: the codes tell them apart;
+- a channel you can't see: leave its code, and whoever sees the channel reads the name in the list;
 - a person whose name Discord didn't send in time when the form opened. Leave the code as it is: the mention stays.
 
 ## Putting it together

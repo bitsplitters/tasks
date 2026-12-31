@@ -1,7 +1,7 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: 66c9a9c96e7f
+fonte: 15d849c4ec53
 ---
 
 Utilise d'abord les boutons : ils écrivent les codes pour toi. Écris le texte à la main pour changer beaucoup de choses d'un coup, ou pour coller une liste venue d'ailleurs.
@@ -269,6 +269,7 @@ Quand quelqu'un change de nom sur Discord, le formulaire affiche le nouveau. Rie
 Un code reste dans le texte dans quelques cas :
 
 - deux rôles qui ont le même nom, ou deux salons qui ont le même nom : les codes les distinguent ;
+- un salon que tu ne vois pas : laisse son code, et ceux qui voient le salon lisent son nom dans la liste ;
 - une personne dont Discord n'a pas envoyé le nom à temps à l'ouverture du formulaire. Laisse le code tel quel : la mention reste.
 
 ## Tout assembler

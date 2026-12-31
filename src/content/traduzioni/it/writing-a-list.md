@@ -1,7 +1,7 @@
 ---
 title: Modificare una lista a mano
 description: Modifica una lista scrivendo il suo testo, per cambiare molte cose insieme o incollare una lista da un'altra parte. Per tutto il resto usa i pulsanti, che sono più semplici e non fanno sbagliare.
-fonte: 66c9a9c96e7f
+fonte: 15d849c4ec53
 ---
 
 Usa prima i pulsanti: scrivono i codici per te. Scrivi il testo a mano per cambiare molte cose insieme o per incollare una lista che hai altrove.
@@ -269,6 +269,7 @@ Quando qualcuno cambia nome su Discord, la form mostra il nuovo nome. Nulla di s
 Un codice resta nel testo in pochi casi:
 
 - due ruoli con lo stesso nome, o due canali con lo stesso nome: i codici li distinguono;
+- un canale che non vedi: lascia il suo codice e chi vede il canale ne leggerà il nome nella lista;
 - una persona il cui nome Discord non ha inviato in tempo quando la form si è aperta. Lascia il codice com'è: la menzione resta.
 
 ## Mettere tutto insieme
