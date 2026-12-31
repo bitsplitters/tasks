@@ -2,15 +2,16 @@
 // Lo switch del tema (spec 2026-11-19-tema-chiaro-sito-design.md, §6, nel repo team-tasks-manager). Solo l'icona,
 // del tema in cui si passa: il sole nello scuro, la luna nel chiaro. La sceglie il CSS da data-theme (global.css),
 // quindi è giusta dal primo disegno. Il nome dice l'azione; le due etichette stanno in data-* e lo script le alterna.
-// Lo stile sta in global.css, coi posti in cui il pulsante compare.
+// Lo stile sta in global.css, coi posti in cui il pulsante compare. `inPagina`: la pagina ha i testi di tutte le lingue
+// (src/i18n/lingua-in-pagina.ts), quindi un pulsante per lingua, di cui si vede uno solo.
 import type { Lingua } from '../i18n/lingue.ts';
 import { t } from '../i18n/t.ts';
-export interface Props { lingua: Lingua; }
-const { lingua } = Astro.props;
+export interface Props { lingua: Lingua; inPagina?: boolean; }
+const { lingua, inPagina = false } = Astro.props;
 const [chiaro, scuro] = [t(lingua, 'comune.tema.chiaro'), t(lingua, 'comune.tema.scuro')];
 ---
 <button type="button" class="theme-toggle" aria-label={chiaro} title={chiaro}
-  data-label-light={chiaro} data-label-dark={scuro}>
+  data-label-light={chiaro} data-label-dark={scuro} data-lingua={inPagina ? lingua : undefined}>
   <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
     stroke-linecap="round">
     <circle cx="12" cy="12" r="4" />

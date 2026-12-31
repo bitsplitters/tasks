@@ -184,31 +184,6 @@ function spalle(m: Mascotte): void {
   m.el.addEventListener('mx:trovato', () => { fuori = false; void m.scendi(); });
 }
 
-/** Due colpetti col dito sul pulsante, che poi indica; il pollice quando ci si passa sopra. */
-function bussa(m: Mascotte, contenitore: HTMLElement): void {
-  const pulsante = contenitore.querySelector<HTMLElement>('.btn');
-  if (!pulsante) return;
-  let pronta = false;
-  let su = false;
-  const mostra = () => {
-    if (!pronta) return;
-    m.posa(su ? 'pollice' : 'dito');
-    m.contenta(su);
-  };
-  quandoSiVede(contenitore, async () => {
-    m.guarda(9, 4);
-    await m.sali();
-    m.el.classList.add('mx-bussa');
-    // I due colpi di mx-bussa (mascotte.css), a 30% e a 75% di 800 ms.
-    for (const attesa of [240, 360]) { await aspetta(attesa); cede(contenitore, 2, 200); }
-    await aspetta(200);
-    m.el.classList.remove('mx-bussa');
-    pronta = true;
-    mostra();
-  });
-  sopra(pulsante, (si) => { su = si; mostra(); });
-}
-
 export function avviaGesti(): void {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   document.querySelectorAll<HTMLElement>('[data-gesto]').forEach((el) => {
@@ -219,6 +194,5 @@ export function avviaGesti(): void {
     if (el.dataset.gesto === 'tuffo') tuffo(m, contenitore);
     if (el.dataset.gesto === 'cerca') cerca(m, contenitore);
     if (el.dataset.gesto === 'spalle') spalle(m);
-    if (el.dataset.gesto === 'bussa') bussa(m, contenitore);
   });
 }

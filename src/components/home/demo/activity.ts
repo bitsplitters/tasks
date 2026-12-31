@@ -16,6 +16,7 @@ import { markdown } from './markdown.ts';
 import { montaAzione, toccoDelTrillo, type Azione } from './pannello.ts';
 import { TASTI_DELLA_PRIMA_RIGA, montaPrimaRiga } from './primariga.ts';
 import { invertiSpunta } from './regole.ts';
+import { posizione, type Stato } from './modello.ts';
 import { contestoDellActivity } from './righe.ts';
 import { rispostaDellEsito, umoreDelFumetto } from './testi.ts';
 
@@ -44,6 +45,24 @@ export function montaActivity(scena: HTMLElement, condiviso: Condiviso): Activit
   });
 
   const posDi = (b: HTMLElement) => b.closest<HTMLElement>('[data-task]')?.dataset.task ?? '';
+
+  /**
+   * La spunta disegnata sulle caselle che nello stato di prima erano vuote: quella premuta e quelle che porta con sé il
+   * gruppo (Checkbox.tsx, useDrawing). Le altre sono già lì, anche se le righe si riscrivono tutte.
+   */
+  function segna(prima: Stato): void {
+    if (menoMovimento.matches) return;
+    condiviso.stato().lista.tasks.forEach((t, i) => {
+      if (!t.fatto || prima.lista.tasks[i].fatto) return;
+      const casella = el(`a-cb-${posizione(t.pos)}`);
+      if (!casella) return;
+      casella.dataset.segna = '';
+      // Finita, o interrotta da un cambio di tab: se restasse, tornando si ridisegnerebbe.
+      for (const tipo of ['animationend', 'animationcancel'] as const) {
+        casella.addEventListener(tipo, () => casella.removeAttribute('data-segna'), { once: true });
+      }
+    });
+  }
 
   /** La pagina scorre fin dove il pannello si vede tutto, come scrollIntoView({ block: 'nearest' }). */
   function pannelloInVista(): void {
@@ -164,7 +183,9 @@ export function montaActivity(scena: HTMLElement, condiviso: Condiviso): Activit
     if (!b) return;
     const k = b.dataset.k ?? '';
     if (b.matches('.sc-acb')) {
-      condiviso.cambia(invertiSpunta(condiviso.stato(), posDi(b)));
+      const prima = condiviso.stato();
+      condiviso.cambia(invertiSpunta(prima, posDi(b)));
+      segna(prima);
     } else if (b.matches('.sc-atext')) {
       // Un link nel testo del task si apre, senza il pannello.
       if ((e.target as Element).closest('a')) return;

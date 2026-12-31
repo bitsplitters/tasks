@@ -2,7 +2,7 @@
 title: "La Activity"
 seoTitle: "Una lista de tareas como Activity de Discord"
 description: "Abre una lista en una ventana dentro de Discord, donde tu equipo trabaja en ella a la vez y ve cada cambio al instante."
-fonte: 16ac8fee910d
+fonte: c9b52f59c44a
 ---
 
 La **Activity** abre una lista en una ventana dentro de Discord, en computadora y en celular. Varias personas trabajan en ella al mismo tiempo, una sola a la vez en la misma tarea, y ven cada cambio en vivo. Cuando sale la última, la lista vuelve a su canal con un resumen de lo que cambió. Habla tu idioma de Discord si TTM lo tiene, y si no, inglés.
@@ -42,7 +42,7 @@ Para traer a alguien, presiona **Invitar** <img class="inline-ic" src="/icons/in
 
 Mientras estás en la Activity, tu perfil de Discord muestra Team Tasks Manager con *Planificando tareas con el equipo*, en tu idioma. No dice nada de la lista, el servidor ni el canal.
 
-Discord te lo pregunta antes, en la ventana donde dejas que TTM sepa quién eres. Si dices que no, la Activity se abre igualmente, sin esa línea.
+Discord te lo pregunta antes, en la ventana donde dejas que TTM sepa quién eres. Si dices que no, la Activity te propone una segunda solicitud, limitada a confirmar tu identidad: si la aceptas, se abre sin esa línea.
 
 ## El inicio del canal
 
@@ -104,6 +104,7 @@ Si la ventana no se conecta en 30 segundos, TTM te avisa y la lista se queda en 
 El botón sigue las reglas del resto de la lista, como los [permisos sincronizados](/docs/configuration/#sync-permissions) en `/config app`. TTM también la rechaza, en un mensaje que solo ves tú:
 
 - sin el permiso *Usar actividades* de Discord en el canal, que un administrador concede en los *Permisos* del canal;
+- donde a TTM le falta el permiso *Ver el canal* o *Leer el historial de mensajes*: su mensaje dice cuál y cómo agregarlo;
 - mientras la base de datos no responde;
 - donde Discord no ofrece la Activity en tu región: la lista sigue funcionando en el canal;
 - cuando tu plan no tiene ningún lugar libre: consulta [Cómo funcionan los tres lugares](/docs/premium/#how-the-three-places-work).

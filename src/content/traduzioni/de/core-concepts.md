@@ -109,20 +109,20 @@ Wenn du den Bot einlädst, zeigt Discord die Berechtigungen, die er anfragt. Wof
 
 | Berechtigung | Wofür sie gebraucht wird |
 | :--- | :--- |
-| Kanal ansehen | Den Kanal sehen, in dem die Liste lebt |
+| Kanal anzeigen | Den Kanal sehen, in dem die Liste lebt |
 | Nachrichten senden | Die Liste posten und aktualisieren |
 | Links einbetten | Die Liste als Embed darstellen |
 | Nachrichten verwalten | Ältere Benachrichtigungen des Bots entfernen, damit der Kanal lesbar bleibt |
 | Öffentliche Threads erstellen | Den optionalen Verlaufs-Thread erstellen: im Kanal der Liste oder im Verlaufskanal, wenn du einen gewählt hast |
-| Webhooks verwalten | In den Verlaufs-Thread schreiben, im selben Kanal |
+| WebHooks verwalten | In den Verlaufs-Thread schreiben, im selben Kanal |
 | Verbinden | Die Liste im Chat eines Sprachkanals posten |
 | Dateien anhängen | Den Download der Liste bereitstellen |
-| Nachrichtenverlauf lesen | Die Liste synchron halten |
-| @everyone, @here und alle Rollen erwähnen | Die Personen benachrichtigen, die du an einer Aufgabe taggst, und die Rolle, der eine Aufgabe gehört, wenn ihre Erinnerung fällig wird |
+| Nachrichtenverlauf anzeigen | Die Liste synchron halten |
+| Erwähne @everyone, @here und „Alle Rollen“ | Die Personen benachrichtigen, die du an einer Aufgabe taggst, und die Rolle, der eine Aufgabe gehört, wenn ihre Erinnerung fällig wird |
 | Rollen verwalten | Die Rolle erstellen, die mehrere Personen zum Besitzer einer Aufgabe macht (Premium) |
 | Externe Emojis verwenden | Die eigenen Icons des Bots auf Buttons und in Listen zeigen |
 
-**Mit einem Verlaufskanal** oder bei ausgeschaltetem Verlauf brauchen die Kanäle der Listen weder *Öffentliche Threads erstellen* noch *Webhooks verwalten*: siehe [Verlaufsverfolgung](/docs/configuration/#history-tracking).
+**Mit einem Verlaufskanal** oder bei ausgeschaltetem Verlauf brauchen die Kanäle der Listen weder *Öffentliche Threads erstellen* noch *WebHooks verwalten*: siehe [Verlaufsverfolgung](/docs/configuration/#history-tracking).
 
 **In einem Sprachkanal** lebt eine Liste im Chat des Kanals, der keine Threads hat, und TTM braucht *Verbinden*, um dort zu posten: siehe [Sprachkanäle](/docs/known-limits/#voice-channels).
 

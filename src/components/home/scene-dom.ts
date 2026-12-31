@@ -68,10 +68,7 @@ export function disegnaLista(radice: HTMLElement, stato: Stato): void {
   const righe = radice.querySelector<HTMLElement>(nellaPagina ? '.sc-arows' : '.sc-rows');
   if (righe) riscrivi(righe, (nellaPagina ? righeDellActivity : righeDelCanale)(stato.lista, nomi));
   const pct = avanzamento(stato.lista);
-  radice.querySelectorAll<HTMLElement>('[data-bar]').forEach((b) => {
-    b.style.setProperty('--pct', `${pct}%`);
-    attributo(b, 'data-empty', pct === 0 ? '' : null);
-  });
+  radice.querySelectorAll<HTMLElement>('[data-bar]').forEach((b) => b.style.setProperty('--pct', `${pct}%`));
   if (nellaPagina) {
     fascioDellaNews(radice, stato);
     posizionaPannello(radice);

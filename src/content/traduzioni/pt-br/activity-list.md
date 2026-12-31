@@ -1,7 +1,7 @@
 ---
 title: "Trabalhando em uma lista na Activity"
 description: "As caixas, a primeira linha, o painel de uma tarefa (Chamar a atenção, Conteúdo, Proprietário, Tag, Lembrete e Webhook) e quem está editando o quê."
-fonte: f057708c0470
+fonte: 88f79faa58c7
 ---
 
 Dentro da Activity, a lista é uma página própria: uma caixa na frente de cada tarefa, uma linha de botões no alto e um painel para cada tarefa. As regras são as do canal: proprietários, configurações do servidor, limites do plano. O que cada recurso faz: [Proprietários e tags](/docs/owners-and-tags/), [Lembretes](/docs/reminders/), [Webhooks](/docs/webhooks/), [Ações da lista](/docs/list-actions/).
@@ -183,6 +183,8 @@ Duas pessoas nunca alteram a mesma coisa ao mesmo tempo:
 - Sua primeira alteração em uma tarefa a bloqueia para os outros. Um toque na caixa avisa quem está editando; as outras tarefas continuam livres.
 - Enquanto alguém altera uma tarefa, **Editar a lista**, **Limpar a lista** e **Reabrir tudo** esperam e dizem por quem esperam.
 - **Editar a lista** bloqueia a lista inteira: as caixas voltam quando terminar.
+
+Quando outra pessoa altera uma tarefa, a linha dela se ilumina em verde por um momento, e assim você vê o que mudou.
 
 Uma edição deixada parada por 20 segundos pergunta *Nenhuma atividade detectada: a edição será fechada em 10 segundos*; aos 30 ela fecha, e o que não foi salvo se perde. A leitura não tem limite de tempo.
 

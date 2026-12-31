@@ -2,7 +2,7 @@
 title: "Rappels"
 seoTitle: "Rappels de tâches sur Discord : échéances et répétitions"
 description: "Associe un horaire à une tâche pour que TTM prévienne son propriétaire à temps : qui le reçoit, les fuseaux horaires, les répétitions."
-fonte: 28f3b96502d9
+fonte: 62e840f910f7
 ---
 
 Un rappel fait d'une tâche quelque chose qui te rappelle *à toi*, et non l'inverse. Tu le définis une fois, et TTM s'occupe des alertes. Tu en ajoutes un avec **Rappel** <img class="inline-ic" src="/icons/alertW.png" alt="" /> : dans le salon, dans la deuxième rangée sous la liste ; dans l'Activity, dans le panneau d'une tâche.
@@ -114,6 +114,7 @@ Quels rappels les ont :
 Parfois rien ne change, et TTM te dit pourquoi :
 
 - **La tâche n'existe plus.** Elle a été supprimée, ou toute la liste a été réécrite, par exemple avec **Mise à jour groupée**, qui donne à chaque tâche une nouvelle identité. Ouvre la liste depuis le lien et coche la tâche là-bas.
+- **Le message de la liste a été supprimé.** La tâche et son rappel restent tels quels. Un administrateur peut remettre la liste dans le salon depuis `/config lists`, puis les boutons fonctionnent à nouveau : voir [Régénérer](/docs/config-lists/#regenerate).
 - **La tâche n'est plus à toi.** Quelqu'un l'a donnée à une autre personne.
 - **La liste est ouverte dans l'Activity.** Réessaie quand elle sera fermée, ou fais-le là-bas : les commandes restent.
 - **Le rappel a changé après le message.** Reporter n'écrase pas la date choisie par quelqu'un d'autre.

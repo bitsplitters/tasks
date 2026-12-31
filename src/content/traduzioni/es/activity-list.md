@@ -1,7 +1,7 @@
 ---
 title: "Trabajar con una lista en la Activity"
 description: "Las casillas, la primera fila, el panel de una tarea (Zumbido, Contenido, Propietario, Etiqueta, Recordatorio y Webhook) y quién está editando qué."
-fonte: f057708c0470
+fonte: 88f79faa58c7
 ---
 
 Dentro de la Activity la lista es una página propia: una casilla delante de cada tarea, una fila de botones arriba y un panel para cada tarea. Las reglas son las del canal: propietarios, ajustes del servidor, límites del plan. Qué hace cada función: [Propietarios y etiquetas](/docs/owners-and-tags/), [Recordatorios](/docs/reminders/), [Webhooks](/docs/webhooks/), [Acciones sobre la lista](/docs/list-actions/).
@@ -183,6 +183,8 @@ Dos personas nunca cambian lo mismo a la vez:
 - Tu primer cambio en una tarea la bloquea para los demás. Un toque en su casilla les dice quién la está editando; las demás tareas siguen libres.
 - Mientras alguien cambia una tarea, **Editar la lista**, **Limpiar la lista** y **Reabrir todo** esperan y dicen a quién esperan.
 - **Editar la lista** bloquea toda la lista: las casillas vuelven cuando termina.
+
+Cuando otra persona cambia una tarea, su fila se ilumina en verde un momento, y así ves qué ha cambiado.
 
 Una edición que se queda quieta 20 segundos pregunta *No se detecta actividad: la edición se cerrará en 10 segundos*; a los 30 se cierra y lo que no se había guardado se pierde. La lectura no tiene límite de tiempo.
 

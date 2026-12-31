@@ -1,7 +1,7 @@
 ---
 title: "Bekannte Grenzen"
 description: "Die Obergrenzen für Listen, Aufgaben, Erinnerungen und mehr: Die meisten kommen von Discord selbst, und so arbeitest du damit."
-fonte: a486d6d0fb06
+fonte: b13ef4c49920
 ---
 
 Team Tasks Manager arbeitet komplett innerhalb von Discord, deshalb sind die meisten Grenzen unten nicht die Entscheidung von TTM. Sie kommen von Discord selbst. Zum Beispiel: wie lang eine Nachricht sein darf, wie viele Menüs in eine Nachricht passen. Wo eine Grenze von Discord kommt, sagen wir es dazu.
@@ -12,6 +12,7 @@ Team Tasks Manager arbeitet komplett innerhalb von Discord, deshalb sind die mei
 | :--- | :--- | :--- |
 | Genutzte Listen pro Server | **3** im Free-Tarif | Siehe [So funktionieren die drei Plätze](/docs/premium/#how-the-three-places-work). |
 | Zeichen pro Liste | **4000** | Die ganze Liste wird in einem einzigen Discord-Feld bearbeitet, und Discord begrenzt dieses Feld auf 4000 Zeichen. Gezählt wird *alles, was angezeigt wird*: Aufgabentext, Kästchen, eine eventuelle Erinnerungszeit und ein Zeilenumbruch pro Zeile, nicht nur das, was du tippst. TTM lässt einen kleinen Sicherheitsabstand unter der harten Grenze. |
+| Zeichen pro Aufgabe | **1000** | Text und Tags zusammen. Ist eine Aufgabe länger, sagt dir TTM, welche. |
 | Einträge pro Liste | **50** (Aufgaben + Unteraufgaben) | Discord erlaubt 5 Komponentenreihen pro Nachricht und bis zu 25 Optionen pro Dropdown. TTM reserviert Reihen für die Aktions-Buttons, sodass insgesamt 50 auswählbare Einträge übrig bleiben, Unteraufgaben eingeschlossen. Dein Tarif kann niedriger liegen: siehe [Was Premium freischaltet](/docs/premium/). |
 | Titel der Liste | **90** Zeichen | Die Fenster zum Erstellen, Bearbeiten und Klonen lassen dich nicht mehr eingeben. Der Titel benennt auch das Menü der Liste und ihren Verlaufs-Thread, die Discord kurz hält. |
 | Importierte Datei | `.txt`, bis zu **64 KB** | `/liste-erstellen` importiert nur die Datei, die **Herunterladen** erzeugt. Was sonst noch geprüft wird: siehe [`/liste-erstellen`](/docs/commands/#create-list). |
@@ -61,7 +62,7 @@ Nach einer abgelehnten Nachricht merkt sich TTM das und versucht es **6 Stunden*
 Wenn der Besitzer einer Aufgabe eine Rolle ist, ist die Erinnerung eine Nachricht im Kanal der Liste, die die Rolle erwähnt. Discord macht aus der Erwähnung nur in einem dieser Fälle eine Benachrichtigung:
 
 - Die Rolle darf von jedem erwähnt werden: In *Servereinstellungen → Rollen* kann die Rolle von allen per @ erwähnt werden;
-- der Bot hat die Berechtigung *@everyone, @here und alle Rollen erwähnen* im Kanal der Liste. Der Einladungslink gewährt sie.
+- der Bot hat die Berechtigung *Erwähne @everyone, @here und „Alle Rollen“* im Kanal der Liste. Der Einladungslink gewährt sie.
 
 Sonst erscheint die Nachricht im Kanal, und niemand bekommt eine Benachrichtigung. TTM warnt dich, wenn du so eine Erinnerung einrichtest. Es warnt dich auch, wenn du eine solche Rolle zum Besitzer einer Aufgabe mit Erinnerung machst.
 
@@ -116,7 +117,7 @@ Alles andere funktioniert wie in einem Textkanal: die Buttons, Benachrichtigunge
 
 Ist der Verlauf neben jeder Liste eingeschaltet, bekommt jede Person, die eine Liste in einem Sprachkanal erstellt, eine kurze Nachricht dazu, die nur sie sehen kann; die Übungsliste des Tutorials überspringt sie. Wenn du den Verlauf brauchst, kann ein Admin einen Verlaufskanal wählen. Oder erstelle die Liste in einem Textkanal oder kopiere sie mit **Klonen** dorthin.
 
-In einem Sprachkanal braucht TTM weder *Öffentliche Threads erstellen* noch *Webhooks verwalten*, die nur dem Verlauf dienen. Stattdessen braucht es *Verbinden*: Ohne diese Berechtigung kann TTM nicht im Chat des Sprachkanals schreiben.
+In einem Sprachkanal braucht TTM weder *Öffentliche Threads erstellen* noch *WebHooks verwalten*, die nur dem Verlauf dienen. Stattdessen braucht es *Verbinden*: Ohne diese Berechtigung kann TTM nicht im Chat des Sprachkanals schreiben.
 
 Discord gibt *Verbinden* standardmäßig allen; nimmt dein Server sie in einem Sprachkanal weg, gib sie dort TTM, sonst sagt dir `/liste-erstellen`, dass sie fehlt.
 

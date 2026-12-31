@@ -44,7 +44,7 @@ To bring someone in, press **Invite** <img class="inline-ic" src="/icons/invite.
 
 While you're in the Activity, your Discord profile shows Team Tasks Manager with *Planning tasks with the team*, in your language. It says nothing about the list, the server or the channel.
 
-Discord asks you first, in the window where you let TTM know who you are. If you say no, the Activity opens all the same, without that line.
+Discord asks you first, in the window where you let TTM know who you are. If you say no, the Activity offers you a second request, which only confirms who you are: if you accept it, the Activity opens without that line.
 
 ## The home of the channel
 
@@ -106,6 +106,7 @@ If the window doesn't connect within 30 seconds, TTM warns you and the list stay
 The button follows the rules of the rest of the list, such as the [permissions synced](/docs/configuration/#sync-permissions) in `/config app`. TTM also refuses, in a message only you can see:
 
 - without Discord's *Use Activities* permission on the channel, which an admin grants in the channel's *Permissions*;
+- where TTM is missing the *View channel* or *Read message history* permission: its message says which one, and how to add it;
 - while the database isn't responding;
 - where Discord doesn't offer the Activity in your region: the list keeps working in the channel;
 - when your plan has no free place: see [How the three places work](/docs/premium/#how-the-three-places-work).

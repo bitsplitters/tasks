@@ -1,7 +1,7 @@
 ---
 title: "An einer Liste in der Activity arbeiten"
 description: "Die Kästchen, die erste Reihe, das Panel einer Aufgabe (Anstupser, Inhalt, Besitzer, Tag, Erinnerung und Webhook) und wer was bearbeitet."
-fonte: f057708c0470
+fonte: 88f79faa58c7
 ---
 
 In der Activity ist die Liste eine eigene Seite: ein Kästchen vor jeder Aufgabe, eine Reihe Buttons oben und ein Panel für jede Aufgabe. Es gelten die Regeln des Kanals: Besitzer, Servereinstellungen, Tarifgrenzen. Was jede Funktion tut: [Besitzer und Tags](/docs/owners-and-tags/), [Erinnerungen](/docs/reminders/), [Webhooks](/docs/webhooks/), [Listenaktionen](/docs/list-actions/).
@@ -183,6 +183,8 @@ Zwei Personen ändern nie dasselbe gleichzeitig:
 - Deine erste Änderung an einer Aufgabe sperrt sie für die anderen. Ein Tippen auf ihr Kästchen sagt ihnen, wer sie bearbeitet; die anderen Aufgaben bleiben frei.
 - Solange jemand eine Aufgabe ändert, warten **Liste bearbeiten**, **Liste bereinigen** und **Alle wieder öffnen** und sagen, auf wen sie warten.
 - **Liste bearbeiten** sperrt die ganze Liste: Die Kästchen kommen zurück, wenn die Person fertig ist.
+
+Ändert jemand anderes eine Aufgabe, leuchtet ihre Zeile einen Moment lang grün auf: So siehst du, was sich geändert hat.
 
 Eine Bearbeitung, die 20 Sekunden liegen bleibt, fragt *Keine Aktivität erkannt: Die Bearbeitung wird in 10 Sekunden geschlossen*; bei 30 schließt sie und was nicht gespeichert wurde, geht verloren. Lesen hat keine Zeitgrenze.
 

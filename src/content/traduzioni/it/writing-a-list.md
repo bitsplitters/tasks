@@ -1,7 +1,7 @@
 ---
 title: Modificare una lista a mano
 description: Modifica una lista scrivendo il suo testo, per cambiare molte cose insieme o incollare una lista da un'altra parte. Per tutto il resto usa i pulsanti, che sono più semplici e non fanno sbagliare.
-fonte: ab67acae6835
+fonte: 66c9a9c96e7f
 ---
 
 Usa prima i pulsanti: scrivono i codici per te. Scrivi il testo a mano per cambiare molte cose insieme o per incollare una lista che hai altrove.
@@ -288,6 +288,7 @@ Un singolo task può combinare tutto questo:
 ### Titolo e lunghezza della lista
 
 - **Il titolo** può avere fino a 90 caratteri.
+- **Un task** può avere fino a 1000 caratteri, tag compresi.
 - **La lista** può arrivare a circa 4000 caratteri e 50 task, subtask compresi. Dopo la beta il piano Free ammette 20 task: vedi [Cosa sblocca Premium](/docs/premium/).
 
 ### Quando il testo non si può salvare

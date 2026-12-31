@@ -1,7 +1,7 @@
 ---
 title: Limiti noti
 description: "I tetti su liste, task, promemoria e altro: da dove vengono (quasi sempre da Discord) e come gestirli."
-fonte: a486d6d0fb06
+fonte: b13ef4c49920
 ---
 
 Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte dei limiti qui sotto non è una scelta di TTM. Vengono da Discord stesso. Per esempio: quanto può essere lungo un messaggio, quanti menu stanno in un messaggio. Dove un limite è di Discord, lo diciamo.
@@ -12,6 +12,7 @@ Team Tasks Manager lavora interamente dentro Discord, quindi la maggior parte de
 | :--- | :--- | :--- |
 | Liste in uso per server | **3** con il piano Free | Vedi [Come funzionano i tre posti](/docs/premium/#how-the-three-places-work). |
 | Caratteri per lista | **4000** | L'intera lista si modifica dentro un unico campo di Discord e Discord limita quel campo a 4000 caratteri. Il conteggio comprende *tutto ciò che si vede*: testo dei task, caselle, l'eventuale orario di un promemoria e un'interruzione di riga per ogni riga, non solo quello che scrivi. TTM tiene un piccolo margine di sicurezza sotto il limite massimo. |
+| Caratteri per task | **1000** | Testo e tag insieme. Se un task è più lungo, TTM ti dice quale. |
 | Elementi per lista | **50** (task + subtask) | Discord permette 5 righe di componenti per messaggio e fino a 25 opzioni per menu a tendina. TTM riserva righe ai pulsanti delle azioni e questo lascia spazio a 50 elementi selezionabili in tutto, subtask compresi. Il tuo piano può fermarti prima: vedi [Cosa sblocca Premium](/docs/premium/). |
 | Titolo della lista | **90** caratteri | Le finestre di creazione, modifica e clonazione non ti lasciano scrivere di più. Il titolo dà anche il nome al menu della lista e al suo thread della cronologia, che Discord tiene corti. |
 | File importato | `.txt`, fino a **64 KB** | `/crea-lista` importa solo il file prodotto da **Download**. Che cos'altro controlla: vedi [`/crea-lista`](/docs/commands/#create-list). |

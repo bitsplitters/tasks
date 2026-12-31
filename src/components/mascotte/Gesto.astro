@@ -1,7 +1,7 @@
 ---
 /*
  * La mascotte che fa un gesto legato al punto della pagina (spec 2026-11-21-mascotte-nel-sito-design.md, §10, nel repo
- * team-tasks-manager): si tuffa dietro «Add to Discord», prende un messaggio, cerca, allarga le braccia, bussa. Sta sul
+ * team-tasks-manager): si tuffa dietro «Add to Discord», prende un messaggio, cerca, allarga le braccia. Sta sul
  * bordo alto del contenitore come Sbircia.astro, con le stesse classi di misura, ma gli occhi non seguono il puntatore:
  * quello resta alla finestra dei video della home e alla carta Premium. Decorativa: aria-hidden, senza clic.
  *
@@ -9,15 +9,14 @@
  * ritoccano qui, si rigenerano là e si ricopiano.
  */
 import afferra from '../../assets/mascotte/gesto-afferra.svg?raw';
-import bussa from '../../assets/mascotte/gesto-bussa.svg?raw';
 import cerca from '../../assets/mascotte/gesto-cerca.svg?raw';
 import spalle from '../../assets/mascotte/gesto-spalle.svg?raw';
 import tuffo from '../../assets/mascotte/gesto-tuffo.svg?raw';
 import '../../styles/mascotte.css';
 
-const SVG = { afferra, bussa, cerca, spalle, tuffo };
+const SVG = { afferra, cerca, spalle, tuffo };
 /** La posa di chi arriva senza JavaScript, o con meno animazioni: resta ferma così. */
-const FERMA = { afferra: '', bussa: 'dito', cerca: 'visiera', spalle: 'spalle', tuffo: '' };
+const FERMA = { afferra: '', cerca: 'visiera', spalle: 'spalle', tuffo: '' };
 
 interface Props {
   gesto: keyof typeof SVG;

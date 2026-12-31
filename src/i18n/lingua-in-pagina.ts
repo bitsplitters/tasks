@@ -1,10 +1,10 @@
 /*
  * Le pagine con un indirizzo solo per tutte le lingue: la 404, che GitHub Pages serve a ogni indirizzo sbagliato, e gli
- * arrivi dall'invito (/added/, /not-added/), dove un indirizzo per lingua dividerebbe il conteggio per canale. Portano i
- * testi di tutte le lingue; prima del primo disegno lo script in testa sceglie quella di chi visita, con le regole del
- * rinvio (rinvio.mjs): il prefisso dell'indirizzo, poi la scelta salvata o la lingua del browser. La scrive in
- * `<html lang>` e in `data-nf`, da cui il CSS mostra i testi giusti (`data-lingua`), e nel titolo. Senza JavaScript
- * restano quelli inglesi.
+ * arrivi dall'invito (/added/, /not-added/), dove un indirizzo per lingua dividerebbe il conteggio per canale. Portano
+ * i testi di tutte le lingue, col piè di pagina e lo switch del tema (Base.astro, `linguaInPagina`); prima del primo
+ * disegno lo script in testa sceglie quella di chi visita, con le regole del rinvio (rinvio.mjs): il prefisso
+ * dell'indirizzo, poi la scelta salvata o la lingua del browser. La scrive in `<html lang>` e in `data-nf`, da cui il
+ * CSS mostra i testi giusti (`data-lingua`), e nel titolo. Senza JavaScript restano quelli inglesi.
  */
 import { LINGUE_PUBBLICATE } from './lingue.ts';
 import { linguaDaMostrare, linguaDelBrowser, linguaDelPercorso } from './rinvio.mjs';
@@ -29,11 +29,12 @@ export const scriptLingua = (titoli: Record<string, string>): string => [
   '})();',
 ].join('\n');
 
-/** Dentro `main`, un testo per lingua, nascosto tranne quello scelto; l'inglese anche quando lo script non gira. */
+/**
+ * Un testo per lingua: il CSS nasconde quelli delle altre lingue, così quello scelto tiene il suo `display`. Quando lo
+ * script non gira resta l'inglese. Il selettore della lingua, che nei suoi link usa lo stesso attributo, in queste
+ * pagine non c'è.
+ */
 export const CSS_LINGUE = [
-  'main [data-lingua] { display: none; }',
-  [
-    'html:not([data-nf]) main [data-lingua="en"]',
-    ...LINGUE_PUBBLICATE.map((l) => `html[data-nf="${l.codice}"] main [data-lingua="${l.codice}"]`),
-  ].join(',\n') + ' { display: revert; }',
-].join('\n');
+  'html:not([data-nf]) [data-lingua]:not([data-lingua="en"])',
+  ...LINGUE_PUBBLICATE.map((l) => `html[data-nf="${l.codice}"] [data-lingua]:not([data-lingua="${l.codice}"])`),
+].join(',\n') + ' { display: none; }';

@@ -1,7 +1,7 @@
 ---
 title: "Limites connues"
 description: "Les plafonds sur les listes, les tâches, les rappels et le reste : la plupart viennent de Discord lui-même, et comment travailler avec."
-fonte: a486d6d0fb06
+fonte: b13ef4c49920
 ---
 
 Team Tasks Manager travaille entièrement dans Discord, donc la plupart des limites ci-dessous ne sont pas un choix de TTM. Elles viennent de Discord lui-même. Par exemple : la longueur maximale d'un message, le nombre de menus qui tiennent dans un message. Quand une limite est celle de Discord, on le dit.
@@ -12,6 +12,7 @@ Team Tasks Manager travaille entièrement dans Discord, donc la plupart des limi
 | :--- | :--- | :--- |
 | Listes utilisées par serveur | **3** avec l'offre Free | Voir [Comment fonctionnent les trois places](/docs/premium/#how-the-three-places-work). |
 | Caractères par liste | **4000** | La liste entière se modifie dans un seul champ de Discord, et Discord plafonne ce champ à 4000 caractères. Le compte inclut *tout ce qui s'affiche* : le texte des tâches, les cases, l'heure d'un éventuel rappel et un saut de ligne par ligne, pas seulement ce que tu écris. TTM garde une petite marge de sécurité sous la limite maximale. |
+| Caractères par tâche | **1000** | Le texte et les tags ensemble. Si une tâche est plus longue, TTM te dit laquelle. |
 | Éléments par liste | **50** (tâches + sous-tâches) | Discord permet 5 rangées de composants par message et jusqu'à 25 options par menu déroulant. TTM réserve des rangées aux boutons d'action, ce qui laisse de la place pour 50 éléments sélectionnables en tout, sous-tâches comprises. Ton offre peut te limiter plus tôt : voir [Ce que Premium débloque](/docs/premium/). |
 | Titre de la liste | **90** caractères | Les fenêtres de création, de modification et de clonage ne te laissent pas en écrire plus. Le titre donne aussi son nom au menu de la liste et à son fil d'historique, que Discord garde courts. |
 | Fichier importé | `.txt`, jusqu'à **64 Ko** | `/creer-liste` n'importe que le fichier produit par **Télécharger**. Ce qu'elle vérifie d'autre : voir [`/creer-liste`](/docs/commands/#create-list). |

@@ -109,7 +109,7 @@ Cuando invitas al bot, Discord muestra los permisos que pide. Esto es para lo qu
 
 | Permiso | Para qué se necesita |
 | :--- | :--- |
-| Ver canal | Ver el canal donde vive la lista |
+| Ver el canal | Ver el canal donde vive la lista |
 | Enviar mensajes | Publicar y actualizar la lista |
 | Insertar enlaces | Mostrar la lista como un embed enriquecido |
 | Gestionar mensajes | Borrar las notificaciones antiguas del propio bot, para que el canal siga siendo legible |
@@ -118,7 +118,7 @@ Cuando invitas al bot, Discord muestra los permisos que pide. Esto es para lo qu
 | Conectar | Publicar la lista en el chat de un canal de voz |
 | Adjuntar archivos | Ofrecer la descarga de la lista |
 | Leer el historial de mensajes | Mantener la lista sincronizada |
-| Mencionar @everyone, @here y todos los roles | Notificar a las personas que etiquetas en una tarea, y al rol propietario de una tarea cuando vence su recordatorio |
+| Mencionar a @everyone, @here y a todos los roles | Notificar a las personas que etiquetas en una tarea, y al rol propietario de una tarea cuando vence su recordatorio |
 | Gestionar roles | Crear el rol que convierte a varias personas en propietarios de una tarea (Premium) |
 | Usar emojis externos | Mostrar los iconos propios del bot en botones y listas |
 
