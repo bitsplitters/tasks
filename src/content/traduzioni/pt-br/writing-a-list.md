@@ -1,7 +1,7 @@
 ---
 title: "Editando uma lista à mão"
 description: "Edite uma lista escrevendo o texto dela, para mudar muitas coisas de uma vez ou colar uma lista de outro lugar. Para todo o resto, use os botões, que são mais simples e evitam erros."
-fonte: ab67acae6835
+fonte: 66c9a9c96e7f
 ---
 
 Use primeiro os botões: eles escrevem os códigos para você. Escreva o texto à mão para mudar muitas coisas de uma vez ou para colar uma lista de outro lugar.
@@ -288,6 +288,7 @@ Uma única tarefa pode combinar tudo isso:
 ### Título e tamanho da lista
 
 - **O título** pode ter até 90 caracteres.
+- **Uma tarefa** pode ter até 1000 caracteres, tags incluídas.
 - **A lista** pode ter até cerca de 4000 caracteres e 50 tarefas, subtarefas incluídas. Depois da beta, o plano Free permite 20 tarefas: veja [O que o Premium desbloqueia](/docs/premium/).
 
 ### Quando o texto não pode ser salvo

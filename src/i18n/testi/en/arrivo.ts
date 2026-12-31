@@ -2,6 +2,9 @@
  * I testi delle pagine in cui si arriva dall'invito: /added/<canale>/ dopo l'installazione (`added.*`) e /not-added/
  * dopo «Annulla» (`no.*`). L'indirizzo è uno solo per tutte le lingue: la lingua la sceglie il browser, come nella 404
  * (src/i18n/lingua-in-pagina.ts). `added.comando` è il nome del comando nel bundle del bot di quella lingua.
+ *
+ * Il foglio di /not-added/ (da `no.foglio` a `no.nonPuo`) dice solo cose vere per i permessi che l'invito chiede e per
+ * gli intent del bot, che non ne ha: scripts/invito.test.ts controlla le righe barrate.
  */
 export const testi = {
   'added.titolo': 'Team Tasks Manager is in your server',
@@ -16,6 +19,14 @@ export const testi = {
   'added.apriServer': 'Open your server',
   'no.titolo': "Team Tasks Manager wasn't added",
   'no.sotto': 'Nothing changed in your server.',
+  'no.foglio': 'What TTM can do in your server',
+  'no.liste': 'Post your lists and keep them up to date',
+  'no.avvisi': 'Notify people about their tasks',
+  'no.messaggi': 'Read your conversations',
+  'no.membri': 'Kick or ban members',
+  'no.server': 'Administer the server',
+  'no.puo': 'Can:',
+  'no.nonPuo': "Can't:",
   'no.demo': 'Want a look first? Try it on our site, without installing anything: tick tasks, open the panels, see how a list works.',
   'no.permessi': 'Wondering about the permissions?',
   'no.permessiLink': 'What each one is for',

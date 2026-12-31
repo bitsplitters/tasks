@@ -174,7 +174,7 @@ Mit **Neben jeder Liste** haben Listen in Sprachkanälen keinen Verlaufs-Thread,
 
 ### Der Verlaufskanal
 
-Wenn du ihn wählst, prüft TTM dort seine Berechtigungen: *Kanal ansehen*, *Öffentliche Threads erstellen* und *Webhooks verwalten*. Außerdem braucht es einen der Webhooks des Kanals: Discord erlaubt 15 pro Kanal. Die Kanäle der Listen brauchen die beiden Berechtigungen der Threads nicht mehr: Siehe [Die Berechtigungen, die TTM verlangt](/docs/core-concepts/#the-permissions-ttm-asks-for).
+Wenn du ihn wählst, prüft TTM dort seine Berechtigungen: *Kanal anzeigen*, *Öffentliche Threads erstellen* und *WebHooks verwalten*. Außerdem braucht es einen der Webhooks des Kanals: Discord erlaubt 15 pro Kanal. Die Kanäle der Listen brauchen die beiden Berechtigungen der Threads nicht mehr: Siehe [Die Berechtigungen, die TTM verlangt](/docs/core-concepts/#the-permissions-ttm-asks-for).
 
 Wird der Kanal später gelöscht oder verliert TTM dort eine Berechtigung, funktionieren die Aktionen auf den Listen weiter, werden aber nicht festgehalten. Der Verlauf kehrt nicht von selbst neben die Listen zurück: Ein Admin wählt einen anderen Kanal oder behebt die Berechtigung. Bis dahin sagt die Gruppe des Verlaufs im Panel, was fehlt. TTM postet außerdem eine Warnung im Verlaufskanal, höchstens einmal pro Stunde; kann es dort nicht schreiben, sagt es das der Person, die auf einer Liste handelt, in einer Nachricht, die nur sie sieht. Die in der Zwischenzeit verpassten Aktionen werden nicht nachgeholt.
 

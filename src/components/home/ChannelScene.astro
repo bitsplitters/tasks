@@ -78,7 +78,7 @@ const rigaActivity = testo('tasklist.activity.line', '').replace(/^-#\s*/, '').t
         {tips && <div class="sc-tips" set:html={tips}></div>}
         {/* tasklist.activity.line, al posto della riga dei Tips */}
         <p class="sc-actline"><img src={icona('activity_blue')} alt="" /> {rigaActivity}</p>
-        <div class="sc-bar" data-bar data-empty={si(pct === 0)} style={`--pct: ${pct}%`}>
+        <div class="sc-bar" data-bar style={`--pct: ${pct}%`}>
           <div class="sc-bar-fill"></div>
         </div>
       </div>

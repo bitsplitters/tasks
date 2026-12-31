@@ -1,17 +1,27 @@
 ---
 title: "Notas de la versión"
 description: "Las novedades de Team Tasks Manager, de la más reciente a la más antigua."
-fonte: f76f3783438b
+fonte: 4b355d7998bb
 ---
 
 Aquí está cada cambio que ves en Discord, del más reciente al más antiguo. Cada entrada enlaza a la página que lo explica.
+
+## 2.13.3 — Mensajes que dicen qué falla
+
+Released 2026-12-31
+
+- **[Una tarea demasiado larga tiene su propio mensaje](/docs/writing-a-list/#title-and-list-size)** — una tarea puede tener hasta 1000 caracteres, etiquetas incluidas. Cuando una es más larga, TTM ahora te dice cuál es, cuánto mide y cómo empieza. Antes decía que era demasiado larga toda la lista.
+- **[Hecho y Posponer, cuando la lista ya no está en el canal](/docs/reminders/#done-and-snooze-the-exceptions)** — si alguien eliminó el mensaje de la lista, el recordatorio de tus mensajes directos ahora te lo dice y te explica cómo recuperarla. Antes solo veías un error interno.
+- **[La Activity, donde TTM no puede leer el canal](/docs/activity/#when-the-list-doesnt-open)** — cuando a TTM le falta *Ver el canal* o *Leer el historial de mensajes*, **Activity** ahora te dice qué permiso agregar y cómo. Antes la Activity se abría y se detenía en un error interno.
+- **[La Activity explica por qué necesita tu autorización](/docs/activity/#your-status-on-discord)** — si rechazas la solicitud de Discord, ahora una pantalla te dice para qué sirve la autorización y qué compartes con TTM. Desde ahí puedes aceptar una segunda solicitud, limitada a confirmar tu identidad. Antes Discord repetía la pregunta de inmediato y un segundo rechazo terminaba en un error genérico.
+- **[Los permisos tienen el nombre que lees en Discord](/docs/core-concepts/#the-permissions-ttm-asks-for)** — en alemán, francés, español y portugués, algunos permisos tenían otro nombre en los mensajes de TTM: en la configuración de Discord eran difíciles de encontrar.
 
 ## 2.13.2 — Una lista de listas se abre para leerla
 
 Released 2026-12-30
 
 - **[Abrir una lista de listas en la Activity no la ocupa](/docs/activity-lists-of-lists/#who-is-editing)** — **Activity**, bajo una lista de listas del canal, ahora la abre en solo lectura, con **Editar** debajo. Antes iba directamente al editor: mientras tú solo la leías, nadie más podía editarla.
-- **[TTM dice cuál es el canal que no ve](/docs/troubleshooting/#the-bot-says-a-permission-is-missing)** — cuando le falta *Ver canal*, por ejemplo en el canal donde quieres clonar una lista, su mensaje ahora nombra ese canal. Antes lo llamaba *#hidden*.
+- **[TTM dice cuál es el canal que no ve](/docs/troubleshooting/#the-bot-says-a-permission-is-missing)** — cuando le falta *Ver el canal*, por ejemplo en el canal donde quieres clonar una lista, su mensaje ahora nombra ese canal. Antes lo llamaba *#hidden*.
 
 ## 2.13.1 — La Activity pregunta antes de recordarte
 

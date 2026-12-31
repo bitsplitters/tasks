@@ -1,7 +1,7 @@
 ---
 title: "Travailler sur une liste dans l'Activity"
 description: "Les cases, la première rangée, le panneau d'une tâche (Wizz, Contenu, Propriétaire, Tag, Rappel et Webhook) et qui modifie quoi."
-fonte: f057708c0470
+fonte: 88f79faa58c7
 ---
 
 Dans l'Activity, la liste est une page à part : une case devant chaque tâche, une rangée de boutons en haut et un panneau pour chaque tâche. Les règles sont celles du salon : propriétaires, réglages du serveur, limites de l'offre. Ce que fait chaque fonctionnalité : [Propriétaires et tags](/docs/owners-and-tags/), [Rappels](/docs/reminders/), [Webhooks](/docs/webhooks/), [Actions sur la liste](/docs/list-actions/).
@@ -183,6 +183,8 @@ Deux personnes ne changent jamais la même chose en même temps :
 - Ta première modification d'une tâche la verrouille pour les autres. Un appui sur sa case leur dit qui modifie ; les autres tâches restent libres.
 - Tant que quelqu'un modifie une tâche, **Modifier la liste**, **Nettoyer la liste** et **Tout rouvrir** attendent, et disent qui ils attendent.
 - **Modifier la liste** verrouille toute la liste : les cases reviennent quand c'est fini.
+
+Quand quelqu'un d'autre modifie une tâche, sa ligne s'éclaire en vert un instant : tu vois ainsi ce qui a changé.
 
 Une modification laissée seule pendant 20 secondes demande *Aucune activité détectée : la modification se fermera dans 10 secondes* ; à 30, elle se ferme, et ce qui n'a pas été enregistré est perdu. La lecture n'a pas de limite de temps.
 

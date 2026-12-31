@@ -2,7 +2,7 @@
 title: "Erinnerungen"
 seoTitle: "Aufgaben-Erinnerungen auf Discord: Fristen und Wiederholungen"
 description: "Hänge einer Aufgabe einen Zeitplan an, damit TTM ihren Besitzer rechtzeitig erinnert: wer sie bekommt, Zeitzonen, Wiederholungen."
-fonte: 28f3b96502d9
+fonte: 62e840f910f7
 ---
 
 Eine Erinnerung macht aus einer Aufgabe etwas, das *dich* erinnert, statt umgekehrt. Du setzt sie einmal, und TTM kümmert sich um die Pings. Du fügst eine mit **Erinnerung** <img class="inline-ic" src="/icons/alertW.png" alt="" /> hinzu: im Kanal in der zweiten Reihe unter der Liste, in der Activity im Panel einer Aufgabe.
@@ -114,6 +114,7 @@ Welche Erinnerungen sie haben:
 Manchmal ändert sich nichts, und TTM sagt dir warum:
 
 - **Die Aufgabe gibt es nicht mehr.** Sie wurde gelöscht, oder die ganze Liste wurde neu geschrieben, zum Beispiel mit der **Sammelbearbeitung**, die jeder Aufgabe eine neue Identität gibt. Öffne die Liste über den Link und hake die Aufgabe dort ab.
+- **Die Nachricht der Liste wurde gelöscht.** Die Aufgabe und ihre Erinnerung bleiben, wie sie sind. Ein Admin kann die Liste über `/config lists` zurück in den Kanal bringen, dann funktionieren die Buttons wieder: Siehe [Regenerieren](/docs/config-lists/#regenerate).
 - **Die Aufgabe gehört dir nicht mehr.** Jemand hat sie jemand anderem gegeben.
 - **Die Liste ist in der Activity geöffnet.** Versuche es erneut, wenn sie geschlossen ist, oder tu es dort: Die Befehle bleiben.
 - **Die Erinnerung hat sich nach der Nachricht geändert.** Verschieben überschreibt nicht das Datum, das jemand anderes gewählt hat.

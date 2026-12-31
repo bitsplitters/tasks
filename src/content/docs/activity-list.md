@@ -186,6 +186,8 @@ Two people never change the same thing at once:
 - While someone changes a task, **Edit the list**, **Clean the list** and **Reopen all** wait, and say who they are waiting for.
 - **Edit the list** locks the whole list: the boxes come back when it is done.
 
+When someone else changes a task, its row lights up green for a moment, so you see what changed.
+
 An edit left alone for 20 seconds asks *Still there? Editing closes in 10 seconds*; at 30 it closes, and what wasn't saved is lost. Reading has no time limit.
 
 If someone changes the same thing just before you save, you choose: **Overwrite**, which saves your change and loses theirs; **Reload**, with your text kept below to copy from; or **Cancel**.

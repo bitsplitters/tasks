@@ -1,7 +1,7 @@
 ---
 title: "Límites conocidos"
 description: "Los topes de listas, tareas, recordatorios y más: la mayoría vienen de Discord, y cómo trabajar dentro de ellos."
-fonte: a486d6d0fb06
+fonte: b13ef4c49920
 ---
 
 Team Tasks Manager funciona por completo dentro de Discord, así que la mayoría de los límites de abajo no son una decisión de TTM. Vienen de Discord. Por ejemplo: cuánto puede durar un mensaje, cuántos menús caben en un mensaje. Cuando un límite es de Discord, lo decimos.
@@ -12,6 +12,7 @@ Team Tasks Manager funciona por completo dentro de Discord, así que la mayoría
 | :--- | :--- | :--- |
 | Listas en uso por servidor | **3** con el plan Free | Consulta [Cómo funcionan los tres lugares](/docs/premium/#how-the-three-places-work). |
 | Caracteres por lista | **4000** | La lista entera se edita dentro de un único campo de Discord, y Discord limita ese campo a 4000 caracteres. Cuenta *todo lo que se ve*: el texto de las tareas, las casillas, la hora de un recordatorio y un salto de línea por fila, no solo lo que escribes. TTM deja un pequeño margen de seguridad por debajo del límite máximo. |
+| Caracteres por tarea | **1000** | El texto y las etiquetas juntos. Si una tarea es más larga, TTM te dice cuál. |
 | Elementos por lista | **50** (tareas + subtareas) | Discord permite 5 filas de componentes por mensaje y hasta 25 opciones por menú desplegable. TTM reserva filas para los botones de acción, y eso deja espacio para 50 elementos seleccionables en total, subtareas incluidas. Tu plan puede fijar un tope menor: consulta [Qué desbloquea Premium](/docs/premium/). |
 | Título de la lista | **90** caracteres | Las ventanas de creación, edición y clonación no te dejan escribir más. El título también da nombre al menú de la lista y a su hilo del historial, que Discord mantiene cortos. |
 | Archivo importado | `.txt`, hasta **64 KB** | `/crear-lista` solo importa el archivo que genera **Descargar**. Qué más revisa: consulta [`/crear-lista`](/docs/commands/#create-list). |
@@ -61,7 +62,7 @@ Después de un mensaje rechazado, TTM lo recuerda y no vuelve a intentarlo con e
 Cuando el propietario de una tarea es un rol, el recordatorio es un mensaje en el canal de la lista que menciona al rol. Discord convierte la mención en una notificación solo en uno de estos casos:
 
 - el rol permite que cualquiera lo mencione: en *Ajustes del servidor → Roles*, el rol puede ser mencionado con @ por cualquiera;
-- el bot tiene el permiso *Mencionar @everyone, @here y todos los roles* en el canal de la lista. El enlace de invitación lo concede.
+- el bot tiene el permiso *Mencionar a @everyone, @here y a todos los roles* en el canal de la lista. El enlace de invitación lo concede.
 
 Si no, el mensaje aparece en el canal y nadie recibe una notificación. TTM te avisa cuando configuras un recordatorio así. También te avisa cuando conviertes un rol así en propietario de una tarea con un recordatorio.
 

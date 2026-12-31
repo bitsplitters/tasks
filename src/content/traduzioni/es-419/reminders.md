@@ -2,7 +2,7 @@
 title: "Recordatorios"
 seoTitle: "Recordatorios de tareas en Discord: plazos y repeticiones"
 description: "Asocia un horario a una tarea para que TTM avise a su propietario a tiempo: quién lo recibe, zonas horarias, repeticiones."
-fonte: 28f3b96502d9
+fonte: 62e840f910f7
 ---
 
 Un recordatorio convierte una tarea en algo que te recuerda *a ti*, en lugar de al revés. Lo configuras una vez; TTM se encarga de los avisos. Se agrega con **Recordatorio** <img class="inline-ic" src="/icons/alertW.png" alt="" />: en el canal, en la segunda fila bajo la lista; en la Activity, en el panel de una tarea.
@@ -114,6 +114,7 @@ Qué recordatorios los tienen:
 A veces no cambia nada, y TTM te dice por qué:
 
 - **La tarea ya no está.** Se eliminó, o se reescribió toda la lista, por ejemplo con **Actualización en bloque**, que da a cada tarea una identidad nueva. Abre la lista desde el enlace y marca la tarea allí.
+- **El mensaje de la lista se eliminó.** La tarea y su recordatorio se quedan como están. Un administrador puede devolver la lista al canal desde `/config lists` y entonces los botones vuelven a funcionar: consulta [Regenerar](/docs/config-lists/#regenerate).
 - **La tarea ya no es tuya.** Alguien se la dio a otra persona.
 - **La lista está abierta en la Activity.** Inténtalo de nuevo cuando se cierre, o hazlo allí: los comandos siguen.
 - **El recordatorio cambió después del mensaje.** Posponer no sobrescribe la fecha que eligió otra persona.

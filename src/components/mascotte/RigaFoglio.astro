@@ -1,0 +1,12 @@
+---
+/* Una riga del foglio (Foglio.astro): la casella spuntata o barrata, e il testo. `segno` la dice a chi non la vede. */
+interface Props { si?: boolean; }
+const { si = false } = Astro.props;
+---
+<li class:list={['fg-riga', si ? 'fg-si' : 'fg-no']}>
+  <svg class="fg-casella" viewBox="0 0 24 24" aria-hidden="true">
+    <rect x="2" y="2" width="20" height="20" rx="4.5" />
+    <path d={si ? 'M6.6 12.4l3.7 4.1 7.6-9.6' : 'M8 8l8 8M16 8l-8 8'} />
+  </svg>
+  <span><span class="sr-only"><slot name="segno" />{' '}</span><slot /></span>
+</li>

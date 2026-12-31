@@ -1,10 +1,20 @@
 ---
 title: "Notas de la versión"
 description: "Las novedades de Team Tasks Manager, de la más reciente a la más antigua."
-fonte: f76f3783438b
+fonte: 4b355d7998bb
 ---
 
 Aquí está cada cambio que ves en Discord, del más reciente al más antiguo. Cada entrada enlaza a la página que lo explica.
+
+## 2.13.3 — Mensajes que dicen qué falla
+
+Released 2026-12-31
+
+- **[Una tarea demasiado larga tiene su propio mensaje](/docs/writing-a-list/#title-and-list-size)** — una tarea puede tener hasta 1000 caracteres, etiquetas incluidas. Cuando una es más larga, TTM ahora te dice cuál es, cuánto mide y cómo empieza. Antes decía que era demasiado larga toda la lista.
+- **[Hecho y Posponer, cuando la lista ya no está en el canal](/docs/reminders/#done-and-snooze-the-exceptions)** — si alguien ha eliminado el mensaje de la lista, el recordatorio de tus mensajes directos ahora te lo dice y te explica cómo recuperarla. Antes solo veías un error interno.
+- **[La Activity, donde TTM no puede leer el canal](/docs/activity/#when-the-list-doesnt-open)** — cuando a TTM le falta *Ver canal* o *Leer el historial de mensajes*, **Activity** ahora te dice qué permiso añadir y cómo. Antes la Activity se abría y se paraba en un error interno.
+- **[La Activity explica por qué necesita tu autorización](/docs/activity/#your-status-on-discord)** — si rechazas la solicitud de Discord, ahora una pantalla te dice para qué sirve la autorización y qué compartes con TTM. Desde ahí puedes aceptar una segunda solicitud, limitada a confirmar tu identidad. Antes Discord repetía la pregunta enseguida y un segundo rechazo acababa en un error genérico.
+- **[Los permisos tienen el nombre que lees en Discord](/docs/core-concepts/#the-permissions-ttm-asks-for)** — en alemán, francés, español y portugués, algunos permisos tenían otro nombre en los mensajes de TTM: en los ajustes de Discord eran difíciles de encontrar.
 
 ## 2.13.2 — Una lista de listas se abre para leerla
 

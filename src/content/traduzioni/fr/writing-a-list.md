@@ -1,7 +1,7 @@
 ---
 title: "Modifier une liste à la main"
 description: "Modifie une liste en écrivant son texte, pour changer beaucoup de choses d'un coup ou coller une liste venue d'ailleurs. Pour tout le reste, utilise les boutons, plus simples et qui t'évitent les erreurs."
-fonte: ab67acae6835
+fonte: 66c9a9c96e7f
 ---
 
 Utilise d'abord les boutons : ils écrivent les codes pour toi. Écris le texte à la main pour changer beaucoup de choses d'un coup, ou pour coller une liste venue d'ailleurs.
@@ -288,6 +288,7 @@ Une seule tâche peut combiner tout cela :
 ### Titre et taille de la liste
 
 - **Le titre** peut faire jusqu'à 90 caractères.
+- **Une tâche** peut faire jusqu'à 1000 caractères, tags compris.
 - **La liste** peut faire jusqu'à environ 4000 caractères et 50 tâches, sous-tâches comprises. Après la bêta, l'offre Free autorise 20 tâches : voir [Ce que Premium débloque](/docs/premium/).
 
 ### Quand le texte ne peut pas être enregistré

@@ -111,13 +111,13 @@ Quando você convida o bot, o Discord mostra as permissões que ele pede. Para q
 | :--- | :--- |
 | Ver canal | Ver o canal onde a lista vive |
 | Enviar mensagens | Publicar e atualizar a lista |
-| Incorporar links | Mostrar a lista como um embed rico |
+| Inserir links | Mostrar a lista como um embed rico |
 | Gerenciar mensagens | Limpar as notificações antigas do próprio bot, para o canal continuar legível |
 | Criar tópicos públicos | Criar o tópico opcional do histórico: no canal da lista, ou no canal do histórico se você escolheu um |
 | Gerenciar webhooks | Escrever no tópico do histórico, no mesmo canal |
 | Conectar | Publicar a lista no chat de um canal de voz |
 | Anexar arquivos | Fornecer o download da lista |
-| Ler o histórico de mensagens | Manter a lista sincronizada |
+| Ver histórico de mensagens | Manter a lista sincronizada |
 | Mencionar @everyone, @here e todos os cargos | Avisar as pessoas que você marca com tag em uma tarefa, e o cargo proprietário de uma tarefa quando o lembrete dela vence |
 | Gerenciar cargos | Criar o cargo que torna várias pessoas proprietárias de uma tarefa (Premium) |
 | Usar emojis externos | Mostrar os ícones do próprio bot em botões e listas |

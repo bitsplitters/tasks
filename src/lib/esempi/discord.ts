@@ -200,7 +200,7 @@ export function htmlDellaLista(esempio: Esempio, lingua: Lingua = 'en'): string 
   const ora = dataDelTeam(istante(esempio.list.at, esempio.team.zone), 't', esempio.team.zone, lingua);
   return messaggio(`<div class="sc-embed"><p class="sc-title">${escape(lista.titolo)}</p>`
     + `<div class="sc-rows">${righe}</div>${tips}`
-    + `<div class="sc-bar"${pct === 0 ? ' data-empty' : ''} style="--pct: ${pct}%"><div class="sc-bar-fill"></div></div>`
+    + `<div class="sc-bar" style="--pct: ${pct}%"><div class="sc-bar-fill"></div></div>`
     + '</div>', ora);
 }
 
