@@ -109,14 +109,14 @@ TTM n'enregistre rien et indique chaque problème avec sa ligne. Le message te r
 - Quand le serveur a plus de listes que **Listes inutilisées** ne peut en contenir, sa dernière ligne dit combien il en manque : ajoute-les par leur lien.
 - L'icône arrondit vers le bas : une liste à 99 % montre 90 %, et une liste avec au moins une tâche faite montre au moins 10 %.
 - Quand le message est redessiné, une liste supprimée perd sa ligne, et un groupe resté sans listes disparaît.
-- Une liste de listes ne se scelle pas : dans `/config lists`, son bouton saute **Sceller**.
+- Une liste de listes ne se scelle pas : dans `/config lists`, son bouton saute **Sceller**.
 
 ### Modifier et supprimer
 
 - Si la liste de listes a changé pendant que ton formulaire était ouvert, TTM ne l'enregistre pas et te rend ton texte. Le message montre la liste de listes telle qu'elle est maintenant : rouvre **Modifier** et refais tes changements à partir de là.
 - Qui peut modifier une liste de tâches dans le salon peut aussi modifier une liste de listes, selon les [permissions](/docs/configuration/#sync-permissions) du serveur.
 - Pour **Supprimer**, il faut *Gérer les messages*, comme pour une liste de tâches.
-- Supprimer le message à la main, ce n'est pas pareil que **Supprimer** : la liste de listes reste dans TTM. [`/config lists`](/docs/config-lists/) peut la faire revenir avec **Régénérer**, ou la supprimer.
+- Supprimer le message à la main, ce n'est pas pareil que **Supprimer** : la liste de listes reste dans TTM. [`/config lists`](/docs/config-lists/) peut la faire revenir avec **Régénérer**, ou la supprimer.
 
 ### Si la base de données est injoignable
 

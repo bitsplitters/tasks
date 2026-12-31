@@ -44,14 +44,14 @@ Dans les deux cas, il arrive **à environ dix secondes près** de l'heure prévu
 
 ### Fait et Reporter dans le message privé
 
-Le message privé permet au propriétaire d'agir sur la tâche sans ouvrir la liste. Sous la tâche, il y a un bouton **Fait** et un menu **Reporter…** :
+Le message privé permet au propriétaire d'agir sur la tâche sans ouvrir la liste. Sous la tâche, il y a un bouton **Fait** et un menu **Reporter…** :
 
-- **Fait** termine la tâche, comme quand tu la coches dans le salon : ses sous-tâches sont terminées aussi et le rappel s'arrête. La liste est redessinée. La notification, le webhook et la ligne de l'historique partent comme pour une coche, avec ton nom.
+- **Fait** termine la tâche, comme quand tu la coches dans le salon : ses sous-tâches sont terminées aussi et le rappel s'arrête. La liste est redessinée. La notification, le webhook et la ligne de l'historique partent comme pour une coche, avec ton nom.
 - **Reporter…** déplace le rappel à 15 minutes, 1 heure, 3 heures ou 1 jour à partir du moment où tu choisis. La nouvelle date s'affiche dans la liste et le nouveau rappel arrive avec ses propres Fait et Reporter.
 
-Ensuite, le message garde son lien vers la liste. Après **Reporter…** il dit quand le rappel revient ; après **Fait** TTM confirme dans un message à part, avec un lien vers la liste.
+Ensuite, le message garde son lien vers la liste. Après **Reporter…** il dit quand le rappel revient ; après **Fait** TTM confirme dans un message à part, avec un lien vers la liste.
 
-Seul un rappel unique envoyé à une personne les a : voir [Fait et Reporter : les exceptions](#done-and-snooze-the-exceptions).
+Seul un rappel unique envoyé à une personne les a : voir [Fait et Reporter : les exceptions](#done-and-snooze-the-exceptions).
 
 ### Tu ne veux pas de rappels par message privé ?
 
@@ -102,21 +102,21 @@ Le propriétaire doit accepter les messages privés des membres de ce serveur. A
 
 Un rôle n'est prévenu que s'il peut être mentionné. Quand c'est le cas, et ce qui se passe avec @everyone ou un rôle supprimé : voir [Rappels à un rôle](/docs/known-limits/#reminders-to-a-role).
 
-### Fait et Reporter : les exceptions
+### Fait et Reporter : les exceptions
 
-Quels rappels les ont :
+Quels rappels les ont :
 
-- **Un rappel unique à une personne :** Fait et Reporter.
-- **Un rappel répété :** seulement Fait, qui arrête la série. Reporter déplacerait une seule occurrence, et le rappel de la tâche ne peut pas la contenir.
-- **Un rappel à un rôle :** rien ne change. Dans le salon, tout le monde verrait les commandes et le premier qui clique déciderait pour tout le rôle.
+- **Un rappel unique à une personne :** Fait et Reporter.
+- **Un rappel répété :** seulement Fait, qui arrête la série. Reporter déplacerait une seule occurrence, et le rappel de la tâche ne peut pas la contenir.
+- **Un rappel à un rôle :** rien ne change. Dans le salon, tout le monde verrait les commandes et le premier qui clique déciderait pour tout le rôle.
 - **Un message privé envoyé avant la 2.9.0** ne garde que le lien.
 
-Parfois rien ne change, et TTM te dit pourquoi :
+Parfois rien ne change, et TTM te dit pourquoi :
 
 - **La tâche n'existe plus.** Elle a été supprimée, ou toute la liste a été réécrite, par exemple avec **Mise à jour groupée**, qui donne à chaque tâche une nouvelle identité. Ouvre la liste depuis le lien et coche la tâche là-bas.
 - **Le message de la liste a été supprimé.** La tâche et son rappel restent tels quels. Un administrateur peut remettre la liste dans le salon depuis `/config lists`, puis les boutons fonctionnent à nouveau : voir [Régénérer](/docs/config-lists/#regenerate).
 - **La tâche n'est plus à toi.** Quelqu'un l'a donnée à une autre personne.
-- **La liste est ouverte dans l'Activity.** Réessaie quand elle sera fermée, ou fais-le là-bas : les commandes restent.
+- **La liste est ouverte dans l'Activity.** Réessaie quand elle sera fermée, ou fais-le là-bas : les commandes restent.
 - **Le rappel a changé après le message.** Reporter n'écrase pas la date choisie par quelqu'un d'autre.
 - **La tâche était déjà terminée.** Le message le dit.
 

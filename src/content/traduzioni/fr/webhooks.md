@@ -8,7 +8,7 @@ Les webhooks permettent à une tâche de parler avec le monde extérieur. Associ
 
 Les personnes qui gèrent le serveur créent les webhooks avec [/config webhook](/docs/config-webhook/) : l'adresse, la méthode, ce que l'appel envoie. Ensuite, tu les associes aux tâches avec le bouton **Webhook**.
 
-Sur GitHub, [ttm-webhook-recipes](https://github.com/bitsplitters/ttm-webhook-recipes) propose huit recettes prêtes, en anglais : GitHub Actions, Slack, n8n, ntfy et d'autres. Chacune dit quoi coller dans /config webhook et quoi préparer de l'autre côté. Celle pour [n8n](https://github.com/bitsplitters/ttm-webhook-recipes/tree/production/recipes/n8n) contient aussi un workflow complet à importer : chaque lundi, il écrit dans un salon qui a terminé quoi au cours des sept derniers jours.
+Sur GitHub, [ttm-webhook-recipes](https://github.com/bitsplitters/ttm-webhook-recipes) propose huit recettes prêtes, en anglais : GitHub Actions, Slack, n8n, ntfy et d'autres. Chacune dit quoi coller dans /config webhook et quoi préparer de l'autre côté. Celle pour [n8n](https://github.com/bitsplitters/ttm-webhook-recipes/tree/production/recipes/n8n) contient aussi un workflow complet à importer : chaque lundi, il écrit dans un salon qui a terminé quoi au cours des sept derniers jours.
 
 Les webhooks sont une fonctionnalité [Premium](/docs/premium/).
 

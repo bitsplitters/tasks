@@ -55,7 +55,7 @@ Les données sont conservées tant que le bot est présent et utilisé dans ton 
 
 **Ce que nous conservons** est le minimum nécessaire pour faire fonctionner le service et mesurer son adoption : l'ID du serveur avec les paramètres configurés pour lui, son dernier nombre de membres connu, les dates d'arrivée et de départ du bot, les paramètres de permissions des commandes, les enregistrements d'abonnement le cas échéant, et des compteurs d'utilisation non identifiants. **Aucun contenu de tâche n'est conservé.**
 
-**Statistiques d'utilisation** — les compteurs par serveur et les totaux quotidiens par serveur sont supprimés automatiquement après **13 mois**, que le bot y soit encore ou non : de quoi comparer un mois avec le même mois de l'année précédente. Les totaux quotidiens par langue ne sont liés à aucun serveur ni à aucune personne, donc ils restent.
+**Statistiques d'utilisation** — les compteurs par serveur et les totaux quotidiens par serveur sont supprimés automatiquement après **13 mois**, que le bot y soit encore ou non : de quoi comparer un mois avec le même mois de l'année précédente. Les totaux quotidiens par langue ne sont liés à aucun serveur ni à aucune personne, donc ils restent.
 
 **Journaux opérationnels** — pour diagnostiquer les pannes, le bot écrit des journaux techniques sur le serveur où il tourne. Au niveau de journalisation utilisé en production, ils ne contiennent **pas** le texte de tes tâches ni les titres de tes listes ; ils peuvent contenir des identifiants Discord, par exemple l'ID de l'utilisateur concerné par une erreur, et le nom d'un serveur que le bot a quitté. Les journaux sont supprimés automatiquement après **30 jours**.
 

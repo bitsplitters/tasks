@@ -47,7 +47,7 @@ Un nouveau choix de tags **remplace** l'ancien : la tâche est taguée avec exa
 
 La façon de les choisir diffère un peu entre les deux endroits. Dans le salon, un réglage du serveur décide si tu écrases les tags ou si tu les modifies en direct : voir [Tag](/docs/channel-tasks/#tag). Dans l'Activity, tu pars toujours des tags que la tâche a en ce moment : voir [Tag](/docs/activity-list/#tag).
 
-**T'ajouter aux tags** prend un clic aux deux endroits, et les autres tags restent tels qu'ils sont. Dans le salon, **Tag** en bleu et la tâche, avec le menu vide : une deuxième fois sur la même tâche te retire. Dans l'Activity, **Tag** et **Enregistrer** : ton nom est déjà ajouté.
+**T'ajouter aux tags** prend un clic aux deux endroits, et les autres tags restent tels qu'ils sont. Dans le salon, **Tag** en bleu et la tâche, avec le menu vide : une deuxième fois sur la même tâche te retire. Dans l'Activity, **Tag** et **Enregistrer** : ton nom est déjà ajouté.
 
 Dans le texte d'une liste, un tag s'écrit `@` suivi du nom, comme `@Ava`, et le propriétaire est le même nom suivi de deux-points, `@Ava:` : voir [Modifier une liste à la main](/docs/writing-a-list/#owners-the-mention-with-a-colon).
 

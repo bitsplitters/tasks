@@ -60,7 +60,7 @@ Quand tu pars du **Lanceur d'applications** ou d'un **appel vocal** (voir [Quatr
 
 Le bouton **Accueil** <img class="inline-ic" src="/icons/home.png" alt="" />, en haut à gauche de chaque liste, te ramène là.
 
-En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM. Tant que tu ne l'as pas lue, une lumière dorée traverse l'icône. Avec le réglage « réduire les animations » de l'appareil, la lumière reste immobile. Sous la nouveauté, **Serveur Discord** ouvre notre serveur d'assistance.
+En haut à droite, ici et dans chaque liste, **News** <img class="inline-ic" src="/icons/news.png" alt="" /> ouvre la dernière nouveauté de TTM. Tant que tu ne l'as pas lue, une lumière dorée traverse l'icône. Avec le réglage « réduire les animations » de l'appareil, la lumière reste immobile. Sous la nouveauté, **Serveur Discord** ouvre notre serveur d'assistance.
 
 ## Retour dans le salon
 
@@ -119,7 +119,7 @@ Il faut la permission Discord *Créer une invitation* sur le salon : sans elle,
 
 ### Quelles listes l'accueil montre
 
-L'accueil ne montre que les listes de ce salon, jamais celles des autres : voir [Limites connues](/docs/known-limits/#the-activity).
+L'accueil ne montre que les listes de ce salon, jamais celles des autres : voir [Limites connues](/docs/known-limits/#the-activity).
 
 ### Quand la base de données ne répond pas
 
@@ -128,7 +128,7 @@ Aucune liste n'entre dans l'Activity, et l'accueil masque **Nouvelle liste**. Un
 ## Pour aller plus loin
 
 - [Travailler sur une liste dans l'Activity](/docs/activity-list/) : les cases, le panneau d'une tâche, et qui modifie quoi.
-- [Liste de listes dans l'Activity](/docs/activity-lists-of-lists/) : organiser une liste de listes en faisant glisser ses lignes.
+- [Liste de listes dans l'Activity](/docs/activity-lists-of-lists/) : organiser une liste de listes en faisant glisser ses lignes.
 - [La liste dans le salon](/docs/the-task-list/) : chaque bouton sous la liste, dans le salon.
 - [Ce que Premium débloque](/docs/premium/) : les places de ton offre, et ce qu'ajoute l'offre payante.
 - [FAQ](/docs/troubleshooting/#in-the-activity) : des réponses rapides aux problèmes les plus courants.

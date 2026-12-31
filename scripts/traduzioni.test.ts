@@ -5,7 +5,7 @@
  */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { fonteDi, impronta, rapporto, segnaposto, titoli } from '../src/lib/traduzioni.mjs';
+import { fonteDi, impronta, rapporto, segnaposto, spaziDaFissare, titoli } from '../src/lib/traduzioni.mjs';
 
 test("l'impronta è la stessa con le righe in CRLF e in LF", () => {
   assert.equal(impronta('a\r\nb\r\n'), impronta('a\nb\n'));
@@ -29,6 +29,20 @@ test('i segnaposto: le graffe singole, non i token dei webhook; di un plurale co
   assert.deepEqual(segnaposto({ one: 'giorno', other: '{n} giorni' }), ['n']);
 });
 
+test('gli spazi francesi: insecabili davanti a «: ; ? !» e dentro «», fuori dal codice, dalle emoji e dalle tabelle', () => {
+  const md = [
+    '---', 'title: "La liste : le guide"', '---', '',
+    'Voici la liste :',
+    'Une **ligne** ; une autre\u00a0; fini\u00a0?',
+    'Prêt ?** Oui ! Voir « le guide\u00a0».',
+    '| :---: | :--- |', '| Appuie sur :owner: | `@Ava : lait` |',
+    '```', 'Ava : du lait ?', '```',
+    '  ```json', '  {"content": "Prêt !"}', '  ```',
+    '`/creer-liste` : la commande',
+  ].join('\r\n');
+  assert.deepEqual(spaziDaFissare(md), [2, 5, 6, 7, 7, 7, 16]);
+});
+
 const inglese = (chiave: string, testo: string, testi?: Record<string, unknown>) =>
   ({ chiave, percorso: `en/${chiave}`, tipo: testi ? 'modulo' : 'pagina', testo, testi });
 const tradotto = (chiave: string, testo: string, testi?: Record<string, unknown>) =>
@@ -43,6 +57,22 @@ test('il rapporto: una traduzione allineata non ha problemi', () => {
     [inglese('docs/a.md', en), inglese('testi/x.ts', modEn, { a: 'Hi {name}' })],
     [tradotto('docs/a.md', conFonte(en, '## Uno\n\n### Due\n')), tradotto('testi/x.ts', modIt, { a: 'Ciao {name}' })]);
   assert.deepEqual(p, []);
+});
+
+test('il rapporto: gli spazi normali sono un problema solo in francese, con le righe e le chiavi', () => {
+  const en = '## One\n';
+  const modEn = 'x';
+  const [inglesi, tradotti] = [
+    [inglese('docs/a.md', en), inglese('testi/x.ts', modEn, { a: 'Ready?', b: { one: 'One?', other: 'All?' }, c: 'Hi' })],
+    [
+      tradotto('docs/a.md', conFonte(en, '## Un ?\n\nDeux : trois ; quatre\n')),
+      tradotto('testi/x.ts', `export const fonte = '${impronta(modEn)}';`,
+        { a: 'Prêt ?', b: { one: 'Une\u00a0?', other: 'Toutes ?' }, c: 'Salut\u00a0!' }),
+    ],
+  ];
+  assert.deepEqual(rapporto('it', inglesi, tradotti), []);
+  assert.deepEqual(rapporto('fr', inglesi, tradotti).map((p) => `${p.chiave} ${p.tipo} ${p.messaggio.split(': ').at(-1)}`),
+    ['docs/a.md spazi righe 6, 8', 'testi/x.ts spazi chiavi «a», «b»']);
 });
 
 test('il rapporto: a una pagina con soloInglese non mancano le traduzioni', () => {

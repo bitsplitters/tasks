@@ -20,8 +20,8 @@ Si ton Discord est dans une autre langue, certains noms sont traduits : voir [N
 | `/help` | Ton point de départ dans Discord | [Plus bas](#help) |
 | `/invite` | Une carte pour ajouter TTM à un autre serveur | [Plus bas](#invite) |
 | `/news` | Les dernières nouveautés de TTM | [Plus bas](#news) |
-| **Ajouter à une liste** | Dans le menu d'un message : le message devient une tâche d'une liste | [Du message à la tâche](/docs/from-a-message/) |
-| **Créer une liste du message** | Dans le menu d'un message : le message devient une nouvelle liste | [Du message à la tâche](/docs/from-a-message/) |
+| **Ajouter à une liste** | Dans le menu d'un message : le message devient une tâche d'une liste | [Du message à la tâche](/docs/from-a-message/) |
+| **Créer une liste du message** | Dans le menu d'un message : le message devient une nouvelle liste | [Du message à la tâche](/docs/from-a-message/) |
 
 ## `/creer-liste`
 
@@ -75,7 +75,7 @@ En remontant, tu trouves toutes les versions depuis la première, la 1.0.0, chac
 
 ## Depuis un message
 
-Deux commandes ne se tapent pas : elles sont dans le menu d'un message. Fais un clic droit sur un message, ou appuie longuement dessus sur ton téléphone, puis ouvre **Applications** :
+Deux commandes ne se tapent pas : elles sont dans le menu d'un message. Fais un clic droit sur un message, ou appuie longuement dessus sur ton téléphone, puis ouvre **Applications** :
 
 - **Ajouter à une liste** — le message devient une tâche au bas d'une liste du salon, avec un lien de retour vers le message.
 - **Créer une liste du message** — le message remplit le formulaire de création de `/creer-liste`, une tâche par ligne.
@@ -98,7 +98,7 @@ Discord affiche chaque commande dans la langue de ton app Discord, et en anglais
 
 Les choix à l'intérieur des options (liste de tâches, liste de listes ; voir, créer, modifier, supprimer ; achèvement, réouverture) apparaissent aussi dans ta langue.
 
-Les deux commandes du menu d'un message sont traduites aussi :
+Les deux commandes du menu d'un message sont traduites aussi :
 
 | Langue | Ajouter à une liste | Créer une liste du message |
 | :--- | :--- | :--- |

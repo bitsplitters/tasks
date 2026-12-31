@@ -49,7 +49,7 @@ webhooks:
     url: https://discord.com/api/webhooks/<id>/<token>
     headers: "Content-Type: application/json"
     body: |
-      {"content": "**{{guild}} est ouvert !**\nCommence par <#11819044175623002>, puis dis bonjour dans <#11819044175623003>. On a hâte de voir tes créations.", "allowed_mentions": {"parse": []}}
+      {"content": "**{{guild}} est ouvert !**\nCommence par <#11819044175623002>, puis dis bonjour dans <#11819044175623003>. On a hâte de voir tes créations.", "allowed_mentions": {"parse": []}}
     postsAs: { name: Pixel Harbor, channel: "11819044175623004", color: "#f0b232" }
     setup: |
       Ouvre les paramètres de #annonces, puis *Intégrations → Webhooks → Nouveau webhook*. Donne-lui un nom, mets-y l'icône du serveur et appuie sur **Copier l'URL du webhook** : c'est l'URL ci-dessus. L'URL est un mot de passe pour le salon : toute personne qui l'a peut y publier, donc colle-la seulement dans `/config webhook`.

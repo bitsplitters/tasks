@@ -73,6 +73,43 @@ export function segnaposto(valore) {
   return [...new Set([...testo.matchAll(/(?<!\{)\{(\w+)\}(?!\})/g)].map((m) => m[1]))].sort();
 }
 
+// In francese «: ; ? !» e le virgolette «» vogliono uno spazio, che dev'essere insecabile (U+00A0): con quello normale il
+// segno può finire da solo all'inizio della riga dopo. Dopo il segno c'è uno spazio, una chiusura o la fine: così
+// `:owner:` e i `:---` delle tabelle restano fuori.
+const SPAZIO_NORMALE = /(?<=[^\s\u00a0]) (?=[:;?!»](?:[\s\u00a0)\]»"'*_.,<|…]|$))|(?<=«) /g;
+
+/**
+ * Le righe di un testo francese in cui uno spazio va insecabile, contate da 1. Il codice non si guarda: è quello che chi
+ * legge copia, o che ha scritto con la sua tastiera.
+ */
+export function spaziDaFissare(testo) {
+  const righe = [];
+  let recinto = null;
+  testo.split(/\r?\n/).forEach((riga, i) => {
+    const r = /^\s*(`{3,}|~{3,})/.exec(riga);
+    if (r) {
+      if (!recinto) recinto = r[1][0];
+      else if (r[1][0] === recinto) recinto = null;
+      return;
+    }
+    if (recinto) return;
+    const quanti = riga.replace(/(`+)(?!`).*?(?<!`)\1(?!`)/g, '`').match(SPAZIO_NORMALE)?.length ?? 0;
+    for (let n = 0; n < quanti; n++) righe.push(i + 1);
+  });
+  return righe;
+}
+
+/** Il problema degli spazi di un file francese: le righe di una pagina, le chiavi di un modulo. '' se non ce n'è. */
+function spaziNormali(file) {
+  const dove = file.tipo === 'modulo'
+    ? Object.entries(file.testi ?? {})
+      .filter(([, v]) => (typeof v === 'string' ? [v] : Object.values(v)).some((x) => spaziDaFissare(x).length))
+      .map(([k]) => `«${k}»`)
+    : [...new Set(spaziDaFissare(file.testo))];
+  if (!dove.length) return '';
+  return `spazi da rendere insecabili (U+00A0) davanti a «: ; ? !» o dentro «»: ${file.tipo === 'modulo' ? 'chiavi' : 'righe'} ${dove.join(', ')}`;
+}
+
 /** Le differenze fra due moduli di testo: chiavi, forma (testo o plurale), segnaposto. */
 function confrontaModuli(inglese, tradotto) {
   const problemi = [];
@@ -97,7 +134,7 @@ function confrontaModuli(inglese, tradotto) {
  * I problemi delle traduzioni di una lingua. `inglesi` e `tradotti` sono liste di file
  * `{ chiave, percorso, tipo, testo, testi? }`: `chiave` (`docs/config.md`) accoppia i file, `testi` è l'oggetto dei
  * testi di un modulo. Ogni problema è `{ lingua, chiave, percorso, tipo, messaggio }`; i tipi sono mancante, orfana,
- * indietro, chiavi, forma, segnaposto, titoli.
+ * indietro, chiavi, forma, segnaposto, titoli e, solo in francese, spazi.
  */
 export function rapporto(lingua, inglesi, tradotti) {
   const problemi = [];
@@ -122,6 +159,8 @@ export function rapporto(lingua, inglesi, tradotti) {
       const [le, lt] = [titoli(e.testo).join(' '), titoli(t.testo).join(' ')];
       if (le !== lt) aggiungi(t, 'titoli', `titoli [${lt}], l'inglese [${le}]`);
     }
+    const spazi = lingua === 'fr' ? spaziNormali(t) : '';
+    if (spazi) aggiungi(t, 'spazi', spazi);
   }
   for (const t of tradotti) if (!conosciute.has(t.chiave)) aggiungi(t, 'orfana', `${t.percorso} non ha un inglese`);
   return problemi;

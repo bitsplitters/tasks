@@ -100,7 +100,7 @@ Seulement dans le salon. Après avoir utilisé **Propriétaire**, **Tag** ou **R
 
 Désactivée par défaut : le bouton redevient gris. Active-la quand tu appliques la même action à plusieurs tâches de suite.
 
-Elle change aussi ce que **Tag** et **Propriétaire** peuvent faire. Désactivée, les personnes que tu choisis écrasent toujours, et une tâche choisie avec le menu de Tag vide t'ajoute. Activée, tu peux aussi modifier en direct les tags ou le propriétaire existants d'une tâche : une tâche choisie avec le menu de Tag vide charge ses tags dans le menu. Voir [Tag](/docs/channel-tasks/#tag) pour le détail complet.
+Elle change aussi ce que **Tag** et **Propriétaire** peuvent faire. Désactivée, les personnes que tu choisis écrasent toujours, et une tâche choisie avec le menu de Tag vide t'ajoute. Activée, tu peux aussi modifier en direct les tags ou le propriétaire existants d'une tâche : une tâche choisie avec le menu de Tag vide charge ses tags dans le menu. Voir [Tag](/docs/channel-tasks/#tag) pour le détail complet.
 
 Dans l'Activity, le panneau d'une tâche fonctionne toujours de la même façon : après une action, il reste sur la tâche, avec les boutons gris. Voir [Le panneau d'une tâche](/docs/activity-list/#the-panel-of-a-task).
 
@@ -128,7 +128,7 @@ Les deux changent la liste dans le salon. Dans l'Activity, chacun règle son pro
 
 ### Tâches et listes terminées estompées
 
-Affiche chaque tâche terminée dans le texte plus petit et gris de Discord, pour que ce qu'il reste à faire ressorte. Activée par défaut ; désactive-la pour afficher les tâches terminées comme toutes les autres. Une liste prend en compte le changement à sa prochaine mise à jour. Dans une [liste de listes](/docs/lists-of-lists/), elle fait de même avec chaque liste terminée et avec un groupe dont toutes les listes sont terminées : la batterie garde sa taille, dans le salon comme dans l'Activity. Dans le salon, le titre devient gris lui aussi.
+Affiche chaque tâche terminée dans le texte plus petit et gris de Discord, pour que ce qu'il reste à faire ressorte. Activée par défaut ; désactive-la pour afficher les tâches terminées comme toutes les autres. Une liste prend en compte le changement à sa prochaine mise à jour. Dans une [liste de listes](/docs/lists-of-lists/), elle fait de même avec chaque liste terminée et avec un groupe dont toutes les listes sont terminées : la batterie garde sa taille, dans le salon comme dans l'Activity. Dans le salon, le titre devient gris lui aussi.
 
 ### Espace autour des groupes
 
@@ -144,7 +144,7 @@ Désactivés par défaut. Quand ils sont désactivés, chaque rappel est un **é
 
 **Active-les** pour débloquer les **répétitions et les intervalles**. Dans le salon, la création d'un rappel passe alors par le parcours en deux étapes : une [carte récapitulative](/docs/channel-tasks/#the-summary-card) plus une fenêtre de répétition. Dans l'Activity, les menus de répétition rejoignent la date dans le [panneau du rappel](/docs/activity-list/#reminder). Voir [Les champs de la répétition](/docs/reminders/#the-repetition-fields).
 
-Les rappels récurrents sont une fonctionnalité [Premium](#premium) : voir Premium en bas de page.
+Les rappels récurrents sont une fonctionnalité [Premium](#premium) : voir Premium en bas de page.
 
 ## Fuseau horaire
 
